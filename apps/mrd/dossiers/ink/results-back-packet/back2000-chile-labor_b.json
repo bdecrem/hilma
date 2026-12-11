@@ -1,0 +1,252 @@
+{
+ "name": "back2000-chile-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 art. 25, in its 1983 wording as read on LeyChile, provided that ending the contract behind a 'residente sujeto a contrato' visa was a ground for the visa to lapse: 'será causal de caducidad de ésta y deberá ser comunicada, dentro del plazo de 15 días... sin perjuicio del derecho de su titular de solicitar una nueva visación o la permanencia definitiva'. Visas not tied to employment (temporario, estudiante) were unaffected. No practice evidence was found for this period, so the starting rating is carried back."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "The 2002-2010 intermediate version of DL 1.094 (last amended 31-MAY-2002 by Ley 19.806, a criminal-procedure adaptation law) has the same art. 25. The 15-day notice, the lapse of the visa and the right to apply for a new visa all remained. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "The 2002-2010 version was in force, with art. 25 unchanged. Ley 20.430 (April 2010) concerned only refugees and came after this date. No practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes",
+     "basis": "The later amendments shown in the LeyChile article index (Ley 20.430 on refugees; added bis articles 33 bis, 34 bis, 40 bis, 60 bis, 72 bis, 77 bis) do not touch arts. 23-26. The 2010-2021 version text of art. 25 itself was not read. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094 (Establece normas sobre extranjeros en Chile)",
+     "article": "Arts. 23, 25",
+     "kind": "enacted",
+     "what_changed": "Created the contract-linked residence visa. Ending the contract makes the visa lapse (15-day notice), but the holder may apply for a new visa or for permanent residence. This is the basis for the 50-point answer throughout 2000-2020.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    },
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806 (normas adecuatorias a la reforma procesal penal)",
+     "article": "DL 1.094 (version 31-MAY-2002 to 14-ABR-2010)",
+     "kind": "amended",
+     "what_changed": "New version of DL 1.094. Art. 25 is textually identical to the 1983 wording, so the indicator is not affected.",
+     "relied_on": [
+      "E3",
+      "P8",
+      "P12"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49 (repeals the refugee provisions of DL 1.094)",
+     "kind": "amended",
+     "what_changed": "Repealed the refugee-related provisions of DL 1.094. The contract-visa rules were untouched, so the indicator is not affected.",
+     "relied_on": [
+      "E4",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of DL 1.094 art. 25: ending the contract 'será causal de caducidad' of the contract visa, 'sin perjuicio del derecho de su titular de solicitar una nueva visación o la permanencia definitiva'. They put contract-visa holders in the middle option, and other resident categories were not tied to employment. The texts read for 1983 and 2002-2010 show the same wording, and no amendment touching arts. 23-26 appears up to the 2022 repeal. The answer is therefore constant at all four dates, which matches the 2020 starting answer.",
+   "packet": "thin",
+   "missing": "The DL 1.094 versions in force 2010-2022 (e.g. idVersion 2011-04-08) for art. 25; D.S. 597/1984 arts. 39-40 in their period versions; any practice source (DEM/Interior circulars, INDH, Servicio Jesuita a Migrantes, UN CMW reports) on how contract-visa lapses were handled.",
+   "confidence": "low"
+  },
+  "q113": {
+   "question_id": 113,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "DL 1.094 art. 23 provided: 'El residente sujeto a contrato podrá solicitar su permanencia definitiva al cumplir dos años de residencia'. Art. 31 opened the same route to temporary residents after one year, art. 41 defined permanencia definitiva, and art. 42 required uninterrupted residence. No practice evidence was found; the starting rating is carried back."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "The 2002-2010 version of DL 1.094 keeps arts. 23 and 31 unchanged. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "The same 2002-2010 version was in force. No practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "The post-2010 amendments (Ley 20.430 on refugees; bis articles) did not touch arts. 23, 31 or 41-43 as far as the LeyChile index shows; the period text itself was not read. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094",
+     "article": "Arts. 23, 31, 41-42",
+     "kind": "enacted",
+     "what_changed": "Contract residents may apply for permanent residence after two years and temporary residents after one year. This route was in force throughout 2000-2020.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P8"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49",
+     "kind": "amended",
+     "what_changed": "Repealed the refugee provisions of DL 1.094 only. The permanent-residence routes for contract and temporary residents were unchanged.",
+     "relied_on": [
+      "E2",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of DL 1.094 art. 23: 'El residente sujeto a contrato podrá solicitar su permanencia definitiva al cumplir dos años de residencia'. They appear identically in the 1983 and 2002-2010 versions read, and art. 31 opens the same route to temporary residents. The 2020 answer rests on these predecessor provisions, not on Ley 21.325, which entered into force in 2022. No event changes the answer at any date.",
+   "packet": "thin",
+   "missing": "The 2010-2022 versions of DL 1.094 arts. 23/31; D.S. 597 art. 40 and the permanencia definitiva articles (80-86) in period versions; practice evidence on grant rates for permanencia definitiva (DEM statistics, INDH reports).",
+   "confidence": "low"
+  },
+  "q115": {
+   "question_id": 115,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under DL 1.094 access to permanencia definitiva was set per visa category: contract residents after 2 years (art. 23), students at the end of their studies (art. 28), temporary residents after 1 year (art. 31), and refugees and asylees under their own rules. Tourists had no route. The starting answer 'No' is kept. No practice evidence was found."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The same articles are in the 2002-2010 version, unchanged."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Unchanged; Ley 20.430 came later, in April 2010, and concerned only refugees."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No amendment touching the category-specific routes appears in the LeyChile index; the period text was not read."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094",
+     "article": "Arts. 23, 28, 31",
+     "kind": "enacted",
+     "what_changed": "Sets a separate route to permanent residence for each resident visa category, with conditions that differ by visa. In force unchanged 2000-2020.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "Permanent residence under DL 1.094 depended on holding a resident visa, on conditions specific to each type (arts. 23, 28, 31). These category-specific conditions were unchanged across 2000-2020, so the 2020 'No' carries back. Concern about the starting answer: under DL 1.094 every resident visa category (contract, student, temporary, asylee) eventually led to permanencia definitiva, with only the waiting periods differing. A 'Yes' could be argued for 2020 as well. This is a disagreement with the coding, not a change in the law.",
+   "packet": "thin",
+   "missing": "D.S. 597/1984 arts. 78-86 (change of status and permanencia definitiva) in period versions, to confirm whether any resident category was barred; practice evidence.",
+   "confidence": "low"
+  },
+  "q117": {
+   "question_id": 117,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The Código del Trabajo (1994 consolidated text, before the DFL 1 of 2003) governed 'las relaciones laborales entre los empleadores y los trabajadores' without distinction by nationality. Foreign workers had the same labour claims and labour-court remedies. DL 1.094 contains no restriction on labour redress. The 1994 text was not read, and no practice evidence was found."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always",
+     "basis": "DFL 1 of 16-JAN-2003 consolidated the Código del Trabajo; art. 1 keeps the general rule with no distinction between foreign and national workers. No practice evidence was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same art. 1. The labour-procedure reform of the late 2000s applied equally to all workers. That reform was not read in the packet, and no practice evidence was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same art. 1. No event narrowed migrant workers' access to labour redress. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2003-01-16",
+     "instrument": "Código del Trabajo (DFL 1, 16-ENE-2003)",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Consolidated text of the Labour Code. Art. 1 applies the Code to all employer-worker relations, with no nationality distinction. It continues the earlier rule, so the answer does not change.",
+     "relied_on": [
+      "E2",
+      "P14"
+     ]
+    }
+   ],
+   "reason": "Código del Trabajo art. 1: 'Las relaciones laborales entre los empleadores y los trabajadores se regularán por este Código y por sus leyes complementarias'. It makes no distinction by nationality, so migrant workers have the same contractual and judicial remedies as nationals. Ley 21.325 arts. 13-14, cited for 2023, entered into force in 2022. The 2020 answer and the earlier dates rest on the Labour Code alone. No event in 2000-2020 changed this.",
+   "packet": "thin",
+   "missing": "The 1994 consolidated Código del Trabajo (pre-2003) art. 1 and its version history; practice evidence on migrant workers' labour claims (Dirección del Trabajo statistics, INDH, UN CMW concluding observations 2011).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 47,
+  "out_tokens": 5570,
+  "tokens": {
+   "input": 1248,
+   "output": 5570,
+   "cache_read": 55564,
+   "cache_write": 61132
+  },
+  "cost_usd": 0.6112
+ },
+ "opened": [],
+ "searches": []
+}

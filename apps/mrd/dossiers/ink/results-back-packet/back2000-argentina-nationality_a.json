@@ -1,0 +1,287 @@
+{
+ "name": "back2000-argentina-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "Ley 346 (1869 text, back in force since Ley 23.059 of 1984) has no ground for losing naturalized citizenship. Its Art. 8 only bars the exercise of political rights by those 'que tengan sobre sí sentencia condenatoria que imponga pena infamante o de muerte'. Ley 22.439 governed immigration, not nationality. I found no practice evidence for this period, so the rating is inferred from the absence of any power to revoke."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "No change. Ley 25.871 replaced Ley 22.439 on 21 January 2004 but deals with migration, not loss of nationality, and Ley 346 Arts. 2 and 8 were unchanged. I found no practice evidence; the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "No change to Ley 346. The researcher listed Decreto 616/2010 (May 2010) but the page was not shown, and in any case it postdates this date and regulates migration only. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "Ley 26.774 (Boletín Oficial 2 November 2012) amended only Art. 7 of Ley 346 (political rights from age 16). It did not touch citizenship status. The later DNU 70/2017 changed only Art. 2(1) on acquisition and added no loss ground. I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Whole act (repealed Ley 22.439 and Decreto 1023/94)",
+     "kind": "new_instrument",
+     "what_changed": "Replaced the 1981 migration law. It covers admission, residence and expulsion of foreigners and adds no ground for losing naturalized citizenship, so it does not touch this indicator.",
+     "relied_on": [
+      "E1",
+      "P16"
+     ]
+    },
+    {
+     "date": "2012-11-02",
+     "instrument": "Ley 26.774",
+     "article": "Art. 1 (amending Art. 7 of Ley 346)",
+     "kind": "amended",
+     "what_changed": "Art. 7 of Ley 346 now gives political rights to Argentines from age 16. Citizenship status after a conviction is not affected; Art. 8 (bar on exercising political rights) was left as it was.",
+     "relied_on": [
+      "E3",
+      "P17",
+      "P7"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 27 (replacing Art. 2(1) of Ley 346)",
+     "kind": "amended",
+     "what_changed": "Changed the conditions for acquiring citizenship (residence as a permanent or temporary resident). It added no loss ground. It entered into force the day after its publication on 30 January 2017 and was repealed by Decreto 138/2021.",
+     "relied_on": [
+      "E4",
+      "P8",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Ley 346 sets out how citizenship is acquired and when political rights may be exercised, but contains no ground for losing naturalized citizenship. The closest wording, Art. 8, applies to those with 'sentencia condenatoria que imponga pena infamante o de muerte' and only bars the exercise of political rights; it does not remove citizenship. None of the amending acts between 2000 and 2020 listed on the 'normas que modifican' page (Ley 26.774, DNU 70/2017 and RENAPER resolutions) adds a loss ground. The starting answer therefore holds on every date.",
+   "packet": "thin",
+   "missing": "Decreto 3213/84, which regulates Ley 346 (to confirm it has no revocation or nullity ground beyond fraud), and any practice evidence (court cases or reports) on naturalized citizens with convictions for 2000–2020. I saw none, so the implementation rating rests on law only.",
+   "confidence": "medium"
+  },
+  "q65": {
+   "question_id": 65,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitution Art. 20: 'Obtienen nacionalización residiendo dos años continuos en la Nación'. Ley 346 Art. 2(1) (1869 text, restored by Ley 23.059) covers 'estranjeros mayores de 18 años, que residiesen en la República dos años continuos' who apply to the federal judges. Art. 2(2) adds service-based routes (e.g. founding an industry). I found no practice evidence for this period; the rating carries over the starting rating."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change. Ley 25.871 (in force 21 January 2004) replaced Ley 22.439 but did not amend Ley 346 Art. 2. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change to Art. 20 of the Constitution or Art. 2 of Ley 346. I found no practice evidence. The RENAPER naturalization statistics the researcher named start in 2013 and their data did not load."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change; Ley 26.774 (2012) amended only Art. 7. Later, from 31 January 2017, DNU 70/2017 rewrote Art. 2(1) to require two years' residence 'como residentes permanentes o temporarios'. That keeps the route open for lawfully resident economic migrants. I read no practice evidence (the RENAPER dashboard did not load)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Whole act",
+     "kind": "new_instrument",
+     "what_changed": "New migration regime replacing Ley 22.439. The naturalization route in Ley 346 and Constitution Art. 20 is unchanged.",
+     "relied_on": [
+      "E1",
+      "P16"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 27 (replacing Art. 2(1) of Ley 346)",
+     "kind": "amended",
+     "what_changed": "Before: two years' continuous residence, with no status requirement. After: two years' residence 'de acuerdo al marco normativo migratorio vigente, como residentes permanentes o temporarios'. This narrows the route for irregular residents only; lawfully resident economic migrants keep it. Repealed by Decreto 138/2021 (5 March 2021).",
+     "relied_on": [
+      "E3",
+      "P8",
+      "P18",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Constitution Art. 20 ('Obtienen nacionalización residiendo dos años continuos en la Nación') and Ley 346 Art. 2(1) give every adult foreigner, including economic migrants, a route to citizenship after two years' residence. Both were in force throughout 2000–2020; the 1869 text had been back in force since 1984 (Ley 23.059). The only amendment in the period, DNU 70/2017, added a lawful-residence requirement but did not close the route for regular economic migrants. The answer is Yes on every date.",
+   "packet": "thin",
+   "missing": "Decreto 3213/84 (the procedure and requirements for naturalization) and practice evidence for 2000–2015, such as naturalization statistics, CSJN or federal court case law on refusals, or NGO reports. The RENAPER dashboard failed to load and the SAAP article was not read.",
+   "confidence": "medium"
+  },
+  "q67": {
+   "question_id": 67,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Constitution Art. 20 and Ley 346 Art. 2(1) (1869 text, restored 1984) require only two years' continuous residence, with no status requirement, so recognized refugees and other humanitarian migrants qualify. Refugee status then rested on decrees and CEPARE practice. I found no practice evidence on refugees' naturalization for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change to the naturalization provisions. Ley 25.871 (January 2004) did not amend Ley 346. I found no practice evidence on refugees or humanitarian migrants."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 26.165 (published 1 December 2006) set up the refugee protection framework and did not alter Ley 346, so the general two-year route stayed open to refugees. I found no practice evidence specific to refugees."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change to Ley 346 Art. 2 before DNU 70/2017 (31 January 2017). That decree's requirement of permanent or temporary residence still leaves the route open to recognized refugees holding residence. I found no practice evidence specific to humanitarian migrants."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Whole act",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Ley 22.439. It did not change the naturalization route.",
+     "relied_on": [
+      "E1",
+      "P16"
+     ]
+    },
+    {
+     "date": "2006-12-01",
+     "instrument": "Ley 26.165 General de Reconocimiento y Protección al Refugiado",
+     "article": "Arts. 1-2 (general provisions)",
+     "kind": "new_instrument",
+     "what_changed": "Put refugee protection on a statutory footing. It does not modify Ley 346; refugees keep the general two-year naturalization route.",
+     "relied_on": [
+      "E2"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 27 (replacing Art. 2(1) of Ley 346)",
+     "kind": "amended",
+     "what_changed": "Added a requirement of residence as a permanent or temporary resident. Humanitarian migrants with residence keep the route. Repealed by Decreto 138/2021.",
+     "relied_on": [
+      "E4",
+      "P8",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Argentina has no separate naturalization route for refugees. Humanitarian migrants use the general rule in Constitution Art. 20 and Ley 346 Art. 2(1): two years' continuous residence. That rule was in force throughout 2000–2020, so the answer is Yes on every date. Neither Ley 26.165 nor DNU 70/2017 closed the route for refugees or other humanitarian migrants holding residence.",
+   "packet": "thin",
+   "missing": "The full text of Ley 26.165 (the residence status of recognized refugees, and naturalization or integration provisions if any), Ley 25.871 Art. 23 (humanitarian temporary residence), Decreto 3213/84, and practice evidence on refugees' naturalization (UNHCR, CAREF, CONARE reports). None covering refugees or humanitarian migrants was read.",
+   "confidence": "low"
+  },
+  "q69": {
+   "question_id": 69,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Family migrants can use the general two-year route (Constitution Art. 20; Ley 346 Art. 2(1)). Ley 346 Art. 2(2)(7) also lets a man 'Haberse casado con mujer argentina' naturalize whatever his length of residence (1869 text, restored by Ley 23.059 in 1984). I found no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change; Ley 25.871 (January 2004) did not amend Ley 346. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change to Ley 346 Art. 2. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change; Ley 26.774 (2012) amended only Art. 7. DNU 70/2017 (from 31 January 2017) rewrote Art. 2(1) only and left the service-based routes in Art. 2(2), including the spouse route, untouched. I found no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Whole act",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Ley 22.439. It did not change Ley 346's naturalization routes.",
+     "relied_on": [
+      "E1",
+      "P16"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 27 (replacing Art. 2(1) of Ley 346)",
+     "kind": "amended",
+     "what_changed": "Added a requirement of residence as a permanent or temporary resident to the general route. It left the spouse route in Art. 2(2)(7) untouched. Repealed by Decreto 138/2021.",
+     "relied_on": [
+      "E2",
+      "P8",
+      "P18",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Family migrants have the general two-year route under Constitution Art. 20 and Ley 346 Art. 2(1). The 1869 text, back in force from 1984 until the 2025 decree, also gave a spouse route: 'Haberse casado con mujer argentina', worded for men married to Argentine women. Neither route was closed between 2000 and 2020. The starting citation's reliance on Art. 12 is misplaced: it is a transitional provision of 1869 about people already exercising citizenship, not a family route.",
+   "packet": "thin",
+   "missing": "The pre-2025 consolidated text of Ley 346 Art. 2(2)(7), to see whether the gendered spouse wording was read or applied neutrally; Decreto 3213/84; and practice evidence on naturalization of family migrants for 2000–2015.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 71,
+  "out_tokens": 7570,
+  "tokens": {
+   "input": 1249,
+   "output": 7570,
+   "cache_read": 49244,
+   "cache_write": 56811
+  },
+  "cost_usd": 0.6153
+ },
+ "opened": [],
+ "searches": []
+}

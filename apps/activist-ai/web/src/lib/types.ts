@@ -374,6 +374,9 @@ export interface Approval {
   web?: { kind: 'search' | 'fetch' | 'lookup'; item: string | null } | null
   /** A publish from the conversation (OLA-230): what the command asks to put on the web. */
   publish?: { sel: { folder: string } | { page: string }; files: string[] } | null
+  /** Any ola-publish ask (publish, take-down, or one in a form the front desk refuses): under Lots
+   *  of permissions the front desk answers it itself, so its card is held back (Dec 9). */
+  publishing?: boolean
   /** A publish or a take-down: the card's words, the same in every client (OLA-325). */
   card?: PublishCard | null
   /** A big build's start (OLA-575): its id; the card shows the build's plan before the yes. */

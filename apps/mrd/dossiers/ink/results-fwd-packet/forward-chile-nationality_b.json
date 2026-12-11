@@ -1,0 +1,71 @@
+{
+ "name": "forward-chile-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer_2026": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto 5.142 (1960), Fija el texto refundido de las disposiciones sobre nacionalización de extranjeros, as amended by Ley 21.325 Art. 175 N° 11",
+     "article": "Art. 3",
+     "kind": "repealed",
+     "what_changed": "LeyChile shows Art. 3 of Decreto 5.142 as 'Artículo 3.o Eliminado' by Ley 21.325 Art. 175 N° 11 (D.O. 20.04.2021). The consolidated version marking this runs from 12-FEB-2022. Art. 3 is the provision the starting answer relies on for the renunciation requirement. This took effect before the 2023–2026 window, so it does not explain any change between those dates. It does undercut the starting answer itself.",
+     "relied_on": [
+      "P13"
+     ]
+    }
+   ],
+   "reason": "I found no amendment, new instrument or ruling between 1 Jan 2023 and 1 Jan 2026 that touches nationalisation or dual nationality. The 2026 consolidated Ley 21.325 shows no modification markers on the Nacionalización paragraph (Arts. 84–87), so the starting 'No' carries forward unchanged to 2026. Concern about the starting answer: P13 shows that the provision it cites, Decreto 5.142 Art. 3, was already 'Eliminado' by Ley 21.325 Art. 175 N° 11, with the consolidated version in force from 12-FEB-2022, i.e. before 1 Jan 2023. Chile's 2005 constitutional reform is also generally understood to have dropped the renunciation requirement. So the 2023 'No' looks doubtful. That is a disagreement with the first coder, not a change in the law within the window.",
+   "packet": "thin",
+   "missing": "I would need the text of Constitución Política Arts. 10–11 (in force 2023 and 2026), Ley 21.325 Arts. 84–87 in full, and the 1958 Chile–Spain dual nationality agreement. These are needed to confirm whether any renunciation requirement survives after Decreto 5.142 Art. 3 was eliminated.",
+   "confidence": "medium"
+  },
+  "q133": {
+   "question_id": 133,
+   "answer_2026": "No, there is no opportunity for irregular migrant workers to regularize",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer names Ley 21.325 Art. 155 N° 8 as the provision that only empowers the Ministry/Undersecretariat to set up regularisation mechanisms. The current consolidated text (P10) reads: 'establecimiento de mecanismos de regularización de extranjeros que se encuentren en condición migratoria irregular, fijando los requisitos correspondientes…'. N° 9 covers humanitarian temporary residence permits. Neither carries a modification marker. In-window amendments to Ley 21.325 are Leyes 21.590, 21.589, 21.610, 21.655 (Art. 131, reconducción) and 21.730 (Art. 156, ministry supervision). None of them touches the regularisation authority. So the 2023 answer carries forward unchanged. Arguably Art. 155 N° 8–9 already gave a conditional route in 2023, but that is a doubt about the starting coding, not a change in the law.",
+   "packet": "thin",
+   "missing": "I would need the body text of Ley 21.325 Art. 69, with its version history. I would also need any decree or resolution issued 2023–2025 under Art. 155 N° 8 that opened a regularisation process (the 2023 biometric empadronamiento was a registration, not a regularisation), plus practice evidence from SERMIG and NGOs.",
+   "confidence": "medium"
+  },
+  "q137": {
+   "question_id": 137,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "In the current consolidated text (P10), Ley 21.325 Art. 173 ('Prevención de la apatridia') provides: 'Cualquier persona nacida en el territorio nacional que se encontrare en alguna de las excepciones del numeral 1 del artículo 10 de la Constitución Política que de otro modo fuese apátrida, será considerada como chilena por nacimiento'. It also presumes that foundlings are Chilean. The article carries no modification marker. The in-window amendments (Leyes 21.655 and 21.730) touch Arts. 131 and 156 only, so the 'Yes' holds for both dates. The starting implementation rating 'Usually; Effectively Never' is not one of the allowed options. I rate 'Usually' for 2026 as a continuation. No practice evidence from either period was gathered, so this rating is inferred.",
+   "packet": "thin",
+   "missing": "I would need practice evidence for 2022–2025 on how Registro Civil and SERMIG apply Art. 173 to children born in Chile to foreign parents. Possible sources: Defensoría de la Niñez/INDH reports, UNHCR Chile statelessness reports, CRC/CMW concluding observations, Corte Suprema amparo/protección rulings on 'hijo de extranjero transeúnte'. I would also need the reglamento (Decreto 296/2022) provisions on statelessness determination.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 34,
+  "out_tokens": 3255,
+  "tokens": {
+   "input": 1220,
+   "output": 3255,
+   "cache_read": 42717,
+   "cache_write": 45969
+  },
+  "cost_usd": 0.441
+ },
+ "opened": [],
+ "searches": []
+}

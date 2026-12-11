@@ -1,0 +1,204 @@
+{
+ "name": "forward-argentina-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2026": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), art. 8, replacing art. 29 of Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871, art. 29",
+     "kind": "amended",
+     "what_changed": "Before: entry and residence were barred only by convictions or records for arms, people or drug trafficking, money laundering, or crimes carrying three years' imprisonment or more (recitals of P1, original text in P8). After: the consolidated text (P2) says 'se entenderá por condena a toda sentencia condenatoria, independientemente de si se encontrare firme o no', and 'antecedente' now includes the 'auto de procesamiento'. The recitals say the change aims to 'endurecer los supuestos contemplados por los artículos 29 y 62' because 'numerosos delitos castigados con pena privativa de la libertad no resultan impedientes'. The exception for humanitarian reasons and family reunification stays, but it is narrowed and must be interpreted restrictively. In force from publication on 29-05-2025.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P8"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025, replacing art. 62 of Ley 25.871",
+     "article": "Ley 25.871, art. 62",
+     "kind": "amended",
+     "what_changed": "The old art. 62(b) cancelled residence for a conviction 'por delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o registrase una conducta reiterante' (quoted in the recitals, P1). The DNU replaced art. 62 to toughen these grounds; the consolidated text (P2) shows the new art. 62 with a humanitarian and family-reunification exception. Its inciso (b) was not visible on the pages shown.",
+     "relied_on": [
+      "E2",
+      "P1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2024-2025",
+     "instrument": "Dirección Nacional de Migraciones expulsion data (Chequeado access-to-information request)",
+     "article": "Ley 25.871, arts. 29, 62 and 64",
+     "kind": "practice",
+     "what_changed": "Expulsions of convicted foreigners ('extrañamiento de condenados') ran at 1.1 a day in 2022 and 1.21 in 2023. They rose to 1.69 a day in 2024 (620 in the year) and 1.74 a day in the first quarter of 2025, and the government announced the first expulsions under DNU 366/2025.",
+     "relied_on": [
+      "E4",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "On 1 January 2023, art. 29(c) of Ley 25.871 barred residence only for listed trafficking and laundering offences or crimes carrying three years or more, and art. 62(b) cancelled residence only for intentional crimes carrying more than five years or for repeated offending. DNU 366/2025 replaced both articles from 29-05-2025. A 'condena' now includes any sentence 'independientemente de si se encontrare firme o no', a 'procesamiento' counts as an 'antecedente', and the humanitarian and family exception must be read restrictively. Only criminal offences still trigger the loss of residence; administrative offences do not. So the answer stays 'only major convictions (e.g., criminal offenses)', but the protection is clearly narrower: not the same. Implementation evidence: rising expulsions of convicted migrants under DNM data, 2023 to 2025 (Chequeado), which covers convicted foreigners of all statuses. It points to Sometimes on 1 January 2026, down from Sometimes; Usually in 2023.",
+   "packet": "thin",
+   "missing": "The full new texts of art. 29(c)-(d) and art. 62(b) of Ley 25.871 as replaced by DNU 366/2025. The pages shown cut off at 'por delitos qu…', and the researcher's quoted text on convictions carrying under three years and on 'cualquier delito doloso' could not be checked. If that text is confirmed, the 2026 answer may move to 'any conviction'. Also: independent practice reports on cancellations of residence (CELS, CAREF, Defensoría General de la Nación) for 2022-2025.",
+   "confidence": "medium"
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto DNU 942/2024, amending Ley 26.165",
+     "article": "Ley 26.165, arts. 9, 11, 12, 50",
+     "kind": "amended",
+     "what_changed": "Replaced the rules on exclusion (art. 9), cessation (art. 11) and procedure. Arts. 2, 7 and 39 were left untouched, and the consolidated text (P7) carries no amendment note on them. Art. 7 still says no refugee or asylum seeker 'podrá ser expulsado, devuelto o extraditado … cuando haya razones fundadas para creer que estaría en peligro … el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes'.",
+     "relied_on": [
+      "E2",
+      "P4",
+      "P7"
+     ]
+    },
+    {
+     "date": "2025-09-12",
+     "instrument": "Decreto 646/2025, new regulation of Ley 26.165 (repealing Decretos 251/1990, 942/1995 and 102/2007)",
+     "article": "Annex I, arts. 3 and 7; art. 41 ('rechazo in limine')",
+     "kind": "new_instrument",
+     "what_changed": "Regulates the non-refoulement principle (art. 7: applied 'de conformidad con las normas de derecho internacional pertinentes' and art. 57 of the law). It extends arts. 1 and 2 to applicants 'hasta tanto su solicitud no fuere denegada mediante resolución firme', and adds rejection 'in limine' within 10 days. In force the day after publication on 11-09-2025. The ban itself is unchanged; the new procedure bears on implementation.",
+     "relied_on": [
+      "E4",
+      "P6",
+      "P11"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025, art. 8 (replacing art. 29 of Ley 25.871)",
+     "article": "Ley 25.871, art. 29",
+     "kind": "amended",
+     "what_changed": "The humanitarian exception survives ('por motivos acreditados y fundados en razones humanitarias…'), but humanitarian admission is now barred 'en ningún caso' for persons convicted or with records for intentional crimes against life, sexual integrity or the constitutional order. The ban on returning people to torture rests on art. 7 of Ley 26.165 and CAT art. 3 (constitutional rank, art. 75 inc. 22), which did not change.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Art. 7 of Ley 26.165 expressly bars expelling, returning or extraditing refugees and pending asylum seekers where the 'derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes' is at risk. Its consolidated text has no amendment note, and DNU 942/2024 changed other articles only. CAT art. 3 keeps constitutional rank under art. 75 inc. 22, and art. 23(m) of Decreto 616/2010 is still in the current text with no 2025 amendment listed. So the answer is 'Yes' on both dates. The only practice evidence is criticism of the 2025 regulation's rejection 'in limine' (CELS in Chequeado), and it concerns asylum seekers. No documented refoulement case was found, so implementation stays at Sometimes.",
+   "packet": "thin",
+   "missing": "Practice evidence on actual returns for 2022-2025: UNHCR, CELS/CAREF, Defensoría General de la Nación, CAT/CMW observations on Argentina. Also page 2 of the list of norms amending Decreto 616/2010.",
+   "confidence": "medium"
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto DNU 942/2024, amending Ley 26.165",
+     "article": "Ley 26.165, arts. 9, 11, 12, 50",
+     "kind": "amended",
+     "what_changed": "Exclusion and cessation grounds were rewritten. Art. 2 (protection 'con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera', applied to both refugees and applicants), art. 7 and art. 39 were not amended (P7). The non-refoulement ban stands.",
+     "relied_on": [
+      "E2",
+      "P4",
+      "P7"
+     ]
+    },
+    {
+     "date": "2025-09-12",
+     "instrument": "Decreto 646/2025 (regulation of Ley 26.165)",
+     "article": "Annex I, arts. 3, 7, 41",
+     "kind": "new_instrument",
+     "what_changed": "A new regulation that confirms the non-refoulement principle under international law. It adds rejection 'in limine' of manifestly unfounded claims and sends people with refugee status abroad back to their first country of asylum. This changes procedure but not the ban.",
+     "relied_on": [
+      "E3",
+      "P6",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "Art. 2 of Ley 26.165 is unchanged. So is art. 7, which bars return where 'estaría en peligro su derecho a la vida, a la libertad', for refugees as defined by persecution on Convention grounds in art. 4(a). Art. 22.8 of the American Convention keeps constitutional rank through art. 75 inc. 22 of the Constitution. The answer is 'Yes' on both dates. DNU 942/2024 and Decreto 646/2025 tightened procedure and exclusion but left the ban intact. The practice evidence covers asylum seekers only: NGO criticism of the express procedure and 67% of 2024 cases closed by abandonment. It does not document refoulement, so Sometimes is held on both dates, with low-to-medium confidence.",
+   "packet": "thin",
+   "missing": "Practice evidence on refoulement or rejection at the border for 2022-2025 (UNHCR, CELS, CAREF, Defensoría General de la Nación, CAT observations), and any case law applying the 2025 rejection 'in limine'.",
+   "confidence": "medium"
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025, art. 8 (replacing art. 29 of Ley 25.871)",
+     "article": "Ley 25.871, art. 29",
+     "kind": "amended",
+     "what_changed": "The humanitarian exception is kept ('Excepcionalmente, por motivos acreditados y fundados en razones humanitarias…'). It now requires restrictive interpretation and cannot be used 'en ningún caso' for persons convicted or with records for intentional crimes against life, sexual integrity or the constitutional order. This narrows the route for non-refugees but does not remove the ban.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto DNU 942/2024",
+     "article": "Ley 26.165, arts. 9, 11, 12, 50",
+     "kind": "amended",
+     "what_changed": "Arts. 2, 3 and 7 of Ley 26.165 were not amended. Art. 7 still protects refugees and pending asylum seekers against return where their 'derecho a la vida, a la libertad y a la seguridad de su persona' would be endangered.",
+     "relied_on": [
+      "E2",
+      "P4",
+      "P7"
+     ]
+    },
+    {
+     "date": "2025-09-12",
+     "instrument": "Decreto 646/2025",
+     "article": "Annex I, art. 7",
+     "kind": "new_instrument",
+     "what_changed": "A new regulation of Ley 26.165 that keeps the non-refoulement principle and reads it in line with international law.",
+     "relied_on": [
+      "E3",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Art. 7 of Ley 26.165 is unchanged in the consolidated text. It bars return where 'estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona', and arts. 2-3 extend this to applicants. Art. 23(m)(1)-(2) of Decreto 616/2010 also still stands: it gives humanitarian residence to people 'amparadas por el Principio de No Devolución' and to those who would face human-rights violations if returned. So the answer is 'Yes' on both dates. The rewrite of art. 29 by DNU 366/2025 narrowed the humanitarian exception for certain offenders. That is worth noting, but it does not take away the ban. Implementation evidence is thin and covers asylum seekers only, so Sometimes is held.",
+   "packet": "thin",
+   "missing": "Practice evidence on returns of non-refugee migrants facing serious human-rights risks, 2022-2025. Also page 2 of the list of norms amending Decreto 616/2010, and any 2025-2026 changes to art. 23(m).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 76,
+  "out_tokens": 8057,
+  "tokens": {
+   "input": 1224,
+   "output": 8057,
+   "cache_read": 81839,
+   "cache_write": 89683
+  },
+  "cost_usd": 0.8904
+ },
+ "opened": [],
+ "searches": []
+}

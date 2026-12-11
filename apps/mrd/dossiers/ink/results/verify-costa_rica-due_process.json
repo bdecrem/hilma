@@ -1,0 +1,202 @@
+{
+ "name": "verify-costa_rica-due_process",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 35,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read the Constitution (arts. 19, 33, 39), Ley 8764 art. 31 and the Constitutional Jurisdiction Act (7135). Art. 19: 'Los extranjeros tienen los mismos deberes y derechos individuales y sociales que los costarricenses, con las excepciones y limitaciones que esta Constitución y las leyes establecen... y están sometidos a la jurisdicción de los tribunales de justicia y de las autoridades de la República'. Art. 33: 'Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana'. Ley 8764 art. 31: foreigners enjoy the rights of Costa Ricans, paragraph 1 guarantees access to justice, due process, defence and petition/response, to be read with ratified human-rights treaties; art. 19 bars political participation only. Habeas corpus and amparo are open to any person. Correct: 'Yes' for all migrants (regular, irregular, asylum seekers).",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence supports: Sala Constitucional Voto 2025-019485 (habeas corpus for ~200 US deportees, incl. 81 minors, ordered released with individual status decisions) shows courts hear migrants' liberty cases; Poder Judicial has a standing institutional policy on access to justice for migrants; the Defensoría's March 2026 statement on improvised procedures for deportees shows gaps for those held. This covers all foreigners heard by the courts, not only refugees. Rating 'Usually' is fair.",
+    "read": [
+     {
+      "title": "Political Constitution (art. 19, 33, 39)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764 (art. 31)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 37,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Ley 8764 art. 31(7): foreign persons in migration control and procedures have the right to an interpreter 'where necessary', consular access, and 'acceso a un abogado por cuenta propia' (access to a lawyer at their own expense). No provision in Ley 8764, its Regulation or the Refugee Regulation requires state-funded counsel in status/deportation proceedings. Criminal matters get state defence (Código Procesal Penal art. 13: 'si no lo hace, se le asignará un defensor público') but only in criminal proceedings. Ley 9095 art. 37(d) gives free legal assistance to trafficking victims only — not a general right. Correct: 'No'.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No state-funded counsel exists for status proceedings, so there is nothing to rate; UNHCR points to NGO/clinic legal aid instead, and the 2025 CATEM habeas corpus record notes the deportees had no evidence of access to independent legal advice. 'Does Not Apply' is appropriate.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764 (art. 31(7))",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Código Procesal Penal, Ley 7594 (arts. 13-14)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC"
+     },
+     {
+      "title": "Ley contra la Trata N.º 9095 (art. 37(d))",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 39,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Código Procesal Penal arts. 14, 130, 131 and Ley 8764 art. 31(7). Art. 14: 'Cuando el imputado no comprenda correctamente el idioma oficial, tendrá derecho a que se le designe un traductor o intérprete, sin perjuicio de que, por su cuenta, nombre uno de su confianza' — the appointed interpreter is the state's. Art. 130 requires all procedural acts in Spanish, provides translators/interpreters 'a las personas que ignoren el español', and translation of documents; art. 131 covers questioning through an interpreter. Ley 8764 art. 31(7) adds interpreters in migration control. Applies to all accused/parties whatever their status. Correct: 'Yes'.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No documented pattern of criminal hearings of foreigners proceeding without interpretation; mass migrant population (Nicaraguan, Venezuelan, Colombian) is largely Spanish-speaking. The 2025 CATEM case shows interpretation for extra-continental arrivals supplied by IOM/UN rather than by the State — a limited gap, not a systematic failure. 'Usually'.",
+    "read": [
+     {
+      "title": "Código Procesal Penal, Ley 7594 (arts. 13, 14, 130, 131)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 41,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 arts. 183, 33(3), 249 and Const. art. 39. Art. 183 defines deportation explicitly as the act to remove a foreigner who 'ingresado clandestinamente' or without complying with entry rules — an administrative measure, not a criminal penalty. Art. 33(3) imposes only a migration fine of US$100/month of irregular stay or a triple-period entry ban. Art. 249 (trafficking in persons) punishes only those who drive, transport, facilitate or harbour migrants — not the migrant. No criminal offence of irregular entry exists; Const. art. 39 confines punishment to prior law. Ley 9095 art. 70 adds non-punishment for trafficking victims. Correct: 'Yes'; administrative sanctions remain.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No reports of migrants criminally prosecuted for irregular entry (prosecutions target smugglers, art. 249); the art. 33(3) fine has been postponed repeatedly by decree (41033 of 2018, 42319 of 2020); the Sala Constitucional's 2025-019485 finding that holding ~200 deportees at CATEM de facto deprived liberty shows administrative enforcement operates. Administrative sanctioning (deportation) is legal by design, not a breach of the criminal-exemption right. 'Usually'.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764 (arts. 33(3), 183, 249)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Constitución Política (art. 39)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley contra la Trata N.º 9095 (art. 70)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 43,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Código Procesal Penal arts. 70, 71, 75(art. 75 via art. 72) and Ley 8764 art. 31(1). Art. 70 defines victims ('La persona directamente ofendida por el delito' and relatives), no nationality condition. Art. 71 gives victims procedural rights 'Aunque no se haya constituido como querellante'. Art. 75: 'En los delitos de acción pública, la víctima ... podrá provocar la persecución penal, unirse a la ya iniciada por el Ministerio Público o continuar su ejercicio' as querellante; art. 72 (read across) allows complaints by 'cualquier persona con capacidad civil'. Ley 8764 art. 31(1) guarantees access to justice to all foreigners. Correct: 'Yes'.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "U.S. 2026 TIP report: 22 of 53 identified victims in 2025 were foreign nationals; Ministerio Público's OAPVD gave victims legal/psychosocial support and single-interview/videoconference testimony protocols. CONAMAJ (Poder Judicial) policy on migrant access identifies irregular status as the main barrier in practice. Gaps exist but no systematic failure. 'Usually'.",
+    "read": [
+     {
+      "title": "Código Procesal Penal, Ley 7594 (art. 70, 71, 75)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC"
+     },
+     {
+      "title": "U.S. State Dept., 2026 TIP Report: Costa Rica",
+      "url": "https://www.state.gov/reports/2026-trafficking-in-persons-report/costa-rica"
+     }
+    ]
+   },
+   {
+    "question_id": 45,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 art. 94(5), (10), (12) and art. 107, plus Ley 9095 arts. 37(i)-(j) and 70. Art. 94(5): special categories include 'denunciantes o testigos en procesos judiciales o administrativos'; art. 94(10): victims of trafficking or surviving children of femicide victims; art. 94(12): humanitarian categories at DGME's discretion. Art. 107: DGME may grant temporary stay to trafficking victims on accreditation/recommendation of the ERI. Ley 9095 art. 37(i): trafficking victims have 'protección migratoria ... el derecho de permanecer en el país ... y a recibir la documentación que acredite tal circunstancia'; art. 70: no criminal/administrative punishment. Narrow scope (trafficking victims, femicide-survivor children, complainants/witnesses, discretionary humanitarian). Correct: 'Yes'.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "2026 TIP report: Costa Rican law allows foreign victims temporary residency/work permits; the government reported issuing permits (75 in 2022, 46 in 2023 per the 2025 report) but did not report issuing any in 2025; 22 foreign victims identified in 2025. FONATT often fails to disburse allocated victim-service funds. Evidence covers the same group (foreign trafficking victims); complainants/witnesses and femicide-survivor categories show no data — confidence medium. 'Sometimes'.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764 (art. 94, 107)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley contra la Trata N.º 9095 (art. 37(i), 70)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC"
+     },
+     {
+      "title": "U.S. State Dept., 2026 TIP Report: Costa Rica",
+      "url": "https://www.state.gov/reports/2026-trafficking-in-persons-report/costa-rica"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 11,
+  "searches": 0,
+  "reads": 11,
+  "out_tokens": 6193,
+  "peak_context": 46060,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 95
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 33 | Artículo 39"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 31 | Artículo 33 | Artículo 94 | Artículo 107 | Artículo 183"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 94"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 107 | ARTÍCULO 183 | ARTÍCULO 249"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "245 | 246 | 247 | 248 | 249 | 250"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 249"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC",
+   "find": "ARTÍCULO 13 | ARTÍCULO 14 | ARTÍCULO 130 | ARTÍCULO 131"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=41297&strTipM=TC",
+   "find": "ARTÍCULO 70 | ARTÍCULO 71 | ARTÍCULO 72 | ARTÍCULO 75"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "ARTÍCULO 37 | ARTÍCULO 70"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "migratori"
+  },
+  {
+   "url": "https://www.state.gov/reports/2026-trafficking-in-persons-report/costa-rica",
+   "find": "foreign nationals | temporary residency | permits | FONATT | victims"
+  }
+ ],
+ "searches": []
+}

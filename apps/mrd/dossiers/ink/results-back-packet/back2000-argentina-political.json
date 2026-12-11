@@ -1,0 +1,159 @@
+{
+ "name": "back2000-argentina-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "The 1994 Constitution was in force (Decimosexta: \"Esta reforma entra en vigencia al día siguiente de su publicación\"). Art. 37 guarantees political rights \"con arreglo al principio de la soberanía popular y de las leyes que se dicten en consecuencia\" and grants foreigners no vote. Some provinces already let foreigners vote locally, e.g. Buenos Aires Constitution 1994 Art. 191.2 and Ley 11.700 (B.O. 11/12/1995). The starting answer treats these as falling outside a national protection, and they stayed the same up to 2020. Implementation is not rated because the answer is the lowest option."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same national provisions; no amendment to the Constitution and no national statute or ruling giving resident foreigners a vote was found. Ley 25.871 (2004) did not create a voting right, and nothing in the packet shows that it did. The provincial regimes (Buenos Aires Art. 191.2, Ley 11.700) continued unchanged in substance. Not rated."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "No change at national level. Provincial developments, such as Córdoba's Ley 9.571 (date not shown in page text) and the Buenos Aires e-voting decrees for Ley 11.700 electors (Decreto 1460/2007, Decreto 755/2009), only extend or carry out existing provincial rules. They do not create a national right. Not rated."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "No change at national level. Ley 14.470 replaced Art. 7 of Buenos Aires Ley 11.700, which is provincial and procedural. Its date is not shown in the page text. Same as 2020. Not rated."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1994-08-24 (in force the day after publication)",
+     "instrument": "Constitución de la Nación Argentina (1994 reform; Ley 24.430 ordered text)",
+     "article": "Art. 37; Disposición transitoria Decimosexta",
+     "kind": "enacted",
+     "what_changed": "Art. 37 guarantees full exercise of political rights \"con arreglo al principio de la soberanía popular y de las leyes que se dicten en consecuencia\" and makes the vote \"universal, igual, secreto y obligatorio\". It grants foreigners no vote and was not amended before 2020. This was already in force before 2000.",
+     "relied_on": [
+      "E2",
+      "P8"
+     ]
+    },
+    {
+     "date": "1994 (before 2000)",
+     "instrument": "Constitución de la Provincia de Buenos Aires",
+     "article": "Art. 191.2",
+     "kind": "enacted",
+     "what_changed": "Makes foreigners municipal electors if they are adults, can read and write in the national language, have \"dos años de residencia inmediata en el municipio\", are registered in a special register and pay taxes. This is a provincial, local-level right that was already in force in 2000 and continued through 2020, so it does not change the national-law answer.",
+     "relied_on": [
+      "E1",
+      "P9",
+      "P4"
+     ]
+    },
+    {
+     "date": "1995-12-11 (B.O.)",
+     "instrument": "Ley 11.700 de la Provincia de Buenos Aires",
+     "article": "whole law",
+     "kind": "enacted",
+     "what_changed": "\"Permitiendo a los extranjeros con dos -2- años de residencia inmediata en la provincia ser electores\" and creating a special register. Later amended by Ley 12.312 (arts. 2-3) and Ley 14.470 (art. 7); their dates are not shown in the page text. These are provincial changes made before and during the period, and none removed the right.",
+     "relied_on": [
+      "E3",
+      "E4",
+      "E6",
+      "P10",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "The starting answer holds that national law gives lawfully present migrants no vote. Art. 37 of the 1994 Constitution, in force throughout 2000-2020 (P8), ties political rights to the laws enacted under it and gives foreigners no vote. The government's electoral observatory (P7) states that foreign residents \"no pueden ejercer el derecho al voto en elecciones nacionales\". The provincial local-vote regimes the 2023 citation mentions, such as Buenos Aires Constitution Art. 191.2 and Ley 11.700, already existed before 2000 and were never repealed. So no event in 2000-2020 moves the answer, and every date gets the same answer as 2020. A possible concern about the starting answer: if provincial law counted as law protecting the right, \"Right to vote in local or regional elections\" would fit every date, 2020 included. That is a disagreement with the coding method, not a change in the law.",
+   "packet": "thin",
+   "missing": "The Código Electoral Nacional (Ley 19.945), Art. 1, with its InfoLEG list of amending norms for 2000-2020 (to confirm that national electors must be Argentine nationals), and the text and dates of entry into force of Buenos Aires Leyes 12.312 and 14.470.",
+   "confidence": "medium"
+  },
+  "q93": {
+   "question_id": 93,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "National law requires Argentine citizenship to hold national elected office. The historic text, 1853 Art. 36, required \"cuatro años de ciudadania en ejercicio\" to be a Diputado, and the 1994 text is in force. Buenos Aires Constitution Art. 191.3 already let foreigners with \"cinco años de residencia\" stand as concejales, capped at one third by Art. 191.6. The starting answer treats this as limited and provincial, and it was unchanged through 2020. Not rated."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "No amendment to the national Constitution and no national statute or ruling found. Buenos Aires Art. 191.3/191.6 unchanged. Not rated."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "No change at national or provincial constitutional level was found. Not rated; there is no practice evidence on foreign candidates."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "No change; same as 2020. Not rated."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1994 (before 2000)",
+     "instrument": "Constitución de la Provincia de Buenos Aires",
+     "article": "Art. 191.3 and 191.6",
+     "kind": "enacted",
+     "what_changed": "Under Art. 191.3, foreigners are eligible as municipal councillors if they \"tengan además cinco años de residencia y estén inscriptos en el registro especial\". Art. 191.6 caps foreign councillors at one third of the council, and Art. 191.5 requires citizenship for the executive office. This is a provincial rule in force before 2000 and unchanged to 2020, so it does not move the national answer.",
+     "relied_on": [
+      "E1",
+      "P9",
+      "P4"
+     ]
+    },
+    {
+     "date": "1994-08-24 (in force the day after publication)",
+     "instrument": "Constitución de la Nación Argentina (1994 reform)",
+     "article": "Art. 37; Decimosexta",
+     "kind": "enacted",
+     "what_changed": "The 1994 ordered text replaced the 1853 text, which required citizenship for Diputados (Art. 36: \"cuatro años de ciudadania en ejercicio\"). It was not amended between 2000 and 2020 and gives foreigners no right to stand.",
+     "relied_on": [
+      "P8",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The starting answer holds that being lawfully present gives no right to stand for office under national law: national office requires citizenship. The only foreigner candidacy shown in the packet is Buenos Aires Constitution Art. 191.3 (\"si son extranjeros, tengan además cinco años de residencia\"). It is a provincial municipal rule that was already in force before 2000 and was not amended through 2020. With no dated event in 2000-2020, every date keeps the 2020 answer. If provincial law were counted, \"Right to run for public office in local or regional elections\" would fit every date, 2020 included. That would be a coding-method disagreement, not a change.",
+   "packet": "thin",
+   "missing": "Arts. 48, 55 and 89 of the 1994 national Constitution (citizenship requirements for deputies, senators and president), which were not shown in the page passages; the Código Electoral Nacional on candidacy; and any amendment history of Buenos Aires Constitution Art. 191 after 1994.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 38,
+  "out_tokens": 4285,
+  "tokens": {
+   "input": 1243,
+   "output": 4285,
+   "cache_read": 35509,
+   "cache_write": 39592
+  },
+  "cost_usd": 0.4052
+ },
+ "opened": [],
+ "searches": []
+}

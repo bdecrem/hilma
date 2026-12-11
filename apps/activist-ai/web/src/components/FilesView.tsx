@@ -112,9 +112,8 @@ export function FilesView(props: { onChanged: () => void; uploadRef?: (el: HTMLB
             <p class="files-lede">
               <Show when={files()} fallback="Looking at what is on Ola’s computer…">
                 <strong>
-                  {cap(count(uploaded().length, 'file'))}, {bytes(total())},
-                </strong>{' '}
-                each one put there by you or someone in this project. Ola can read these and nothing else of yours: not your computer, not your email, not your drive.
+                  {cap(count(uploaded().length, 'file'))}, {bytes(total())}
+                </strong>
               </Show>
             </p>
           </div>

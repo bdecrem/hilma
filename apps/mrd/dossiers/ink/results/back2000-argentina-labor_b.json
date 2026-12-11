@@ -1,0 +1,630 @@
+{
+ "name": "back2000-argentina-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Loss of employment does not affect immigration status",
+     "implementation": "Usually",
+     "basis": "Ley 22.439 (1981), arts. 12 and 27: temporary residence confers work rights 'during the period of its authorized permanence'; no provision ties status to employment or sets a time period to find a new job. Read the original text. No practice sources exist for this period; rating low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Loss of employment does not affect immigration status",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 (Dec 2003, B.O. 21/1/2004) arts. 23.a (migrant-worker residence), 25 (temporary/transitory must leave on the term expiring) and 61 (intimation to regularize with peremptory deadline set by the DNM); it says nothing about loss of employment giving time to find another job. Decreto 616/2010 (30-day window) not yet in force. No practice sources opened for this period; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Loss of employment does not affect immigration status",
+     "implementation": "Sometimes",
+     "basis": "Same as 2005: Ley 25.871 in force; Decreto 616/2010 (30-day + 30-day regularization window, art. 61) was signed 3 May 2010 and published 6 May 2010, so on 1 January 2010 it was not yet in force. No practice sources opened for this period; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 23.a: migrant-worker residence tied to a 3-year (prorrogable) term; art. 61 of Decreto 616/2010 (in force since 2010-05-06): the migrant who desnaturalizes the motivos is intimated to regularize within 30 days, extendable by a further 30 if he requests it and proves intent to regularize; art. 62.e (DNU 70/2017 version, 2017) cancels residency when the reasons that motivated its grant were desnaturalized. ILO 2015 study documents post-2004 regularization-friendly policies. No case-law. Moderate confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 (Ley de Migraciones, 2003)",
+     "article": "art. 23.a y art. 23.l",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2025-05-29",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 61",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2025-05-29",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 62",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2017-01-30 (original); 2017-01-30 to 2021-03-05 (DNU 70/2017 version); 2021-03-05 to today (original restored by Decreto 138/2021)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 616/2010 (Reglamentación)",
+     "article": "art. 23.i, art. 23.m y art. 61",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "arts. 12 y 27 (predecessor of Ley 25.871)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "Ley 25.871 (whole)",
+     "kind": "enacted",
+     "passage": "ARTICULO 1° — La admisión, el ingreso, la permanencia y el egreso de personas se rigen por las disposiciones de la presente ley y su reglamentación.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted Ley 25.871 (published Boletín Oficial 21/1/2004), establishing general migration rules including temporary residency categories; effective 2004-01-21."
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871, art. 124",
+     "article": "Ley 25.871 art. 124",
+     "kind": "repealed",
+     "passage": "(Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación en el Boletín Oficial).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+     "what_changed": "Ley 25.871 (art. 124) repealed Ley 22.439 (1981, 'Ley Videla'), the regime in force from 1981 until 2004."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "art. 61",
+     "kind": "new_instrument",
+     "passage": "ARTICULO 61.- Cuando se verifique que un extranjero hubiere desnaturalizado los motivos que autorizaron su ingreso al territorio argentino o permaneciera en éste vencido el plazo de permanencia acordado, la DIRECCION NACIONAL DE MIGRACIONES lo intimará a fin de que, en un plazo que no exceda de TREINTA (30) días, se presente a regularizar su situación migratoria...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "what_changed": "Decreto 616/2010 (published BO 6/5/2010, sanctioned 3/5/2010) regulated Ley 25.871; introduced the 30-day (extendable by 30 more) regularization window invoked by the MRD."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "art. 6 (art. 62 replacement; whole act)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6° — Sustitúyese el artículo 62 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 62.- ... podrá cancelar la residencia que hubiese otorgado ... cuando: ... e) Se hayan desnaturalizado las razones que motivaron la concesión de una residencia permanente, temporaria o transitoria...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+     "what_changed": "DNU 70/2017 (published BO 30/1/2017; sanctioned 27/1/2017) replaced art. 62 (now with incisos a-f; inciso e covers 'desnaturalización' of the reasons for residency) and replaced art. 20 (180→90-day residencia precaria); art. 61 was NOT touched and remains the original text."
+    }
+   ],
+   "repealed_search": "Not applicable (2020 answer is not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migraciones laborales en Argentina: protección social, informalidad y heterogeneidades sectoriales (ILO, 2015)",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Dates from the Boletín Oficial/original texts: Ley 25.871 (21/1/2004), Decreto 616/2010 (BO 6/5/2010), DNU 70/2017 (BO 30/1/2017). Practice evidence for 2000-2005 is thin/none; 2010-2015 rests on one ILO study. DNU 70/2017's replacement of art. 62 (with incisos a-f only) is a mismatch with the MRD's 2020 citation ('62.E, I, M').",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 texto consolidado (infoleg)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Decreto 616/2010 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Decreto DNU 70/2017 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "ILO (2015) Migraciones laborales en Argentina",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2023 citation ('61 and 62.E, I, M') does not match the text in force on 1 January 2020: after DNU 70/2017 (BO 30/1/2017) art. 62 had only incisos a-f (inciso e desnaturalización); there is no inciso i/m in that version. The 30-day regularization window rests in Decreto 616/2010 art. 61 (in force May 2010), which is the decisive protection for 2010-2020.",
+   "confidence": "medium",
+   "notes": "DNU 138/2021 (BO 5/3/2021) repealed DNU 70/2017; after March 2021 art. 62 reverts to the original text and art. 61 still applies. After range, DNU 366/2025 (BO 29/5/2025) replaced arts. 20, 22, 23, 25 and 61. Disposición 4880/2015 (BO 13/10/2015) recognizes convivencia same-effect admissions; relevant to permanent-residence admissions, not to loss of employment."
+  },
+  "q113": {
+   "question_id": 113,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, there is no opportunity to acquire permanent residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981, repealed 2004-01-21) had no avenue for a temporary ('residente temporario') migrant to convert to permanent status: art. 12 admits only the three categories; permanent residence is granted directly (art. 7(c)). Read the original text."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 arts. 17 and 20 (in force 2004-01-21): art. 20 gives the DNM the mandate to determine whether a category/subcategory 'cambio' is viable; art. 22 defines permanent residence; art. 23 lists temporary subcategorías. No specific conditions/decree yet (Decreto 616/2010, 2010-05-06, sets the 2-year/3-year 'arraigo'). No practice sources; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same as 2005 (decree enters force 2010-05-06, after Jan 1). Note: on 1/1/2010 the 2-year/3-year 'arraigo' condition in Decreto 616/2010 art. 22.c was not yet in force. ILO study (2015) documents 2004-2010 policies."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+     "implementation": "Usually",
+     "basis": "Decree 616/2010 art. 22.c in force since 2010-05-06 (arraigo: 2 continuous years for Mercosur/Associate states, 3 years otherwise); Disposición 4880/2015 (BO 13/10/2015, in force 1/10/2015) recognizes uniones convivenciales same-effect admissions. ILO 2015 study (2004-2015 policies). Medium confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871",
+     "article": "arts. 17, 20, 22, 23",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2025-05-29",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "art. 22",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "arts. 12, 22 (predecessor)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "arts. 17, 20, 22, 23",
+     "kind": "enacted",
+     "passage": "ARTICULO 20. — Los extranjeros serán admitidos para ingresar y permanecer en el país en las categorías de 'residentes permanentes', 'residentes temporarios', o 'residentes transitorios'. Hasta tanto se formalice el trámite correspondiente, la autoridad de aplicación podrá conceder una autorización de 'residencia precaria'...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted 2003-12-17 (BO 21/1/2004): art. 20 mandates DNM to determine the viability of the change of category or subcategory."
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871, art. 124",
+     "article": "Ley 25.871 art. 124",
+     "kind": "repealed",
+     "passage": "(Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación en el Boletín Oficial).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+     "what_changed": "Ley 22.439 (1981) repealed by art. 124 of Ley 25.871."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "art. 22",
+     "kind": "new_instrument",
+     "passage": "c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más, si fuere nacional de los países del MERCADO COMUN DEL SUR (MERCOSUR) o Estados Asociados; y TRES (3) años continuos o más, en los demás casos.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "what_changed": "Introduced the specific temporary→permanent avenue: arraigo 2 years (Mercosur) / 3 years (others)."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "arts. 1-2 (art. 20 replacement)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 2° — Sustitúyese el artículo 20 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 20... Hasta tanto se formalice el trámite correspondiente, la Autoridad de Aplicación podrá conceder una autorización de “residencia precaria”... Su validez será de hasta NOVENTA (90) días corridos...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+     "what_changed": "Replaced art. 20 (residencia precaria 180→90 days); art. 22 and 23 unaffected."
+    }
+   ],
+   "repealed_search": "Not applicable (2020 answer is not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migraciones laborales en Argentina: protección social, informalidad y heterogeneidades sectoriales (ILO, 2015)",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Key dates from B.O./original texts (21/1/2004, 6/5/2010, 30/1/2017). Ley 22.439 history read from its original text and the repeal annotation in the 2004 source. ILO 2015 is a synthesis (not documentary proof per-case).",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 texto consolidado (infoleg)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Decreto 616/2010 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "DNU 70/2017 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "ILO (2015) Migraciones laborales en Argentina",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y"
+    }
+   ],
+   "starting_answer_concern": "None (or minor): the MRD citation rests on art. 17, 22, 23 (Ley 25.871) and art. 22 (Decree 616/2010), which are in force in 2020; the 2-year/3-year 'arraigo' correctly reflects art. 22.c.",
+   "confidence": "medium",
+   "notes": "Decreto 366/2025 (BO 29/5/2025) replaced art. 22 and art. 23 after range — not applied here. Disposición 4880/2015 (BO 13/10/2015) extends family admissions. No rulings."
+  },
+  "q115": {
+   "question_id": 115,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Q59 answer is also No (no avenue at all for temporary migrants to convert to permanent status); nothing unconditional exists. No practice evidence; does not apply."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 arts. 17, 20, 22, 23 (in force 2004-01-21): change of category is a general DNM mandate available to temporary residents without a condition keyed to visa type (art. 20 does not condition conversion on the visa; art. 22 defines permanent residence without category conditions). No practice sources; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same as 2005 (Decree 616/2010 not yet in force on 1/1/2010). Once Decreto 616/2010 entered into force (6/5/2010), art. 22.c sets the same arraigo condition (2/3 years) for any temporary category without a visa-type condition. ILO 2015 study."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 616/2010 art. 22.c (2/3 years arraigo, any temporary category) in force since 2010-05-06; Ley 25.871 art. 20 gives the DNM general mandate for the change; Disposición 4880/2015 (BO 13/10/2015) widens family admissions without visa-type condition. ILO 2015 study (post-2004 policies). Medium confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871",
+     "article": "arts. 17, 20, 22, 23",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2025-05-29",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "art. 22",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "(predecessor)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871",
+     "article": "arts. 17, 20, 22, 23",
+     "kind": "enacted",
+     "passage": "ARTICULO 20. — Los extranjeros serán admitidos para ingresar y permanecer en el país en las categorías de 'residentes permanentes', 'residentes temporarios', o 'residentes transitorios'. La DIRECCIÓN NACIONAL DE MIGRACIONES determinará la viabilidad del cambio de la categoría o subcategoría...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Enacted (BO 21/1/2004); art. 20 gives DNM the mandate to determine viability of change of category — available to temporary migrants regardless of subcategory."
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871, art. 124",
+     "article": "Ley 25.871 art. 124",
+     "kind": "repealed",
+     "passage": "(Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación en el Boletín Oficial).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+     "what_changed": "Ley 22.439 repealed by Ley 25.871."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "art. 22",
+     "kind": "new_instrument",
+     "passage": "c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más, si fuere nacional de los países del MERCADO COMUN DEL SUR (MERCOSUR) o Estados Asociados; y TRES (3) años continuos o más, en los demás casos...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "what_changed": "Introduced the arraigo condition for any temporary residence — unchanged on visa type."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "arts. 1-2 (art. 20 replacement)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 2° — Sustitúyese el artículo 20 de la Ley N° 25.871 y su modificatoria por el siguiente: “...Su validez será de hasta NOVENTA (90) días corridos...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+     "what_changed": "Replaced art. 20 (90-day residencia precaria); art. 22 unaffected."
+    }
+   ],
+   "repealed_search": "Not applicable (2020 answer is not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migraciones laborales en Argentina: protección social, informalidad y heterogeneidades sectoriales (ILO, 2015)",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Dates from B.O./original texts. Ley 22.439 read from its original text. ILO 2015 cited as synthesis.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "DNU 70/2017 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "ILO (2015) Migraciones laborales en Argentina",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y"
+    }
+   ],
+   "starting_answer_concern": "None: the starting answer rests on arts. 17, 20, 22, 23 (Ley 25.871) and art. 22 (Decree 616/2010), which all are in 2020; the visa-type-unconditionality is not specifically addressed by the text, so the conclusion is an inference from the absence of a visa-type condition.",
+   "confidence": "medium",
+   "notes": "No rulings; 2025 reforms (Decreto 366/2025) replaced art. 22/23 after range."
+  },
+  "q117": {
+   "question_id": 117,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Sometimes",
+     "basis": "Ley 20.744 (in force since 1974; no nationality distinction in its art. 1 or in the labor regime; art. 1 applies to all contracts of employment); Ley 22.439 arts. 26-27 (residentes permanentes/temporarios: work 'under the protection of the laws that govern it'). Read original texts; no practice evidence for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 art. 56 (in force 2004-01-21): 'La aplicación de la presente ley no eximirá al empleador... del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria; asimismo, en ningún modo se afectarán los derechos adquiridos por los extranjeros... cualquiera sea su condición migratoria.'"
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually",
+     "basis": "Same as 2005; no in-force change in 2000-2020 (Ley 25.871 art. 56 unamended in this range; Ley 20.744 art. 153 not amended). ILO 2015 study documents formalization trends post-2004."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, same as citizens",
+     "implementation": "Usually",
+     "basis": "Same as 2010; Decree 616/2010 art. 56 provides that foreigners may go to free legal services without being refused because of migratory irregularity; Disposición 4880/2015 (BO 13/10/2015) recognizes convivential unions for admissions. ILO 2015 study (formalization trends). Medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 20.744 (Contrato de Trabajo, 1974/1976)",
+     "article": "art. 153",
+     "role": "cited",
+     "in_force": "1974-09-27 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 56",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "arts. 26-27",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "art. 56",
+     "kind": "enacted",
+     "passage": "ARTICULO 56. — La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria; asimismo, en ningún modo se afectarán los derechos adquiridos por los extranjeros, como consecuencia de los trabajos ya realizados, cualquiera sea su condición migratoria.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Art. 56 of Ley 25.871 provides equality of redress for migrant workers regardless of migratory condition — the decisive protection."
+    }
+   ],
+   "repealed_search": "Not applicable (2020 answer is not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migraciones laborales en Argentina: protección social, informalidad y heterogeneidades sectoriales (ILO, 2015)",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 22.439 read from its original text; Ley 20.744 art. 153 not re-verified as unchanged in the range (current text only). Only ILO 2015 practice source; thin for 2000-2010.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 20.744 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "ILO (2015) Migraciones laborales en Argentina",
+     "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y"
+    }
+   ],
+   "starting_answer_concern": "The MRD cites 'Art. 153' (Ley 20.744) as establishing equality with nationals in redress; art. 153 is actually 'Falta de tiempo mínimo. Licencia proporcional' — it says nothing about nationality. The actual equality provision is art. 56 of Ley 25.871 (2004-01-21), plus the labor regime's own national-uniform application (art. 1 of Ley 20.744); pre-2004, Ley 22.439 arts. 26-27. The answer is unchanged.",
+   "confidence": "medium",
+   "notes": "No rulings. ILO 2015 study shows formalization trends, not per-case loss of redress."
+  }
+ },
+ "meta": {
+  "turns": 26,
+  "calls": 27,
+  "searches": 8,
+  "reads": 19,
+  "out_tokens": 36770,
+  "peak_context": 80171,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 641
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 17 | ARTICULO 20 | ARTICULO 22 | ARTICULO 23 | ARTICULO 56 | ARTICULO 61 | ARTICULO 62"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "a) Trabajador migrante | b) Rentista | l) | ARTICULO 61 | ARTICULO 62"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 22 | ARTICULO 61 | ARTICULO 23"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "c) Tener arraigo | ARTICULO 23 | última parte | ARTICULO 61 | TREINTA (30) días"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "ARTÍCULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "Artículo 1° | Artículo 2° | Artículo 3° | Artículo 4° | Artículo 5° | Artículo 6° | Artículo 7° | Artículo 8° | Artículo 9° | Artículo 10"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "ARTÍCULO 9 | ARTÍCULO 10 | ARTÍCULO 11 | ARTÍCULO 12"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 17 | ARTICULO 20 | ARTICULO 22 | ARTICULO 23 | ARTICULO 56 | ARTICULO 61 | ARTICULO 62"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "trabajo | ARTICULO 5 | ARTICULO 6 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9 | resid | permanencia"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 62 | ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "b) El residente hubiese sido condenado | c) | d) | e)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "ARTÍCULO 62.- La DIRECCIÓN NACIONAL DE MIGRACIONES podrá cancelar"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "Cuando el residente hubiese perdido | e) | i) | m) | inciso"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "g) El extranjero, cualquiera sea la situación de residencia | h) | i) | j) | k) | l) | m) | n)"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 62."
+  },
+  {
+   "url": "https://www.saij.gob.ar/legislacion/permanente/ltk32985/ltk32985.htm",
+   "find": "ARTICULO 153"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/texto",
+   "find": "ARTICULO 153"
+  },
+  {
+   "url": "https://www.ilo.org/es/publications/migraciones-laborales-en-argentina-proteccion-social-informalidad-y",
+   "find": null
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@americas/@ro-lima/@ilo-buenos_aires/documents/publication/wcms_bai_pub_107.pdf",
+   "find": "empleo | informal | documentación | irregular | residencia"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina texto original art 61 62",
+  "Decreto 616/2010 Argentina artículo 22 61 texto",
+  "DNU 70/2017 Ley 25.871 modificado artículo",
+  "Ley 22.439 1981 migraciones texto art 14 trabajador",
+  "Ley 20.744 artículo 153 indemnización",
+  "\"artículo 153\" \"Ley de Contrato de Trabajo\" 20744",
+  "Argentina migrantes trabajadores 2000 2010 informes ILO OIT contratación irregular",
+  "Argentina migración documentación irregulares 2015 informe UNHCR OIT"
+ ]
+}

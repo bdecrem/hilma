@@ -91,5 +91,6 @@ yet, and no behaviour has been chosen for phase 2.
 **Reading the results without the Studio.** `public/inside-inkmini/data.js` is one line, `window.DATA = {...};`,
 5.6 MB. `numbers`, `site`, `prompts`, `plain` (the unpushed answers); `ideas`: for each, `works`, `strength`,
 `accuracy` by visit (`accuracy` from one passage, `paired`), `pushed` answers, `features` (its 8 closest
-units); `features`: for each named unit, `name`, `about`, `clear`, `count`, `examples`, `pushed`. Everything
+units), `example` (one of its 60 passage pairs, `with` / `without`; the page shows it under the idea's
+definition with the words that differ marked, since Dec 9; the other 59 are only on the Studio); `features`: for each named unit, `name`, `about`, `clear`, `count`, `examples`, `pushed`. Everything
 else (the states, the autoencoder, every try) is in `~/inside` on the Studio.

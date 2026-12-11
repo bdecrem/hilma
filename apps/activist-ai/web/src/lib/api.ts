@@ -56,6 +56,9 @@ async function call<T>(path: string, init?: RequestInit): Promise<T> {
 }
 const post = <T>(path: string, body: unknown) => call<T>(path, { method: 'POST', body: JSON.stringify(body), headers: { 'content-type': 'application/json' } })
 
+/** What a project made with "+" is called until its first request names it (the app server's projects.mjs). */
+export const UNNAMED = 'New project'
+
 export interface RunsPayload {
   executing: number
   stopped: { session: string; at: string; minutes: number; message: string }[]
@@ -69,8 +72,8 @@ export interface FrontDesk {
   wake(): Promise<void>
   /** OLA-603: on a full machine, the person's yes to running this project on the hosted model until it next closes. */
   runRemote(): Promise<{ ok: boolean; remote: boolean }>
-  /** Admins: a new project, named; it opens at ?w=<slug>. */
-  newProject(name: string): Promise<{ slug: string; name: string }>
+  /** Admins: a new project; it opens at ?w=<slug>. Without a name it is UNNAMED until its first request names it. */
+  newProject(name?: string): Promise<{ slug: string; name: string }>
   /** Runs the front desk stopped at the run ceiling in the last day, and why (the message to show). */
   runs(): Promise<RunsPayload>
   files(): Promise<FileEntry[]>
@@ -313,7 +316,7 @@ export const desk: FrontDesk = {
     }
   },
   runRemote: () => post<{ ok: boolean; remote: boolean }>('/api/project/remote', {}),
-  newProject: (name) => post<{ slug: string; name: string }>('/api/projects', { name }),
+  newProject: (name) => post<{ slug: string; name: string }>('/api/projects', name ? { name } : {}),
   runs: () => call<RunsPayload>('/api/runs'),
   files: async () => (await call<{ files: FileEntry[] }>('/api/files', { headers: LOOK })).files,
   activity: async () => (await call<{ activity: ActivityRow[] }>('/api/activity')).activity,

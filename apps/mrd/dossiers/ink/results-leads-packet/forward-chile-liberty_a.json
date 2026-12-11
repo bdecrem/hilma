@@ -1,0 +1,109 @@
+{
+ "name": "forward-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590 (amends Ley 21.325)",
+     "article": "Ley 21.325, art. 134, inciso final",
+     "kind": "amended",
+     "what_changed": "The final inciso of art. 134 now reads 'cinco días corridos' instead of 'cuarenta y ocho horas', so detention to carry out an expulsion can last up to five calendar days instead of 48 hours. The law has no vacatio, so it took effect on publication. Item 4 ('Comunicarse con su representante consular') was not touched, so the consular right is unchanged.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Art. 134 of Ley 21.325, as consolidated on LeyChile (P4), gives foreigners detained to execute an expulsion the right to '4. Comunicarse con su representante consular.' LeyChile's notes for art. 134 show only one amendment, Ley 21.590 (D.O. 07.08.2023), and that law changed only the final inciso (48 hours to 5 calendar days). The answer is therefore Yes on both 1 Jan 2023 and 1 Jan 2026. The starting rating 'Effectively Always; Rarely' is not one of the allowed options. I rate 'Sometimes; Usually' for both dates. That rests on the CPT (Chile's national torture-prevention mechanism) monitoring of administrative-expulsion detention from Nov 2023 to Oct 2024 (P9, P10), which found a lack of basic procedural guarantees and urged PDI (Policía de Investigaciones) to give detainees information about their rights and the means to contact others. The CPT report does not address consular contact specifically, and it covers only migrants detained for expulsion. No source documents a shift in practice between the two dates.",
+   "packet": "thin",
+   "missing": "Practice evidence specifically on consular notification and access for detained migrants for 2022–2025, e.g. the full CPT report 'Privación de libertad de personas migrantes en proceso de expulsión administrativa' (2025), INDH (national human-rights institute) reports or UN treaty-body findings. Also the LeyChile 'versiones' view of art. 134, to confirm that no other amendment touched item 4.",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590 (amends Ley 21.325)",
+     "article": "Ley 21.325, art. 134, inciso final",
+     "kind": "amended",
+     "what_changed": "This law extended the maximum detention to execute an expulsion from 48 hours to 5 calendar days. It did not touch the clause 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes', so the ban on detaining children is unchanged.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Art. 134 of Ley 21.325 provides that detention to execute an expulsion 'En ningún caso se aplicará ... a niños, niñas o adolescentes' (P4, current consolidated text). The only amendment to art. 134 noted on LeyChile is Ley 21.590 of 7 Aug 2023, which changed only the length of detention. Ley 21.655 (D.O. 20.02.2024) amended art. 131 on reconducción, not the ban on detaining children. The answer is therefore Yes on both dates. I keep the starting rating 'Usually' for both dates. The CPT monitoring of 2023–2024 (P9) flags child-protection concerns in the expulsion context, but the material shown documents no pattern of detaining children and no shift in practice.",
+   "packet": "thin",
+   "missing": "Practice sources on whether children are held in practice, which the researcher named but did not read: Amnistía Internacional Chile (2024), El Mostrador (1 July 2024), and the full CPT 2025 report on expulsion detention. Also the full text of amended art. 131, to see whether reconducción procedures involve holding children, and the LeyChile 'versiones' of art. 134.",
+   "confidence": "medium"
+  },
+  "q19": {
+   "question_id": 19,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590 (amends Ley 21.325)",
+     "article": "Ley 21.325, art. 134, inciso final",
+     "kind": "amended",
+     "what_changed": "The maximum detention of a foreigner to execute an administrative expulsion rose from 'cuarenta y ocho horas' to 'cinco días corridos'. Detention on the basis of migration status was allowed before and after, so the 'No' answer stands. The law widens the detention that the indicator is about.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P4"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325, art. 131 (reconducción)",
+     "kind": "amended",
+     "what_changed": "Immediate reconducción was widened to cover foreigners caught entering, or within 10 km of the land border after entering, while evading migration control. This is a further status-based enforcement measure and creates no protection against detention.",
+     "relied_on": [
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Art. 134 of Ley 21.325 permits detention on the basis of migration status: once the expulsion order is final, 'se podrá someter al afectado a restricciones y privaciones de libertad ... únicamente para hacer efectiva la expulsión'. On 1 Jan 2023 the maximum was 48 hours. Ley 21.590 (D.O. 07.08.2023) raised it to 'cinco días corridos'. The answer is No on both dates, and implementation 'Does Not Apply'. Ley 21.590 lengthens permitted detention but does not change the answer. Concern about the starting answer: its '8-hour' identity-check period does not appear in any text shown. Art. 142 bars measures that restrict liberty while a judicial appeal is pending, which may be what the first coder had in mind.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 30,
+  "out_tokens": 3473,
+  "tokens": {
+   "input": 1220,
+   "output": 3473,
+   "cache_read": 40421,
+   "cache_write": 43644
+  },
+  "cost_usd": 0.4215
+ },
+ "opened": [],
+ "searches": []
+}

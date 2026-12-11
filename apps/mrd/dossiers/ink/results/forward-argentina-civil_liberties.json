@@ -1,0 +1,488 @@
+{
+ "name": "forward-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Arts. 14, 20, 75(22)",
+     "article": "14; 20",
+     "enacted": "1853-05-24",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "5, 6, 13, 14(c)",
+     "enacted": "2003-12-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Ley 25.871 art. 6° (art. 7° y 8° por extensión)",
+     "kind": "amended",
+     "passage": "“El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria, en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 was replaced (B.O. 29/5/2025) adding the limitation “de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria”; arts. 7 and 8 were also replaced (lesser social/educational inclusion for irregular migrants), but neither touches the religious/thought provisions cited (arts. 5, 13, 14.c)."
+    }
+   ],
+   "implementation_then_now": "No documented 2023-2026 practice evidence for religious or conscience freedoms specifically; the starting MRD rating of Effectively Always (as of 1 Jan 2023) rests on the Constitution art. 14/20 and Ley 25.871 art. 5/13/14.c, both unamended for this purpose. 2026: no religious-discrimination or cult-restriction evidence found; INADI closure (Aug 2024) does not concern this indicator. Evidence thin (medium-low confidence); the Amnesty reports (2025) document only expression/assembly, not religion.",
+   "practice_sources": [
+    {
+     "title": "Human rights in Argentina (Amnesty International, Annual Report 2025)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 text and version history read from argentina.gob.ar (consolidated text, B.O. 29/5/2025) and InfoLEG; DNU 366/2025 read in full. Constitution Arts. 14/20 not read in full in this session (no constitutional amendment could be verified, but none was known).",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871 - MIGRACIONES",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "TEXTO ORIGINAL - Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "MIGRACIONES - Jus.gob.ar - Infoleg (texto actualizado)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Human rights in Argentina (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/"
+    }
+   ],
+   "starting_answer_concern": "Implementation rated 'Effectively Always' as of 1 Jan 2023 with no evidence cited in the MRD's own record; the rating is defensible (unamended guarantees) but I found no 2023-2026 religion-specific practice evidence. The citation also bundles several arts unrelated to religion (arts. 5/13/14.c).",
+   "confidence": "medium",
+   "notes": "Starting answer (as of 1 Jan 2023) is kept. Right of thought/conscience/religion: Constitution arts. 14 and 20, Ley 25.871 arts. 5, 13 and 14.c (integration initiatives incl. religious expressions), plus treaties with constitutional rank (art. 75.22: UDHR art. 18; IAHR art. III; ACHR art. 12; ICCPR art. 18). Unchanged in 2023-2026."
+  },
+  "q83": {
+   "question_id": 83,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 14, 20 (75.22)",
+     "article": "14; 20",
+     "enacted": "1853-05-24",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "5, 6, 13, 14.C",
+     "enacted": "2003-12-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Ley 25.871 arts. 6-8 (of the cited 5, 6, 13, 14.c)",
+     "kind": "amended",
+     "passage": "“El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 replaced adding the phrase “de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria” and arts. 7-8 weakened (education/health); arts. 5, 13 and 14.c unchanged, so freedom of opinion protection is unchanged."
+    }
+   ],
+   "implementation_then_now": "2023: starting answer rates Effectively Always; no counter-evidence located in the window. 2026: Amnesty International 2025 documents “deterioration of freedoms and civic space in Argentina since December 2023” (nine UN mandate holders), more than 60 media professionals harassed and Milei suing at least eight journalists, plus mass surveillance under Decretos 383/2025 and 941/2025 — expression and opinion were documented as under pressure; this is practice evidence about journalists/media and the public broadly, not only migrants. Rated Usually rather than Effectively Always to reflect the deterioration while recognizing implementation remains the norm.",
+   "practice_sources": [
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 versions read via argentina.gob.ar and InfoLEG; DNU 366/2025 read in full. Constitution arts not read in this session.",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "TEXTO ORIGINAL - Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/"
+    }
+   ],
+   "starting_answer_concern": "The starting citation quotes the Constitution for expression but also several Ley 25.871 articles (5/6/13/14.c) that regulate equal treatment, not expression per se; the expression guarantee is constitutional. The starting rating 'Effectively Always' is overstated in view of the documented 2024-2025 deterioration — hence the downgrade to Usually for 2026.",
+   "confidence": "medium",
+   "notes": "Protection Yes both years (Const. arts. 14, 20; Ley 25.871 arts. 5-6, 13, 14.c; treaties incl. ACHR art. 13/19, ICCPR arts. 19/20/21, q131 q81 q85 family). 2023-2026 implementation shifted down."
+  },
+  "q85": {
+   "question_id": 85,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 14, 20 (75.22)",
+     "article": "14; 20",
+     "enacted": "1853-05-24",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "5, 6, 13, 14.C",
+     "enacted": "2003-12-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Ley 25.871 arts. 6-8 (of the cited 5, 6, 13, 14.c)",
+     "kind": "amended",
+     "passage": "“El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 replaced (arts. 5, 13 and 14.c, which underpin expression rights, are untouched); arts. 7 and 8 weakened (education/health) but not expression provisions."
+    }
+   ],
+   "implementation_then_now": "2023: starting answer rates Effectively Always. 2026: Amnesty International 2025 documents a marked deterioration — UN mandate holders 'warned of the deterioration of freedoms and civic space in Argentina since December 2023'; the president sued at least eight journalists by end of 2025; more than 60 media professionals harassed; plus Decretos 383/2025 and DNU 941/2025 enabling warrantless surveillance endangering expression. This is practice evidence about media/public expression, not migrants specifically. Rated Usually — diminished but not systematically denied.",
+   "practice_sources": [
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitution arts not read in this session; Ley 25.871 versions via InfoLEG/argentina.gob.ar.",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "TEXTO ORIGINAL - Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer quotes the Constitution for expression and several Ley 25.871 arts (5/6/13/14.c) that regulate equal treatment, not expression per se; constitution is the binding source. Starting rating 'Effectively Always' overstated given documented 2024-2025 deterioration.",
+   "confidence": "medium",
+   "notes": "Protection Yes both years (Const. arts. 14 and 20; Ley 25.871 arts. 5-6, 13, 14.c; ratified treaties with constitutional rank). 2023-2026 implementation shifted down."
+  },
+  "q87": {
+   "question_id": 87,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 14, 14 bis, 20 (75.22)",
+     "article": "14; 14 bis; 20",
+     "enacted": "1853-05-24",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "5, 6",
+     "enacted": "2003-12-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Ley 25.871 arts. 6 (of the cited 5-6)",
+     "kind": "amended",
+     "passage": "“El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 replaced (art. 5 unchanged); the protection of freedom of association is constitutional, untouched."
+    }
+   ],
+   "implementation_then_now": "2023: Usually (starting answer). 2026: no documented 2023-2026 restriction of association or union membership for migrants; coverage of the Amnesty 2025 reporting (surveillance, freedom of association and peaceful assembly by DNU 941/2025) is about the public generally. Keep Usually. Confidence medium/low — no union-rights-specific practice evidence.",
+   "practice_sources": [
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 versions via InfoLEG/argentina.gob.ar; constitution not read in this session.",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/"
+    }
+   ],
+   "starting_answer_concern": "Cited Ley 25.871 arts. 5-6 regulate equal treatment generally; union-specific protection is constitutional (art. 14/14 bis). No change to the constitutional guarantee.",
+   "confidence": "medium",
+   "notes": "Freedom of association and union membership protected by Const. arts. 14, 14 bis and 20 (plus ratified treaties with constitutional rank) and Ley 25.871 arts. 5-6 — unchanged. Art. 6 amended but the equality principle is retained. Implementation unchanged."
+  },
+  "q89": {
+   "question_id": 89,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 14, 14 bis, 20",
+     "article": "14; 14 bis; 20",
+     "enacted": "1853-05-24",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "5, 6, 17 (c)",
+     "enacted": "2003-12-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Ley 25.871 arts. 6 (of the cited 5-6)",
+     "kind": "amended",
+     "passage": "“El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria...”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 replaced (equality principle retained with a category-specific limitation); arts. 17 and 14.c unchanged. The right to freedom of assembly is constitutional (art. 14) and is not restricted by the 2025 amendment."
+    }
+   ],
+   "implementation_then_now": "2023: Usually (starting answer). 2026: Amnesty International 2025 documents the increase of restrictions on and repression of peaceful protests after the entry into force of Resolution 943/2023 of the Ministry of National Security — from December 2024 to November 2025, at least 1,341 cases of individuals allegedly injured by state agents, 155 older persons, 184 media workers; rubber bullets against photojournalists. Documented practice about the public broadly, not only migrants — but assembly is a public right. Rated Sometimes.",
+   "practice_sources": [
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 versions via InfoLEG/argentina.gob.ar; constitution not read in this session.",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Argentina 2025 (Amnesty International)",
+     "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer cites 'article 17.C' of Ley 25.871 directly for assembly; the actual cited material is article 14.c (integration initiatives), not article 17.c (regularization), so the citation does not literally guarantee assembly — the constitutional art. 14 does. Implementation Likely overstated given the 2024-2025 documented repression.",
+   "confidence": "medium",
+   "notes": "Freedom of assembly protected by Const. arts. 14, 14 bis and 20 — unchanged; implementation of the right deteriorated 2023→2026."
+  },
+  "q131": {
+   "question_id": 131,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "13; 6-8",
+     "enacted": "2003-12-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Ley 25.871 arts. 6, 7, 8 (of the cited 6-8)",
+     "kind": "amended",
+     "passage": "“En casos de emergencia, no podrá negársele ni restringírsele el acceso a la asistencia social o a la atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria.” (art. 8 sustituido; art. 7 restricted education for irregular migrants to inicial/primario/secundario)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 replaced with a category-specific limitation; art. 7 restricts education for irregular migrants to preschool/primary/secondary; art. 8 limits health access to emergencies. Art. 13 (non-discrimination) untouched."
+    },
+    {
+     "date": "2024-08-06",
+     "instrument": "Decreto N° 696/2024",
+     "article": "Ley 24.515 (INADI)",
+     "kind": "repealed",
+     "passage": "“DISUELVESE EL INSTITUTO NACIONAL CONTRA LA DISCRIMINACION, LA XENOFOBIA Y EL RACISMO (INADI)... DEROGASE LA LEY N° 24.515 Y SUS NORMAS MODIFICATORIAS.”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-696-2024-402470",
+     "what_changed": "INADI dissolved (B.O. 06-08-2024); the specialized mechanism monitoring non-discrimination was eliminated; resources transferred to the Ministry of Justice, which must fashion the anti-discrimination policy."
+    }
+   ],
+   "implementation_then_now": "2023: Usually (starting answer) — INADI (Ley 24.515) was active and monitored discrimination against migrants and documented 2023 reports of discrimination harming migration children; no systematic pattern of breach. 2026: Sometimes — INADI was dissolved by Decree 696/2024 (06-08-2024) and anti-discrimination policy was transferred to a Ministry; a July 2025 DHI report ('SITUACION DE LOS DERECHOS DE LAS PERSONAS MIGRANTES EN LA ARGENTINA') documents retrograde policies, xenophobia and stigmatization of Bolivian/Paraguayan/Peruvian migrants; reports note stigma of migrants is routine. Implementation shifted down.",
+   "practice_sources": [
+    {
+     "title": "Argentina: El gobierno nacional cerró el INADI (Resumen Latinoamericano, 2024)",
+     "url": "https://www.resumenlatinoamericano.org/2024/08/07/argentina-el-gobierno-nacional-cerro-definitivamente-el-instituto-nacional-contra-la-discriminacion-la-xenofobia-y-el-racismo-inadi/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "SITUACION DE LOS DERECHOS DE LAS PERSONAS MIGRANTES EN LA ARGENTINA | Fundación DHI (2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 versions via InfoLEG/argentina.gob.ar; DNU 366/2025 and Decreto 696/2024 read in full.",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "TEXTO ORIGINAL - Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "MIGRACIONES - Jus.gob.ar - Infoleg",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Decreto 696/2024 (Argentina.gob.ar - RESUMEN)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-696-2024-402470"
+    },
+    {
+     "title": "Argentina: El gobierno nacional cerró el INADI (Resumen Latinoamericano)",
+     "url": "https://www.resumenlatinoamericano.org/2024/08/07/argentina-el-gobierno-nacional-cerro-definitivamente-el-instituto-nacional-contra-la-discriminacion-la-xenofobia-y-el-racismo-inadi/"
+    },
+    {
+     "title": "SITUACION DE LOS DERECHOS DE LAS PERSONAS MIGRANTES EN LA ARGENTINA (Fundación DHI)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718"
+    }
+   ],
+   "starting_answer_concern": "Starting answer quotes Art. 13 of Ley 25.871 and cites arts. 6-8 for anti-discrimination; arts. 6-8 are not discrimination provisions but equal-treatment guarantees — the primary anti-discrimination source is art. 13 (unchanged, still Yes). 2026 rating is downgraded because the INADI (the specialized implementation mechanism) was dissolved and the DNU 366/2025 weakened the educational/health inclusion provisions.",
+   "confidence": "medium",
+   "notes": "Protection Yes both years (art. 13 of Ley 25.871 — unchanged; arts. 6-8 amended in 2025 but art. 13 retained). Implementation shifted Usually→Sometimes."
+  }
+ },
+ "meta": {
+  "turns": 14,
+  "calls": 15,
+  "searches": 6,
+  "reads": 9,
+  "out_tokens": 17446,
+  "peak_context": 41657,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 236
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 1|ARTÍCULO 2|ARTÍCULO 3|ARTÍCULO 4|ARTÍCULO 5|ARTÍCULO 6|ARTÍCULO 7|ARTÍCULO 8|ARTÍCULO 9"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTÍCULO 5|ARTICULO 5|ARTÍCULO 6|ARTÍCULO 7|ARTÍCULO 8|ARTÍCULO 13|ARTÍCULO 14|ARTÍCULO 17"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 2°|ARTÍCULO 3°|ARTÍCULO 4°|ARTÍCULO 5°|ARTÍCULO 6°|ARTÍCULO 7°"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6°|Artículo 6°|art. 6 -|ARTICULO 7°"
+  },
+  {
+   "url": "https://www.amnesty.org/en/location/americas/south-america/argentina/report-argentina/",
+   "find": null
+  },
+  {
+   "url": "https://www.resumenlatinoamericano.org/2024/08/07/argentina-el-gobierno-nacional-cerro-definitivamente-el-instituto-nacional-contra-la-discriminacion-la-xenofobia-y-el-racismo-inadi/",
+   "find": null
+  },
+  {
+   "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-696-2024-402470",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Migraciones texto actualizado normas que modifican 2025",
+  "DNU 366/2025 Ley 25.871 migraciones modificación",
+  "Argentina INADI discriminación migrantes 2023 2024 2025 informe",
+  "Argentina freedom of expression 2024 journalists persecution Amnesty",
+  "Decreto 696/2024 INADI cierre fecha publicación Boletín Oficial",
+  "Constitución Nacional Argentina artículo 14 artículo 20 texto actual"
+ ]
+}

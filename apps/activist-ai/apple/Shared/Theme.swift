@@ -127,6 +127,20 @@ struct Palette {
     p.text = .ola(0x1d1d1f, 0xf2f2f4); p.text2 = .ola(0x48484d, 0xc7c7cc); p.text3 = .ola(0x6e6e73, 0x98989d)
     p.accent = .ola(0x2f5597, 0x4a72b8); p.accentText = .ola(0x2c5194, 0x9db8e8)
     p.attentionWash = .ola(0xfcefe9, 0x3a2620); p.runningWash = .ola(0xfaf3dc, 0x353020)
+    #if os(iOS)
+    // The iPhone (build 54, Bart: "make the rest of the app feel elegant and beautiful and modern";
+    // he reads it in dark). One near-black surface and one raised tone above it (the box, a code
+    // block, a sheet's rows), hairlines a clear step up, the icon's navy lifted to read on black.
+    // Measured: text #f2f2f4 on #0e0e10 17.6:1; secondary #a1a1a8 on it 7.6:1; accent text #a9c2f2 9.9:1.
+    p.chrome = .ola(0xffffff, 0x0e0e10); p.chromeHover = .ola(0xf2f2f5, 0x1c1c1f); p.chromeSelected = .ola(0xe9e9ee, 0x26262a)
+    p.chromeRule = .ola(0xe3e3e8, 0x2a2a2e); p.chromeText = .ola(0x1d1d1f, 0xf2f2f4); p.chromeText2 = .ola(0x3c3c43, 0xc7c7cc); p.chromeText3 = .ola(0x6e6e73, 0xa1a1a8)
+    p.page = .ola(0xffffff, 0x0e0e10); p.margin = .ola(0xf6f6f8, 0x161618); p.code = .ola(0xf3f3f6, 0x1c1c1f); p.field = .ola(0xf3f3f6, 0x1c1c1f)
+    p.separator = .ola(0xe3e3e8, 0x29292d); p.separatorStrong = .ola(0xcdcdd3, 0x3a3a3f)
+    p.hover = .ola(0xf2f2f5, 0x1c1c1f); p.pressed = .ola(0xe9e9ee, 0x26262a)
+    p.text = .ola(0x1d1d1f, 0xf2f2f4); p.text2 = .ola(0x55555b, 0xa1a1a8); p.text3 = .ola(0x7c7c82, 0x86868d)
+    p.accent = .ola(0x2f5597, 0x3f68bd); p.onAccent = .ola(0xffffff, 0xffffff); p.accentText = .ola(0x2c5194, 0xa9c2f2)
+    p.attention = .ola(0xd2532c, 0xf0784f); p.attentionText = .ola(0xb0441f, 0xf5a07f)
+    #endif
     return p
   }()
 
@@ -372,4 +386,27 @@ func shortTime(_ d: Date, now: Date = .now) -> String {
   if cal.isDate(d, inSameDayAs: now) { return d.formatted(date: .omitted, time: .shortened) }
   if s < 6 * 86_400 { return d.formatted(.dateTime.weekday(.abbreviated)) }
   return d.formatted(.dateTime.month(.abbreviated).day())
+}
+
+extension View {
+  /// A hairline round a box on the Mac; none on the iPhone, where the raised tone alone sets it apart
+  /// (build 54: Bart on the phone, "looks like Linux from 2010").
+  @ViewBuilder func boxEdge(_ radius: CGFloat, _ color: Color = Ola.rule) -> some View {
+    #if os(iOS)
+    self
+    #else
+    overlay(RoundedRectangle(cornerRadius: radius).strokeBorder(color, lineWidth: 1))
+    #endif
+  }
+}
+
+extension CGFloat {
+  /// A box's corner: the Mac's own small radius, the iPhone's 12.
+  static func box(_ mac: CGFloat) -> CGFloat {
+    #if os(iOS)
+    12
+    #else
+    mac
+    #endif
+  }
 }

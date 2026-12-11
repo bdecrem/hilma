@@ -1,0 +1,549 @@
+{
+ "name": "forward-argentina-labor_a",
+ "output": {
+  "q95": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 6",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria, en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 6 of Ley 25.871 now conditions equal access to rights on the category of migration each person holds; before DNU 366/2025 it guaranteed equal access without the 'de acuerdo con...cada categoría migratoria' qualifier."
+    },
+    {
+     "article": "Art. 53",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 53.- El extranjero que resida irregularmente en el país... no podrá trabajar o realizar tareas remuneradas o lucrativas, ya sea por cuenta propia o ajena, en relación de dependencia o en forma independiente",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Art. 53 (not cited by the starting answer, but central to equal-pay coverage of irregular migrants) now bars irregular migrants from working; Art. 16 and Art. 56 remain unchanged so employers' obligations to workers under valid permits are unaffected."
+    }
+   ],
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "On 2023, migrant workers with permits were generally covered by equal-pay guarantees (Arts. 14bis, 16 and 56); practice evidence is thin, and the MRD itself rated 'Sometimes; Usually'. By 1 Jan 2026, the DNU 366/2025 tightening (Art. 53 bars irregular migrants working; Art. 6 conditions equal access on category) and the documented rise in migration-related complaints (Defensoría del Pueblo bonaerense: +522.7% in 2025, 274 files) indicate equal-pay protection is increasingly confined to those whose work permits and category remain valid; informal sectors continue to be exposed. Art. 56 (employer obligations regardless of status) is formally unchanged but enforcement is weaker.",
+   "notes": "The cited international treaties (Convención art. 25.1; ICESCR art. 6) were not re-read; they rest on ratification/Constitutional arts. 75.22 (not re-read in this session). Law 20.744 art. 81 was not read either.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "A un año del DNU 366: crecen las restricciones migratorias y se dispara la demanda de asistencia en la Defensoría (Defensoría del Pueblo bonaerense)",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 14bis",
+     "enacted": "1994-09-17",
+     "history_read": "current_text_only",
+     "instrument": "Constitución de la Nación Argentina",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 5",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 6",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "instrument": "Ley 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 16",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 56",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 81",
+     "enacted": "1974-08-01",
+     "history_read": "not_found",
+     "instrument": "Ley 20.744",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 95,
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 current text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense report",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "sourcing_note": "Art. 6 and Art. 53 amendments are fully dated (B.O. 29/5/2025, in force that day). Art. 16 and 56 are unchanged by anything in the window. Arts. 81 of Law 20.744, 14bis and the cited treaties are not re-read in this session; the 2023 text is reconstructed from the amending act.",
+   "starting_answer_concern": "The cited international treaties and Labour Law art. 81 were not re-read; equal-pay coverage for irregular migrants under art. 56 is conditioned by employer conduct and by the post-2025 Art. 53 exclusion of irregular migrants from lawful work."
+  },
+  "q97": {
+   "answer_2023": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "answer_2026": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 6",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria, en particular en lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Equal access to work/employment is now qualified by the migratory category; before the amendment it was categorical."
+    },
+    {
+     "article": "Art. 23",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ñ) Reunificación familiar: ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; o ser cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario, con autorización para permanecer en el país por un máximo de TRES (3) años...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+     "what_changed": "A new 'reunificación familiar' subcategory was added to temporary residence (Art. 23); the worker-migrant (Art. 23 inc. a) and Mercosur (Art. 23 inc. l) categories are otherwise unchanged."
+    },
+    {
+     "article": "Art. 53",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 53.- El extranjero que resida irregularmente en el país, o resida regularmente pero no se encuentre habilitado por la autoridad migratoria, no podrá trabajar o realizar tareas remuneradas o lucrativas...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Irregular and un-habilitated migrants are now expressly barred from work, tightening the conditions under which migrant workers can exercise free choice of employment."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "In 2023 Mercosur-residency holders (Art. 23 inc. l) had free choice of employment and temporary workers via Art. 23 inc. a worked under employer-tied permits subject to change-of-employer authorization. After DNU 366/2025 (in force 29 May 2025) equal access to employment is expressly conditioned on category, Art. 53 bars irregular migrants from work, and the Defensoría del Pueblo bonaerense reports 522.7% growth in migration-related files (274 in 2025) with indeterminate residency expectations affecting workers in informal sectors. Implementation thus slipped from 'Usually' toward 'Sometimes'.",
+   "notes": "Art. 23(a) worker permit remains in force. Ley 25.164 art. 4 (public employment exclusions) not re-read but unaffected by DNU 366. No court ruling in the window was relied on.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "A un año del DNU 366: crecen las restricciones migratorias y se dispara la demanda de asistencia en la Defensoría",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 6",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "instrument": "Ley 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 23 (incs. a, l)",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "instrument": "Ley 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 19",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 16",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 23",
+     "enacted": "2010-05-06",
+     "history_read": "not_found",
+     "instrument": "Decreto 616/2010",
+     "status": "could_not_establish"
+    },
+    {
+     "article": "Art. 4",
+     "enacted": "1997-06-01",
+     "history_read": "not_found",
+     "instrument": "Ley 25.164",
+     "status": "could_not_establish"
+    }
+   ],
+   "question_id": 97,
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 current text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense report",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "sourcing_note": "Art. 6 changes are fully dated; Art. 23 (inc. ñ added) dates are known; the pre-2025 text is reconstructed from the amending act (DNU 366/2025 art 6). Decree 616/2010 and Ley 25.164 art. 4 were not re-read; the cited 'Art. 23A' does not correspond to a provision found in the current Decree 616/2010 text (Art. 23 lists subcategories, no 23A).",
+   "starting_answer_concern": "The MRD cites 'Decreto 616/10 art. 23A' and refers to 'Arts. 23A and L'; the actual category provisions are Art. 23 incs. a and l of Ley 25.871 (plus Decree 616/10 art. 23). Treating change-of-employer as requiring a new permit is consistent with the employer-tied worker-migrant category."
+  },
+  "q99": {
+   "answer_2023": "Yes, unrestricted right to work",
+   "answer_2026": "Yes, unrestricted right to work",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 23",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ñ) Reunificación familiar: ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; o ser cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario, con autorización para permanecer en el país por un máximo de TRES (3) años...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+     "what_changed": "A specific 'reunificación familiar' temporary-residence subcategory was created for spouses/children of permanent or temporary residents; it carries no work restriction, so spouses retain the unrestricted right to work."
+    },
+    {
+     "article": "Art. 6",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Equal access (including to work) is now qualified by category; previously categorical."
+    }
+   ],
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "In 2023, spouses/life partners of permanent residents could work freely (Arts. 51, 10 and Constitution 14bis); implementation was rated 'Usually; Effectively Always'. In 2026 the new ñ) subcategory provides an explicit path for spouses/children, but the tightening of Art. 6, the economic conditions of Art. 22 and the rise in formal residency denials (Defensoría: 522.7% growth, 274 files in 2025) reduce predictability and could delay or block work permits for spouses; implementation is better rated 'Sometimes'.",
+   "notes": "Art. 51 (temporary residents may work during permitted stay) is the operative work-right provision; no economic-activity restriction was added to Art. 51 by DNU 366/2025.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "A un año del DNU 366: crecen las restricciones migratorias y se dispara la demanda de asistencia en la Defensoría",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 9",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 10",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 23",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "instrument": "Ley 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 14bis",
+     "enacted": "1994-09-17",
+     "history_read": "current_text_only",
+     "instrument": "Constitución",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 99,
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 current text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense report",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "sourcing_note": "Art. 23 changes are fully dated and read; the pre-2025 text is reconstructed. Art. 9 and 10 not amended in window but not re-read as pre-2025.",
+   "starting_answer_concern": "Art. 9 of Ley 25.871 is about information to migrants and their families, not a work right; the work right rests on Arts. 10 and 51 and Constitutional Art. 14bis. The Decree 616/2010 'art. 23A' citation in the MRD record does not match the Decree text."
+  },
+  "q103": {
+   "answer_2023": "Yes, migrants have a right to the same employment conditions and protections",
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Art. 6",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 6°.- El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Equal access (including labour and employment protections) now qualified by category."
+    },
+    {
+     "article": "Art. 53",
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 53.- El extranjero que resida irregularmente en el país ... no podrá trabajar o realizar tareas remuneradas o lucrativas, ya sea por cuenta propia o ajena, en relación de dependencia o en forma independiente",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Irregular migrants are barred from employment; formal permits retain full protection under Arts. 16 and 56."
+    }
+   ],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "The legal framework continues to guarantee the same conditions (Art. 16 and 56 unre-read but unamended; Art. 14bis unchanged). Practice in 2023 was rated 'Sometimes' (MRD). By 2026 the DNU 366/2025 'access conditioned on category' and the documented expansion of residency denials and migration-related complaints (Defensoría: +522.7% in 2025, 274 files) show heightened precarity, informal-work exclusion and weaker enforcement of equal-protection protections, but the core employer-obligation provisions remain in force.",
+   "notes": "Arts. 5, 6, 56 of Ley 25.871 and Decree 616/2010 Arts. 5-6, 56: Art. 5 unchanged, Art. 6 amended, Art. 56 unchanged; Decree 616/2010 was not re-read.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "A un año del DNU 366: crecen las restricciones migratorias y se dispara la demanda de asistencia en la Defensoría",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 14bis",
+     "enacted": "1994-09-17",
+     "history_read": "current_text_only",
+     "instrument": "Constitución",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 5-6",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "instrument": "Ley 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 56",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 5-6, 56",
+     "enacted": "2010-05-06",
+     "history_read": "not_found",
+     "instrument": "Decreto 616/2010",
+     "status": "could_not_establish"
+    }
+   ],
+   "question_id": 103,
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 current text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense report",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    }
+   ],
+   "sourcing_note": "Art. 6 fully dated and read; Arts. 5 and 56 dated as unchanged. Constitutional Art. 14bis and Decree 616/2010 not re-read.",
+   "starting_answer_concern": "Decree 616/2010 and Constitutional provisions were not re-verified; implementation 2023 is the MRD's own rating and is thin on documented evidence."
+  },
+  "q135": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "The no-discrimination rule (Art. 13 of Ley 25.871) was not amended by DNU 366/2025. Implementation was rated 'Sometimes' in 2023 by the MRD. By 2026 the ban continues in force; documented practice shows no clean official measure, but the 2025 tightening of migration enforcement (DNU 366/2025) and the rising migration-related complaints reported by the Defensoría del Pueblo bonaerense (+522.7%, 274 files in 2025), alongside the general labour-discrimination survey (71% of workers, 2025), indicate discrimination remains prevalent without effective enforcement. No ruling in the window changes the prohibition. Confidence medium.",
+   "notes": "No amending event touches Art. 13. The lagaceta 2025 study covers all workers, not only migrants; treated as background only, not as practice evidence for migrants.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "A un año del DNU 366: crecen las restricciones migratorias y se dispara la demanda de asistencia en la Defensoría",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+     "year": 2026
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 13",
+     "enacted": "2004-01-21",
+     "history_read": "current_text_only",
+     "instrument": "Ley 25.871",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 75(22)",
+     "enacted": "1994-09-17",
+     "history_read": "current_text_only",
+     "instrument": "Constitución",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 135,
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 current text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Defensoría del Pueblo bonaerense report",
+     "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand"
+    },
+    {
+     "title": "La Gaceta: discriminación laboral 2025",
+     "url": "https://www.lagaceta.com.ar/nota/1092043/sociedad/argentina-lidera-discriminacion-laboral-latinoamerica.html"
+    }
+   ],
+   "sourcing_note": "Art. 13 was read as part of the current consolidated text; no amending act in the window affects it. Constitutional art. 75(22) was not re-read. No ruling cited.",
+   "starting_answer_concern": "The starting answer cites only Art. 13 of Ley 25.871 and Constitutional Art. 75(22) (not re-read); no ruling or local legal authority was cited."
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 24,
+  "searches": 8,
+  "reads": 16,
+  "out_tokens": 24350,
+  "peak_context": 59039,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 446
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=413297",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 5 | ARTÍCULO 6 | ARTÍCULO 13 | ARTÍCULO 16 | ARTÍCULO 23 | ARTÍCULO 56"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "56 | 23 | trabajo | empleo"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "artículo 5° | artículo 13 | artículo 16 | artículos 5, 6 | ARTÍCULO 4 | ARTÍCULO 18 | ARTÍCULO 23"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 56 | Artículo 5 | Artículo 6 | Artículo 13 | Artículo 16 | Artículo 23 | Artículo 19"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 56"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "l) | a) Trabajador migrante | Mercosur | ñ)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "ARTÍCULO 23 | 23.A | cambio de empleador | relación de dependencia"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "cambio de empleador | permiso de trabajo | contrato de trabajo"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 9 | ARTICULO 10"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2025-12/La%20poblacion%20migrante%20en%20el%20mercado%20laboral%20argentino.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.defensorba.org.ar/contenido/a-un-ano-del-dnu-366-crecen-las-restricciones-migratorias-y-se-dispara-la-demand",
+   "find": null
+  },
+  {
+   "url": "https://www.ilo.org/es/publications/diptico-derechos-personas-trabajadoras-migrantes-en-argentina",
+   "find": null
+  },
+  {
+   "url": "https://www.lagaceta.com.ar/nota/1092043/sociedad/argentina-lidera-discriminacion-laboral-latinoamerica.html",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Argentina Ley 25.871 modificada DNU 366/2025",
+  "Decreto 366/2025 Argentina migraciones contenido",
+  "\"Ley 25.871\" artículo 56 empleadores texto",
+  "Decreto 616/2010 artículo 23.A cambio de empleador extranjero",
+  "Ley 25.871 artículo 9 reunificación familiar cónyuge",
+  "Decreto 616/2010 cambio de empleo permiso obrero extranjero tres años",
+  "Argentina migrantes trabajadores derechos laborales informe 2024 discriminación",
+  "Argentina DNU 366/2025 cambios acceso trabajo migrantes consecuencias"
+ ]
+}

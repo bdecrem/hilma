@@ -1,0 +1,377 @@
+{
+ "name": "forward-colombia-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Código Nacional de Seguridad y Convivencia Ciudadana (Ley 1801 de 2016), Arts. 22, 149, 166, 168",
+     "article": "arts. 22, 149, 166, 168",
+     "enacted": "2016-07-29",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Resolución 2903 de 2017",
+     "article": "ss. 7-13",
+     "enacted": "2017-06-23",
+     "history_read": "version_history",
+     "status": "repealed"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015 (Cap. 11)",
+     "article": "ss. 4, 5, 6",
+     "enacted": "2015-06-06",
+     "history_read": "current_text_only",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-25",
+     "instrument": "Ley 2318 de 2023 (por medio de la cual se adoptan acciones para DISUADIR MANIFESTACIONES, MOTINES Y ASONADAS y se dictan otras disposiciones)",
+     "article": "Art. 166 de la Ley 1801 de 2016",
+     "kind": "amended",
+     "what_changed": "Art. 166 reworded: the force cases are renumbered and new duties are added (e.g. 'Evitar al máximo el uso de la fuerza y de no ser esto posible, limitarla al mínimo necesario'); added para. 1 on using only authorized force and, if possible, the least-damaging means. No provision is added on force to prevent entry.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131",
+     "passage": "ARTÍCULO 4. Modifíquese el artículo 166 de la Ley 1801 de 2016 así: ARTÍCULO 166. Uso de la fuerza. Es el medio material, necesario, proporcional y racional, empleado por el personal uniformado de la Policía Nacional, como último recurso físico para proteger la vida e integridad física de las personas incluida la de ellos mismos, sin mandamiento previo y escrito, para prevenir, impedir o superar la amenaza o perturbación de la convivencia y la seguridad pública, de conformidad con la ley."
+    },
+    {
+     "date": "2025-12-01",
+     "instrument": "Resolución 04240 de 2025 (Policía Nacional), por la cual se desarrolla el modelo para el uso diferenciado y proporcional de la fuerza",
+     "article": "(replacing Resolución 02903 de 2017)",
+     "kind": "replaced",
+     "what_changed": "Resolución 02903 de 2017 (the use-of-force/arms regulation) was derogated on its issue date; it is replaced by a model for differentiated and proportional force, with a zero-tolerance policy on abuse and an annual public report. Still no express prohibition of force to prevent entry.",
+     "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/",
+     "passage": "La Policía Nacional expidió una nueva resolución en la que ordenó cambios en el uso de la fuerza... La Resolución 04240 de 2025 desarrolla un “modelo para el uso diferenciado y proporcional de la fuerza en la Policía Nacional”... La Resolución 04240 de 2025 ... A partir de la fecha de su expedición y se deroga la resolución 02903 de 2017 y demás disposiciones que le sean contrarias."
+    }
+   ],
+   "implementation_then_now": "2023: no practice evidence was read; the cited framework imposes no express ban on force to prevent entry, so no implementation to rate (Does Not Apply). 2026: the enforcement scheme itself changed (Resolución 04240 de 2025 derogated Resolución 02903 de 2017), but no documented shift in force-use at entry points was found either; remains Does Not Apply. Confidence low.",
+   "practice_sources": [
+    {
+     "title": "Resolución de la Policía ordena cambios en el uso de la fuerza (cover report on Resolución 04240 de 2025)",
+     "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 166 read in force text on funcionpublica (with Ley 2318 de 2023 amendment read in full). Resolución 04240 de 2025 was read only via an El Espectador report; the primary text was not read (PDF inaccessible), so its exact content is from that report. Resolución 02903 de 2017 text was not read in this session.",
+   "sources_opened": [
+    {
+     "title": "Ley 1801 de 2016 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538"
+    },
+    {
+     "title": "Ley 2318 de 2023",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131"
+    },
+    {
+     "title": "Ley 2318 de 2023 (Alcaldía de Bogotá)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577"
+    },
+    {
+     "title": "El Espectador - Resolución 04240 de 2025",
+     "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer itself cites no provision that expressly addresses force to prevent entry (codes on force are sector-wide, not anti-entry measures), so 'No' is consistent with the text. The cited Resolución 2903 de 2017 has been derogated (Resolución 04240 de 2025), so that source is stale for the 2026 column.",
+   "confidence": "medium",
+   "notes": "No migrant-specific anti-force-entry provision exists in Colombia; status quo."
+  },
+  "q11": {
+   "question_id": 11,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Código Nacional de Seguridad y Convivencia Ciudadana (Ley 1801 de 2016), s. 166",
+     "article": "s. 166",
+     "enacted": "2016-07-29",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Resolución 2903 de 2017, ss. 7-13",
+     "article": "ss. 7, 8, 9, 10, 11, 12, 13",
+     "enacted": "2017-06-23",
+     "history_read": "version_history",
+     "status": "repealed"
+    },
+    {
+     "instrument": "Constitución Política de Colombia, Art. 11",
+     "article": "Art. 11",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015, ch. 11, ss. 4-6",
+     "article": "ss. 4, 5, 6",
+     "enacted": "2015-06-06",
+     "history_read": "current_text_only",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-25",
+     "instrument": "Ley 2318 de 2023",
+     "article": "Art. 166 de la Ley 1801 de 2016",
+     "kind": "amended",
+     "what_changed": "Art. 166 reworded (new duties and least-harm para.); no lethal-force rule added or removed.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131",
+     "passage": "ARTÍCULO 166. Uso de la fuerza. Es el medio material, necesario, proporcional y racional, empleado por el personal uniformado de la Policía Nacional, como último recurso físico..."
+    },
+    {
+     "date": "2025-12-01",
+     "instrument": "Resolución 04240 de 2025 (sustituye Resolución 02903 de 2017)",
+     "article": "(whole resolution)",
+     "kind": "replaced",
+     "what_changed": "The in-force force-and-firearms regulation was replaced; the new model for differentiated and proportional force has a zero-tolerance policy on abuse, requires non-lethal/dissuasive means first, and requires annual public reporting. No express lethal-force-prevention rule was added.",
+     "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/",
+     "passage": "La nueva normativa indica que los uniformados deberán utilizar, en la medida de lo posible, “medios preventivos y disuasivos antes de recurrir al uso de la fuerza o a las armas de fuego”... La resolución también precisa que en ningún caso está permitido emplear medidas extremas “para salvaguardar un bien jurídico o bienes materiales que resulten inferiores a la vida o a la integridad física de las personas”."
+    }
+   ],
+   "implementation_then_now": "2023: starting rating 'Usually' is not backed by a read of practice; the Constitution Art. 11 and the force codes give the right, with no migrant-specific breach documented. 2026: enforcement scheme replaced (Resolución 04240 de 2025); still no documented migrant-specific lethal-force incidents read, so the rating stands. Confidence low-medium.",
+   "practice_sources": [
+    {
+     "title": "El Espectador - Resolución 04240 de 2025",
+     "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Current art. 166 read with Ley 2318 amendment. Resolución 04240 de 2025 (primary text) and Resolución 02903 de 2017 read only via the El Espectador report / not read; treat content as from that report.",
+   "sources_opened": [
+    {
+     "title": "Ley 1801 de 2016 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538"
+    },
+    {
+     "title": "Ley 2318 de 2023",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131"
+    },
+    {
+     "title": "Ley 2318 de 2023 (Alcaldía de Bogotá)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577"
+    },
+    {
+     "title": "El Espectador - Resolución 04240 de 2025",
+     "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's citation chain (s. 166; 2903 ss. 7-13; Art. 11; Decree 1067 ch. 11) relies on a regulation repealed on the margin of this window; the underlying constitutional-force framework is unchanged but the indexed source is stale.",
+   "confidence": "medium",
+   "notes": "Right survives both dates; enforcement instrument replaced 2025-12-01."
+  },
+  "q13": {
+   "question_id": 13,
+   "answer_2023": "Yes, the national law provides exemption",
+   "answer_2026": "Yes, the national law provides exemption",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código Penal (Ley 599 de 2000), Art. 188",
+     "article": "Art. 188",
+     "enacted": "2000-07-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 985 de 2005",
+     "article": "(full law)",
+     "enacted": "2005-08-26",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1069 de 2014, Art. 2",
+     "article": "Art. 2",
+     "enacted": "2014-06-26",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-03-28",
+     "instrument": "Ley 2356 de 2024",
+     "article": "(whole law)",
+     "kind": "amended",
+     "what_changed": "Ley 2356 de 2024 removes penal-benefit subrogados for convicts incl. for tráfico de personas/tráfico de migrantes (trafficking/smuggling offences), not for victims; leaves art. 188/victims' status untouched. Not a change to the exemption.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=155379",
+     "passage": "...trata de personas; apología al genocidio; lesiones personales ... desplazamiento forzado; tráfico de migrantes; ..."
+    }
+   ],
+   "implementation_then_now": "2023: no practice evidence read; starting rating 'Sometimes' stands unverified. 2026: no 2023-2026 trafficking-practice report read either, so unchanged; confidence low.",
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Current texts read (Ley 985 via Gestor Normativo; Decreto 1069 de 2014 via Gestor Normativo; Código Penal art. 188 via UNODC sherloc and Senado basedoc). No version history or amending acts for these provisions read in this session; no practice sources read.",
+   "sources_opened": [
+    {
+     "title": "Ley 985 de 2005 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416"
+    },
+    {
+     "title": "Decreto 1069 de 2014 - Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693"
+    },
+    {
+     "title": "Código Penal Colombia - UNODC sherloc (art. 188)",
+     "url": "https://sherloc.unodc.org/cld/es/legislation/col/codigo_penal/libro_segundo_titulo_iii/articulos_188_-_188d/articulo_188.html"
+    },
+    {
+     "title": "Ley 2356 de 2024",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=155379"
+    }
+   ],
+   "starting_answer_concern": "The starting citation is weak: art. 188 punishes traffickers, not victims; Ley 985 defines victims and sets protection/assistance duties without expressly stating non-punishability, and Decreto 1069 art. 2 is a definitions article, not a non-prosecution rule. Whether Colombia grants an exemption from criminal prosecution to trafficked/smuggled migrants could not be confirmed from the cited provisions alone — retaining 'Yes' only to keep the starting answer; confidence low.",
+   "confidence": "low",
+   "notes": "No dated event in-window changes the cited provisions; no practice evidence read."
+  }
+ },
+ "meta": {
+  "turns": 39,
+  "calls": 40,
+  "searches": 18,
+  "reads": 22,
+  "out_tokens": 12436,
+  "peak_context": 47225,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 381
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": "ARTÍCULO 166 | ARTÍCULO 168 | ARTÍCULO 149"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": "ARTÍCULO 166"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131",
+   "find": "ARTÍCULO 4 | ARTÍCULO 166"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131",
+   "find": "ARTÍCULO 4"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=217131",
+   "find": "ARTÍCULO 4"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577",
+   "find": "Artículo 166"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577",
+   "find": "el régimen de Policía y en otras normas. | o. 4."
+  },
+  {
+   "url": "https://leyes.co/codigo_penal/188.htm",
+   "find": null
+  },
+  {
+   "url": "https://sherloc.unodc.org/cld/es/legislation/col/codigo_penal/libro_segundo_titulo_iii/articulos_188_-_188d/articulo_188.html",
+   "find": null
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_985_de_2005_colombia.pdf",
+   "find": "no serán punibles | no serán castigados | no podrán ser sancionadas | no serán sancionadas | Exoneración"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+   "find": "no serán punibles | punibles | sancion | exoneracion"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693",
+   "find": "ARTÍCULO 2"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=57693",
+   "find": "punible | sancion | penal"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17416",
+   "find": "víctimas | sancion | exento | perseguir"
+  },
+  {
+   "url": "https://normograma.dian.gov.co/dian/compilacion/docs/ley_0985_2005.htm",
+   "find": "víctimas | no serán | punibles | no podrán"
+  },
+  {
+   "url": "https://www.unodc.org/cld/es/education/tertiary/tip-and-som/module-8/key-issues/principle-of-non-criminalization-of-victims.html",
+   "find": "Colombia"
+  },
+  {
+   "url": "https://www.unodc.org/documents/colombia/2013/septiembre/Manual_Juridico_Victimas_Trata_final1.pdf",
+   "find": "no serán | no serán punibles | punible"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=155379",
+   "find": "188 | trata | tráfico"
+  },
+  {
+   "url": "https://policia.edu.co/wp-content/uploads/2026/03/ABC-resolucion-04240-de-2025-version-final.pdf",
+   "find": "deroga | Resolución 02903 | uso de la fuerza | fuerza letal"
+  },
+  {
+   "url": "https://policia.edu.co/wp-content/uploads/2026/02/RESOLUCION-04240-DEL-1-DICIEMBRE-DEL-2025-MODELO-PARA-EL-USO-DIFERENCIADO-Y-PROPORCIONAL-DE-LA-FUERZA.pdf",
+   "find": "fuerza letal | deroga | letal"
+  },
+  {
+   "url": "https://www.elespectador.com/judicial/resolucion-de-la-policia-ordena-cambios-en-el-uso-de-la-fuerza-por-parte-de-los-uniformados/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Colombia Código Nacional de Seguridad y Convivencia Ciudadana artículo 166 fuerza armada uso de la fuerza",
+  "Resolución 2903 de 2017 Colombia uso de la fuerza",
+  "Colombia \"Código Penal\" artículo 188 proxenetismo tráfico interno",
+  "Ley 2318 de 2023 modifica artículo 166 Ley 1801 uso de la fuerza",
+  "Resolución 2903 de 2017 modificada 2024 2025 uso de fuerza policía",
+  "Código Penal Colombia artículo 188 tráfico de migrantes texto",
+  "Ley 985 de 2005 Colombia trata de personas no punibilidad víctimas artículo",
+  "Decreto 1069 de 2014 Colombia artículo 2 trata migrantes no punibilidad",
+  "\"Ley 985\" Colombia \"no punibles\" víctimas trata",
+  "Decreto 1069 de 2014 \"víctimas\" \"no serán punibles\" OR \"no serán sancionadas\" OR \"exentas\" trata",
+  "Colombia trata de personas víctima \"no podrá ser\" sancionada OR \"no será punible\" OR \"exoneración\" migrantes",
+  "Colombia 188 migrantes \"no serán\" punibles víctimas parágrafos",
+  "Colombia víctimas trata crimen no punibles \"principio de no criminalización\" OR \"no son punibles\" ley",
+  "\"Ley 985\" \"no será\" punible víctimas trata Colombia artículo",
+  "Colombia ley 2023 2024 2025 modifica artículo 188 Código Penal tráfico",
+  "\"Resolución 02903 de 2017\" reemplazada OR modificada OR abolida 2023 OR 2024 OR 2025",
+  "Resolución 04240 de 2025 Policía Nacional uso de la fuerza armas deroga 2903",
+  "\"04240 de 2025\" Colombia \"fuerza letal\" OR \"armas de fuego\" artículo"
+ ]
+}

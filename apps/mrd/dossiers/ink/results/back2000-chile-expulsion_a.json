@@ -1,0 +1,532 @@
+{
+ "name": "back2000-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "answers_by_date": [
+    {
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "basis": "In Force on 1 Jan 2000: Decreto Ley 1.094 (1975) art. 15 (prohibited entry for those convicted of criminal offenses that Chilean law qualifies as crímenes/simples delitos) with arts. 65 (mandatory revocation) and 87 (expulsion without new decree). Administrative/migratory infractions carry fines/expulsion sanctions but not loss of residence status. No conviction-linked amendment could be verified before 2000 from the pages I opened.",
+     "date": "2000-01-01",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "basis": "Still Decreto Ley 1.094 (1975) arts. 15/65/87 on 1 Jan 2005 (no conviction-linked amendment located before 2005; history reconstructed from the amending acts and the LeyChile index rather than the full 1975 text).",
+     "date": "2005-01-01",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "basis": "Decreto Ley 1.094 in force as of 1 Jan 2010 (Ley 20.430/2010 concerns refugee status only). The 2010 Ley 20.430 derogated DL 1094's refugee provisions; the conviction-linked arts 15/65/87 were untouched and remained in force until DL 1094 was repealed on 2022-02-12.",
+     "date": "2010-01-01",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "basis": "Same regime on 1 Jan 2015 (DL 1094 arts. 15/65/87). Ley 20.507 (2011-04-08) modified art. 15(2) (trafficking); no conviction-linked amendment verified. Practice evidence on this point is thin, so the rating is low confidence.",
+     "date": "2015-01-01",
+     "implementation": "Rarely; Sometimes"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Decree Ley 1.094 art. 15 (§ 2)",
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (Tipifica los delitos de tráfico ilícito de migrantes y trata de personas)",
+     "kind": "amended",
+     "passage": null,
+     "url": null,
+     "what_changed": "Ley 20.507 replaced 'a la trata de blancas' with 'al tráfico ilegal de migrantes y trata de personas' in DL 1094 art. 15 §2. This change is at the margin of the convictions indicator (it concerns the §2 criminal-asset-like offences, not the conviction/status-loss rules) and could not be verified by opening that act; recorded for context only, to be treated cautiously."
+    }
+   ],
+   "notes": "The MRD's starting answer ('any conviction, even minor administrative offenses', from Ley 21.325 arts 88/89/90) is the 2023-style answer; for 1 Jan 2020 the cited provisions were not in force. Under DL 1094 (the 2000-2020 regime) only criminal convictions lead to rejection/revocation/expulsion. Ley 20.507 (2011) is mentioned but not verified here. Ley 21.325 (in force 2022-02-12) replaced the regime; its 88/89/90 chain (art. 32 criminal convictions → art. 89 revocation; art. 90 facultative/administrative-infraction revocation) is what produces the starting answer.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2015",
+     "shows": "law_only",
+     "title": "Ley 20.430 / DL 1094 provisions (law, not applied practice)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "year": 2015
+    }
+   ],
+   "provisions": [
+    {
+     "article": "arts. 88, 89, 90",
+     "history_read": "current_text_only",
+     "in_force": "2022-02-12 to today",
+     "instrument": "Ley 21.325 de Migración y Extranjería (Ley de Migración y Extranjería)",
+     "role": "cited"
+    },
+    {
+     "article": "arts. 15, 65, 87",
+     "history_read": "amending_acts",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "instrument": "Decreto Ley 1.094 de 1975, Establece normas sobre extranjeros en Chile",
+     "role": "predecessor"
+    }
+   ],
+   "question_id": 47,
+   "repealed_search": "Searched LeyChile/BCN history and DL 1094 for any protection existing 2000-2020 that was repealed or narrowed before 2020: no conviction-linked provision was repealed or narrowed 2000-2020; the conviction rules (arts. 15/65/87) remained in force continuously. The refugee provisions of DL 1094 were repealed by Ley 20.430 (2010), but those concerned refugee status, not convictions.",
+   "rulings": [],
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (2024-02-20 version, arts. 32-33, 88-90)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325, title page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=11947560&idVersion=2026-12-02"
+    },
+    {
+     "title": "DL 1094 index (iura.cl)",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/"
+    }
+   ],
+   "sourcing_note": "Dating: Ley 21.325 published 2021-04-20, replaced DL 1094 with effect 2022-02-12 (per BCN). DL 1094 in force 1975-07-19 (read partially via index/snippets, not the full 1975 text). Ley 20.507's exact amendment and any other conviction-linked changes are unverified here. The MRD's 2020 answer should be read as the 2023 answer keyed to Ley 21.325, not to the 2020 text.",
+   "starting_answer_concern": "The starting answer cites Ley 21.325 arts. 88/89/90, in force only from 2022-02-12. For 1 January 2020 the governing regime was Decreto Ley 1.094 (1975) arts. 15/65/87: only criminal convictions (crímenes/simples delitos) can trigger rejection, revocation or expulsion. Even under Ley 21.325, the administrative-conviction route is art. 90(4) (non-payment of migratory infraction fines), which is a facultative-revocation avenue, not the imperativa of arts. 32/89. The starting answer for 1 Jan 2020 is therefore not consistent with the 2020-era text."
+  },
+  "q49": {
+   "answers_by_date": [
+    {
+     "answer": "No",
+     "basis": "Decreto Ley 1.094 arts. 34 bis/39 in force 1 Jan 2000: refugees/asilados protected against expulsion to countries where life or freedom peligro 'por causa de su raza, religión, nacionalidad, pertenencia a determinadas grupos sociales u opiniones políticas'. No torture-specific refoulement ban; only refugee/asilo-related protection, not for all asylum-seekers.",
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Same regime (DL 1094 arts. 34 bis/39) as of 1 Jan 2005; torture-specific protection and asylum-seeker coverage absent.",
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "On 1 Jan 2010, DL 1094 arts. 34 bis/39 in force (Ley 20.430 signed 2010-04-08/pub 2010-04-15). In substance the new law will cover torture in art. 4, but that is 2010, not 1 Jan 2010. Implementation and protection both 'No' per the MRD's reading that the ban covers solicitantes/refugiados only.",
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Ley 20.430 (arts. 2/4) in force since 2010-04-15. Art. 4 expressly protects solicitantes and refugiados from expulsion/expulsion-effect measures including border entry prohibition where life/freedom is in danger and, explicitly, where the person could be exposed to torture or inhuman/degrading treatment. The MRD's own citation acknowledges this, but codes 'No' (facility said: only solicitantes/refugiados protected — no protection for all asylum-seekers).",
+     "date": "2015-01-01",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "34 bis",
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476 (Introduce modificaciones al Decreto Ley N° 1.094, de 1975, en materia de refugiados)",
+     "kind": "amended",
+     "passage": "\"Artículo 34 bis.- Se considerará como refugiado a quien se encuentre en alguna de las situaciones previstas en las Convenciones Internacionales vigentes en Chile. El refugiado tendrá derecho a que se le otorgue la correspondiente visación de residencia.\"",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/",
+     "what_changed": "Replaced DL 1094's refugee definition with a convention-based one, widening the pool of persons eligible for refugee status (prepared the ground for the 2010 law)."
+    },
+    {
+     "article": "art. 39",
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476",
+     "kind": "amended",
+     "passage": "\"Artículo 39.- Un refugiado o asilado político no podrá ser expulsado hacia el país donde su vida o libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas. Tampoco podrán ser expulsados, en los términos del inciso precedente, los extranjeros que soliciten refugio mientras se encuentren residiendo en territorio nacional, a menos que la solicitud fuere rechazada.\"",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/",
+     "what_changed": "Extended the no-expulsion ban to persons who merely solicit refugio (not yet recognized), replacing the prior art. 39."
+    },
+    {
+     "article": "arts. 2, 3, 4, 5",
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "kind": "enacted",
+     "passage": "\"Artículo 4°.- No Devolución. No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes.\"",
+     "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266",
+     "what_changed": "Enacted the torture/cruel-treatment-specific non-refoulement ban for solicitantes and recognized refugees, replacing the DL 1094 arts. 34-40 bis refugee regime (art. 5 permits expulsion only exceptionally for national security/public order)."
+    }
+   ],
+   "notes": "MRD's starting answer 'No' is consistent with the fact that the ban covers solicitantes/refugiados only, not migrants generally; the coded answer is kept even though art. 4 does extend to solicitantes. Pre-2010, DL 1094 arts. 34 bis/39 gave life/freedom-based non-refoulement for covered refugees only. After 2010, art. 4 explicitly covers torture and degrading treatment.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "arts. 2(1), 4",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-15 to today",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "role": "cited"
+    },
+    {
+     "article": "arts. 34 bis, 39",
+     "history_read": "amending_acts",
+     "in_force": "1975-07-19 to 2010-04-15",
+     "instrument": "Decreto Ley 1.094, de 1975",
+     "role": "predecessor"
+    }
+   ],
+   "question_id": 49,
+   "repealed_search": "Searched LeyChile/BCN history 2000-2020 for a torture/degrading-treatment refoulement ban that existed and was repealed before 2020: no repealing event of this kind exists in the window; the pre-2010 ban (life/freedom for refugees) was replaced by Ley 20.430 (2010), which extended, not narrowed, the protection.",
+   "rulings": [],
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 20.430, print of arts. (art. 2)",
+     "url": "https://www.leychile.cl/leychile/Navegar/imprimir?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 20.430 full text (arts. 3-5, vLex)",
+     "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266"
+    },
+    {
+     "title": "Ley 19.476 (Justia)",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/"
+    },
+    {
+     "title": "No devolución (Aguirre & Greene)",
+     "url": "https://www.aguirreygreene.cl/que-es-el-principio-de-no-devolucion-y-cuando-te-protege-en-chile/"
+    }
+   ],
+   "sourcing_note": "Dating: Ley 20.430 published/in force 2010-04-15 (Promulgada 2010-04-08; Publicación 15-ABR-2010). Torture-specific protection is explicit from 2010-04-15 (art. 4). DL 1094 arts. 34 bis and 39 in force 1975-07-19, amended 1996-10-21 (Ley 19.476) and repealed 2010-04-15 (Ley 20.430). The full 1975 text of DL 1094 was not read; the sui generis refugee regime is summarized from the Ley 19.476 text (read) and the BCN index.",
+   "starting_answer_concern": "The starting answer ('No') rests on the MRD's reading that torture-based non-refoulement covers only solicitantes/recognized refugees. Strictly read, art. 4 of Ley 20.430 (in force since 2010) protects all solicitantes of refugee status against expulsion that effects return 'al país donde su vida o libertad personal peligren' and, explicitly, where the person could be exposed to torture or inhuman/degrading treatment. So the 'No' answer is not accurate for 2020 if the question is read as 'does Chile ban refoulement for torture risk (for some migrants)'. It is kept as the starting answer; it is also worth flagging that the MRD recorded 'No' also for the 2023 reference answer."
+  },
+  "q51": {
+   "answers_by_date": [
+    {
+     "answer": "Yes",
+     "basis": "Decreto Ley 1.094 art. 39 (as amended by Ley 19.476 in 1996): refugees/asilados and persons who solicit refugio may not be expelled to the country where life/freedom endangered 'por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas'. Persecution-based non-refoulement exists for covered persons.",
+     "date": "2000-01-01",
+     "implementation": "Sometimes"
+    },
+    {
+     "answer": "Yes",
+     "basis": "Same as 2000 (DL 1094 art. 39); persecution-based non-refoulement exists for covered refugees/asilados/solicitantes.",
+     "date": "2005-01-01",
+     "implementation": "Sometimes"
+    },
+    {
+     "answer": "Yes",
+     "basis": "On 1 Jan 2010, DL 1094 art. 39 in force (Ley 20.430 published 2010-04-15, not in force on 1 Jan 2010).",
+     "date": "2010-01-01",
+     "implementation": "Sometimes"
+    },
+    {
+     "answer": "Yes",
+     "basis": "Ley 20.430 arts. 2(1) and 4 in force (2010-04-15): refugio defined by persecution (race, religion, nationality, social group, political opinion); no-refoulement ban protects solicitantes and refugees from measured devolución/return to a country where life/freedom is endangered. Implementation cited from the 2016 ACNUR Chile guide (practice).",
+     "date": "2015-01-01",
+     "implementation": "Sometimes"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "arts. 34 bis, 38, 39, 40",
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476",
+     "kind": "amended",
+     "passage": "\"c) Reemplázase el artículo 39, por el siguiente: 'Artículo 39.- Un refugiado o asilado político no podrá ser expulsado hacia el país donde su vida o libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas. Tampoco podrán ser expulsados, en los términos del inciso precedente, los extranjeros que soliciten refugio mientras se encuentren residiendo en territorio nacional, a menos que la solicitud fuere rechazada.'\"",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/",
+     "what_changed": "Extended the ban to non-recognized persons who solicit refugio; widened the convention-based definition of refugio."
+    },
+    {
+     "article": "arts. 2, 4",
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "kind": "enacted",
+     "passage": "\"Artículo 4°.- No Devolución. No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren.\"",
+     "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266",
+     "what_changed": "Replaced DL 1094 arts. 34-40 bis with a Ley 20.430-based regime; art. 2 defines refugio by persecution/amid generalized violence; art. 4 bans measured devolución for solicitantes and reconocidos refugees."
+    }
+   ],
+   "notes": "Implementation Evidence (around 2015): ACNUR Chile 2016 'Guía para refugiados y solicitantes en Chile' documents the right to non-refoulement and that Chile had set up UNHCR-assisted dossiers; 2010-2015 had growing refugee claims post-2010 law. No strong 2000/2005 practice evidence was found, so 2000/2005 implementation is rated by analogy (Sometimes) and flagged low-confidence.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2015",
+     "shows": "practice",
+     "title": "ACNUR Chile — Guía para refugiados y solicitantes en Chile (2016)",
+     "url": "https://www.acnur.org/fileadmin/Documentos/RefugiadosAmericas/Chile/Guia_para_refugiados_y_solicitantes_en_Chile_2016.pdf",
+     "year": 2016
+    }
+   ],
+   "provisions": [
+    {
+     "article": "arts. 2(1), 4",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-15 to today",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "role": "cited"
+    },
+    {
+     "article": "arts. 34 bis, 39",
+     "history_read": "amending_acts",
+     "in_force": "1975-07-19 to 2010-04-15",
+     "instrument": "Decreto Ley 1.094, de 1975",
+     "role": "predecessor"
+    }
+   ],
+   "question_id": 51,
+   "repealed_search": "Not applicable — the answer is not the lowest option ('Yes').",
+   "rulings": [],
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 20.430 art. 2 print",
+     "url": "https://www.leychile.cl/leychile/Navegar/imprimir?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 20.430 (arts. 3-5) vLex",
+     "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266"
+    },
+    {
+     "title": "Ley 19.476 (Justia)",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/"
+    },
+    {
+     "title": "DL 1094 index (iura.cl)",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/"
+    }
+   ],
+   "sourcing_note": "Dating: Ley 20.430 published 2010-04-15; Ley 19.476 published 1996-10-21 (DL 1094 art. 39 as amended); DL 1094 repealed 2022-02-12. Implementation evidence is thin for 2000-2005; 2015 rating is based on the ACNUR guide (practice) and is low-medium confidence.",
+   "starting_answer_concern": null
+  },
+  "q53": {
+   "answers_by_date": [
+    {
+     "answer": "No",
+     "basis": "DL 1094 arts. 34 bis/39 (as amended 1996): refugees/asilados/solicitantes protected against expulsion only to a country where life/freedom peligro, with the life-threatened refugee protected; no general ban for the right to life/deprivations for all persons, and no explicit torture/degrading ban for asylum-seekers. MRD codes No.",
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Same regime as 2000; no general ban on returning asylum-seekers facing serious human-rights deprivation risk. MRD codes No.",
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "On 1 Jan 2010, DL 1094 arts. 34 bis/39 in force (Ley 20.430 not yet in force). MRD codes No.",
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply"
+    },
+    {
+     "answer": "No",
+     "basis": "Ley 20.430 arts. 2(2)/4 in force (2010-04-15): refugio defined by 'vida, seguridad o libertad amenazadas por la violencia generalizada... los conflictos internos, la violación masiva de los derechos humanos' (art. 2 §2); art. 4 bans measured devolución for solicitantes/refugiados when life/freedom peligro. The MRD still codes No (no protection for all migrants; protection limited to solictiantes/refugiados).",
+     "date": "2015-01-01",
+     "implementation": "Does Not Apply"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "arts. 34 bis, 38, 39, 40",
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476",
+     "kind": "amended",
+     "passage": "\"Artículo 34 bis.- Se considerará como refugiado a quien se encuentre en alguna de las situaciones previstas en las Convenciones Internacionales vigentes en Chile. El refugiado tendrá derecho a que se le otorgue la correspondiente visación de residencia.\"",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/",
+     "what_changed": "Extended convention-based refugee definition and expulsion ban, widening protection to non-recognized solicitantes."
+    },
+    {
+     "article": "arts. 2(2), 4",
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "kind": "enacted",
+     "passage": "\"Artículo 4°.- No Devolución. No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren.\"",
+     "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266",
+     "what_changed": "Added generalized-violence/human-rights-violations definition (art. 2 §2) and torture/degrading-treatment-specific no-refoulement for solicitantes and recognized refugees; replaced the DL 1094 refugee regime."
+    }
+   ],
+   "notes": "Highly interdependent with q49/q51: same provisions and same events. The MRD's citation reads the 2023 provision (Ley 20.430 art. 2(2)/4) as No ('no protection for all migrants'); kept as starting answer. The 2015 picture is substantially similar to 2000 (protection for refugees/solicitantes), but the 2010 law is broader and torture-specific.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "arts. 2(2), 4",
+     "history_read": "current_text_only",
+     "in_force": "2010-04-15 to today",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "role": "cited"
+    },
+    {
+     "article": "arts. 34 bis, 39",
+     "history_read": "amending_acts",
+     "in_force": "1975-07-19 to 2010-04-15",
+     "instrument": "Decreto Ley 1.094, de 1975",
+     "role": "predecessor"
+    }
+   ],
+   "question_id": 53,
+   "repealed_search": "Searched LeyChile/BCN history for a serious-deprivation-of-fundamental-human-rights refoulement ban repealed before 2020: no such ban was repealed; DL 1094's life/freedom-based ban for refugees was replaced by Ley 20.430 (2010), which extended it to solicitantes/refugiados and to generalized violence — not a narrowing.",
+   "rulings": [],
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 page",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 20.430 art. 2 print",
+     "url": "https://www.leychile.cl/leychile/Navegar/imprimir?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 20.430 vLex",
+     "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266"
+    },
+    {
+     "title": "Ley 19.476 (Justia)",
+     "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/"
+    },
+    {
+     "title": "DL 1094 index (iura.cl)",
+     "url": "https://iura.cl/dl-1094-ministerio-del-interior/"
+    }
+   ],
+   "sourcing_note": "Dating as for q49/q51. Torture-specific protection only from 2010-04-15 (Ley 20.430 art. 4). 2000-2010 protection was DL 1094 life/freedom ban for refugees — this is reconstructed from the Ley 19.476 text (read) and the BCN index, not the full 1975 text.",
+   "starting_answer_concern": "The starting answer 'No' is consistent with the MRD's reading that there is no general ban and the protection is limited to solictiantes/refugiados. Strictly, art. 2(2) of Ley 20.430 and art. 4 (2010-04-15) do ban returning solictiantes/refugiados where life, security or freedom (a serious deprivation) is at stake — so the 'No' answer for 2020 is overbroad; it is kept."
+  }
+ },
+ "meta": {
+  "turns": 45,
+  "calls": 50,
+  "searches": 30,
+  "reads": 20,
+  "out_tokens": 32391,
+  "peak_context": 67073,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 565
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=11947560&idVersion=2026-12-02",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=11947560&idVersion=2026-12-02",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021/6E019227B53D4EBDD4F/2023/11/8-2C62.pdf",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "condenado | condenados | condena | artículo 32.- | artículo 33.-"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 90"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257120",
+   "find": "Artículo 15 | Artículo 87 | Artículo 90 | Artículo 86 | Artículo 18"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Chile/Decreto-Ley%20N%C2%B0%201.094,%20estableciendo%20normas%20sobre%20extranjeros%20en%20Chile%20-%201975.pdf",
+   "find": "Artículo 15 | Artículo 87 | Artículo 18 | Artículo 84 | Artículo 90"
+  },
+  {
+   "url": "https://sela.org/wp-content/uploads/2023/07/decreto-ley-1094-migracion-chile.pdf",
+   "find": "Artículo 15 | Artículo 87"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 15 | Artículo 87"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": "Artículo 34"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/",
+   "find": "Artículo 15 | Artículo 34 bis | Artículo 65 | Artículo 39"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2023-01-01",
+   "find": "Artículo 2 | Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar/imprimir?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://www.aguirreygreene.cl/que-es-el-principio-de-no-devolucion-y-cuando-te-protege-en-chile/",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266",
+   "find": "Artículo 4"
+  },
+  {
+   "url": "https://vlex.cl/vid/establece-disposiciones-refugiados-235233266",
+   "find": "tortura"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/leyes/ley-n-19-476/gdoc/",
+   "find": "Artículo 39 | Artículo 34 bis"
+  }
+ ],
+ "searches": [
+  "Ley Chile 21.325 Migración y Extranjería arts. 88 89 90 versiones",
+  "Ley 20.430 protección de refugiados Chile art. 4 versiones",
+  "\"Artículo 88\" \"Ley 21.325\" rechazo",
+  "\"Artículo 89\" \"Revocación imperativa\" migración",
+  "Decreto Ley 1.094 de 1975 Chile extranjería texto artículo expulsión condena",
+  "Decreto Ley 1094 Chile \"Artículo 15\" impedimentos ingreso",
+  "Decreto Ley 1094 Chile \"refugio\" \"Artículo 34\" refugiados",
+  "\"Artículo 15\" \"Decreto Ley 1094\" \"condenado\"",
+  "\"Decreto Ley 1094\" \"Artículo 62\" OR \"Artículo 63\" rechazo revocación permiso residencia",
+  "\"Artículo 39\" \"refugiado o asilado político\" \"no podrá ser expulsado\" Chile",
+  "\"Artículo 65\" \"Deben revocarse los siguientes permisos\" DL 1094",
+  "\"Artículo 15\" \"Decreto Ley 1094\" \"condenados\" ingreso",
+  "\"Artículo 34 bis\" \"refugiado\" Chile \"Convenciones internacionales\"",
+  "Ley 20.430 \"Artículo 2\" refugiado \"raza, religión, nacionalidad\"",
+  "Ley 20.430 \"Artículo 4\" \"no devolver\" OR refugio \"no podrá ser\"",
+  "\"Artículo 4\" \"20.430\" \"no será devuelto\" OR \"no proceda la expulsión\"",
+  "Ley 20.430 \"no devolución\" artículo 4 texto",
+  "\"artículo 4\" \"Ley N° 20.430\" refugiados",
+  "\"Artículo 4\" \"No Devolución\" refugiados Chile \"solicitante\"",
+  "\"No procederá la expulsión\" \"solicitante de la condición de refugiado\" \"vida o libertad personal peligren\" OR \"tortura\" 20.430",
+  "Ley 19.476 Chile 1990 artículo 39 refugio texto",
+  "Ley 19.476 Chile fecha publicación refugiados Decreto Ley 1094",
+  "Ley 20.430 deroga artículos decreto ley 1094 refugios",
+  "\"Artículo 15\" \"delitos comunes\" \"ley chilena\" Decreto Ley 1094",
+  "\"Artículo 15\" \"N° 6\" \"Decreto Ley 1094\" condenados simple delito",
+  "\"Artículo 65\" \"Deben revocarse\" DL 1094 \"Artículo 15\"",
+  "Decreto Ley 1094 \"Artículo 87\" expulsión \"N° 6 del artículo 15\"",
+  "Decreto Ley 1094 versiones modificaciones ley 2000 a 2020",
+  "Ley 20.507 Chile modifica Decreto Ley 1094 artículo 15",
+  "Chile refugiados 2015 procedimientos no devolución refoulement ACNUR"
+ ]
+}

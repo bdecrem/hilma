@@ -1,0 +1,427 @@
+{
+ "name": "forward-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 75 (22) y (23)",
+     "article": "Art. 75 (22), (23)",
+     "enacted": "1994-12-09",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 23.849 (Convención sobre los Derechos del Niño), Art. 3 (1)",
+     "article": "Art. 3(1)",
+     "enacted": "1990-09-06",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes",
+     "article": "General",
+     "enacted": "2005-07-10",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 de Migraciones, Arts. 3, 10, 29",
+     "article": "Arts. 3, 10, 29",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto 366/2025 (DNU)",
+     "article": "Artículo 29",
+     "kind": "amended",
+     "passage": "“ARTÍCULO 29.- Serán causas impedientes del ingreso y permanencia de extranjeros en el territorio nacional: a) la presentación ante la autoridad de documentación ... ” (Artículo sustituido; vigente desde el día de su publicación en el BO)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "what_changed": "Article 29 (impedimentos) was substituted by DNU 366/2025, published in the Boletín Oficial on 29-05-2025 and effective the same day; the expulsion-dispensation provision was reformulated so that, exceptionally, for humanitarian or family-reunification reasons the authority may dispense with the cancellation of residence and expulsion; the exclusions (serious crimes) and a special consideration of the length of uninterrupted stay were added. In addition, inciso ñ) was incorporated to artículo 23 (temporary residence) giving the category to a child under 18 (soltero, no emancipado) or adult with differentiated capacities of an Argentine national or of a permanent/temporary resident."
+    },
+    {
+     "date": "2024-12-10",
+     "instrument": "Decreto 1086/2024",
+     "article": " Reglamentación Ley 26.061",
+     "kind": "amended",
+     "passage": "“Modifícase la Reglamentación de la Ley N° 26.061”",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/317921/20241210",
+     "what_changed": "The regulatory text of Ley 26.061 was modified (incorporation into the regulation, published 10-12-2024); the law itself was not amended."
+    }
+   ],
+   "implementation_2023": "Rarely",
+   "implementation_2026": "Rarely",
+   "implementation_then_now": "No reliable shift documented. The start date rating is Rarely (no cites, no evidence). CAREF/UNICEF (project Mar 2023-Feb 2024) documented that child, adolescent and youth migration protection remains a gaped, under-resourced agenda (access to education, documentation for migrant/refugee/asylum-seeking children), while the Fundación DHI's 2025 informe documents a 'regresión legal, deshumanización y xenofobia' against migrants overall since 2025, reflecting stricter regularization and expulsion practice under DNU 366/2025 — no child-specific improvement or worsening can be quantified. Stay at Rarely in both dates, noting the evidence gap.",
+   "practice_sources": [
+    {
+     "title": "Niñas, niños y adolescentes migrantes en Argentina - UNICEF (project CAREF with UNICEF Argentina, Mar 2023-Feb 2024)",
+     "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Informe | Situación de los derechos de las personas migrantes en la Argentina (Fundación DHI, 18-07-2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dates of entry into force confirmed from Boletín Oficial publication. Article 3 and the Constitutional Arts. (75(22)/(23)) and Law 23.849 were not amended in the window (checked the amended Ley 26.061 list and the Ley 25.871 amendment list); the 2023 art. 29 text was reconstructed from the DNU's own citation of the then-current text ('haber sido condenado o estar cumpliendo condena...'), not by reading the 2023 version in force. Ley 26.061 itself is unchanged in this window; only its regulation was modified (Decreto 1086/2024).",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871 - MIGRACIONES (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Modificaciones a la Ley 25871 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican"
+    },
+    {
+     "title": "Decreto 366/2025 - Boletín Oficial (BO 29/5/2025)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Decreto 1086/2024 - Boletín Oficial (BO 10/12/2024)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/317921/20241210"
+    },
+    {
+     "title": "Niñas, niños y adolescentes migrantes en Argentina - UNICEF (CAREF, May 2024)",
+     "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina"
+    },
+    {
+     "title": "Informe | Situación de los derechos de las personas migrantes en la Argentina (Fundación DHI, 18-07-2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is roughly right on protection but the weight of its child-specific basis rests on legal sources that were in force in 2023 (Art. 23(h) operations for companions of children and sick/disabled persons, Ley 26.061); the C.D. A. v. Dirección Nacional de Migraciones (Sept 2022) ruling is already outside the window and is just cited as settled case law, and its citation of 'art. 29 ... suspension of expulsion for parent of a minor' is slightly imprecise (the expulsion-dispensation is the humanitarian/family-reunification dispensation, latter reversed/re-drafted by DNU 366/2025). Keeping it as starting point: Yes.",
+   "confidence": "medium",
+   "notes": "DNU 366/2025 (B.O. 29-05-2025) also substituted Arts. 6, 7, 8, 20, 22, 25, 29, 34, 35, 37 and 53 and derogated Arts. 81, 84 and 110; the family-reunification visa (inciso ñ) for children and disabled adult children of residents was newly added in the window, a material expansion of the child-protection coverage in Art. 23."
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 75, incisos 22 y 23",
+     "article": "Art. 75 (22), (23)",
+     "enacted": "1994-12-09",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Convención sobre la Eliminación de Todas las Formas de Discriminación contra la Mujer (CEDAW)",
+     "article": "General",
+     "enacted": "1985-01-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 de Migraciones, Art. 13",
+     "article": "Art. 13",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 26.485 de Protección Integral para Prevenir, Sancionar y Erradicar la Violencia contra las Mujeres, Art. 3",
+     "article": "Art. 3",
+     "enacted": "2009-04-14",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-10-23",
+     "instrument": "Ley 27.736 (Ley Olimpia)",
+     "article": "Art. 3, inciso d)",
+     "kind": "amended",
+     "passage": "“d) Que se respete su dignidad, reputación e identidad, incluso en los espacios digitales. (Inciso sustituido por art. 2° de la Ley N° 27736 B.O. 23/10/2023)”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-152155/actualizacion",
+     "what_changed": "Ley 26.485 was amended by Ley 27.736 (Ley Olimpia), published 23-10-2023: Art. 2 gained inciso h) on digital rights of women; Art. 3 inciso d) was replaced to add digital spaces to dignity/reputation/identity guarantees (and the Ley also modified Arts. 4, 5, 8 and others). The right to dignity for women is preserved, now with an express digital-dimension clause."
+    }
+   ],
+   "implementation_2023": "Rarely; Sometimes",
+   "implementation_2026": "Rarely; Sometimes",
+   "implementation_then_now": "No material shift documented. The starting rating is Rarely; Sometimes (no evidence cited). Practice for 2023-2026 rests on UNICEF/CAREF (Mar 2023-Feb 2024) on migrant-child protection (not gender-specific), the UN Women 2024 Perfil de País Argentina (21% denuncia among women who suffered gender violence in their lifetime — population-wide, not migrant-specific), and the Fundación DHI 2025 migration-rights informe (wide regression). No migrant-women-specific implementation data for either 2023 or 2026; the rating is held at Rarely; Sometimes for both, with the gap flagged.",
+   "practice_sources": [
+    {
+     "title": "Niñas, niños y adolescentes migrantes en Argentina - UNICEF / CAREF (May 2024)",
+     "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Informe | Situación de los derechos de las personas migrantes en la Argentina (Fundación DHI, 18-07-2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 26.485 art. 3 was read as amended (Ley 27.736 in force 23-10-2023); the text in force on 1 January 2023 was reconstructed as the pre-Ley 27.736 inciso d) (dignity, reputation and identity without the digital-space clause), confirmed by the replacement citation 'Inciso sustituido por art. 2° de la Ley N° 27736 B.O. 23/10/2023'. Art. 13 of Ley 25.871 was confirmed unmodified by the DNU 366/2025 or any other 2023-2026 norm (the amended Arts. were 6, 7, 8, 20, 22, 25, 29, 34, 35, 37, 53, none of which is Art. 13).",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 26485 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-152155/actualizacion"
+    },
+    {
+     "title": "Modificaciones a la Ley 26485 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26485-152155/normas-modifican"
+    },
+    {
+     "title": "Decreto 366/2025 - Boletín Oficial (BO 29/5/2025)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Niñas, niños y adolescentes migrantes en Argentina - UNICEF / CAREF (May 2024)",
+     "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina"
+    },
+    {
+     "title": "Informe | Situación de los derechos de las personas migrantes en la Argentina (Fundación DHI, 18-07-2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718"
+    }
+   ],
+   "starting_answer_concern": "The starting answer conflates domestic-violence protection (Ley 26.485) with migrant-women protection; Ley 26.485 is gender-protective generally, not migration-specific. It is not literally migration-specific law for vulnerable women migrants, and that should be noted — it is nonetheless in force in both dates and was not repealed. CEDAW (L2) is constitutional-rank per Art. 75(22).",
+   "confidence": "medium",
+   "notes": "The main 2023-2026 change is the digital-dignity amendment to Ley 26.485 Art. 3 by Ley 27.736 (2023-10-23); nothing was repealed and no other migration-gender special provision was added."
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2023": "No",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 75, inciso 23",
+     "article": "Art. 75 (23)",
+     "enacted": "1994-12-09",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 de Migraciones, Art. 23 (h)",
+     "article": "Art. 23 (h)",
+     "enacted": "2004-01-21",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto 366/2025 (DNU)",
+     "article": "Artículo 23, inciso ñ)",
+     "kind": "amended",
+     "passage": "“ñ) Reunificación familiar: ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; o ser cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario ... (Inciso incorporado por art. 6º del Decreto Nº 366/2025 B.O. 29/5/2025)”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "what_changed": "DNU 366/2025 incorporated inciso ñ to Artículo 23 (temporary residence): an Argentine national or a permanent/temporary resident's child (soltero, under 18, non-emancipated) or an adult with differentiated capacities, as a family reunification temporary-resident category. This is a disability-relevant new category not present in 2023; Artículo 23(h) (health-treatment residence for minors, disabled or sick persons and their companions) itself remains in force."
+    }
+   ],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Rarely",
+   "implementation_then_now": "2023: the starting rating is Does Not Apply (no express protection). 2026: the new inciso ñ is a protection on the books, but there is no documented practice evidence specific to migrants with disabilities for either period — the migration-rights regression documented by Fundación DHI (18-07-2025) and the CELS-Type denial of radicación to disabled persons are population-level, not migrant-specific. Rate Rarely in 2026 with low confidence, flagging the evidence gap rather than pretending the protection is established in practice.",
+   "practice_sources": [
+    {
+     "title": "Informe | Situación de los derechos de las personas migrantes en la Argentina (Fundación DHI, 18-07-2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "UNICEF/CAREF - Niñas, niños y adolescentes migrantes en Argentina (May 2024)",
+     "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Only the current consolidated text of Art. 23 was read; the 2023 text of Art. 23(h) was not directly read, but the text was not substituted by DNU 366/2025 and no other 2023-2026 norm modified it — only inciso ñ was added. The Constitutional Art. 75(23) is unchanged but was not read here.",
+   "sources_opened": [
+    {
+     "title": "TEXTO ACTUALIZADO - Ley 25871 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Modificaciones a la Ley 25871 (argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican"
+    },
+    {
+     "title": "Decreto 366/2025 - Boletín Oficial (BO 29/5/2025)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Informe | Situación de los derechos de las personas migrantes en la Argentina (Fundación DHI, 18-07-2025)",
+     "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718"
+    },
+    {
+     "title": "Niñas, niños y adolescentes migrantes en Argentina - UNICEF / CAREF (May 2024)",
+     "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina"
+    }
+   ],
+   "starting_answer_concern": "The starting answer correctly identifies Art. 23(h) (health-treatment residence) as the closest provision but understates that Art. 23(h) is health-treatment, not disability-specific; and it does not mention that DNU 366/2025 (May 2025) added inciso ñ to Art. 23 — the 'mayor con capacidades diferentes' of a resident — a disability-relevant category that did not exist on 1 January 2023. That is the actual change.",
+   "confidence": "low",
+   "notes": "Implementation evidence gap: no migrant-with-disabilities-specific practice sources were opened; ratings reflect the care with which the new category is expected to be applied and are not verified by practice data."
+  }
+ },
+ "meta": {
+  "turns": 31,
+  "calls": 33,
+  "searches": 11,
+  "reads": 22,
+  "out_tokens": 19245,
+  "peak_context": 54784,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 331
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTÍCULO 3 | ARTÍCULO 10 | ARTÍCULO 23 | ARTÍCULO 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 29. — Serán causas impedientes | ARTICULO 29. — Serán causas | ARTICULO 62"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 29 | ARTICULO 29 | ARTICULO 23"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "menor | suspensi"
+  },
+  {
+   "url": "https://www.unodc.org/cld/en/legislation/arg/ley_25.871_-_ley_de_migraciones/titulo_ii_-_capitulo_ii/articulo_29/articulo_29.html",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "reunificación familiar"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "admitir, excepcionalmente"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": "Artículo 29 | artículo 29 | Artículo 23"
+  },
+  {
+   "url": "https://www.abcpenal.com/inicio/judiciales/varios/ley-25871-migraciones",
+   "find": "Artículo 29"
+  },
+  {
+   "url": "https://www.pensamientopenal.com.ar/system/files/E%20book%20CSJN%20Migraciones%20Ley%2025871.pdf",
+   "find": "Artículo 29"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "Artículo 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "dispensar"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 13"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26485-152155/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-152155/actualizacion",
+   "find": "ARTÍCULO 3"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/317921/20241210",
+   "find": null
+  },
+  {
+   "url": "https://fundaciondhi.com.ar/post/informe-or-situacion-de-los-derechos-de-las-personas-migrantes-en-la-argentina-20250718",
+   "find": null
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/08/02.-Ninas-ninos-y-adolescentes-migrantes-en-Argentina.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.unicef.org/argentina/informes/ninias-ninios-adolescentes-migrantes-argentina",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Migraciones texto actualizado normas que modifican",
+  "DNU 366/2025 migraciones Ley 25.871",
+  "Ley 25.871 artículo 29 anterior 2023 expulsión menor suspensión",
+  "\"artículo 29\" ley 25.871 \"expulsión\" \"menor\" suspensión 2023",
+  "art. 29 Ley 25.871 \"razones humanitarias o de reunificación familiar\" nueva redacción 2025",
+  "Argentina menores migrantes protección 2024 2025 situación de niñez migrante informe",
+  "Ley 26.485 modificada 2023 2024 2025 Argentina violencia mujeres",
+  "Ley 26.485 artículo 3 \"a)\" \"life without violence\" cambios",
+  "mujeres migrantes Argentina violencia ejercicio de derechos 2024 informe",
+  "Argentina personas con discapacidad migrantes 2024 2025 informe integración",
+  "Ley 26.061 modificaciones 2023 2024 2025 Argentina"
+ ]
+}

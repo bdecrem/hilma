@@ -1,0 +1,201 @@
+{
+ "name": "forward-chile-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2023-02-03",
+     "instrument": "Ley 21.542 (constitutional reform), Constitución Política art. 32 N° 21 and transitory provision 53",
+     "article": "art. 32 N° 21, final paragraph; disposición quincuagésima tercera transitoria",
+     "kind": "amended",
+     "what_changed": "Lets the President deploy the Armed Forces to protect border areas, 'sujeta a ... las reglas del uso de la fuerza que se fijen al efecto'. This creates the deployment and its powers. It does not prohibit force to prevent entry.",
+     "relied_on": [
+      "E1",
+      "P12"
+     ]
+    },
+    {
+     "date": "2023-02-20",
+     "instrument": "Decreto con fuerza de ley N° 1 de 2023 (Interior), para el resguardo de las áreas de zonas fronterizas",
+     "article": "arts. 1, 3, 10, 11",
+     "kind": "new_instrument",
+     "what_changed": "New rules on force for the forces guarding border areas. Art. 10(b) allows force 'solo cuando sea estrictamente necesaria para cumplir el deber' of guarding the border areas. Art. 11 sets graduated rules (deterrent deployment, smoke/gas, non-lethal weapons, warning shots). Force is regulated and allowed for border protection, not prohibited, so the q9 answer stays No.",
+     "relied_on": [
+      "E2",
+      "P6",
+      "own read of https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1189483"
+     ]
+    },
+    {
+     "date": "2023-02-24",
+     "instrument": "Decreto 78 de 2023 (Interior), extended repeatedly (e.g. Decreto 139, published 24.05.2023)",
+     "article": "Artículo primero",
+     "kind": "new_instrument",
+     "what_changed": "Puts DFL 1/2023 powers into effect in northern border areas 'con el propósito de contribuir en el control migratorio'. It contains no prohibition of force.",
+     "relied_on": [
+      "E3",
+      "P13"
+     ]
+    },
+    {
+     "date": "2023-04-10",
+     "instrument": "Ley 21.560 (Naín-Retamal), Código Penal art. 10 N° 6; Código Procesal Penal art. 7",
+     "article": "CP art. 10 N° 6 paras 3-6",
+     "kind": "amended",
+     "what_changed": "Adds a legal presumption of rational use of means when officers, including Armed Forces in 'resguardo de fronteras', repel an aggression with arms. This widens protection for officers who use force and adds no prohibition.",
+     "relied_on": [
+      "E4",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The starting answer (1 Jan 2023) is No: Ley 21.325 art. 21 (due process), whose text is unchanged, says nothing on force at entry. The 2023 instruments regulate force at the border rather than prohibit it. DFL 1/2023 art. 10(b) allows force 'solo cuando sea estrictamente necesaria para cumplir el deber' of guarding border areas, and art. 11 lists graduated means (Rules 1-7), including non-lethal weapons. Nothing prohibits force as a means of preventing entry, so the answer is No on both dates and implementation Does Not Apply.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  },
+  "q11": {
+   "question_id": 11,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "events": [
+    {
+     "date": "2023-02-03",
+     "instrument": "Ley 21.542 (constitutional reform), Constitución Política art. 32 N° 21",
+     "article": "art. 32 N° 21; disposición quincuagésima tercera transitoria",
+     "kind": "amended",
+     "what_changed": "Sets the constitutional basis for military border protection, subject to 'las reglas del uso de la fuerza que se fijen al efecto'. It enables the DFL but sets no lethal-force rule itself.",
+     "relied_on": [
+      "E1",
+      "P12"
+     ]
+    },
+    {
+     "date": "2023-02-20",
+     "instrument": "Decreto con fuerza de ley N° 1 de 2023 (Interior), para el resguardo de las áreas de zonas fronterizas",
+     "article": "art. 10 (d) gradualidad; art. 11 Regla Nº 8",
+     "kind": "new_instrument",
+     "what_changed": "Before: no rule on lethal force at the border. After: Regla Nº 8 lets forces guarding border areas 'Usar armas de fuego como último recurso ... y sólo en el caso de enfrentamiento con personas que utilicen o se apresten a utilizar armas de fuego u otras armas letales, o pongan en peligro, de algún otro modo, la vida de otras personas, y no pueda reducirse o detenerse a la persona aplicando medidas menos extremas'. This rules out lethal force merely to stop an entry. The text is in force 20-FEB-2023 ('Versión: Única'), so it covers 1 Jan 2026.",
+     "relied_on": [
+      "P6",
+      "own read of https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1189483"
+     ]
+    },
+    {
+     "date": "2023-04-10",
+     "instrument": "Ley 21.560, Código Penal art. 10 N° 6",
+     "article": "art. 10 N° 6 paras 3-6",
+     "kind": "amended",
+     "what_changed": "Presumes rational use of means when officers (including those 'resguardo de fronteras', CPP art. 7) repel 'una agresión que pueda afectar gravemente su integridad física o su vida o las de un tercero'. It still requires an aggression, so it does not authorise lethal force merely to prevent entry. It touches the indicator but does not undo the DFL rule.",
+     "relied_on": [
+      "E4",
+      "P10"
+     ]
+    },
+    {
+     "date": "2024-01-31",
+     "instrument": "Practice: Army patrol at Cariquima control, Colchane (The Clinic, 1 Feb 2024)",
+     "article": "DFL 1/2023 art. 11",
+     "kind": "practice",
+     "what_changed": "Soldiers fired two shots at a van carrying 17 undocumented migrants that evaded the control. The shots hit the bumper and a tyre, and no one was injured. The regional delegate said the driver 'puso en riesgo a los efectivos militares'. This is an instance of firearms used at an entry point, evidence on implementation.",
+     "relied_on": [
+      "own read of https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/"
+     ]
+    }
+   ],
+   "reason": "On 1 Jan 2023 the answer was No (starting answer: Ley 21.325 art. 21 says nothing on lethal force). From 20 Feb 2023, DFL 1/2023 art. 11 Regla Nº 8 lets the forces guarding border areas use firearms only 'como último recurso' and 'sólo' against persons who use or are about to use lethal weapons or 'pongan en peligro ... la vida de otras personas'. That bars lethal force as a mere means of stopping entry, the same kind of rule the MRD coded Yes for Peru and Colombia. Scope: it binds the Armed Forces and police deployed under art. 32 N° 21 in the delimited border areas (Decreto 78/2023, extended continuously), not every border officer everywhere. Implementation Usually: the press found no reported migrant deaths from military fire, but there were shots at a migrant van at Colchane in 2024 and a riot shotgun was used in Oct 2025. The evidence is press only, with no INDH or UN finding read.",
+   "packet": "enough",
+   "missing": "Ombudsman/INDH or UN reporting on use of force at the northern border 2023-2025, which would firm up the implementation rating. Text of Decreto 269/2025 confirming the deployment was in force on 1 Jan 2026 (the DFL itself remains in force regardless).",
+   "confidence": "medium"
+  },
+  "q13": {
+   "question_id": 13,
+   "answer_2026": "Yes, the national law provides exemption",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-06-15",
+     "instrument": "Ley 21.577 (crimen organizado), Código Penal art. 411 octies",
+     "article": "art. 1 N° 11 (CP art. 411 octies incisos 2, 3 and final)",
+     "kind": "amended",
+     "what_changed": "Replaces the special investigative techniques (interception, covert recording) for trafficking/smuggling offences with references to CPP Párrafo 3° bis. It does not touch the position of victims or any exemption.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, Ley 20.430 art. 6; Ley 21.325 art. 131",
+     "article": "art. 1 N° 3 (Ley 20.430 art. 6) and art. 2 (Ley 21.325 art. 131)",
+     "kind": "amended",
+     "what_changed": "Renames Ley 20.430 art. 6 from 'No Sanción por Ingreso Clandestino y Residencia Irregular' to 'Refugio y Residencia Irregular', deletes its second inciso, and widens reconducción at the border. This concerns asylum seekers' irregular entry, not the trafficking/smuggling provisions the starting answer cites, so the coded answer is unchanged.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The starting answer (Yes, citing Ley 20.507, CP arts. 411 bis-octies, CPP art. 78 bis, Decreto 42/2005 and Ley 21.325 arts. 7 and 13) stands. In the window, only art. 411 octies (investigative techniques, Ley 21.577) and Ley 20.430 art. 6 (refugee non-sanction clause, Ley 21.655) were amended, and neither changes a cited protection of victims. The Ley 20.507 text shown (CPP art. 78 bis: 'El Ministerio Público adoptará las medidas necesarias ... tendientes a asegurar la protección de las víctimas') and Ley 21.325 art. 7 are unchanged. Concern about the starting answer, not a change: none of the cited texts contains an express non-punishment clause, and a 2025 academic article (P11) treats non-penalisation as an unwritten 'principio'. Implementation stays Usually. The 2025 US TIP report says 'Chilean law expressly prohibited the deportation of identified trafficking victims' but recommends to 'Actively screen for trafficking victims among vulnerable migrant groups', which reports no penalisation but shows an identification gap. That evidence covers trafficking victims only, not smuggled migrants.",
+   "packet": "thin",
+   "missing": "A pre-2024 consolidated version of Ley 20.430 art. 6 (only the amending act was shown). The text of Ley 21.325 art. 9 (claimed 'no criminalización' clause), which was not shown. Practice evidence on smuggled migrants' prosecution in 2023-2025 (Fiscalía/Defensoría data).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 106,
+  "out_tokens": 9609,
+  "tokens": {
+   "input": 1236,
+   "output": 9609,
+   "cache_read": 641745,
+   "cache_write": 85878
+  },
+  "cost_usd": 1.0037
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+   "find": "Uso de la fuerza. | armas de fuego | letal | gradualidad | proporcionalidad"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+   "find": "Artículo 10º.- | Artículo 11º.- | Artículo 9º.-"
+  },
+  {
+   "url": "https://www.elmostrador.cl/noticias/pais/2023/02/21/el-decreto-del-gobierno-para-la-movilizacion-de-ff-aa-en-la-frontera-control-de-identidad-reglas-en-el-uso-de-la-fuerza-y-disparos-de-advertencia/",
+   "find": "artículo 11 | arma | letal | advertencia | último recurso"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1189483",
+   "find": "Regla N° 8 | Regla Nº 8 | último recurso | Artículo 10 | Principio de necesidad"
+  },
+  {
+   "url": "https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/",
+   "find": "disparos | heridos | migrantes | Reglas de Uso | investigación"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/chile/",
+   "find": "penaliz | unlawful acts | forced to commit | screen | deport"
+  }
+ ],
+ "searches": [
+  "\"zonas fronterizas\" DFL 1 2023 \"Artículo 11\" uso de la fuerza armas de fuego \"último recurso\"",
+  "INDH informe frontera norte Fuerzas Armadas migrantes uso de la fuerza disparos Colchane 2024 2025"
+ ]
+}

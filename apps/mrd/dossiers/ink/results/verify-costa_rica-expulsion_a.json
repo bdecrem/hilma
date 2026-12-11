@@ -1,0 +1,163 @@
+{
+ "name": "verify-costa_rica-expulsion_a",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 47,
+    "protection_verdict": "confirmed",
+    "protection_answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+    "protection_reason": "Read Ley 8764 arts. 70, 129(4) & (9), 13(17), 186-187, 122 and 94(12) in the consolidated SCIJ text. Art. 70 bars legal permanence only where the foreigner 'has served a sentence for an intentional crime (delito doloso) in the last ten years' (provided the offence is recognized in Costa Rican law). Art. 129(4) cancels residence in the cases of art. 70; art. 129(9) cancels it for persons whose antecedents/actions threaten 'seguridad y orden públicos'; art. 13(17) authorises cancellation by reasoned resolution when linked to intentional criminal acts; art. 186 expulsion requires the person's activities to compromise peace/public security; art. 187 sets a 10-year (25-year for intentional crimes against minors or violence against women/disability/elders) re-entry bar; art. 122 restricts expulsion of refugees to security/public order after procedure. Negligent offences, misdemeanours and administrative fines (e.g. art. 33 overstay fine) are not cancellation grounds; separate grounds like unauthorized work (art. 129(8)) are not conviction-related. This matches 'only major convictions (e.g., criminal offenses)' rather than 'any conviction'. Note art. 129(9) is broader than conviction alone (any security-threatening antecedent) but still not a minor-offence rule.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Press reports describe DGME expelling lawful residents who served sentences for intentional sexual offences against minors and drug trafficking (El Observador 2021 intento de femicidio; CR Hoy/Que Torta 2026: four Nicaraguans expelled with 25-year bans after convictions), plus a 2026 removal flight of ~40 and ~2,300/861 removals in 2026. No reports of cancellation for minor or administrative offences. The deportation/expulsion practice is about the same people (foreigners with legal permanence/residence status). No court found status loss for misdemeanours. Ratings: Usually, medium confidence; evidence is press, not ombudsman/court findings.",
+    "read": [
+     {
+      "title": "Ley 8764 (Ley General de Migración y Extranjería)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Q47 evidence - El Observador",
+      "url": "https://observador.cr/costa-rica-expulsa-extranjero-tras-cumplir-pena-por-intento-de-femicidio/"
+     },
+     {
+      "title": "Q47 evidence - Que Torta (2026 expulsions)",
+      "url": "https://quetortacr.com/expulsados-por-abusos-a-menores-y-drogas/"
+     }
+    ]
+   },
+   {
+    "question_id": 49,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 arts. 6(6), 31 (chapeau and item 9) and 65, Refugee Regulation art. 14 (as amended by 44501-MGP) and art. 17 in the consolidated text, plus Constitution art. 31. Art. 6(6) makes it a state duty to guarantee asylum to every person who 'faces a danger of being subjected to torture' or cannot return to another country where their life is at risk. Art. 31(9) bars expulsion, deportation or rejection of asylum seekers/refugees to any country 'where their right to life is at risk'. Regulation art. 14 (as reformed) gives applicants 'protection against return and the same guarantees as a recognised refugee'; art. 17 extends non-refoulement to apátridas and asilados. Constitution art. 31 and directly applicable treaties (CAT ratified 1993, art. 3; ICCPR art. 7; ACHR art. 5; Const. art. 7) cover the no-return-to-torture bar for all migrants, not only refugees (Ley 7135 art. 2(a) makes them enforceable via amparo/habeas corpus). Regulation art. 100 requires the refugee commission to be trained on torture survivors. The statute spells out the ban for asylum seekers/refugees; for all migrants the ban rests on Const. arts. 7/31 and directly applicable CAT/ICCPR/ACHR — sufficient for a Yes.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is about the same people the protection covers (asylum seekers/refugees) and is practice, not regulation: the 2025 Feb US deportee episode (~200 persons incl. 81 children) with the Sala Constitucional's Voto 2025-019485 finding rights violations, the Defensoría's torture-prevention mechanism finding hidden detention, withheld documents and weak legal assistance, and the April 2026 warning that a new US deal (up to 25 deportees/week) could undermine non-refoulement. Costa Rica holds ~234,000 people in need of international protection without systematic returns; the failures are documented but exceptional, not systematic. Usually is the MRD's usual answer for law honoured with known gaps, with the caveat that the deportee episodes are serious and unresolved.",
+    "read": [
+     {
+      "title": "Ley 8764 (Ley General de Migración y Extranjería) arts. 6(6), 31, 65",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas arts. 14, 17",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Tico Times - NPM warning on US deportation deal",
+      "url": "https://ticotimes.net/2026/04/02/costa-rica-oversight-body-warns-u-s-deportation-deal-could-trigger-rights-violations"
+     },
+     {
+      "title": "Voto 2025-019485 (Sala Constitucional)",
+      "url": "https://revistasalacons.poder-judicial.go.cr/images/2025/PDF/Voto_nro_2025-019485.pdf"
+     }
+    ]
+   },
+   {
+    "question_id": 51,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Constitution art. 31 (territory as asylum for the politically persecuted; no expulsion to the persecuting country), Ley 8764 arts. 106 (refugee definition adding gender), 115 (refugees/asylum seekers may not be deported to the country of origin where fears of persecution exist, for race, religion, nationality, gender, membership of a particular group, or political opinions), 116 (asylum claim suspends extradition), 31(9), and 114-116, plus Refugee Regulation arts. 14 (applicants enjoy protection against return) and 134 (every authority that learns of a wish to claim asylum must respect non-refoulement). Art. 65 adds that rejection at the border must fully observe Const. art. 31. 1951 Convention/1967 Protocol (art. 33) and ACHR art. 22(8) are directly applicable (Const. art. 7). Protection covers recognised refugees and asylum seekers (including at the border), not unspecified other migrants; the option 'Yes' fits.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence is about the same population (asylum seekers/refugees): Costa Rica retains ~234,000 people in need of international protection (mostly Nicaraguan) and does not systematically return claimants; ~178,000 claims pending in 2025; Decree 44501 (2024) restored asylum-seeker guarantees after the Sala Constitucional struck the 2022 exit-withdrawal rule. Known gaps: Feb. 2025 US deportees — HRW/CEJIL reported some were returned home without a non-refoulement assessment and asylum requests not processed; the Sala Constitucional found violations in Voto 2025-019485; and the IACHR granted precautionary measures in 2024 to a Nicaraguan whose extradition Costa Rica sought while his claim was pending. That is Usually with gaps rather than Rarely/Effectively Never.",
+    "read": [
+     {
+      "title": "Constitution art. 31",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 arts. 106, 115, 116",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Refugiados arts. 14, 134",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Tico Times - NPM warning",
+      "url": "https://ticotimes.net/2026/04/02/costa-rica-oversight-body-warns-u-s-deportation-deal-could-trigger-rights-violations"
+     }
+    ]
+   },
+   {
+    "question_id": 53,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 arts. 6(6), 31(9) and 94(12) plus Refugee Regulation art. 14 and Immigration Regulation definitions. Art. 31(9) bars expulsion/deportation/rejection of asylum seekers and refugees to any country, origin or not, 'where their right to life is at risk'. Art. 6(6) (migration policy) requires guaranteeing asylum to anyone who cannot return to another country 'where their life is at risk', in line with ratified instruments. Art. 94(12) authorises special categories for 'humanitarian reasons' per international instruments; the Immigration Regulation defines a humanitarian reason as a 'high degree of vulnerability in detriment of [the person's] condition as a human being'. ACHR art. 22(8) (no deportation where life or liberty is at risk) and ICCPR arts. 6-7 apply directly (Const. art. 7). Art. 31(9) is limited to asylum seekers/refugees; for other migrants the ban rests on art. 6(6), art. 94(12) and directly applicable treaties — sufficient for a Yes.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence concerns the same population (people at risk/asylum seekers): retention of ~234,000 protection cases, the humanitarian and temporary special categories (including the 2026 complementary temporary special category for pending/denied Nicaraguan/Cuban/Venezuelan/Colombian claimants), plus the documented Feb. 2025 episode (200 US deportees held without individualised review; defensive assessment; Sala Constitucional found rights violations) and the 2026 NPM warning that a new deal could breach non-refoulement if no individualized review is provided. General retention with documented exceptional failures = Usually, not Rarely/Effectively Never.",
+    "read": [
+     {
+      "title": "Ley 8764 arts. 6(6), 31(9), 94(12)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Refugiados art. 14",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     },
+     {
+      "title": "Tico Times - NPM warning on deportation deal",
+      "url": "https://ticotimes.net/2026/04/02/costa-rica-oversight-body-warns-u-s-deportation-deal-could-trigger-rights-violations"
+     },
+     {
+      "title": "CEJIL - report on US deportees",
+      "url": "https://cejil.org/en/press-releases/costa-rica-new-report-exposes-human-rights-violations-against-migrants-expelled-from-the-u-s-and-warns-this-cannot-happen-again/"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "out_tokens": 5395,
+  "peak_context": 42536,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 82
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "artículo 70 | artículo 129 | artículo 186 | artículo 187 | artículo 115 | artículo 116 | artículo 6 | artículo 13 | artículo 31 | artículo 65 | artículo 94 | artículo 106"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 70 | ARTÍCULO 94 | ARTÍCULO 115 | ARTÍCULO 116 | ARTÍCULO 122 | ARTÍCULO 129 | ARTÍCULO 186 | ARTÍCULO 187"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "17) Cancelar | ARTÍCULO 106"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "artículo 14 | artículo 17 | artículo 59 | artículo 100 | artículo 134"
+  },
+  {
+   "url": "https://ticotimes.net/2026/04/02/costa-rica-oversight-body-warns-u-s-deportation-deal-could-trigger-rights-violations",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Costa Rica US deportees CATEM Sala Constitucional 2025-019485 200 migrants",
+  "CR Hoy Migración expulsa cuatro extranjeros delitos sexuales narcotráfico 2026"
+ ]
+}

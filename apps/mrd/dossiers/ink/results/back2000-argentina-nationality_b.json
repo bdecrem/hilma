@@ -1,0 +1,591 @@
+{
+ "name": "back2000-argentina-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply",
+     "basis": "On 1 Jan 2000 there was no written provision granting dual nationality: Ley 22.439 (1981) did not regulate nationality; Ley 346 (1869, arts 10-11 as amended by Ley 24.533/1995 and Ley 24.951/1998) dealt with naturalization without expressly requiring loss of origin nationality, and the Padilla ruling (Fallos 330:1436, 10-4-2007) did not yet exist. Thin sourcing: no practice evidence of any kind."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Does Not Apply",
+     "basis": "Same position as 2000: Ley 25.871 (2004) does not regulate dual nationality; constitutional art 20 and Ley 346 (as amended) remained silent on dual nationality; the Supreme Court ruling of 2007 was still to come. No practice evidence documented."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Usually",
+     "basis": "By 2010 the ruling 'Padilla, Miguel M. s/Presentación' (Fallos 330:1436, 10-4-2007) was binding: obtaining a nationality different from that of origin is admissible; a person may opt for Argentine nationality or naturalize without losing that of origin. Ley 346 (arts 2, 10/11) prescribes naturalization for all extranjeros without requiring renunciation. No quantitative dual-nationality statistics were found; the ruling is read only second-hand, so the implementation rating is low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Usually",
+     "basis": "Same law and same 2007 ruling; Ley 346 arts 2, 10-11 (as amended by Ley 26.774/2012) continue to regulate naturalization without loss of origin nationality. No quantitative practice evidence found; low confidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional Argentina (1994 reform)",
+     "article": "Art. 20 (foreigners enjoy all civil rights of citizens)",
+     "role": "other_in_force",
+     "in_force": "1994-12-22 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley de Ciudadanía y Naturalización N° 346",
+     "article": "Arts. 2, 10-11 (naturalization; carta de ciudadanía)",
+     "role": "other_in_force",
+     "in_force": "1869-10-01 to today (arts 10-11 amended by Ley 24.533/1995 and Ley 24.951/1998; identity provisions by Ley 26.774/2012)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Arts. 17, 61",
+     "role": "cited",
+     "in_force": "2004-01-20 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2007-04-10",
+     "instrument": "Corte Suprema de Justicia de la Nación (Fallos 330:1436)",
+     "article": "Art. 10/11 Ley 346 (interpretation)",
+     "kind": "ruling",
+     "what_changed": "CSJN ruled 'Padilla, Miguel M. s/ Presentación': obtaining a nationality different from that of origin is perfectly admissible; a person can opt for Argentine nationality or naturalize Argentina without losing that of origin; rejects renunciation of native Argentine nationality.",
+     "url": "https://www.cij.gov.ar/https://cij.gov.ar/d/doc-2272.pdf",
+     "passage": null
+    },
+    {
+     "date": "2012-11-02",
+     "instrument": "Ley N° 26.774",
+     "article": "Arts. 1-4, 8 of Ley 346 (gender identity/identity registration)",
+     "kind": "amended",
+     "what_changed": "Amended Ley 346 (and several other laws) on identity/gender registration; no material change to the naturalization/dual-nationality regime.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+     "passage": null
+    },
+    {
+     "date": "2005-11-11",
+     "instrument": "Resolución N° 1608 / Registro Nacional de las Personas",
+     "article": "Carta de ciudadanía (modelo)",
+     "kind": "practice",
+     "what_changed": "New model of carta de ciudadanía approved; non-substantive for the dual-nationality right.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+     "passage": null
+    }
+   ],
+   "repealed_search": "Not applicable — 2020 answer is not the lowest option; no protection was repealed or narrowed in 2000-2020. The pre-2007 regime was silent (no protection); that gap is recorded as the change.",
+   "rulings": [
+    {
+     "court": "Corte Suprema de Justicia de la Nación",
+     "reference": "Padilla, Miguel M. s/ Presentación (Fallos 330:1436)",
+     "date": "2007-04-10",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "none found",
+     "url": "http://www.semanariojuridico.info/jurisprudencia/archive/1660/"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Doble nacionalidad — Argentina (Gobierno de Argentina/Migraciones)",
+     "url": "https://www.argentina.gob.ar/migraciones/doble-nacionalidad",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Reseña: Padilla Miguel M. s/ Presentación (Jur. 1610, 31/05/2007) — Semanario Jurídico",
+     "url": "http://www.semanariojuridico.info/jurisprudencia/archive/1660/",
+     "year": 2007,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 346 text as in force 2000/2005 reconstructed from the amendment history (Ley 24.533/1995, Ley 24.951/1998, Ley 26.774/2012); the actual 2000-2004 consolidated text was not directly read. Padilla ruling dated from the Poder Judicial citation (10-4-2007) and Semanario Jurídico (31-05-2007); the Semanario Jurídico gave only a summary, so the ruling itself was not read in full. No quantitative practice evidence for 2000-2010; implementation rating is low confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 346 — Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Ley 346 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 — Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican"
+    },
+    {
+     "title": "Padilla Miguel M. s/ Presentación — Semanario Jurídico reseña",
+     "url": "http://www.semanariojuridico.info/jurisprudencia/archive/1660/"
+    },
+    {
+     "title": "Doble nacionalidad — Argentina",
+     "url": "https://www.argentina.gob.ar/migraciones/doble-nacionalidad"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 citation for q71 quotes the 2007 Padilla ruling, which is what the 2020 answer rests on — the starting answer is consistent for 2010-2020. But the MRD rates implementation 'Effectively Always' with no evidence; a documented-practice rating would be lower ('Usually' at most).",
+   "confidence": "low",
+   "notes": "Citation: Ley 346 (Arts. 2, 10, 11) — naturalization for all extranjeros without express renunciation of origin nationality — plus CSJN ruling 'Padilla, Miguel M. s/Presentación' (Fallos 330:1436, 10-4-2007) stating that obtaining a nationality different from that of origin is perfectly admissible and that a person can opt for Argentine nationality or naturalize Argentina without losing that of origin; Constitución art 20 (foreigners possess all civil rights of citizens)."
+  },
+  "q133": {
+   "question_id": 133,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Rarely",
+     "basis": "Argentina was governed by Ley 22.439 (1981), whose art 21 (regularization via 'residencia precaria') and art 22 (residencia precaria when expulsion is not immediately possible) make regularization possible. Thin practice: no solid statistics found; rate low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 (in force 20-01-2004) in force: art 17 (Estado proveerá medidas tendientes a regularizar la situación migratoria) and art 61 (intimación a regularizar; the 30-day period was set by Decreto 616/2010, in force May 2010). Patria Grande (Decreto 578/2005, June 2005) was still to be operationalized; no solid regularization statistics for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 in force + Decreto 616/2010 (30-day window + 30-day extension) + Patria Grande program (Decreto 578/2005): ~423,697 Mercosur migrants started regularization 2006-2008 (~300,000 by Nov 2006). Documented practice, though uneven (CELS documents ~10,000 expulsions/year)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 arts 17 and 61 still in force until DNU 70/2017 (30-01-2017); arts 17 and 61 unchanged. Practice documented: regularizations continued but enforcement expanded (DNU 70/2017, summary expulsion procedure) and CELS documented ~10k expulsions/year; programs uneven."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley General de Migraciones y de Fomento de la Inmigración N° 22.439",
+     "article": "Arts. 21-22 (residencia precaria for regularization)",
+     "role": "predecessor",
+     "in_force": "1981-03-16 to 2004-01-20",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 17 (regularizar) and Art. 61 (intimar a regularizar)",
+     "role": "cited",
+     "in_force": "2004-01-20 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Reglamentario N° 616/2010",
+     "article": "Art. 61 (regularización; 30 días +30)",
+     "role": "other_in_force",
+     "in_force": "2010-05-03 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 578/2005",
+     "article": "Programa Normalizador Patria Grande",
+     "role": "other_in_force",
+     "in_force": "2005-06-02 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-20",
+     "instrument": "Ley de Migraciones N° 25.871 (sancionada el 17-12-2003)",
+     "article": "Arts. 17 y 61",
+     "kind": "enacted",
+     "what_changed": "Replaced Ley 22.439 (1981): art 17 makes the State provide measures to regularize migratory situation; art 61 instructs INM to intimate to regularize under peremptory period.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "passage": "ARTICULO 17. — El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros."
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto Reglamentario N° 616/2010",
+     "article": "Art. 61",
+     "kind": "enacted",
+     "what_changed": "Approved the regulation of Ley 25.871; art 61 sets 30-day regularization window + 30-day extension.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+     "passage": "ARTICULO 61.- Cuando se verifique que un extranjero hubiere desnaturalizado los motivos que autorizaron su ingreso al territorio argentino o permaneciera en éste vencido el plazo de permanencia acordado, la DIRECCION NACIONAL DE MIGRACIONES lo intimará a fin de que, en un plazo que no exceda de TREINTA (30) días, se presente a regularizar su situación migratoria..."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU N° 70/2017",
+     "article": "Ley 25.871 (expulsión, retención, procedimiento sumarísimo)",
+     "kind": "amended",
+     "what_changed": "Amended Ley 25.871 (new art 20 bis, art. 29 amendments, summary expulsion procedure, art 70 replacement). Arts 17 and 61 unchanged; effectively tightened enforcement.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+     "passage": "ARTÍCULO 20 bis.- En caso de interposición de recursos administrativos o judiciales contra medidas de declaración de irregularidad, la autoridad de aplicación podrá otorgar un “permiso de permanencia transitoria”..."
+    },
+    {
+     "date": "2005-06-02",
+     "instrument": "Decreto N° 578/2005",
+     "article": "Programa Normalizador Patria Grande",
+     "kind": "practice",
+     "what_changed": "Instructs Dirección Nacional de Migraciones to implement Patria Grande for regularization of Mercosur and associated-state migrants; ~423,697 applications by 2006-2008.",
+     "url": "https://www.migraciones.gob.ar/pdf_varios/estadisticas/Patria_Grande.pdf",
+     "passage": null
+    }
+   ],
+   "repealed_search": "Not applicable — 2020 answer 'Yes' is not the lowest option; no protection was repealed. The 1981 regime (Ley 22.439) provided a regularization channel ('residencia precaria', arts 21-22) and was replaced in 2004 by Ley 25.871, which preserved regularization under arts 17 and 61.",
+   "rulings": [
+    {
+     "court": "Cámara Contencioso Administrativo Federal",
+     "reference": "Centro de Estudios Legales y Sociales y Otros c/ EN-DNM s/ Amparo Ley 16.986 (Expte. 3061/2017)",
+     "date": "2018-03-22",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "none found",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CELS — Situación de los derechos humanos de las personas migrantes (América Latina, Argentina)",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2016,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Velásquez, Vélez — Regularización Migratoria en el Mercosur: Evidencia del Programa Patria Grande en Argentina (CINVE/UNEz 2013)",
+     "url": "https://cinve.org.uy/wp-content/uploads/2013/06/Velazquez_Cecilia_Patria_Grande_CNEPE2013.pdf",
+     "year": 2013,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "Infobae — Elogian al plan Patria Grande como ejemplo mundial (2006)",
+     "url": "https://www.infobae.com/2006/11/11/285906-elogian-al-plan-patria-grande-como-ejemplo-mundial/",
+     "year": 2006,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 22.439 cited from original text (1981); Ley 25.871 art 61 reconstructed from InfoLeg version history (the 2020 version was the original 2004 text); Decreto 616/2010 art 61 read in full. Patria Grande figures (423,697 applications 2006-2008) are sourced from academic/UNEz literature, second-hand for 2006-2008.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 — Texto actualizado (ex. arts. 17, 61)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Ley 25.871 — Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican"
+    },
+    {
+     "title": "Ley 25.871 — Texto original (arts. 61)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 70/2017 — Texto boletín oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    },
+    {
+     "title": "Decreto 138/2021 — Boletín oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305"
+    },
+    {
+     "title": "Ley 22.439 — Texto original (arts. 21, 22)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Decreto Reglamentario 616/2010 — Texto original (art. 61)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (Yes, Usually; Rarely) is consistent for 2020. The MRD singled out that its own implementation rating splits across sources; not a legal error.",
+   "confidence": "medium",
+   "notes": "Citation: Ley de Migraciones N° 25.871, art. 17 (El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros) and art. 61 (intimación a regularizar). Pre-2004: Ley 22.439 arts 21-22 (residencia precaria for regularization). Regulation Decreto 616/2010 art 61 sets 30-day window + 30-day extension. Practice: Patria Grande (Decreto 578/2005, 2006) regularized ~423,697 Mercosur migrants 2006-2008."
+  },
+  "q137": {
+   "question_id": 137,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 346 (as amended by Ley 24.533/1995 and Ley 24.951/1998) governs naturalization for all extranjeros ≥18 with 2 years continuous legal residence; no explicit stateless category but the regime covers stateless migrants by universal wording. Constitución art 20 guarantees all civil rights. No stateless-specific practice documented; thin sourcing."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Same law (Ley 25.871 2004 did not touch naturalization; Ley 346 unchanged). No stateless-specific practice documented; no Ley 27.512 (2021→2022) yet — protection relies solely on Ley 346 + Constitución art 20."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 346 (arts 2, 10-11) + Constitución art 20; no explicit stateless category existed until Ley 27.512 (2022, post-2020). Practice data specific to stateless naturalization is not documented; naturalization traffic under Ley 346 was routine."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same regime as 2010; Ley 346 only materially amended in gender identity (Ley 26.774/2012); no census/administrative practice documented for stateless naturalization."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional Argentina (1994 reform)",
+     "article": "Art. 20 (foreigners possess all civil rights of citizens)",
+     "role": "other_in_force",
+     "in_force": "1994-12-22 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley N° 346 de Ciudadanía y Naturalización",
+     "article": "Arts. 2, 7, 10-11 (naturalization; free carta de ciudadanía)",
+     "role": "cited",
+     "in_force": "1869-10-01 to today (arts 10-11 amended by Ley 24.533/1995 and Ley 24.951/1998; identity provisions by Ley 26.774/2012)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871 (Ley de Migraciones)",
+     "article": "Art. 17 (regularization)",
+     "role": "other_in_force",
+     "in_force": "2004-01-20 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1995-09-14",
+     "instrument": "Ley N° 24.533",
+     "article": "Arts. 10, 11 Ley 346",
+     "kind": "amended",
+     "what_changed": "Substituted arts 10 and 11 of Ley 346 (adjudication of carta de ciudadanía). Note: 1995, before 2000 — recorded for completeness only.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+     "passage": null
+    },
+    {
+     "date": "1998-04-15",
+     "instrument": "Ley N° 24.951",
+     "article": "Art. 11, third paragraph",
+     "kind": "amended",
+     "what_changed": "Substituted the third paragraph of art 11 of Ley 346. Note: 1998 (before 2000) — recorded for completeness.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+     "passage": null
+    },
+    {
+     "date": "2012-11-02",
+     "instrument": "Ley N° 26.774",
+     "article": "Arts. 1-4, 8 of Ley 346 (gender identity/identity documents)",
+     "kind": "amended",
+     "what_changed": "Amended Ley 346 (and several other laws) on identity/gender registration; no material change to stateless naturalization regime.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+     "passage": null
+    },
+    {
+     "date": "2005-11-11",
+     "instrument": "Resolución N° 1608 / Registro Nacional de las Personas",
+     "article": "Carta de ciudadanía (modelo)",
+     "kind": "practice",
+     "what_changed": "New model of carta de ciudadanía approved; non-substantive.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+     "passage": null
+    }
+   ],
+   "repealed_search": "For the Yes answer this is not applicable. The stateless-specific protection of Ley 27.512 (2022) is post-2020; in 2000-2020 the only protection was Ley 346's naturalization by universal wording + Constitución art 20. No stateless-specific protection existed and was repealed in the period.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 346 2000-2010 texts reconstructed from amendment history (Ley 24.533/1995, Ley 24.951/1998, both before 2000); current text read but not the 2000 consolidated text. No documentary evidence of stateless naturalization practice in Argentine sources; general naturalization traffic documented but not stateless-specific. Low confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 346 — Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Ley 346 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 — Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican"
+    },
+    {
+     "title": "Ley 346 — Doble nacionalidad / migraciones",
+     "url": "https://www.argentina.gob.ar/migraciones/doble-nacionalidad"
+    }
+   ],
+   "starting_answer_concern": "The 2020 starting answer rests on Ley 27.512 (2022) in the MRD's citation, which post-dates 2020. The 2020 answer rests on Ley 346 (art 2) + Constitución art 20, which is consistent with the 'Yes'. Implementation 'Sometimes; Usually' has no specific evidence.",
+   "confidence": "low",
+   "notes": "Citation: Constitución Nacional art 20 (extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano) and Ley 346 arts 2 (naturalization of all extranjeros ≥18 with 2 years continuous legal residence, art 10 free carta de ciudadanía) — covers stateless migrants by the same universal wording; no stateless-specific act (Ley 27.512 came in 2022). No stateless-specific practice documented."
+  }
+ },
+ "meta": {
+  "turns": 44,
+  "calls": 47,
+  "searches": 19,
+  "reads": 28,
+  "out_tokens": 33444,
+  "peak_context": 78771,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 762
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "ARTICULO 61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "sustituye"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "61"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "REGULARIZ"
+  },
+  {
+   "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_70-2017.pdf",
+   "find": "61"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-138-2021-347595/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "ARTÍCULO 61"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "subsidio"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 61"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "TREINTA"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "ARTÍCULO"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "61.-"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.cij.gov.ar/https://cij.gov.ar/d/doc-2272.pdf",
+   "find": "Padilla"
+  },
+  {
+   "url": "http://www.semanariojuridico.info/jurisprudencia/archive/1660/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": "Art. 11"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto",
+   "find": "Art. 11"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "Artículo 44"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "regulariz"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2022/09/Personas-Papeles-Politicas-y-Derechos.-Informe-de-Investigacion.pdf",
+   "find": "regularización"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "TREINTA"
+  }
+ ],
+ "searches": [
+  "Ley 346 Argentina ciudadanía naturalización texto arts 20 Constitución",
+  "Ley 25.871 Argentina Migraciones texto actualizado normas que modifican",
+  "Padilla Miguel Corte Suprema 2007 nacionalidad doble decisión",
+  "Decreto de Necesidad y Urgencia 70/2017 Ley de Migraciones artículo 61",
+  "Decreto 138/2021 deroga Decreto 70/2017 migraciones",
+  "Ley 25.871 artículo 61 \"30 días\" regularización expulsión",
+  "\"artículo 61\" \"25.871\" \"treinta días\" regularización",
+  "Decreto 616/2010 artículo regularización \"30 días\"",
+  "\"Padilla\" \"Miguel\" fallos 330:1436 nacionalidad",
+  "Padilla Miguel s/ presentación Corte Suprema nacionalidad doble 2007",
+  "\"Padilla\" \"330:1436\" texto",
+  "\"Padilla Miguel\" cita \"doble nacionalidad\" texto fallo 2007",
+  "\"Padilla\" \"Presentación\" \"ley 346\" texto fallo PDF",
+  "Ley 22.439 Argentina \"expulsión\" regularización texto",
+  "Argentina regularización migratoria años 2000 2010 2015 informe",
+  "Argentina apatrí­das naturalización Ley 346 práctica",
+  "Patria Grande regularización 2006 cifras extranjeros regularizados Argentina",
+  "Argentina doble nacionalidad naturalización extranjeros práctica CSJN Padilla",
+  "Decreto 578/2005 Argentina Patria Grande regularización"
+ ]
+}

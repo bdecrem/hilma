@@ -1,0 +1,122 @@
+{
+ "name": "forward-colombia-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer_2026": "Conditional",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-12-04",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), amending Resolución 5477 de 2022 (art. 22; new transitory art. 57A, Visa V – Visitante Especial)",
+     "article": "Art. 3 (new art. 57A, 'Beneficiarios'); Art. 4 (vigencia)",
+     "kind": "amended",
+     "what_changed": "This resolution created a transitory visitor visa for Venezuelans who entered before 4 Dec 2024. Holders can apply for beneficiary visas under art. 93 without numeral 4 (proof of income), but only for family members already in Colombia. Art. 93 itself and its list of family members were not changed. Visa V holders are visitors, not settled migrants, so the indicator's answer does not move. Under art. 4 it entered into force on its issue date, with provisions executable within 3 months.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Art. 93 of Resolution 5477 of 2022 is the same in the consolidated text, with no amendment note. It still limits beneficiary visas to 'cónyuge, compañero(a) permanente y los hijos(as) menores de veinticinco (25) años que dependan económicamente del titular principal', or disabled children over 25. Non-dependent family members remain outside the route. The 2023–2026 amending resolutions (10434/2023, 9316/2024, 12509/2024) touch other articles. Res. 12509/2024 only adds a transitory visitor-visa route, so the answer is 'Conditional' on both dates. I found no practice evidence of a shift, so the starting rating 'Usually' stays.",
+   "packet": "thin",
+   "missing": "No practice evidence on how beneficiary visas are processed in 2022–2025 (for example Cancillería visa statistics on refusals of beneficiary visas). No version history ('notas de vigencia' list) for art. 93 beyond the consolidated Defensoría text.",
+   "confidence": "medium"
+  },
+  "q75": {
+   "question_id": 75,
+   "answer_2026": "Conditional",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-01",
+     "instrument": "Corte Constitucional, Sentencia T-056 de 2024",
+     "article": "n/a (tutela ruling)",
+     "kind": "practice",
+     "what_changed": "In this tutela ruling the Court found that Migración Colombia ignored that cancelling the claimant's PPT 'suponía una separación de su familia'. It shows tutela being used for family-unity claims by migrants. The order is confined to the parties, so it is practice evidence only and does not change the law.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "There is no specific judicial appeal against refusals of family visas. The only route is the tutela action (Constitution art. 86; Decreto 2591 de 1991), which requires showing that a fundamental right was violated. I found no amendment to either text in the window. T-056/24 shows tutela being used on family unity in 2024 but is not a general rule, so the answer stays 'Conditional' and the rating 'Rarely'. The unverified T-166/24 was not relied on.",
+   "packet": "thin",
+   "missing": "Art. 86 and Decreto 2591 de 1991 were not read in this session (the SUIN page failed). I also did not check whether Resolution 5477 of 2022 or Ley 1437 de 2011 (CPACA) allows or excludes appeals and nulidad y restablecimiento against visa refusals.",
+   "confidence": "low"
+  },
+  "q77": {
+   "question_id": 77,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 93 of Resolution 5477 of 2022 still covers the 'cónyuge, compañero(a) permanente' without any sex restriction, and the consolidated text shows no amendment in the window. The Constitutional Court rulings that extend partner and marriage status to same-sex couples were not reversed in the window, as far as the material shows. So the answer is 'Yes' and the rating 'Effectively Always' on both dates. Possible problem with the starting answer: the same-sex marriage unification ruling is usually cited as SU-214 de 2016, not SU-216 de 2016. This is not a change in the law.",
+   "packet": "thin",
+   "missing": "The full texts of C-075/2007, C-577/2011, SU-214/2016 and C-131/2018 were not read. I have no practice evidence on beneficiary visas issued to same-sex spouses or partners.",
+   "confidence": "medium"
+  },
+  "q79": {
+   "question_id": 79,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-12-04",
+     "instrument": "Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), new transitory art. 57A of Resolución 5477 de 2022 (Visa V – Visitante Especial)",
+     "article": "Art. 3 (art. 57A 'Beneficiarios'); Art. 4 (vigencia)",
+     "kind": "new_instrument",
+     "what_changed": "Beneficiaries of Visa V holders 'deberán presentar los requisitos previstos en dicho artículo 93 con excepción del numeral 4', so they are exempt from proof of income. The exemption is transitory (2 years), covers only Venezuelans and family members already in Colombia before 4 Dec 2024, and keeps numeral 3, the sponsor's declaration of 'responsabilidad económica… incluyendo servicios de cobertura en salud'. It does not create a general right free of resource conditions. The resolution entered into force on issue (4 Dec 2024), with provisions executable within 3 months.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The general beneficiary route in art. 93 of Resolution 5477 of 2022 was unchanged on both dates. Numeral 3 requires a declaration of economic responsibility including health coverage. Numeral 4 requires 'promedios en extractos bancarios de los últimos 6 meses, o certificación laboral' showing sufficient income. Res. 12509/2024 drops only numeral 4, and only for a narrow, transitory group of Venezuelans; numeral 3's health-coverage and financial-responsibility condition remains. So the answer is 'No' on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 5,
+  "calls": 3,
+  "searches": 0,
+  "reads": 3,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 43,
+  "out_tokens": 4236,
+  "tokens": {
+   "input": 1230,
+   "output": 4236,
+   "cache_read": 146070,
+   "cache_write": 41027
+  },
+  "cost_usd": 0.4377
+ },
+ "opened": [
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "VIGENCIA Y DEROGATORIAS | rige | noventa | 4 de marzo"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "ARTÍCULO 4 | ARTÍCULO 5 | VIGENCIA. La presente | entrará en vigencia"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_12509_2024.htm",
+   "find": "PUBLÍQUESE | tres (3) meses | a partir de su publicación"
+  }
+ ],
+ "searches": []
+}

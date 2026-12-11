@@ -76,8 +76,15 @@ const SETTINGS = {
   GATEWAY_MAX_QUEUED_PER_CALLER: [8, 0, 1024],
   GATEWAY_MAX_QUEUE_WAIT_MS: [120_000, 10, 3_600_000],
   GATEWAY_CONNECT_TIMEOUT_MS: [5_000, 10, 120_000],
-  GATEWAY_FIRST_BYTE_TIMEOUT_MS: [300_000, 10, 3_600_000],
-  GATEWAY_TOTAL_TIMEOUT_MS: [600_000, 10, 3_600_000],
+  // 30 and 40 minutes since Dec 7 (were 5 and 10): the upstream is asked for a whole reply, so its first
+  // byte comes when the reply is done, and a long file written by Inkmini takes more than 5 minutes. Every
+  // factory and lab run already set these values; Ola's own gateway was the one left on the short ones.
+  GATEWAY_FIRST_BYTE_TIMEOUT_MS: [1_800_000, 10, 3_600_000],
+  GATEWAY_TOTAL_TIMEOUT_MS: [2_400_000, 10, 3_600_000],
+  // A streaming caller whose reply is not back in this time gets its 200 and the stream's headers at once,
+  // then a comment line every GATEWAY_STREAM_KEEPALIVE_MS until the reply is whole (holdStream below).
+  GATEWAY_STREAM_HOLD_MS: [20_000, 10, 240_000],
+  GATEWAY_STREAM_KEEPALIVE_MS: [15_000, 10, 120_000],
   GATEWAY_READ_TIMEOUT_MS: [30_000, 1_000, 600_000],
   GATEWAY_WEEKLY_TOKENS: [20_000_000, 1, 1e12],
   // A person's own caller (p-<id>, from GATEWAY_PEOPLE_TOKENS_FILE): their week's tokens, all their
@@ -85,6 +92,13 @@ const SETTINGS = {
   GATEWAY_PEOPLE_WEEKLY_TOKENS: [0, 0, 1e12],
   // The model check's own caller (`probe`, OLA-214): its week's tokens, apart from everyone else's.
   GATEWAY_PROBE_WEEKLY_TOKENS: [20_000_000, 1, 1e12],
+  // AI in pages Ola builds (2026-12-09): the app server's caller `pages` (PAGES below). One at a time,
+  // only when no person's request waits and a slot stays free for one; a short wait, then "busy".
+  GATEWAY_PAGES_INFLIGHT: [1, 1, 16],
+  GATEWAY_PAGES_QUEUED: [4, 0, 256],
+  GATEWAY_PAGES_WAIT_MS: [10_000, 10, 600_000],
+  GATEWAY_PAGES_MAX_TOKENS: [1_024, 16, 32_000],
+  GATEWAY_PAGES_MAX_BODY_BYTES: [64 * 1024, 1024, 4 * 1024 * 1024],
 }
 const OTHER_GATEWAY_SETTINGS = ['GATEWAY_TOKENS', 'GATEWAY_TOKENS_FILE', 'GATEWAY_PROBE_FILE', 'GATEWAY_PEOPLE_TOKENS_FILE', 'GATEWAY_PEOPLE_QUOTAS_FILE', 'GATEWAY_DOOR_DIR', 'GATEWAY_MODELS', 'GATEWAY_BACKUP_MODELS', 'GATEWAY_HOST', 'GATEWAY_DB', 'GATEWAY_QUOTAS', 'GATEWAY_USAGE_TOKEN', 'GATEWAY_REPORT_CACHED', 'GATEWAY_EXAMPLES', ...CLAUDE_SETTINGS, ...HOSTED_SETTINGS, ...WEB_SETTINGS, ...BATCH_SETTINGS, ...SPECIALIST_SETTINGS, ...DESIGN_SETTINGS]
 const NAME = /^[a-z0-9][a-z0-9._-]{0,63}$/i
@@ -302,10 +316,13 @@ function loadConfig(env) {
     perCaller: num.GATEWAY_MAX_INFLIGHT_PER_CALLER,
     perCallerQueue: num.GATEWAY_MAX_QUEUED_PER_CALLER,
     maxWait: num.GATEWAY_MAX_QUEUE_WAIT_MS,
+    pages: { inflight: num.GATEWAY_PAGES_INFLIGHT, queued: num.GATEWAY_PAGES_QUEUED, waitMs: num.GATEWAY_PAGES_WAIT_MS, maxTokens: num.GATEWAY_PAGES_MAX_TOKENS, maxBody: num.GATEWAY_PAGES_MAX_BODY_BYTES },
     connectMs: num.GATEWAY_CONNECT_TIMEOUT_MS,
     firstByteMs: num.GATEWAY_FIRST_BYTE_TIMEOUT_MS,
     totalMs: num.GATEWAY_TOTAL_TIMEOUT_MS,
     readMs: num.GATEWAY_READ_TIMEOUT_MS,
+    holdMs: num.GATEWAY_STREAM_HOLD_MS,
+    keepaliveMs: num.GATEWAY_STREAM_KEEPALIVE_MS,
   }
 }
 
@@ -355,6 +372,9 @@ function readTokens(line, file, bad) {
 
 /** The model check's caller (OLA-214). */
 const PROBE = 'probe'
+// The app server's caller for calls from pages Ola built (frontdesk/pageai.mjs): a plain name in the
+// tokens file, which the app server keeps there (ws.mjs keeps entries that are not a workspace's).
+const PAGES = 'pages'
 
 /**
  * The model check's token file: mode 600, one token (24 to 512 printable characters). A missing
@@ -535,7 +555,7 @@ const design = makeDesign({ cfg: C.design, db })
 // A person's own caller (from the people file) answers every web question in their own app, as
 // Bart does for the `bart` caller: a standing grant, by where the caller came from, never by a
 // name a workspace could hold (readTokens refuses p-* anywhere else).
-const web = makeWeb({ cfg: C.web, db, readBody: (req, max) => readBody(req, max), send: (...a) => send(...a), fail: (...a) => fail(...a), standing: (who) => C.people.has(who) })
+const web = makeWeb({ cfg: C.web, db, readBody: (req, max) => readBody(req, max), send: (...a) => send(...a), fail: (...a) => fail(...a), standing: (who) => C.people.has(who), pages: PAGES })
 const readByModel = db.prepare(`SELECT model, requests, tokens_in, tokens_out FROM usage WHERE week = ? AND caller = ? AND model NOT LIKE 'web-%' ORDER BY model`)
 const readUsage = db.prepare(`SELECT coalesce(sum(CASE WHEN model IN ('web-search', 'web-fetch', 'web-lookup') THEN 0 ELSE requests END), 0) AS requests, coalesce(sum(tokens_in), 0) AS tokens_in, coalesce(sum(tokens_out), 0) AS tokens_out FROM usage WHERE week = ? AND caller = ?`)
 
@@ -603,22 +623,30 @@ function usageOf(name) {
 // slots at once (so a person always finds one), and may wait longer (batchWait). Each specialist
 // name also has its own pool (GATEWAY_LIMITS pool=), so a thousand `read` calls cannot fill the
 // slots the everyday model needs.
+//
+// A third line, `page` (2026-12-09): a call from a page Ola built, made by the app server as the caller
+// `pages`. The model server answers one request at a time (FACTORY-HANDBOOK, "The machine"), so a page
+// call starts only when nothing else is in flight, at most pageMax at once, after waiting at most pageWait
+// (then "busy"); and a person's request that arrives while one runs stops it (`preempt`: the page gets
+// "busy"), so a page never makes a person wait.
 
 const refusal = (code) => Object.assign(new Error(code), { code })
-const newLine = () => ({ inflight: 0, queue: [], batch: [] })
+const newLine = () => ({ inflight: 0, queue: [], batch: [], page: [] })
 
 class FairQueue {
-  constructor(callers, { max, perCaller, perCallerQueue, maxWait, batchMax = max, batchWait = maxWait, batchQueue = perCallerQueue }) {
-    Object.assign(this, { max, perCaller, perCallerQueue, maxWait, batchMax, batchWait, batchQueue })
+  constructor(callers, { max, perCaller, perCallerQueue, maxWait, batchMax = max, batchWait = maxWait, batchQueue = perCallerQueue, pageMax = 1, pageWait = maxWait, pageQueue = perCallerQueue }) {
+    Object.assign(this, { max, perCaller, perCallerQueue, maxWait, batchMax, batchWait, batchQueue, pageMax, pageWait, pageQueue })
     this.inflight = 0
     this.batchInflight = 0
+    this.pageInflight = 0
+    this.pagesRunning = new Set() // the preempt functions of page calls in flight
     this.lanes = new Map(callers.map((n) => [n, newLine()]))
     this.ring = [...callers]
     this.cursor = 0
   }
   get queued() {
     let n = 0
-    for (const l of this.lanes.values()) n += l.queue.length + l.batch.length
+    for (const l of this.lanes.values()) n += l.queue.length + l.batch.length + l.page.length
     return n
   }
   // A caller added by a token reload gets its own line; a removed one's line goes once empty.
@@ -627,19 +655,21 @@ class FairQueue {
     return this.lanes.get(name)
   }
   prune(keep) {
-    for (const [n, l] of this.lanes) if (!keep.has(n) && !l.inflight && !l.queue.length && !l.batch.length) this.lanes.delete(n)
+    for (const [n, l] of this.lanes) if (!keep.has(n) && !l.inflight && !l.queue.length && !l.batch.length && !l.page.length) this.lanes.delete(n)
     this.ring = this.ring.filter((n) => this.lanes.has(n))
     this.cursor = this.ring.length ? this.cursor % this.ring.length : 0
   }
   // Resolves with a release function once the request may go upstream.
-  acquire(name, signal, { batch = false, pool = null } = {}) {
+  acquire(name, signal, { batch = false, page = false, pool = null, preempt = null } = {}) {
     const lane = this.addCaller(name)
-    const line = batch ? lane.batch : lane.queue
+    // A person's request stops any page call in flight: the model server works on one at a time.
+    if (!page && !batch) for (const stop of this.pagesRunning) stop()
+    const line = page ? lane.page : batch ? lane.batch : lane.queue
     return new Promise((resolve, reject) => {
       if (signal.aborted) return reject(refusal('aborted'))
-      const now = this.inflight < this.max && lane.inflight < this.perCaller && line.length === 0 && (!pool || pool.inflight < pool.max) && (!batch || this.batchInflight < this.batchMax)
-      if (!now && line.length >= (batch ? this.batchQueue : this.perCallerQueue)) return reject(refusal('caller_busy'))
-      const w = { batch, pool }
+      const now = !page && this.inflight < this.max && lane.inflight < this.perCaller && line.length === 0 && (!pool || pool.inflight < pool.max) && (!batch || this.batchInflight < this.batchMax)
+      if (!now && line.length >= (page ? this.pageQueue : batch ? this.batchQueue : this.perCallerQueue)) return reject(refusal('caller_busy'))
+      const w = { batch, page, pool, preempt }
       const leave = () => {
         clearTimeout(w.timer)
         signal.removeEventListener('abort', w.onAbort)
@@ -650,7 +680,7 @@ class FairQueue {
         leave()
         reject(refusal(code))
       }
-      w.timer = setTimeout(() => drop('wait_timeout'), batch ? this.batchWait : this.maxWait)
+      w.timer = setTimeout(() => drop('wait_timeout'), page ? this.pageWait : batch ? this.batchWait : this.maxWait)
       w.onAbort = () => drop('aborted')
       w.grant = (release) => {
         leave()
@@ -674,13 +704,21 @@ class FairQueue {
     }
     return null
   }
+  // A person's request waiting anywhere (one that cannot start yet, for its caller's own limit or a pool).
+  get peopleWaiting() {
+    for (const l of this.lanes.values()) if (l.queue.length) return true
+    return false
+  }
   dispatch() {
     while (this.inflight < this.max) {
-      const p = this.pick('queue') ?? (this.batchInflight < this.batchMax ? this.pick('batch') : null)
+      const pageOk = this.pageInflight < this.pageMax && this.inflight === 0 && !this.peopleWaiting
+      const p = this.pick('queue') ?? (pageOk ? this.pick('page') : null) ?? (this.batchInflight < this.batchMax ? this.pick('batch') : null)
       if (!p) return
       const { lane, w } = p
       lane.inflight++
       this.inflight++
+      if (w.page) this.pageInflight++
+      if (w.page && w.preempt) this.pagesRunning.add(w.preempt)
       if (w.batch) this.batchInflight++
       if (w.pool) w.pool.inflight++
       let done = false
@@ -689,6 +727,8 @@ class FairQueue {
         done = true
         lane.inflight--
         this.inflight--
+        if (w.page) this.pageInflight--
+        if (w.page && w.preempt) this.pagesRunning.delete(w.preempt)
         if (w.batch) this.batchInflight--
         if (w.pool) w.pool.inflight--
         this.dispatch()
@@ -696,7 +736,7 @@ class FairQueue {
     }
   }
 }
-const queue = new FairQueue(C.tokens.map((t) => t.name), { max: C.maxInflight, perCaller: C.perCaller, perCallerQueue: C.perCallerQueue, maxWait: C.maxWait, batchMax: C.sp.batchMax, batchWait: C.sp.batchWait, batchQueue: C.sp.batchQueue })
+const queue = new FairQueue(C.tokens.map((t) => t.name), { max: C.maxInflight, perCaller: C.perCaller, perCallerQueue: C.perCallerQueue, maxWait: C.maxWait, batchMax: C.sp.batchMax, batchWait: C.sp.batchWait, batchQueue: C.sp.batchQueue, pageMax: C.pages.inflight, pageWait: C.pages.waitMs, pageQueue: C.pages.queued })
 // One pool per specialist name (its own server on the Studio), and that name's server.
 const pools = new Map(Object.values(C.sp.spec).filter((s) => s.pool > 0).map((s) => [s.name, { inflight: 0, max: s.pool }]))
 const targets = new Map()
@@ -1017,6 +1057,8 @@ function closeAfter(req, res) {
 }
 
 function send(res, status, body, headers = {}) {
+  // A held stream (holdStream) has already said 200: a failure ends it with an error event instead.
+  if (res.olaHeld && !res.writableEnded && !res.destroyed) return res.end(redact(`data: ${JSON.stringify({ error: body?.error ?? { message: 'the gateway could not answer', type: 'server_error' } })}\n\n`))
   if (res.headersSent || res.destroyed) return
   if (res.req && !res.req.complete) closeAfter(res.req, res)
   res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...headers })
@@ -1030,7 +1072,7 @@ function stream(res, json, wantUsage) {
   const m = choice.message
   const base = { id: json.id || `chatcmpl-${randomUUID()}`, object: 'chat.completion.chunk', created: json.created || Math.floor(Date.now() / 1000), model: json.model }
   const chunk = (delta, finish = null) => res.write(redact(`data: ${JSON.stringify({ ...base, choices: [{ index: 0, delta, finish_reason: finish }] })}\n\n`))
-  res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' })
+  if (!res.headersSent) res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' })
   chunk({ role: 'assistant', content: '' })
   if (m.content) chunk({ content: m.content })
   ;(m.tool_calls || []).forEach((call, index) =>
@@ -1039,6 +1081,29 @@ function stream(res, json, wantUsage) {
   chunk({}, choice.finish_reason || ((m.tool_calls || []).length ? 'tool_calls' : 'stop'))
   if (wantUsage && json.usage) res.write(redact(`data: ${JSON.stringify({ ...base, choices: [], usage: json.usage })}\n\n`))
   res.end('data: [DONE]\n\n')
+}
+
+// Dec 7: the upstream is asked for a whole reply, so a streaming caller used to get nothing, not even
+// headers, until the reply was done. opencode gives up after 300 s without response headers ("Timed out
+// waiting for response headers") and retries behind the abandoned request, so every reply that took the
+// model over five minutes to write was lost (measured in the setup lab, FACTORY-HANDBOOK 12e). Now a reply
+// not back within C.holdMs opens the stream (200, headers) and sends an SSE comment line every
+// C.keepaliveMs, which clients skip; the reply follows when it is whole. A failure after that is an error
+// event in the stream (send() above), since the status is already said. Quick replies and quick failures
+// are answered exactly as before, with their own status.
+function holdStream(res) {
+  const beat = () => !res.writableEnded && !res.destroyed && res.write(': the model is still writing\n\n')
+  let every = null
+  const opener = setTimeout(() => {
+    if (res.headersSent || res.destroyed) return
+    res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive' })
+    res.olaHeld = true
+    beat()
+    every = setInterval(beat, C.keepaliveMs)
+  }, C.holdMs)
+  const stop = () => (clearTimeout(opener), clearInterval(every))
+  res.once('close', stop)
+  return stop
 }
 
 // The bytes held in all readBody buffers at once. One caller's maxBody is capped, but 256
@@ -1125,6 +1190,10 @@ async function handle(req, res, rec, signal) {
   }
   if (!who) return no(401, 'unknown caller', 'unknown caller', 'authentication_error', { Connection: 'close' })
   rec.caller = who
+  // The pages caller asks for chat replies and web searches, nothing else (no usage, no downloads, no
+  // specialists). Its searches need no project's grant: the app server's caps are the gate
+  // (frontdesk/pagesearch.mjs, web.mjs `pages`).
+  if (who === PAGES && rec.route !== 'chat' && rec.route !== 'search') return no(403, 'a route the pages caller may not use', 'the pages caller may use the chat and search routes only', 'permission_error')
 
   if (rec.route === 'usage' && req.method === 'GET') {
     rec.status = 200
@@ -1201,6 +1270,17 @@ async function handle(req, res, rec, signal) {
     return no(400, 'the request is not JSON', 'the request is not JSON', 'invalid_request_error')
   }
   if (!body || typeof body !== 'object' || Array.isArray(body)) return no(400, 'the request is not a JSON object', 'the request is not a JSON object', 'invalid_request_error')
+  // A call from a page Ola built (the app server's caller `pages`): Ola's own everyday model only, no
+  // tools, thinking at its lowest, a short reply, a small body, its own line in the queue (PAGES).
+  const isPage = who === PAGES
+  if (isPage) {
+    if (raw.length > C.pages.maxBody) return no(413, 'the body was over the size cap', `the request is larger than ${C.pages.maxBody} bytes`, 'invalid_request_error')
+    if (body.model !== 'general' || !C.models.has('general')) return no(400, 'an unknown model name', 'a page may ask only for general', 'invalid_request_error')
+    if ('tools' in body || 'tool_choice' in body) return no(400, 'tools from a page', 'a page may not offer tools', 'invalid_request_error')
+    for (const k of ['max_completion_tokens', 'reasoning', 'response_format']) delete body[k]
+    body.max_tokens = Math.min(Number.isSafeInteger(body.max_tokens) && body.max_tokens > 0 ? body.max_tokens : C.pages.maxTokens, C.pages.maxTokens)
+    body.reasoning_effort = 'none'
+  }
   // The model check (OLA-214) may name a backup model directly (`backup:general`), and its requests
   // never go anywhere but the model they name: no backup, no design hand-off, so a refusal shows.
   const isProbe = who === PROBE
@@ -1216,7 +1296,7 @@ async function handle(req, res, rec, signal) {
   // as it is there (its person chose that over waiting for one of the four). Every chat name it asks
   // for is served by the hosted model; its other requests (search, the specialists) are as always.
   // `second` is a model on this machine that a person picked for one request: it stays itself.
-  const remote = hosted !== null && !isProbe && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && body.model !== 'second' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
+  const remote = hosted !== null && !isProbe && !isPage && pick === null && typeof body.model === 'string' && body.model !== 'hosted' && body.model !== 'second' && C.models.has(body.model) && C.sp.spec[body.model]?.kind === 'chat' && hosted.remote(who)
   const isHosted = (body.model === 'hosted' || pick !== null || remote) && hosted !== null
   if (typeof body.model !== 'string' || !(C.models.has(body.model) || isHosted)) {
     // A specialist name that this machine has no server for: one plain sentence, nothing sent.
@@ -1239,7 +1319,7 @@ async function handle(req, res, rec, signal) {
   // and Ola is told to say that a stronger design model is available.
   let served = body.model
   let note = null
-  let why = !isHosted && !probeBackup && C.models.has('design') && body.model === 'general' && !isProbe ? designWhy(body.messages) : null
+  let why = !isHosted && !probeBackup && C.models.has('design') && body.model === 'general' && !isProbe && !isPage ? designWhy(body.messages) : null
   // The person's words count only for a working request (one that offers tools): opencode's title and
   // summary requests carry the same words and stay on the everyday model.
   if (why === 'words' && !(Array.isArray(body.tools) && body.tools.length)) why = null
@@ -1271,7 +1351,8 @@ async function handle(req, res, rec, signal) {
   // Pictures only as data: URLs, only to a name that takes them; nothing but text and pictures.
   const bad = checkChatContent(body.messages, s)
   if (bad) return no(400, 'a message part that is not allowed', bad, 'invalid_request_error')
-  rec.lane = lineOf(req, s)
+  rec.lane = isPage ? 'page' : lineOf(req, s)
+  if (isPage && laneOf(req)) return no(403, 'a page call in the batch lane', 'a page call is not a batch job', 'permission_error')
   if (tooFast(who, s)) return no(429, 'the per-minute limit for this name', `Ola has asked ${s.name} ${s.perMinute} times in the last minute for this project; wait a minute.`, 'rate_limit_error', { 'Retry-After': '60' })
 
   // Over quota counting what is already committed to the store plus `pending`, the tokens the
@@ -1305,11 +1386,15 @@ async function handle(req, res, rec, signal) {
 
   const queuedAt = Date.now()
   let release
+  // A page call runs under its own signal too, which a person's request arriving fires (FairQueue preempt).
+  const stopPage = isPage ? new AbortController() : null
+  if (isPage) signal = AbortSignal.any([signal, stopPage.signal])
   try {
-    release = await queue.acquire(who, signal, { batch: rec.lane === 'batch', pool: pools.get(s.name) ?? null })
+    release = await queue.acquire(who, signal, { batch: rec.lane === 'batch', page: isPage, pool: pools.get(s.name) ?? null, preempt: isPage ? () => stopPage.abort() : null })
   } catch (e) {
     batchHold?.()
     rec.wait_ms = Date.now() - queuedAt
+    if (isPage && (e.code === 'caller_busy' || e.code === 'wait_timeout')) return no(503, 'a page call found the model busy', 'the model is busy with people; try again in a minute', 'overloaded_error', { 'Retry-After': '30' })
     if (e.code === 'caller_busy') {
       return no(429, 'the caller has too many requests waiting', `too many requests at once from this caller (${C.perCaller} running, ${C.perCallerQueue} waiting); retry shortly`, 'rate_limit_error', { 'Retry-After': '5' })
     }
@@ -1324,9 +1409,11 @@ async function handle(req, res, rec, signal) {
 
   const tally = { in: 0, out: 0, tries: 0 }
   let out
+  let unhold = null
   try {
     const wantStream = body.stream === true
     const wantUsage = body.stream_options?.include_usage === true
+    if (wantStream) unhold = holdStream(res)
     const offered = new Set((Array.isArray(body.tools) ? body.tools : []).map((t) => t?.function?.name).filter((n) => typeof n === 'string'))
     const upstreamBody = { model: pick ? hosted.picks.get(pick).model : isHosted ? hosted.model : (probeBackup ?? C.models.get(served)), stream: false }
     if (probeBackup) rec.backup = probeBackup
@@ -1340,10 +1427,10 @@ async function handle(req, res, rec, signal) {
     // A job's retries are checked against its budget, a conversation's against the weekly quota.
     const jobOver = lane ? (pending) => (batch.over(who, lane, pending) ? { quota: batch.jobOf(who)?.budget ?? 0, resets_at: new Date(Date.now() + 3600_000).toISOString() } : null) : null
     // OLA-325: the person asked to be asked first: Ola asks with the question tool (a card), not in words.
-    const askNote = isProbe ? null : askFirstNote(body.messages, offered)
+    const askNote = isProbe || isPage ? null : askFirstNote(body.messages, offered)
     if (askNote) rec.ask_first = 1
     // OLA-244: a change to a page this conversation published is not a request to publish it (publishedchange.mjs).
-    const pubNote = isProbe ? null : publishedChangeNote(body.messages, { local: isPersonName(who) })
+    const pubNote = isProbe || isPage ? null : publishedChangeNote(body.messages, { local: isPersonName(who) })
     if (pubNote) rec.published_change = 1
     // OLA-168: design work makes the first version before it asks anything (firstdraft.mjs).
     const draftNote = isProbe || !rec.design ? null : firstDraftNote(body.messages, why || 'name')
@@ -1370,11 +1457,18 @@ async function handle(req, res, rec, signal) {
       if ('max_completion_tokens' in body) upstreamBody.max_completion_tokens = body.max_completion_tokens
       out = await complete(upstreamBody, offered, signal, Date.now() + C.totalMs, tally, lane ? jobOver : overQuota, targets.get('general') ?? null)
     }
-    const backup = isHosted || rec.design || isProbe ? null : C.backups?.get(body.model)
+    const backup = isHosted || rec.design || isProbe || isPage ? null : C.backups?.get(body.model)
     if (out.status !== 200 && backup && /answered 5\d\d/.test(out.why || '')) {
       upstreamBody.model = backup
       rec.backup = backup
       out = await complete(upstreamBody, offered, signal, Date.now() + C.totalMs, tally, lane ? jobOver : overQuota, targets.get(body.model) ?? null)
+    }
+    unhold?.()
+    if (res.olaHeld) rec.held = 1
+    if (isPage && stopPage.signal.aborted && out.status !== 200 && !res.destroyed) {
+      // Stopped for a person's request: the page hears "busy", never silence.
+      rec.preempted = 1
+      out = { status: 503, error: 'the model is busy with people; try again in a minute', type: 'overloaded_error', why: 'a page call stopped for a person', headers: { 'Retry-After': '30' } }
     }
     rec.status = out.status
     if (out.argsRetried) rec.args_retried = 1
@@ -1389,6 +1483,7 @@ async function handle(req, res, rec, signal) {
       if (out.status !== 499) send(res, out.status, { error: { message: out.error, type: out.type || 'upstream_error', ...(isProbe && out.said ? { provider_said: out.said } : {}) } }, out.headers)
     }
   } finally {
+    unhold?.()
     release()
     batchHold?.()
     rec.tries = tally.tries

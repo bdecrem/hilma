@@ -1,0 +1,280 @@
+{
+ "name": "forward-chile-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Law 21.325)",
+     "article": "Art. 21",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "No documented practice evidence exists for this indicator for either date; the protection answer is No, so implementation is Does Not Apply in both 2023 and 2026. No provision covering use of force to prevent entry was amended or added in the window.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 21.325 version history was read from LeyChile (versions 2022-02-12 vs current): Art. 21 text identical; all amending acts in the window (21.590, 21.589, 21.610, 21.655, 21.730, 21.816 and later) touch other articles (e.g. 134, 131, 88, 146, Art. 1), not Art. 21. No practice evidence from the last five years was found for this narrowly-scoped indicator.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 21.325 (versioned text, Art. 21)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 21.325 (index/versions)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "high",
+   "notes": "Art. 21 gives due process and fair procedure for administrative sanctions; it does not address use of force to prevent entry. Chile has no law explicitly prohibiting force/lethal force to prevent entry; none of the amendments in the window touch this. Calle 134 (prohibition) etc. unrelated."
+  },
+  "q11": {
+   "question_id": 11,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería (Law 21.325)",
+     "article": "Art. 21",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "No documented practice evidence for either date; the protection answer is No, so implementation is Does Not Apply in both 2023 and 2026. No provision covering lethal force to prevent entry was amended or added in the window.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "As above: Ley 21.325 Art. 21 unchanged (verified 2022-02-12 text vs 2024-02-20 text); amendments in the window target other articles. No practice evidence found.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 21.325 (versioned text, Art. 21)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 21.325 (index/versions)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "high",
+   "notes": "Same citation/text as q9; the law is silent on lethal force to prevent entry."
+  },
+  "q13": {
+   "question_id": 13,
+   "answer_2023": "Yes, the national law provides exemption",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes, the national law provides exemption",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 20.507 que tipifica los delitos de tráfico de migrantes y trata de personas",
+     "article": "Arts. 411 bis to 411 octies insertion",
+     "enacted": "2011-04-08",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Penal, Arts. 411 bis, 411 ter, 411 quater, 411 quinquies, 411 sexties, 411 septies, 411 octies",
+     "article": "Arts. 411 bis-octies",
+     "enacted": "2011-04-08",
+     "history_read": "current_text_only",
+     "status": "amended"
+    },
+    {
+     "instrument": "Código Procesal Penal, Art. 78 bis (Law 19.696)",
+     "article": "Art. 78 bis",
+     "enacted": "2011-04-08",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 42/2005",
+     "article": "(ratification)",
+     "enacted": "2005",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería, Arts. 7, 13",
+     "article": "Arts. 7, 13",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-09-04",
+     "instrument": "Ley 21.694 (Ministero de Justicia y Derechos Humanos)",
+     "article": "Art. 411 sexies",
+     "kind": "repealed",
+     "passage": "5) Elimínase el artículo 411 sexies.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+     "what_changed": "Ley 21.694 (promulgated 2024-08-27, published 2024-09-04) eliminated Código Penal art. 411 sexies (penalty reduction for qualified cooperation), a provision cited in the MRD citation but not itself the victim-exemption provision. Arts. 411 bis/ter/quáter/quinquies/septies/octies are unchanged; the victim-protection provisions (CPP art. 78 bis, and Ley 21.325 arts. 7, 13) were not amended in the window."
+    }
+   ],
+   "implementation_then_now": "No change in rating (Usually, both dates). Practice documented around 2023 (US State Dept 2024 TIP Report): courts issued fewer lenient sentences in 2023, courts convicted 15 traffickers in 2023 (9 child sex, 5 sex, 1 labor) and prosecutions picked up; child sex trafficking still sometimes convicted under weaker Art. 367 and suspended sentences persist. For 2026 the pattern (more victims identified, more convictions, reliance on anti-trafficking statute) continued, though prosecutions of traffickers fell and lenient/suspended-sentence patterns persist; victim service access remained uneven for males and victims outside the capital. Evidence does not directly measure non-prosecution of victims, but the institutional framework (CPP art. 78 bis) is in place and victims are protected, so 'Usually' holds for both dates.",
+   "practice_sources": [
+    {
+     "title": "2024 Trafficking in Persons Report: Chile (US Dept of State, Tier 1)",
+     "url": "https://www.state.gov/reports/2024-trafficking-in-persons-report/chile/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "2025 Trafficking in Persons Report: Chile (US Dept of State, Tier 1)",
+     "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/chile/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 20.507 has a single version (08-ABR-2011); Ley 21.325 arts 7 and 13 were read in 2022-02-12 and 2024-02-20 versions (identical). CPP art. 78 bis and Código Penal arts 411 bis-octies were read for their current text but their version histories were not opened; the deletion of art. 411 sexies by Ley 21.694 (2024-09-04) was verified on LeyChile. Decreto 42/2005 was not opened. Ley 21.325 Art. 9 'No criminalización' (unrelated to trafficking) was not directly verified.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 20.507 (insertion text)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319"
+    },
+    {
+     "title": "Ley Chile - Ley 21.694 (deletion of Código Penal art. 411 sexies)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373"
+    },
+    {
+     "title": "Ley Chile - Ley 21.325 (versions, Art. 21 and 13)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley Chile - Ley 21.325 Art. 21 (2022-02-12 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2022-02-12"
+    },
+    {
+     "title": "2024 Trafficking in Persons Report: Chile",
+     "url": "https://www.state.gov/reports/2024-trafficking-in-persons-report/chile/"
+    },
+    {
+     "title": "2025 Trafficking in Persons Report: Chile",
+     "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/chile/"
+    }
+   ],
+   "starting_answer_concern": "The starting citation says 'Articles 7 and 13' of Ley 21.325 grant trafficked/smuggled migrants the right to apply for a special visa; on inspection the special-visa right sits in Art. 13 (special treatment/visa for victims of trafficking and of migrant smuggling), while Art. 7 is a general objective ('Migración segura, ordenada y regular'). The protection rests mainly on arts 411 bis/quáter, CPP art. 78 bis, Art. 13 and Art. 9 (no criminalization of irregular migration). Answer 'Yes, exemption' is a bit overstated for smuggled migrants: Chile criminalizes smugglers (art. 411 bis) but provides no express statutory non-prosecution clause for smuggled migrants as such; the protection is real but not as explicit as the citation suggests. No dated event in the window closes that gap.",
+   "confidence": "medium",
+   "notes": "Ley 21.694 deleted art. 411 sexies (cooperated/qualified cooperation). It is listed in the citation as cited but it is not itself the victim-exemption provision. CPP 'Art. 78 bis' was not modified by Ley 21.694 (it added 'Art. 78 ter' on fiscal protection)."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 36,
+  "searches": 23,
+  "reads": 13,
+  "out_tokens": 13042,
+  "peak_context": 47714,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 238
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 21 | Artículo 7 | Artículo 13 | Artículo 7 bis | Artículo 13 bis"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Modificaciones | Ley 21610 | Ley 21655 | Ley 21587"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "21 | 7 | 13 | 132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2024-02-20",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2024-02-20",
+   "find": "Artículo 7.- | Artículo 21.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2024-02-20",
+   "find": "Artículo 7"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria.htm",
+   "find": "Artículo 7|Artículo 8|Artículo 9|Artículo 21"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2022-02-12",
+   "find": "Artículo 21|Artículo 13"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319",
+   "find": "no es perseguible|no serán|no podrá ser|víctima|trato especial|medida de protección"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+   "find": "Artículo | 411"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319",
+   "find": "411 septies|411 octies|Artículo 411"
+  },
+  {
+   "url": "https://www.state.gov/reports/2024-trafficking-in-persons-report/chile/",
+   "find": "victims|prosecute|non-prosecution|sentence"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/chile/",
+   "find": "victims|prosecut|convict"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración y Extranjería versión histórico bcn.cl",
+  "Ley 20.507 tráfico de migrantes trata de personas Chile texto",
+  "Ley 21.655 2024 migración reconducción Ley 21.325 art. 21",
+  "Ley 21.325 versiones afectaciones 21.618 21.655 2024",
+  "Ley 21.816 2025 migración Chile",
+  "Ley 21.730 migración Chile migración extranjería",
+  "Ley 21.325 \"Artículo 21\" migración",
+  "Ley 21.610 Chile septiembre 2023 migración modifica",
+  "Ley 21.589 21.590 Chile agosto 2023 migración",
+  "Ley 21.325 \"Artículo 7\" \"medidas especiales\" trata de personas",
+  "\"Artículo 7\" \"Ley 21.325\" OR \"Ley de Migración y Extranjería\" trata \"especial\"",
+  "\"No criminalización\" \"Ley 21.325\" migración",
+  "Ley 21.816 2025 Chile modifica ley 21325",
+  "Ley 21.730 2025 Chile migración modifica",
+  "Ley 21.730 \"artículo sexto\" \"Ley 21.325\" modificación",
+  "\"Ley 21.730\" \"Ley 21.325\" reforma expulsiones 2025",
+  "\"reforma\" ley 21.325 expulsiones migrantes 2025 cinco años prohibición ingreso",
+  "Código Penal Chile \"411 bis\" tráfico ilícito de migrantes",
+  "Código Procesal Penal Chile \"78 bis\" trata de personas",
+  "\"411 ter\" OR \"411 bis\" OR \"411 quáter\" modificación ley 2023 OR 2024 OR 2025 Chile",
+  "Ley 21.730 art. sexto N° 1 modifica ley 21.325",
+  "Chile trata de personas víctimas no perseguía fiscales acuerdo 2024",
+  "Chile migration smuggling criminalization victims prosecution 2024"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "name": "back2000-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "The cited Ley 21.325 arts. 88-90 did not exist yet. The rules in force were Decreto Ley 1.094 (1975): art. 15 (entry bans), art. 16 (optional entry bans), and arts. 63-66 (rejection and revocation, e.g. art. 65 'Deben revocarse los siguientes permisos...'). Only the index lines of these articles were seen (P10, P8). No amendment between 2000 and 2020 that bears on conviction-based revocation is shown in the material, so the starting answer is carried back. There is no practice evidence in the packet."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1.094 regime (arts. 15, 16, 63-66) and no recorded amendment. The answer is unchanged. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1.094 regime. Ley 20.430 (April 2010) changed the refugee provisions, not the conviction-linked revocation rules. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1.094 regime. The researcher's Ley 20.507 (2011) amendment of DL 1.094 art. 15 was not verified from any page text, and in any case it only touched the trafficking wording of an entry ban. DL 1.094 was repealed only on 12-FEB-2022 (P8), after the starting date. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 de Migración y Extranjería (replacing Decreto Ley 1.094)",
+     "article": "arts. 88-90 (replacing DL 1.094 arts. 15-16, 63-66)",
+     "kind": "replaced",
+     "what_changed": "Mentioned because the provisions the MRD cites come after 2020. P8 shows DL 1.094 'ha sido derogada el 12-FEB-2022' by Ley 21.325. Ley 21.325 arts. 89-90 (P4) require or allow revocation for persons covered by the art. 32/33 bans, which include convictions for any 'crimen o simple delito'. This falls outside the 2000-2020 window, so the 2000-2020 answers rest on DL 1.094.",
+     "relied_on": [
+      "P8",
+      "P4",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer rests on DL 1.094, not on Ley 21.325. Ley 21.325 took effect on 12-FEB-2022: its art. 89 says 'Se revocarán las residencias...' and art. 90 says 'Podrán revocarse...', both tied to the conviction-based entry bans of arts. 32-33. Its predecessor rules on rejection and revocation (DL 1.094 arts. 15-16, 63-66) were in force throughout 2000-2020, and no amending event that bears on them is shown in page text. The answer is therefore carried back unchanged. Only the article headings of DL 1.094 were visible, not its text.",
+   "packet": "thin",
+   "missing": "I would need the full text and version history ('versiones') of DL 1.094 arts. 15, 16, 63-66 on LeyChile (idNorma=6483), in the versions in force on 1 January 2000, 2005, 2010 and 2015. I would also need the text of Ley 20.507 (2011) and of any other act that amended those articles, to confirm that minor or administrative offences could trigger revocation.",
+   "confidence": "low"
+  },
+  "q49": {
+   "question_id": 49,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The only non-refoulement rule was DL 1.094 art. 39, as replaced by Ley 19.476 (in force 21-10-1996, P16). It protected refugees, political asylees and asylum seekers residing in Chile from expulsion to a country where their 'vida o libertad peligre' on persecution grounds. It did not mention torture or cruel, inhuman or degrading treatment and did not cover migrants generally. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1.094 art. 39, with no recorded amendment. The answer is No."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 was not yet published (15-ABR-2010), so DL 1.094 art. 39 still applied, with no torture-specific ban. The answer is No."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 art. 4 has been in force since 15-04-2010. It extends non-refoulement to cases where there are 'razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes', but only for asylum seekers and refugees. This is the same legal position the MRD coded 'No' for 2020, so the answer stays No."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476 (amending Decreto Ley 1.094)",
+     "article": "DL 1.094 art. 39",
+     "kind": "amended",
+     "what_changed": "Replaced art. 39 (in force 21-10-1996, before the window). The new text barred expelling a refugee, asylee or asylum seeker to a country where their life or freedom is in danger on the five persecution grounds. It has no torture or CIDT ground, so it does not give the indicator's protection. The page text shows it, though the script's match failed because of line breaks.",
+     "relied_on": [
+      "P16",
+      "E2"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "article": "art. 4",
+     "kind": "new_instrument",
+     "what_changed": "Introduced an explicit ban on returning asylum seekers and refugees to a country where they risk torture or cruel, inhuman or degrading treatment. It covers only asylum seekers and refugees, so under the MRD's 2020 reading the answer stays 'No'.",
+     "relied_on": [
+      "P15",
+      "P11",
+      "E3"
+     ]
+    }
+   ],
+   "reason": "The 2020 'No' rests on the reading that Ley 20.430 art. 4's ban on return to 'tortura, a tratos o penas crueles, inhumanos o degradantes' covers only 'un solicitante de la condición de refugiado o refugiado'. Before 15-04-2010 the predecessor, DL 1.094 art. 39 (Ley 19.476, 1996), was narrower still: it covered only threats to life or freedom on persecution grounds and had no torture ground. So the answer is No on every date. Starting-answer concern: since 2010 art. 4 expressly bans torture-based refoulement for asylum seekers and refugees, the 'No' for 2015/2020 is debatable, but it is kept as the starting answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q51": {
+   "question_id": 51,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 art. 39, as replaced by Ley 19.476 (in force 21-10-1996, P16), applied. It reads: 'Un refugiado o asilado político no podrá ser expulsado hacia el país donde su vida o libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas', and it extended this to asylum seekers residing in Chile until their claim is rejected. There is no practice evidence for this period in the packet, so the 2020 rating is carried back with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same DL 1.094 art. 39 (Ley 19.476 text), with no recorded amendment. No practice evidence. The rating is carried back."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 art. 39 was still in force, because Ley 20.430 was only published on 15-04-2010. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 20.430 arts. 2(1), 3 and 4 have been in force since 15-04-2010. They ban expulsion 'o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera' of asylum seekers and refugees, and art. 2(1) supplies the persecution grounds. The researcher named a 2016 ACNUR guide but did not read it, so there is no practice evidence in the packet and the rating is carried back."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476 (amending Decreto Ley 1.094)",
+     "article": "DL 1.094 art. 39",
+     "kind": "amended",
+     "what_changed": "Before the window. Replaced art. 39 with a ban on expelling refugees, asylees and asylum seekers residing in Chile to a country where their life or freedom is at risk on the five persecution grounds. This is the protection in force on 1 January 2000, 2005 and 2010.",
+     "relied_on": [
+      "P16",
+      "E1"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "article": "arts. 2(1), 3, 4, 5",
+     "kind": "new_instrument",
+     "what_changed": "Replaced the DL 1.094 refugee regime as the source of the ban. The ban now covers any measure with the effect of return, including rejection at the border, for asylum seekers and refugees. Art. 5 allows expulsion only exceptionally, for national security or public order. The protection continues in a different, broader form.",
+     "relied_on": [
+      "P15",
+      "P13",
+      "P11",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "The protection exists on every date. From 1996 to April 2010 it rested on DL 1.094 art. 39 ('no podrá ser expulsado hacia el país donde su vida o libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas'). From 15-04-2010 it rests on Ley 20.430 art. 4 ('No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera') read with art. 2(1). Because the source and scope changed in 2010, the change is 'not the same'. Implementation is carried back from 2020 without period evidence.",
+   "packet": "thin",
+   "missing": "Practice evidence on asylum seekers and refugees at the border and in expulsion cases for c. 1998-2015 (UNHCR reports, INDH annual reports, UDP Informe Anual de Derechos Humanos, Committee against Torture and UPR findings on Chile). I would also need the LeyChile version history of DL 1.094 art. 39 between 1996 and 2010.",
+   "confidence": "low"
+  },
+  "q53": {
+   "question_id": 53,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 art. 39 (as replaced by Ley 19.476, 1996) protected only refugees, asylees and asylum seekers, and only against persecution on the five grounds. No law barred return because of a risk of serious deprivation of fundamental rights for migrants generally. There is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same DL 1.094 art. 39, with no recorded amendment. The answer is No."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 had not yet been published (15-04-2010). DL 1.094 art. 39 applied. The answer is No."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 art. 2(2) (persons whose 'vida, seguridad o libertad' are threatened by generalized violence or 'violación masiva de los derechos humanos') and art. 4 have applied since 15-04-2010, but only to asylum seekers and refugees. This is the same legal position the MRD coded 'No' for 2020."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1996-10-21",
+     "instrument": "Ley 19.476 (amending Decreto Ley 1.094)",
+     "article": "DL 1.094 art. 39",
+     "kind": "amended",
+     "what_changed": "Before the window. The persecution-based ban on expelling refugees, asylees and asylum seekers was in force 2000-2010. It does not reach serious deprivations of fundamental rights for migrants generally.",
+     "relied_on": [
+      "P16",
+      "E1"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "article": "arts. 2(2), 4",
+     "kind": "new_instrument",
+     "what_changed": "Added a definition covering generalized violence and massive human-rights violations, and a ban on returning asylum seekers and refugees where their life, liberty or safety is endangered. It is limited to refugees and asylum seekers, so under the MRD's 2020 reading the answer stays 'No'.",
+     "relied_on": [
+      "P15",
+      "P13",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "The 2020 'No' rests on Ley 20.430 arts. 2(2) and 4 protecting only 'un solicitante de la condición de refugiado o refugiado', not migrants generally. Before 15-04-2010, DL 1.094 art. 39 (Ley 19.476 text) was narrower still, limited to persecution on the five grounds. No broader ban existed and was repealed between 2000 and 2020 on the material shown, so the answer is No throughout.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 60,
+  "out_tokens": 7123,
+  "tokens": {
+   "input": 1248,
+   "output": 7123,
+   "cache_read": 45243,
+   "cache_write": 52364
+  },
+  "cost_usd": 0.57
+ },
+ "opened": [],
+ "searches": []
+}

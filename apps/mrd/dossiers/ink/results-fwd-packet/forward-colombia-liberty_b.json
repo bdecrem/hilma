@@ -1,0 +1,128 @@
+{
+ "name": "forward-colombia-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025 (expediente T-10.187.941)",
+     "article": "Whole ruling (tutela, Sala Segunda de Revisión)",
+     "kind": "practice",
+     "what_changed": "No change to the law. The ruling documents that in February 2024 three Cameroonian women were held in the El Dorado airport transit zone for days 'sin una orden judicial o administrativa'. Their habeas corpus was filed 'horas después de que se efectuara la deportación'. The Court declared 'carencia actual de objeto por daño consumado' and found violations of 'la libertad personal, al debido proceso y a la no devolución'. It is a finding on these facts with a warning to Migración Colombia, so it counts as practice evidence of gaps in the remedy at airports, not as a new general rule.",
+     "relied_on": [
+      "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+     ]
+    },
+    {
+     "date": "2025-08-28",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "Whole ruling (tutela, Sala Séptima de Revisión)",
+     "kind": "practice",
+     "what_changed": "Found that Migración Colombia breached due process in a 2015 deportation, citing 'omitir información acerca de la naturaleza y consecuencias de la actuación administrativa'. The ruling restates minimum guarantees in sanction procedures, including notice, defence and remedies. It concerns the deportation sanction rather than detention and binds only the parties, so it is practice evidence and leaves the law unchanged.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The 36-hour cap on preventive retention in Decreto 1067 de 2015 art. 2.2.1.13.3.2 still reads 'podrá ser retenido preventivamente hasta por treinta y seis (36) horas', and the consolidated Gestor Normativo text shows no note amending it after 'Decreto 4000 de 2004, art. 109' (P3). Habeas corpus and tutela under the Constitution (arts. 28, 29, 30, 86) are the remedies, and no constitutional amendment in the window touches them. None of the listed 2023–2025 acts reaches detention remedies; Decreto 89 de 2025 is described as replacing only the refugee title and the safe-conduct article. So the answer is 'Yes' on both dates. In T-060/2025 a habeas corpus did not stop a deportation in time, which shows gaps but not a systematic shift. The mixed 'Sometimes; Usually' rating stands for both dates.",
+   "packet": "thin",
+   "missing": "Not re-read in this session: Constitución arts. 28, 29, 30 and 86; Ley 1095 de 2006 (habeas corpus); Ley 906 de 2004 art. 8; Ley 1437 de 2011; Resolución 2357 de 2020; and the text of Decreto 89 de 2025 (the Cancillería normograma was blocked). Practice evidence on detention covering 2022–2023 (for example Defensoría del Pueblo or Dejusticia reports; the Dejusticia 2024 PDF could not be read).",
+   "confidence": "medium"
+  },
+  "q23": {
+   "question_id": 23,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Whole ruling",
+     "kind": "practice",
+     "what_changed": "Practice evidence from February 2024: migrants refused entry were 'detenidas en el aeropuerto durante varios días sin una orden judicial o administrativa'. The Court found a violation of personal liberty. No change to the law; this is a confined finding with a forward-looking warning to Migración Colombia.",
+     "relied_on": [
+      "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+     ]
+    }
+   ],
+   "reason": "Art. 2.2.1.13.3.2 of Decreto 1067 de 2015 permits retention only of 'el extranjero que sea objeto de un trámite de deportación o expulsión', for up to 36 hours. That ties detention to an individual sanction procedure, and the consolidated text shows no amendment in 2023–2025 (P3). The other cited provisions were not changed by any listed act. The answer stays 'Yes'. T-060/2025 documents detention without any order at the airport, which is consistent with the starting 'Sometimes' rather than a shift.",
+   "packet": "thin",
+   "missing": "Not re-read: Ley 1801 de 2016 (Código de Policía) art. 168, Ley 906 de 2004 arts. 297 and 305, and Constitución arts. 28 and 100. 'Ley 437 de 2011 art. 49' in the starting answer is probably Ley 1437 de 2011 and could not be verified. Decreto 89 de 2025 was not opened.",
+   "confidence": "medium"
+  },
+  "q25": {
+   "question_id": 25,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Whole ruling",
+     "kind": "practice",
+     "what_changed": "Practice evidence from February 2024. Migrants held at El Dorado airport alleged 'condiciones degradantes' (no food, water or hygiene) and 'malos tratos, como coerción para tomar el vuelo de regreso y un electroshock'. The Court restated that non-refoulement protects against 'tratos o penas crueles, inhumanos o degradantes' whatever a person's migration status. No change to the law.",
+     "relied_on": [
+      "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+     ]
+    }
+   ],
+   "reason": "The protection rests on the Constitution: art. 12 ('Nadie será sometido a ... torturas ni a tratos o penas crueles, inhumanos o degradantes') and art. 100 (equal civil rights for foreigners). Neither was amended between 2023 and 2026, and no listed act touches them. The answer is 'Yes' on both dates. Alleged ill-treatment in airport detention in 2024 (T-060/2025) is a documented gap but not evidence of a systematic change. The rating stays 'Sometimes; Usually'.",
+   "packet": "thin",
+   "missing": "Not re-read: Constitución arts. 12, 13 and 100, and SU-397/2021 and T-530/2019. Also needed: the migrant-related paragraphs of the CAT concluding observations CAT/C/COL/CO/6 (2023); the OHCHR page did not show the text.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 7,
+  "searches": 2,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 121,
+  "out_tokens": 5125,
+  "tokens": {
+   "input": 1233,
+   "output": 5125,
+   "cache_read": 241565,
+   "cache_write": 43391
+  },
+  "cost_usd": 0.4926
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.1.1 | 2.2.1.13.1.2 | recursos | Decreto 1067 de 2015 modificado"
+  },
+  {
+   "url": "https://www.dejusticia.org/wp-content/uploads/2024/05/Informe-sobre-la-situacion-de-derechos-humanos-de-las-personas-migrantes-y-refugiadas-en-Colombia_2024.pdf",
+   "find": "detención | retención | deportación | tortura | malos tratos"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+   "find": "retención | retenido | 36 horas | habeas corpus | privación de la libertad"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+   "find": "RESUELVE | carencia actual de objeto | vulneró el derecho a la libertad | zona de tránsito | Defensoría del Pueblo"
+  },
+  {
+   "url": "https://www.ohchr.org/es/documents/concluding-observations/catccolco6-concluding-observations-sixth-periodic-report-colombia",
+   "find": "migrantes | solicitantes de asilo | no devolución | detención migratoria"
+  }
+ ],
+ "searches": [
+  "Colombia migrantes retención Migración Colombia 36 horas deportación debido proceso informe Defensoría 2024",
+  "Comité contra la Tortura observaciones finales Colombia migrantes detención aeropuerto El Dorado"
+ ]
+}

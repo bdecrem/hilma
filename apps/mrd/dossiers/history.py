@@ -72,6 +72,25 @@ MRD_COUNTRIES = {
                 "Decreto Supremo 597 (1984), both amended several times; refugees under Ley 20.430 from 2010 (regulation Decreto 837/2010), before it under "
                 "DL 1.094's provisions on refugees; trafficking under Ley 20.507 (2011). Executive measures (regularisation processes of 2007-2008 and 2018, "
                 "the 2018 visas) changed practice without changing the statute."),
+    # Added 2026-12-07 for the Inkmini experiments (INKMINI-PLAN.md, day 3): the first MRD country no model has done.
+    "colombia": dict(id=38, iso="COL", name="Colombia", lang="Spanish", examples=["ARG", "CHL", "PER"], mrd=True,
+        portals="suin-juriscol.gov.co (SUIN-Juriscol, Ministerio de Justicia: every national norm with its 'vigencia' notes and the norms that amend or repeal it), "
+                "funcionpublica.gov.co/eva/gestornormativo (Gestor Normativo: consolidated texts with amendment notes), secretariasenado.gov.co (laws and codes "
+                "with 'notas de vigencia'), corteconstitucional.gov.co/relatoria (Corte Constitucional: C- constitutionality rulings, T- tutela rulings, SU- unification rulings), "
+                "consejodeestado.gov.co (Consejo de Estado), migracioncolombia.gov.co (Unidad Administrativa Especial Migración Colombia, its resolutions), "
+                "cancilleria.gov.co (Ministerio de Relaciones Exteriores: visas, refugee status, its normograma). "
+                "Key instruments: Constitución Política de 1991 (arts. 13, 93, 96, 100), Ley 2136 de 2021 (Política Integral Migratoria), "
+                "Decreto 1067 de 2015 (Decreto Único Reglamentario del sector Relaciones Exteriores: migration control, refugee procedure) and the decrees it compiled, "
+                "Decreto 834 de 2013 (migration) and Decreto 2840 de 2013 (refugee procedure), the visa resolutions (Resolución 5477 de 2022, which replaced Resolución 6045 de 2017), "
+                "Decreto 216 de 2021 (Estatuto Temporal de Protección para Migrantes Venezolanos) and Resolución 971 de 2021, Ley 43 de 1993 (nationality), "
+                "Ley 1997 de 2019 and Ley 2332 de 2023 (nationality), Ley 985 de 2005 (trafficking), Ley 1465 de 2011 (Sistema Nacional de Migraciones), "
+                "Ley 1070 de 2006 (foreign residents' vote in municipal elections), Código Sustantivo del Trabajo, Ley 100 de 1993 (social security). "
+                "These are leads to check on the portals, not findings: confirm each number and date in the text itself.",
+        history="There was no migration statute before Ley 2136 de 2021: the regime was decrees. Decreto 2107 de 2001, then Decreto 4000 de 2004 (visas, control of "
+                "foreigners, deportation and expulsion), then Decreto 834 de 2013, compiled in Decreto 1067 de 2015. The authority was the DAS until Decreto 4062 de 2011 "
+                "created Migración Colombia. Refugees: Decreto 2450 de 2002, Decreto 4503 de 2009, then Decreto 2840 de 2013. Venezuelan migration from 2017 was handled "
+                "by executive measures (the Permiso Especial de Permanencia from 2017, the Estatuto Temporal de Protección from 2021). Much of the protection comes from "
+                "Corte Constitucional rulings on tutela (health, education, due process in expulsion), which bind practice without changing a statute."),
 }
 START_YEAR = {"forward": 2023, "back": 2023, "timeline": 2023, "back2000": 2020}   # the MRD's year the starting answers come from
 IMPL_OPTS = [o["answer"] for o in CODEBOOK["implementation_options"]]

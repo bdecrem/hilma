@@ -1,0 +1,231 @@
+{
+ "name": "forward-chile-education",
+ "output": {
+  "q125": {
+   "answer_2023": "Yes (including irregular migrants)",
+   "answer_2026": "Yes (including irregular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "implementation_then_now": "No documentary shift. The provision read in force on 1 Jan 2023 (and on 1 Jan 2026) is the text of art. 17 Ley 21.325; BCN shows no amendment to it in the window (the 2024-02-20 version is identical to the current one; the next modification, Ley 21.816, dates to 02-JUN-2026 and falls outside the window). The Mineduc/Subsecretaría policy 'Niños, niñas y estudiantes extranjeros' was updated in January 2024 and explicitly extends the guarantee to tertiary education; this is policy, not a change in law. Practice evidence: the 2024 policy and its 2025 follow-up (UNICEF note 2025) show the right is applied. Limited published breach data for the period; retention of the starting 'Effectively Always' rating, medium confidence.",
+   "notes": "Starting answer is accurate for 1 Jan 2023 and remains accurate on 1 Jan 2026. Art. 17 in force: 'El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales. Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular o la de cualquiera de los padres, o la de quien tenga el cuidado del niño, niña o adolescente.' It also states that 'Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales' and that they may opt for gratuidad universitaria if they meet art. 103 letra a) Ley 21.091. Debate: the MRD's own note on art. 17 for 2023 is as quoted; no 2023–2026 instrument amends it. The Decreto 181/2023 (Política Nacional de Migración y Extranjería, publicado 27-DIC-2023) covers access to services incl. education for irregular migrants via the NIP, but it is a policy decree, not an amendment; it is not relied on as a source of the right.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Notas sobre la Política de niños, niñas y estudiantes extranjeros en Chile, 2024 (Universidad de Chile / Revista Andina de Educación)",
+     "url": "https://www.redalyc.org/journal/7300/730080063001/html/",
+     "year": 2024,
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants",
+      "refugees_asylum_seekers"
+     ]
+    },
+    {
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Acceso a la gratuidad universitaria - SERMIG (2024)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2024/06/Acceso-gratuidad-estudiantes-extranjeros.pdf",
+     "year": 2024,
+     "groups": [
+      "regular_migrants"
+     ]
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Artículo 17",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 125,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283"
+    },
+    {
+     "title": "Ley 21.325 version 2024-02-20 (LeyChile)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Notas sobre la Política de niños, niñas y estudiantes extranjeros en Chile, 2024",
+     "url": "https://www.redalyc.org/journal/7300/730080063001/html/"
+    }
+   ],
+   "sourcing_note": "Art. 17 read in full on the current page and on the 2024-02-20 version; both texts are identical. Not read: the full version history (LeyChile 'Versiones' tab is not reachable) and the amending acts of Ley 21.325 in the window; Ley 21.655 (2024) and Ley 21.730 (2025) concern expulsion/migration-enforcement, not art. 17, but were not read in full. Ley 21.816 (02-JUN-2026) falls outside the window.",
+   "starting_answer_concern": "None apart from change: the protection for under-18s is unconditional on immigration status, so the starting 'Yes (including irregular migrants)' is correct. Caveat: the MRD's 2023 wording also quotes only the under-18 sentence; the same article also guarantees tertiary access to ALL foreigners (see q127), which the starting answer for this indicator does not reflect but which does not change the answer."
+  },
+  "q127": {
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "Unchanged. Access to public higher education is open to all foreigners in equal conditions (art. 17, Ley 21.325); what is restricted is gratuidad, which requires chileno status or foreigners with permanencia/residencia definitiva, or residencia temporal plus completed secondary in Chile (art. 103 letra a) Ley 21.091). Practice evidence (SERMIG 2024 guidance and institutional FAQs on gratuidad) confirms residency requirements are applied in practice. No 2023–2026 instrument was read that amends arts. 17/103 or Ley 21.091. The 2024 update of the Mineduc policy, and the 2024-02-20 text of art. 17 being identical to the current one, support stable practice. Tertiary access for irregular migrants appears guaranteed by law but is not measurable in the data available; rating kept from the starting answer.",
+   "notes": "Starting answer kept (MRD's own wording). The answer covers access to public higher education and gratuidad; 'equal access' in the question is only partly reached: enrollment is equal, gratuidad is not. Art. 1 Ley 21.091 ('La educación superior es un derecho, cuya provisión debe estar al alcance de todas las personas...') supports a broad reading but is not a migrant-specific protection and does not extend gratuidad. No events in the window. Ley 21.091 art. 103 was not found amended in the window (the 06-AUG-2025 Diario Oficial note concerns the same Título V but not the residency-type condition for gratuidad; not verified).",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Acceso a la gratuidad universitaria - SERMIG (2024)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2024/06/Acceso-gratuidad-estudiantes-extranjeros.pdf",
+     "year": 2024,
+     "groups": [
+      "regular_migrants"
+     ]
+    },
+    {
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Notas sobre la Política de niños, niñas y estudiantes extranjeros en Chile, 2024 (Universidad de Chile / Revista Andina de Educación)",
+     "url": "https://www.redalyc.org/journal/7300/730080063001/html/",
+     "year": 2024,
+     "groups": [
+      "all_migrants"
+     ]
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Artículo 17",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Artículo 103 (letra a)",
+     "enacted": "2018-05-29",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.091 sobre Educación Superior",
+     "status": "unchanged"
+    },
+    {
+     "article": "Artículo 1",
+     "enacted": "2018-05-29",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.091 sobre Educación Superior",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 127,
+   "sources_opened": [
+    {
+     "title": "Ley 21.091 art. 1, 103 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1118991&idParte=10069911"
+    },
+    {
+     "title": "Ley 21.325 (LeyChile), current",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283"
+    },
+    {
+     "title": "Ley 21.325 version 2024-02-20",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Notas sobre la Política de niños, niñas y estudiantes extranjeros en Chile, 2024",
+     "url": "https://www.redalyc.org/journal/7300/730080063001/html/"
+    }
+   ],
+   "sourcing_note": "Art. 103 Ley 21.091 read in full on the current page; its version history was not read. Art. 17 Ley 21.325 read in full (current) and on the 2024-02-20 version; both identical. 2023-2026 amendments to Ley 21.091 or the '17.2' citation of the MRD could not be verified; the starting citation '17.2' does not correspond to any provision visible in the current text (Art. 17 has no 17.2 subsection).",
+   "starting_answer_concern": "The starting citation cites 'art. 17, 17.2' of Ley 21.325, but no art. 17.2 exists in the text read (the higher-education guarantee is inside art. 17 itself). The substance of the starting answer is otherwise sound: residency-linked gratuidad is the only restriction, so 'only certain visa types/statuses' is the correct option. Art. 17 does in fact confer tertiary access to ALL foreigners (including undocumented), which the MRD's 'Yes, but only for certain...' understates; kept as the starting answer, noted here."
+  }
+ },
+ "meta": {
+  "turns": 24,
+  "calls": 26,
+  "searches": 12,
+  "reads": 14,
+  "out_tokens": 7988,
+  "peak_context": 37963,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 426
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 17 | Artículo 17.2 | versiones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "preescolar | educación superior | 17.1 | 17.2"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283",
+   "find": "Artículo 17 | preescolar | extranjeros menores | educación superior"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283&tipoVersion=0",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=1",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1118991&idParte=10069911",
+   "find": "Artículo 103 | Artículo 1"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 17 | preescolar | extranjeros menores"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Acceso a la educación"
+  },
+  {
+   "url": "https://estudiantesextranjeros.mineduc.cl/politica-de-ninos-ninas-y-estudiantes-extranjeros-2024/",
+   "find": null
+  },
+  {
+   "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2024/01/23.01.23-Documento-Poli%CC%81tica-Estudiantes-extranjeros-digital.pdf",
+   "find": null
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2024/06/Acceso-gratuidad-estudiantes-extranjeros.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.redalyc.org/journal/7300/730080063001/html/",
+   "find": null
+  },
+  {
+   "url": "https://www.refworld.org/es/leg/decre/pejec/2023/es/147831",
+   "find": "educación | Número Identificador Provisorio | NIP"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 artículo 17 educación migrantes 2023 versiones",
+  "Ley 21.325 art 17.2",
+  "Ley 21.325 \"Artículo 17\" modificada \"versiones\" OR \"modificado\"",
+  "Ley 21.655 modifica ley 21.325 art 17 educación texto",
+  "Ley 21.091 artículo 103 gratuidad universitaria extranjeros",
+  "Ley 21.091 artículo 1 objeto educación superior extranjeros",
+  "modificación artículo 103 Ley 21.091 gratuidad 2023 2024 2025",
+  "Ley 21.325 \"artículo 17\" modificado 2023 OR 2024 OR 2025",
+  "Ley 21.730 artículo sexto modifica ley 21.325",
+  "Chile extranjeros educación gratuita gratuidad 2023 2024 informe ombudsman migrants children education",
+  "estudiantes extranjeros gratuidad educación superior Chile barreras residencia definitiva 2024",
+  "Decreto 181 Ministerio Interior 2023 Política Nacional Migración Extranjería Número Identificador Provisorio educación"
+ ]
+}

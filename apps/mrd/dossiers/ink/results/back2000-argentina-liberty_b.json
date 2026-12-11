@@ -1,0 +1,646 @@
+{
+ "name": "back2000-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, two of the three (legality, conditions, length)",
+     "implementation": "Sometimes",
+     "basis": "Regime Ley 22.439 (1981) art. 40 (detention by founded resolution, no more than strictly indispensable), art. 78(b) (appeal to the Ministerio de Interior against 'la detención'), art. 82 (suspension of execution), and habeas corpus (Const. arts. 43 + Ley 23.098 art. 3: illegality/conditions of detention). No statute expressly provides a recourse specifically against the length of detention; habeas corpus covers legality and conditions, appeal covers the legality of the measure. Implementation low: detention extremely rare in this period (no detention centres); habeas corpus available but uncommon. Low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 (BO 21-01-2004) arts. 62/70 (retention by founded resolution, time strictly indispensable), arts. 76-82 (recourse against expulsión/retention), art. 82 (suspension of execution while resources pending); habeas corpus (Const. art. 43 + Ley 23.098 arts. 3, 11, 19). Appeal of legality/conditions/length of detention: habeas corpus (legality, conditions) + suspensory recourse (length/effects). Practice: detention/retention rarely applied; recourse exercised via habeas corpus and judicial route. Low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 in force since 2004, regulated by Decreto 616/2010 (May 2010); retention under art. 70 (time strictly indispensable). Same Habeas Corpus route. Practice (Global Detention Project 2020/PPN): detention measures for immigration reasons rarely applied; recourse sought via habeas corpus. Medium confidence, thin for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 arts. 62/70/82 in force (DNU 70/2017 not yet in force); habeas corpus. Practice: PPN reports (foreign detainees ~3,823 in 2014, 5.58% of SPF population; Cámara Federal de Casación favorable habeas-corpus rulings for foreign detained persons); Global Detention Project: detention rarely applied, judicial review exercised. Medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (1994 reform)",
+     "article": "art. 43; art. 75 inc. 22",
+     "role": "other_in_force",
+     "in_force": "1994-12-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 23.098 (1984)",
+     "article": "art. 3 (also art. 1, 11, 19)",
+     "role": "cited",
+     "in_force": "1984-10-25 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "arts. 40, 78(b), 82 (also 39-43, 95-96)",
+     "role": "predecessor",
+     "in_force": "1981 to 21-01-2004 (repealed by Ley 25.871)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 5",
+     "role": "other_in_force",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 66",
+     "role": "other_in_force",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 70",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2017-01-31; 2017-01-31 to 2021-03-05 (DNU 70/2017); 2021-03-05 to today (restored art. 2 Decreto 138/2021)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 82",
+     "role": "other_in_force",
+     "in_force": "2004-01-21 to 2017-01-31 (original); 2017-01-31 to 2021-03-05 (DNU 70/2017 art. 23); 2021-03-05 to today (restored)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Política Migratoria Argentina), BO 21-01-2004",
+     "article": "arts. 5, 66, 70, 82",
+     "kind": "enacted",
+     "what_changed": "Ley 25.871 replaced Ley 22.439 (1981). Art. 70 (retention by founded resolution; 48-hour suspension to verify parent/spouse link) and art. 82 (suspension of execution of the measure while recourse pending) took effect. Arts. 5 and 66 unchanged since enactment.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "passage": "ARTICULO 70. — Firme y consentida la expulsión de un extranjero, el Ministerio del Interior o la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla."
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017 (BO 30-01-2017; in force next day)",
+     "article": "arts. 4, 6, 21, 23",
+     "kind": "amended",
+     "what_changed": "Substituted art. 70 (30-day retention limit for firmed expulsions; strictly necessary for non-firmed; suspension of retention while recourse pending; 2 business days to verify link), art. 82 (suspension of execution of expulsion/retention pending recourse). Amended arts. 29, 62, 54, 63, 69 (added 'procedimiento sumarísimo'). Repealed by Decreto 138/2021 (5-03-2021).",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/271245/norma.htm",
+     "passage": "ARTÍCULO 21. — Sustitúyese el artículo 70 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 70.- Firme la expulsión de un extranjero, la DIRECCIÓN NACIONAL DE MIGRACIONES solicitará a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al sólo y único efecto de cumplir aquélla..."
+    }
+   ],
+   "repealed_search": "Searched earlier versions of Ley 25.871 (original 2004 text) and the predecessor Ley 22.439 (1981). Ley 22.439 art. 78(b) (appeal vs 'la detención') and arts. 40-41 survive in substance in Ley 25.871 (arts. 70, 82). No repeal discovered affecting the protection between 2000 and 2020.",
+   "rulings": [
+    {
+     "court": "Corte Suprema / tribunales judiciales",
+     "date": "2004-01-01 to 2020-12-31",
+     "reference": "Habeas corpus jurisprudencia nacional",
+     "general_rule": false,
+     "later": "none found",
+     "read_in_full": false,
+     "url": "https://repositorio.mpd.gov.ar/documentos/2015.03.%20Habeas%20corpus%20(nacional).pdf"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Informe Anual 2015, Procuración Penitenciaria de la Nación (PPN)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/Informe-anual-2015.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Familias migrantes y detención – ediciones especiales PPN (2004-2015 data)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Argentina – Global Detention Project (Sept 2020)",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "PPN – Cámara Federal de Casación fallo a favor de extranjeros detenidos",
+     "url": "https://ppn.gov.ar/index.php/institucional/noticias/826-la-camara-federal-de-casacion-fallo-a-favor-de-ciudadanos-extranjeros-detenidos-por-solicitud-de-la-direccion-nacional-de-migraciones",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "SNEEP informe – detenidos extranjeros",
+     "url": "https://www.argentina.gob.ar/sites/default/files/04_sneep_-_detenidos_extranjeros.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 25.871 history: in 2020 the version in force was the 2017 DNU 70/2017 text of art. 70 (not the 2021/2025 version). The 2000 answer rests on Ley 22.439 (original text read; no 2000-specific amending acts verified). Practice evidence is thinnest for 2000-2005. Habeas Corpus 1984 and Constitution 1994 read from standing text.",
+   "sources_opened": [
+    {
+     "title": "Ley 25871 Texto original (2004)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Ley 25871 Texto actualizado + antecedentes normativos",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 70/2017 (art. 21 y 23)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/271245/norma.htm"
+    },
+    {
+     "title": "Ley 23098 (Habeas Corpus)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto"
+    },
+    {
+     "title": "Ley 22439 (Ley General de Migraciones)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Global Detention Project – Argentina",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina"
+    }
+   ],
+   "starting_answer_concern": "For the 2020 starting answer ('Yes', all three aspects), habeas corpus (Const. art. 43 + Ley 23.098 art. 3) covers legality and conditions of detention, not length; length is indirectly covered only through the suspensory recourse in art. 82 (DNU 70/2017 version) and the 'indispensable' retention time in art. 70. The citation in the MRD's note refers to the post-2021 (current) art. 70, not the 2017-2020 version. 'Yes, two of the three' may be more accurate for 2020.",
+   "confidence": "medium",
+   "notes": "2000 answer rests on Ley 22.439; Ley 25.871 in force from 1 Jan 2004 (regime switch). Habeas Corpus 1984/art. 43 not independently read (cited by MRD). 2000/2005 implementation: thin evidence; low confidence."
+  },
+  "q23": {
+   "question_id": 23,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 22.439 arts. 40-41 (detention only by founded resolution, no more than strictly indispensable; freedom provisional by founded resolution), Ley 23.098/Const. habeas corpus. No mass detention. Practice: retention rarely ordered; individualized decision via habeas corpus. Low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 66 (expulsions 'each case ... individual'), 70 (retention by founded resolution; time strictly indispensable). Practice: detention/retention rarely applied, individually assessed; habeas corpus exercised. Medium confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 66/70 (unchanged but for 2017), Decreto 616/2010 rule; habeas corpus. Practice: individualized assessment visible in habeas-corpus rulings and PPN reports. Medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 66/70 (DNU 70/2017 not yet in force). Practice: Global Detention Project: 'immigration law does not specifically mention a requirement to assess alternatives to detention' — individualized decision required. PPN: foreign detainees 3,823 in 2014 (5.58%). Medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (1994)",
+     "article": "art. 43",
+     "role": "other_in_force",
+     "in_force": "1994-12-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 23.098 (1984)",
+     "article": "art. 3",
+     "role": "other_in_force",
+     "in_force": "1984-10-25 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "arts. 40, 41",
+     "role": "predecessor",
+     "in_force": "1981 to 21-01-2004",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 66",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 70",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2017-01-31 (original); 2017-01-31 to 2020-12-31 (DNU 70/2017); 2021-03-05 to today (restored)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Convención Americana sobre Derechos Humanos, art. 22.9 (rat. by Ley 23.054/1984; constitutional 1994)",
+     "article": "art. 22.9",
+     "role": "other_in_force",
+     "in_force": "1984 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "art. 66; art. 70",
+     "kind": "enacted",
+     "what_changed": "Replaced Ley 22.439. Art. 66 (no collective expulsion; expulsion decided individually) and art. 70 (retention by founded resolution) took effect.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "passage": "ARTICULO 66. — Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente."
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "art. 70 (sust. art. 21)",
+     "kind": "amended",
+     "what_changed": "Modified art. 70: retention only for firmed expulsions (30 days, prorrogatable); for non-firmed: strictly necessary until remedies exhausted; suspension of retention while recourse pending.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/271245/norma.htm",
+     "passage": "ARTÍCULO 21. — Sustitúyese el artículo 70 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 70.- Firme la expulsión de un extranjero, la DIRECCIÓN NACIONAL DE MIGRACIONES solicitará a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al sólo y único efecto de cumplir aquélla."
+    }
+   ],
+   "repealed_search": "Searched earlier versions of Ley 22.439 (predecessor) and Ley 25.871. Art. 40 (detention by 'resolución fundada') is the equivalent of arts. 66/70; no repeal of the individual-decision requirement found in 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "PPN – Familias migrantes y detención (2004-2015)",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Global Detention Project – Argentina (Sept 2020)",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Informe Anual 2015, PPN",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/Informe-anual-2015.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 25.871 version history read; Ley 22.439 original text read (no 2000 amending acts verified). Implementation evidence mostly 2015/2019-2020, best available for 2004-2015.",
+   "sources_opened": [
+    {
+     "title": "Ley 25871 Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25871 Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Decreto 70/2017",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/271245/norma.htm"
+    },
+    {
+     "title": "Ley 22439",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "The citation (arts. 66, 70) is correct for 2020, but the MRD likely cited the post-2021 art. 70 (current 2025 version) rather than the 2017-2020 version; the post-2021 version's 'suspension for 2 business days' matches the 2020 reference loosely. Substantively (individualized determination) unchanged. No statute requires 'alternatives to detention' — flag.",
+   "confidence": "medium",
+   "notes": "2000 no mass detention; detention rare. 2015 rating uses PPN data. Constitution 1994 arts. 43/75 not independently read."
+  },
+  "q25": {
+   "question_id": 25,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Sometimes",
+     "basis": "Código Penal art. 144 ter (Ley 23.097, in force since Nov 1984) criminalizes torture; UN Convention against Torture (Ley 23.338, 1986) incorporated constitutionally via 1994 Const. art. 75 inc. 22. No domestic statute prohibits cruel/inhuman/degrading treatment beyond art. 144 ter (torture); UNCAT title mentions it. Implementation low: torture rare but documented; no specialized prevention system before 2012."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Same instruments; CP art. 144 ter; UNCAT via 1994 Const. Art. 75 inc. 22. Practice: no systematic record; sporadic reports. Low-medium confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Same. Registro Nacional de Casos de Tortura (RNCT) created 2010, systematizing cases. Practice: ~7,000 cases reported in one year (RNCT); awareness in policing/prisons. Medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+     "implementation": "Usually",
+     "basis": "Same + Ley 26.827 (BO 11-01-2013): Sistema Nacional de Prevención de la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes (CNPT — functioning 2017). Practice: RNCT annual report 2015 (cases in custody in comisarías/SPF). Medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (1994), art. 75 inc. 22",
+     "article": "art. 75 inc. 22",
+     "role": "other_in_force",
+     "in_force": "1994 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Convención contra la Tortura (Ley 23.338, 1986)",
+     "article": "whole",
+     "role": "cited",
+     "in_force": "1987-02-26 to today (constitutional 1994)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código Penal (Ley 11.179/1985; arts. 144 ter/quater/quinquies by Ley 23.097, 1984)",
+     "article": "art. 144 ter",
+     "role": "other_in_force",
+     "in_force": "1984-11-07 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 26.827 (2012)",
+     "article": "whole",
+     "role": "other_in_force",
+     "in_force": "2013-01-11 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "art. 5",
+     "role": "other_in_force",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1986-08-19",
+     "instrument": "Ley 23.338 (BO 26-02-1987)",
+     "article": "whole",
+     "kind": "enacted",
+     "what_changed": "Ratified the UN Convention against Torture (1984), title and text include 'otros tratos o penas crueles, inhumanos o degradantes'.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23338-23568/texto",
+     "passage": "ARTICULO 1° - Apruébase la convención contra la tortura y otros tratos o penas crueles, inhumanos o degradantes, adoptada por la Asamblea General de las Naciones Unidas el 10 de diciembre de 1984 y firmada por el Gobierno de la República Argentina el 4 de febrero de 1985..."
+    },
+    {
+     "date": "2012-11-28",
+     "instrument": "Ley 26.827 (BO 11-01-2013)",
+     "article": "whole",
+     "kind": "new_instrument",
+     "what_changed": "Created the Sistema Nacional de Prevención de la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes (Comité Nacional + Consejo Federal).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26827-207202/texto",
+     "passage": "Ley 26.827 — Créase el Sistema Nacional de Prevención de la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes"
+    }
+   ],
+   "repealed_search": "Searched earlier versions of Código Penal and UNCAT for loss of the torture protection: no repeal/narrowing in 2000-2020. Art. 144 ter unchanged. No protection for cruel/inhuman/degrading treatment beyond torture found at domestic level (UNCAT title only; CIDH art. 5 constitutional as of 1994 — not cited by the MRD).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Registro Nacional de Casos de Tortura y/o Malos Tratos – Informe Anual 2015",
+     "url": "https://ppn.gov.ar/pdf/deptoinvestigacion/Unidad%2017%20RNCT%202015.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "CNPT normativa (Ley 26.827)",
+     "url": "https://cnpt.gob.ar/normativa/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Informe Anual 2015, PPN",
+     "url": "https://ppn.gov.ar/pdf/publicaciones/Informe-anual-2015.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Código Penal art. 144 ter text reconstructed from summaries (not read in full); UNCAT enactment text read; no internal UNCAT structure beyond title. Implementation based on RNCT/CNPT reports; 2000-2005 evidence thin (low confidence). Constitution art. 75 inc. 22 not independently read.",
+   "sources_opened": [
+    {
+     "title": "Ley 23338 (UN Convention against Torture)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23338-23568/texto"
+    },
+    {
+     "title": "Código Penal arts. 143-144 quinquies (ST Abogados)",
+     "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-143-144-144bis-144ter-144quater-144quinquies"
+    },
+    {
+     "title": "CNPT normativa",
+     "url": "https://cnpt.gob.ar/normativa/"
+    },
+    {
+     "title": "Ley 25871 Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    }
+   ],
+   "starting_answer_concern": "The starting answer (torture yes; cruel/inhuman/degrading no) may be too narrow: UNCAT (title and preamble) and CIDH art. 5 (ratified by Ley 23.054/1984; constitutional since 1994) prohibit 'cruel, inhuman or degrading treatment'. Against this, the domestic Penal Code art. 144 ter only criminalizes torture, and the MRD not citing CIDH art. 5 produces the apparent split. Keep the starting answer as recorded; flag the narrower treatment.",
+   "confidence": "medium",
+   "notes": "Torture protection stable 2000-2020; implementation 'Usually'. Note that no statute strictly prohibits cruel/inhuman/degrading treatment apart from art. 144 ter (torture); UNCAT title/preamble and CIDH art. 5 cover it. 2000/2005 evidence thin."
+  }
+ },
+ "meta": {
+  "turns": 42,
+  "calls": 45,
+  "searches": 17,
+  "reads": 28,
+  "out_tokens": 34975,
+  "peak_context": 84362,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 1002
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=92016",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 29|ARTICULO 62|ARTICULO 66|ARTICULO 70"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Art. 70|Art. 66|art. 5|DNU 70/2017|Decreto 138/2021|366/2025|modifica"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 70|Artículo 66|Artículo 5|art. 66|art. 70|art. 5"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 66\nArtículo 70\nArtículo 5"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 70"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "ARTICULO 3|ARTICULO 1|ARTICULO 2|habeas"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto",
+   "find": "PROCEDENCIA|Art. 3|de la vía de la acción"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "ARTICULO 78|ARTICULO 79|ARTICULO 80|ARTICULO 81|ARTICULO 82|ARTICULO 40"
+  },
+  {
+   "url": "https://biblioteca.afip.gob.ar/dcp/LEY_C_025892_2004_05_05",
+   "find": "ARTICULO|144"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23097-27281/texto",
+   "find": "ARTICULO|144"
+  },
+  {
+   "url": "https://www.pensamientopenal.com.ar/cpcomentado/37799-art-144-ter-tortura",
+   "find": null
+  },
+  {
+   "url": "http://www.derechos.org/nizkor/arg/doc/tortura.html",
+   "find": "23.097|144"
+  },
+  {
+   "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-143-144-144bis-144ter-144quater-144quinquies",
+   "find": "144 bis|144 ter|144 quater|144 quinquies|144 "
+  },
+  {
+   "url": "https://ppn.gov.ar/pdf/publicaciones/ediciones-especiales/familias-migrantes-detencion.pdf",
+   "find": "recluster|retención|deten|2015|habeas"
+  },
+  {
+   "url": "https://www.mpd.gov.ar/pdf/Garant%C3%ADas%20procesales%20en%20procesos%20de%20expulsi%C3%B3n%20de%20migrantes.pdf",
+   "find": "retención|ley 25.871|66|70"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/205000-209999/207202/norma.htm",
+   "find": "sancion|BO|2002|2004|2012|ley"
+  },
+  {
+   "url": "https://ppn.gov.ar/pdf/legislacion/Ley%2026827.%20Mecanismo%20Nacional%20de%20Prevencion%20contra%20la%20Tortura%20y%20otros%20Tratos%20Crueles,%20Inhumanos%20o%20Degradantes.pdf",
+   "find": "ARTICULO|Boletín|sancion"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/271245/norma.htm",
+   "find": "ARTICULO 21|ARTICULO 70|retención"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/270000-274999/271245/norma.htm",
+   "find": "TREINTA (30) días|Art. 70.-|ARTÍCULO 70.- Firme la expulsión"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 70|ARTICULO 5°|ARTICULO 66"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "cuarenta"
+  },
+  {
+   "url": "https://www.cels.org.ar/common/documentos/CELS.FIDH.Migrantes.pdf",
+   "find": "reclusión|detención|retención|expulsi"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": null
+  },
+  {
+   "url": "https://www.cnpt.gob.ar/normativa/",
+   "find": "consulta|Convención|tortura"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23338-23568/texto",
+   "find": "ARTICULO|tortura|crueles"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/constitucion-nacion/texto",
+   "find": "Artículo 43|hábeas corpus"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 migraciones art 66 70 historia versiones infoleg",
+  "Argentina Ley de Hábeas Corpus 23.098 1984 artículo 3",
+  "Ley 22.439 migraciones 1981 detención expulsión artículo recurso",
+  "Argentina Ley 26.861 tortura 2007 prevención sanción erradicación texto",
+  "Argentina Constitución Constitución art. 43 hábeas corpus texto",
+  "Argentina Código Penal artículo 144 tortura trapos penas crueles inhumanos degradantes ley",
+  "Código Penal argentino artículo 144 ter 144 bis 144 modificado ley 2004 fecha sanción",
+  "ley argentina \"tortura\" Código Penal artículo 144 ter sanción 2004 fecha",
+  "Ley 23.097 argentina tortura texto",
+  "Argentina habeas corpus extranjeros detención retención cifras 2015 CEPARE",
+  "Argentina CEPARE migrantes detención expulsión irregular 2005 2010",
+  "Argentina Retención Preventiva de extranjeros informe Procuraduría Penitenciaria cifras 2013 2014",
+  "Comité Nacional para la Prevención de la Tortura Argentina 2013 Ley 26.827 sistema nacional prevención tortura",
+  "\"Ley 26.827\" Argentina \"Boletín Oficial\" fecha sanción 2012",
+  "Argentina tortura detenidos comisaría 2010 2015 APDH Informe práctica",
+  "Argentina deportaciones extranjeros 2000 2005 2010 2015 cifras DGM",
+  "Ley 23.338 Argentina Convención contra la Tortura 1987 sanción promulgación BO"
+ ]
+}

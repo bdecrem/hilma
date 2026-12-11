@@ -1,0 +1,184 @@
+{
+ "name": "back2000-argentina-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "The Citizenship Law (Ley 346 de Ciudadanía, 1869, restored by Ley 23.059 of 1984) governed naturalization. The parts of its text shown (P9, P13) do not require a naturalizing foreigner to renounce or lose their nationality of origin. Art. 8 restricts political rights only for Argentines who naturalize abroad. As in the MRD's Brazil example, a law that is silent on loss of the nationality of origin gives a 'Yes'. The amending acts listed in P10 are Ley 24.533/1995 and Ley 24.951/1998 (arts. 10-11, about the carta de ciudadanía and fees). No practice evidence for this period was read; the rating follows the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "Ley 346 was unchanged on this point. Res. RENAPER 1608/2005 (November 2005, a new model citizenship certificate) is later than this date and is administrative only. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "The statute was the same. A digest heading (Semanario Jurídico No. 1610, 31/05/2007) reports that the Supreme Court in 'Padilla, Miguel M.' treated dual nationality as admissible ('Doble nacionalidad. Admisibilidad'). That confirms the statutory reading rather than changing it, and the ruling itself was not read. No practice data was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Effectively Always",
+     "basis": "Ley 346 was unchanged on naturalization and nationality of origin. Ley 26.774/2012 and the 2012-2013 RENAPER resolutions listed in P10 do not touch renunciation. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2007-04-10",
+     "instrument": "Corte Suprema de Justicia de la Nación, 'Padilla, Miguel M. s/ Presentación'",
+     "article": "Interpretation of Ley 346",
+     "kind": "ruling",
+     "what_changed": "The digest heading reports that the Court held dual nationality admissible ('Doble nacionalidad. Admisibilidad'). This confirms the reading of Ley 346, which never required renunciation. Only the digest was seen, not the ruling, so it does not alter any date's answer.",
+     "relied_on": [
+      "E1",
+      "P12",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "Ley 346 lets foreigners naturalize without any requirement to renounce or lose their nationality of origin. The decisive point is that requirement's absence, and the law has said nothing on it throughout 2000-2020, so the answer is 'Yes' on every date, consistent with the MRD's Brazil example. The Padilla ruling (2007) is relied on in the starting citation, but only a digest heading was available. It confirms the reading and is not the source of the protection, so it does not mark a change in 2007.",
+   "packet": "thin",
+   "missing": "The 2000-era consolidated text of Ley 346 art. 2 (P13 showed only arts. 6-14) and Decreto 3213/1984, the regulation of Ley 23.059, to confirm that neither requires renunciation; the full Padilla ruling (Fallos 330:1436); any practice source on naturalization procedure for 2000-2015.",
+   "confidence": "medium"
+  },
+  "q133": {
+   "question_id": 133,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Rarely; Sometimes",
+     "basis": "The 1981 General Migration Law (Ley 22.439, the 'Ley Videla') applied. Art. 21: 'A los extranjeros que gestionen la regularización de su permanencia en la República, se les podrá acordar una autorización de \"residencia precaria\"'. Art. 90 gives the Dirección Nacional de Migraciones competence over the 'regularización de situaciones migratorias'. The channel was discretionary. Its implementing regulation (Decreto 1023/94) and practice evidence for 1999-2000 were not read, so the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes; Usually",
+     "basis": "The Migration Law (Ley 25.871, enacted 17-12-2003, published 21-01-2004) had replaced the 1981 regime. Art. 17 says the State 'proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros'. Art. 61 says the Dirección Nacional de Migraciones 'deberá conminarlo a regularizar su situación' before ordering expulsion. The law was not yet regulated. The Patria Grande programme was named by the researcher but not read, and no practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 17 and 61 were unchanged. The implementing regulation (Decreto 616/2010, May 2010) came after this date. The rating relies on Patria Grande-era mass regularization that the researcher described second-hand. No practice source was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 17 and 61 applied, plus Decreto 616/2010 art. 61: notice to regularize 'en un plazo que no exceda de TREINTA (30) días', extendable by 30 days. Before the starting date, DNU 70/2017 left art. 61 untouched but tightened enforcement, which explains the lower 2020 implementation rating. No practice source for 2015 was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Arts. 17, 61",
+     "kind": "new_instrument",
+     "what_changed": "Replaced the Ley 22.439 regime, under which regularization was a discretionary 'residencia precaria' for those who applied (art. 21). The State now has a duty to adopt regularization measures (art. 17), and the Dirección Nacional de Migraciones 'deberá conminarlo a regularizar' before expulsion (art. 61). Enacted 17-12-2003, promulgated de facto 20-01-2004, published in the Boletín Oficial 21-01-2004.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P8",
+      "P14"
+     ]
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010 (implementing regulation of Ley 25.871)",
+     "article": "Art. 61",
+     "kind": "enacted",
+     "what_changed": "Regulated the notice to regularize: at most 30 days, extendable by 30, with written notice of the consequences. This sets the procedure but does not change the answer.",
+     "relied_on": [
+      "E2",
+      "P16",
+      "P3"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "New art. 20 bis; arts. 29, 70 and others of Ley 25.871",
+     "kind": "amended",
+     "what_changed": "Tightened expulsion and detention and created a summary procedure. The text contains no 'ARTÍCULO 61', so art. 61 was not amended. It added a revocable 'permiso de permanencia transitoria' for people challenging a finding of irregularity. The opportunity to regularize remained.",
+     "relied_on": [
+      "E3",
+      "P7",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The decisive words are Ley 22.439 art. 21 ('gestionen la regularización... residencia precaria') for 2000, and Ley 25.871 art. 17 ('medidas tendientes a regularizar') with art. 61 ('deberá conminarlo a regularizar su situación') from 2004. Both regimes offer irregular migrants a conditional route to regularize, so every date is 'Yes'. The protection changed in kind in 2004, from a discretionary procedure to a statutory duty, so it is 'not the same' in 2020 as in 2000.",
+   "packet": "thin",
+   "missing": "Decreto 1023/94 (regulation of Ley 22.439) and Ley 22.439 amendments up to 2000; the Ley 25.871 provision repealing Ley 22.439 and its date of entry into force; Decreto 1169/2004, Decreto 836/2004 and Decreto 578/2005 (Patria Grande); practice sources (CELS, DNM statistics, CMW 2011/2019 concluding observations) for each period.",
+   "confidence": "low"
+  },
+  "q137": {
+   "question_id": 137,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 346 art. 1(1), unamended since 1869 according to the current text in P9, makes Argentine 'Todos los individuos nacidos... en el territorio de la República Argentina, sea cual fuere la nacionalidad de sus padres'. A child of migrants born in Argentina therefore cannot be stateless. Constitution art. 20 and Ley 346 art. 2 open naturalization to foreign residents, stateless people included. No practice evidence was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "No change to Ley 346 art. 1 or 2 and no other instrument shown. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "No change to the relevant provisions of Ley 346. No practice evidence was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 346 arts. 1 and 2 were unchanged. Ley 26.774/2012 amended other aspects of Ley 346 and does not touch jus soli. The stateless-specific Ley 27.512, cited for 2020, is not shown in the packet. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Ley 346 art. 1 grants nationality to everyone born in Argentina 'sea cual fuere la nacionalidad de sus padres', so migrants' children born in Argentina are never stateless. Naturalization (Constitution art. 20, Ley 346 art. 2) is open to stateless residents. This basis existed throughout 2000-2020, so every date stays 'Yes'. The starting citation also relies on Ley 27.512, the Statelessness Act. As far as I know it dates from 2019, not 2022 as the researcher said, and it would be a 2015-2020 strengthening for stateless adults. Its text and dates are not in the packet, so it is not recorded as an event.",
+   "packet": "thin",
+   "missing": "Text, publication and entry-into-force dates of Ley 27.512 (Boletín Oficial / InfoLEG); the 2000-era consolidated text of Ley 346 arts. 1-2; Constitution arts. 20 and 75 inc. 22 with American Convention art. 20(2); practice sources on stateless people and birth registration of migrants' children (UNHCR, CONARE) for 2000-2015.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 85,
+  "out_tokens": 9424,
+  "tokens": {
+   "input": 1246,
+   "output": 9424,
+   "cache_read": 56250,
+   "cache_write": 65389
+  },
+  "cost_usd": 0.7169
+ },
+ "opened": [],
+ "searches": []
+}

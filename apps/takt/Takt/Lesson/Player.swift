@@ -17,6 +17,14 @@ final class Player {
     private(set) var muted: UInt8 = 0
     private(set) var pendingUnmute: UInt8 = 0
     var pressed: Set<Int> = []
+    /// Keys judged wrong, and when: red on the keyboard while held and a moment after.
+    var wrongAt: [Int: Double] = [:]
+    var wrongNotes: Set<Int> {
+        let now = CACurrentMediaTime()
+        return Set(wrongAt.filter { pressed.contains($0.key) || now - $0.value < 0.6 }.keys)
+    }
+    /// The wrong key that keeps coming back on a song (three times inside eight bars).
+    var strayLog: [(pc: Int, tick: Double)] = []
     private(set) var midiSources: [String] = []
     /// Computer-keyboard octave shift (Z / X), -2...2 around C3.
     private(set) var octave = 0
@@ -105,6 +113,27 @@ final class Player {
     /// to full, in a run and in practice alike. Under full speed a run is practice: it ends on
     /// its result, but goes on no board and clears no goal.
     var gameSpeed = 1.0
+    /// Flex, the switch by the knob (0.1 (145), `FlexTempo`): off unless turned on, and
+    /// remembered. The band slows when the notes go wrong and comes back when they go right,
+    /// in a lesson and on a song. `gameWasSlow`: the band was under full speed at some point of
+    /// this run (Flex, the knob, or the speed it started at), so the run is practice whatever
+    /// speed it ends at; `gameFlexed`: it was Flex that did it. `flexMoved`: the band is where
+    /// Flex put it, not where the knob was turned to (turning Flex off then goes back to full
+    /// speed).
+    var flex = UserDefaults.standard.bool(forKey: "flexTempo")
+    var gameFlexed = false
+    var gameWasSlow = false
+    /// The goal this song is played for (a module's song, a level's song on the map) and which
+    /// of its two modes is on (`GoalRun`); nil for a song from the Stage.
+    var goalRun: GoalRun? = nil
+    /// The lowest tempo the band was at in this run (a practice run's result card says it).
+    var gameLowTempo = 0
+    @ObservationIgnored var flexMoved = false
+    @ObservationIgnored var gameFlex = FlexTempo()
+    /// The bar of the song Flex last turned the band in (one step a bar).
+    @ObservationIgnored var gameFlexBar = -1
+    /// Where in the song the last key was played, whoever played it.
+    @ObservationIgnored var gameLastPressTick = -Double.infinity
     /// Bars in the loaded band's chorus (the lesson's form, or a whole song).
     @ObservationIgnored var chorusBars: Int
     @ObservationIgnored var gameEpoch = 0
@@ -302,7 +331,13 @@ final class Player {
             switch a {
             case .tempo(let bpm):
                 self.audio.send(.tempo(Double(bpm)))
+                self.flexMoved = false
                 self.lessonLog.info("tempo \(bpm)")
+            case .flex(let bpm):
+                self.audio.send(.tempo(Double(bpm)))
+                self.flexMoved = true
+                self.lessonLog.info("flex: tempo \(bpm)")
+                Self.dump("flex: tempo \(bpm) (the step counts at \(self.engine.output.stepTempo ?? 0))")
             case .unlock(let i):
                 self.audio.send(.mute(self.channels[i], false))
                 self.lessonLog.info("unlock \(self.content.channels[i].name, privacy: .public)")
@@ -402,6 +437,19 @@ final class Player {
         audio.send(.transpose(engine.step.transpose ?? 0))
         applyBand()
         publish()
+    }
+
+    /// A "chords" card: each chord of the step's form once, with the keys and fingers the
+    /// card's pattern gives it.
+    private func cardChords(_ step: Lesson.Step) -> [LessonState.CardChord] {
+        let form = content.form(of: step), chords = content.chords(of: step)
+        let notes = content.expected(step, ticksPerBeat: 12)
+        var out: [LessonState.CardChord] = []
+        for (bar, name) in form.enumerated() where !out.contains(where: { $0.name == name }) {
+            let keys = Dictionary(notes.filter { $0.bar == bar }.map { ($0.display, $0.finger ?? 0) }, uniquingKeysWith: { a, _ in a })
+            out.append(.init(name: name, numeral: chords[name]?.numeral ?? "", keys: keys))
+        }
+        return out
     }
 
     private func loadBand() {
@@ -537,7 +585,7 @@ final class Player {
     /// asked for while the band played (the menu's band, a goal opened from the map) wait for a
     /// downbeat, and a stop drops what waits (0.1 (57)); stopped, they apply at once, so they go
     /// again after it.
-    private func stopKeepingPending() {
+    func stopKeepingPending() {
         let tempo = pendingTempo, unmute = pendingUnmute
         audio.send(.stop)
         if let tempo { audio.send(.tempo(Double(tempo))) }
@@ -596,6 +644,8 @@ final class Player {
     }
 
     func nudgeTempo(_ delta: Int) {
+        // The knob by hand: the band is where you put it.
+        flexMoved = false
         if game != nil {
             nudgeGameTempo(delta)
             return
@@ -603,6 +653,34 @@ final class Player {
         let base = pendingTempo ?? tempo
         let next = min(Self.tempoRange.upperBound, max(Self.tempoRange.lowerBound, base + delta))
         audio.send(.tempo(Double(next)))
+    }
+
+    /// The Flex switch. Turned off while it has the band slowed, the band goes back to full
+    /// speed (the step's tempo, the song's), so what comes next counts.
+    func toggleFlex() {
+        // The run for the grade has no Flex (its switch is not shown), nor has a record.
+        guard goalRun?.mode != .real, game?.song.isRecording != true else { return }
+        flex.toggle()
+        UserDefaults.standard.set(flex, forKey: goalRun == nil ? "flexTempo" : "flexPractice")
+        gameFlex.reset()
+        lessonLog.info("flex \(self.flex ? "on" : "off")")
+        guard !flex, flexMoved else { return }
+        flexMoved = false
+        if let game {
+            setGameTempo(game.song.meta.tempo)
+        } else if let top = engine.output.stepTempo {
+            audio.send(.tempo(Double(top)))
+        }
+    }
+
+    /// Flex as the place wants it: a goal song's Practice has a switch of its own, on unless
+    /// turned off there; the run for the grade has none; everywhere else the one remembered.
+    func loadFlex() {
+        switch goalRun?.mode {
+        case .practice: flex = UserDefaults.standard.object(forKey: "flexPractice") as? Bool ?? true
+        case .real: flex = false
+        case nil: flex = UserDefaults.standard.bool(forKey: "flexTempo")
+        }
     }
 
     func toggleMute(_ channel: Channel) {
@@ -677,6 +755,11 @@ final class Player {
     /// A press reaches the lesson at the transport position heard when it happened, moved by
     /// the calibration (autoplay's presses are exact and aren't). During a calibration it is a tap.
     func score(_ note: Int, hostTime: UInt64, velocity: Float = 0.8, calibrated: Bool = true) {
+        // Stopped for the wrong octave: the step's first key starts it again from the top.
+        if inLesson, game == nil, let o = engine.output.octave {
+            if note == o.start { beginStep() }
+            return
+        }
         // Calling (Player+Call): the key goes to the call, not the clock.
         if call != nil, inGame {
             callPlayed(note)
@@ -703,13 +786,26 @@ final class Player {
             guard s.epoch == gameEpoch else { return }
             let p = clock.position(atHost: calibrated ? shifted(hostTime, clock) : hostTime)
             if reading != nil { readingPress(note, tick: p.tick, msPerTick: p.msPerTick) }
-            game.played(note: note, tick: p.tick, msPerTick: p.msPerTick)
+            gameLastPressTick = p.tick
+            if game.played(note: note, tick: p.tick, msPerTick: p.msPerTick) {
+                wrongAt[note] = CACurrentMediaTime()
+                strayLog = strayLog.filter { $0.tick <= p.tick && p.tick - $0.tick < Double(8 * game.ticksPerBar) } + [(note % 12, p.tick)]
+            } else {
+                wrongAt[note] = nil
+            }
             return
         }
         // Show me: your keys sound along with it, nothing is scored.
         guard inLesson, !demo else { return }
         let p = clock.position(atHost: calibrated ? shifted(hostTime, clock) : hostTime)
-        engine.played(note: note, tick: p.tick, msPerTick: p.msPerTick, epoch: s.epoch, velocity: velocity)
+        wrongAt[note] = engine.played(note: note, tick: p.tick, msPerTick: p.msPerTick, epoch: s.epoch, velocity: velocity) ? CACurrentMediaTime() : nil
+        // The right notes in the wrong octave: the step stops, and the panel shows where to go.
+        if engine.output.octave != nil {
+            wrongAt = [:]
+            stopKeepingPending()
+            publish()
+            return
+        }
         if engine.step.id.hasPrefix(Improv.versionPrefix) {
             if s.epoch != versionEpoch { versionPresses = []; versionEpoch = s.epoch }
             versionPresses.append((p.tick, note))
@@ -804,7 +900,10 @@ final class Player {
 
         // The frame first, then the presses heard by now: the engine learns the epoch (and judges
         // a finished chorus) before a press of the new chorus arrives.
-        engine.heard(tick: heard.tick, tempo: heard.tempo, rolling: heard.rolling, epoch: s.epoch)
+        // Flex listens to your own playing in a lesson: not to Show me, not under a song.
+        let flexing = flex && !demo && game == nil
+        if engine.flex != flexing { engine.flex = flexing }
+        engine.heard(tick: heard.tick, tempo: heard.tempo, rolling: heard.rolling, epoch: s.epoch, pending: pendingTempo)
         #if DEBUG
         runAutoplay(clock, heard: heard, epoch: s.epoch)
         runImprovPlay(clock, heard: heard, epoch: s.epoch)
@@ -849,6 +948,15 @@ final class Player {
         let cue = demo ? engine.cue(at: heardTick) : nil
         let coach = demo ? (countIn != nil ? "Watch and listen." : lesson.coach)
                   : demoEnded && !playing ? "Your turn." : lesson.coach
+        // The song a completed lesson leads to: the first not mastered of those right after it.
+        let songs = content.songGoals
+        let offered = lesson.complete.flatMap { c in
+            songs.firstIndex { g in
+                g.after == c.number && !progress.scores(song: g.goal.name).contains {
+                    $0.part == g.goal.part && $0.difficulty == g.goal.difficulty && $0.accuracy >= (GameEngine.Result.floor(of: g.goal.grade) ?? 2)
+                }
+            }
+        }
         return LessonState(
             code: content.code,
             title: content.title,
@@ -856,6 +964,11 @@ final class Player {
             stepCount: lesson.stepCount,
             stepTitle: lesson.stepTitle,
             card: lesson.card,
+            cardFigure: lesson.card == nil ? nil : engine.step.figure,
+            cardChords: lesson.card != nil && engine.step.figure == "chords" ? cardChords(engine.step) : [],
+            moduleSong: offered.map { songs[$0].goal.title },
+            moduleSongIndex: offered,
+            moduleSongInvite: offered.flatMap { songs[$0].goal.invite },
             tempo: tempo,
             pendingTempo: pendingTempo,
             playing: playing,
@@ -884,12 +997,15 @@ final class Player {
             nowNotes: cue?.nowNotes ?? lesson.nowNotes,
             nextNotes: cue?.nextNotes ?? lesson.nextNotes,
             pressedNotes: pressed,
+            wrongNotes: wrongNotes,
+            octave: lesson.octave,
             run: runState(nowIndex: cue?.nowIndex ?? lesson.nowIndex),
             jam: lesson.jam,
             theme: lesson.theme,
             handFingers: lesson.handFingers,
             rightHand: lesson.rightHand,
             stepTempo: lesson.stepTempo,
+            flex: flex,
             demo: demo,
             canDemo: canDemo,
             improv: engine.step.kind == .free && lesson.intro == nil && !demo

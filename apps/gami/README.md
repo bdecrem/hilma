@@ -32,6 +32,21 @@ copies) then `fetch/sweep-browser.mjs` on the mini (visible Chrome, Stanford IP,
 `fetch/README.md`. The Zotero group (zotero.org/groups/5943294) lists 1,684 attachments but only 4 were ever
 uploaded to Zotero's servers; the PDFs are on the owner's (Siders) own disk, so ask for her `storage` folder.
 
+By hand, 2026-12-08: Fran Moore and her postdoc Kevin found 72 of the missing PDFs themselves (a Google Drive
+folder; Bart put them in `misc/Missing Studies/`). 69 were added: 1,618 of 1,682 now have full text; 64 are still
+missing (24 no DOI, 26 no PDF found, 9 behind a bot check, 5 paywalled). Each file was matched to its Article.ID by
+the title in its first pages (pdftotext), by DOI, or by reading it; manifest `source` is `fran-moore/drive-2026-12`
+and `note` keeps her filename. Seven had no readable text (six Livestock Research for Rural Development pages printed
+from a browser with a broken font, one with outlined text) and went through `ocrmypdf --force-ocr` on the mini
+(`+ocr` in `source`; Spanish tessdata was added there). Her originals are in `~/GAMI/debug/fran-2026-12/` with
+`map.csv`; the manifest and database before the change are `manifest.before-fran-2026-12.csv` and
+`gami.before-fran-2026-12.db`. Three files were left out: one is a paper we already had (6714421), and two are not
+the GAMI study (`A_GIS-based_climate_change_adaptation_strategy_too.pdf` is De Li Liu 2011, where the database has a
+Taiwan highway paper, 6713756; `Understanding_farmers_adaptation_to_climate_chang.pdf` is a 2023 paper). To add more
+by hand: copy to `papers/<Article.ID>.pdf`, set the manifest row to `downloaded`, then `years.py`, `build.py`,
+`catalog.py` (catalog.py reads the spreadsheet from `~/GAMI/GAMI_Database_FINAL.xlsx`). Do not run `verify.py` over
+OCR'd files without looking: it moves a file whose title it cannot read.
+
 Reach it from the iMac with `ssh admin@171.66.240.175` (key auth). The mini has `python3` but no `uv`.
 
 ## How the PDFs were fetched

@@ -3,6 +3,12 @@ import type { JSX } from 'solid-js'
 
 // Functions, not elements: a Solid element is one DOM node and can only be placed once.
 const PATHS: Record<string, () => JSX.Element> = {
+  panel: () => (
+    <>
+      <rect x="2.75" y="3.75" width="14.5" height="12.5" rx="2" />
+      <path d="M12 3.75v12.5" />
+    </>
+  ),
   dashboard: () => (
     <>
       <rect x="3" y="4" width="14" height="12" rx="1.5" />

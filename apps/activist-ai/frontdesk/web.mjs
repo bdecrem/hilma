@@ -68,7 +68,12 @@ export function makeWeb({ db, file, providerName, log = () => {} }) {
    * The person's answer to a permission request, before it goes to opencode. `ask(method, path, body)`
    * talks to the workspace's opencode. Returns the decision to pass on.
    */
-  async function onReply(ws, personId, sessionID, requestID, decision, ask) {
+  /**
+   * `auto`: the answer is the app server's own under Lots of permissions (no sheet was shown), so a
+   * request that chains a download with other commands gets a grant for each web command in it; with
+   * none, the gateway refused the download and the step failed (Bart, Dec 7).
+   */
+  async function onReply(ws, personId, sessionID, requestID, decision, ask, { auto = false } = {}) {
     if (!['once', 'always', 'reject'].includes(decision)) return decision
     const list = await ask('GET', `/api/session/${sessionID}/permission`)
     // opencode answers a list, or { data: [...] } (the client unwraps either); its word, so only read.
@@ -82,7 +87,7 @@ export function makeWeb({ db, file, providerName, log = () => {} }) {
     // becomes a grant; anything else gets none (review 4, M1: a second search behind the first got
     // its own grant, and "for the rest of this conversation" on a "run code" sheet turned on
     // "Always in this project"). Its answer goes on as it was; the gateway refuses the web part.
-    if (items.length !== 1 || (Array.isArray(req.resources) ? req.resources.length : 0) !== 1) {
+    if (!auto && (items.length !== 1 || (Array.isArray(req.resources) ? req.resources.length : 0) !== 1)) {
       log(`${ws.slug}: a web approval inside a request of ${Array.isArray(req.resources) ? req.resources.length : 0} commands; no grant written`)
       return decision
     }

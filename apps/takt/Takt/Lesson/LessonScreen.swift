@@ -8,6 +8,8 @@ struct LessonControls {
     /// The chorus rail, dragged to a bar: the band holds there; Play counts in from it.
     var scrub: (Int) -> Void = { _ in }
     var nudgeTempo: (Int) -> Void = { _ in }
+    /// The Flex switch by the knob.
+    var toggleFlex: () -> Void = {}
     /// Toggle mute by channel index (0 drums, 1 bass, 2 keys, 3 horns).
     var toggleMute: (Int) -> Void = { _ in }
     var press: (Int) -> Void = { _ in }
@@ -25,6 +27,8 @@ struct LessonControls {
     var backTitle = "Back to the module"
     /// Show me: the step played for you; again to stop it.
     var showMe: () -> Void = {}
+    /// Module complete's "Play <song>": the song the module ends on, on the Stage.
+    var playSong: () -> Void = {}
     /// An improv's take to the teacher.
     var sendTake: () -> Void = {}
     /// Your version's notes coming down, this frame, for a keyboard of these keys
@@ -105,7 +109,7 @@ struct WideLessonLayout: View {
                         if !state.demo, let panel = StepPanel(state: state) {
                             panel.frame(width: geo.size.width, height: geo.size.height)
                         } else if let card = state.card {
-                            CardPanel(text: card, title: state.stepTitle)
+                            CardPanel(text: card, title: state.stepTitle, state: state)
                                 .frame(width: geo.size.width, height: geo.size.height)
                         } else if state.highway {
                             // The highway and its own keyboard, one width, so every lane sits on its key.
@@ -113,7 +117,7 @@ struct WideLessonLayout: View {
                             VStack(spacing: 0) {
                                 VersionHighway(keys: keys, playing: state.playing)
                                 KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
-                                              pressed: state.pressedNotes, fingers: state.fingers)
+                                              pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
                                     .frame(height: 128)
                             }
                             .frame(width: geo.size.width, height: geo.size.height)
@@ -146,7 +150,7 @@ struct WideLessonLayout: View {
                 // A right-hand improv plays higher than the left hand's chords: its keys start at A3.
                 let keys = LessonState.Run.keyboard(state.run, keys: 24, fallback: state.improv != nil && state.rightHand ? 57...80 : 48...71)
                 KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
-                              pressed: state.pressedNotes, fingers: state.fingers)
+                              pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
                     .frame(height: 128)
                     .padding(.horizontal, 24)
                     .padding(.vertical, 18)
@@ -202,7 +206,7 @@ struct StackedLessonLayout: View {
                     panel.frame(height: side * 3 + gap * 2)
                 } else if let card = state.card {
                     // The card holds the pads' height, so nothing below it moves.
-                    CardPanel(text: card, title: state.stepTitle)
+                    CardPanel(text: card, title: state.stepTitle, state: state)
                         .frame(height: side * 3 + gap * 2)
                 } else if state.highway {
                     // Same width as the keyboard below, so the lanes land on the keys.
@@ -221,7 +225,7 @@ struct StackedLessonLayout: View {
                 Spacer(minLength: 16)
                 let keys = LessonState.Run.keyboard(state.run, keys: 18, fallback: state.highway || (state.improv != nil && state.rightHand) ? 57...74 : 48...65)
                 KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
-                              pressed: state.pressedNotes, fingers: state.fingers)
+                              pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
                     .frame(height: 112)
                 Spacer(minLength: 14)
                 LessonFooter(state: state, compact: true)
@@ -237,11 +241,58 @@ struct StackedLessonLayout: View {
 struct CardPanel: View {
     let text: String
     let title: String
+    var state: LessonState? = nil
     @Environment(\.lessonControls) private var controls
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @Environment(\.offscreen) private var offscreen
 
     var body: some View {
+        if let state, let figure = state.cardFigure {
+            explained(state, figure)
+        } else {
+            plain
+        }
+    }
+
+    /// A card with a picture: the title, the picture moving with the band, the words, Continue.
+    private func explained(_ state: LessonState, _ figure: String) -> some View {
+        let compact = sizeClass == .compact
         let shape = RoundedRectangle(cornerRadius: 8)
-        VStack(alignment: .leading, spacing: 20) {
+        return VStack(alignment: .leading, spacing: compact ? 10 : 16) {
+            // The picture and the words scroll where the box is short (the phone); Continue stays.
+            let content = VStack(alignment: .leading, spacing: compact ? 10 : 20) {
+                Text(title)
+                    .font(.display(compact ? 24 : 36))
+                    .textCase(.uppercase)
+                    .foregroundStyle(Palette.text)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
+                CardFigure(kind: figure, state: state, compact: compact)
+                Text(text)
+                    .bodyText(compact ? 13 : 18, weight: .semibold)
+                    .foregroundStyle(Palette.text)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .frame(maxWidth: .infinity, alignment: .topLeading)
+            // An offscreen picture (`-SnapshotAt`) draws a ScrollView blank: unscrolled there.
+            if offscreen {
+                content
+                Spacer(minLength: 0)
+            } else {
+                ScrollView { content }
+                    .scrollBounceBehavior(.basedOnSize)
+            }
+            PrimaryButton(title: "Continue", action: controls.continueCard)
+        }
+        .padding(compact ? 14 : 24)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .background(shape.fill(Palette.panel))
+        .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
+    }
+
+    private var plain: some View {
+        let shape = RoundedRectangle(cornerRadius: 8)
+        return VStack(alignment: .leading, spacing: 20) {
             Text(title)
                 .dataLabel(12)
                 .foregroundStyle(Palette.muted)

@@ -1,0 +1,237 @@
+{
+ "name": "back2000-chile-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Decreto 5142 (1960), Art. 8 allowed cancellation of the carta de nacionalización where the holder was 'condenado por alguno de los delitos contemplados en la ley número 12,927' (State Security Law) or where 'ocurrencias que hagan indigno' had occurred. The version table on LeyChile shows no amendment to Art. 8 between the 1960 text and 2022. No practice evidence on cancellations for this period was read, so the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Same Decreto 5142 Art. 8 text, with no amending act recorded for Art. 8. The constitutional grounds for losing nationality (Art. 11), and the 2005 constitutional reform of them, were not read. No practice evidence was found for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Decreto 5142 Art. 8 was unchanged. Its grounds are convictions under Ley 12.927 (State Security crimes) and 'indignity' events, both decided by decree after agreement of the Consejo de Ministros. No documented practice of cancellation for this period was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+     "implementation": "Usually",
+     "basis": "Art. 8 was unchanged. Ley 20.888 (D.O. 08.01.2016) amended only Art. 2. No documented cancellation practice was read: the Subsecretaría del Interior 2019 note was cited by the researcher but never opened."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 amending Decreto 5142",
+     "article": "Decreto 5142, Art. 2",
+     "kind": "amended",
+     "what_changed": "Added routes to naturalization in Art. 2 (children aged 14 or over; children of recognized refugees). It left Art. 8 on cancellation untouched, so it does not change this indicator.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Decreto 5142 Art. 8: cancellation must be founded on 'haber sido condenado por alguno de los delitos contemplados en la ley número 12,927' (crimes against State security) or on 'ocurrencias que hagan indigno al poseedor'. No minor or administrative offence is listed. The LeyChile version table (Texto Original 1960; Intermedio from 08-ENE-2016; Última 12-FEB-2022) shows no change to Art. 8 between 2000 and 2020, so the starting answer holds on every date. The starting implementation 'Rarely; Effectively Always' is not an allowed rating. With no documented cancellations, I rate 'Usually' at low confidence.",
+   "packet": "thin",
+   "missing": "Constitution Art. 11 (loss of nationality by cancellation of the carta / by conviction) and its amendment by Ley 20.050 (2005), read through LeyChile versions. The 1960 original text of Decreto 5142 Art. 8, to compare. Any data or rulings on cancellation of cartas de nacionalización from 2000 to 2019.",
+   "confidence": "low"
+  },
+  "q65": {
+   "question_id": 65,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 5142 Art. 2 (as amended by DL 1432/1976) allowed a carta de nacionalización for foreigners aged 18 or over with more than five years' residence. Economic migrants could reach permanencia definitiva through DL 1094 (temporary/contract residents; Art. 31: after one year a residente temporario 'podrá solicitar su permanencia definitiva'). No practice evidence for 2000 was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The same provisions applied, with no amendment to Art. 2 before 2016. No practice evidence for this period was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The same provisions applied. The researcher cites naturalization figures for 2010-2019 (Subsecretaría del Interior, 2019), but that page was not opened. The rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The same provisions applied. Ley 20.888 (D.O. 08.01.2016) later added the express requirement to hold permanencia definitiva and the routes for children. That does not remove the pathway. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 amending Decreto 5142",
+     "article": "Decreto 5142, Art. 2",
+     "kind": "amended",
+     "what_changed": "Art. 2 now requires applicants to be 'titulares del permiso de permanencia definitiva' and adds routes for children aged 14 or over and for children of refugees. The general five-year pathway open to economic migrants remains.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Decreto 5142 Art. 2: 'Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República'. This route is open to any resident foreigner, including those who came to work and obtained permanencia definitiva under DL 1094 (Art. 31). No event between 2000 and 2020 removed it. The starting implementation 'Rarely; Usually' is not an allowed rating, so I give 'Usually', inferred without documented practice.",
+   "packet": "thin",
+   "missing": "The pre-2016 wording of Decreto 5142 Art. 2 (LeyChile 'Texto Original' and comparison view). DL 1094 Arts. 23-26 and 41-42 as in force in 2000-2015. Naturalization statistics by year (the Subsecretaría del Interior 2019 note; DEM annual reports).",
+   "confidence": "low"
+  },
+  "q67": {
+   "question_id": 67,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "This keeps the starting answer: no event recorded between 2000 and 2020 explains a different answer. Refugees and asylees then fell under DL 1094 Arts. 34-40, whose text on residence after recognition (Art. 40) was not shown. In principle the general route of Decreto 5142 Art. 2 applied to any resident foreigner. No practice evidence was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime (DL 1094 Arts. 34-40; Decreto 5142 Art. 2), with no recorded amendment. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 was published 15.04.2010, after this date, so DL 1094's refugee provisions still applied. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (2010) and Decreto 837 (2011) were in force. Decreto 837 Art. 47 gives recognized refugees 'un permiso de residencia permanente', which feeds into Decreto 5142 Art. 2. This tends to contradict the 'No' (see reason). The answer is kept for consistency with the starting answer."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (refugee protection)",
+     "article": "Art. 49",
+     "kind": "repealed",
+     "what_changed": "Repealed DL 1094's provisions 'en todo aquello que guarde relación con los refugiados' and replaced them with the new refugee regime. It changes how refugee residence is obtained, not the naturalization rule itself.",
+     "relied_on": [
+      "E1",
+      "P9",
+      "P13"
+     ]
+    },
+    {
+     "date": "2011-02-17",
+     "instrument": "Decreto 837 (reglamento of Ley 20.430)",
+     "article": "Art. 47",
+     "kind": "new_instrument",
+     "what_changed": "Recognized refugees and their families receive 'un permiso de residencia permanente', which makes them eligible under Decreto 5142 Art. 2. This bears on the pathway.",
+     "relied_on": [
+      "E2",
+      "P14"
+     ]
+    },
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 amending Decreto 5142",
+     "article": "Decreto 5142, Art. 2",
+     "kind": "amended",
+     "what_changed": "Minors whose parent is a recognized refugee 'podrán nacionalizarse chilenos desde el momento en que, al menos, uno de sus padres haya obtenido la carta de nacionalización, sin necesidad de cumplir cualquier otro requisito legal'. The law itself thus presupposes that refugee parents can naturalize.",
+     "relied_on": [
+      "P6"
+     ]
+    }
+   ],
+   "reason": "I keep the starting answer 'No' on every date, because no recorded event explains a different answer within 2000-2020. But the starting answer looks wrong on its own date (1 Jan 2020). Decreto 837 Art. 47 gives recognized refugees 'un permiso de residencia permanente'. Decreto 5142 Art. 2 opens naturalization to foreigners with more than five years' residence who hold permanencia definitiva. Since 2016, Art. 2 also expressly lets refugees' children naturalize once a parent 'haya obtenido la carta de nacionalización'. The 2023 MRD answer of 'Yes' fits the 2020 law too. If the 2020 answer were corrected to 'Yes', the earlier dates would most likely be 'Yes' as well.",
+   "packet": "thin",
+   "missing": "The text of DL 1094 Art. 40 (residence of asylees and refugees) as in force in 2000-2010, and of DS 597 on refugees. Data on naturalization of refugees. The researcher's UNHCR/La Tercera recognition figures were never opened.",
+   "confidence": "low"
+  },
+  "q69": {
+   "question_id": 69,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Family migrants could obtain temporary residence: DL 1094 Art. 32 treated a foreign wife of a Chilean as a 'residente temporario', and Art. 31 let a temporary resident apply for permanencia definitiva after one year. They could then naturalize under Decreto 5142 Art. 2 after five years. No practice evidence for 2000 was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions, with no recorded amendment. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. The researcher cites 2010-2019 naturalization figures, but that page was not opened. The rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. Ley 20.888 (D.O. 08.01.2016) later added routes for children of foreigners aged 14 or over and for children of refugees, which extends rather than creates the family route. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 amending Decreto 5142",
+     "article": "Decreto 5142, Art. 2",
+     "kind": "amended",
+     "what_changed": "Added that 'los hijos de extranjeros que hayan cumplido 14 años de edad' with more than five years' residence and permanencia definitiva may apply, and that refugees' minor children naturalize with a parent. This extends the family pathway, which already existed through the general route.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The 2023 citation's Ley 21.325 Art. 85 ('nacionalización calificada') took effect only in 2022. On every date from 2000 to 2020 the pathway rested on Decreto 5142 Art. 2 ('más de cinco años de residencia'), reached through family-based residence under DL 1094 (Art. 32, wife of a Chilean as 'residente temporario'; Art. 31, permanencia definitiva). Ley 20.888 (2016) widened the route for children. The starting implementation 'Rarely; Usually' is not an allowed rating; I give 'Usually', inferred.",
+   "packet": "thin",
+   "missing": "The pre-2016 text of Decreto 5142 Art. 2. DL 1094 Art. 29 and Arts. 41-42 as in force in 2000-2015. Constitution Art. 10 (nationality by carta). Naturalization data broken down by family ties.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 60,
+  "out_tokens": 7041,
+  "tokens": {
+   "input": 1248,
+   "output": 7041,
+   "cache_read": 48615,
+   "cache_write": 55624
+  },
+  "cost_usd": 0.5951
+ },
+ "opened": [],
+ "searches": []
+}

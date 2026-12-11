@@ -1,0 +1,166 @@
+{
+ "name": "forward-colombia-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer_2026": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023 (nationality), replacing Ley 43 de 1993",
+     "article": "Ley 2332 arts. 31 and 33 (replacing Ley 43 arts. 20 and 24)",
+     "kind": "replaced",
+     "what_changed": "Ley 43 de 1993 art. 24 provided: 'La nacionalidad colombiana por adopción se perderá por renuncia, por delitos contra la existencia y seguridad del Estado y el régimen constitucional.' Ley 2332 (Diario Oficial 52.529, 25 Sep 2023) art. 33 now provides: 'La nacionalidad colombiana por adopción se perderá por sentencia condenatoria por delitos cometidos que afecten o pongan en riesgo la existencia y seguridad del Estado y el régimen constitucional.' Art. 31 repeats Ley 43 art. 20's judicial annulment for falsified evidence or for a crime committed abroad before settling in Colombia that gives rise to extradition. The grounds for loss are the same; the new law only spells out that a conviction ('sentencia condenatoria') is required. The answer does not change.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "On both dates, naturalised Colombians can lose nationality only for serious crimes against the existence and security of the State and the constitutional order. On 1 Jan 2023 this was Ley 43 de 1993 art. 24 ('por delitos contra la existencia y seguridad del Estado y el régimen constitucional'). From 25 Sep 2023 it is Ley 2332 de 2023 art. 33 ('por sentencia condenatoria por delitos ... que afecten o pongan en riesgo la existencia y seguridad del Estado'). Función Pública marks Ley 43 'Derogado por Ley 2332 de 2023'. Ordinary or administrative offences are not a ground for loss, so 'only major convictions' fits both dates, and the replacement is a change of instrument, not of substance. I found no practice evidence for either period: no documented cases of nationality being stripped or protected. I therefore keep the starting implementation rating ('Usually') for both dates, as inferred rather than evidenced.",
+   "packet": "thin",
+   "missing": "Practice evidence for either period, such as Cancillería reports to Congress on loss or annulment of cartas de naturalización (P5, the Cancillería report to Congress, could not be read). I also did not see Ley 2332's own repeal and entry-into-force article; the find did not locate it, so the repeal of Ley 43 is confirmed only by Función Pública's note.",
+   "confidence": "medium"
+  },
+  "q65": {
+   "question_id": 65,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023, replacing Ley 43 de 1993",
+     "article": "Ley 2332 art. 9 (replacing Ley 43 art. 5, as modified by Ley 962 de 2005 art. 39)",
+     "kind": "replaced",
+     "what_changed": "Ley 43 art. 5 allowed a carta de naturaleza for foreigners domiciled continuously for 5 years and holding a resident visa. Ley 2332 art. 9 keeps this: the applicant must hold a 'Visa de Residente' and be 'domiciliados en el país por un periodo mínimo de cinco (5) años de forma continua', reduced to 2 years in listed cases. The application now goes to the Ministerio de Relaciones Exteriores, which must check documents within 3 months (art. 12), and naturalisation remains discretionary (art. 6). The pathway for economic migrants continues.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "On both dates, foreigners such as M Trabajador visa holders who obtain a resident visa and complete 5 years of continuous domicile may apply for naturalisation. The basis was Ley 43 art. 5 until 25 Sep 2023 and is Ley 2332 art. 9 after that. Art. 9's words 'domiciliados en el país por un periodo mínimo de cinco (5) años de forma continua' and its requirement of a 'Visa de Residente' reproduce the earlier rule, so the pathway exists on both dates. Res. 10434 de 2023 keeps M Trabajador at 5 years for the R visa by accumulated time. I found no practice evidence for either period; the starting rating is kept on inference only.",
+   "packet": "thin",
+   "missing": "Practice evidence on how naturalisation is processed for labour migrants, such as Cancillería figures on cartas de naturaleza granted and refused in 2022-2025 or the 2025 report to Congress (P5, unreadable). I also did not see the version of Res. 5477 art. 90 that applied before Res. 10434 de 2023.",
+   "confidence": "medium"
+  },
+  "q67": {
+   "question_id": 67,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023, replacing Ley 43 de 1993",
+     "article": "Ley 2332 art. 9; arts. 25-27 (stateless persons)",
+     "kind": "replaced",
+     "what_changed": "The general 5-year resident-visa route moved from Ley 43 art. 5 to Ley 2332 art. 9 unchanged, and it remains open to refugees once they hold a resident visa. New arts. 25-27 let recognised stateless persons apply for naturalisation free of charge after 1 year of domicile counted from the resident visa, with no knowledge exams. Minors recognised as stateless receive nationality by administrative act. The new rules widen the routes for stateless persons, but the Yes answer for humanitarian migrants does not change.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores)",
+     "article": "art. 76 (replacing Res. 5477 de 2022 art. 90); art. 77 (adding art. 92.1, Visa R Apátrida)",
+     "kind": "amended",
+     "what_changed": "Rewrites the table of time on an M visa needed for the R visa by accumulated time; 'M Refugiado' requires 5 years. Adds a 'Visa R Apátrida' for persons recognised as stateless. In force from publication (art. 78). The refugees' route to a resident visa, and from there to naturalisation, continues.",
+     "relied_on": [
+      "P4"
+     ]
+    }
+   ],
+   "reason": "On both dates, refugees holding an M Refugiado visa can accumulate time towards a resident visa and then naturalise under the 5-year domicile rule. Ley 43 art. 5 provided this, and since 25 Sep 2023 Ley 2332 art. 9 provides it ('deberá ser titular o beneficiario de Visa de Residente ... cinco (5) años'). Res. 5477 art. 90 as rewritten by Res. 10434 lists 'M Refugiado 5 años'. Venezuelan PPT holders under Decreto 216 de 2021 keep the R-visa route, which the R category 'Por aplicación del Estatuto Temporal de Protección para Migrantes Venezolanos' shows in the visa types as consolidated. I saw nothing amending Decreto 216 art. 11. Ley 2332 arts. 25-27 add easier naturalisation for stateless persons, but the binary answer stays Yes. I have no practice evidence for either period, so the starting 'Usually' is kept on inference only.",
+   "packet": "thin",
+   "missing": "The text of Decreto 216 de 2021 art. 11 and its vigencia notes. The version of Res. 5477 art. 90 in force before Res. 10434, to see the M Refugiado time on 1 Jan 2023. Practice evidence on naturalisation of refugees and PPT holders, such as UNHCR or Cancillería data.",
+   "confidence": "low"
+  },
+  "q69": {
+   "question_id": 69,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023, replacing Ley 43 de 1993",
+     "article": "Ley 2332 arts. 9, 10, 11 (replacing Ley 43 art. 5)",
+     "kind": "replaced",
+     "what_changed": "Ley 43 art. 5 cut the domicile period to 2 years for foreigners married to or the permanent partner of a Colombian, or with Colombian children. Ley 2332 art. 9 keeps the same rule: 'se reducirá a dos (2) años, cuando el extranjero se encuentre casado, o sea compañero(a) permanente de nacional colombiano o tenga hijos colombianos'. It adds that naturalisation can be extended to the applicant's minor children holding beneficiary resident visas (art. 10). Adult beneficiaries can apply in parallel with the main applicant (art. 11). The family pathway continues.",
+     "relied_on": [
+      "E2",
+      "P1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores)",
+     "article": "art. 76, replacing Res. 5477 de 2022 art. 90 (Visa R por tiempo acumulado)",
+     "kind": "amended",
+     "what_changed": "New residence times for an R visa: M Cónyuge 3 years, M Compañero(a) permanente 5 years, M parent of a Colombian 2 years, and R Beneficiario 5 years. In force from publication (art. 78). This changes how long family migrants wait for a resident visa, but they still have a route to it and then to naturalisation. The text in force before the amendment was not seen.",
+     "relied_on": [
+      "E1",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "On both dates, spouses, permanent partners and parents of Colombians can obtain M visas (Res. 5477 arts. 67-70), accumulate time towards a resident visa (art. 90), and naturalise after only 2 years of domicile. The 2-year rule was in Ley 43 art. 5 until 25 Sep 2023 and is in Ley 2332 art. 9 after that. Res. 10434 de 2023 rewrote art. 90's time table, but every family M category still leads to an R visa, so the answer stays Yes on both dates. I found no practice evidence for either period; the starting 'Usually' is kept on inference only.",
+   "packet": "thin",
+   "missing": "The version of Res. 5477 de 2022 art. 90 in force before Res. 10434 de 2023, to compare the earlier times for spouses and partners. Practice evidence such as Cancillería figures on naturalisation by marriage or partnership, or the 2025 Cancillería report to Congress (P5, unreadable).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 6,
+  "searches": 1,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 73,
+  "out_tokens": 8059,
+  "tokens": {
+   "input": 1232,
+   "output": 8059,
+   "cache_read": 261179,
+   "cache_write": 64596
+  },
+  "cost_usd": 0.7232
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": "deroga | VIGENCIA | ARTÍCULO 31 | ARTÍCULO 25 | ARTÍCULO 26 | ARTÍCULO 12"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "Artículo 24 | pérdida de la nacionalidad | Derogado"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": "DEROGATORIAS | Ley 43 de 1993 | NULIDAD DE LAS CARTAS | RÉGIMEN DE TRANSICIÓN"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "ARTÍCULO 90 | Texto original de la Resolución 5477 | M Cónyuge"
+  },
+  {
+   "url": "https://normograma.com/keralty/compilacion/docs/resolucion_minrelaciones_5477_2022.htm",
+   "find": "Por tiempo acumulado | artículo 76 de la Resolución | Legislación Anterior"
+  }
+ ],
+ "searches": [
+  "Cancillería cartas de naturaleza expedidas 2024 2025 venezolanos nacionalidad colombiana por adopción cifras"
+ ]
+}

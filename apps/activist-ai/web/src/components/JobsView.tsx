@@ -94,7 +94,6 @@ function JobList() {
           <h1 id="jobs-title" class="files-title" tabindex="-1">
             Jobs
           </h1>
-          <p class="files-lede">A job asks the same question of many documents, one at a time, and writes one row per document, each answer with the passage it came from. It keeps going when you close this page.</p>
         </div>
       </div>
       <Show when={list.error}>

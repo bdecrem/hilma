@@ -8,7 +8,7 @@ import { applyClaudeEvent, applyEvent, contextOf, emptyConversation, mergeResync
 import { describeApproval, handoffPrompt, handoffWords, precheck, STRETCH_CHECKS, stuckReason, type Stuck } from './steps.ts'
 import type { AskTarget, Autonomy, ClaudeInfo, Connection, Engine, Fallback, HostedInfo, Problem, SecondInfo, Stretch, StretchReason, Suggestion, Turn } from './types.ts'
 import { claude, desk, DeskError, deskHeaders, fallback, hosted, LOOK, second, workspace } from './api.ts'
-import { parseCommand } from './commands.ts'
+import { parseCommand, requestFor } from './commands.ts'
 import { deadAnswer, deadQuestion, isDeadHandoff, isHostedPokeFix, isPokeFix, pokeAfter, pokeAgain, pokeHosted, type Dead } from './poke.ts'
 import { answerFromWords, composerState, type ComposerState } from './composer.ts'
 
@@ -1022,6 +1022,13 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
       return { keep: false }
     }
     if (p.kind === 'unknown') return say('No such command. Type / to see the commands.')
+    if (p.kind === 'skill') {
+      if (!p.rest) return { keep: true }
+      if (busy()) return say(BUSY)
+      if (state.connection === 'lost' && !state.held) return { keep: true }
+      void send(requestFor(p.word, p.rest))
+      return { keep: false }
+    }
     const { name, rest } = p
     if (name === 'help') return setState('help', true), { keep: false }
     if (name === 'files') return { keep: false, files: true }
@@ -1057,7 +1064,7 @@ export function createOla({ baseUrl = new URL('/oc', location.origin).href, live
   /** The conversations running on Ola's computer right now (opencode's GET /api/session/active), or null when it did not answer. */
   async function runningNow(): Promise<Set<string> | null> {
     try {
-      const res = await fetch(`${baseUrl.replace(/\/$/, '')}/api/session/active`, { headers: deskHeaders(), credentials: 'same-origin' })
+      const res = await fetch(`${baseUrl.replace(/\/$/, '')}/api/session/active`, { headers: { ...deskHeaders(), ...LOOK }, credentials: 'same-origin' })
       if (!res.ok) return null
       const data = ((await res.json()) as any)?.data
       return new Set(data && typeof data === 'object' && !Array.isArray(data) ? Object.keys(data).filter((id) => data[id]?.type === 'running') : [])

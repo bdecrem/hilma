@@ -1,0 +1,117 @@
+{
+ "name": "forward-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo único (amends art. 134 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Replaces 'cuarenta y ocho horas' with 'cinco días corridos' in the final paragraph of art. 134 (detention to carry out expulsion). It does not touch art. 21 or anything about confiscating documents.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Arts. 1 and 2 (amend Ley 20.430 and Ley 21.325 on reconducción)",
+     "kind": "amended",
+     "what_changed": "Adds an initial stage to refugee status determination and changes the rules on reconducción (immediate return). It does not touch art. 21 of Ley 21.325 or art. 177 of Decreto 296.",
+     "relied_on": [
+      "E2",
+      "P15"
+     ]
+    }
+   ],
+   "reason": "The cited provisions did not change in the window. Decreto 296 shows 'Versión: Única - 12-FEB-2022', so art. 177 has never been amended. Art. 21 of Ley 21.325 ('El Estado asegurará a los extranjeros la igual protección de los derechos…') appears in the 2024-02-20 version, and the amending acts shown (21.590, 21.655) concern other articles. Ley 21.816 entered into force on 2 June 2026, after the window. Concern about the starting answer: art. 21 is a general equal-protection and due-process clause, and art. 177 sets out administrative control measures (taking a statement, fixing a domicile, periodic reporting). Neither expressly bars confiscation of identity documents, so the 'Yes' rests on an implied right. I keep it as the answer on its own date. No practice evidence was found for either date, so I keep the implementation rating at Usually, with low confidence.",
+   "packet": "thin",
+   "missing": "The full list of laws amending Ley 21.325 up to 1 January 2026 (LeyChile 'Modificaciones' tab), and the text of art. 21 in the version in force on 1 January 2023 and on 1 January 2026. Practice evidence on confiscation of migrant workers' documents by employers or others, 2021–2026: Dirección del Trabajo, INDH, Defensoría, ILO, or US TIP reports on Chile.",
+   "confidence": "low"
+  },
+  "q29": {
+   "question_id": 29,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "LeyChile shows Ley 19.477 (Organic Law of the Civil Registry and Identification Service) with 'Última Versión - 11-ENE-2022, Última modificación: 14-MAY-2021 - Ley 21334', so nothing changed in the window. LeyChile shows Ley 4.808 with 'Última modificación: 17-MAY-2004 - Ley 19947' and notes that it was consolidated by DFL-1 of 2000. Under its art. 1 and art. 3, births are registered ('Las inscripciones de los nacimientos… se harán en el Registro Civil') with no distinction by the parents' status. Registro Civil Circular 14/2026 (April 2026, second-hand report) is after the window and deals with the 'hijo de extranjero transeúnte' annotation, not with whether births are registered. No practice source was found, so I keep the implementation rating at Usually, with low confidence.",
+   "packet": "thin",
+   "missing": "Art. 29 of Ley 4.808 as it now stands in DFL-1 of 2000 (Ministerio de Justicia), and the DFL's version history for 2023–2026. Practice evidence on registering births to irregular migrant parents in 2021–2026: Registro Civil data, INDH, UNHCR/UNICEF reports on the 'transeúnte' annotation.",
+   "confidence": "low"
+  },
+  "q31": {
+   "question_id": 31,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 2 (amends Ley 21.325 on reconducción)",
+     "kind": "amended",
+     "what_changed": "Changes the rules on reconducción (immediate return) of foreigners who enter irregularly. It does not touch arts. 43–45 or the obligation to issue documents.",
+     "relied_on": [
+      "E1",
+      "P15"
+     ]
+    },
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo único (amends art. 134 Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Extends the detention period for expulsion from 48 hours to five calendar days. It does not touch arts. 43–45.",
+     "relied_on": [
+      "E2",
+      "P14"
+     ]
+    }
+   ],
+   "reason": "Art. 43 of Ley 21.325 ('Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación… La cédula… deberá expedirse de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso de residencia') appears in the consolidated text. Art. 106 fines late applications. The amending acts shown for the window (21.590, 21.655) do not touch arts. 43–45. The protection therefore stood on both dates. The only practice item read is a Corte de Santiago press release on rol 14.628-2026, dated 19 November 2026, which is after the window and only a press summary. It shows individual refusals being corrected by the court, not a shift during the window. I keep the starting rating for both dates, with low confidence.",
+   "packet": "thin",
+   "missing": "The text of arts. 43–45 in the versions in force on 1 January 2023 and 1 January 2026 (LeyChile idVersion), and what produced the 2025-03-31 version. Practice evidence for 2022–2025 on issuing cédulas to residents: SERMIG/Registro Civil processing data, Contraloría or INDH reports, the Diario Constitucional February 2025 report on refusals to reprint cédulas.",
+   "confidence": "low"
+  },
+  "q33": {
+   "question_id": 33,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer cites no provision. No migration-law amendment in the window (Ley 21.590, Ley 21.655) creates an offence of destroying migrants' documents. Concern about the starting answer: a 2019 law-review article (Scielo, second-hand) says Código Penal arts. 193 No. 8, 242, 245 and 470 No. 5 punish hiding or destroying official, public and private documents. If so, the answer could arguably be 'Yes' as in the Argentina, Colombia and Peru examples. Those articles were not read in the code text, so I keep 'No' on both dates.",
+   "packet": "thin",
+   "missing": "Código Penal arts. 193, 242, 245 and 470 (LeyChile idNorma=1984) and their version history for 2023–2026. Also any provision of Ley 21.325 or Ley 20.507 that penalises destroying or withholding migrants' documents.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 40,
+  "out_tokens": 4158,
+  "tokens": {
+   "input": 1223,
+   "output": 4158,
+   "cache_read": 50533,
+   "cache_write": 51333
+  },
+  "cost_usd": 0.5036
+ },
+ "opened": [],
+ "searches": []
+}

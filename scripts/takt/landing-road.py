@@ -4,6 +4,7 @@ track with the notes of its two parts, and the venue photos.
 
     python3 scripts/takt/landing-road.py            # everything
     python3 scripts/takt/landing-road.py --no-render  # reuse the renders in the app's container
+    python3 scripts/takt/landing-road.py --only texas-moaner,dipper-mouth  # just these clips, the rest kept
 
 Writes src/app/takt/road/data.json, public/takt/audio/<track>.mp3 and public/takt/venues/*.jpg.
 
@@ -12,6 +13,11 @@ render code as the device, `-RenderTo`; quit Takt first, `open` refuses a second
 whole bars: a blues chorus, sixteen bars of an electronic track, with PRE seconds before its
 first bar line and after its last, so the page can loop it from bar line to bar line whatever a
 browser's mp3 decoder adds at the front. Every clip is brought to the same mean level.
+
+A record song (a band with a `record`: Texas Moaner Blues, Dipper Mouth Blues) is not rendered:
+its clip is cut from the record itself on the record's own beats, and the track carries `times`,
+the second of every beat in the clip, because a 1920s band does not hold a tempo to the
+millisecond. Its style line is the band and the year (RECORDS).
 
 TRACKS is the casting: which track plays at which stops of each world, and which bars of it.
 """
@@ -36,15 +42,18 @@ PHOTO_WIDTH = 640
 # world -> [(song, first bar, bars, the stops it plays at)]
 TRACKS = {
     "blues": [
-        ("song-dockery", 12, 12, range(1, 4)),
-        ("song-friars-point", 24, 12, range(4, 7)),
-        ("song-blue-lantern", 12, 12, range(7, 9)),
-        ("song-slow-burn", 12, 12, range(9, 11)),
-        ("song-boogie-shoes", 12, 12, range(11, 14)),
-        ("song-mclemore", 12, 12, range(14, 17)),
-        ("song-pearl-street", 12, 12, range(17, 19)),
-        ("song-maxwell-street", 24, 12, range(19, 21)),
-        ("song-halsted", 60, 12, range(21, 27)),
+        # the two real records first, then ours
+        ("song-texas-moaner", 12, 12, range(1, 4)),
+        ("song-dipper-mouth", 64, 24, range(4, 7)),
+        ("song-dockery", 12, 12, range(7, 9)),
+        ("song-friars-point", 24, 12, range(9, 11)),
+        ("song-blue-lantern", 12, 12, range(11, 13)),
+        ("song-slow-burn", 12, 12, range(13, 15)),
+        ("song-boogie-shoes", 12, 12, range(15, 17)),
+        ("song-mclemore", 12, 12, range(17, 19)),
+        ("song-pearl-street", 12, 12, range(19, 21)),
+        ("song-maxwell-street", 24, 12, range(21, 24)),
+        ("song-halsted", 60, 12, range(24, 27)),
     ],
     "electronic": [
         ("song-hypnotist", 48, 16, range(1, 4)),
@@ -58,8 +67,10 @@ TRACKS = {
         ("song-gegenlicht", 64, 16, range(24, 27)),
     ],
 }
+# The records' line under their title: who played it, when.
+RECORDS = {"song-texas-moaner": "Clarence Williams' Blue Five, 1924", "song-dipper-mouth": "King Oliver's Jazz Band, 1923"}
 # The track under the opening screen, before the road.
-OPENING = {"blues": "song-boogie-shoes", "electronic": "song-gegenlicht"}
+OPENING = {"blues": "song-texas-moaner", "electronic": "song-gegenlicht"}
 
 
 def run(*cmd, **kw):
@@ -90,6 +101,8 @@ def mean_volume(path, start, length):
 
 def main():
     do_render = "--no-render" not in sys.argv
+    only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
+    kept = json.loads(OUT_DATA.read_text())["tracks"] if only else {}
     OUT_AUDIO.mkdir(parents=True, exist_ok=True)
     OUT_PHOTOS.mkdir(parents=True, exist_ok=True)
     CONTAINER.mkdir(parents=True, exist_ok=True)
@@ -101,14 +114,28 @@ def main():
             tid = song.removeprefix("song-")
             for level in stops:
                 track_at[level] = tid
+            if only is not None and tid not in only:
+                data["tracks"][tid] = kept[tid]
+                continue
             d = json.loads((CONTENT / f"{song}.json").read_text())
             s = d["song"]
             tpb, bpb, tempo = d["ticksPerBeat"], d["beatsPerBar"], s["tempo"]
-            spb = 60 / tempo
-            start, length = bar0 * bpb * spb, bars * bpb * spb
-            wav = CONTAINER / f"road-{song}.wav"
-            if do_render or not wav.exists():
-                wav = render(song, tempo, int(start + length + 4))
+            rec = d.get("record")
+            times = None
+            if rec:
+                # the record is the clock: its own beats, its own audio, nothing rendered
+                beats = rec["beats"]
+                b0, b1 = bar0 * bpb, (bar0 + bars) * bpb
+                start, length = beats[b0], beats[b1] - beats[b0]
+                times = [round(beats[i] - start, 4) for i in range(b0, b1 + 1)]
+                tempo = round(60 * (b1 - b0) / length)
+                wav = CONTENT.parent / "Sounds" / f"{rec['file']}.caf"
+            else:
+                spb = 60 / tempo
+                start, length = bar0 * bpb * spb, bars * bpb * spb
+                wav = CONTAINER / f"road-{song}.wav"
+                if do_render or not wav.exists():
+                    wav = render(song, tempo, int(start + length + 4))
             mean, peak = mean_volume(wav, start, length)
             gain = MEAN - mean
             # A short fade either end of the file; the loop itself never reaches them.
@@ -120,13 +147,15 @@ def main():
                 sys.exit(r.stderr)
             t0, t1 = bar0 * bpb * tpb, (bar0 + bars) * bpb * tpb
             notes = []
-            for p, key in enumerate(("melody", "chords")):
+            for p, key in enumerate(k for k in ("melody", "chords") if k in s["parts"]):
                 for n in s["parts"][key]["notes"]:
                     if t0 <= n["t"] < t1:
                         notes.append([round((n["t"] - t0) / tpb, 4), n["n"], round(min(n["len"], t1 - n["t"]) / tpb, 4), p])
             notes.sort()
-            data["tracks"][tid] = {"title": s["title"], "style": s["style"], "key": s["key"], "tempo": tempo,
+            data["tracks"][tid] = {"title": s["title"], "style": RECORDS.get(song, s["style"]), "key": s["key"], "tempo": tempo,
                                    "beats": bars * bpb, "audio": f"/takt/audio/{tid}.mp3", "notes": notes}
+            if times:
+                data["tracks"][tid]["times"] = times
             print(f"{tid:16} bars {bar0}–{bar0 + bars} at {tempo}: {length:5.1f} s, {mean:6.1f} dB mean, {peak:5.1f} peak, "
                   f"gain {gain:+5.1f}, {len(notes)} notes, {mp3.stat().st_size // 1024} KB")
 
@@ -144,7 +173,8 @@ def main():
                         vid = Path(photo["file"]).stem
                         src = next((VENUES / f"{world}-{vid}.imageset").glob("*.jpg"))
                         out = OUT_PHOTOS / f"{world}-{vid}.jpg"
-                        run("sips", "-Z", PHOTO_WIDTH, "-s", "format", "jpeg", "-s", "formatOptions", "68", src, "--out", out)
+                        if only is None or not out.exists():
+                            run("sips", "-Z", PHOTO_WIDTH, "-s", "format", "jpeg", "-s", "formatOptions", "68", src, "--out", out)
                         stop["photo"] = {"src": f"/takt/venues/{world}-{vid}.jpg", "credit": photo["credit"], "source": photo["source"],
                                          "note": photo.get("note")}
                 stops.append(stop)

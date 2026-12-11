@@ -1,0 +1,402 @@
+{
+ "name": "back2000-argentina-labor_c",
+ "output": {
+  "q109": {
+   "answers_by_date": [
+    {
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "basis": "Ley 24.241 Art. 19 (1993): PBU/demás beneficios 'los afiliados' with 30 years of computable service; Ley 22.439 (1981) Art. 15 (permanent residents enjoy civil rights of Argentines) and Arts. 26-28 (work) were in force (Ley 25.871 not yet). No migrant-specific practice evidence found for 2000; rate low confidence.",
+     "date": "2000-01-01",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "basis": "Same regime: Ley 22.439 replaced by Ley 25.871 on 20 Jan 2004 (Arts 4-6 incl. equal access to 'seguridad social'); Ley 24.241 Art. 19 unchanged (30-year service). No documented practice source for 2005 found; Decreto 267/2006 not yet in force for unemployment.",
+     "date": "2005-01-01",
+     "implementation": "Rarely; Sometimes"
+    },
+    {
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "basis": "Ley 25.871 Art. 6 in force since 2004; Decreto 616/2010 (May 2010) will amend only the regulation, not Art. 6; Ley 24.241 Art. 19 unchanged. Practice evidence thin and not migrant-specific; ANSES reciprocity guidance exists (law_only practice).",
+     "date": "2010-01-01",
+     "implementation": "Sometimes"
+    },
+    {
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "basis": "Ley 25.871 Art. 6 and Decreto 616/2010 (2010-05-25 onward) in force; Ley 24.241 Art. 19 unchanged. No migration-specific practice report of 2010-2015 found; ANSES reciprocity guidance is law_only-type practice.",
+     "date": "2015-01-01",
+     "implementation": "Sometimes"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "confidence": "low",
+   "events": [
+    {
+     "article": "Art. 19 (PBU)",
+     "date": "1993-09-23",
+     "instrument": "Ley N° 24.241, Sistema Integrado de Jubilaciones y Pensiones",
+     "kind": "enacted",
+     "passage": "ARTICULO 19º. - Tendrán derecho a la prestación básica universal (PBU) y a los demás beneficios establecidos por esta ley, los afiliados: a) Hombres que hubieran cumplido sesenta y cinco (65) años de edad; b) Mujeres que hubieran cumplido sesenta (60) años de edad; c) Acrediten treinta (30) años de servicios con aportes computables en uno o más regímenes comprendidos en el sistema de reciprocidad.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-639/texto&gsessionid=Cwj0ChBjD4k177tlTooF4UXNDhGsGqBOOp0jn55rvGEjWbetIB_zMg",
+     "what_changed": "The 1993 law created the integral retirement system; Art. 19 bases the Basic Universal Benefit (PBU) and other benefits on 30 years of computable service."
+    },
+    {
+     "article": "Arts. 15, 26-28",
+     "date": "1981",
+     "instrument": "Ley N° 22.439, Ley General de Migraciones y de Fomento de la Inmigración",
+     "kind": "enacted",
+     "passage": "ARTICULO 26. – Los extranjeros admitidos o autorizados como 'residentes permanentes' pueden desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rijan la materia.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+     "what_changed": "1981 migration law (the 'Ley Videla') governing migration in 1981-2004; permanent residents (Arts 26-28) and temporary residents enjoy work protections and, by Art. 15, equal civil rights; no explicit social-security article."
+    },
+    {
+     "article": "Art. 6",
+     "date": "2004-01-20",
+     "instrument": "Ley N° 25.871, Migraciones",
+     "kind": "enacted",
+     "passage": "ARTICULO 6° — El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "what_changed": "Ley 25.871 enacted 17 Dec 2003 (BO 21-01-2004), replacing Ley 22.439, created equal access to 'seguridad social' for immigrants. Art. 6 unchanged between 2000-01-01 and 2020; today replaced (post-window) by Decreto 366/2025."
+    }
+   ],
+   "notes": "The 2000-2020 window saw no material change for this indicator: the law in force governing equal access was Ley 22.439 (1981) until 20 Jan 2004, then Ley 25.871 Arts 4-6 (unchanged through 2020); Ley 24.241 Art. 19 (30 years) and the unified regime (Ley 26.425, 2008) did not change the contributory requirement. Implementation ratings 2000-2015 are low confidence: no migration-specific practice report was found; the ANSES reciprocity guidance (law_only-type practice) is the only recorded practice source. The constitutional provision was not read by me; the 2000 citation relies on Ley 22.439 and Ley 24.241 as above.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several",
+     "shows": "practice",
+     "title": "Prestaciones por Convenio Internacional de Seguridad Social — ANSES (guidance on reciprocity: 15 years Argentina + 15 years España, totalización de años)",
+     "url": "https://www.anses.gob.ar/jubilaciones-y-pensiones/regimenes-jubilatorios/como-obtener-mi-jubilacion/prestaciones-por-convenio-internacional",
+     "year": 2024
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 14 bis (Constitution)",
+     "history_read": "not_found",
+     "in_force": "1994 (1994 reform) to today",
+     "instrument": "Constitución Nacional",
+     "role": "cited"
+    },
+    {
+     "article": "Art. 6",
+     "history_read": "current_text_only",
+     "in_force": "2004-01-20 to 2025-05-29 (today: replaced by Decreto 366/2025)",
+     "instrument": "Ley N° 25.871 (2003), Migraciones",
+     "role": "cited"
+    },
+    {
+     "article": "Art. 19 (PBU, 30 años)",
+     "history_read": "amending_acts",
+     "in_force": "1993-09-23 to today",
+     "instrument": "Ley N° 24.241, Sistema Integrado de Jubilaciones y Pensiones",
+     "role": "cited"
+    },
+    {
+     "article": "Arts. 15, 26-28",
+     "history_read": "current_text_only",
+     "in_force": "1981 to 2004-01-20",
+     "instrument": "Ley N° 22.439",
+     "role": "predecessor"
+    }
+   ],
+   "question_id": 109,
+   "repealed_search": "Not applicable (answer is not the lowest option)",
+   "rulings": [],
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 (norma.htm)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Ley 25.871 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Ley 24.241 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-639/texto&gsessionid=Cwj0ChBjD4k177tlTooF4UXNDhGsGqBOOp0jn55rvGEjWbetIB_zMg"
+    },
+    {
+     "title": "Ley 24.241 (texto actual)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/639/texact.htm"
+    },
+    {
+     "title": "Ley 22.439 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "Prestaciones por Convenio Internacional (ANSES)",
+     "url": "https://www.anses.gob.ar/jubilaciones-y-pensiones/regimenes-jubilatorios/como-obtener-mi-jubilacion/prestaciones-por-convenio-internacional"
+    }
+   ],
+   "sourcing_note": "The cited constitutional provision was not read by me; Ley 22.439 and Ley 25.871 Arts 6/15/26-28 were read in their original texts, Ley 24.241 Art 19 as current (unchanged); 2000-2005 ratings are inference from the cited laws, with no dated practice source found.",
+   "starting_answer_concern": "The 2020 answer holds — it rests on Art. 6 Ley 25.871 + the same 30-year service requirement. Note Art. 6 guarantees 'seguridad social' in general, without differentiating the duration required by sector — consistent with the MRD's 'after some period of time' framing."
+  },
+  "q111": {
+   "answers_by_date": [
+    {
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "basis": "Ley 24.013 Arts. 111-113 (1991) in force (12-month Fondo Nacional del Empleo contribution required); Ley 22.439 Arts 26-28 in force. No nationality distinction; no migrant-specific practice evidence for 2000 found.",
+     "date": "2000-01-01",
+     "implementation": "Rarely"
+    },
+    {
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "basis": "Ley 25.871 Arts 4-6 in force since Jan 2004 (Art 6 equal treatment incl. 'trabajo, empleo'); Ley 24.013 Art 113 (12-months) still in force; Ley 26.202 not yet (Jan 2007). No practice evidence for 2005.",
+     "date": "2005-01-01",
+     "implementation": "Rarely"
+    },
+    {
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "basis": "Ley 25.871 Art 6; Ley 24.013 Arts 111-113 amended by Decreto 267/2006 (BO 13-03-2006, 6-month minimum); Ley 26.202 Arts 54 in force (promulgated 2007-01-10). Practice sparse and not migrant-specific.",
+     "date": "2010-01-01",
+     "implementation": "Rarely"
+    },
+    {
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "basis": "Same set of provisions; Art 54 Ley 26.202 in force; no migration-specific practice reports found in 2010-2015.",
+     "date": "2015-01-01",
+     "implementation": "Rarely"
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "low",
+   "events": [
+    {
+     "article": "Art. 111-113",
+     "date": "1991-11-13",
+     "instrument": "Ley N° 24.013, Ley Nacional de Empleo",
+     "kind": "enacted",
+     "passage": "ARTICULO 113. - Para tener derecho a las prestaciones por desempleo los trabajadores deberán reunir los siguientes requisitos: ... c) Haber cotizado al Fondo Nacional del Empleo durante un período mínimo de doce (12) meses durante los tres (3) años anteriores al cese del contrato de trabajo...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/texto",
+     "what_changed": "1991 law created the unemployment benefit system; Art. 113 required 12 months of contributions in the 3 years preceding layoff."
+    },
+    {
+     "article": "Arts. 15, 26-28",
+     "date": "1981",
+     "instrument": "Ley N° 22.439, Ley General de Migraciones y de Fomento de la Inmigración",
+     "kind": "enacted",
+     "passage": "ARTICULO 26. – Los extranjeros admitidos o autorizados como 'residentes permanentes' pueden desarrollar toda tarea o actividad remunerada o lucrativa...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+     "what_changed": "1981 migration law; permanent and temporary residents may work under the law's protections; no unemployment-specific provision; no nationality distinction in the Labour law."
+    },
+    {
+     "article": "Art. 6",
+     "date": "2004-01-20",
+     "instrument": "Ley N° 25.871, Migraciones",
+     "kind": "enacted",
+     "passage": "ARTICULO 6° — El Estado en todas sus jurisdicciones... el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "what_changed": "Ley 25.871 (enacted 2003-12-17, BO 21-01-2004) replaced Ley 22.439; Art 6 gives immigrants equal treatment incl. work and employment; no change to wording through 2020 (today: Decreto 366/2025)."
+    },
+    {
+     "article": "Art. 113",
+     "date": "2006-03-13",
+     "instrument": "Decreto N° 267/2006, Sistema Integral de Prestaciones por Desempleo",
+     "kind": "amended",
+     "passage": "2º — Sustitúyese el inciso c) del artículo 113 de la Ley Nº 24.013 y sus modificatorias, por el siguiente: 'c) Haber cotizado al Fondo Nacional del Empleo durante un período mínimo de SEIS (6) meses durante los TRES (3) años anteriores al cese del contrato de trabajo...'",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-114578/texto",
+     "what_changed": "Decreto 267/2006 (BO 13-03-2006) dropped the minimum contribution requirement from 12 to 6 months; status in force from 2006 for the period covered."
+    },
+    {
+     "article": "Art. 54",
+     "date": "2007-01-10",
+     "instrument": "Ley N° 26.202 (2006), Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios y de sus Familiares",
+     "kind": "enacted",
+     "passage": "Artículo 54  1. ... los trabajadores migratorios gozarán de igualdad de trato respecto de los nacionales del Estado de empleo en relación con: b) Las prestaciones de desempleo...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-124232/texto",
+     "what_changed": "Ley 26.202 (sanctioned 13-12-2006, promulgated 10-01-2007) ratifies the 1990 Convention; Art 54 par. 1(b) gives migrant workers equal treatment in 'prestaciones de desempleo' — domestically effective from Jan 2007."
+    }
+   ],
+   "notes": "q111 is the closest companion to q109. Neither constitutional nor migration provisions distinguish migrants from citizens on unemployment benefits for permit holders; the gating condition is the contribution/employment requirement, not nationality — hence 'after a duration of stay'/'duration of contribution' both framings. Material history 2000-2020: Ley 24.013 (1991) Art 113; Decreto 267/2006; Ley 25.871 (2004) Art 6; Ley 26.202 (2006/2007) Art 54. Implementation: thin, no dated migration-specific report; the UN Convention is domestically effective since Jan 2007 but unemployment benefits in Argentina are chronically under-used (Ley 24.013's coverage has historically been low); ratings kept conservative.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several",
+     "shows": "law_only",
+     "title": "Ley 24.013 (texact) — provisions on unemployment benefits (no practice data in the text)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/texact.htm",
+     "year": null
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 14 bis (Constitution)",
+     "history_read": "not_found",
+     "in_force": "1994 (1994 reform) to today",
+     "instrument": "Constitución Nacional",
+     "role": "cited"
+    },
+    {
+     "article": "Art. 6",
+     "history_read": "current_text_only",
+     "in_force": "2004-01-20 to 2025-05-29",
+     "instrument": "Ley N° 25.871",
+     "role": "cited"
+    },
+    {
+     "article": "Art. 111-113",
+     "history_read": "amending_acts",
+     "in_force": "1991-11-13 to today (amended 2006-03-13)",
+     "instrument": "Ley N° 24.013",
+     "role": "cited"
+    },
+    {
+     "article": "Art. 54",
+     "history_read": "current_text_only",
+     "in_force": "2007-01-10 to today",
+     "instrument": "Ley N° 26.202",
+     "role": "cited"
+    },
+    {
+     "article": "Arts. 15, 26-28",
+     "history_read": "current_text_only",
+     "in_force": "1981 to 2004-01-20",
+     "instrument": "Ley N° 22.439",
+     "role": "predecessor"
+    }
+   ],
+   "question_id": 111,
+   "repealed_search": "Not applicable (answer is not the lowest option)",
+   "rulings": [],
+   "sources_opened": [
+    {
+     "title": "Ley 24.013 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/texto"
+    },
+    {
+     "title": "Ley 24.013 (texto actual)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/texact.htm"
+    },
+    {
+     "title": "Decreto 267/2006 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-114578/texto"
+    },
+    {
+     "title": "Ley 26.202 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-124232/texto"
+    },
+    {
+     "title": "Ley 25.871 (texto original)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Ley 22.439 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    }
+   ],
+   "sourcing_note": "The constitutional provision was not read by me (portal down); all other texts read directly. Ley 24.013 Art 113 and Decreto 267/2006 are dated to their legal in-force dates. 2000-2015 implementation cannot be evidenced — no migration-specific practice report found.",
+   "starting_answer_concern": "Starting answer holds for 2020-2023; one note: the MRD's citation frames the gating condition as 'duration of stay', while Ley 24.013 Art 113 requires a minimum contribution period — same practical effect for permit holders (work permit and contributions are the real gate). No starting answer concerns to change the answer."
+  }
+ },
+ "meta": {
+  "turns": 33,
+  "calls": 35,
+  "searches": 18,
+  "reads": 17,
+  "out_tokens": 17307,
+  "peak_context": 48666,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 854
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/639/texact.htm",
+   "find": "ARTICULO 19"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/texact.htm",
+   "find": "ARTICULO 112 | ARTICULO 113 | desempleo | ARTICULO 114"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTÍCULO 6"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/vercont.htm",
+   "find": "ARTICULO 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-639/texto&gsessionid=Cwj0ChBjD4k177tlTooF4UXNDhGsGqBOOp0jn55rvGEjWbetIB_zMg",
+   "find": "ARTICULO 19"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/actualizacion",
+   "find": "seguridad social | trabajo | derecho | salud"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "seguridad social | trabajo | derechos"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24013-412/texto",
+   "find": "ARTICULO 113"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24241-639/actualizacion",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-124232/texto",
+   "find": "ARTÍCULO 54"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "Sancionada | Fecha de Promulgación | Boletín Oficial"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-10167/texto",
+   "find": "Art. 14 bis"
+  },
+  {
+   "url": "https://observatoriolegislativocele.com/en/Constitution-of-the-Argentine-Nation/",
+   "find": "Article 14 bis"
+  },
+  {
+   "url": "https://publicaciones.sociales.uba.ar/index.php/lavboratorio/article/download/10024/8512",
+   "find": "cobertura | beneficiarios | porcentaje | años"
+  },
+  {
+   "url": "https://www.mecon.gob.ar/hacienda/cgn/cuenta/2005/tomoii/13jur75.htm",
+   "find": "desempleo"
+  },
+  {
+   "url": "https://www.anses.gob.ar/jubilaciones-y-pensiones/regimenes-jubilatorios/como-obtener-mi-jubilacion/prestaciones-por-convenio-internacional",
+   "find": "convenio | reciprocidad | extranjero | totalización"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 artículo 6 migraciones Argentina texto",
+  "Ley 24.241 sistema integrado jubilaciones pensiones artículo 19",
+  "Ley 24.013 Empleo artículo 111 prestación desempleo",
+  "Ley 25.871 artículo 6 modificado Decreto 70/2017",
+  "\"Ley 25.871\" artículo 6 modificado",
+  "Ley 24.241 \"ARTICULO 19\" modificado Si SpE 2000 jubilación afiliados",
+  "Ley 26.425 artículo 1 modificación Ley 24.241 jubilados",
+  "Ley 24.013 extranjeros desempleo Art 111",
+  "Ley 22.439 1981 migraciones seguridad social trabajo artículo",
+  "Ley 24.013 modificada Decreto 267/2006 artículo 113 \"seis\"",
+  "Ley 24.241 art. 19 modificado 2000 2005 2010 2015",
+  "ANSES extranjeros prestaciones extranjeros jubilaciones argentina reciprocidad práctica",
+  "prestación por desempleo extranjeros Argentina Ley 24.013 extranjeros 2010",
+  "prestación por desempleo Argentina cifras beneficiarios 2005 2010 sistema integral",
+  "Ley 26.202 Convencion Trabajadores Migratorios artículo 54 reglamento",
+  "Ley 26.202 fecha sancionada promulgada 2004 Argentina",
+  "Ley 25.871 fecha sanción promulgación enero 2004",
+  "Constitution Argentina 14 bis text \"comprehensive and inalienable\""
+ ]
+}

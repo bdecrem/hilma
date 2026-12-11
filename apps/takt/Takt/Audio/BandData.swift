@@ -90,7 +90,21 @@ struct BandData: Decodable {
     /// Streulicht's console (`MoogRack`): three ladder-filter voices (the line, the bass, the
     /// lead), two echoes, the drifts, the gated pad, the kit's buses, the hall, the room, the master.
     var moogRack: MoogRack.Settings?
+    /// A real recording as the band (a public-domain blues record): it is the clock, its beats
+    /// the transport's (`RecordTrack`). The channels are then nearly empty; your keys play along.
+    var record: Record?
     var channels: Channels
+
+    /// The record: `Takt/Sounds/<file>.caf` (mono or stereo, any rate), the second in the file
+    /// at which each beat falls (`beats[0]` is bar 1 beat 1, tick 0; one more than the band's
+    /// beats, so the last beat has an end), how far the record sits from A440 in cents (your keys
+    /// are tuned to it), and its level in dB at the output.
+    struct Record: Decodable {
+        let file: String
+        let beats: [Double]
+        var cents: Double? = nil
+        var gainDb: Double? = nil
+    }
 
     struct Duck: Decodable {
         let release: Double
@@ -192,7 +206,23 @@ struct BandData: Decodable {
         guard band.bars % band.chorusBars == 0 else {
             throw Song.LoadError(message: "band \(name): \(band.bars) bars is not a whole number of \(band.chorusBars)-bar choruses")
         }
+        if let r = band.record { try validate(r, band: band, name: name) }
         return band
+    }
+
+    /// A record the renderer can play: its file in the bundle, its beats increasing and enough
+    /// of them, its tuning and level sane. A bad one throws (a mod's file must not trap).
+    private static func validate(_ r: Record, band: BandData, name: String) throws {
+        func fail(_ what: String) -> Song.LoadError { Song.LoadError(message: "band \(name): record \(what)") }
+        guard Bundle.main.url(forResource: r.file, withExtension: "caf") != nil else { throw fail("\(r.file).caf is not in the bundle") }
+        let need = band.bars * band.beatsPerBar + 1
+        guard r.beats.count >= need else { throw fail("has \(r.beats.count) beats, \(need) needed (\(band.bars) bars and an end)") }
+        guard r.beats.allSatisfy({ $0.isFinite }), r.beats[0] >= 0 else { throw fail("beats must be seconds into the file") }
+        for i in 1..<r.beats.count where !(r.beats[i] > r.beats[i - 1]) {
+            throw fail("beat \(i) at \(r.beats[i]) s is not after beat \(i - 1) at \(r.beats[i - 1]) s")
+        }
+        guard (-100...100).contains(r.cents ?? 0) else { throw fail("cents \(r.cents ?? 0) is outside -100...100") }
+        guard (r.gainDb ?? 0).isFinite, (r.gainDb ?? 0) <= 24 else { throw fail("gainDb \(r.gainDb ?? 0)") }
     }
 }
 

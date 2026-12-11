@@ -65,12 +65,60 @@ enum Snapshot {
       for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
         let one = OlaStore(fixture: Fixture.named("one-conversation"))
         one.previewAs(.cloud, project: "pagoda")
-        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        write(SnapshotFrame(store: one, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).environment(\.addFiles, AddFiles(files: {})).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1500), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-\(mode).png"), titled: false)
+        // Add files and "This was wrong" (Dec 8): a big file on its way, a zip unpacked, the last
+        // answer kept as a test.
+        let files = OlaStore(fixture: Fixture.named("one-conversation"))
+        files.previewAs(.cloud, project: "pagoda")
+        files.previewFileWork(uploading: .init(name: "minutes-2019-2026.pdf", sent: 37_400_000, total: 92_100_000),
+                              notes: ["agendas.zip was unpacked into the folder agendas: 14 files, one name made plain. Ola reads the documents in it now; scanned pages take longer."],
+                              wrong: Set([files.conversation?.turns.last?.id].compactMap { $0 }))
+        write(SnapshotFrame(store: files, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).environment(\.addFiles, AddFiles(files: {})).defaultAppStorage(suite), size: CGSize(width: 1440, height: 1100), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-files-\(mode).png"), titled: false)
+        // A person who can only read the project: the website's sentence where the box would be.
+        let read = OlaStore(fixture: Fixture.named("one-conversation"))
+        read.previewAs(.cloud, project: "pagoda")
+        read.projectRoles["pagoda"] = "viewer"
+        write(SnapshotFrame(store: read, treatment: chosen).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).defaultAppStorage(suite), size: CGSize(width: 1440, height: 900), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-viewer-\(mode).png"), titled: false)
         let w = WhereOlaWorks(store: one)
         let ago = { (h: Double) in Date().addingTimeInterval(-h * 3600) }
         w.previewProjects([CloudProject(slug: "pagoda", name: "Pagoda", changedAt: ago(0.2)), CloudProject(slug: "city-night2", name: "City builder, night 2", changedAt: ago(1)),
                            CloudProject(slug: "drawrooms", name: "Drawing rooms", changedAt: ago(4))])
         write(Sidebar(store: one, whereOla: w).frame(width: 260).defaultAppStorage(suite), size: CGSize(width: 260, height: 420), appearance: appearance, to: dir.appendingPathComponent("mac-one-conversation-sidebar-\(mode).png"), titled: false)
+      }
+    }
+    // The dot left of a cloud project's name (Bart, Dec 9): on and off, light and dark, in the real
+    // window's toolbar as the window server draws it (the question is the system's alert).
+    if only == nil || only == "power" {
+      for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
+        for (state, on, ask) in [("on", ["pagoda": false], nil), ("off", [:], nil)] as [(String, [String: Bool], PowerAsk?)] {
+          let one = OlaStore(fixture: Fixture.named("one-conversation"))
+          one.previewAs(.cloud, project: "pagoda")
+          let w = WhereOlaWorks(store: one)
+          w.previewProjects([CloudProject(slug: "pagoda", name: "Pagoda", role: "owner", changedAt: Date())])
+          w.previewPower(on: on, ask: ask)
+          writeLive(MacRoot(store: one, whereOla: w), size: CGSize(width: 1100, height: 700), appearance: appearance, to: dir.appendingPathComponent("mac-power-\(state)-\(mode).png"))
+        }
+      }
+    }
+    // Made by Ola, Publish and the project's Settings (Dec 8, as the website): made-up things, one
+    // page published, the owner's publish sheet, and the cloud project's settings in Models and Project.
+    if only == nil || "mac-made".contains(only!) || only == "made" {
+      let suite = UserDefaults(suiteName: "cx.ola.mac.snapshot")!
+      let saved = LocalSettings.defaults
+      LocalSettings.defaults = suite
+      defer { LocalSettings.defaults = saved }
+      for (mode, appearance) in [("light", NSAppearance.Name.aqua), ("dark", .darkAqua)] {
+        let made = OlaStore(fixture: Fixture.named("one-conversation"))
+        made.previewAs(.cloud, project: "pagoda")
+        made.previewMade(MadeFixture.list, site: MadeFixture.site, settings: MadeFixture.settings)
+        write(SnapshotFrame(store: made, treatment: chosen, filesWidth: 300, filesTab: .made).environment(\.treatment, chosen).environment(\.cloudLots, .constant(true)).defaultAppStorage(suite), size: CGSize(width: 1440, height: 900), appearance: appearance, to: dir.appendingPathComponent("mac-made-\(mode).png"), titled: false)
+        write(PublishSheet(store: made, page: "rents/index.html", close: {}, previewPlan: MadeFixture.plan), size: CGSize(width: 500, height: 560), appearance: appearance, to: dir.appendingPathComponent("mac-made-publish-\(mode).png"), titled: false)
+        var models = SettingsView(store: made, whereOla: WhereOlaWorks(store: made), tokenKnown: true, cloudPreview: made)
+        models.only = .models
+        write(models.defaultAppStorage(suite), size: SettingsView.snapshotSize, appearance: appearance, to: dir.appendingPathComponent("mac-made-settings-models-\(mode).png"), titled: false, fit: true)
+        var project = SettingsView(store: made, whereOla: WhereOlaWorks(store: made), tokenKnown: true, cloudPreview: made)
+        project.only = .project
+        write(project.defaultAppStorage(suite), size: SettingsView.snapshotSize, appearance: appearance, to: dir.appendingPathComponent("mac-made-settings-project-\(mode).png"), titled: false, fit: true)
       }
     }
     // New Session (OLA-143): the list with both runtimes' sessions, and the chooser in its states.
@@ -502,3 +550,4 @@ enum Snapshot {
 final class SnapshotWindow: NSWindow {
   override func constrainFrameRect(_ frameRect: NSRect, to screen: NSScreen?) -> NSRect { frameRect }
 }
+

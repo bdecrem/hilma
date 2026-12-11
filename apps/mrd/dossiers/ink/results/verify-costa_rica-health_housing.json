@@ -1,0 +1,92 @@
+{
+ "name": "verify-costa_rica-health_housing",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 119,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+    "protection_reason": "I read Ley 8764 art. 7(7) (every migration procedure must guarantee migrants' CCSS insurance as a basic requirement) and art. 31 (foreigners enjoy 'the individual and social rights and guarantees recognised for Costa Ricans in the Political Constitution', subject to its limitations), Const. art. 19 (same individual and social rights for foreigners, with exceptions), and the 1998 Children and Adolescents Code (Ley 7739): art. 3 (applies to every minor without distinction of nationality), art. 41 (children get direct and free state medical care, immediate, without discrimination or for lack of identity documents), art. 42 (state-paid social security for children not covered by other schemes), art. 50 (pregnant girls/adolescents get prenatal and delivery care). So regular/insured migrants get CCSS access on the same terms, and children, pregnant girls and adolescents are covered regardless of status, but irregular adult migrants rely on emergency care and are billed afterwards and face a large coverage gap. A hyper-literal reading of art. 31/Const. art. 19 could extend the same social rights to all foreigners, so the option is at the edge; the first coder's choice of the mid-tier option is defensible and I would give it.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence relied on (UNHCR help portal, ACNUR-CCSS collective insurance agreements renewed 2024 ~13,000 insured vs >170,000 pending claims, UCR academic article on Nicaraguan migrant access) documents actual practice rather than the regulation. It concerns migrants generally/vulnerable groups (asylum seekers, refugee-pending applicants), which matches the groups the option covers; it says less about regular economic migrants specifically, so confidence is medium-low in the 'usually' upper bound. Gaps are documented (uninsured Nicaraguans limited to emergency care, discretion at the service window), so 'Sometimes' is the floor and the upper bound is generous.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería 8764, arts. 7 and 31",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley 7739 arts. 3, 41, 42, 50",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC"
+     },
+     {
+      "title": "Constitution arts. 19 and 50",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 123,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+    "protection_reason": "I read the Operations Regulation of the National Financial System for Housing (Reglamento de Operaciones del Sistema Financiero Nacional para Vivienda, Banhvi 1996, norm 40634) and confirmed via the official PDF that art. 6 ('Nacionalidad') states that in addition to nationals, 'los extranjeros cuyo status migratorio y circunstancias familiares y laborales demuestren perspectivas de residir legalmente y con permanencia en el país' with their own sources of income may be FOSUVI beneficiaries; art. 5 sets general eligibility (family, owns no home, monthly income ≤ 4 minimum wages). A 2023 amparo ruling extended the subsidy to refugees and the 2026 circular DF-CI-0002-2026 tells authorised entities not to reject asylum-seeker card holders on migration-status grounds, so the protection reaches lawfully settled/permanent foreigners and refugees with precarity, not irregular migrants or tourists. Correct mid-tier answer.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is press/BANHVI communications (La Nación 2020 on share of bonos to Nicaraguan residents; Teletica/Semanario Universidad/La Teja 2023 on refugee rejections; BANHVI's own 2026 circular acknowledging improper rejections) - all about migrants (refugees, asylum seekers, regular residents), the same groups the option covers. Inconsistent authorising-entity practice and documented rejections support 'Sometimes', not 'Usually'.",
+    "read": [
+     {
+      "title": "Reglamento de Operaciones del Sistema Financiero Nacional para la Vivienda, arts. 5 and 6",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=40634&strTipM=TC"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 6,
+  "calls": 7,
+  "searches": 1,
+  "reads": 6,
+  "out_tokens": 2940,
+  "peak_context": 23741,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 42
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "artículo 31 | artículo 7 | seguro | CCSS"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "artículo 41 | artículo 42 | artículo 50 | artículo 3"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 42 | Artículo 50"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Art. 19 | Artículo 19 | Art. 50 | Artículo 50"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=40634&strTipM=TC",
+   "find": "Artículo 5 | Artículo 6 | nacionalidad | Nacional"
+  }
+ ],
+ "searches": [
+  "Reglamento Operaciones Sistema Financiero Nacional Vivienda Artículo 6 nacionalidad extranjeros FOSUVI"
+ ]
+}

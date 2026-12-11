@@ -1,0 +1,316 @@
+{
+ "name": "back2000-colombia-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "On 1 Jan 2000 the base was Ley 100 de 1993 (Sistema General de Seguridad Social en Salud) plus Decreto 412 de 1992, art. 2 (obligación de atención inicial de urgencias, \"independientemente de la capacidad socioeconómica\"), which underpins the urgency-care obligation that Decree 780/2016 later recompiled. Regular/working migrants were affiliable; irregular migrants were served mainly through guarantees in tutela, with little or no documented programmatic coverage. Thin practice evidence for that date: clinical practice around 2000 is sparse; the rating is inferred from the statute and the early-confirmation role of tutela, confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Ley 100/1993 and the 1992 urgency rule remained in force; no health-specific access regulation for refugees or irregular migrants yet (Decreto 2840/2013 came later). Evidence for that period is thin; the rating reflects the general pattern of uncovered irregular migrants and reliance on tutela, not documented 2005 practice."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "By 2010 the Sistema General de Salud applied fully; the tutela doctrine on health for irregular migrants (e.g., T-197 de 2010, cited by the MRD but not read in full) shows the protection works in part via court orders, while routine services for irregular migrants are documented as refused. Practical coverage of non-urgent care for irregular migrants remains limited; confidence medium/low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Before the Venezuelan influx, regular migrants via EPS access and irregular migrants via urgency care plus tutela were the norm. By late 2015 the pre-2016 regime (Decreto 2260? not verified; only general Ley 100 and 1992 urgency rule relied on) — the 2016 decree and the 2017 rule (Resolución 3015 de 2017) came later. Evidence is thin; rating reflects general documented practice of the period."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 412 de 1992 (Por el cual se expide el Decreto Único Reglamentario del Sector Salud? no — decree on urgencias)",
+     "article": "Art. 2",
+     "role": "predecessor",
+     "in_force": "1992-07-04? to 2016-10-09 (compiled/repealed by Decreto 780 de 2016)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 780 de 2016 (Decreto Único Reglamentario del Sector Salud y Protección Social)",
+     "article": "2.5.3.2.2",
+     "role": "cited",
+     "in_force": "2016-10-09 (publ.) to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 100 de 1993 (Sistema General de Seguridad Social en Salud)",
+     "article": "general",
+     "role": "other_in_force",
+     "in_force": "1993-12-23 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1992-07-04",
+     "instrument": "Decreto 412 de 1992",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "Obligates all health providers to provide initial urgency care regardless of socioeconomic capacity — the origin of Article 2.5.3.2.2 of Decreto 780 de 2016.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813",
+     "passage": "Las disposiciones del presente Capítulo se aplicarán a todas las entidades prestatarias de servicios de salud, públicas y privadas. (Art. 1 del Decreto 412 de 1992) / ARTÍCULO 2.5.3.2.2. De la obligatoriedad de la atención inicial de las urgencias. Todas las instituciones que ofrezcan servicios de salud están obligadas a prestar atención inicial de urgencia independientemente de la capacidad socioeconómica de los solicitantes de este servicio. (Art. 2 del Decreto 412 de 1992)"
+    },
+    {
+     "date": "2016-10-09",
+     "instrument": "Decreto 780 de 2016 (Decreto Único Reglamentario del Sector Salud y Protección Social)",
+     "article": "2.5.3.2.2",
+     "kind": "new_instrument",
+     "what_changed": "Compiles Decreto 412 de 1992 and other health decrees; Article 2.5.3.2.2 preserves the urgency-care obligation for all persons regardless of capacity, affirming access to emergency health for every migrant.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813",
+     "passage": "ARTÍCULO 2.5.3.2.2. De la obligatoriedad de la atención inicial de las urgencias. Todas las instituciones que ofrezcan servicios de salud están obligadas a prestar atención inicial de urgencia independientemente de la capacidad socioeconómica de los solicitantes de este servicio. (Art. 2 del Decreto 412 de 1992)"
+    },
+    {
+     "date": "2017-11-15",
+     "instrument": "Resolución 3015 de 2017 (MinSalud)",
+     "article": "general",
+     "kind": "new_instrument",
+     "what_changed": "Extended health coverage/assurances for Venezuelan migrants and refugees (cited by the MRD for 2020); in force from November 2017, inside the window.",
+     "url": "https://www.dejusticia.org/publication/derecho-a-la-atencion-en-salud-para-las-personas-migrantes-en-situacion-irregular-en-colombia-entre-estandares-normativos-y-barreras-practicas/",
+     "passage": "las personas migrantes en situación irregular no pueden acceder a servicios de salud a excepción de las urgencias"
+    },
+    {
+     "date": "2020-06-01",
+     "instrument": "Decreto 064 de 2020",
+     "article": "general",
+     "kind": "new_instrument",
+     "what_changed": "Governs protection of health rights of Venezuelan migrants and refugees (cited by the MRD); entered into force inside 2000-2020 window.",
+     "url": "https://www.dejusticia.org/publication/derecho-a-la-atencion-en-salud-para-las-personas-migrantes-en-situacion-irregular-en-colombia-entre-estandares-normativos-y-barreras-practicas/",
+     "passage": null
+    }
+   ],
+   "repealed_search": "Not the lowest option; not applicable",
+   "rulings": [
+    {
+     "court": "Corte Constitucional (Colombia)",
+     "reference": "T-197 de 2010",
+     "date": "2010",
+     "read_in_full": false,
+     "general_rule": false,
+     "later": "T-705 de 2017; T-210 de 2018; T-298 de 2019; T-246 de 2020; T-496 de 2020 (all post-dating 2010)",
+     "url": null
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Dejusticia — Derecho a la atención en salud para las personas migrantes en situación irregular en Colombia",
+     "url": "https://www.dejusticia.org/publication/derecho-a-la-atencion-en-salud-para-las-personas-migrantes-en-situacion-irregular-en-colombia-entre-estandares-normativos-y-barreras-practicas/",
+     "year": 2021,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "La tutela en Colombia, un salvavidas para la salud de los venezolanos (ConsejedoRedacción/Dejusticia)",
+     "url": "https://consejoderedaccion.org/Especiales/salud-en-el-exilio/tutela-Colombia-salvavida-salud-venezolanos.html",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The pre-2016 version of the health text was reconstructed from the Compilación of Decreto 780 de 2016 (which cites Art. 2 del Decreto 412 de 1992); I did not read the original Decreto 412 text itself. T-197 de 2010 and other tutela rulings cited by the MRD were not read in full and are treated as practice evidence only. Dating of Decreto 412 de 1992's entry into force is approximate (1992).",
+   "sources_opened": [
+    {
+     "title": "Decreto 780 de 2016 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813"
+    },
+    {
+     "title": "Dejusticia — Derecho a la atención en salud para personas migrantes irregulares",
+     "url": "https://www.dejusticia.org/publication/derecho-a-la-atencion-en-salud-para-las-personas-migrantes-en-situacion-irregular-en-colombia-entre-estandares-normativos-y-barreras-practicas/"
+    },
+    {
+     "title": "La tutela en Colombia, salvavidas para salud de los venezolanos",
+     "url": "https://consejoderedaccion.org/Especiales/salud-en-el-exilio/tutela-Colombia-salvavida-salud-venezolanos.html"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 1 Jan 2020 starting answer is consistent with the statute and tutela doctrine, but the citation leans on Decree 780/2016 (2016) plus Resolution 3015/2017 and Decreto 064/2020, all inside the window, and on tutela rulings T-705/2017, T-210/2018, T-298/2019 and T-246/2020 that cannot be verified here; T-197 de 2010 is dated but unread, so the reliance on tutela is indicative only.",
+   "confidence": "low",
+   "notes": "Answer for 1 Jan 2020 kept as given. Protection is certificate of urgency care for everyone + statutory regular-migrant access; irregular access works largely through tutela, not through a direct rule. Practice evidence is thin and concentrated post-2015."
+  },
+  "q123": {
+   "question_id": 123,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Pre-2015 housing-subsidy regime under Ley 3 de 1991 (Sistema Nacional de Vivienda de Interés Social) and its implementing decrees (Decreto 599 de 1991; Ley 546 de 1999 and its successors). Irregular migrants were not eligible for the subsidio familiar de vivienda; regular migrants (foreigners lawfully residing) could apply. Constitution of Colombia art. 51 (right to dignified housing) is general but not specific and had not been used by courts for migrants in this period. Thin practice evidence; confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Same base — Ley 3 de 1991 and its implementing regulations (Ley 546 de 1999 regime) applied. No evidence of programmatic housing subsidies for migrants in 2005; irregular migrants excluded. Confidence low."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Pre-2015 regime, Ley 3 de 1991 with 2000s implementing decrees (Decreto 2620 de 2000; later Decreto 2190 de 2009 regime); subsidio eligibility by ingresos, no migration-status exclusion stated explicitly in codified text but regular status effectively required to demonstrate eligibility; irregular migrants excluded. Practice thin; confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Ley 3 de 1991 and its implementing decrees still applied; Decreto 1077 de 2015 (published 2015-05-26) not yet in force on 1 Jan 2015 — its 2.1.1.6.2.1/2.1.1.6.3.x eligibility rules require ingresos ≤4 SMMLV and hogar common residence; irregular migrants excluded. No Migración-specific housing rule for this period; evidence thin."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitution of Colombia, art. 51 (1991)",
+     "article": "51",
+     "role": "other_in_force",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 3 de 1991 (Sistema Nacional de Vivienda de Interés Social)",
+     "article": "general",
+     "role": "predecessor",
+     "in_force": "1991-08-20 to today (reframed by Decreto 1077 de 2015)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 1077 de 2015 (Sector Vivienda, Ciudad y Territorio)",
+     "article": "2.1.1.6.9.1 (added 2021-07-28)",
+     "role": "cited",
+     "in_force": "2015-05-26 (publ.) to today (section added by Decreto 057 de 2021)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1991-08-20",
+     "instrument": "Ley 3 de 1991",
+     "article": "general",
+     "kind": "enacted",
+     "what_changed": "Creates the Sistema Nacional de Vivienda de Interés Social and the Subsidio Familiar de Vivienda; establishes eligibility by income for households.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1164",
+     "passage": "Crea el Sistema Nacional de Vivienda de Interés Social, establece el subsidio familiar de vivienda y reforma el Instituto de Crédito Territorial ICT."
+    },
+    {
+     "date": "1991-07-01",
+     "instrument": "Decreto 599 de 1991",
+     "article": "general",
+     "kind": "enacted",
+     "what_changed": "Reglamenta el subsidio familiar de vivienda de que trata la Ley 3 de 1991.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1359",
+     "passage": "El subsidio familiar de vivienda de que trata la Ley 3 de 1991 se otorgará a los hogares que carecen de recursos suficientes para obtener una solución…"
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1077 de 2015",
+     "article": "general",
+     "kind": "new_instrument",
+     "what_changed": "Compiles the sector Vivienda into the Decreto Único Reglamentario; the subsidio familiar de vivienda eligibility rules (e.g., ingresos ≤4 SMMLV; hogares postulantes).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+     "passage": "ARTÍCULO 2.1.1.1.1.1.4. Postulantes. Son los hogares que carecen de recursos suficientes para adquirir, construir o mejorar una única solución de vivienda… cuyos ingresos totales mensuales no sean superiores al equivalente a cuatro (4) salarios mínimos legales mensuales vigentes…"
+    },
+    {
+     "date": "2021-07-28",
+     "instrument": "Decreto 057 de 2021",
+     "article": "Art. 10/2.1.1.6.9.1",
+     "kind": "amended",
+     "what_changed": "Adds section 2.1.1.6.9 (conditions for allocation of subsidio to migrant households in arrendamiento modality, post-2020).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+     "passage": "SECCIÓN 9. (Sección, Adicionada por el Art. 10 del Decreto 057 de 2021) CONDICIONES PARA LA ASIGNACIÓN DEL SUBSIDIO FAMILIAR DE VIVIENDA EN LA MODALIDAD DE ARRENDAMIENTO PARA POBLACIÓN MIGRANTE. ARTÍCULO 2.1.1.6.9.1. Aplicación del programa para población migrante…"
+    }
+   ],
+   "repealed_search": "No protection was repealed in the window that existed for all migrants: the subsidio familiar de vivienda pre-2015 regulated eligibility by household income only, without an explicit irregular-migrant exclusion in the text I read; the MRD's own 2020 answer (Yes, but only for certain visa/statuses, regular migrants) appears to rest on the combination of the constitutional right and the income-eligibility of the housing-subsidy regime, not on a Migración-specific housing rule. Irregular migrants have never been eligible under this regime.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Decreto 57 de 2021 — MinVivienda — resolucion reglamentacion",
+     "url": "https://minvivienda.gov.co/system/files/consultasp/resolucion-reglamentacion-dec-057.pdf",
+     "year": 2021,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The pre-2015 housing regime is reconstructed from Ley 3/1991, Decreto 599/1991 and the principles of the 2015 codification, not from a pre-2015 consolidated version that I could not open. No housing-access practice evidence for 2000-2015 could be located; ratings are inferred from the statutory base and general knowledge.",
+   "sources_opened": [
+    {
+     "title": "Ley 3 de 1991",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1164"
+    },
+    {
+     "title": "Decreto 599 de 1991",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1359"
+    },
+    {
+     "title": "Decreto 1077 de 2015 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216"
+    },
+    {
+     "title": "Decreto 057 de 2021 — MinVivienda reglamentacion",
+     "url": "https://minvivienda.gov.co/system/files/consultasp/resolucion-reglamentacion-dec-057.pdf"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 starting answer cites Decree 1077 art. 2.1.1.6.9.1 as modified by Decreto 057 de 2021, but section 2.1.1.6.9 was only added by Decreto 057 de 2021 (July 2021, after 1 Jan 2020), and SU 016 de 2021 likewise post-dates the date. For 1 Jan 2020 the protection rested on Constitución art. 51 plus the general subsidio familiar de vivienda eligibility rules (income-based, not citizenship-based). The MRD answer (Yes, but only for certain visa types/statuses) is still defensible for 2020 (regular migrants eligible; irregular effectively excluded), but its cited provisions are post-dating the date; the concern is for the citation, not the option.",
+   "confidence": "low",
+   "notes": "No practice evidence for 2000-2015 was located; 2015 'Rarely' is inferred. For 2020 the MRD's starting answer is kept; its citation does not match the date."
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 12,
+  "searches": 9,
+  "reads": 3,
+  "out_tokens": 11295,
+  "peak_context": 29424,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 165
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77813",
+   "find": "2.5.3.2.2 | migrantes | venezolanos"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+   "find": "2.1.1.6.9.1 | migrante | extranjero | Venezuela"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+   "find": "2.1.1.6.1.2 | 2.1.1.6.3.2 | requisito | extranjero | hogares migrantes"
+  }
+ ],
+ "searches": [
+  "Decreto 780 de 2016 Colombia artículo 2.5.3.2.2 salud migrantes",
+  "Decreto 1077 de 2015 Colombia 2.1.1.6.9.1 vivienda subsidio familiar extranjeros",
+  "Decreto 1077 de 2015 vivienda sustituye decreto anterior anterior 2014 subsidio familiar vivienda",
+  "Colombia Constitución artículo 51 \"condiciones dignas de habitabilidad\" migrantes",
+  "Decreto 412 de 1992 urgencias salud derogado sustituido Decreto 780 2016",
+  "T-197 de 2010 Corte Constitucional migrante venezolano salud irregular",
+  "Colombia migrantes derecho salud práctica 2010 irregular situación tutela Consejo de Estado",
+  "Colombia migrantes vivienda acceso subsidio familiar vivienda regulares 2015",
+  "subsidio familiar de vivienda creación ley Decreto historia 1990s Colombia"
+ ]
+}

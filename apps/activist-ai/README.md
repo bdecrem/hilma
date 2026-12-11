@@ -152,8 +152,9 @@ waiting. That token can read usage and nothing else, so the web app never needs 
 | Waiting, one caller | `GATEWAY_MAX_QUEUED_PER_CALLER` | 8 | 429 `rate_limit_error`, `Retry-After: 5` |
 | Longest wait for a slot | `GATEWAY_MAX_QUEUE_WAIT_MS` | 120 s | 503 `overloaded_error`, `Retry-After: 10` |
 | Connect (TCP and TLS) | `GATEWAY_CONNECT_TIMEOUT_MS` | 5 s | retried; 504 after three |
-| First byte (response headers) | `GATEWAY_FIRST_BYTE_TIMEOUT_MS` | 300 s | 504, not retried |
-| Total, from getting a slot, all tries | `GATEWAY_TOTAL_TIMEOUT_MS` | 600 s | 504 |
+| First byte (response headers) | `GATEWAY_FIRST_BYTE_TIMEOUT_MS` | 30 min (5 until Dec 7) | 504, not retried. The upstream is asked for a whole reply, so this is when the reply is done; a long file from Inkmini takes more than 5 minutes |
+| Total, from getting a slot, all tries | `GATEWAY_TOTAL_TIMEOUT_MS` | 40 min (10 until Dec 7) | 504 |
+| A streaming caller waiting for a slow reply | `GATEWAY_STREAM_HOLD_MS`, `GATEWAY_STREAM_KEEPALIVE_MS` | 20 s, 15 s | after the hold, its 200 and the stream's headers at once, then a comment line (`: the model is still writing`) every 15 s, then the reply. A failure after that is an error event in the stream (`data: {"error":…}`). Before Dec 7 opencode gave up after 300 s without headers and every reply over five minutes was lost. Log `held: 1` |
 | Reply size from the model server | `GATEWAY_MAX_REPLY_BYTES` | 16 MiB | 502 |
 | A reply cut off at the reply limit with nothing usable (no words, or a tool call cut mid-way) | the caller's `max_tokens` (opencode.jsonc: 16,000 for `general`) | — | one more try with a note (think briefly, write a long file in parts) and, for Ola's own model on our machine, thinking low; cut again: 502 "too long", which the web app counts as a budget problem. Log `length_cuts` (OLA-470, `gateway/replylimit.mjs`) |
 
@@ -2003,6 +2004,33 @@ An unknown command is not sent: the menu says "No such command" and leaves the t
 | `/files` | Shows or hides the files panel (Mac, web), or opens the files list (phone). |
 | `/help` | Lists the commands. |
 
+**Skills as commands.** Eight of Ola's skills are `/` words too, listed after the commands:
+
+| Word | Label | Skill |
+|---|---|---|
+| `/design` | Design a page | designer |
+| `/app` | Design app screens | app-designer |
+| `/sound` | Sound | sound |
+| `/chart` | Chart | chart |
+| `/excel` | Excel file | workbook |
+| `/report` | Report | report |
+| `/quotes` | Quotes from many documents | batch-quotes |
+| `/publish` | Publish | publish |
+
+`/design make a page for our block party` sends the request "Use Ola's designer skill. make a page
+for our block party" on whichever model is chosen beside the composer. That sentence is what the
+workspace plugin `ola-skillcue` recognizes for designer, app-designer and sound
+(`web/test/commands.test.ts` checks it against the plugin). A skill word is a request, not a
+command: with nothing after it nothing is sent and the text stays, and while a run works it waits
+like any other request. The list is `SKILLS` in `web/src/lib/commands.ts`.
+
+**The "+" under the message box (web).** It opens a menu: Add files, then the eight skills, then the
+commands, each with its `/word` faint on the right, the way a Mac menu shows a shortcut. A skill row
+puts its word at the start of the text (replacing a `/word` already there, keeping the rest) and
+puts the cursor at the end; nothing is sent. A command row does what choosing it in the `/` list
+does. The menu opens above the button when it fits, else below, and scrolls when it is taller than
+the room it has.
+
 The command word is never sent to the model as part of the request. The transcript shows the request
 without the command, with the "Claude" mark where it applies. A command is recognized only at the very
 start of the message, as `/` and a word, followed by a space, a line break or the end.
@@ -3026,6 +3054,156 @@ pages in the browser (not their servers); ola-app.cx on the Public Suffix List w
 WebSockets. The app's own sign-in is the app's (Ola does not know its users). Each project's servers
 share its four exec lanes with its files.
 
+## AI in pages Ola builds (2026-12-09)
+
+Bart: "add commands for ... AI features". A page or app Ola builds can answer with AI (a chatbot, a
+summarize button) without a key, a setup step or a question to him: the page posts to `ola/ai/`, an
+address beside itself, and gets Ola's own model's answer. Asking for a chatbot, a summarize
+button or a news page in plain words is enough: AGENTS.md names the `ai` skill in one line and the model
+loads it. (The `/ai` and `/search` commands of the morning were removed the same day, Bart: "if we don't
+need the / commands for that, sure, then remove them"; `ola-skillcue` 2.7.0 has no `/ai` cue. Ola's own
+search in a conversation, `ola-search`, is unchanged.)
+
+The page's side (`skills/ai/SKILL.md`): `fetch('ola/ai/', {method: 'POST', body: JSON.stringify({system?, prompt})})`
+or `{system?, messages: [{role, content}…]}`, answered `{text}`; an error is `{message}`, a sentence for the
+visitor, with 429 (a limit) or 503 (busy, `Retry-After: 30`). The end slash matters: sites.ola.cx
+redirects `…/ola/ai` to `…/ola/ai/` (`trailingSlash`) before any rewrite, and a page's fetch fails on that
+redirect (seen in Chromium and WebKit, Dec 9).
+
+Where `ola/ai` answers (the app server, `frontdesk/pageai.mjs`):
+
+| Where the page is | Address | Counted as |
+|---|---|---|
+| Preview (Open, `/v/<grant>/…`) | `<origin>/v/<grant>/…/ola/ai` (same origin, allowed by the preview's CSP) | the project |
+| The project's own address (ola-app.cx) | `<slug>.ola-app.cx/…/ola/ai`, after the access cookie | the project |
+| Published (sites.ola.cx) | `sites.ola.cx/<name>/…/ola/ai`, a rewrite in the `ola-sites` vercel.json (`sites.mjs aiRewrites`) to `<OLA_FD_ORIGIN>/ola/ai/site/<name>`; answered only while the site is published | the site |
+| The Mac or iPhone app's page view (`ola-page://project/…`, a cloud project) | `ola-page://project/…/ola/ai/`, which the app's scheme handler (`apple/Shared/PageScheme.swift`) passes on as the signed-in device to `POST /api/device/w/<project>/api/page-ai` | the project |
+
+In the apps the page view still reads nothing but the project's files; a POST to `ola/ai/` is the one
+call that leaves, and only for a project the person is in (anyone else 404, no pass 401). The answer,
+its status and `Retry-After` reach the page as they are, so busy and the limits read as on the web;
+an app server out of reach is busy ("The AI could not answer just now…"). A project that runs on the
+person's own Mac has no `ola/ai` (the skill's `ola/mac` says so): the page gets 501 at once, "AI in
+this page works when the project is in Ola's cloud. This project is on this Mac." A page published
+from the test server is sent to the Studio's address, which does not know it (404).
+
+The call: the app server is the gateway caller `pages` (a `pages:<token>` line it adds to the gateway's
+tokens file at start, mode 600; ws.mjs keeps lines that are not a workspace's). The gateway lets that
+caller only `POST /v1/chat/completions` on `general` (Ola's own model on the Studio, never a hosted or
+outside one), no tools, `reasoning_effort: none`, `max_tokens` cut to 1,024, a body under 64 KiB, no
+notes, no backup. Page calls are their own line in the queue: one at a time, only when no request of a
+person is in flight or waiting (the model server answers one request at a time), at most 4 waiting and
+10 s of wait, then busy; and a person's request that arrives while a page call runs stops it (the page
+hears busy, the person is served at once). Settings `GATEWAY_PAGES_INFLIGHT`, `_QUEUED`, `_WAIT_MS`,
+`_MAX_TOKENS`, `_MAX_BODY_BYTES`.
+
+Limits, defaults in `LIMITS` in `frontdesk/pageai.mjs` (the three counts can be set with
+`OLA_FD_PAGE_AI_PER_PAGE_DAY`, `_PER_ADDRESS_MINUTE`, `_PER_ADDRESS_DAY`): 300 answers a page a day,
+6 a minute and 60 a day for one visitor address, 12,000 characters in, 24 messages, 800 tokens out,
+2 minutes. Only counts are kept (`page_ai_counts`: day, `page:<slug or site>` or `ip:<keyed hash>`, n),
+never what was asked or answered; a refused or failed call is not counted against the page.
+With the TLS front's site-wide passcode on (`OLA_TLS_GATE=1`, off on the Studio and the mini) these
+calls would be refused without it: the gate lets only GET and HEAD under `/v/` through.
+
+Checks: `gateway/test.mjs` "pages" (caps, one at a time, a person first, a person stops a page call,
+busy after the wait), `frontdesk/test/pageai.test.mjs`, `frontdesk/test/pageai-device.test.mjs` (the
+apps' route: who may ask, the caps), `apple/OlaKit` `PageAITests`, and `frontdesk/check.mjs` "AI in pages Ola
+builds" (a page in the preview and on its own address gets an answer, the day's cap and the length
+cap refuse in the page's words).
+
+## iPhone apps, made on the person's Mac (experimental) (2026-12-09)
+
+Bart: "let's try it. add experimental support for this in the macos app. and then make sure we have
+xcode/simulator installed here and let's try to make something". In the Mac app, with the project on
+this Mac ("On this Mac", or `ola` in a terminal), "make an iPhone app that ..." gets a real SwiftUI app:
+Ola writes it in the project folder from a template, builds it for the iPhone simulator with Xcode's
+command-line tools, fixes its own compile errors, runs it in a simulator, and answers with one line and
+a screenshot, which the conversation shows under the answer (the usual pictures-Ola-made rule,
+`TurnPictures`; the file is `<App>/screenshots/screen-<n>.png` in the project, a new number each run, so
+an earlier answer keeps its own picture). "Make the button bigger" edits and runs again (a new
+screenshot); "open it in the simulator" shows the Simulator app on that device for the person to click
+through. Experimental: nothing in the apps says so.
+
+- **The skill**, `skills/iphone-app/` (Mac only: `ola/cloud: no`): `SKILL.md` (short, one worked
+  example, the four common Swift errors), `assets/template/` (a hand-written Xcode project, objectVersion
+  77, whose `Sources` folder is a synchronized group, so every `.swift` file the model writes there is
+  built without touching the project; iOS 17, iPhone only, `ENABLE_DEBUG_DYLIB=NO` because Xcode 27
+  beta debug-dylib stubs open black; a shared scheme `App`), and `scripts/ola-ios.sh`, which the model
+  runs as `bash <skills>/iphone-app/scripts/ola-ios.sh <step> <Folder>`:
+  `check` (macOS, Xcode not only the command-line tools, its license, an iOS simulator runtime and an
+  iPhone device, 3 GB free; each missing piece is one sentence with what to install, exit 2), `new "Name"`
+  (the folder `Name` without spaces, bundle id `cx.ola.myapps.<name>`), `build` (xcodebuild, generic iOS
+  Simulator destination, arm64; on failure the first five `error:` lines as `Sources/File.swift:LINE:
+  message` with the line of code under each, nothing else), `run` (build, the simulator: an iPhone
+  already booted, else the one used last, else an iPhone of the newest iOS runtime, booted with `simctl
+  boot` + `bootstatus`, no Simulator window; status bar at 9:41; install, launch, 4 s, a check that it did
+  not crash, the screenshot), `open` (`open -a Simulator` on that device), `phone` (below). Build files go
+  to `$TMPDIR/ola-ios/<hash of the folder>`, wiped before each build; intermediates are removed after one.
+  It never downloads a runtime, never quits or restarts anything, and leaves the simulator booted.
+- **The standing instructions** (Mac only): the abilities list (`evals/asks/abilities.json`, ability
+  `iphone-app`) tells the local runtime to load the skill; `AgentNotes.skills` names it ("`iphone-app`
+  for a real iPhone app", and "no skill for ... a web app" instead of "an app"). In the cloud the same
+  list puts real iPhone apps among what is not offered (made in the Ola Mac app with the project on
+  that Mac; a web app that works on an iPhone instead), and the system config denies the skill by ID
+  (`workspace/opencode-system.jsonc`; `skills/check.py` requires a skill with `ola/cloud: no` to be
+  denied there and to have `ola/evals: none`). Image 2.4.2-41.
+- **Permissions**: nothing new. Under Lots of permissions the app answers shell steps itself, so build,
+  simulator and screenshot commands go ahead; the skill's path is inside the allowed skills folder.
+- **Put it on my phone** (`ola-ios.sh phone Folder [TEAM]`): the Team ID from Xcode's accounts
+  (`defaults read com.apple.dt.Xcode IDEProvisioningTeamByIdentifier`, then `IDEProvisioningTeams`); with
+  more than one, Ola asks once which; none: sign in to Xcode, Settings, Accounts. The bundle id gets the
+  team appended, `xcodebuild -allowProvisioningUpdates DEVELOPMENT_TEAM=…` for `generic/platform=iOS`,
+  then `devicectl device install app` and `process launch` on the first connected iPhone. **Never tried**:
+  no phone was touched when it was built.
+- **Checks**: `python3 skills/iphone-app/tests/test_iphone_app.py` (template, `new`, the error filter
+  against a fake xcodebuild, and off a Mac the one sentence; runs in the image too); on a Mac
+  `OLA_IOS_BUILD=1` builds the template and a broken copy for real.
+- **The try** (Dec 9, the built Mac app's own engine through `ola run` in a scratch folder with made-up
+  notes, Ola's own model through the account's door; the app's support folder kept apart with
+  `OLA_SUPPORT_DIR`; the model call used the saved Ola sign-in on this Mac, read only): the first request ("make an iPhone app with a list of made-up tenant repair requests; tapping one shows its
+  details and a Done button") built and ran on the first `run`, 0 compile-fix rounds, 1 min 58 s from the
+  command to the answer (`check`, `new`, one file written, `run`), no question to the person: seven requests
+  with unit, category and date, a Done button that marks one done and ticks it in the list. The follow-up in
+  the same conversation (`ola -c`, "make the Done button bigger") took 42 s, built at once and made
+  `screen-2.png`. Screenshots and the app's source: `~/Desktop/Ola/iphone-app-try/`. Weak: the screenshot is
+  always the first screen, so a change on the details screen does not show in it (the skill now says so in
+  one sentence and points to "open it in the simulator"); `open` and `phone` were not run (one would put a
+  window on Bart's screen, the other touch his iPhone).
+- **Disk**: booting an iPhone simulator the first time can add a few GB to
+  `~/Library/Developer/CoreSimulator/Devices/<id>`; a build of a small app is about 100 MB in
+  `$TMPDIR/ola-ios`. XCUITest hangs on Xcode 27 beta: the skill never uses it.
+
+## Web search in pages Ola builds (2026-12-09)
+
+Bart's request was that apps Ola builds can call web search and AI; only AI was built at first, and a
+"Rivian news" page with a refresh button called a search address that did not exist ("Load failed").
+Asked to fix it, Ola asked him "Why did it fail, and what do you want me to do?" with two technical
+choices. Now a page posts `{q, count?}` to `ola/search/` beside itself and gets
+`{"results": [{title, url, snippet, date}]}` (date: the search's own age of the result, or null) from
+the same search Ola uses (Brave, through the gateway's `/web/search`).
+
+- **Where it answers**: exactly where `ola/ai/` does (the table above): the preview (`/v/<grant>/…/ola/search/`),
+  a project's own address (`<project>.ola-app.cx/…/ola/search/`), a published page (sites.ola.cx's
+  rewrite `…/ola/search/` → `<app server>/ola/search/site/<name>`, in the one `vercel.json` written at
+  every publish, so a site gets it at the next publish by anyone), and the Mac and iPhone apps' page view
+  (the scheme handler passes it to `POST /api/device/w/<project>/api/page-search`).
+- **The gate** (`frontdesk/pagesearch.mjs`, `LIMITS`, one place): 100 searches a page a day, 3 a minute
+  and 20 a day per visitor address, 200 characters a query, 1 to 10 results; counted before the call
+  (a search costs whether or not it returns), counts only, in `page_ai_counts` under `search:page:` and
+  `search:ip:<keyed hash>`; nothing a page sends is logged. Environment: `OLA_FD_PAGE_SEARCH_PER_PAGE_DAY`,
+  `_PER_ADDRESS_MINUTE`, `_PER_ADDRESS_DAY`.
+- **The gateway**: the app server's caller `pages` may use `/web/search` (not fetch, not lookup) with no
+  project's grant (`web.mjs grantFor`); its weekly and per-minute web caps still hold for all pages
+  together, and up to 4 at once. A search never waits behind the model queue.
+- **Teaching Ola**: the `ai` skill 4 (`searchOla`, the news-with-refresh recipe: search on load and on
+  Refresh, then `askOla` for a digest if wanted; 5: never mention its own look's error line), named in AGENTS.md's skills line. AGENTS.md also says:
+  when something Ola built fails, Ola finds the cause and fixes it; it never asks the person why it failed
+  or to choose between technical ways of building it. Image 2.4.2-40. Live try (Dec 9, a made-up admin, no command):
+  "Make a small page with the latest news about community gardens, with a refresh button", then "publish it":
+  no question from Ola, the published page loaded results and Refresh searched again (both POSTs 200).
+- Checks: `frontdesk/test/pagesearch.test.mjs` (a search answers; the caps refuse; bad input and busy),
+  the gateway test "pages (web search …)", OlaKit `PageAITests.testTheSearchAddressGoesToPageSearch`.
+
 ## Publish: pages on the public web (2026-11-19, OLA-209)
 
 Bart: "users will want to publish stuff, 'for real'. so we should help with that." In the **cloud
@@ -3156,6 +3334,27 @@ that was open; it is not changed. Tests:
 `publish-third-page` (two pages published, each in its own conversation, then a third with a new
 word; `separate: true` in `cases.json`).
 
+**Under Lots of permissions a publish goes ahead with no question (2026-12-09).** Bart: "i have Lots
+of permissions toggled on but each time i say publish it, i'm asked to give permission again - fix
+that (on all 3 apps)". The model is the web search's (below, "Web search and downloads"): the session
+rules still make opencode ask for `ola-publish` (`publishRules`, both modes), and the app server's
+event watcher (`workspaces.mjs`) hands the ask to `server.mjs onPublishAsk` with the person whose
+request is running when the conversation is under Lots (its switch from memory, or read from the
+conversation's `metadata.autonomy` after a restart). Then `chatpublish.mjs goAhead` does exactly
+what the person's yes does (owner only, the fresh check, `--files` must be the list that would go,
+the audit row `site_published`/`site_updated`/`site_unpublished` with the person as actor) and
+answers opencode "once"; the command prints the address. A take-down (`ola-publish unpublish`) goes
+the same way. Under "Ask before each step" nothing changed: the card, the yes. The clients keep the
+card away while the server answers: the website holds a publish ask back 4 s under Lots
+(`ApprovalSheet.tsx shownApproval`, also the drawer and the "waiting for your yes" line), the Mac and
+iPhone apps through `PermissionSettings.goesAhead` (no longer excludes publishing; the cloud store
+shows the card only if it still waits after `serverGrace`, 4 s; "On this Mac" the app answers the
+Mac's own `ola-publish publish|unpublish` itself). The big build's start (`ola-build start`) still
+asks under Lots: its card carries the plan. The `publish` skill 12 and the abilities line say the
+same to Ola (never mention a card). Checks: `frontdesk/test/publish-lots.test.mjs` (Lots: handed on
+with the person, published, opencode told once, audited; Ask: handed on with nobody), OlaKit
+`PermissionsTests.testPublishingGoesAheadUnderLots`.
+
 **"Live" means every reader gets the new page (OLA-302, 2026-11-21).** After "publish it again"
 the check of the address saw one fresh copy and Ola said the new words were live; a reader's three
 fetches over the next 12 s still got the old page (a cache HIT on another of the host's edge
@@ -3222,9 +3421,9 @@ them, `apple/README.md` "Publish to Ola's address"): `ola-publish preview|publis
 talks to the app's model door with the door's key, exactly as `ola-search` does, and the door adds
 the device's pass and forwards `sites…` to `/api/device/sites…` (`AccountAPI.gateway`). The agent
 never holds the pass. Without the door (not signed in, or Bart's pasted setup through the machine's
-forwarder) it sends nothing and says how to sign in. `ola-publish publish` and `unpublish` always ask
-the person, "Lots of permissions" or not (`PermissionSettings.alwaysAsks` in the app, `ask` rules in
-the config for `ola`), on top of the skill's own question. The skill (`skills/publish`, version 2)
+forwarder) it sends nothing and says how to sign in. `ola-publish publish` and `unpublish` ask the
+person under "Ask before each step" (`ask` rules in the config for `ola`); under Lots the app answers
+them itself since 2026-12-09 (`PermissionSettings.goesAhead`). The skill (`skills/publish`, version 2)
 offers Ola's address or GitHub and Vercel, and asks which only when the request does not say.
 
 **Checks.** `frontdesk/test/sites-device.test.mjs` (run by `frontdesk/check.mjs`, with

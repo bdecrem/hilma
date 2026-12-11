@@ -1,0 +1,464 @@
+{
+ "name": "back2000-chile-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Rarely",
+     "basis": "Decreto 5142 art. 2 (1960, unchanged in substance) requires renunciation of origin nationality; constitution art. 10 (1980 Constitution, as amended, no renunciation requirement) grants carta de nacionalización with renunciation. The only conditional exception is the 1958 Spain convention (not re-read in full). No practice evidence found for 2000; thin."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Rarely",
+     "basis": "Same legal position; Spain convention continued in force (1958). No practice evidence found for 2005; thin."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Rarely",
+     "basis": "Same legal position. Ley 20.888 (2016) had not yet amended Decreto 5142 art. 2; no practice evidence found for 2010; thin."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No, no migrants may obtain dual nationality by retaining their nationality of origin",
+     "implementation": "Rarely",
+     "basis": "Same legal position 2000-2015. Ley 20.888 amended art. 2 in 2016 (18-year age) but did not change the renunciation rule. No documented practice found for 2015; thin."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 10 (current text, justia reading; original 1980 wording not fully read this session)",
+     "role": "cited",
+     "in_force": "1980-09-11 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 5.142 (13-OCT-1960, Ministerio del Interior)",
+     "article": "Art. 2",
+     "role": "cited",
+     "in_force": "1960-10-29 to today (last amend in 2016)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 5.142 (13-OCT-1960)",
+     "article": "Art. 2 (original 1960 wording: 21 to 18 years age, residencia 5 años, renunciation)",
+     "role": "predecessor",
+     "in_force": "1960-10-29 to 2016-01-08",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Convenio de doble nacionalidad entre Chile y España (1958, ratified by Decreto 569)",
+     "article": "n/a",
+     "role": "other_in_force",
+     "in_force": "1958 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1960-10-13",
+     "instrument": "Decreto 5.142 (13-OCT-1960, Ministerio del Interior)",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "Created the grounded renunciation requirement: carta de nacionalización required the foreigner to renounce origin nationality.",
+     "passage": "Artículo 2.o: Podrá otorgarse carta de nacionalización a los extranjeros que hayan cumplido 18 años de edad, que tengan más de cinco años de residencia en el territorio de la República y que sean titulares del permiso de permanencia definitiva. Será requisito para la concesión de la carta de nacionalización que el extranjero renuncie a su nacionalidad de origen o a cualquier otra adquirida o que pudiere corresponderle.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=2022-02-12"
+    },
+    {
+     "date": "2016-01-08",
+     "instrument": "Ley 20.888 (D.O. 08.01.2016), Art. Único N° 1, modifying Decreto 5.142 art. 2",
+     "article": "Art. 2",
+     "kind": "amended",
+     "what_changed": "Lowered the age to 18 and made 'permiso de permanencia definitiva' a requirement; kept the renunciation requirement unchanged.",
+     "passage": "ley 20888Art. Único N° 1 a) D.O. 08.01.2016",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=2022-02-12"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Decreto 5142 art. 2 was read via the current LeyChile print page (idVersion=2022-02-12) and the original 1960 print page (idVersion=1960-10-29); the current text is unchanged in renunciation. The Spain-Chile dual-nationality convention (1958) is cited in the MRD's citation but was not read in full in this session. Constitution art. 10 was read only in its current text (Justia), and the original 1980 wording (which required renunciation) could not be confirmed this session. Practice evidence: none found.",
+   "sources_opened": [
+    {
+     "title": "Decreto 5142 LeyChile nav",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444"
+    },
+    {
+     "title": "Decreto 5142 current print page (2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=2022-02-12"
+    },
+    {
+     "title": "Decreto 5142 1960 print page",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=1960-10-29"
+    },
+    {
+     "title": "Constitución art. 10 (Justia)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's own citation acknowledges the 1958 Chile-Spain dual-nationality convention exception, but still codes 'No'. In truth the protection is conditional on country of origin (only Spanish nationals can retain their nationality of origin); the honest option is 'Conditional, depending on the country of origin or some other consideration'. Also, the citation's reference to 'Constitución Política art 10' as requiring renunciation is imprecise: the renunciation requirement comes from Decreto 5.142 art. 2, not from the current constitution (art. 10 requires opting for Chilean nationality, with no renunciation clause in the current text).",
+   "confidence": "medium",
+   "notes": "Dual nationality remains unavailable to ordinary migrants through career-long period 2000-2020. Spain-Chile convention is a narrow exception and is undocumented here."
+  },
+  "q133": {
+   "question_id": 133,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes",
+     "basis": "1998 extraordinary regularization process was in place (both 1998 and 2007-2008 processes documented); DL 1.094 art. 81 contemplated regularización of irregular stay. Practice evidence: 1998 process; the 2007-2008 process documented elsewhere."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Rarely",
+     "basis": "No extraordinary regularization between 1998 and 2007-2008; DL 1.094 arts 81/91 continued to contemplate regularización. Practice thin; 2000-2005 window shows no mas process."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes",
+     "basis": "2007-2008 extraordinary regularización process (Nov 2007 - Feb 2008, ~20,000+ beneficiaries) was completed; Ley 20.430 (refugees) in force. Publicly documented."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+     "implementation": "Sometimes",
+     "basis": "No extraordinarily broad process between 2008 and 2018. 2007-2008 process documented; 2010-2015 window has no new mas process documented."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (14-JUL-1975, Ministerio del Interior)",
+     "article": "Art. 81",
+     "role": "cited",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (14-JUL-1975)",
+     "article": "Art. 91",
+     "role": "cited",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (14-JUL-1975)",
+     "article": "Art. 81",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (14-JUN-1984, Ministerio del Interior)",
+     "article": "arts. on regularización of stay",
+     "role": "other_in_force",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-14",
+     "instrument": "Decreto Ley 1.094 (19-JUL-1975, Ministerio del Interior)",
+     "article": "Art. 81",
+     "kind": "enacted",
+     "what_changed": "Established control of irregulariy-staying foreigners, who are transferred while their stay is regularized or sanctions imposed.",
+     "passage": "Artículo 81.- Los extranjeros que ingresaren al territorio nacional sin dar cumplimiento a las exigencias y condiciones prescritas en el presente decreto ley, no observaren sus prohibiciones o continuaren permaneciendo en Chile no obstante haberse vencido sus respectivos permisos, serán sujetos al control inmediato de las autoridades y podrán ser trasladados a un lugar habitado del territorio de la República, mientras se regulariza su estada o se dispone la aplicación de las sanciones correspondientes.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2011-04-15"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (15-ABR-2010, Ministerio del Interior; Subsecretaría del Interior)",
+     "article": "art. 8 (not read; DL 1094 version table)",
+     "kind": "amended",
+     "what_changed": "Ley 20.430 repealed DL 1094 provisions relating to refugees (from 15-ABR-2010 per the LeyChile version table).",
+     "passage": "NOTA Núm. 1.094.- Vistos: Lo dispuesto en los decretos leyes N.os 1 y 128, de 1973, y 527, de 1974, La Junta de Gobierno ha acordado dictar el siguiente Decreto ley: NOTA El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (08-ABR-2011, Ministerio del Interior y Seguridad Pública)",
+     "article": "multiple",
+     "kind": "amended",
+     "what_changed": "Ley 20.507 modified DL 1094 (trafficking and smuggling); specific article not read.",
+     "passage": null,
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "date": "2002-05-31",
+     "instrument": "(not read — LeyChile version table only)",
+     "article": "multiple",
+     "kind": "amended",
+     "what_changed": "Version transition in DL 1094 around 31-MAY-2002 (LeyChile version table); the amending instrument was not read in this session.",
+     "passage": "Intermedio De 31-MAY-2002 Comparar 31-MAY-2002 14-ABR-2010 LEY 20430 MINISTERIO DEL INTERIOR; SUBSECRETARÍA DEL INTERIOR 15-ABR-2010",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "1998 y 2007: Así fueron las otras regulaciones migratorias masivas en Chile",
+     "url": "https://eldesconcierto.cl/2018/04/23/1998-y-2007-asi-fueron-las-otras-regulaciones-migratorias-masivas-en-chile",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2000"
+    },
+    {
+     "title": "20 mil extranjeros ilegales podrán regularizar su situación en Chile",
+     "url": "https://www.emol.com/noticias/nacional/2007/10/22/279358/veinte-mil-extranjeros-ilegales-podran-regularizar-su-situacion-en-chile.html",
+     "year": 2007,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2005"
+    },
+    {
+     "title": "INFORME ASESORÍA EXTERNA FEBRERO 2025 — 2007-2008 mas regularización",
+     "url": "https://camara.cl/verDoc.aspx?prmTipo=DOCASEEXTERNA&prmId=16079",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DL 1.094 text in force on 2000-01-01 and 2010-01-01 read via LeyChile print pages (idVersion=2000-01-01 and 2011-04-15); articles 81 and 91 identical in both. The 31-MAY-2002 version transition's amending law was not read. 2018 regularization process (Resolución Exenta 1.965 de 2018) documented only via Interior documents, not in full.",
+   "sources_opened": [
+    {
+     "title": "DL 1094 LeyChile nav",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "DL 1094 2011-04-15 print page",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2011-04-15"
+    },
+    {
+     "title": "DL 1094 2000-01-01 print page",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2000-01-01"
+    },
+    {
+     "title": "DL 597 LeyChile nav",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516"
+    },
+    {
+     "title": "1998 and 2007 regularización article",
+     "url": "https://eldesconcierto.cl/2018/04/23/1998-y-2007-asi-fueron-las-otras-regulaciones-migratorias-masivas-en-chile"
+    },
+    {
+     "title": "Emol 2007 regularización article",
+     "url": "https://www.emol.com/noticias/nacional/2007/10/22/279358/veinte-mil-extranjeros-ilegales-podran-regularizar-su-situacion-en-chile.html"
+    }
+   ],
+   "starting_answer_concern": "The MRD's own citation (2023 answer) says 'No protection of this right as of January 1, 2023' but cites Ley 21.325 arts. 69 and 155 No. 8 (2021) — which is why the 2020 answer correctly rests on DL 1.094 arts. 81 and 91. The 2020 starting answer 'Yes' is kept; no event between 2000 and 2020 repealed the DL 1.094 path.",
+   "confidence": "medium",
+   "notes": "The 2023 MRD answer flips to 'No', citing Ley 21.325; the 2020 answer 'Yes' correctly pre-dates that. Implementation improved in the 2007-2008 and 2018 extraordinary processes (and in 1998), then froze by 2020."
+  },
+  "q137": {
+   "question_id": 137,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No statutory provision guaranteeing citizenship to stateless migrants in 2000; only art. 10 (option for children of diplomats/transeúntes to opt for Chilean nationality) and Decreto 5.142 art. 10 (declaration of option at age 21). Implementation not documentable; no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same position in 2005; only the constitutional option path (art. 10), not automatic. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same in 2010 (Ley 20.430 refugees reg. unaffected for citizenship). No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same in 2015 (before Ley 20.888 amendments). No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (11-ABR-2021, Ministerio del Interior y Seguridad Pública)",
+     "article": "Art. 173",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 10",
+     "role": "other_in_force",
+     "in_force": "1980 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (19-JUL-1975)",
+     "article": "n/a",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2021-04-11",
+     "instrument": "Ley 21.325 (20-ABR-2021, Ministerio del Interior y Seguridad Pública)",
+     "article": "Art. 173",
+     "kind": "new_instrument",
+     "what_changed": "Introduced automatic citizenship-by-birth for children in art. 10 num. 1 exceptions who would otherwise be stateless (not in 2000-2020 window).",
+     "passage": "Artículo 173.- Prevención de la apatridia. Para efectos de esta ley, se entenderá por extranjero transeúnte a aquella persona que se encuentra de paso en el territorio nacional, sin intenciones de establecerse en él y que se encuentre en alguna de las subcategorías migratorias de permanencia transitoria... Cualquier persona nacida en el territorio nacional que se encontrare en alguna de las excepciones del numeral 1 del artículo 10 de la Constitución Política que de otro modo fuese apátrida, será considerada como chilena por nacimiento.",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2022-02-12"
+    }
+   ],
+   "repealed_search": "Checked DL 1.094 (1975-2022), its reglamento (Decreto Supremo 597, 1984), and the constitution's pre-2021 text for any provision granting citizenship to stateless migrants: found none. DL 1.094 contains no statelessness/citizenship provision (its arts 81/91 address control/regularización of irregular stay). The 1980 Constitution art. 10 num. 1 already grants children of diplomats and transeúntes an OPTION to acquire Chilean nationality — but that is a right of opting, not a guarantee of citizenship for stateless persons. Ley 20.430 (2010) deals with refugees, not citizenship.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 21.325 art. 173 was read at its 2022-02-12 version (current). The 2000-2020 constitutional text (art. 10) was not read at that date; only the current Justia text is reproduced. No practice evidence found for any date; implementation is rated Does Not Apply.",
+   "sources_opened": [
+    {
+     "title": "Ley 21325 nav",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21325 2022 print page",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2022-02-12"
+    },
+    {
+     "title": "Constitución art. 10 (Justia)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "title": "DL 1094 LeyChile nav",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 starting answer ('No') cites Ley 21325 art. 173 — a provision that entered into force in 2021-02, 16+ months after 1 Jan 2020. This is anachronistic. The real 2000-2020 text consists of constitution art. 10 (option path) and Decreto 5.142 art. 10 (declaration of option), plus DL 1.094's silence. A 2023 answer 'Yes' would then correctly rest on art. 173; the 2020 answer keeps its own date correct. The 2023 MRD implementation rating 'Usually; Effectively Never' remains undocumented.",
+   "confidence": "medium",
+   "notes": "Change is a 2021 event outside the 2000-2020 window (Ley 21.325 art. 173). For 2000-2020 the answer 'No' holds; no practice evidence for any date."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 28,
+  "searches": 10,
+  "reads": 18,
+  "out_tokens": 18262,
+  "peak_context": 35085,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 354
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=4042",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 81 | Artículo 91"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2011-04-15",
+   "find": "Artículo 81 | Artículo 91"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2000-01-01",
+   "find": "Artículo 81 | Artículo 91"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 173"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/173.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idVersion=2022-02-12",
+   "find": "173"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+   "find": "Artículo 5"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/7963771.pdf",
+   "find": "renuncia"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=1960-10-29",
+   "find": "renuncia|optar"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=1960-10-29",
+   "find": "optar por la nacionalidad chilena"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=1960-10-29",
+   "find": "renunci"
+  },
+  {
+   "url": "https://www.bcn.cl/obtienearchivo?id=recursoslegales/10221.3/422/1/HLArt10CPR.pdf",
+   "find": null
+  },
+  {
+   "url": "https://leyes-cl.com/constitucion_politica_de_chile/10.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.camara.cl/camara/doc/leyes_normas/constitucion_politica.pdf",
+   "find": "Artículo 10"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+   "find": "Artículo 10"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=19444&idVersion=2022-02-12",
+   "find": "Artículo 2"
+  }
+ ],
+ "searches": [
+  "Chile Constitución Política artículo 10 nacionalidad extranjeros renuncia nacionalidad",
+  "Chile Decreto 5.142 1960 nacionalidad extranjeros",
+  "LeyChile Decreto Ley 1094 1975 art 81 91 regularización",
+  "Ley 21.325 artículo 173 apátridas nacionalidad Chile",
+  "Chile España acuerdo doble nacionalidad 2002",
+  "Ley 20.414 reforma constitucional artículo 10 nacionalidad",
+  "Reforma constitucional artículo 10 nacionalidad 2010 Ley 20.414",
+  "Chile proceso de regularización extranjeros irregulares 2007 2008",
+  "Chile 2018 proceso regularización extranjeros decreto",
+  "Decreto Supremo 597 1984 reglamento Decreto Ley 1094 regularización estada"
+ ]
+}

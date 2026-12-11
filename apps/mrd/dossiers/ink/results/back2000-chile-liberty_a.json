@@ -1,0 +1,508 @@
+{
+ "name": "back2000-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "starting_answer_concern": "The MRD's 2020 starting answer ('No') cites Law 21.325 article 134, which was not in force in 2020 (Ley 21.325 was published 20-ABR-2021 and took effect 12-FEB-2022). The correct predecessor is, in substance, DL 1.094 arts. 81-90 (1983/2002/2010/2011 versions) plus DS 597/1984, which likewise lack a consular-communication right. The 2023 answer ('Yes') correctly rests on Art. 134, which is out of scope for both the 2020 answer and this task. A further nuance: Chile ratified the Vienna Convention on Consular Relations (1963) via Decreto 709/1968 (a ministerial approval, not an incorporating statute), so the right exists in international law but not as a specific statutory obligation; the MRD's 'No' is consistent with that approach.",
+   "notes": "Protection answer 'No' unchanged throughout 2000-2020. Vienna Convention (1963) ratified 1968 (Decreto 709), not counted here because no statute incorporates it expressly and the MRD's 2020 coding does not count treaties without a statute. For 2020 the MRD's own citation is a provision out of scope (see starting_answer_concern). The MRD's 2023 'Yes' rests on Art. 134 of Ley 21.325 (in force 2022), not on law in force 2020.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "DL 1.094 arts. 81-90 (1983-10-26 version, read) contain no right for detained/expelled migrants to communicate with consular officials. DS 597/1984 not fully read (ToC only). No practice evidence in 2000; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime; 31-MAY-2002 version of arts. 81-90 read (no consular guarantee). No dated practice evidence for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (15-ABR-2010 version of arts. 81-90 read). Practice evidence (scielo 2020 article) covers expulsion/detention amparos (2008-2018), not consular communication specifically; no documented practice of consular access relied on."
+    },
+    {
+     "date": "2015-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (08-ABR-2011 version of arts. 81-90 read). No dated practice evidence on consular communication for 2015; the 2013 Cuartel Borgoño Corte Suprema decision (17 detainees) concerns detention legality, not consular access."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (Ministerio del Interior) — DL 1.094/1975",
+     "article": "Arts. 84, 86, 89, 90 (medidas de traslado y expulsión)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Ley 1.094 (Ministerio del Interior) — DL 1.094/1975",
+     "article": "Decreto Supremo 597 (1984), Título VII, Párrafo 3 (arts. 164-176)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (Ministerio del Interior y Seguridad Pública)",
+     "article": "Article 134 (Ejecución de la medida de expulsión)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 709 (Ministerio de Relaciones Exteriores, 05-MAR-1968)",
+     "article": "Aprueba Convención de Viena sobre Relaciones Consulares",
+     "role": "other_in_force",
+     "in_force": "1968-03-05 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.476 (Ministerio del Interior)",
+     "article": "DL 1.094 (Arts. 38, 40, 40 BIS per portal markings)",
+     "kind": "amended",
+     "passage": "5.- Historia de la Ley N° 19.476",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Amended DL 1.094 (intermedio version from 31-MAY-2002); articles on refugees, residence and deportation were re-marked with Ley 19.476. The transformative articles 84-90 were not changed by it."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (Ministerio del Interior y Subsecretaría del Interior)",
+     "article": "Art. 49 (derogación)",
+     "kind": "amended",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Derogated in the refugees context all DL 1.094 provisions covering refugees (regime replaced by Ley 20.430); not the detention/expulsion articles."
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 (Ministerio del Interior y Seguridad Pública)",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "passage": "2.- Historia de la Ley N° 20.507",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Amended DL 1.094 (trafficking/smuggling), creating the intermedio version 08-ABR-2011 to 11-FEB-2022; arts. 81-90 unchanged."
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 (Ministerio del Interior y Seguridad Pública)",
+     "article": "Art. 134 (Ejecución de la medida de expulsión)",
+     "kind": "replaced",
+     "passage": "Artículo 134.- Ejecución de la medida de expulsión. Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad... En ningún caso se aplicará esta medida a niños, niñas o adolescentes. Los extranjeros privados de libertad ... tendrán derecho a: ... 4. Comunicarse con su representante consular...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380",
+     "what_changed": "Replaced DL 1.094 (and DS 597) with Ley 21.325, published 20-ABR-2021 and in force 12-FEB-2022; Art. 134 (2022 version) is where consular-communication and child-detention guarantees first appear."
+    }
+   ],
+   "repealed_search": "Searched for any pre-2020 protection that was repealed or narrowed before 2020: the original 1975 DL 1.094 (and its 1983, 2002, 2010 versions) contain no consular-communication right for imprisoned migrants and no explicit child-detention protection; DS 597/1984 (not read in full) had a similar expulsion scheme. No repealed consular/child protection found in 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Díaz Tolosa, R.I., 'Aplicación de los estándares interamericanos sobre expulsión de extranjeros en el sistema jurídico chileno', Estudios Constitucionales 18(1), 2020",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Dating is solid for the DL 1.094 articles (versions read: 1983-10-26, 2002-05-31, 2010-04-15, 2011-04-08; recorded in-force dates from the portal). DS 597/1984 read only as ToC (articles 164-176), not in full. No ruling read in full.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Artículo 134 (texto)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380"
+    },
+    {
+     "title": "Decreto Ley 1.094 (version history and arts. 81-90)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "title": "Decreto Ley 1.094 (31-MAY-2002 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31"
+    },
+    {
+     "title": "Decreto Ley 1.094 (15-ABR-2010 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2010-04-15"
+    },
+    {
+     "title": "Decreto Ley 1.094 (08-ABR-2011 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2011-04-08"
+    },
+    {
+     "title": "Díaz Tolosa, 'Aplicación de los estándares interamericanos...' (scielo)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309"
+    },
+    {
+     "title": "Decreto Supremo 597/1984 (ToC only)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "starting_answer_concern": "The MRD's 2020 starting answer ('No') cites Law 21.325 article 134, which is out of scope (in force only from 12-FEB-2022, after 1 Jan 2020). In its 2023 coding the same Art. 134 is cited for a 'Yes'. For 2020 and for 2000-2015, the answer rests on the DL 1.094/DS 597 regime, which contains no explicit prohibition of child detention on migrant-status grounds (DL 1.094 arts. 81-90, 14-Jun-2010/15-ABR-2011/08-ABR-2011 versions): expelled/ detained foreigners are held under art. 89 (detention during the reclamación, unlimited beyond the 5-day fall) with no child exclusion. The MRD's 2023 'Yes' is therefore correct only for 2022+, and the 2020 'No' is correct for 2020.",
+   "notes": "For 2022+ the nation's law does prohibit detaining children for migratory reasons, and the 2023 MRD answer 'Yes' captures that. For 2000-2020, no protection. The 1990 Convention on the Rights of the Child (Chile ratified 1990) applies in practice and no statute expressly applies it; the MRD's approach is kept.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "DL 1.094 arts. 84-90 (1983-10-26 version, read) contain no child-detention prohibition; DS 597/1984 not read in full. No dated practice evidence; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (2002-05-31 version, read). No dated practice evidence in 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (15-ABR-2010 version, read). Scielo practice evidence (2008-2018 amparos) shows detention risk but only for adults; no document that children were ever exempt from migration detention."
+    },
+    {
+     "date": "2015-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (08-ABR-2011 version, read). No dated child-specific practice evidence for 2015; an amparo case involving a child (redalyc 2020, expulsion of Roma? see notes) is not read in full."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (Ministerio del Interior) — DL 1.094/1975",
+     "article": "Arts. 84-90 (medidas de control, traslado y expulsión)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984)",
+     "article": "Arts. 164-176 (Medidas de Control, Traslado y Expulsión)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (Ministerio del Interior y Seguridad Pública)",
+     "article": "Article 134 (Ejecución de la medida de expulsión)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.476 (Ministerio del Interior)",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "passage": "5.- Historia de la Ley N° 19.476",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Amended DL 1.094 (intermedio version from 31-MAY-2002); arts. 84-90 not changed by it."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (Ministerio del Interior y Subsecretaría del Interior)",
+     "article": "Art. 49",
+     "kind": "amended",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Derogated DL 1.094 provisions relating to refugees; arts. 84-90 unchanged."
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "passage": "2.- Historia de la Ley N° 20.507",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Amended DL 1.094 (intermedio 08-ABR-2011 to 11-FEB-2022); arts. 81-90 unchanged."
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325",
+     "article": "Article 134",
+     "kind": "replaced",
+     "passage": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380",
+     "what_changed": "Replaced DL 1.094 (in force 12-FEB-2022); Art. 134 first establishes that the expulsion-detention measure shall not be applied to children."
+    }
+   ],
+   "repealed_search": "Searched the original 1975 DL 1.094 and its versions for a child-detention prohibition (Articles about control/detention). No such protection found; no child-explicit protection repealed/narrowed in 2000-2020. DS 597 not read in full.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Díaz Tolosa, R.I., 'Aplicación de los estándares interamericanos sobre expulsión de extranjeros en el sistema jurídico chileno', Estudios Constitucionales 18(1), 2020",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DL 1.094 arts. 81-90 read in the four versions in force during the window. DS 597/1984 ToC only. No ruling read in full.",
+   "sources_opened": [
+    {
+     "title": "Decreto Ley 1.094 (versions 1983-10-26, 2002-05-31, 2010-04-15, 2011-04-08)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "title": "Ley 21.325, Art. 134",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380"
+    },
+    {
+     "title": "Díaz Tolosa, 'Aplicación de los estándares interamericanos...' (scielo)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309"
+    },
+    {
+     "title": "Decreto Supremo 597/1984 (ToC only)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516"
+    }
+   ],
+   "confidence": "medium"
+  },
+  "q19": {
+   "question_id": 19,
+   "starting_answer_concern": "The MRD's 2020 starting answer ('No') rests on Art. 134 of Ley 21.325, which postdates the 2020 assessment date (in force 12-FEB-2022). The correct legal basis for 2020 is DL 1.094/DS 597 (arts. 84-90, 164-176), under which migrants may be detained during the expulsion/reclamación process (art. 89) and for identity verification, with no absolute prohibition. The 2023 reference answer 'No' is consistent with 2020. The 2026-2023 text (re-read 2026 version) shows 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' — that only post-dates 2020.",
+   "notes": "No change in the migration-detention regime 2000-2020: DL 1.094 art. 89 (detention during the 5-day reclamación) and the 24-hour notification/deadline in arts. 89-90 persisted from 1983 (Ley 18.252) to 2011; Ley 20.430 (2010) and Ley 20.507 (2011) did not change arts. 84-90. The 2013 Corte Suprema ruling (17 detainees, Cuartel Borgoño) is practice that documents lawful-at-law detention being challenged and exceeded — reported via the 2020 scielo article, not read in full. No protection was repealed in the window.",
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "DL 1.094 arts. 84-90 (1983-10-26 version, read) permit detention of migrants during expulsion/reclamación; no absolute prohibition. No dated practice evidence; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (2002-05-31 version, read). No dated practice evidence in 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (15-ABR-2010 version, read). Practice: amparos on migration detention/expulsion rose from 2008 (Díaz Tolosa, scielo 2020); no child-protection evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "implementation": "Does Not Apply",
+     "answer": "No",
+     "basis": "Same regime (08-ABR-2011 version, read). Practice: amparos 2011-2018 (scielo 2020) and the 2013 emblemática ruling (Cuartel Borgoño, reported but not read in full)."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (Ministerio del Interior) — DL 1.094/1975",
+     "article": "Arts. 84, 86, 89, 90",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984)",
+     "article": "Arts. 164-176 (Medidas de Control, Traslado y Expulsión)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325",
+     "article": "Article 134 (Ejecución de la medida de expulsión)",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.476",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "passage": "5.- Historia de la Ley N° 19.476",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Amended DL 1.094 (intermedio from 31-MAY-2002); arts. 84-90 unchanged."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49",
+     "kind": "amended",
+     "passage": "El artículo 49 de la Ley 20430, publicada el 15.04.2010, deroga las disposiciones de la presente norma en todo aquello que guarde relación con los refugiados.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Derogated DL 1.094 refugee-related provisions; arts. 84-90 unchanged."
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "passage": "2.- Historia de la Ley N° 20.507",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+     "what_changed": "Amended DL 1.094 (intermedio 08-ABR-2011 to 11-FEB-2022); arts. 81-90 unchanged."
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325",
+     "article": "Article 134",
+     "kind": "replaced",
+     "passage": "Artículo 134.- Ejecución de la medida de expulsión. Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380",
+     "what_changed": "Replaced DL 1.094 (in force 12-FEB-2022) with Ley 21.325; Art. 134 is the first replacement provision to regulate expulsion-related detention and its conditions."
+    }
+   ],
+   "repealed_search": "Searched the 1975 original and the 1983/2002/2010/2011 versions of DL 1.094 for any absolute prohibition of migrant detention that was repealed or narrowed: none. DS 597/1984 ToC only. The DL 1.094 framework never abolished migrant detention; 2012-2026 changes (Ley 21.325, Ley 21.590) postdate the window.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Díaz Tolosa, R.I., 'Aplicación de los estándares interamericanos sobre expulsión de extranjeros en el sistema jurídico chileno', Estudios Constitucionales 18(1), 2020",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "DL 1.094 articles 81-90 read in the four versions in force during 2000-2020. DS 597/1984 and rulings not read in full. Practice reported, not rulings cited.",
+   "sources_opened": [
+    {
+     "title": "Decreto Ley 1.094 (versions 1983-10-26, 2002-05-31, 2010-04-15, 2011-04-08)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26"
+    },
+    {
+     "title": "Ley 21.325, Art. 134",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380"
+    },
+    {
+     "title": "Díaz Tolosa, 'Aplicación de los estándares interamericanos...' (scielo)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309"
+    },
+    {
+     "title": "Decreto Supremo 597/1984 (ToC only)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516"
+    }
+   ],
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 28,
+  "searches": 11,
+  "reads": 17,
+  "out_tokens": 21940,
+  "peak_context": 50766,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 497
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=17122256&idVersion=",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=17122256&idVersion=",
+   "find": "Artículo 134|comunicarse con su representante consular|representante consular"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/134.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 134|consular"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 134|consular|detención"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221380",
+   "find": "Ejecución de la medida de expulsión|Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=6483&idParte=8256994&idVersion=",
+   "find": "Artículo 84|Artículo 85|expulsión|detención|niño|adolescente"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=6483&idParte=8256994&idVersion=",
+   "find": "Artículo 81|Artículo 82|Artículo 83|Artículo 84|Artículo 85|Artículo 86|Artículo 87|Artículo 88|Artículo 89|Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=6483&idParte=8256994&idVersion=",
+   "find": "Medidas de Control|expulsión|privación de libertad|custodia"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-52002020000100309",
+   "find": "artículo|expulsión|detención|privación de libertad"
+  },
+  {
+   "url": "https://iura.cl/dl-1094-ministerio-del-interior/",
+   "find": "Artículo 81|Artículo 82|Artículo 83|Artículo 84|Artículo 85|Artículo 86|Artículo 87|Artículo 88|Artículo 89|Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=1983-10-26",
+   "find": "Artículo 84|Artículo 86|Artículo 89|Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2002-05-31",
+   "find": "Artículo 86|Artículo 89|Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2010-04-15",
+   "find": "Artículo 86|Artículo 89|Artículo 90|Artículo 84"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idParte=8257075&idVersion=2011-04-08",
+   "find": "Artículo 84|Artículo 89|Artículo 90|Artículo 81|Artículo 82"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=14516&idParte=&idVersion=",
+   "find": "Artículo 167|Artículo 164|Artículo 168|artículo 169|consular|privación de libertad|detención"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 artículo 134 Chile migración detención consular",
+  "Decreto Ley 1094 1975 Chile extranjería artículo detención expulsión versiones",
+  "\"Artículo 134\" \"Ley 21.325\" expulsión \"efectuada\" comuníquese consularo",
+  "Ley 21325 \"Artículo 134\" texto \"expulsión\" \"consular\"",
+  "Decreto Ley 1094 \"Artículo 84\" expulsión \"privación de libertad\"",
+  "\"DL 1094\" \"privación de libertad\" extranjeros detención artículos 86 87 88 89",
+  "\"DL 1094\" \"Artículo 87\" detención",
+  "iura.cl DL 1094 \"Artículo 86.- Para hacer efectivo\"",
+  "Chile ratificación Convención de Viena Consular 1963 Ley",
+  "Decreto Supremo 597 1984 Chile reglamento DL 1094 detención expulsión artículo",
+  "Ley 19476 Chile 2001 migraciones Decreto Ley 1094"
+ ]
+}

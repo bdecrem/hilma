@@ -1,0 +1,377 @@
+{
+ "name": "forward-chile-liberty_b",
+ "output": {
+  "q21": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Artículo 134, inciso final",
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590 (Ministerio del Interior y Seguridad Pública, promulgada 28-JUL-2023, publicada 07-AGO-2023)",
+     "kind": "amended",
+     "passage": "Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión \"cuarenta y ocho horas\" por la frase \"cinco días corridos\".",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "The detention-time limit in the removal-execution rule that coincides with the length-of-detention appeal aspect was extended from two days to five elapsed days. The mechanism of appealing conditions/legality/length (constitutional amparo + CPC amparo) is untouched; it is a change in the parameter that the appeal protects, not in the right itself."
+    }
+   ],
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "implementation_then_now": "The starting rating (Effectively Always) has no practice evidence recorded for either date. Practice on the subject is documented through volumes of administrative expulsions (1,016 deportations in 2024, ~402 in 2025 per SERMIG/press) carried out on removal orders that are appealed; the appeal mechanisms themselves (amparo, detention-appeal resources) have not been documented as failing. The 2023 change in the length of detention (48h→5 days) means the practical scope of the 'length of detention' aspect of the appeal grew between the two dates; the protection answer and the rating are kept as started, but the implementation evidence is law-only and low-confidence for both dates.",
+   "notes": "Ley 21.590 (2023) extends detention length but does not touch the amparo/appeal rights; Ley 21.655 (2024) and Ley 21.730/2026 (Ley 21.816, 02-JUN-2026, outside window) did not touch arts 133/134/95/132.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Reporte 4 Estadísticas generales registro administrativo Servicio Nacional de Migraciones (2025)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/07/Reporte-4-Estadisticas-SERMIG-010725.pdf",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Chile expulsó a 40 extranjeros... (Cooperativa, 2024)",
+     "url": "https://cooperativa.cl/noticias/pais/poblacion/inmigrantes/chile-expulso-a-40-extranjeros-y-acumula-mas-de-mil-este-2024/2024-11-29/152439.html",
+     "year": 2024
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 21",
+     "enacted": "1970",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 95, 132",
+     "enacted": "2000-10-12",
+     "history_read": "current_text_only",
+     "instrument": "Código Procesal Penal (Law 19.696)",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 21,
+   "sources_opened": [
+    {
+     "title": "Ley 21.590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Ley 21.325 (current version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.325 versiones list",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Montt Legal alert on Ley 21.590",
+     "url": "https://monttgroup.com/es/alerta/amplia-plazo-de-privacion-de-libertad-para-la-materializacion-de-las-expulsiones-administrativas/"
+    },
+    {
+     "title": "SERMIG expulsion statistics",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/07/Reporte-4-Estadisticas-SERMIG-010725.pdf"
+    }
+   ],
+   "sourcing_note": "The law in force on 1 Jan 2023 (art 134 inciso final, 'cuarenta y ocho horas') is reconstructed from Ley 21.590's replacement clause rather than read in a 2023-dated consolidated text. CPC art 95/132 and Constitución art 21 confirmed via current-text/search sources only (no version history read).",
+   "starting_answer_concern": "The starting answer lists implementation Effectively Always without any practice evidence; that rating is kept but is unverifiable as recorded."
+  },
+  "q23": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Artículo 134, inciso final",
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590 (Ministerio del Interior y Seguridad Pública)",
+     "kind": "amended",
+     "passage": "Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión \"cuarenta y ocho horas\" por la frase \"cinco días corridos\".",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "The detention carried out for executing an expulsion order was lengthened from 48 hours to five elapsed days. Detention itself remains only permitted after a removal proceeding ends in a removal order (same article), so the individualized-decision logic is unchanged; the parameter around it worsened modestly."
+    }
+   ],
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "implementation_then_now": "Same starting rating with no documented practice for either date. Practice of expulsions from 2023–2026 (thousands of expulsions/deportations: 1,016 in 2024, ~402 in 2025 per SERMIG/press) is evidence that detention-for-removal occurs, not that the individualized-decision requirement is applied and monitored. No case law or ombudsman findings on individualized determination of migrant detention were found. Implementation is kept at the started rating with low-to-medium confidence; nothing in the record supports a downgrade.",
+   "notes": "Specific number: only Ley 21.590 (07-AGO-2023) changed art 134 in the window. Ley 21.655 (20-FEB-2024) touched art 131 (reconducción), not 133/134. Ley 21.816 of 02-JUN-2026 falls outside the window.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Reporte 4 Estadísticas generales registro administrativo Servicio Nacional de Migraciones (2025)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/07/Reporte-4-Estadisticas-SERMIG-010725.pdf",
+     "year": 2025
+    },
+    {
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Chile expulsa a 34 extranjeros en vuelo chárter (emol.com, 2025)",
+     "url": "https://www.emol.com/noticias/Nacional/2025/05/18/1166679/expulsion-extranjeros-delitos.html",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 133, 134",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 134",
+     "enacted": "2000-10-12",
+     "history_read": "current_text_only",
+     "instrument": "Código Procesal Penal (Law 19.696)",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 23,
+   "sources_opened": [
+    {
+     "title": "Ley 21.590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Ley 21.325 versiones list",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.325 current text (arts 133-134)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "LEY 21.655 (art 131 changes)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Ley 20.968 torture crimes (Ley 21.325-adjacent not read)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Cooperativa expulsions report",
+     "url": "https://cooperativa.cl/noticias/pais/poblacion/inmigrantes/chile-expulso-a-40-extranjeros-y-acumula-mas-de-mil-este-2024/2024-11-29/152439.html"
+    }
+   ],
+   "sourcing_note": "Art 134 of Ley 21.325 in force 1 Jan 2023 was reconstructed from Ley 21.590's replacement clause (the pre-2023-08-07 text is not read as a version in force). CPC art 134 is long-standing; its history was not read in the window.",
+   "starting_answer_concern": "Starting citation relies on CPC art 134 (detention in flagrancia), which is not an individualized-determination provision; the substantive individualized-determination protection comes from arts 133/134 of Ley 21.325. Implementation evidence absent."
+  },
+  "q25": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "The starting implementation rating (Usually; Effectively Always) has no practice evidence recorded for either date. The protection (constitution + Penal Code + Law 20.968 + Convention against Torture + Law 21.325) is untouched in this window, so no documented shift in how it is implemented is known. Practice of large-scale expulsions in 2024–2025 (1,016 in 2024; ~402 in 2025 per SERMIG/press) does not by itself show torture/mistreatment of detainees. Kept as started, low-to-medium confidence, evidence unverified for both dates.",
+   "notes": "No event in the window touched any provision cited: Ley 21.730 (2025) modified only the ministerial-terminology definition (art 1, numeral 12); torture articles 150 A-D of the Código Penal not re-read but appear unchanged in LeyChile history.",
+   "past_versions": "not_available",
+   "practice_sources": [
+    {
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Ley 21.325 (current text) - art 1 #7, art 3, art 13",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "year": 2026
+    },
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Ley 20.968 - Código Penal arts 150 A-D (not read in full)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=10221326",
+     "year": 2023
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 1 (#7), arts. 3, 13",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 150 A, 150 B, 150 C, 150 D",
+     "enacted": "2011-03-04",
+     "history_read": "current_text_only",
+     "instrument": "Ley 20.968 / Código Penal",
+     "status": "unchanged"
+    },
+    {
+     "article": "Decree 808/1988",
+     "enacted": "1988-10-18",
+     "history_read": "not_found",
+     "instrument": "Decreto 808 de 1988 (ratification of UN Convention against Torture)",
+     "status": "unchanged"
+    },
+    {
+     "article": "Constitución Política",
+     "enacted": "1980",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Política de la República de Chile",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 25,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 current text (arts 1, 3, 13)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "Ley 21.325 versiones list (confirms only 2023-2026 amendments)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.590 (window event)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    }
+   ],
+   "sourcing_note": "Torture articles (150 A–D) and Decreto 808/1988 not read in full in this window; their texts are taken from the starting citation. The version-history list of Ley 21.325 shows no window event touching arts 1/3/13 (only art 134/131 changes and ministerial-name definition changes).",
+   "starting_answer_concern": "No practice evidence is recorded for the starting implementation rating (Usually; Effectively Always); that rating is kept but unverifiable."
+  }
+ },
+ "meta": {
+  "turns": 33,
+  "calls": 33,
+  "searches": 11,
+  "reads": 22,
+  "out_tokens": 12504,
+  "peak_context": 47274,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 242
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 133 | Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 133"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "artículo 2 | 21.325 | reconducción"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Historia | modificaciones | 2025"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "cinco días | cuarenta y ocho horas | Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "cinco días corridos"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "privaciones de libertad | vigencia | prolongac"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "duración | duración | período"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "cinco días corridos | Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221475",
+   "find": "cinco días corridos | cuarenta y ocho horas"
+  },
+  {
+   "url": "https://monttgroup.com/es/alerta/amplia-plazo-de-privacion-de-libertad-para-la-materializacion-de-las-expulsiones-administrativas/",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221475",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221475",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221475",
+   "find": "horas"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "horas"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "días"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile migración versión 2024 modificación Ley 21.655",
+  "Chile Constitución artículo 21 detención amparo habeas corpus",
+  "Ley 21.325 Chile artículo 133 134 arresto retención expulsión",
+  "Ley 21.655 Chile artículo 2 Ley 21.325 artículo 134 reconducción modificaciones textos",
+  "Ley 21.325 Chile modificaciones 2025 2026 \"artículo 133\" OR \"artículo 134\"",
+  "Ley 21.590 Chile 07 agosto 2023 artículo 134 expulsión",
+  "Ley 21.325 \"intermedio\" \"01-ABR-2025\" modificación",
+  "leychile Ley 21.325 versions \"2025\"",
+  "Código Procesal Penal Chile artículo 95 artículo 132 artículo 134 amparo",
+  "Código Procesal Penal Chile \"Artículo 132\" \"Artículo 134\"",
+  "Chile detenciones expulsiones extranjeros 2024 2025 cifras Servicio Migratoria informe"
+ ]
+}

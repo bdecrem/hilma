@@ -8,13 +8,17 @@ final class SkillsTests: XCTestCase {
 
   func testEverySkillDeclaresWhatItNeeds() {
     let skills = OlaSkills.read(at: repo)
-    XCTAssertEqual(skills.map(\.name), ["app-designer", "batch-quotes", "chart", "designer", "publish", "report", "sound", "workbook"])
+    XCTAssertEqual(skills.map(\.name), ["ai", "app-designer", "batch-quotes", "chart", "designer", "iphone-app", "publish", "report", "sound", "workbook"])
+    // iphone-app: on a Mac, nothing to install beyond Xcode, which its own script checks.
+    XCTAssertNil(skills.first { $0.name == "iphone-app" }!.notOnMac)
+    XCTAssertEqual(skills.first { $0.name == "iphone-app" }!.needs, [])
     let chart = skills.first { $0.name == "chart" }!
     XCTAssertEqual(chart.needs, [.python("matplotlib"), .python("PIL")])
     XCTAssertNil(chart.notOnMac)
     XCTAssertEqual(skills.first { $0.name == "designer" }!.needs, [.command("ola-page")])
     XCTAssertNotNil(skills.first { $0.name == "batch-quotes" }!.notOnMac)
     XCTAssertTrue(skills.first { $0.name == "batch-quotes" }!.hidden)
+    XCTAssertNotNil(skills.first { $0.name == "ai" }!.notOnMac)
     XCTAssertEqual(skills.first { $0.name == "report" }!.needs, [.python("docx"), .python("reportlab"), .command("pdfinfo"), .command("pdftotext")])
   }
 

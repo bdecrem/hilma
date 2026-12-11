@@ -1,0 +1,266 @@
+{
+ "name": "back2000-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The Decreto Ley 1.094 (1975) expulsion chapter, arts. 81-90, says nothing about consular communication for detained migrants. The only consular mention is art. 85, which lets 'el representante consular o diplomático' arrange the departure of deserting crew members. The 1983-1991 text (P9) and the 2002-2010 text (P10) are the same on this point. The 1991-2002 version actually in force on this date was not read; the text is inferred from those two versions. No practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 version in force 31-May-2002 to 14-Apr-2010 (P10). Arts. 84-90 contain no right for migrants to communicate with consuls; only art. 85 mentions consular representatives, and only for crew members. No event between 2005 and 2010 touches this point."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The 2002-2010 version of DL 1.094 was still in force (P10), unchanged on this point. Ley 20.430 (in force 15-Apr-2010) only repealed DL 1.094's refugee provisions. It added no consular-communication guarantee."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 version in force 08-Apr-2011 to 11-Feb-2022 (P12). Ley 20.507 left the control and expulsion articles without any consular-communication right. The first express guarantee is Ley 21.325 art. 134 no. 4, 'Comunicarse con su representante consular', in force 12-Feb-2022 (P5), after the window."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Decreto Ley 1.094 (new consolidated version; amending act not identified in the page text)",
+     "article": "Arts. 84-90",
+     "kind": "amended",
+     "what_changed": "A new consolidated version of DL 1.094 starts on 31-May-2002. Its control and expulsion articles (84-90) still contain no consular-communication right for detained migrants. No change for this indicator.",
+     "relied_on": [
+      "P10",
+      "P6"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49 (as noted in DL 1.094)",
+     "kind": "amended",
+     "what_changed": "Repealed DL 1.094 provisions 'en todo aquello que guarde relación con los refugiados'. Arts. 81-90 unchanged; no change for this indicator.",
+     "relied_on": [
+      "E2",
+      "P11",
+      "P6"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094 (new consolidated version)",
+     "kind": "amended",
+     "what_changed": "New DL 1.094 version in force from 08-Apr-2011 to 11-Feb-2022. The expulsion articles contain no consular-communication provision; no change for this indicator.",
+     "relied_on": [
+      "E3",
+      "P12"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "Art. 134 no. 4",
+     "kind": "replaced",
+     "what_changed": "Replaced DL 1.094. Art. 134 gives migrants detained for expulsion the right to 'Comunicarse con su representante consular'. This is after the window and explains the 2023 'Yes'.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "None of the DL 1.094 versions read for the window (P9, P10, P11, P12) gives detained migrants a right to communicate with consuls. Art. 85 mentions consular representatives only as able to arrange the departure of deserting crew members. The express right ('Comunicarse con su representante consular') first appears in Ley 21.325 art. 134, in force February 2022. Starting-answer concern: Chile promulgated the Vienna Convention on Consular Relations by Decreto 709 of 1968, and promulgated treaties generally have force of law in Chile. Article 36 of that Convention could therefore support 'Yes' for every date. That decree's text was not in the material, so the 'No' is kept.",
+   "packet": "thin",
+   "missing": "Decreto 709/1968 (Vienna Convention on Consular Relations) on LeyChile, and whether Chilean courts treat its art. 36 as directly applicable. The full text of Decreto Supremo 597/1984 arts. 164-176. The DL 1.094 version in force from 1991 to 2002, to confirm the text on 1 January 2000. The consular-notification rules of the Código Procesal Penal (2000-2005 reform).",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 arts. 81-90 allow control measures, removal ('traslado') and detention pending an expulsion appeal (art. 89) without any exception for children. The 1983-1991 text (P9) and the 2002 text (P10) show the same scheme. The 1991-2002 version actually in force was not read. No practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 2002-2010 version (P10). Art. 89 provides that during an expulsion appeal 'el extranjero afectado permanecerá privado de su libertad', with no exemption for minors. No child-specific prohibition."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same 2002-2010 version (P10). Ley 20.430 (April 2010) concerns refugees and added no bar on detaining migrant children."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 version of 2011-2022 (P12). The control and expulsion articles are unchanged and contain no child exception. The prohibition 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' first appears in Ley 21.325 art. 134, in force 12-Feb-2022."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Decreto Ley 1.094 (new consolidated version)",
+     "article": "Arts. 81-90",
+     "kind": "amended",
+     "what_changed": "New version from 31-May-2002. Art. 89 still provides for deprivation of liberty pending an expulsion appeal, with no exception for children. No change for this indicator.",
+     "relied_on": [
+      "P10"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49",
+     "kind": "amended",
+     "what_changed": "Repealed DL 1.094's refugee provisions; arts. 81-90 unchanged. No change for this indicator.",
+     "relied_on": [
+      "E2",
+      "P11"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "what_changed": "New version from 08-Apr-2011. The expulsion and detention articles are unchanged and contain no child exception.",
+     "relied_on": [
+      "E3",
+      "P12"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "Art. 134",
+     "kind": "replaced",
+     "what_changed": "Bars the expulsion-related deprivation of liberty for children: 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes'. This is after the window.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Every DL 1.094 version read for 2000-2020 allows deprivation of liberty to enforce expulsion (art. 89: 'permanecerá privado de su libertad en un establecimiento carcelario o en el lugar que el Ministro del Interior o el Intendente determinen') and makes no exception for children. The child-specific bar comes only with Ley 21.325 art. 134 in 2022. Nothing found shows a child protection that was repealed or narrowed before 2020.",
+   "packet": "thin",
+   "missing": "Decreto Supremo 597/1984 arts. 164-176 in full; only the table of contents was read. The DL 1.094 version in force from 1991 to 2002. Any rules on detaining minors in the child-protection laws (Ley 20.084 or SENAME rules).",
+   "confidence": "medium"
+  },
+  "q19": {
+   "question_id": 19,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 allows control and removal of irregular migrants (arts. 81-82). Art. 89 orders deprivation of liberty during an expulsion appeal, a text bearing the Ley 18.252 (1983) markers (P9, P10). The 1991-2002 version actually in force was not read, but the 1983 and 2002 texts are the same on this point."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 2002-2010 version (P10), art. 89: 'durante su tramitación el extranjero afectado permanecerá privado de su libertad en un establecimiento carcelario o en el lugar que el Ministro del Interior o el Intendente determinen'. Detention on the basis of immigration status is authorised, not prohibited."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same 2002-2010 version (P10). Ley 20.430 (April 2010) changed only the refugee provisions; arts. 81-90 unchanged (P11)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 version of 2011-2022 (P12), with arts. 81-84 and 89 still providing for control, removal and detention for expulsion. Díaz Tolosa (2020, P7) reviews ten years of court case law and describes the art. 89 remedy as ineffective; that is practice evidence, but the protection answer is 'No'."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Decreto Ley 1.094 (new consolidated version)",
+     "article": "Arts. 81-90",
+     "kind": "amended",
+     "what_changed": "New version from 31-May-2002. Art. 89 (deprivation of liberty pending an expulsion appeal) and arts. 81-84 (control and removal) were retained. No change for this indicator.",
+     "relied_on": [
+      "P10"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49",
+     "kind": "amended",
+     "what_changed": "Repealed DL 1.094's refugee provisions; the detention and expulsion articles are unchanged.",
+     "relied_on": [
+      "E2",
+      "P11"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "DL 1.094",
+     "kind": "amended",
+     "what_changed": "New version from 08-Apr-2011. Arts. 81-90 unchanged; detention for expulsion still authorised.",
+     "relied_on": [
+      "E3",
+      "P12"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325",
+     "article": "Art. 134",
+     "kind": "replaced",
+     "what_changed": "Replaces the DL 1.094 scheme and still allows 'restricciones y privaciones de libertad' to enforce a final expulsion order. Ley 21.590 (2023) later set the maximum at five days. All of this is after the window; the answer stays 'No'.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "DL 1.094 art. 89 expressly provides that the migrant 'permanecerá privado de su libertad en un establecimiento carcelario' while an expulsion appeal is pending. Arts. 81-82 subject irregular migrants to 'control inmediato' and removal. Throughout 2000-2020 the law authorised detention on the basis of immigration status rather than prohibiting it, and no protection was repealed in that period.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 52,
+  "out_tokens": 5786,
+  "tokens": {
+   "input": 1245,
+   "output": 5786,
+   "cache_read": 63893,
+   "cache_write": 65780
+  },
+  "cost_usd": 0.6544
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,295 @@
+{
+ "name": "forward-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer_2023": "Equal access to all types of social security protections after some period of time",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Equal access to all types of social security protections after some period of time",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería)",
+     "article": "Art. 16, inciso segundo",
+     "enacted": "2022-02-12",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-04-01",
+     "instrument": "Ley N° 21.538",
+     "article": "Ley 21.419, arts. 10 letra b) y 25",
+     "kind": "amended",
+     "passage": "1. Reemplázase en la letra b) del artículo 10 la frase \"de 65 o más años de Chile, conforme a lo establecido en el artículo 11\" por la siguiente: \"de Chile, conforme a lo establecido en el artículo 25\". 2. Elimínase en el artículo 25 la frase \"de 65 o más años de edad\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1188263",
+     "what_changed": "Ley 21.538 (published 2023-01-26, in force 2023-04-01) amends the PGU (Ley 21.419). The residency requirement for the non-contributory PGU is not changed by the enacted amendments (the article-25 residency clause and its effect on foreigners are untouched); no change to the residency requirement in Ley 21.325 arts. 16/13/14."
+    },
+    {
+     "date": "2025-03-26",
+     "instrument": "Ley N° 21.735",
+     "article": "Ley 21.419 (PGU) y otros",
+     "kind": "amended",
+     "passage": "La presente ley comenzará a regir en el 01.04.2027, no obstante de que se han establecido normas que comenzarán su vigencia con antelación a dicha fecha y otras de forma posterior según establece la propia ley en sus artículos transitorios.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1212060&tipoVersion=0",
+     "what_changed": "Ley 21.735 (published 2025-03-26) creates the mixed pension system and increases the PGU gradually (by September 2027 it reaches $250,000); most norms apply from 2027-04-01. The increase is to the amount of the non-contributory benefit, not to its access: the 24-month residency rule of Ley 21.325 art. 16 and the PGU residence requirement (20 years, and 4 of the last 5 years) remain in force across the window."
+    }
+   ],
+   "implementation_then_now": "No practice source documents a shift in the right's application in the window. The AAFP (July 2024) confirms that every worker, national or extranjero, must cotize in the Sistema de Pensiones and can access PGU, the PBSI and other benefits on the same terms as nationals, subject to the residency rules; Ley 21.538 and Ley 21.735 raised the PGU level but not the access conditions. Evidence is law-heavy rather than practice; no group-specific practice dataset for migrants was found, so the starting rating is retained at low confidence rather than independently verified.",
+   "practice_sources": [
+    {
+     "title": "Inmigrantes — Asociación de AFP de Chile (July 2, 2024)",
+     "url": "https://www.aafp.cl/perfiles-de-afiliado/inmigrantes/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 16 of Ley 21.325 was checked against LeyChile (idVersion 2024-02-20) and the chile-law GitHub repo record (7 versions, art. 16: 0 changes); both show the same text on 1 Jan 2023 and 1 Jan 2026. Ley 21.538 and Ley 21.735 were read at the BCN/LEYCHILE pages cited. The PGU increases (2025-09-01 onwards for 82+) are reported at the ministries but the residency requirements are unchanged; the precise exceptions were not fully read.",
+   "sources_opened": [
+    {
+     "title": "Ley 21325 — leyes Chile (2024-02-20 version)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "GitHub — chile-law/ley-21325",
+     "url": "https://github.com/lexifina/chile-law/tree/main/ley-21325"
+    },
+    {
+     "title": "art-016.md",
+     "url": "https://github.com/lexifina/chile-law/blob/main/ley-21325/art-016.md"
+    },
+    {
+     "title": "Ley 21538 — BCN LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1188263"
+    },
+    {
+     "title": "Ley 21735 — BCN LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1212060&tipoVersion=0"
+    },
+    {
+     "title": "Inmigrantes — AAFP",
+     "url": "https://www.aafp.cl/perfiles-de-afiliado/inmigrantes/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation describes art. 16 para. 2 flatly; the substantive rule is that non-contributory fiscal-financed benefits that carry no residency requirement are limited to residents (titulares or dependientes) with at least 24 months of permanence in the country, with 24 months omitted in humanitarian/health-alert cases and reconciliation of the margin for second-generation children. The answer 'Equal access ... after some period of time' is consistent with that rule; implementation is not independently evidenced beyond the general legal framework and should be read as low-confidence rather than verified.",
+   "confidence": "medium",
+   "notes": "Law 21.325 arts. 13, 14, 16 unchanged; PGU level up (Ley 21.538/Ley 21.735) but access rules unchanged; implementation rating retained, low-to-medium confidence because no group-specific practice data were found."
+  },
+  "q111": {
+   "question_id": 111,
+   "answer_2023": "Yes, immediate equal access to all types of unemployment benefits",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Yes, immediate equal access to all types of unemployment benefits",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería)",
+     "article": "Arts. 13-14",
+     "enacted": "2022-02-12",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 19.728 (Seguro de Cesantía)",
+     "article": "Art. 1",
+     "enacted": "2001-05-14",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-01",
+     "instrument": "Ley N° 21.628",
+     "article": "Ley 19.728 (arts. sobre requisitos y prestaciones)",
+     "kind": "amended",
+     "passage": "Se baja el número mínimo de cotizaciones registradas continuas o discontinuas que permiten el acceso a las prestaciones con cargo a la CIC: De 12 a 10, en caso de trabajadores y trabajadoras con contrato indefinido o de casa particular. De 6 a 5, en caso de trabajadores y trabajadoras con contrato a plazo fijo o por obra. Se disminuye el número mínimo de cotizaciones registradas que permiten el acceso a las prestaciones con cargo al FCS: De 12 a 10, en caso de trabajadores y trabajadoras con contrato indefinido o de casa particular.",
+     "url": "https://provostematamala.cl/noticias/flexibiliza-seguro-cesantia",
+     "what_changed": "Ley 21.628 (published 2023-10-31, in force 2023-12-01, with one 2024-05-01 provision) flexibilized access to the Seguro de Cesantía for ALL workers (indefinite, term or by task, casa particular): minimum recorded contributions dropped (CIC 12->10 / 6->5; FCS 12->10) and benefits increased. No nationality or visa-type condition. This improves access for migrant workers residually, but does not change the qualitative right to unemployment benefits."
+    },
+    {
+     "date": "2025-03-26",
+     "instrument": "Ley N° 21.735",
+     "article": "Ley 19.728",
+     "kind": "amended",
+     "passage": "La presente ley comenzará a regir en el 01.04.2027, no obstante de que se han establecido normas que comenzarán su vigencia con antelación a dicha fecha y otras de forma posterior según establece la propia ley en sus artículos transitorios.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1212060&tipoVersion=0",
+     "what_changed": "Ley 21.735 (published 2025-03-26) amends Ley 19.728 (e.g., art. 25 ter) but its norms mostly apply from 2027-04-01; no in-window change to eligibility for unemployment benefits for migrant workers."
+    }
+   ],
+   "implementation_then_now": "The 2023 implementation rating ('Effectively Always') is retained for 2026. The 2023 amendments (Ley 21.628, effective 2023-12-01) lowered the access threshold for ALL workers, which can only improve implementation, but no practice report specifically addressing migrant workers was found in either period; the main evidence (AFP/AAFP guidance, SP/SUSESO information) confirms that foreign workers are insured and receive benefits under the same law as chilenos. Implementation was therefore rated consistent with the starting answer at low-to-medium confidence; the improvement in access thresholds (Dec 2023) and in PGU did not change the protection answer.",
+   "practice_sources": [
+    {
+     "title": "Inmigrantes — Asociación de AFP de Chile (July 2, 2024)",
+     "url": "https://www.aafp.cl/perfiles-de-afiliado/inmigrantes/",
+     "year": 2024,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Ministerio del Trabajo flexibiliza los requisitos e incrementa el monto del seguro de cesantía — provostematala (Nov 6, 2023)",
+     "url": "https://provostematamala.cl/noticias/flexibiliza-seguro-cesantia",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 21.325 arts. 13/14 and Ley 19.728 read at LeyChile (idParte=8467813, last modification 26-MAR-2025 per Ley 21.735). GitHub chile-law repo shows art. 13/14/16 with 0 changes and 7 versions overall. Ley 21.628 is dated/effective 2023-12-01 (one 2024-05-01 provision); Ley 21.666 (2024-04-20) is not confirmed as eligibility-changing (it strengthens the Comisión de Usuarios del SC). Ley 21.735's own norms mostly take effect 2027-04-01; the extent of its in-window exceptions was not fully read.",
+   "sources_opened": [
+    {
+     "title": "Ley 21325 — leyes Chile (2024-02-20 version)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "GitHub — chile-law/ley-21325",
+     "url": "https://github.com/lexifina/chile-law/tree/main/ley-21325"
+    },
+    {
+     "title": "Ley 19728 — BCN LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979"
+    },
+    {
+     "title": "Ley 19728 — Texto (Parte 8467813)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979&idParte=8467813"
+    },
+    {
+     "title": "Ley 21735 — BCN LeyChile",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1212060&tipoVersion=0"
+    },
+    {
+     "title": "Ministerio del Trabajo flexibiliza los requisitos e incrementa el monto del seguro de cesantía",
+     "url": "https://provostematamala.cl/noticias/flexibiliza-seguro-cesantia"
+    },
+    {
+     "title": "Inmigrantes — AAFP",
+     "url": "https://www.aafp.cl/perfiles-de-afiliado/inmigrantes/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation ('Ley 21.325 arts. 13-14 and Ley 19.728 art. 1') is correct in that both arts. confer equal labor treatment and the unemployment insurance covers all dependents workers; implementation is not documented with migrant-specific evidence — it is the same legal framework rather than independent practice, so the 2023 starting rating should be read as low-confidence. The 2023-12-01 flexibilization under Ley 21.628 improves access for everyone, but no migrant-specific implementation shift is documented.",
+   "confidence": "medium",
+   "notes": "Ley 21.628 (2023-12-01) flexibilized access to Seguro de Cesantía for all workers — an implementation improvement but no qualitative change in the right. Ley 21.735 (2025) amends Ley 19.728 but mostly takes effect from 2027-04-01 and is not in force at 1 Jan 2026; Ley 21.666 (2024-04-20) strengthens the Comisión de Usuarios and does not change access. Starting answer retained with low-to-medium confidence."
+  }
+ },
+ "meta": {
+  "turns": 35,
+  "calls": 35,
+  "searches": 17,
+  "reads": 18,
+  "out_tokens": 16368,
+  "peak_context": 51974,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 333
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "artículo 16 | artículo 13 | artículo 14"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "artículo 13 | artículo 14 | artículo 15 | artículo 16"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/16.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "seguridad social | igualdad | veinticuatro"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549",
+   "find": "Versiones"
+  },
+  {
+   "url": "https://github.com/lexifina/chile-law/tree/main/ley-21325",
+   "find": null
+  },
+  {
+   "url": "https://github.com/lexifina/chile-law/blob/main/ley-21325/art-016.md",
+   "find": null
+  },
+  {
+   "url": "https://spensiones.cl/portal/institucional/594/w3-article-15542.html",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1188263",
+   "find": "artículo 10 | artículo 25 | residencia"
+  },
+  {
+   "url": "https://www.spensiones.cl/portal/institucional/594/articles-16483_recurso_1.pdf",
+   "find": "cesantía"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1212060",
+   "find": "cesantía | cesantías | Ley 19.728"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1212060&tipoVersion=0",
+   "find": "19.728 | cesantía | vigencia | 2025"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+   "find": "Ley 21.735 | Ley 21.628 | cesantía"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979&idParte=8467813",
+   "find": "Artículo 1º | Artículo 1°"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979&idParte=8467813",
+   "find": "21.735"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979&idParte=8467813",
+   "find": "21.666 | 21.628"
+  },
+  {
+   "url": "https://provostematamala.cl/noticias/flexibiliza-seguro-cesantia",
+   "find": null
+  },
+  {
+   "url": "https://www.aafp.cl/perfiles-de-afiliado/inmigrantes/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 16 versiones reforma",
+  "Ley 19.728 Chile Seguro de Cesantía artículo 1 reforma 2025",
+  "\"artículo 16\" \"Ley 21.325\" \"seguro de cesantía\" OR \"seguridad social\" reemplazo 2024 \"requisito de residencia\"",
+  "LeyChile \"LEY 21325\" versiones afectaciones Ley 21.655 artículo 16",
+  "LeyChile \"LEY 21325\" \"Artículo 16\" \"Acceso a la seguridad social\"",
+  "leychile.cl \"Ley 21.325\" historial versiones afectaciones 2025",
+  "Ley 21.538 Pensión Garantizada Universal extranjeros residencia",
+  "Ley 21.735 reforma pensiones PGU residencia extranjeros requisito",
+  "Ley 21.735 modifica Ley 19.728 seguro de cesantía disposición transitoria vigencia",
+  "Ley 21.735\" artículo \"Ley 19.728\" cesantía actualizado 2026",
+  "Ley 21.666 fecha Ley 19.728 cesantía",
+  "\"Ley 21.666\" Chile 2024 modifica seguro de cesantía",
+  "\"Ley 21.628\" Chile 2023 cesantía",
+  "Ley 21.735 \"comenzará su vigencia\" PGU 1 de septiembre 2025 seguro de cesantía",
+  "Ley 21.735 excepciones vigencia 2025 PGU incremento 1-09-2025",
+  "Ley 21.735 modifica seguro de cesantía Ley 19.728 artículo",
+  "Chile extranjeros prestaciones sociales beneficios seguridad social INP práctica 2024 extranjeros reciben"
+ ]
+}

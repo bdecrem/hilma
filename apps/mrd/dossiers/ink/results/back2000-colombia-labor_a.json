@@ -1,0 +1,701 @@
+{
+ "name": "back2000-colombia-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Law in force on 1 Jan 2000: Constitution Art. 13 (1991, non-discrimination incl. national origin); Código Sustantivo del Trabajo Arts. 2 (application to 'todos sus habitantes, sin consideración a su nacionalidad'), 10 (original 'igualdad de los trabajadores', unamended) and 143 (original para 1-2, equal pay, 'No pueden establecerse diferencias en el salario por razones de edad, sexo, nacionalidad, raza, religión, opinión política o actividades sindicales.'); Ley 146 de 1994 (approval of the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families), Arts. 7 and 25 (equal treatment of migrants and employees in remuneration and working conditions). Ley 1429 de 2010 (Dec 29, 2010) repealing CST Arts. 74-75 did not affect the answer. No practice evidence specific to Colombian migrant workers was read for this period; only the CIDH's general annual-report chapter on migrant workers (law/report, global, not Colombia-specific). Rating 'Sometimes' with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same regime: CST arts. 10/143 original in force (Ley 1496 de 2011 did not yet exist); Ley 1429 de 2010 (2010-12-29) later repealed Arts. 74-75. Ley 146 de 1994 art. 25 in force. Decrees 2107/2004 govern migrant flow but do not touch pay equality. No Colombia-specific practice evidence read for this period; CIDH annual report (2001) is the only practice-type source and is not Colombia-specific. Low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same law: CST arts. 10/143 original; Ley 1429 de 2010 (published 2010-12-29) just repealed Arts. 74-75 (employment-conditions equality provision), but Art. 143 remains. Ley 146 de 1994 art. 25 in force; Decreto 4000 de 2004 in force (Decreto 834 de 2013 in force from 2013-04-25). Practice evidence: Colombian OIM/Cancillería migration profile (2010) covers inflow/integration, not pay enforcement; no specific migrant-labour practice documented. Rating 'Usually' with low-medium confidence; no documented pattern of systematic breach of equal-pay rights for migrants."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 1496 de 2011 (2011-12-29) in force: amended Art. 143 to add para. 3 ('Todo trato diferenciado en materia salarial o de remuneración, se presumirá injustificado hasta tanto el empleador demuestre factores objetivos de diferenciación.') and amended Art. 10 (equal workers, including género/sexo). Decreto 834 de 2013 in force (Decreto 1067 de 2015 compiled it on 2015-05-26). Ley 1429 de 2010 repealed CST arts. 74-75. Practice: no migrant-specific enforcement data read; the labour-law structure applies to all workers. Rating 'Usually' with low-medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Art. 13 (equality/non-discrimination; applies to all, incl. nationals' racial/ethnic origin) and Art. 100 (labor right)",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo (Decreto 2663 de 1950)",
+     "article": "Art. 143 'A trabajo igual, salario igual'",
+     "role": "cited",
+     "in_force": "1950-08-05 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 146 de 1994",
+     "article": "Art. 25 (equal treatment remuneration/conditions) and Art. 7 (non-discrimination)",
+     "role": "cited",
+     "in_force": "1994-07-13 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "CST Art. 74 (derogated by Ley 1429 de 2010, art. 65 par. 3, 2010-12-29)",
+     "article": "Art. 74 'Proporción e igualdad de condiciones'",
+     "role": "predecessor",
+     "in_force": "1950-08-05 to 2010-12-29",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-12-29",
+     "instrument": "Ley 1429 de 2010 ('Por la cual se expide la Ley de Formalización y Generación de Empleo', Diario Oficial 47937 de 29-12-2010, art. 65 par. 3)",
+     "article": "CST Art. 74 and 75",
+     "kind": "repealed",
+     "passage": "ARTICULO 74. Derogado por el parágrafo 3 del art. 65, Ley 1429 de 2010. El texto derogado era el siguiente: ARTICULO 74. PROPORCION E IGUALDAD DE CONDICIONES. Todo empleador que tenga a su servicio más de diez (10) trabajadores debe ocupar colombianos en proporción no inferior al noventa por ciento (90%)... Los trabajadores nacionales que desempeñen iguales funciones que los extranjeros, en una misma empresa o establecimiento, tienen derecho a exigir remuneración y condiciones iguales.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+     "what_changed": "The equal-conditions rule for nationals and foreigners in the same workplace, and the 90%/80% national-employment caps, were repealed. Equal pay under Art. 143 survived unchanged (except the later para. 3)."
+    },
+    {
+     "date": "2011-12-29",
+     "instrument": "Ley 1496 de 2011 ('por medio de la cual se garantiza la igualdad salarial y de retribución laboral entre mujeres y hombres', Diario Oficial 48297 de 29-12-2011, art. 7)",
+     "article": "CST Art. 143",
+     "kind": "amended",
+     "passage": "ARTICULO 143. Modificado por el art. 7, Ley 1496 de 2011. <El nuevo texto es el siguiente> A TRABAJO IGUAL, SALARIO IGUAL. 1. A trabajo igual desempeñado en puesto, jornada y condiciones de eficiencia también iguales, debe corresponder salario igual, comprendiendo en este todos los elementos a que se refiere el artículo 127. 2. No pueden establecerse diferencias en el salario por razones de edad, género, sexo nacionalidad, raza, religión, opinión política o actividades sindicales. 3. Todo trato diferenciado en materia salarial o de remuneración, se presumirá injustificado hasta tanto el empleador demuestre factores objetivos de diferenciación.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+     "what_changed": "Added para. 3: any differential treatment in salary or remuneration is presumed unjustified until the employer demonstrates objective factors of differentiation. Para. 2 added the gender dimension ('género, sexo')."
+    },
+    {
+     "date": "2011-12-29",
+     "instrument": "Ley 1496 de 2011 (art. 2)",
+     "article": "CST Art. 10 (equal workers)",
+     "kind": "amended",
+     "passage": "ARTICULO 10. Modificado por el art. 2, Ley 1496 de 2011. <El nuevo texto es el siguiente> IGUALDAD DE LOS TRABAJADORES Y LAS TRABAJADORAS. Todos los trabajadores y trabajadoras son iguales ante la ley, tienen la misma protección y garantías, en consecuencia, queda abolido cualquier tipo de distinción por razón del carácter intelectual o material de la labor, su forma o retribución, el género o sexo salvo las excepciones establecidas por la ley.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+     "what_changed": "Added gender equality language and excluded material/intellectual/sex distinctions; the equality rule for all workers (incl. migrants) is unchanged in substance."
+    }
+   ],
+   "repealed_search": "Not applicable (the 2020 starting answer is 'Yes', not the lowest option).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Informe Anual de la CIDH 2001, Capítulo VI (Relatoría sobre Trabajadores Migratorios)",
+     "url": "https://cidh.oas.org/annualrep/2001sp/cap.6.htm",
+     "year": 2002,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2000"
+    },
+    {
+     "title": "Perfil Migratorio de Colombia (OIM Colombia, 2010)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/planeacion_estrategica/Transparencia/estudio_oim_con_el_apoyo_de_colombia_nos_une_y_otras_entidades.pdf",
+     "year": 2010,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The current (2026) CST text was read; the pre-2011 text is reconstructed from the amending-act passage in the consolidated text (which quotes the original). CAREFUL MISS-CITATION: the MRD's citation says 'Art. 138', which in the current text is 'Lugar y tiempo de pago' — the equal-pay provision is Art. 143 ('A trabajo igual, salario igual'). The MRD also cites 'Ley 146 de 2004'; the approval law of the Migrant Workers Convention is Ley 146 de 1994. No court decisions were read; no migrant-specific enforcement evidence was read.",
+   "sources_opened": [
+    {
+     "title": "Código Sustantivo del Trabajo (alcaldiabogota, arts. 2, 10, 13, 143, 74 post-2010 discarded)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104"
+    },
+    {
+     "title": "Leyes desde 1992 - Vigencia expresa: Ley 146 de 1994 (convention arts. 7, 25)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0146_1994.html"
+    },
+    {
+     "title": "Ley 146 de 1994 - Gestor Normativo Función Pública (convention text arts. 7, 10 — art. 10 is the torture provision; not equal pay)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=37815"
+    },
+    {
+     "title": "Senado basedoc - Codigo Sustantivo Trabajo (fragments)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr004.html"
+    },
+    {
+     "title": "CIDH Informe Anual 2001, Capítulo VI",
+     "url": "https://cidh.oas.org/annualrep/2001sp/cap.6.htm"
+    }
+   ],
+   "starting_answer_concern": "The citation is misnumbered: the equal-pay text the MRD quotes is in Art. 143 ('A trabajo igual, salario igual'), not Art. 138 ('Lugar y tiempo de pago'). The MRD also cites 'Ley 146 de 2004'; the equal-treatment protection of the Migrant Workers Convention (art. 25) was approved in Ley 146 de 1994. The answer 'Yes' is nonetheless right.",
+   "confidence": "medium",
+   "notes": "Ley 100 de 1993 is not cited by the MRD and was not read; no rulings were read; no practice evidence specific to Colombian migrant workers was read. Implementation is low confidence."
+  },
+  "q97": {
+   "question_id": 97,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes",
+     "basis": "Law in force: CST Art. 11 (right to choose profesión u oficio) and Art. 2 (application to all habitantes) unchanged since enactment (Decreto 2663 de 1950); Constitution Arts. 26 and 13; no migration statute in force needing to be read for work permits (Decreto 2107 de 2001 published 2001-10-08 covers admission/visas/expulsion; work permit tied to admission). Free choice in employment itself is protected; the visa regime ties employment to the sponsored employer (change of employer → new visa/work permit), as already noted in the cited citation's framework. Implementation: no practice evidence read for this period; rate 'Sometimes' with low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Sometimes",
+     "basis": "Same regime: Decreto 4000 de 2004 in force (in force 2004-12-01, published 2004-12-01, replaced Decreto 2107 de 2001 except Arts. 29-38). Work permit regime: visas for employment tie the holder to the sponsored employer; visa change upon change of employer. CST arts. 2 and 11 unchanged; Const. arts. 26 and 13 unchanged. Implementation low confidence; no migrant-specific practice evidence read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Same regime: Decreto 4000 de 2004 in force (replaced by Decreto 834 de 2013 on 2013-04-25). Decreto 4000 de 2004 Art. 9.9: 'Por cambio de empleador o terminación de la actividad autorizada... se procederá al cambio respectivo' (visa termination on change of employer; excepted: 'Temporal Cónyuge o Compañero(a) Permanente de Nacional Colombiano; Temporal Padre o Madre de Nacional; Temporal Refugiado o Asilado y Residente, casos en los cuales se procederá al cambio respectivo'). Art. 1.2: requirements for issuance; Art. 16: 'Cuando se trate de visas que otorgan autorización para trabajar, tanto el extranjero, como el empleador o contratante, deberán cumplir con las normas laborales del estado colombiano...'. Implementation 'Usually' with low-medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Same regime: Decreto 834 de 2013 in force (2013-04-25, compiled 2015-05-26 into Decreto 1067 de 2015). Work-permit rules for visa M: open permit (numerales 1-4 of art. 17: family reunification, adoption, Mercosur, refugees) and closed permit (numerales 5, 7: fixed job/profession; numeral 6: company-shares). Visa R: open permit (art. 23). Visa V: closed or none (art. 13). Change of employer within a closed visa triggers visa termination and requires new visa; open visas allow any lawful activity. Implementation 'Usually' with medium confidence (2020 MRD rating same)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Art. 26 (freedom of profession/occupation) and Art. 13 (equality)",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo (Decreto 2663 de 1950)",
+     "article": "Art. 11 (derecho al trabajo)",
+     "role": "cited",
+     "in_force": "1950-08-05 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 74 de 1968",
+     "article": "Art. 6 (approval of ICESCR)",
+     "role": "cited",
+     "in_force": "1968 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Arts. 13 (Visa V work permit), 20 (Visa M work permit), 23 (Visa R open work)",
+     "role": "cited",
+     "in_force": "2017-08-02 to 2022-10-20",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 16 (permission to work) and Art. 9.9 (visa termination on change of employer)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 7 (visa TP) and the migration/admission regime",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017 (Ministerio de Relaciones Exteriores), por la cual se dictan disposiciones en materia de visas",
+     "article": "Art. 20 (Visa M work permit); Art. 23 (Visa R open work); Art. 13 (Visa V work permit)",
+     "kind": "new_instrument",
+     "passage": "Art. 20: 'La visa tipo M que se otorgue en las condiciones de los numerales 1 al 4 del artículo 17, tendrá un permiso abierto de trabajo y permite a su titular realizar cualquier actividad lícita en el territorio nacional.' Art. 23: 'La visa tipo R tiene un permiso abierto de trabajo y permite a su titular realizar cualquier actividad lícita en el territorio nacional.' Art. 13: permiso de trabajo en la visa tipo V se regirá por reglas...",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70275",
+     "what_changed": "Replaced Resolución 1980 de 2014 and the migration/visa rules of the time; open work permit for visa M (family/adoption/Mercosur/refugees) and visa R; closed work permit for visa M (fixed job/profession/company shares) and visa V."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013 ('por el cual se dictan disposiciones migratorias'), art. 76 (derogation)",
+     "article": "Decreto 4000 de 2004",
+     "kind": "replaced",
+     "passage": "Artículo 16. Derogado por el art. 76, Decreto Nacional 834 de 2013.",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+     "what_changed": "Decree 4000 de 2004 was repealed (derogated by Art. 76) and replaced by the 2013 migration regime; the same open/closed work permit structure continued into 2015-2022 through Decreto 1067 de 2015 and Resolución 6045 de 2017."
+    }
+   ],
+   "repealed_search": "Not applicable (starting answer is not the lowest option). For the 2020 starting answer, the relevant provision (visa work permit) existed throughout and the work permit was never repealed; only the implementing instrument changed (Decreto 4000 de 2004 → Decreto 834 de 2013 → Decreto 1067 de 2015 → Resolución 6045 de 2017 → Resolución 5477 de 2022, the last after the window).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "OIM Colombia – Perfil Migratorio de Colombia (2010)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/planeacion_estrategica/Transparencia/estudio_oim_con_el_apoyo_de_colombia_nos_une_y_otras_entidades.pdf",
+     "year": 2010,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2020 starting answer rests on Resolución 6045 de 2017 (not the 2022 successor, since the latter is out of window); the same answer holds on 1 Jan 2000-2015 at the level of the visa regime. Not read: Ley 74 de 1968 (approval of ICESCR); the 2001 Decreto 2107 de 2001 work-permit text (i.e. its precise article about 'permiso abierto/cerrado') could not be read. Implementation for all dates is low confidence.",
+   "sources_opened": [
+    {
+     "title": "Resolución 6045 de 2017 (alcaldiabogota, arts. 13, 20, 23)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70275"
+    },
+    {
+     "title": "Resolución 6045 de 2017 (jurinfo, arts. 2, 6, 16-20, 26-28)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (cancillería; only derogation notes)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (alcaldiabogota; derogation notes and arts. 1-9 in derogation)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460"
+    }
+   ],
+   "starting_answer_concern": "None beyond the miscited citation: no methodology difference — the 2023 citation rests on Resolución 5477 de 2022, which is not in force on 1 Jan 2020; the answer must be read from Resolución 6045 de 2017 (arts. 13/20/23), which coexists with the same structural answer.",
+   "confidence": "medium",
+   "notes": "Implementation is low confidence for all past dates; legal texts were read, practice evidence is thin."
+  },
+  "q99": {
+   "question_id": 99,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No automatic right to work for the spouse/partner: family/beneficiary arrangements (Decreto 2107 de 2001, published 2001-10-08) do not confer work rights on family members. The work permit is tied to the principal's visa; a spouse admitted as beneficiary does not work. No implementation evidence read; the rule is a legal-rule fact."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 (in force 2004-12-01): family visas (Cónyuge o Compañero Permanente de Nacional Colombiano, Temporal Padre o Madre) are issued to the family member, but the family beneficiary visa is not a work visa. The alternative (work visa as a principal) is open. No implementation evidence read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 (in force): the beneficiary visa is a family-admission visa; the spouse/partner of the visa holder does not automatically hold a work permit. The spouse who applies separately as a principal (e.g. 'Cónyuge' work visa) may be granted a work permit (e.g. through ev., Visa M family-based) — but by separate application, not automatically. Implementation Does Not Apply (no work protection)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 in force (in force until Decreto 1067 de 2015, 2015-05-26): same rule. The beneficiary visa category exists (art. 26/27/28 of Resolución 6045 de 2017) and 'La visa en calidad de beneficiario no permite trabajar.' The spouse who applies separately as a principal (e.g. as 'cónyuge' / family visa, numerales 1-4 of art. 17 of the successor Resolución 6045 de 2017 in force on 2015) can have an open work permit — but that requires a separate application, not automatic. Implementation Does Not Apply."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 26 (beneficiary destination), Art. 27 (validity), Art. 28 (no work), Art. 29 (family binding)",
+     "role": "cited",
+     "in_force": "2017-08-02 to 2022-10-20",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 9.9 (change of employer — visa termination; 'excepto las Visas Temporal Cónyuge o Compañero(a) Permanente... y Residente' — beneficiary/family visas)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 28 'Permiso de trabajo'; Art. 26 'Destinatarios'",
+     "kind": "new_instrument",
+     "passage": "Art. 28. PERMISO DE TRABAJO. La visa en calidad de beneficiario no permite trabajar.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70275",
+     "what_changed": "Made the beneficiary visa (family) unable to work, replacing earlier practice; automatic right to work for spouse/partner remained absent."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Regime of visa admission (arts. 7-76 derogating Decreto 4000 de 2004)",
+     "kind": "replaced",
+     "passage": "Artículo 9.9... 'Por cambio de empleador o terminación de la actividad autorizada, excepto las Visas Temporal Cónyuge o Compañero(a) Permanente de Nacional Colombiano; Temporal Padre o Madre de Nacional; Temporal Refugiado o Asilado y Residente...' (text of Decreto 4000 de 2004, derogated by 834 de 2013).",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+     "what_changed": "Replaced the 2004 visa regime (aerono: Decreto 2107 de 2001 was already replaced) without changing the beneficiary-no-work rule."
+    }
+   ],
+   "repealed_search": "Not applicable — the lowest option is the ending answer (No). Searched for a protection 2000-2020 that was repealed/narrowed: beneficiary-visa regime was in force throughout (Decreto 2107 de 2001 → Decreto 4000 de 2004 → Decreto 834 de 2013 → Resolución 6045 de 2017 → Resolución 5477 de 2022), and the family beneficiary visa consistently prohibited work; the automatic right to work for the spouse/partner of the principal was never granted in that window. The only related option was the family-based visa (e.g., Visa M numeral 1) granting an open work permit — an alternative to the beneficiary visa, not an automatic right.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2020 starting answer (cited Resolución 5477 de 2022, art. 93) post-dates 1 Jan 2020; the answer is confirmed from Resolución 6045 de 2017 (art. 28), which existed through the window. Implementation is Does Not Apply for all dates. No practice evidence covering this right was read.",
+   "sources_opened": [
+    {
+     "title": "Resolución 6045 de 2017 (alcaldiabogota, art. 28 beneficiary visa no work)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70275"
+    },
+    {
+     "title": "Resolución 6045 de 2017 (jurinfo, arts. 26-29)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (alcaldiabogota, arts. 5-9)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation rests on Resolución 5477 de 2022 (outside the window); the equivalent 2020 provision is Resolución 6045 de 2017 art. 28 ('La visa en calidad de beneficiario no permite trabajar.'), which gives the same answer. Also note: the spouse who applies separately as a principal (e.g. Visa M 'cónyuge') is not automatically granted work by that rule — but the contrast exists.",
+   "confidence": "high",
+   "notes": "No rulings read; the right is binary (beneficiary visa = no work)."
+  },
+  "q103": {
+   "question_id": 103,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Law in force: Const. arts. 13 (equality incl. national origin), 25 (labor rights) and 100 (right to work); CST arts. 2 (all habitantes), 10 (original 'igualdad de los trabajadores'), 11 (right to work), 13 (minimum rights), 143 (equal pay); Ley 146 de 1994 art. 25 (equal treatment). Explicit national/foreigner equal-conditions rule at stake: CST Art. 74 (in force until 2010-12-29) provided that nationals and foreigners performing equal functions in the same establishment are entitled to equal remuneration/conditions. No practice evidence read for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Same regime (Decreto 4000 de 2004 governs admission but does not touch work conditions). The 90%/80% employment-proportion rule in the CST (arts. 74-75) remains in force (repealed 2010-12-29) — this is a national-work-promotion device, not discrimination; equal treatment for migrants is preserved by Art. 143 and Constitution. No practice evidence read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 1429 de 2010 (2010-12-29) repealed CST arts. 74-75 just before this date — in force on 1 Jan 2010 they applied; the equality rule continues via Art. 143 and Constitution. Ley 146 de 1994 art. 25 unchanged. Practice: no migrant-specific evidence read; the implementation rating is inferred with low-medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Usually",
+     "basis": "Ley 1496 de 2011 in force (arts. 10 and 143 amended), CST arts. 2, 10, 13 in force; Decreto 834 de 2013 in force (Decreto 1067 de 2015). Equal treatment for migrants rests on Constitution + Art. 143 + Ley 146 de 1994 art. 25. Implementation 'Usually' with low-medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Arts. 13 (equality), 25 (labor rights), 100 (right to work)",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo (Decreto 2663 de 1950)",
+     "article": "Art. 10 (igualdad de los trabajadores), Art. 13 (mínimo de derechos), and Art. 2 (application to todos sus habitantes)",
+     "role": "cited",
+     "in_force": "1950-08-05 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo",
+     "article": "Art. 74 (proportion + igualdad de condiciones for nationals and foreigners)",
+     "role": "predecessor",
+     "in_force": "1950-08-05 to 2010-12-29",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-12-29",
+     "instrument": "Ley 1429 de 2010 (art. 65 par. 3, Diario Oficial 47937 de 29-12-2010)",
+     "article": "CST Arts. 74-75",
+     "kind": "repealed",
+     "passage": "ARTICULO 74. Derogado por el parágrafo 3 del art. 65, Ley 1429 de 2010.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+     "what_changed": "The 90%/80% proportion rule and the explicit nationals/foreigners equal-conditions rule were repealed. Equal treatment survives through Art. 143 and Constitution."
+    },
+    {
+     "date": "2011-12-29",
+     "instrument": "Ley 1496 de 2011 (art. 2, Diario Oficial 48297 de 29-12-2011)",
+     "article": "CST Art. 10",
+     "kind": "amended",
+     "passage": "ARTICULO 10. Modificado por el art. 2, Ley 1496 de 2011. <El nuevo texto es el siguiente> IGUALDAD DE LOS TRABAJADORES Y LAS TRABAJADORAS. Todos los trabajadores y trabajadoras son iguales ante la ley, tienen la misma protección y garantías, en consecuencia, queda abolido cualquier tipo de distinción por razón del carácter intelectual o material de la labor, su forma o retribución, el género o sexo salvo las excepciones establecidas por la ley.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+     "what_changed": "Added género/sexo to the equality rule; equality of treatment otherwise unchanged."
+    }
+   ],
+   "repealed_search": "Not applicable — same starting-answer logic (Yes is the positive option, not the lowest). For the lowest-option analysis: no protection in 2020 is removed; what changed in 2010 was Art. 74 (equal conditions between nationals and foreigners in the same workplace) which was repealed by Ley 1429 de 2010 1 Jan 2011.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "OIM Colombia – Perfil Migratorio de Colombia (2010)",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/planeacion_estrategica/Transparencia/estudio_oim_con_el_apoyo_de_colombia_nos_une_y_otras_entidades.pdf",
+     "year": 2010,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 10's history is read from the consolidated text (which quotes the original); Art. 13 is unchanged in text; Arts. 74-75 read from the consolidated text with their derogation note. No rulings read.",
+   "sources_opened": [
+    {
+     "title": "Código Sustantivo del Trabajo (alcaldiabogota; arts. 2, 10, 13, 74, 143)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104"
+    }
+   ],
+   "starting_answer_concern": "The MRD quotes Art. 13 and 10 without quoting the original 10; the answer 'Yes' holds for all dates. One anomaly: the MRD cites 'Arts. 10 and 13' of the CST without noting that Art. 10 was amended by Ley 1496 de 2011 (gender-inclusive wording) — no substantive change to migrant rights.",
+   "confidence": "medium",
+   "notes": "Practice evidence thin; rating is inferred."
+  },
+  "q135": {
+   "question_id": 135,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Law in force: Constitution Art. 13 (1991): 'todos los hombres son, por naturaleza, igualmente libres e independientes... sin ninguna discriminación por razones de sexo, raza, origen nacional o familiar, lengua, religión, opinión política o filosófica.' This prohibits discrimination on race; the Constitution also applies to all (independiente de nacionalidad). Law 2136 de 2021 (post-2020) is not in force. No practice evidence read; the only sources read are general CIDH/migration-profile materials which are not Colombia-specific-discrimination-specific."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same law as 2000. No practice evidence for Colombian migrants on discrimination in this period; CIDH 2001 general report notes the problem of racism/discrimination in migrant workers, not Colombia-specific."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same law. Practice: OIM Colombia migration profile (2010) documents the migrant flow, not discrimination incidents. Corte Constitucional tutela jurisprudence (2010-2015) protects equal treatment to migrants (e.g., T-535-20 cited as example); older tutelas not read. Rating 'Usually' with low-medium confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same law. Practice: no migrant-specific racial/ethnic discrimination evidence read specific to 2015; the answer is unchanged from 2010; Corte Constitucional tutelas protect equal treatment for migrants but none read. Rating 'Usually' with low-medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Art. 13 (equality/non-discrimination, incl. origen nacional/raza)",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 2136 de 2021",
+     "article": "Art. 4 ('No discriminación: Las disposiciones de esta Ley, se aplicarán sin discriminación por motivo de raza, color, sexo, edad, estado civil, religión o creencia, nacionalidad o ascendencia...')",
+     "role": "other_in_force",
+     "in_force": "2021-08-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2021-08-04",
+     "instrument": "Ley 2136 de 2021 (Política Integral Migratoria)",
+     "article": "Art. 4",
+     "kind": "new_instrument",
+     "passage": "No discriminación: Las disposiciones de esta Ley, se aplicarán sin discriminación por motivo de raza, color, sexo, edad, estado civil, religión o creencia, nacionalidad o ascendencia...",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=115641",
+     "what_changed": "Post-2020; outside the window. Specific anti-discrimination provision for migrants was never enacted before 2021; Constitution Art. 13 applied throughout."
+    }
+   ],
+   "repealed_search": "Not applicable — the 2020 starting answer is Yes, not the lowest option. Notably no specific migrant anti-discrimination statute existed pre-2021; the constitutional ban on racial/ethnic discrimination (Art. 13) is the only protection and it existed on every date 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Informe Anual de la CIDH 2001, Capítulo VI (Relatoría sobre Trabajadores Migratorios)",
+     "url": "https://cidh.oas.org/annualrep/2001sp/cap.6.htm",
+     "year": 2002,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2000"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Only verifiable 2000-2020 sources in the session are the search results (not read) and general CIDH reports; no Colombian statute adding explicit racial/ethnic anti-discrimination coverage to migrants existed in the window (Ley 2136 de 2021 came in 2021). Confidence medium; past-date ratings low-medium.",
+   "sources_opened": [
+    {
+     "title": "Ley 2136 de 2021 (search snippet only)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=115641"
+    },
+    {
+     "title": "Leyes desde 1992 - Vigencia expresa: Ley 2136 de 2021",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html"
+    },
+    {
+     "title": "CIDH Informe Anual 2001, Capítulo VI",
+     "url": "https://cidh.oas.org/annualrep/2001sp/cap.6.htm"
+    }
+   ],
+   "starting_answer_concern": "The 2023 MRD citation rests on Ley 2136 de 2021 art. 4, which entered into force in August 2021 — five months after the starting date. On 1 Jan 2020, the only protection is Constitution Art. 13; the answer 'Yes' is unchanged but the citation should be read as the 1991 wording, not the 2021 version. Also, the 2020 implementation rating ('Usually; Effectively Always') cannot be supported by evidence specific to Colombia for that date; the MRD's citation is the constitutional text alone.",
+   "confidence": "medium",
+   "notes": "No rulings were read. For discrimination on ethnicity: Constitution Art. 13 covers raza and origen nacional; explicit 'origen étnico' coverage for migrants came only with Ley 2136 de 2021 (post-window). The constitutional ban does not hinge on status; applies to all."
+  }
+ },
+ "meta": {
+  "turns": 48,
+  "calls": 50,
+  "searches": 23,
+  "reads": 27,
+  "out_tokens": 29772,
+  "peak_context": 74551,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 612
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr004.html",
+   "find": "artículo 10|artículo 11|artículo 13|artículo 138"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "beneficiario|ARTÍCULO 93|ARTÍCULO 92|ARTÍCULO 94|terminación anticipada"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr004.html",
+   "find": "extranjeros|libertad para escoger|mínimo de derechos|ARTICULO 10|ARTICULO 11|ARTICULO 13"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+   "find": "ARTÍCULO 10|ARTÍCULO 11|ARTÍCULO 13|ARTÍCULO 143"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=33104",
+   "find": "ARTÍCULO 143|A trabajo igual|extranjeros"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_6045_2017.pdf",
+   "find": "beneficiar"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "beneficiar"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "tipo de visa|Clase de visa|VISA DE BENEFICIARIO|Visa de beneficiario"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "Permiso de trabajo|permiso de trabajo|trabajo.*visa|VISA TIPO"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=37815",
+   "find": "artículo 7|artículo 10|ARTÍCULO 7|ARTÍCULO 10"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0146_1994.html",
+   "find": "ARTÍCULO 25|ARTICULO 25|remuneración"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47133",
+   "find": "ARTÍCULO 13"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "Visa tipo “M”|VISA TIPO “M”|Visa de migrante"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "PERMISO DE TRABAJO|trabajo"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "VISA TIPO “M”"
+  },
+  {
+   "url": "https://www.leyex.info/documents/leyes/5d7835618c9328a8465b3fed042fc1b9.htm",
+   "find": "Artículo 16|Permiso de trabajo|abierto|cerrado"
+  },
+  {
+   "url": "https://www.asuntoslegales.com.co/consultorio/lo-que-debe-saber-de-las-visas-que-permiten-trabajar-en-colombia-3155250",
+   "find": "abierto|cerrado|Decreto"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": "ARTÍCULO 16"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": "PERMISO DE TRABAJO"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "PERMISO DE TRABAJO"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "trabajo"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70275",
+   "find": "permiso abierto"
+  },
+  {
+   "url": "https://cidh.oas.org/annualrep/2001sp/cap.6.htm",
+   "find": "Colombia|xenofobia|discriminación|trabajadores"
+  },
+  {
+   "url": "https://www.cidh.oas.org/annualrep/99span/capitulo6migrantes2.htm",
+   "find": "Colombia|xenofobia|trabajadores migratorios"
+  },
+  {
+   "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=HUl8y+cDnHoet4VRghdHjsFWlG8g%2FPxyZqi4eLnt7o304SGvD7B9UcL8ncf0yLlghgfpV13sLas+In0bNDD0W0fAKWWkOKciAA+f1RbolYk%3D",
+   "find": "igualdad|discriminación|salario|trabajo"
+  },
+  {
+   "url": "https://www.brookings.edu/wp-content/uploads/2018/12/venezuelan-migrants_spanish.pdf",
+   "find": "informal|discriminación|empleo|salario"
+  },
+  {
+   "url": "https://www.acnur.org/publicaciones/las-personas-refugiadas-y-migrantes-trabajadoras-tienen-derechos-en-colombia",
+   "find": "discriminación|igualdad|informal"
+  }
+ ],
+ "searches": [
+  "Código Sustantivo del Trabajo Colombia artículo 138 igualdad de salario nacionalidad",
+  "Resolución 6045 de 2017 Colombia visas beneficiarios art. 93 visa beneficiario",
+  "Código Sustantivo Trabajo Colombia \"ARTICULO 138\" igualdad salario nacionalidad \"edades\" histórico",
+  "Código Sustantivo del Trabajo Colombia artículo 10 artículo 13 texto original 1950 extranjeros",
+  "\"A trabajo igual\" Código Sustantivo del Trabajo artículo 143 salario igual anulidad diferencias",
+  "Resolución 6045 de 2017 Colombia \"visa beneficiario\" artículo",
+  "Ley 146 de 2004 Colombia Convención Migrantes Convencional 146 2004",
+  "\"Ley 146 de 2004\" Colombia migrar",
+  "Ley 146 de 1994 Colombia Convención Internacional Trabajadores Migratorios",
+  "Convención Internacional Trabajadores Migratorios artículo salario igual condiciones trabajo igual trato",
+  "Ley 2136 de 2021 Colombia artículo 4 discriminación",
+  "Constitución Política Colombia artículo 13 \"todos los hombres\" no discriminación texto",
+  "Decreto 4000 de 2004 Colombia visas \"permiso de trabajo\" artículo",
+  "Decreto 4000 de 2004 \"Artículo 16\" permiso de trabajo texto",
+  "\"Cuando se trate de visas que otorgan autorización para trabajar\"",
+  "Decreto 2107 de 2001 Colombia visas \"permiso de trabajo\" texto",
+  "Decreto 4000 de 2004 Colombia visa beneficiario \"permiso de trabajo\" cónyuge",
+  "Ley 1496 de 2011 Colombia fecha publicación",
+  "Colombia migrantes derechos laborales reporte 2000-2010 discriminación trabajadores",
+  "ACNUR Colombia trabajadores migrantes derechos informe 2018 laborales",
+  "Ley 1429 de 2010 Colombia fecha publicación Diario Oficial",
+  "Colombia informe trabajadores migrantes reclusión discriminación 2000 2001 2005 informe",
+  "Decreto 2107 de 2001 Colombia visa beneficiario cónyuge permiso de trabajo"
+ ]
+}

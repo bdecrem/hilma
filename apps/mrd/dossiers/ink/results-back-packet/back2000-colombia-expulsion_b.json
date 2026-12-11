@@ -1,0 +1,344 @@
+{
+ "name": "back2000-colombia-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2371 de 1996 governed control of foreigners (art. 194: deportation by motivated DAS resolution). Nothing in the deportation or expulsion text shown requires the authority to tell a foreigner that asylum may be available. Decreto 1598 de 1995 (refugee procedure) was not read. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2107 de 2001 (arts. 140 ff.) replaced Decreto 2371 de 1996, and Decreto 2450 de 2002 replaced the refugee decree. Neither text shown contains a duty to advise of asylum before deportation, expulsion or refusal of entry. Decreto 4000 de 2004 had been published but probably was not yet in force. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 arts. 101-104 provided deportation and expulsion by motivated resolution, with no duty to advise of asylum. Decreto 4503 de 2009 (refugee procedure) could not be read. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 art. 28 ordered refused foreigners returned immediately, with no appeal and no mention of asylum information. Decreto 4000 de 2004 arts. 99-113 stayed in force, and Decreto 2840 de 2013 dealt with refugee claims only once a person had applied. None of these instruments required a person to be told about asylum. This is the same position as on 1 January 2020."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996 as the rules on deportation and expulsion (motivated DAS resolution plus vía gubernativa appeals). It created no duty to advise of asylum.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Arts. 28-29, 76",
+     "kind": "new_instrument",
+     "what_changed": "Refusal of entry: an immediate return order, 'Contra esta decisión no procede ningún recurso', with no asylum information. Art. 76 repealed most of Decreto 4000 de 2004, which itself provided no advice duty.",
+     "relied_on": [
+      "E5",
+      "P3"
+     ]
+    },
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Arts. 15, 32",
+     "kind": "new_instrument",
+     "what_changed": "New refugee procedure. It applies to applicants and contains no duty to inform people of asylum before they are expelled or refused entry.",
+     "relied_on": [
+      "E6",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "In every regime from 2000 to 2020 (Decreto 2371/1996 art. 194, Decreto 2107/2001 art. 140, Decreto 4000/2004 art. 101, Decreto 834/2013 art. 28, Decreto 1067/2015 2.2.1.13.1.1), deportation and refusal of entry are decided by motivated resolution or immediate return. None of the texts tells the authority to inform the person that asylum may be available. The refugee decrees deal only with claims already made. No repealed protection was found.",
+   "packet": "thin",
+   "missing": "Texts of the refugee decrees Decreto 1598 de 1995, Decreto 2450 de 2002 and Decreto 4503 de 2009 (the Cancillería and ICBF copies were blocked), to confirm they contain no information duty at the border.",
+   "confidence": "medium"
+  },
+  "q57": {
+   "question_id": 57,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Only ordinary non-refoulement applied, through the 1951 Convention (Ley 35 de 1961) and Decreto 1598 de 1995 (not read). Nothing found bans removal to a third country from which the person would be sent on. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2450 de 2002 (not read) replaced the refugee decree. Nothing shown bans chain refoulement."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4503 de 2009 (not read) governed refugee procedure. Nothing shown bans chain refoulement."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 2840 de 2013 art. 32 bars returning an asylum seeker 'a otro país, sea o no de origen' where life or liberty is at risk. That covers direct return to a third country but not onward expulsion, and it is the provision the 2020 answer rests on."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2013-12-06",
+     "instrument": "Decreto 2840 de 2013",
+     "article": "Art. 32",
+     "kind": "new_instrument",
+     "what_changed": "Adds an express non-refoulement rule for asylum seekers: 'No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre…'. It does not bar removal to a country that would itself expel the person onward, so the indicator is unchanged.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.3.1.6.20",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 2840 art. 32 word for word. No change.",
+     "relied_on": [
+      "E5",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The only non-refoulement wording found ('No se devolverá al solicitante de refugio a otro país, sea o no de origen, donde su vida, libertad e integridad personal peligre') protects against direct return to a dangerous country. It does not mention onward or chain expulsion. Before 2013, the treaty incorporated by Ley 35 de 1961 gave only the Article 33 obligation. The earlier refugee decrees could not be read.",
+   "packet": "thin",
+   "missing": "Texts of Decreto 1598 de 1995, Decreto 2450 de 2002 and Decreto 4503 de 2009 (non-refoulement articles); the Cancillería and ICBF copies were blocked.",
+   "confidence": "medium"
+  },
+  "q59": {
+   "question_id": 59,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 2371 de 1996 art. 194: 'mediante resolución motivada podrán ordenar la deportación del extranjero que esté incurso en cualquiera de las causales establecidas en el artículo 195'. This means an individual, motivated decision on grounds the decree lists, together with Constitución art. 29 (due process). No practice evidence for the period; the rating is carried over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 2107 de 2001 arts. 140-143: deportation and expulsion by 'Resolución motivada' on the listed grounds. Decreto 4000 de 2004 kept the same scheme. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 4000 de 2004 arts. 101 and 104 (deportation and expulsion by 'Resolución motivada' on listed grounds). The text is seen as compiled in Decreto 1067 de 2015 with the source note 'Decreto 4000 de 2004, art. 101/104'. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 834 de 2013 art. 76 left Decreto 4000 de 2004 arts. 99-113 in force, so arts. 101-104 still governed, now applied by Migración Colombia. Ley 1437 de 2011 art. 49 requires 'La individualización de la persona' and 'El análisis de hechos y pruebas'. No practice evidence read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 140-143",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2371 de 1996 arts. 194 ff. Deportation is still by motivated DAS resolution on listed grounds. Substance unchanged.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101-104",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2107 de 2001. Deportation (art. 101) and expulsion (art. 104) are still by 'Resolución motivada' on listed grounds. Its exact entry into force (reportedly two months after publication) was not seen in the text.",
+     "relied_on": [
+      "P4"
+     ]
+    },
+    {
+     "date": "2012-07-02",
+     "instrument": "Ley 1437 de 2011",
+     "article": "Arts. 47, 49",
+     "kind": "new_instrument",
+     "what_changed": "A general sanctioning procedure: charges stating the facts, then a final act individualising the person and analysing facts and evidence. It reinforces the individual, lawful decision. The in-force date comes from the country list, not from the text.",
+     "relied_on": [
+      "E3",
+      "P10"
+     ]
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "what_changed": "Repealed Decreto 4000 arts. 1-98 and 114-125, leaving the deportation and expulsion articles (99-113) in force. No change to the indicator.",
+     "relied_on": [
+      "E4",
+      "P3"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1.1, 2.2.1.13.2.1",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 4000 arts. 101 and 104: Migración Colombia orders deportation and expulsion 'mediante Resolución motivada' on listed grounds. No change in substance.",
+     "relied_on": [
+      "P4"
+     ]
+    }
+   ],
+   "reason": "In every period the decisive words are that deportation and expulsion are ordered 'mediante resolución motivada' against a foreigner 'incurso en cualquiera de las causales' that the regulation lists (Decreto 2371/1996 art. 194; Decreto 2107/2001 art. 140; Decreto 4000/2004 arts. 101, 104; Decreto 1067/2015 2.2.1.13.1.1, 2.2.1.13.2.1). These sit under the due-process clause of Constitución art. 29. Resolución 2357 de 2020, cited by the MRD, came into force after 1 January 2020 and is not needed. The open-ended security ground in 2.2.1.13.2.2 is a limit but existed throughout.",
+   "packet": "thin",
+   "missing": "Decreto 2371 de 1996 expulsion articles (only art. 194 on deportation was seen); the original text of Decreto 4000 de 2004 with its entry-into-force clause; practice evidence for 2000-2015 (Defensoría, DAS-era tutela rulings such as T-321/96, T-956/13).",
+   "confidence": "low"
+  },
+  "q61": {
+   "question_id": 61,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 2371 de 1996 art. 194: 'Contra este acto administrativo proceden los recursos de la vía gubernativa que se concederán en el efecto suspensivo'. The appeal is under Decreto 01 de 1984, with exceptions where the decree says so. No practice evidence; the rating is carried over."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 2107 de 2001 art. 140: vía gubernativa appeals with suspensive effect, except no appeal against deportation that follows a visa cancellation (parágrafo). No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 4000 de 2004 art. 101 allows administrative appeals against deportation. Art. 104 allows appeals against expulsion 'que se concederán en el efecto suspensivo'. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 4000 arts. 101-104 were still in force, and Ley 1437 de 2011 art. 47 (15 days for 'descargos') and art. 74 (reposición and apelación) applied. No practice evidence read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 140",
+     "kind": "replaced",
+     "what_changed": "Kept vía gubernativa appeals with suspensive effect against deportation (as in Decreto 2371/1996 art. 194). It bars appeals where deportation follows a visa cancellation.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101, 104",
+     "kind": "replaced",
+     "what_changed": "Kept appeals against deportation (no appeal after a visa cancellation) and suspensive-effect appeals against expulsion. Substance unchanged.",
+     "relied_on": [
+      "P4"
+     ]
+    },
+    {
+     "date": "2012-07-02",
+     "instrument": "Ley 1437 de 2011",
+     "article": "Arts. 47, 74",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Decreto 01 de 1984. Charges, 15 days for 'descargos' and evidence, then reposición and apelación against final acts. Continuity of the right.",
+     "relied_on": [
+      "E3",
+      "P10"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.1.1, 2.2.1.13.2.1",
+     "kind": "renumbered",
+     "what_changed": "Compiles the deportation appeal ('proceden los recursos del procedimiento administrativo') and the expulsion appeal ('recursos de la sede administrativa, que se concederán en el efecto suspensivo'). No change in substance.",
+     "relied_on": [
+      "E5",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "From 1996 to 2020 the migration decrees let a foreigner contest a deportation or expulsion resolution through administrative appeals with suspensive effect before it is carried out. Examples: Decreto 2371/1996 art. 194 'proceden los recursos de la vía gubernativa que se concederán en el efecto suspensivo'; Decreto 2107/2001 art. 140; Decreto 4000/2004 arts. 101, 104; Decreto 1067 2.2.1.13.2.1. From 2012, Ley 1437 arts. 47 and 74 add a descargos stage. The gap with no appeal after a visa cancellation existed throughout and does not mark a change.",
+   "packet": "thin",
+   "missing": "Decreto 01 de 1984 provisions on vía gubernativa and descargos (2000-2012); Decreto 2371 de 1996 expulsion articles; practice evidence for 2000-2015 (Defensoría del Pueblo, Corte Constitucional T-956/13 and T-295/18 read in full).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 4,
+  "reads": 4,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 185,
+  "out_tokens": 10592,
+  "tokens": {
+   "input": 1257,
+   "output": 10592,
+   "cache_read": 490217,
+   "cache_write": 108950
+  },
+  "cost_usd": 1.1811
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "ARTÍCULO 2.2.1.13.1.1 | ARTÍCULO 2.2.1.13.2.1 | ARTÍCULO 2.2.1.13.2.2 | Decreto 4000 de 2004, art. 10"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/decreto_4000_2004.htm",
+   "find": "ARTÍCULO 101 | ARTÍCULO 104 | ARTÍCULO 125 | dos (2) meses"
+  },
+  {
+   "url": "https://normograma.mincultura.gov.co/mincultura/compilacion/docs/decreto_4000_2004.htm",
+   "find": "ARTÍCULO 101 | ARTÍCULO 104 | ARTÍCULO 125 | ARTÍCULO 126"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_2371_1996.htm",
+   "find": "deportación | expulsión | vía gubernativa | resolución motivada"
+  }
+ ],
+ "searches": [
+  "Decreto 4000 de 2004 \"Artículo 103\" expulsión \"resolución motivada\" recursos efecto suspensivo texto",
+  "Decreto 2371 de 1996 deportación expulsión \"resolución motivada\" DAS recursos texto completo",
+  "\"Decreto 2371 de 1996\" deportación \"vía gubernativa\" artículo expulsión extranjero DAS",
+  "decreto 2371 1996 \"por el cual se dictan disposiciones sobre expedición de visas, control de extranjeros\" texto artículo deportación"
+ ]
+}

@@ -111,7 +111,7 @@ export default function Dashboard() {
     <main className="wrap">
       <header className="top">
         <div className="eyebrow">
-          <span>MRD · six new dossiers · <a href="/mrd/dossiers/review">blind review</a> · <a href="/mrd/crawl">the crawl</a> · <a href="/mrd">the library</a></span>
+          <span>MRD · six new dossiers · <a href="/mrd/dossiers/review">blind review</a> · <a href="/mrd/inkling">MRD next steps</a> · <a href="/mrd/crawl">the crawl</a> · <a href="/mrd">the library</a></span>
           <span className={`live ${active ? 'on' : ''}`}>
             <i />{active ? 'running' : stage.i === 0 ? 'preparing' : 'idle'} · updated {fetchedAt ? ago(new Date(fetchedAt).toISOString(), now) : '—'}
           </span>

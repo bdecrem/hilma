@@ -177,7 +177,7 @@ struct MarkdownView: View {
       }
     case .quote(let s):
       Text(MarkdownParser.inline(s, size: size)).font(OlaFont.serif(size, .italic)).lineSpacing(Metrics.readingLeading).foregroundStyle(Ola.ink2)
-        .padding(.leading, Space.m).overlay(alignment: .leading) { Rectangle().fill(Ola.vermilion).frame(width: 2) }
+        .padding(.leading, Space.m)
     case .code(let lang, let code):
       CodeBlock(lang: lang, code: code)
     case .table(let header, let right, let rows):
@@ -207,8 +207,8 @@ struct CodeBlock: View {
           .padding(.horizontal, Space.m).padding(.bottom, Space.m)
       }
     }
-    .background(Ola.details, in: RoundedRectangle(cornerRadius: 5))
-    .overlay(RoundedRectangle(cornerRadius: 5).strokeBorder(Ola.rule, lineWidth: 1))
+    .background(Ola.details, in: RoundedRectangle(cornerRadius: .box(5)))
+    .boxEdge(5)
   }
 
   func copy() {

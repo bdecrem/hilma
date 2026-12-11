@@ -191,67 +191,52 @@
   padding: 0 var(--s3);
 }
 
-/* ---- "On", by the project's name */
-.power {
-  position: relative;
+/* ---- The dot left of the project's name: filled orange while its computer is on, a hollow ring
+   while it is off. The same 9 px in both states; the button around it is the size of a finger. */
+.power-button {
   flex: none;
-  align-self: center;
-}
-.power-pill {
-  display: inline-flex;
-  align-items: center;
-  min-height: 28px;
-  padding: 0 10px 0 9px;
-  border: 1px solid var(--hairline);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--ink-2);
-  font: inherit;
-  font-size: 15px;
-  font-weight: 550;
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: 0 -6px 0 -9px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
   cursor: pointer;
 }
-.power-pill:hover,
-.power-pill[aria-expanded='true'] {
-  border-color: var(--hairline-strong);
-  color: var(--ink);
+.power-button.still {
+  cursor: default;
 }
-.power-pill .on-dot {
-  width: 8px;
-  height: 8px;
-  margin-right: 7px;
-  vertical-align: 0;
+button.power-button:hover {
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
 }
-.power-pop {
-  position: absolute;
-  top: calc(100% + 8px);
-  left: 0;
-  z-index: 45;
-  display: grid;
-  gap: var(--s2);
-  justify-items: start;
-  width: min(320px, calc(100vw - 2 * var(--s4)));
-  padding: var(--s4);
-  border: 1px solid var(--hairline);
-  border-radius: var(--radius-card);
-  background: var(--surface);
-  box-shadow: var(--float);
-  white-space: normal;
+.power-dot {
+  box-sizing: border-box;
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink-3);
+  background: transparent;
 }
-.power-title {
-  font-weight: 600;
-  color: var(--ink);
+.power-dot.on {
+  border-color: var(--vermilion);
+  background: var(--vermilion);
+  animation: on-dot 2.4s ease-in-out infinite;
 }
-.power-words {
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--ink-2);
+.power-dot.on.working {
+  animation-duration: 0.9s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .power-dot.on {
+    animation: none;
+  }
 }
 .crumbs {
   align-items: center;
-}
-.crumbs .power {
-  margin-left: var(--s2);
 }
 .crumb-projects,
 .to-projects {
@@ -271,13 +256,6 @@
 @media (min-width: 1100px) {
   .app.docked .crumb-projects {
     display: none;
-  }
-}
-@media (max-width: 760px) {
-  /* The pop opens under the pill, which sits toward the right of a phone's header. */
-  .power-pop {
-    left: auto;
-    right: -48px;
   }
 }
 
@@ -439,10 +417,10 @@
 .door .gate-problem {
   max-width: none;
   border: 1px solid var(--hairline);
-  border-left: 2px solid var(--vermilion);
   background: var(--surface);
   color: var(--ink);
   font-size: 15px;
+  border-radius: var(--radius);
 }
 /* The study at night, as a picture: its own blue whatever the page's look. */
 .door-art {
@@ -506,20 +484,7 @@
 :root[data-theme='blue'] .door-art {
   background: transparent;
 }
-/* The pop under "On" lies over the conversation, which otherwise covers a phone's header. */
-.project-head:has(.power-pop),
-.phone-head:has(.power-pop),
-.topbar:has(.power-pop) {
-  z-index: 60;
-}
-.topbar:has(.power-pop) {
-  position: relative;
-}
 
-/* The project's computer is off: the same pill, gray and still. */
-.power-pill.off .power-word {
-  color: var(--ink-3);
-}
 .on-dot.off {
   background: var(--ink-3);
   opacity: 0.55;

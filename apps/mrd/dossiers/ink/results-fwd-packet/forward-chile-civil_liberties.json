@@ -1,0 +1,154 @@
+{
+ "name": "forward-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amends Ley 20.430 and Ley 21.325)",
+     "article": "Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "kind": "amended",
+     "what_changed": "Ley 21.325 was amended only on 'la medida de reconducción o devolución inmediata de personas extranjeras que ingresen de forma irregular'. That does not touch Art. 13 (equal rights) or this indicator.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The 'Yes' rests on Constitution Art. 19, which says 'La Constitución asegura a todas las personas' its rights, together with Ley 21.325 Art. 13: 'El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos' (P5, current text). The only amendment shown in the window is Ley 21.655 (published 20-02-2024). By its title it concerns reconducción, not Art. 13, so the answer is Yes on both dates. Concern about the starting answer: it cites Art. 19 No. 12, which covers opinion and information (P3). Freedom of conscience and worship is in Art. 19 No. 6, which was not shown. That is a citation error, not a change in the law. No practice evidence on religious freedom was found for either date: P7 (INDH 2025) covers only economic and social rights. So implementation stays at the starting 'Usually', with low confidence.",
+   "packet": "thin",
+   "missing": "Three things: the LeyChile version history of the Constitution's Art. 19 (Nos. 6 and 12) for 2023–2025; the text of Ley 21.325 Art. 13 in the version in force on 1 January 2023, and which law made the version of 31-MAR-2025; and practice evidence on migrants' religious freedom in 2022–2025.",
+   "confidence": "medium"
+  },
+  "q83": {
+   "question_id": 83,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "kind": "amended",
+     "what_changed": "This amendment covers only reconducción and immediate return. Art. 13 of Ley 21.325 is untouched, so the indicator is not affected.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Constitution Art. 19 No. 12 assures 'a todas las personas' 'La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio' (P3). Ley 21.325 Art. 13 guarantees 'respecto de todo extranjero, la igualdad en el ejercicio de los derechos' (P5). No amendment to either provision in the window is shown, so the answer is Yes in both 2023 and 2026. No practice source addresses migrants' freedom of opinion; P7 is about social rights. Implementation therefore stays 'Usually' on both dates, with low confidence.",
+   "packet": "thin",
+   "missing": "The constitutional version history for Art. 19 No. 12; the text of Ley 21.325 Art. 13 as of 1 January 2023, and what the 31-MAR-2025 version changed; and practice evidence on migrants' freedom of opinion.",
+   "confidence": "medium"
+  },
+  "q85": {
+   "question_id": 85,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "kind": "amended",
+     "what_changed": "This amendment covers only reconducción. Ley 21.325 Art. 13 is untouched, so freedom of expression is not affected.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Art. 19 No. 12 guarantees to all persons freedom 'de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio' (P3). Ley 21.325 Art. 13 extends equal exercise of rights to 'todo extranjero' (P5). No change in the window is shown, so the answer is Yes on both dates. No documented practice on migrants' expression was found for either period. Implementation stays 'Usually', with low confidence.",
+   "packet": "thin",
+   "missing": "The constitutional version history for Art. 19 No. 12; the 2023 text of Ley 21.325 Art. 13 and what the 2025 version changed; and practice evidence, for example INDH or UN reports on migrants' expression or protests.",
+   "confidence": "medium"
+  },
+  "q87": {
+   "question_id": 87,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer is 'No' because, in its view, irregular migrants cannot join trade unions. Art. 19 No. 15 ('El derecho de asociarse sin permiso previo', P3) and Ley 21.325 Art. 13 show no amendment in the window. No new instrument or ruling was shown that changes union access for irregular migrants. So 'No' and 'Does Not Apply' carry over to both dates. Concern about the starting answer: no text was cited showing that irregular migrants are barred from unions, and Art. 19 assures rights to 'todas las personas'. The starting 'No' may be wrong, but that is a disagreement with the first coder, not a change in the law.",
+   "packet": "thin",
+   "missing": "Four things: the Código del Trabajo provisions on union membership (Book III) and any amendments in 2023–2025; Constitution Art. 19 No. 19 and its history; the version history of Ley 20.500 Art. 1; and the 2023 text of Ley 21.325 Art. 13.",
+   "confidence": "medium"
+  },
+  "q89": {
+   "question_id": 89,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 2 (amendments to Ley 21.325 on reconducción)",
+     "kind": "amended",
+     "what_changed": "This amendment covers only reconducción. Art. 13 is untouched, so assembly rights are not affected.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Art. 19 No. 13 assures 'a todas las personas' 'El derecho a reunirse pacíficamente sin permiso previo y sin armas'; gatherings in public places are governed by 'las disposiciones generales de policía' (P3). Ley 21.325 Art. 13 guarantees foreigners equal exercise of rights (P5). No amendment in the window is shown, so the answer is Yes on both dates. No practice source on migrants' assemblies was found for either period. The starting rating 'Sometimes; Usually' is kept, with low confidence.",
+   "packet": "thin",
+   "missing": "The constitutional version history for Art. 19 No. 13; the 2023 text of Ley 21.325 Art. 13 and what the 2025 version changed; and practice evidence on policing of protests by migrants, 2022–2025.",
+   "confidence": "medium"
+  },
+  "q131": {
+   "question_id": 131,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Art. 2 (amendments to Ley 21.325 on reconducción); Art. 1 (amendments to Ley 20.430)",
+     "kind": "amended",
+     "what_changed": "This law added a direct-arrival requirement for refugee status and changed reconducción of irregular entrants. It does not amend Ley 21.325 Arts. 3 or 13, or Constitution Art. 19 No. 2, so the anti-discrimination answer is unchanged.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Three provisions decide this, all as currently in force. Ley 21.325 Art. 13 says the State 'promoverá la debida protección contra la discriminación ... cualquiera que sea su etnia, nacionalidad o idioma' and requires 'criterios de admisión no discriminatoria' (P5). Constitution Art. 19 No. 2 says 'Ni la ley ni autoridad alguna podrán establecer diferencias arbitrarias' (P3). The only amending act shown in the window, Ley 21.655, deals with reconducción and refugees. So the answer is Yes on both dates. Practice evidence: INDH (P7, December 2025) documents administrative barriers since March 2022, such as migrants without a RUN being excluded from the Registro Social de Hogares; this applies on both dates and shows no shift. The Ipsos survey (P9, July 2026) measures social discrimination, not conduct by authorities, and falls after the window. Implementation stays 'Usually' on both dates.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 Arts. 3 and 13 in the version in force on 1 January 2023; what the 31-MAR-2025 version of Ley 21.325 amended; the full text of Ley 21.655 Art. 2; and practice evidence on discrimination by authorities from around 2022–2023.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 46,
+  "out_tokens": 5210,
+  "tokens": {
+   "input": 1229,
+   "output": 5210,
+   "cache_read": 40208,
+   "cache_write": 41843
+  },
+  "cost_usd": 0.4424
+ },
+ "opened": [],
+ "searches": []
+}

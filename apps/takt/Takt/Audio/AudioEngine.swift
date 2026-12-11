@@ -117,10 +117,46 @@ final class AudioEngine {
         return e
     }
 
-    /// Swaps the band in; one with its own dub chamber plays without the room (bypassed).
+    /// Swaps the band in; one with its own dub chamber plays without the room (bypassed), and so
+    /// does a record (the recording has its own room; your keys are dry over it).
     private func send(_ e: BandRenderer.Events) {
         room.bypass = e.hasDub
         renderer.send(.band(e))
+        bandsSent += 1
+        retireRecords(except: e)
+    }
+
+    // MARK: Records
+
+    /// A record band holds a whole recording (`RecordTrack`, ~16 MB for three minutes mono at
+    /// 44.1 kHz): only the one being sent stays loaded. A replaced one waits here, with the count
+    /// of bands sent by then, until the render thread has applied those and reads it no more;
+    /// then it goes, on the main thread.
+    private var retired: [(events: BandRenderer.Events, after: Int)] = []
+    private var bandsSent = 0
+    private var releaseScheduled = false
+
+    private func retireRecords(except keep: BandRenderer.Events) {
+        for (key, e) in loaded where e.record != nil && e !== keep {
+            loaded[key] = nil
+            retired.append((e, bandsSent))
+        }
+        releaseRetired()
+    }
+
+    private func releaseRetired() {
+        guard !retired.isEmpty else { return }
+        let s = renderer.snapshot()
+        retired.removeAll { r in
+            s.bandsApplied >= r.after && s.bandSerial != r.events.serial
+                && r.events.record.map { $0.serial != s.recordSerials.0 && $0.serial != s.recordSerials.1 } ?? true
+        }
+        guard !retired.isEmpty, !releaseScheduled else { return }
+        releaseScheduled = true
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
+            self?.releaseScheduled = false
+            self?.releaseRetired()
+        }
     }
     func snapshot() -> EngineSnapshot { renderer.snapshot() }
 

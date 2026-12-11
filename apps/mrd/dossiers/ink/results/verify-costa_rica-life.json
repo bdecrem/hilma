@@ -1,0 +1,159 @@
+{
+ "name": "verify-costa_rica-life",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 9,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "I read the consolidated Ley General de Migración y Extranjería N.º 8764 (2009) (art. 15: Professional Migration Police, specialised body of the Fuerza Pública, governed by Ley 7410; art. 18(2): police 'realizar, con pleno respeto a los derechos humanos, el control migratorio'), the rechazo mechanism (art. 44: DGME may refuse entry and order rejection, subject to humanitarian/reasoned exceptions; art. 64: rechazo to deny entry and transfer to origin/provenance/third country, incl. persons caught evading control or entering via unauthorised points) and the Ley General de Policía N.º 7410 (arts. 1, 10(a)-(d), quoted verbatim: 'Emplear la fuerza solo cuando sea estrictamente necesario y en la medida en que se requiera para el desempeño de sus funciones'; also art. 10(l): no justification of torture in any emergency). Art. 10(d) is a general necessity/proportionality standard, not a prohibition on force used to prevent entry, and no article of Ley 8764, its Reglamento, or Ley 7410 bans force against people attempting to enter. The Political Constitution (arts. 21 and 40, read verbatim: 'La vida humana es inviolable'; 'Nadie será sometido a tratamientos crueles o degradantes') gives general guarantees not specific to border enforcement. Same as the MRD Mexico coding.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "Protection answer is the lowest option (No), so the MRD does not apply an implementation rating. I found no practice evidence on use of force to prevent entry; none is required.",
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley General de Policía N.º 7410",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=66525"
+     },
+     {
+      "title": "Constitución Política de la República de Costa Rica (arts. 21, 40)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 11,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "I read the same instruments. The Constitution (art. 21 'La vida humana es inviolable'; art. 40: no cruel/degrading treatment) is general. Ley 7410 art. 10(d) permits force only when strictly necessary and to the extent required; I searched the law's full text for 'arma de fuego', 'fuego', 'letal' and found no firearms/lethal-force rule. Ley 8764 (art. 15: migration police under Ley 7410; arts. 44, 64: rechazo) has no lethal-force rule. I also checked for any special rule about rejection using force (art. 65 requires a recorded acta, written grounds, consular impugnability, but no force standard) and found none. No statute or regulation expressly prohibits lethal force against migrants trying to enter.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "Protection answer is the lowest option (No); no implementation rating applies. No documented evidence of lethal force at the border found; that is not required given the No answer.",
+    "read": [
+     {
+      "title": "Ley General de Policía N.º 7410 (art. 10)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=66525"
+     },
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764 (arts. 15, 44, 64, 65)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Constitución Política de la República de Costa Rica (arts. 21, 40)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 13,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, the national law provides exemption",
+    "protection_reason": "I read Ley contra la Trata de Personas y Creación de la CONATT N.º 9095 (art. 70, quoted verbatim: 'Las víctimas del delito de trata de personas no son punibles penal o administrativamente por la comisión de faltas o delitos, cuando estos se hayan cometido durante la ejecución del delito de trata de personas y a consecuencia de esta'; art. 24(f): ERI coordinates migration protection measures for non-national victims; art. 107 of Ley 8764: DGME may grant temporary residence to trafficking victims on ERI certification) and Ley 8764 art. 249, which criminalises only the person who 'conduzca o transporte a personas, para su ingreso al país o su egreso de él' evading controls or using false documents — a four-to-eight-year prison sentence; the migrant is the object, not the subject, of the offence; illegal entry/stay is administrative (art. 33(3): migration fine ~US$100 per month of irregular stay or a no-entry prohibition for triple the duration). Ley 8764 art. 18(15)/15 also obliges police to assist and protect persons whose life or safety was endangered by illicit migrant smuggling. This is the same structure the MRD Mexico coding used: the smuggler is punished, the smuggled migrant is not criminally sanctioned, so the law provides exemption (expressly for trafficked victims; by non-criminalisation for smuggled migrants).",
+    "implementation_verdict": "wrong",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "I relied on the US Department of State 2025 Trafficking in Persons Report (Costa Rica, Tier 2), which reports the ERI formally identified and supported 53 victims in 2024 (26 sex, 9 labor, 18 both; 18 Costa Rican, 9 foreign nationals — five Venezuelan, three Nicaraguan, one Ecuadorian), with written procedures used by migration and police authorities and immigrant officials identifying victims among vulnerable groups. But the same report documents failure to give effect to the exemption/protection: many local officials were unaware of ERI referral procedures; rural officials did not consistently identify victims; uncertified victims were required to travel to San José at their own expense; certification capacity outside the capital was inadequate; 23 dependent children assisted. No evidence was found of certified trafficking/migrant victims being criminally prosecuted, but the uncertified/unidentified victims at risk of deportation are the large group not covered. Rated 'Sometimes', not 'Usually': the exemption is honoured for certified victims but not widely in rural areas or for unidentified/smuggled migrants. Evidence covers foreign victims/migrants, the same population at issue.",
+    "read": [
+     {
+      "title": "Ley contra la Trata de Personas y Creación de la CONATT N.º 9095 (art. 70, art. 24(f))",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC"
+     },
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764 (art. 249, art. 33(3), art. 107)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "2025 Trafficking in Persons Report — Costa Rica (US Department of State)",
+      "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 17,
+  "searches": 3,
+  "reads": 14,
+  "out_tokens": 5953,
+  "peak_context": 43086,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 232
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "artículo 15 | artículo 44 | artículo 64 | artículo 249 | artículo 33"
+  },
+  {
+   "url": "https://docs.costa-rica.justia.com/nacionales/leyes/ley-7410.doc",
+   "find": "Artículo 10 | uso de la fuerza | letal"
+  },
+  {
+   "url": "https://www.asamblea.go.cr/sd/Documents/BIBLIOTECADIGITAL/DOCUMENTOS/LEYES/LEY%207410-LEY%20GENERAL%20DE%20POLICIA.pdf",
+   "find": "artículo 10 | uso de la fuerza | letal | armas"
+  },
+  {
+   "url": "https://www.vertic.org/media/National%20Legislation/Costa_Rica/CR_Ley_General_de_Policia.pdf",
+   "find": "Artículo 10 | uso de la fuerza | armas de fuego | letal"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=66525",
+   "find": "artículo 10 | uso de la fuerza | arma de fuego"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=66525",
+   "find": "arma de fuego | uso de armas | fuego | letal"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 44 | ARTÍCULO 64 | ARTÍCULO 249"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "no punibilidad | ARTÍCULO 70 | ARTÍCULO 24 | ARTÍCULO 16 | ARTÍCULO 35"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "no punibilidad | punibilidad"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 249 | traficar | tráfico ilícito"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "tráfico ilícito | transportar | capitulo XVI | delitos"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "249"
+  },
+  {
+   "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/costa-rica/",
+   "find": "ERI | certification | penalized | unidentified | asylum | foreign nationals | victims"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 21 | ARTÍCULO 40"
+  }
+ ],
+ "searches": [
+  "Costa Rica Ley 7410 Ley General de Policía artículo 10 uso de la fuerza",
+  "Ley 8764 Costa Rica artículo 44 rechazo artículo 64 artículos 48 uso de la fuerza migrante",
+  "2025 Trafficking in Persons Report Costa Rica Tier 2 ERI victims"
+ ]
+}

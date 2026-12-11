@@ -1,0 +1,330 @@
+{
+ "name": "forward-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Rarely",
+   "implementation_2026": "Rarely",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_then_now": "No practice evidence was found specifically on consular communication in Chile. In the window, detention for expulsion grew: expulsions went from 946 (2023) to 1,100 (2024) to about 1,193-1,270 (2025), and Chile tightened controls (Ley 21.590 extended detention for expulsion to five days in Aug 2023; Ley 21.655 in Feb 2024 modified immediate-return rules). The MRD starting rating 'Effectively Always; Rarely' is a non-neighbour combination and cannot be represented here; with no documented coverage of consular contact, 'Rarely' is a conservative reading and confidence is low.",
+   "practice_sources": [
+    {
+     "title": "Subsecretaría del Interior – Gobierno de Chile (2026): statistics on expulsions 2022-2025",
+     "url": "https://www.subinterior.gob.cl/noticias/2026/07/23/gobierno-concreta-octavo-vuelo-de-expulsados-y-supera-los-numeros-anuales-de-los-ultimos-cuatro-anos/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Law 21.325, de Migración y Extranjería)",
+     "article": "Art. 134",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 134 in force on 1 Jan 2023 (Texto Original, in force 2022-02-12 to 2023-08-06) read directly; on 1 Jan 2026 the 2025-04-01 intermediate version was read directly and shows the same consular-communication right. Ley 21.590 (D.O. 07-AGO-2023) changed only the max deprivation period (48 hours -> 5 days). No version is available for 1 Jan 2023 beyond the direct original-text read.",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo 134",
+     "kind": "amended",
+     "passage": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinc Ley 21590 Art. único D.O. 07.08.2023 o días corridos.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+     "what_changed": "Ley 21.590 replaced the 48-hour maximum period for privation of liberty in the execution of expulsion with five days (cinco días corridos). It did not change the consular-communication right (right no. 4) nor the prohibition on applying the measure to minors."
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21325 (version 2025-04-01) - Art. 134",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396"
+    },
+    {
+     "title": "Ley 21325 (Texto Original 2022-02-12) - Art. 134",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221396"
+    },
+    {
+     "title": "Ley 21325 version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0"
+    },
+    {
+     "title": "Ley 21655 (2024-02-20)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "notes": "Starting answer mis-cites: consular access is a right in Art. 134 point 4 (comunicarse con su representante consular) and Art. 131 (reconducción: contactar 'al cónsul de su respectivo país'), plus the Vienna Convention on Consular Relations (ratified by Chile). Art. 134 also prohibits using the measure on children - see q17.",
+   "starting_answer_concern": "The MRD starting answer cites Art. 134 for a consular right; the article's main operative content is the execution of expulsion, but it does include point 4 (comunicarse con su representante consular), which is the correct source. The starting implementation rating 'Effectively Always; Rarely' is a two-part, non-neighbour rating not representable on the scale; the underlying legal right is unchanged in the window.",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_then_now": "No documented practice evidence on child migrant detention was found. Ley 21.325 prohibits the measure on children (Art. 134, 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes') and also provides that minors who violate migration rules are not subject to migration sanctions. Practice evidence covering children specifically is absent; the expulsion-growth data (946 in 2023, 1,100 in 2024, 1,267 in 2025) covers all migrants, not specifically children, so the 'Usually' rating is inferred and confidence is low.",
+   "practice_sources": [
+    {
+     "title": "Subsecretaría del Interior – Gobierno de Chile (2026): statistics on expulsions 2022-2025",
+     "url": "https://www.subinterior.gob.cl/noticias/2026/07/23/gobierno-concreta-octavo-vuelo-de-expulsados-y-supera-los-numeros-anuales-de-los-ultimos-cuatro-anos/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Law 21.325, de Migración y Extranjería)",
+     "article": "Art. 134",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 134 child-protection sentence read directly in both the 2022-02-12 (Texto Original) and 2025-04-01 versions; unchanged. Ley 21.590 (2023-08-07) changed only the maximum deprivation period (48h -> 5 days), not the child prohibition. Ley 21.655 (2024-02-20) changed Art. 131 (reconducción), not Art. 134.",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo 134",
+     "kind": "amended",
+     "passage": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+     "what_changed": "Ley 21.590 changed the maximum deprivation period from 48 hours to 5 days; the child prohibition ('En ningún caso se aplicará esta medida a niños, niñas o adolescentes') is unchanged. The text read in the 2025 version (in force on 1 Jan 2026) states both the child prohibition and the 5-day maximum."
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21325 (version 2025-04-01) Art. 134",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396"
+    },
+    {
+     "title": "Ley 21325 (Texto Original 2022-02-12) Art. 134",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221396"
+    },
+    {
+     "title": "Ley 21325 version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0"
+    }
+   ],
+   "notes": "Protection also reinforced by the provision that minors who violate migration rules are not subject to sanctions; children also the subject of Ley 21.325 Art. 28 (entry) and 18 (rights); not cited by the starting answer and not re-coded here.",
+   "starting_answer_concern": "Starting answer cites only Art. 134; that citation is broadly correct for the detention-measure prohibition, though the rule that minors escape migration sanctions is a separate provision.",
+   "confidence": "low"
+  },
+  "q19": {
+   "question_id": 19,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_then_now": "Detention for expulsion is expressly lawful (Art. 134). In the window, Ley 21.590 (07-AGO-2023) extended the maximum period from 48 hours to five days, and Ley 21.655 (20-FEB-2024) strengthened immediate-return (reconducción) rules. Expulsions increased: ~946 in 2023, ~1,100 in 2024, ~1,193-1,267 in 2025. Implementation of the non-existent protection is Does Not Apply on both dates; the worsening practice is noted but does not change the protection answer.",
+   "practice_sources": [
+    {
+     "title": "El Periodista (2026): expulsions 2022-2025",
+     "url": "https://www.elperiodista.cl/2026/10/chile-supera-2-000-expulsiones-de-extranjeros-en-2026-cifra-aumenta-un-576-respecto-de-todo-2025/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "both"
+    },
+    {
+     "title": "Subsecretaría del Interior – Gobierno de Chile (2026): statistics on expulsions",
+     "url": "https://www.subinterior.gob.cl/noticias/2026/07/23/gobierno-concreta-octavo-vuelo-de-expulsados-y-supera-los-numeros-anuales-de-los-ultimos-cuatro-anos/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Law 21.325, de Migración y Extranjería)",
+     "article": "Art. 134",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 134 read directly in the 2022-02-12 (Texto Original) version, the 2025-04-01 intermediate version (in force on 1 Jan 2026), and via the LeyChile version history. Ley 21.590 changed the maximum from 48 hours to 5 days corridos; both versions confirm the same 'No protection' answer.",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo 134",
+     "kind": "amended",
+     "passage": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinc Ley 21590 Art. único D.O. 07.08.2023 o días corridos.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+     "what_changed": "Subjects subject to a final expulsion may be held for up to 5 days before the expulsion takes effect (was 48 hours). Detention on the basis of migratory status remains permitted by law."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Artículo 131",
+     "kind": "amended",
+     "passage": "b) Reemplázase la frase \"ya sea por pasos habilitados o no, o valiéndose de documentos falsificados\", por la siguiente: \"ya sea por pasos habilitados o no, o que se haya internado al territorio nacional hasta 10 kilómetros del límite fronterizo terrestre o dentro del mar territorial, o intentando ingresar valiéndose de documentos falsificados\"",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Ley 21.655 (in force 20-FEB-2024) expanded the reconducción (immediate return) regime of Ley 21.325 Art. 131, allowing immediate return of migrants entering irregularly within 10 km of the border or in the territorial sea; not a change in the detention-for-expulsion right under Art. 134."
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Ley 21325 version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0"
+    },
+    {
+     "title": "Ley 21325 Art. 134 (Texto Original 2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221396"
+    },
+    {
+     "title": "Ley 21325 Art. 134 (version 2025-04-01)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396"
+    },
+    {
+     "title": "Ley 21655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Subsecretaría del Interior (2026) statistics",
+     "url": "https://www.subinterior.gob.cl/noticias/2026/07/23/gobierno-concreta-octavo-vuelo-de-expulsados-y-supera-los-numeros-anuales-de-los-ultimos-cuatro-anos/"
+    }
+   ],
+   "notes": "The MRD's starting '8-hour identity verification' point comes from other provisions of the Ley (controls); it was not re-coded here.",
+   "starting_answer_concern": "Starting answer says 'No' and cites Art. 134 for expulsion-related detention, which is correct. It understates the change in the window: the maximum deprivation period changed from 48 hours to 5 days in August 2023 while the prohibition of detention (not present at either date) did not change.",
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 41,
+  "calls": 39,
+  "searches": 20,
+  "reads": 19,
+  "out_tokens": 17515,
+  "peak_context": 54982,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 337
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 134.- Ejecución"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "consular"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/134.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+   "find": "Versión"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+   "find": "consular"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2024-02-20",
+   "find": "134"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?i=1209325&f=2025-01-03&p=10528542",
+   "find": "Ley 21722"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "21.325"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+   "find": "134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+   "find": "consul"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221396",
+   "find": "134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221396",
+   "find": "Comunicarse"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221396",
+   "find": "plazo máximo"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración Chile artículo 134 texto",
+  "\"Artículo 134\" Ley 21325 expulsión texto",
+  "Ley 21325 \"Artículo 134\" restricciones privaciones personal expulsión",
+  "Ley 21325 versiones modificaciones Ley 21.655 2024",
+  "Chile Ley 21.325 extranjeros derechos \"consular\" artículo",
+  "Chile migración \"derecho\" \"consulado\" extranjero artículo 16",
+  "\"Artículo 134\" \"expulsión\" \"restricciones\" Ley 21325 texto completo",
+  "LeyChile Ley 21589 2023 migración modificación",
+  "Ley 21.610 Chile 2023 migración 18 agosto modificación",
+  "Ley 21.610 Chile 2023 migración artículo 2",
+  "LeyChile Ley 21325 versión intermedio 01-ABR-2025",
+  "\"01-ABR-2025\" \"Ley 21325\"",
+  "Ley 21722 Chile migración modificación",
+  "Ley 21.655 Chile 5 febrero 2024 modifica Ley 21.325 reconducción artículo",
+  "Ley 21325 modificación 2025 \"abril\" migración",
+  "\"ley 21.325\" \"01-ABR-2025\" OR \"1 de abril de 2025\" modificación",
+  "Chile migración detención extranjeros 2023 2024 2025 expulsión cifras",
+  "Chile \"privados de libertad\" expulsión extranjeros policía 2024 2025 informe",
+  "Chile menores extranjeros detención migración prohibición children detention Ley 21325",
+  "Ley 21.610 de 2023 Chile artículo 2 modifica"
+ ]
+}

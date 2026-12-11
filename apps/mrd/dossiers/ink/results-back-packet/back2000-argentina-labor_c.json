@@ -1,0 +1,181 @@
+{
+ "name": "back2000-argentina-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Sometimes",
+     "basis": "The old migration law, Ley 22.439, was in force. Art. 15 gives permanent residents \"los derechos civiles de los argentinos\", and Arts. 26-27 let permanent and temporary residents work \"gozando de la protección de las leyes que rijan la materia\". The pension law, Ley 24.241, makes no distinction by nationality and conditions the basic pension (PBU, Art. 19) on \"treinta (30) años de servicios con aportes\", a requirement that has been unchanged since 1993. No practice evidence for this period was found, so the rating carries the 2020 level forward."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 (passed 17 Dec 2003, promulgated 20 Jan 2004) replaced Ley 22.439. Its Art. 6 requires the State to ensure immigrants \"acceso igualitario ... en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a ... seguridad social\". This makes the equality guarantee explicit, but the contribution-period conditions of Ley 24.241 Art. 19 still apply, so the answer category does not change. No practice evidence for this period was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 Art. 6 kept its original wording; the consolidated text records only the 2025 substitution by Decreto 366/2025. Ley 24.241 Art. 19 was also unchanged. Decreto 616/2010, which regulates Ley 25.871, was issued in May 2010, after this date. No practice evidence for this period was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Sometimes",
+     "basis": "The provisions are the same as at the 2020 starting answer: Constitution Art. 14 bis, Ley 25.871 Art. 6 in its original wording, and Ley 24.241 Art. 19 (30 years of contributions). The only practice source found is ANSES guidance on totalising contributions under international agreements, which is current rather than dated, so the rating is carried forward."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1993-09-23",
+     "instrument": "Ley 24.241, Sistema Integrado de Jubilaciones y Pensiones",
+     "article": "Art. 19",
+     "kind": "enacted",
+     "what_changed": "Created the basic pension (PBU), conditioned on age and \"treinta (30) años de servicios con aportes computables\", with no nationality distinction. The consolidated text shows no amendment to Art. 19 between 2000 and 2020. This is the period-of-time condition the answer rests on.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P6",
+      "P10"
+     ]
+    },
+    {
+     "date": "1981",
+     "instrument": "Ley 22.439, Ley General de Migraciones y de Fomento de la Inmigración",
+     "article": "Arts. 15, 26, 27",
+     "kind": "enacted",
+     "what_changed": "The regime in force on 1 Jan 2000. Permanent residents enjoy the civil rights of Argentines (Art. 15). Permanent and temporary residents may work \"gozando de la protección de las leyes que rijan la materia\" (Arts. 26-27).",
+     "relied_on": [
+      "E2",
+      "P8"
+     ]
+    },
+    {
+     "date": "2004-01-20",
+     "instrument": "Ley 25.871, Ley de Migraciones",
+     "article": "Art. 6",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Ley 22.439 and added an explicit equal-access guarantee covering \"seguridad social\". It strengthens the legal basis but does not change the answer category, because the contribution-period conditions remain. The original wording was unchanged until Decreto 366/2025.",
+     "relied_on": [
+      "E3",
+      "P12",
+      "P4",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The coded answer rests on the social security laws themselves, which apply to every worker without regard to nationality but require minimum periods, such as the 30 years of contributions in Ley 24.241 Art. 19 (\"Acrediten treinta (30) años de servicios con aportes\"). That condition was the same on every date. Ley 25.871 Art. 6 (2004) made equal access to \"seguridad social\" explicit. Before it, Ley 22.439 Arts. 15 and 26-27 put permanent and temporary residents under \"la protección de las leyes que rijan la materia\". Neither change alters the answer category. No dated practice evidence was found, so the 2020 rating of \"Sometimes\" is carried back with low confidence.",
+   "packet": "thin",
+   "missing": "I would need to read: Constitution Art. 14 bis (the page failed to load); the version history and repeal of Ley 22.439 (the 'actualizacion' page failed); the rules on non-contributory pensions with residence requirements for foreigners (e.g. Decreto 432/1997) and any CSJN ruling on them, which may be the real ground for the 'after some period' answer; and practice reports for 2000-2015 (ANSES, the Defensoría del Pueblo, CELS, UN treaty bodies).",
+   "confidence": "low"
+  },
+  "q111": {
+   "question_id": 111,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "implementation": "Rarely",
+     "basis": "Ley 24.013 Art. 112 applies unemployment benefits to \"todos los trabajadores cuyo contrato de trabajo se rija por la Ley de Contrato de Trabajo\", with no nationality distinction. Art. 113(c) originally required 12 months of contributions within the previous 3 years. Ley 22.439 Arts. 26-27 put permanent and temporary residents under the protection of the labour laws. No practice evidence for this period was found, so the 2020 rating is carried back."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 Art. 6 (in force from January 2004) added an explicit guarantee of equal access to \"trabajo, empleo y seguridad social\". The contribution conditions of Ley 24.013 still apply, so the category is unchanged. No practice evidence for this period was found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "implementation": "Rarely",
+     "basis": "Ley 26.202 approved the UN Migrant Workers Convention. Its Art. 54(1)(b) grants migrant workers \"igualdad de trato respecto de los nacionales ... en relación con: b) Las prestaciones de desempleo\"; the Convention text was read, but the law's own promulgation date (around January 2007) is not on the page. The researcher says Decreto 267/2006 cut the contribution period to 6 months, but this is unverified and would not affect the nationality question. No practice evidence for this period was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Equal access to all types of unemployment benefits after a duration of stay",
+     "implementation": "Rarely",
+     "basis": "The provisions are the same as at the 2020 starting answer: Ley 24.013 Arts. 111 ff., Ley 25.871 Art. 6 and Ley 26.202 Art. 54. No dated practice evidence for this period was found."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "1991-11-13",
+     "instrument": "Ley 24.013, Ley Nacional de Empleo",
+     "article": "Arts. 112-113, 117",
+     "kind": "enacted",
+     "what_changed": "Created contributory unemployment benefits for all workers under the Ley de Contrato de Trabajo, with no nationality distinction. Art. 113(c) required \"un período mínimo de doce (12) meses\" of contributions. This duration condition was in force on 1 Jan 2000.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    },
+    {
+     "date": "1981",
+     "instrument": "Ley 22.439",
+     "article": "Arts. 26, 27",
+     "kind": "enacted",
+     "what_changed": "The regime in force on 1 Jan 2000. Permanent and temporary residents work \"gozando de la protección de las leyes que rijan la materia\".",
+     "relied_on": [
+      "E2",
+      "P8"
+     ]
+    },
+    {
+     "date": "2004-01-20",
+     "instrument": "Ley 25.871, Ley de Migraciones",
+     "article": "Art. 6",
+     "kind": "new_instrument",
+     "what_changed": "Added an explicit equal-access guarantee covering \"trabajo, empleo y seguridad social\". It strengthens the legal basis without changing the answer category. The wording was unchanged until Decreto 366/2025.",
+     "relied_on": [
+      "E3",
+      "P12",
+      "P1"
+     ]
+    },
+    {
+     "date": "2007-01 (approx.; not shown on page)",
+     "instrument": "Ley 26.202 (approving the International Convention on the Protection of the Rights of All Migrant Workers)",
+     "article": "Convention Art. 54(1)(b)",
+     "kind": "new_instrument",
+     "what_changed": "Equal treatment with nationals in \"prestaciones de desempleo\" became part of domestic law. This confirms the equal-access rule but does not change the category.",
+     "relied_on": [
+      "E5",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "Ley 24.013 Art. 112 extends unemployment benefits to \"todos los trabajadores\" under the Ley de Contrato de Trabajo, without regard to nationality. Art. 113 makes them conditional on minimum contribution periods, and that condition is the 'after a duration' element; it was the same on every date (the 2006 change in the number of months is unverified and does not concern nationality). Ley 25.871 Art. 6 (2004) and Ley 26.202 Art. 54 (around 2007) reinforced equal treatment without changing the category. No dated practice evidence was found, so the 2020 rating of \"Rarely\" is carried back with low confidence.",
+   "packet": "thin",
+   "missing": "I would need to read: the consolidated Ley 24.013 Art. 113 with its amendment notes and Decreto 267/2006 itself; the promulgation and entry-into-force date of Ley 26.202; Constitution Art. 14 bis; the version history of Ley 22.439; and practice evidence for 2000-2015 on migrants' access to unemployment insurance (ANSES data, the Defensoría del Pueblo, CELS, the CMW Committee's 2011 concluding observations on Argentina).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 55,
+  "out_tokens": 6544,
+  "tokens": {
+   "input": 1243,
+   "output": 6544,
+   "cache_read": 44718,
+   "cache_write": 51036
+  },
+  "cost_usd": 0.5433
+ },
+ "opened": [],
+ "searches": []
+}

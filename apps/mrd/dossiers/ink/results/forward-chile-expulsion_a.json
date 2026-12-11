@@ -1,0 +1,375 @@
+{
+ "name": "forward-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "answer_2023": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Artículo 88",
+     "date": "2026-06-02",
+     "instrument": "Ley N° 21.816 (D.O. 02-JUN-2026)",
+     "kind": "amended",
+     "passage": "6. Ley 21816Art. 3D.O. 02.06.2026Se encuentren en el Registro de Pasajeros Infractores de la ley N° 18.287...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+     "what_changed": "Post-window amendment adding causal 6 to Article 88 (Registro de Pasajeros Infractores) — dated 2026-06-02, AFTER 1 January 2026, so it does not count for this task."
+    }
+   ],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "The right provides no protection, so the MRD leaves implementation Does Not Apply. In 2023 there was no documented shift in the law (Arts. 88-90 unchanged from the Feb 2022 Texto Original). In 2026 the same applies: Ley 21.655 (2024) modified Article 131 on reconducción (not Arts. 88-90) and Ley 21.730 (May 2025) reorganized institutional references — neither touched the grounds of revocation/expulsion in Arts. 88-90. Practice evidence is sparse: recent court decisions (2025) note that SERMIG applies penal-related grounds (Article 33 N°2 INTERPOL, Article 88 causal 2) inconsistently or harshly. No documented change in implementation level 2023-2026.",
+   "notes": "Article 90 N°3 and Article 33 N°2 (INTERPOL) are conversion-relevant grounds; both existed in 2023 and 2026. Ley 21.816 (02-JUN-2026) is post-window.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Reconducción de personas extranjeras en Chile: Análisis de su aplicación (Martina Cociña-Cholaky et al., 2025)",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 88",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 89",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 90",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 47,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 Arts. 88-90 (current text)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409"
+    },
+    {
+     "title": "Ley 21.325 version 2025-04-01, Arts. 32-33, 88-90",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326"
+    }
+   ],
+   "sourcing_note": "Law read on bcn.cl (LeyChile) — consolidated/2025-04-01 text and version history; Ley 21.655 and Ley 21.730 read. The 1 Jan 2023 version (2022-02-12 Texto Original) was reconstructed via the amending acts rather than read directly — confidence medium. Article 88 in force on 1 Jan 2026 has 5 numerals (no causal 6, added 2026-06-02).",
+   "starting_answer_concern": "Retained per instruction. Convictions do cause rejection/revocation via Arts. 88-90 + Art. 32/33 (e.g., terrorism, INTERPOL); 'any conviction including minor administrative offenses' is loose (administrative offenses are not themselves grounds — Art. 33 prov. infraction grounds exist but are immigration-related)."
+  },
+  "q49": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Artículo 2 (final paragraph)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "Solo tendrán derecho a que se les reconozca la calidad de refugiado de conformidad con los numerales 1 y 2 quienes lleguen directamente desde el territorio en que su vida o libertad esté amenazada.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Ley 21.655 (20-FEB-2024) added a final paragraph to Article 2 of Ley 20.430, restricting refugee recognition to those arriving directly (or <60-day transit) — restricts recognition, not the non-refoulement principle in Article 4, which it left untouched."
+    }
+   ],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Protection answer is the lowest (No), so implementation is Does Not Apply. Practice evidence: the non-refoulement principle (Article 4) applies to solicitantes and refugees; recent reporting shows SERMIG pushes reconducción/inadmisibilidad while backing no-devolución during the initial stage (Article 28 bis, added 2024-02-20). De facto practice shows some non-compliance at the border (reconducción/rejection with limited real protection evaluation; SciELO 2025; UNHCR operational updates). No documented change 2023-2026 in the law; unchanged implementation level.",
+   "notes": "Ley 21.655 added Articles 28 bis and 28 ter (failure to subsist/wait for inadmisibilidad → expulsión) — Article 4 (non-refoulement) unchanged.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "refugees_asylum_seekers",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Reconducción de personas extranjeras en Chile: Análisis de su aplicación (Martina Cociña-Cholaky et al., 2025)",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 4",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "instrument": "Ley 20.430",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 2",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "instrument": "Ley 20.430",
+     "status": "amended"
+    }
+   ],
+   "question_id": 49,
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 Arts. 2 and 4 (version 2024-02-20)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 21.655 (amendments to Ley 20.430)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "sourcing_note": "Article 4 unchanged; Article 2 amended by Ley 21.655 (2024-02-20) — only the new recognition-restriction final paragraph altered. 2023 version reconstructed — confidence medium.",
+   "starting_answer_concern": "The MRD coding says no protection for all asylum-seekers, but Ley 20.430 Article 4 expressly covers non-refoulement for solicitantes and refugees — 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren' — including torture/cruelty and frontier risk. Kept as the starting answer."
+  },
+  "q51": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Artículo 2 (recognition restriction)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "Solo tendrán derecho a que se les reconozca la calidad de refugiado de conformidad con los numerales 1 y 2 quienes lleguen directamente desde el territorio en que su vida o libertad esté amenazada.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Ley 21.655 added a recognition restriction (only those arriving directly, or <60-day transit, receive refugee recognition under Art. 2 numerals 1-2). This does NOT affect Article 4 (non-refoulement) or Article 3 (no rejection at the frontier) — the anti-refoulement ban is unaffected."
+    }
+   ],
+   "implementation_2023": "Rarely; Sometimes",
+   "implementation_2026": "Rarely; Sometimes",
+   "implementation_then_now": "Starting rating 'Usually; Rarely' split two groups and is not a valid neighbouring pair; I coded 'Rarely; Sometimes' as the closest honest representation. 2023: recognized-refugee protection is honoured, while border-stage asylum seekers faced reconducción and low-quality screening (SJM/UNHCR 2024; SciELO 2025). 2026: unchanged law in Article 4; UNHCR operational updates still report continued access/status-regularization challenges. No implementation-level change.",
+   "notes": "Starting rating 'Usually; Rarely' retained in spirit but recorded as 'Rarely; Sometimes' (only valid neighbouring pair; note the starting rating was two non-neighbour levels).",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Reconducción de personas extranjeras en Chile: Análisis de su aplicación (2025)",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 2(1)",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "instrument": "Ley 20.430",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 4",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "instrument": "Ley 20.430",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 51,
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 Arts. 2, 4",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 21.655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "sourcing_note": "Law read on bcn.cl (LeyChile), version history read. 2023 version reconstructed (base 2010 text unchanged by Ley 21.655 except the new final paragraph of Art. 2) — confidence medium.",
+   "starting_answer_concern": "Law provides refugees and asylum seekers anti-refoulement; rating split reflects that (recognition-scope restriction under the new Art. 2 final paragraph). Retained as given."
+  },
+  "q53": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "confidence": "medium",
+   "events": [],
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Protection answer is the lowest (No), so implementation stays Does Not Apply. Legally, Article 4 of Ley 20.430 expressly recognizes non-refoulement against anything that 'tenga por efecto la devolución' towards frontiers where safety is at risk, with risk of torture or cruelty and persistent/systematic serious human-rights violations — for asylum seekers and refugees alike. Practice 2023-2026: mass reconducción, limited refugee-recognition screening and court-ordered expulsions of Congolese nationals (2025), leaving de facto implementation weak; no documented law-driven change in implementation level.",
+   "notes": "Starting answer retained. Starting citation of Article 2(2) (recognition category for refugees fleeing generalised violence) — that is a recognition category, not the non-refoulement provision; Article 4 is.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [
+    {
+     "groups": [
+      "refugees_asylum_seekers",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Reconducción de personas extranjeras en Chile: Análisis de su aplicación (2025)",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 2(2)",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "instrument": "Ley 20.430",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 4",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "instrument": "Ley 20.430",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 53,
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 Arts. 2, 4",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 21.655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "sourcing_note": "Article 4 unchanged in the window; Article 2(2) recognition criterion persists; Ley 21.655 (2024-02-20) did not modify either. 2023 text reconstructed — confidence medium.",
+   "starting_answer_concern": "The MRD coding says no protection for all migrants; Article 4 of Ley 20.430 bans refoulement for solicitantes and refugiados against risk of torture/cruelty and persistent/latent/mass serious violations. Kept as starting answer."
+  }
+ },
+ "meta": {
+  "turns": 38,
+  "calls": 38,
+  "searches": 17,
+  "reads": 21,
+  "out_tokens": 19779,
+  "peak_context": 60146,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 323
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10311290",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 88 | Artículo 89"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 32"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90 | Artículo 32 | Artículo 33"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": "versión | Versiones | modific"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 32"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Prohibiciones imperativas"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "33.- | 3. | 4. | 5. | 6. | 7. | 8."
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 2 | Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 2.- | Artículo 4.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "no sea rechazado | no devolución | No Sanción | Inciso final"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Aquellos solicitantes de la condición de refugiado que no hubieran"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 2°.- | concepto de refugiado"
+  },
+  {
+   "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-seguimiento-politica-migraciones-y-ley-de-refugio.pdf",
+   "find": "no devolución | rechazo en frontera | expulsión"
+  },
+  {
+   "url": "https://data.unhcr.org/es/documents/download/115722",
+   "find": null
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+   "find": "no devolución | reconducción | Rechaza"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile Migración Extranjería versiones historia artículo 88",
+  "Ley 20.430 Chile refugiados artículo 2 artículo 4 versión anterior",
+  "\"Ley 21.325\" \"Artículo 88\" rechazo revocación permisos residencia texto",
+  "\"Artículo 88\" \"causales de rechazo\" Ley 21.325 \"antecedentes\"",
+  "\"Artículo 32\" \"prohibiciones de ingreso\" Ley 21.325 \"condenados\" números",
+  "Ley 21.655 2024 Chile modifica Ley 21.325 reconducción artículos",
+  "Ley 21590 Chile migración agosto 2023 modificaciones",
+  "Ley Chile 21.742 migración abril 2025",
+  "\"ley 21.7\" OR \"ley 21.8\" Chile migración 2025 modificación",
+  "\"01-ABR-2025\" \"ley 21.325\" modificación",
+  "leychile \"01-ABR-2025\" Ley 21.325",
+  "Ley 21.730 Chile 5 febrero 2025 migración modifica artículos",
+  "\"Ley 21.730\" Chile migración seguridad pública modificaciones artículos 2025",
+  "Chile refugio no devolución expulsión refugiados 2024 report UNHCR",
+  "Chile rechazo frontera refugiados 2024 2025 SERMIG no devolución práctica",
+  "Chile amparo Corte Suprema expulsión refugiado no devolución 2025",
+  "SERMIG revocación residencia antecedente penal 2024 2025 práctica"
+ ]
+}

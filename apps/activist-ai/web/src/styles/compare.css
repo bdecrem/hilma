@@ -44,10 +44,10 @@
   margin: var(--s2) 0 0;
   padding: var(--s3) var(--s4);
   background: var(--paper-2);
-  border-left: 3px solid var(--rule);
   font-family: var(--font-read);
   font-size: var(--fs-read);
   line-height: var(--lh-read);
+  border-radius: var(--radius);
 }
 .compare-files,
 .compare-checks,
@@ -76,7 +76,7 @@
 .compare-findings li {
   padding: var(--s2) var(--s3);
   background: var(--paper-2);
-  border-left: 3px solid var(--vermilion);
+  border-radius: var(--radius);
 }
 .compare-file-name {
   font-family: var(--font-mono);
@@ -108,12 +108,7 @@
 }
 .compare-side {
   min-width: 0;
-  border-top: 3px solid var(--rule);
-  padding-top: var(--s3);
   overflow-wrap: anywhere;
-}
-.compare-side.win {
-  border-top-color: var(--leaf);
 }
 .compare-side .answer {
   margin-top: var(--s3);

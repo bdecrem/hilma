@@ -1,0 +1,332 @@
+{
+ "name": "forward-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Rarely; Sometimes",
+   "implementation_2026": "Rarely; Sometimes",
+   "implementation_then_now": "The right (Art. 134, item 4, 'Comunicarse con su representante consular') is unchanged between 2023 and 2026. Practice evidence is thin and second-hand: the CPT (visits Nov 2023-Oct 2024) found serious gaps in conditions and information given to migrants in administrative-expulsion detention and recommended guaranteeing free contact with family/advisers and clear oral/written information on rights; consular access is not documented in any source I read. No complaint about consular access appears in the 2024-2026 reports I opened. So the honest rating at both dates is rare-to-occasional, confidence low. The starting rating 'Effectively Always; Rarely' is an undocumented split.",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 134",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Ley 21.325, art. 134",
+     "kind": "amended",
+     "passage": "“Artículo único.- Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión “cuarenta y ocho horas” por la frase “cinco días corridos”.”",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "Ley 21.590 (published 2023-08-07) replaced 'cuarenta y ocho horas' with 'cinco días corridos' in the final inciso of Art. 134. It does not touch the consular-access right (item 4 of the same article), which remains unchanged."
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "CPT (visits Nov 2023-Oct 2024), Privación de libertad de personas migrantes en proceso de expulsión administrativa",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "CPT 2025 Informe Anual, Cap. I, Recommendations 7-8 (information/interpreter, contact with families/advisers during detention)",
+     "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sourcing_note": "Art. 134's text for both dates is read from the consolidated Ley 21.325 (LeyChile, latest version 02-JUN-2026) and the Ley 21.590 act itself. The prior (pre-2023) wording 'cuarenta y ocho horas' is established by Ley 21.590's act text. Practice evidence for consular access specifically is limited; most sources concern expulsion-detention conditions.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - Ley 21325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409"
+    },
+    {
+     "title": "LeyChile - Ley 21590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Diario Constitucional - CPT report",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/"
+    },
+    {
+     "title": "CPT 2025 Informe Anual, p.142",
+     "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html"
+    }
+   ],
+   "starting_answer_concern": "The MRD's own 'Effectively Always; Rarely' split has no documented basis I could read; consular access is not documented, so the honest rating is 'Rarely; Sometimes' with low confidence. The legal protection (item 4 of Art. 134) is genuinely law-provided.",
+   "confidence": "low",
+   "notes": "Starting answer 'Yes' is correct and unchanged. Only the detention-duration clause changed."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Both dates: Art. 134 expressly states 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes'; the statutory protection is unchanged. Practice documented 2023-2026: the CPT (visits Nov 2023-Oct 2024) found child migrants' guarantees in border care deficient and recommended protecting unaccompanied minors entering the territory; in 2024, 19 unaccompanied foreign minors entered by unauthorised border points with tragic consequences (El Mostrador, 2024). Amnesty (2024) warned of minors at risk of expulsion and indirect expulsion if the pending miscelánea migracion law reached them — which never reached law by Jan 2026. Children are not detained under the statute in either year; border protection/care is weak. Rating Usually for both dates, low-medium confidence.",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 134",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Ley 21.325, art. 134",
+     "kind": "amended",
+     "passage": "“Artículo único.- Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión “cuarenta y ocho horas” por la frase “cinco días corridos”.”",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "Detainee duration changed 48h→5 days; the child-non-detention clause ('En ningún caso se aplicará esta medida a niños, niñas o adolescentes') is unchanged. Ley 21.655 (2024-02-20) amended art. 131 (reconducción) but not the child-detention prohibition; the Ley Miscelánea de Migraciones (Boletín 16.072-06), which would add expulsion of unaccompanied minors, never passed by Jan 2026."
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "Amnesty International, CHILE: Niñas y niños extranjeros en riesgo ante propuesta de ley (2024)",
+     "url": "https://amnistia.cl/chile-ninas-y-ninos-extranjeros-en-riesgo-ante-propuesta-de-ley/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "El Mostrador, 'La doble indiferencia ante los niños migrantes abandonados en el desierto' (2024-07-01)",
+     "url": "https://www.elmostrador.cl/noticias/pais/2024/07/01/la-doble-indiferencia-ante-los-ninos-migrantes-abandonados-en-el-desierto/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "CPT (Nov 2023-Oct 2024 visits), Privación de libertad de personas migrantes en proceso de expulsión administrativa",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sourcing_note": "The child-protection clause of Art. 134 is read from the consolidated text (LeyChile, latest version checked for both dates). Ley 21.655 and the Ley Miscelánea leads checked and do not change the answer in-window. No court ruling on child-migrant detention was read.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - Ley 21325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409"
+    },
+    {
+     "title": "LeyChile - Ley 21590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Amnesty International, Chile (2024)",
+     "url": "https://amnistia.cl/chile-ninas-y-ninos-extranjeros-en-riesgo-ante-propuesta-de-ley/"
+    },
+    {
+     "title": "El Mostrador (2024)",
+     "url": "https://www.elmostrador.cl/noticias/pais/2024/07/01/la-doble-indiferencia-ante-los-ninos-migrantes-abandonados-en-el-desierto/"
+    },
+    {
+     "title": "Diario Constitucional - CPT report",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/"
+    },
+    {
+     "title": "Radio Universidad de Chile - Ley Miscelánea",
+     "url": "https://radio.uchile.cl/2024/11/27/exclusion-del-sistema-escolar-y-expulsiones-de-ninos-y-ninas-organizaciones-reiteran-retrocesos-tras-aprobacion-de-ley-miscelanea-de-migraciones/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer 'Yes' / Usually is honest for both dates; unimplemented aspects (frontier protection of unaccompanied minors) are weak but not a change in the law.",
+   "confidence": "medium",
+   "notes": "Law unchanged (Yes) in both years; only adults' detention duration changed."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "There is no right to freedom from detention in either year, so implementation is Does Not Apply in the MRD's sense. What did change is the duration of lawful expulsion detention: Art. 134 permitted detention for up to 48 hours (2021 text in force on 1 Jan 2023) until 2023-08-07, when Ley 21.590 raised the maximum to five calendar days. CPT (visits 2023-2024) documented 'serious violations' of rights of migrants in administrative-expulsion detention; 2025 practice showed 23,533 expulsion rulings only partially executed (940 materialized). The starting answer's '8-hour' figure is not in Art. 134.",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 134",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Ley 21.325, art. 134",
+     "kind": "amended",
+     "passage": "“Artículo único.- Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión “cuarenta y ocho horas” por la frase “cinco días corridos”.”",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "Maximum detention to execute an administrative expulsion rose from 48 hours (text in force on 1 Jan 2023) to five calendar days. Detention of migrants on the basis of migrant status (to execute expulsion) remains permitted under both texts."
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "title": "Diario Constitucional - CPT, Privación de libertad de personas migrantes en proceso de expulsión administrativa (visits Nov 2023-Oct 2024)",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "El Mostrador, '¿ICE a la chilena?' (2026-10) — 2025 stats: 23,533 rulings, 940 materialized",
+     "url": "https://www.elmostrador.cl/noticias/pais/2026/10/23/ice-a-la-chilena-nuevas-facultades-para-expulsar-migrantes-abren-debate-por-derechos-fundamentales/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sourcing_note": "Art. 134's 48h→5-day change is read directly from Ley 21.590 and from the current consolidated text ('cinco días corridos'). The starting answer's '8-hour' figure does not appear in the text I read. Ley 21.655 (2024-02-20) changed art. 131 (reconducción) and Ley 21.730 (2025-04-01) made name changes; neither touches this protection.",
+   "sources_opened": [
+    {
+     "title": "LeyChile - Ley 21325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409"
+    },
+    {
+     "title": "LeyChile - Ley 21590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Diario Constitucional - CPT report",
+     "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/"
+    },
+    {
+     "title": "El Mostrador (2026)",
+     "url": "https://www.elmostrador.cl/noticias/pais/2026/10/23/ice-a-la-chilena-nuevas-facultades-para-expulsar-migrantes-abren-debate-por-derechos-fundamentales/"
+    },
+    {
+     "title": "LeyChile - Ley 21730 (art. sexto)",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1210815"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's '8-hour limit' is wrong (not in Art. 134; the 8-hour limit is elsewhere/unclear). The answer 'No' is correct; implementation 'Does Not Apply' is consistent with a negative protection. The 48h→5-day duration change between 2023 and 2026 is the material shift to note.",
+   "confidence": "high",
+   "notes": "Protection No both years; law changed duration of expulsion detention; answer unchanged."
+  }
+ },
+ "meta": {
+  "turns": 26,
+  "calls": 25,
+  "searches": 12,
+  "reads": 13,
+  "out_tokens": 17020,
+  "peak_context": 46139,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 293
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=143",
+   "find": "134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": "Ejecución de la medida de expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1210815",
+   "find": "Artículo sexto"
+  },
+  {
+   "url": "https://www.bcn.cl/historiadelaley/historia-de-la-ley/vista-expandida/8189/",
+   "find": "artículo 134"
+  },
+  {
+   "url": "https://mnpt.cl/informe2025/files/basic-html/page274.html",
+   "find": null
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+   "find": null
+  },
+  {
+   "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+   "find": null
+  },
+  {
+   "url": "https://pdichile.cl/docs/default-source/descargables-migraciones/bolet%C3%ADn-n-2-acceso-a-la-justicia-de-migrantes-y-extranjeros-(1).pdf?sfvrsn=a81308d0_2",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221409",
+   "find": "Artículo 131"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 artículo 134 versiones modificaciones",
+  "Ley 21.590 modifica Ley 21.325 artículo 134 privación de libertad expulsiones",
+  "\"Artículo 134\" \"Ley 21.325\" expulsión \"cinco días\" 2023",
+  "\"Ejecución de la medida de expulsión\" \"cinco días\" artículo 134",
+  "Ley 21.730 artículo sexto Ley 21.325 Ministerio de Seguridad Pública",
+  "Ley 21.816 modifica ley 21.325 artículo 134",
+  "Chile detención extranjeros expulsión 2024 2025 informe Defensoría Derechos Humanos",
+  "CPT informe Chile 2025 privación de libertad migrantes expulsión",
+  "menores migrantes detención frontera Chile 2024 2025 expulsión niños",
+  "Ley Miscelánea de Migraciones 2024 votación Cámara sanción promulgada",
+  "Chile acceso consulares detenidos migrantes expulsión cumplimiento Derecho de contacto consular",
+  "\"ley miscelánea\" migraciones 2025 promulgada sanción senado"
+ ]
+}

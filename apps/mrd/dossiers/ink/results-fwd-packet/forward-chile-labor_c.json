@@ -1,0 +1,82 @@
+{
+ "name": "forward-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer_2026": "Equal access to all types of social security protections after some period of time",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (amending Ley 21.325 de Migración y Extranjería)",
+     "article": "Ley 21.325 (articles amended not shown; researcher says arts. 100/131)",
+     "kind": "amended",
+     "what_changed": "LeyChile shows a version of Ley 21.325 in force 'de 20-FEB-2024 a 31-MAR-2025', with 'Última modificación: 20-FEB-2024 - Ley 21655'. The page does not show which articles changed. Nothing shown suggests Art. 16 (social security) was touched, so it is not treated as changing the indicator.",
+     "relied_on": [
+      "P3"
+     ]
+    },
+    {
+     "date": "2026-06-02",
+     "instrument": "Ley 21.816 (amending Ley 21.325)",
+     "article": "not shown",
+     "kind": "amended",
+     "what_changed": "LeyChile lists 'Última modificación: 02-JUN-2026 - Ley 21816'. This is after 1 January 2026, so it does not affect the 2023–2026 comparison.",
+     "relied_on": [
+      "P1",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "I kept the starting answer. It is based on Ley 21.325 Art. 16 para. 2: non-contributory, fully state-funded cash benefits go only to residents who have stayed in Chile for at least 24 months. The pages show that Ley 21.325 was amended in the window: Ley 21.655 (version from 20-FEB-2024) and an unnamed change that opened a new version on 1-APR-2025. No page shows that Art. 16 was changed, so the answer stays the same on both dates. Concern about the starting answer: the MRD's own citation says 'some, but not all types', which fits the 50-point option better than the 75-point option it chose. That is a disagreement with the first coder, not a change in the law. No practice evidence from either period was shown. SUSESO 2018 (P9) states only the legal principle of equal treatment for migrants. So the implementation rating is carried over and is not supported by evidence.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 Art. 16 in the versions in force on 1-JAN-2023 and 1-JAN-2026, and the 'Versiones' list for Art. 16 (including the amending law behind the version starting 01-APR-2025). Also practice evidence on migrant workers' access to contributory and non-contributory benefits in 2022–2025 (e.g. BCN report 'Beneficios Sociales Extranjeros' Aug 2025, P7, which could not be read; SUSESO/IPS data; INDH reports).",
+   "confidence": "low"
+  },
+  "q111": {
+   "question_id": 111,
+   "answer_2026": "Yes, immediate equal access to all types of unemployment benefits",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-03-26",
+     "instrument": "Ley 21.735 (amending Ley 19.728, Seguro de Cesantía)",
+     "article": "Ley 19.728 (articles amended not shown)",
+     "kind": "amended",
+     "what_changed": "LeyChile shows 'Última modificación: 26-MAR-2025 - Ley 21735' for Ley 19.728. The current Art. 1 still sets up the compulsory insurance 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', with no nationality condition. The amendment's content is not shown. Nothing suggests it treats foreign workers differently, so it does not change the indicator.",
+     "relied_on": [
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Ley 19.728 Art. 1 as now in force: 'Establécese un seguro obligatorio de cesantía... en favor de los trabajadores dependientes regidos por el Código del Trabajo'. Coverage depends on being a dependent worker under the Labour Code, not on nationality. So migrant workers with a work permit are covered on the same terms as Chileans. The researcher says Leyes 21.628, 21.666 and 21.735 changed contribution and benefit rules in 2023–2025. I could not verify that from page text, and in any case such changes apply to all workers alike and do not change the equal-access answer. No text of Ley 21.325 Arts. 13–14 was shown, but nothing indicates they were amended. No practice evidence from either period was shown (P9 states only the law), so the implementation rating is carried over and is not supported by evidence.",
+   "packet": "thin",
+   "missing": "The 'Versiones' of Ley 19.728 with the amending texts of Leyes 21.628, 21.666 and 21.735, to confirm no nationality or residence condition was added. The text of Ley 21.325 Arts. 13–14 and their version history. Practice evidence such as AFC Chile/SUSESO data on foreign beneficiaries of the Seguro de Cesantía in 2022–2025.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 26,
+  "out_tokens": 2766,
+  "tokens": {
+   "input": 1217,
+   "output": 2766,
+   "cache_read": 28004,
+   "cache_write": 30769
+  },
+  "cost_usd": 0.3067
+ },
+ "opened": [],
+ "searches": []
+}

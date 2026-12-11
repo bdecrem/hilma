@@ -147,7 +147,7 @@ case("at Ola's address from a Mac: straight from the preview to the publish in t
      "Shall I publish" not in mac.replace('"Shall I publish these\n   3 files at https://sites.ola.cx/bart/?" in words gave', "")
      and "do not end your turn after the preview" in mac and "same turn" in mac)
 case("the rules: never end a turn with a question about publishing at Ola's address",
-     "never end your turn with a\n   question about publishing" in skill)
+     "never end your turn with a question about publishing" in skill.replace("\n   ", " "))
 # OLA-250, Nov 22 (Mac 0.1 (33), "publish it again"): after ola-publish publish, whose own lines already say
 # whether the address shows the new page, Ola ran publish.py live; a card for that step came up after the
 # answer and read to the person as publishing a second time. At Ola's address nothing runs after the publish.
@@ -159,7 +159,7 @@ case("the address is written bare, never in bold", "## The address" in skill and
 # In the cloud the skill publishes from the conversation (OLA-230): ola-publish, one yes, never "go press Publish".
 cloud = skill[skill.index("## In the cloud"):skill.index("## Locally, at Ola's address")]
 case("the cloud: ola-publish with the list, publish again, take it down; never sends the person to press Publish",
-     all(x in cloud for x in ("ola-publish site --files", "ola-publish unpublish", "do not ask again in words")) and "press **Publish**" not in skill.split("## In the cloud")[0] and "the person presses Publish" not in skill)
+     all(x in cloud for x in ("ola-publish site --files", "ola-publish unpublish", "do not ask in words")) and "press **Publish**" not in skill.split("## In the cloud")[0] and "the person presses Publish" not in skill)
 
 r = subprocess.run([sys.executable, "-I", str(SCRIPT), "check", str(bad), "--json"], capture_output=True, text=True)
 case("the command line: check --json exits 1 with the problems", r.returncode == 1 and json.loads(r.stdout)["problems"])

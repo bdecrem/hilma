@@ -1,0 +1,283 @@
+{
+ "name": "back2000-argentina-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "implementation": "Sometimes; Usually",
+     "basis": "In force was Ley 22.439 (1981), Art. 95: the Ministry of the Interior 'podrá disponer la expulsión ... de todo extranjero, cualquiera sea su situación de residencia, cuando: a) resulte condenado por Juez o Tribunal argentino, por delito doloso o pena privativa de libertad mayor de Cinco (5) años'. Art. 96 allowed the expulsion to be waived for Argentine children, parents or spouse, or more than 10 years' residence. Only criminal convictions are covered, and the portal's 'o pena' looks like a transcription of 'a pena' (an intentional crime with more than 5 years' custody). No practice evidence for this period was read, so the rating is a placeholder carried over from the later regime."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 (17-12-2003, in force January 2004) had replaced Ley 22.439. Original Art. 62(b) cancels residence only where the resident 'hubiese sido condenado judicialmente en la República por delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o registrase una conducta reiterante'. Cancellation waits 2 years after the sentence is served, and the residence becomes final if the administration stays silent. Art. 29(c) bars entry and stay for certain trafficking and laundering offences or crimes carrying 3 or more years. No practice source for this period was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "implementation": "Sometimes; Usually",
+     "basis": "The original Ley 25.871 Arts. 29 and 62 were unchanged. Decreto 616/2010 (May 2010) came after this date and does not change the conviction thresholds in the text shown. No practice source was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+     "implementation": "Sometimes; Usually",
+     "basis": "The original Ley 25.871 Arts. 29 and 62 were still in force. DNU 70/2017 (January 2017) later replaced both: any custodial-sentence crime became an impediment, and a final conviction in Argentina 'operará automáticamente cancelando la residencia'. That change explains the 2020 answer. The CELS report on 2014-2016 expulsions (P12) could not be read, so there is no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There was right protection (as of January 1, 2000), but there is no such protection now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "1981 (in force through 1 January 2000 until replaced in 2004)",
+     "instrument": "Ley 22.439 General de Migraciones y de Fomento de la Inmigración",
+     "article": "Arts. 95-96",
+     "kind": "enacted",
+     "what_changed": "Discretionary expulsion of any foreigner, whatever their residence, convicted in Argentina of an intentional crime with more than 5 years' custody, with a waiver for family ties or 10 years' residence. This is the 2000 baseline: only serious criminal convictions count.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    },
+    {
+     "date": "2004-01 (Ley 25.871 of 17-12-2003)",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 29, 62",
+     "kind": "replaced",
+     "what_changed": "The new migration law replaced Ley 22.439. Residence is cancelled for a conviction in Argentina for an intentional crime with more than 5 years' custody, or for repeat offending, after a 2-year wait and with a positive-silence rule; Art. 29(c) uses a 3-year threshold for impediments. Still only serious criminal convictions.",
+     "relied_on": [
+      "E2",
+      "P2",
+      "P5"
+     ]
+    },
+    {
+     "date": "2017-01 (DNU 70/2017)",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 4 (replacing Art. 29), Art. 6 (replacing Art. 62)",
+     "kind": "amended",
+     "what_changed": "Art. 29(c) now covers any crime carrying custody, including non-final convictions and records, in Argentina or abroad. Under Art. 62, any final conviction in Argentina automatically cancels residence and implies expulsion, with only a narrow waiver for crimes with a maximum of 3 years or negligent crimes. This brings in the lowest option in force on 1 January 2020.",
+     "relied_on": [
+      "E3",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "In 2000 (Ley 22.439 Art. 95) and from 2004 to January 2017 (original Ley 25.871 Art. 62(b): 'delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o ... conducta reiterante'), only serious criminal convictions could end residence. DNU 70/2017, in force on 1 January 2020, made any final conviction for a custodial-sentence crime 'automáticamente' cancel residence. That accounts for the starting answer. A possible concern with the starting answer is that even under DNU 70/2017 administrative offences are not grounds, though any criminal conviction is.",
+   "packet": "thin",
+   "missing": "The amendment history of Ley 22.439 to 2000 and its regulation (Decreto 1023/1994) on cancelling residence after convictions. The official text of Art. 95(a), to confirm 'a pena' against 'o pena'. Decreto 138/2021 itself (it falls outside the period). Practice sources on expulsions after convictions for 2000-2015: CELS 2016, PPN, Defensoría General de la Nación.",
+   "confidence": "low"
+  },
+  "q49": {
+   "question_id": 49,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Since the 1994 constitutional reform, Art. 75 inc. 22 has given constitutional hierarchy to the Convention against Torture (Art. 3: no return where there is a risk of torture). This is directly applicable and was the only basis in 2000. Ley 22.439 itself (Art. 25 on territorial asylum) contains no non-refoulement clause. The constitutional text and the CAT were not opened in the packet, and there is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The constitutional basis continued. Ley 25.871 (2004) Art. 12 obliges the State to comply with ratified conventions, and original Art. 29 allows exceptional admission 'por razones humanitarias'. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 26.165 (published BO 01-12-2006), Art. 7, now provides that no refugee or pending asylum seeker 'podrá ser expulsado, devuelto o extraditado ... incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes'. Art. 39 makes every authority responsible for respecting non-refoulement. Practice sources named by the researcher (US State Department 2010) were not opened."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 26.165 Arts. 2, 7 and 39 apply. Decreto 616/2010 (BO 06-05-2010) Art. 23(m)(1)-(2) adds humanitarian residence for persons 'amparadas por el Principio de No Devolución' and those who would face human-rights violations if returned. DNU 70/2017 later did not touch these provisions. No practice source was opened (the GDP and CELS reports were unread or unreadable)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2006-12-01 (BO publication)",
+     "instrument": "Ley 26.165 General de Reconocimiento y Protección al Refugiado",
+     "article": "Arts. 2, 7, 8, 39",
+     "kind": "new_instrument",
+     "what_changed": "A statutory ban on expelling, returning or extraditing refugees and pending asylum seekers where there is a risk to life, liberty or security, 'incluido el derecho a no ser sometido a tortura', including rejection at the border. It adds a statutory layer to the constitutional CAT protection.",
+     "relied_on": [
+      "E3",
+      "P11"
+     ]
+    },
+    {
+     "date": "2010-05-06 (BO publication)",
+     "instrument": "Decreto 616/2010 (regulating Ley 25.871)",
+     "article": "Art. 23(m)(1)-(2)",
+     "kind": "new_instrument",
+     "what_changed": "Humanitarian residence for persons protected by non-refoulement who are not refugees, and for persons who would face violations of constitutionally ranked human rights if returned. This extends the protection to migrants generally.",
+     "relied_on": [
+      "E4",
+      "P10"
+     ]
+    },
+    {
+     "date": "2004-01 (Ley 25.871 of 17-12-2003)",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 12, 29 (last paragraph)",
+     "kind": "new_instrument",
+     "what_changed": "Duty to comply with ratified conventions, and exceptional admission on humanitarian grounds. Supportive only; it is not an explicit ban.",
+     "relied_on": [
+      "E2",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The 2020 Yes rests on Art. 75 inc. 22 of the Constitution, which gives CAT Art. 3 constitutional rank and has been in force since 1994, so the answer is Yes in 2000 as well. Ley 26.165 Art. 7 ('no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes') and Decreto 616/2010 Art. 23(m) added statutory protection in 2006 and 2010. The protection therefore exists on every date but its legal content grew. No repeal or narrowing of these provisions occurred before 2020.",
+   "packet": "thin",
+   "missing": "The text of Constitution Art. 75 inc. 22 and CAT Art. 3 as incorporated; the pre-2006 refugee regime (Decreto 464/1985, CEPARE). Practice evidence for 2000-2015: UNHCR, CAT Committee observations on Argentina (2004, 2017), the US State Department reports.",
+   "confidence": "medium"
+  },
+  "q51": {
+   "question_id": 51,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Art. 75 inc. 22 of the Constitution (1994) gives constitutional hierarchy to ACHR Art. 22.8, which bars expelling or returning a foreigner where life or personal freedom is at risk because of race, nationality, religion, social status or political opinion. Argentina was also party to the 1951 Refugee Convention. Neither text was opened in the packet, and there is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same constitutional basis. Ley 25.871 (2004) Art. 12 requires compliance with ratified conventions. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 26.165 (BO 01-12-2006) applies: Art. 2 sets the principle of 'no devolución, incluyendo la prohibición de rechazo en frontera' for recognised refugees and applicants, Art. 4(a) gives the persecution grounds (race, religion, nationality, social group, political opinion), Art. 7 bans return, and Art. 39 binds all authorities. No practice source was opened."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 26.165 Arts. 2, 4, 7 and 39 and Decreto 616/2010 Art. 23(m)(1) were in force and unchanged up to 2020. DNU 70/2017 did not touch them. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2006-12-01 (BO publication)",
+     "instrument": "Ley 26.165",
+     "article": "Arts. 2, 4, 7, 39",
+     "kind": "new_instrument",
+     "what_changed": "Statutory non-refoulement (including no rejection at the border) for refugees, defined by the Convention persecution grounds, and for asylum seekers. Before this the ban rested on constitutionally ranked and ratified treaties.",
+     "relied_on": [
+      "E3",
+      "P11"
+     ]
+    },
+    {
+     "date": "2010-05-06 (BO publication)",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 23(m)(1)",
+     "kind": "new_instrument",
+     "what_changed": "Humanitarian residence for persons protected by the non-refoulement principle who are not refugees.",
+     "relied_on": [
+      "E4",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The 2020 Yes rests on ACHR Art. 22.8, constitutionally ranked since 1994, and on Ley 26.165 Arts. 2, 7 and 39 ('principios de no devolución, incluyendo la prohibición de rechazo en frontera'). Because the constitutional basis was already in force in 2000, the answer is Yes on every date. Ley 26.165 (2006) and Decreto 616/2010 changed the legal content by adding the statutory layers. No repeal before 2020.",
+   "packet": "thin",
+   "missing": "The text of Constitution Art. 75 inc. 22 and ACHR Art. 22.8; the 1951 Convention approval law (Ley 15.869) and the pre-2006 refugee decrees (Decreto 464/1985). Practice evidence for 2000-2015 (UNHCR, CAREF, US State Department).",
+   "confidence": "medium"
+  },
+  "q53": {
+   "question_id": 53,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Art. 75 inc. 22 of the Constitution (1994) gives constitutional rank to ACHR Art. 22.8, which bars returning a foreigner to any country where 'his right to life or personal freedom is at risk'. The constitutional and treaty texts were not opened in the packet, and there is no practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same constitutional basis, plus Ley 25.871 (2004) Art. 12 (compliance with ratified conventions) and the humanitarian exception in Art. 29. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 26.165 (BO 01-12-2006) Art. 7 bars return where there are 'razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona'. Art. 8 permits removal of a refugee only to a state that guarantees those rights. These cover refugees and asylum seekers. No practice source was opened."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 616/2010 (BO 06-05-2010) Art. 23(m)(2) extends humanitarian protection to persons 'respecto de las cuales se presuma verosímilmente, que de ser obligadas a regresar ... quedarían sometidas a violaciones de los derechos humanos', and (m)(4) covers health risk of death. This stayed unchanged to 2020. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2006-12-01 (BO publication)",
+     "instrument": "Ley 26.165",
+     "article": "Arts. 7, 8",
+     "kind": "new_instrument",
+     "what_changed": "Statutory ban on return of refugees and asylum seekers where life, liberty or security is endangered. It adds to the constitutional ACHR 22.8 basis.",
+     "relied_on": [
+      "E3",
+      "P11"
+     ]
+    },
+    {
+     "date": "2010-05-06 (BO publication)",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 23(m)(1), (2), (4)",
+     "kind": "new_instrument",
+     "what_changed": "Humanitarian residence for migrants generally who would face violations of constitutionally ranked human rights, or a risk of death for lack of treatment, if returned. This broadens the protection beyond refugees.",
+     "relied_on": [
+      "E4",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The ACHR Art. 22.8 ban on return where 'life or personal freedom' is at risk has had constitutional rank since 1994, so the answer is Yes from 2000. Ley 26.165 Art. 7 (2006) and Decreto 616/2010 Art. 23(m)(2) ('violaciones de los derechos humanos reconocidos en instrumentos internacionales con jerarquía constitucional') added statutory content. The protection is therefore present throughout but not identical. Nothing touching it was repealed before 2020.",
+   "packet": "thin",
+   "missing": "The text of Constitution Art. 75 inc. 22, ACHR Art. 22.8 and ICCPR Arts. 6-7 as incorporated. Practice evidence for 2000-2015 on removals of non-refugee migrants facing risks to life (Defensoría General, CELS, UNHCR, Human Rights Committee observations).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 92,
+  "out_tokens": 9974,
+  "tokens": {
+   "input": 1249,
+   "output": 9974,
+   "cache_read": 73035,
+   "cache_write": 83006
+  },
+  "cost_usd": 0.8777
+ },
+ "opened": [],
+ "searches": []
+}

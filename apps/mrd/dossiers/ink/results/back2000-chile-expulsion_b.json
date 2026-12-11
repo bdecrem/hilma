@@ -1,0 +1,517 @@
+{
+ "name": "back2000-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 arts. 34-40 (refugees) explicitly deny expulsion to a country where life/freedom endangered (Art. 39); nothing in DL 1.094, DL 597 (1984) or the Constitution requires a person to be advised of the availability of asylum before expulsion or before entry is refused. No practice evidence read for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as 2000; Ley 19.806 (2002) amended DL 1.094 Art. 68 (penalties) only, not asylum-advice or expulsion-asylum rules. No practice evidence read for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (15-ABR-2010) did not enter force until after this date? No — it was published 15-ABR-2010 and entered into force together with its regulation; on 1 Jan 2010 the DL 1.094 refugee regime was still in force, and nothing in it requires advice of asylum availability before expulsion. No practice evidence read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (Arts 26, 29) provides that at a border post the asylum seeker is given 'la información necesaria sobre el procedimiento' and after presenting the request 'se le informará al peticionario respecto del procedimiento'; this is not a requirement to advise of the availability of asylum before expulsion or before refusal of entry (Art. 4/5 protect only refugees/asylum seekers from refoulement). No practice evidence read for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975), art. 34-40",
+     "article": "Arts. 34-40 (asilados/refugiados)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2010-04-15",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 20.430 (2010)",
+     "article": "Arts. 3-5, 26-29",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984)",
+     "article": "Arts. 62, 140-143",
+     "role": "other_in_force",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 49 (derogo); Arts. 3-5",
+     "kind": "amended",
+     "what_changed": "Derogated the refugees provisions of DL 1.094 (Arts. 34-40) and created a new refugee regime banning refoulement/devolución (Art. 4) and allowing expulsion of refugees only exceptionally with (Art. 5) procedures; provides border authorities must give asylum seekers 'la información necesaria sobre el procedimiento' (Art. 26). Does not require advice of availability of asylum before expulsion.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+     "passage": "Artículo 4°.- No Devolución. No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren."
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507",
+     "article": "art. 33 bis of DL 1.094",
+     "kind": "amended",
+     "what_changed": "Added Art. 33 bis to DL 1.094: victims of crimes under Código Penal Art. 411 quáter (trafficking) get a residencia temporal and may not be repatriated when there is grave physical/psychic danger in the country of origin. Does not add an advice-of-asylum right.",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Las víctimas del delito previsto en el artículo 411 quáter del Código Penal, que no sean nacionales o residentes permanentes en el país, tendrán derecho a presentar una solicitud de autorización de una residencia temporal... En ningún caso podrá decretarse la repatriación de las víctimas que soliciten autorización de residencia..."
+    }
+   ],
+   "repealed_search": "Searched earlier versions of the expulsion/asylum provisions (DL 1.094 arts. 34-40; DL 597 arts. 62-64; Ley 20.430 arts. 26-29) for any requirement to advise of asylum availability before expulsion or entry refusal; none found. No protection was repealed that would create this right.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 20.430 text was read at its 15-ABR-2010 version (the 1 January 2020-state for the refugee provisions); DL 1.094 arts. 81-90 and DL 597 were read in the 2022-02-12 consolidated text with no visible post-2010 annotations to those articles (Ley 20.430 derogated only refugee provisions; Ley 20.507 added 33 bis); correctness for arts. 81-90 in 2000-2020 is inferred, not directly read. No practice evidence was read for any date.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Decreto Ley 1094 (versión 2022-02-12, print)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 20.430 (texto original 2010-04-15)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15"
+    },
+    {
+     "title": "Decreto Supremo 597 (justia mirror) — expulsión/recursos",
+     "url": "https://chile.justia.com/nacionales/reglamentos/decreto-n-597/gdoc/"
+    }
+   ],
+   "starting_answer_concern": "Correct. MRD's 2020 No coincides with law; Ley 20.430's info right (Art. 26) is at the border when asylum is sought, not before expulsion; no provision requires the expulsion-prevented person to be advised of asylum availability.",
+   "confidence": "medium",
+   "notes": "No practice sources read; implementation left as Does Not Apply because the right is not provided."
+  },
+  "q57": {
+   "question_id": 57,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 art. 39 (as amended): 'Un refugiado o asilado político no podrá ser expulsado hacia el país donde su vida o libertad peligre' — bans expulsion to the country where danger lies, not expulsion to a third country where the person could then be refouled onward. No chain-refoulement ban. No practice evidence read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000; regime unchanged through 2002-2010. No practice evidence read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime (transitory years 2000-2010); nothing bans expulsion to a third country without an onward-refoulement analysis. No practice evidence read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 art. 4 bans expulsión/devolución to a country where life/freedom endangered, including toward borders where safety at risk, and Art. 6 does not penalise irregular entry; no provision bans expulsion/return to a third country where subsequent refoulement could occur (contrast with UNHCR safe-country / Subsidiary Protection considerations not in Chilean law). No practice evidence read for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975), arts. 34-40",
+     "article": "Arts. 37-40",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2010-04-15",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 20.430 (2010)",
+     "article": "Arts. 3-5",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 4",
+     "kind": "amended",
+     "what_changed": "Expanded the non-refoulement rule: no expulsion or devolución to a country where life/freedom endangered, extending it to devolución toward borders where safety at risk or where torture/cruel treatment is likely; still does not cover chain refoulement to a third country.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+     "passage": "La protección en los términos enunciados precedentemente comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes."
+    }
+   ],
+   "repealed_search": "Searched DL 1.094 arts. 34-40 and refugee-law provisions for a chain-refoulement ban (expulsion to any country where the person could be refouled onward); none found. The no-refoulement prohibitions cover the dangerous country(ies) only.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 20.430 read at its 2010-04-15 version; DL 1.094 arts. 34-40 read in the 2022-02-12 consolidated text with no 2000-2020 annotations beyond Ley 20.430 (which derogated them). No practice evidence read for any date.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Decreto Ley 1094 (print, 2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 20.430 (texto original 2010-04-15)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15"
+    }
+   ],
+   "starting_answer_concern": "Correct. No provision bans expulsion to another country from which the person could be subsequently refouled.",
+   "confidence": "medium",
+   "notes": "No practice sources read; Does Not Apply on implementation."
+  },
+  "q59": {
+   "question_id": 59,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 art. 84: expulsion by decreto supremo fundado; art. 89: judicial review within 24h, stay of execution, 5-day decision; art. 90: written notification and reservation of 'recursos administrativos y judiciales'. DL 597 art. 142/143 (reconsideration, stay of effects) and art. 142-143. No practice evidence read for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Regime unchanged in 2002 (Ley 19.806 amended only Art. 68/79). No practice evidence read for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 arts. 84/89/90 still in force for non-refufees; refugees under Art. 39 (DL 1094) were not expelled to a country where life/freedom endangered, with the same formal requirements. No practice evidence read for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 20.430 art. 5 (2010) reserved right to present exculpatory proofs and appeal administratively and judicially, and to be expelled only exceptionally per legal procedures; DL 1.094 arts. 84/89/90 unchanged. No practice evidence read specifically for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975)",
+     "article": "Arts. 84-90",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984)",
+     "article": "Arts. 142-143",
+     "role": "other_in_force",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 20.430 (2010)",
+     "article": "Arts. 4-5",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806",
+     "article": "Art. 68 (DL 1.094)",
+     "kind": "amended",
+     "what_changed": "Amended DL 1.094 art. 68: 'En estos delitos no procederá la remisión condicional de la pena' — penal treatment of certain entry/exit infractions; the expulsion regime (arts. 81-90) unchanged.",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+     "passage": "En estos delitos no procederá la remisiónLEY 19806Art. 35D.O. 31.05.2002 condicional de la pena."
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Arts. 4-5",
+     "kind": "amended",
+     "what_changed": "Refugees may be expelled only exceptionally for security/public order, following legal procedures, with right to present exculpatory evidence and to administratively/judicially appeal; in all cases a 30-day period to seek lawful admission elsewhere. Still reserving procedural guarantees for non-refugees via DL 1.094.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+     "passage": "En cualquier caso, el refugiado tendrá derecho a presentar todo tipo de pruebas exculpatorias y recurrir a la medida por vía administrativa y judicial. Así, también, se le deberá conceder un plazo de treinta días para que gestione su admisión legal en otro país..."
+    }
+   ],
+   "repealed_search": "Searched for a protection that existed 2000-2020 and was repealed before 2020; the only repeal in the period is Ley 20.430 (2010), which derogated the DL 1.094 refugee provisions (replacing them with Ley 20.430). No expulsion-judgment protection was repealed or narrowed; the general regime (DL 1.094 arts. 84/89/90, DL 597 arts. 140-143) remained in force through 2020.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "DL 1.094 arts. 84-90 were not read directly at the 2010/2020 versions (only 2022-02-12 consolidated text); the 2020-state of those articles is inferred from the absence of amending acts in the version history (only Ley 20.430 derogated refugee provisions; the expulsion articles carry Ley 18.252/Ley 19.806 annotations only). Ley 20.430 arts. 4-5 read at their 2010-04-15 version. No practice evidence read for any date.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Decreto Ley 1094 (print, 2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 20.430 (2010-04-15)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15"
+    },
+    {
+     "title": "Decreto Supremo 597 (justia)",
+     "url": "https://chile.justia.com/nacionales/reglamentos/decreto-n-597/gdoc/"
+    }
+   ],
+   "starting_answer_concern": "Cite mismatch: the MRD's 2020 citation rests on Ley 21.325 (in force 12-FEB-2022, after 1 Jan 2020); the 2020 regime rests on DL 1.094 arts. 84-90 and DL 597 arts. 140-143 (+ Ley 20.430 arts. 4-5 for refugees). The Yes answer itself is correct for all dates 2000-2020.",
+   "confidence": "medium",
+   "notes": "No practice sources read for 2000/2005/2010/2015; implementation ratings are carried over from the MRD's 2020 rating, scaled downward, with confidence lowered."
+  },
+  "q61": {
+   "question_id": 61,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 art. 84 reserves administrative and judicial recourses; art. 90: 24h written notification, right to present reason to recur; art. 89: judicial review before Corte Suprema (24h, 5-day decision, stay of execution); DL 597 art. 142 (reconsideration, 3 days, suspensive effect). No practice evidence read for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Regime unchanged in 2002 (Ley 19.806). No practice evidence read for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "DL 1.094 + DL 597 rules on expulsion review still in force. No practice evidence read for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 20.430 art. 5 expressly protects the right to present exculpatory proofs and appeal via administrative and judicial channels before expulsion of refugees; DL 1.094 arts. 84/89/90 and DL 597 art. 142 continue for everyone. No practice evidence read specifically for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (1975)",
+     "article": "Arts. 84, 89, 90",
+     "role": "other_in_force",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (1984)",
+     "article": "Arts. 142-143",
+     "role": "other_in_force",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 20.430 (2010)",
+     "article": "Art. 5",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 5",
+     "kind": "amended",
+     "what_changed": "Extended the reasons-against/review right expressly to refugees/asylum seekers: exculpatory proofs and administrative/judicial appeal, 30-day legal-admission window; non-refugees keep DL 1.094 arts. 84/89/90.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+     "passage": "En cualquier caso, el refugiado tendrá derecho a presentar todo tipo de pruebas exculpatorias y recurrir a la medida por vía administrativa y judicial. Así, también, se le deberá conceder un plazo de treinta días para que gestione su admisión legal en otro país..."
+    }
+   ],
+   "repealed_search": "Searched for a protection that existed 2000-2020 and was repealed before 2020; no protection on submitting reasons/review against expulsion was repealed (the DL 1.094 regime continued). The only repeal in the period is Ley 20.430's derogation of DL 1.094's refugee provisions, which added, not removed, review rights.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same limits as q59; Ley 20.430 read at 2010-04-15 version; DL 1.094 read in 2022-02-12 consolidated text, no visible annotations to arts. 84/89/90 for 2000-2020. No practice evidence read for any date.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Decreto Ley 1094 (print, 2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 20.430 (2010-04-15)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15"
+    },
+    {
+     "title": "Decreto Supremo 597 (justia)",
+     "url": "https://chile.justia.com/nacionales/reglamentos/decreto-n-597/gdoc/"
+    }
+   ],
+   "starting_answer_concern": "Cite mismatch, same as q59: MRD's citing Ley 21.325 (2022) rather than the 2020 regime (DL 1.094 arts. 84/89/90 + DL 597 arts. 142-143 + Ley 20.430 art. 5). The Yes answer is right for all dates 2000-2020.",
+   "confidence": "medium",
+   "notes": "Implementation ratings lowered from the MRD's 2020 rating given lack of practice sources."
+  }
+ },
+ "meta": {
+  "turns": 40,
+  "calls": 41,
+  "searches": 7,
+  "reads": 34,
+  "out_tokens": 19175,
+  "peak_context": 51235,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 313
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "Artículo 83 | Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/5100438.pdf",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2010-04-15",
+   "find": "Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Chile/Decreto-Ley%20N%C2%B0%201.094,%20estableciendo%20normas%20sobre%20extranjeros%20en%20Chile%20-%201975.pdf",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": "Artículo 84"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": "Artículo 81"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12&idParte=8257042",
+   "find": "trasladar"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+   "find": "información"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 84"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 85"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 87"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 89"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 78"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 79"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 80"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 34"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 36"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 38"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 39"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+   "find": "Artículo 49"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idVersion=2010-04-15",
+   "find": "derog"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1012435&idVersion=2010-04-15",
+   "find": "ingreso al territorio"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1012435&idVersion=2010-04-15",
+   "find": "Artículo 27"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/reglamentos/decreto-n-597/gdoc/",
+   "find": "expulsión"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/reglamentos/decreto-n-597/gdoc/",
+   "find": "Artículo 140°"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/reglamentos/decreto-n-597/gdoc/",
+   "find": "Artículo 143°"
+  }
+ ],
+ "searches": [
+  "Decreto Ley 1094 expulsión refugiados history LeyChile versiones",
+  "Chile Ley 20.430 refugiados expulsión artículo 2005",
+  "Decreto Ley 1094 modificaciones 2000 Ley 19.806 expulsión",
+  "Ley 20.507 expulsión artículo 20.507 texto expulsión refugiados",
+  "Decreto Ley 1094 artículo 84 expulsión \"recursos\" reglamento 597",
+  "Decreto Supremo 597 1984 reglamento expulsión \"asylum\" asilo información artículo",
+  "Ley Chile dto 597 \"expulsión\" artículo 140"
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "name": "forward-chile-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer_2023": "Yes",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Law 21.325)",
+     "article": "Arts. 13-14",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código del Trabajo",
+     "article": "Art. 1",
+     "enacted": "2003-01-16",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 16",
+     "enacted": "1980-09-11",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "article": "(Ley 21.325 reconducción provisions; not article-verified)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "d) Reemplázase la expresión \"seis meses\" por \"un año\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Ley 21.655 amends Ley 20.430 (refugees) and Ley 21.325 (measures of reconducción/devolución de personas que ingresen de forma irregular); the cited rights articles (13, 14) are not touched. It added Art. 132 bis and the \"seis meses\"->\"un año\" change in the reconducción rules."
+    }
+   ],
+   "implementation_then_now": "No period-specific practice evidence was read for this indicator in either window; the MRD's starting implementation rating ('Effectively Always', no evidence recorded) was retained for both dates. Both dates: same conditions; rating kept, not verified. Low confidence because no court/ombudsman/UN evidence was checked and implementation is essentially carried over from the starting file.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Law side is well dated (Ley 21.325 text verified identical in the 2022-02-12 and 2025-04-01 consolidated versions; full version list read). Código del Trabajo arts. 1-3, 5 and Constitución art. 16 were NOT verified in either period; no practice sources were opened. Ley 21.589 (07-AGO-2023) and Ley 21.610 (22-SEP-2023) are named in the version-history table but their content was not read; Ley 21.816 (02-JUN-2026) post-dates 1 Jan 2026 and is irrelevant here.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 consolidated text, 2025-04-01 version",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 Texto Original (2022-02-12)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 full version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "starting_answer_concern": "The starting citation attributes the non-discrimination principle to Código del Trabajo art. 1; the consolidated Código del Trabajo's general no-discrimination article is art. 2 (not art. 1), and arts. 1-3 and 5 could not be verified. Law side otherwise holds: arts. 13-14 of Ley 21.325 are unchanged and cover all extranjeros.",
+   "confidence": "medium",
+   "notes": "Starting answer kept as of 1 Jan 2023; no change in the window."
+  },
+  "q97": {
+   "question_id": 97,
+   "answer_2023": "Migrant workers have completely free choice of employment",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Migrant workers have completely free choice of employment",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Law 21.325)",
+     "article": "Arts. 70-73 (art. 73 read)",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 177 (subcategorías, 2022)",
+     "article": "Art. 19",
+     "enacted": "2022-05-14",
+     "history_read": "current_text_only",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "article": "(Ley 21.325 reconducción provisions; unverified)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "d) Reemplázase la expresión \"seis meses\" por \"un año\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Reconducción/expulsión rules; not the cited employer-change/residencia-temporal provisions (arts. 70-73, Decree 177 art. 19 are unchanged in this window)."
+    }
+   ],
+   "implementation_then_now": "Starting implementation rating ('Effectively Always') was retained for both dates; no court, ombudsman, UN or NGO practice evidence was opened in this task. Ley 21.325 arts. 70, 73 and Decreto 177 art. 19 read in force identically in 2022 (starting) and 2025-04-01 (2026) consolidated versions; the window's amendments (Ley 21.589, 21.610, 21.655) did not touch them. No documented shift in practice; low confidence on implementation.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Cited provisions read in the 2022-02-12 and 2025-04-01 versions (identical text); Decreto 177 art. 19 read at its single published version. Decree 177's own version history could not be confirmed. Ley 21.589/21.610 content unread; Ley 21.816 post-dates 1 Jan 2026.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, 2025-04-01 version (arts. 69-74)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325, Texto Original (arts. 70, 72, 73)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 full version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Decreto 177 (2022) art. 19",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idVersion=2022-05-14&idParte=10333807"
+    },
+    {
+     "title": "Ley 21.655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "starting_answer_concern": "Citation's wording (arts. 70, 73 + Decree 177 art. 19) is materially right: the law text is unchanged and grants free employer change, but it does so for residence-temporal holders (art. 73) and for temporary-resident titulares (Decree 177 art. 19), i.e. a permit-linked right, which is worth noting against the 'completely free choice' label.",
+   "confidence": "medium",
+   "notes": "No change; the answer for 2026 matches the starting answer."
+  },
+  "q99": {
+   "question_id": 99,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Law 21.325)",
+     "article": "Art. 74 (not in starting citation)",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "article": "(Ley 21.325 reconducción provisions; unverified)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "d) Reemplázase la expresión \"seis meses\" por \"un año\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Reconducción/expulsión rules; art. 74 (dependientes habilitados para realizar actividades remuneradas) is untouched in this window."
+    }
+   ],
+   "implementation_then_now": "No implementation evidence was read in either window. The starting file records no practice evidence and codes 'Does Not Apply' ('No' answer). No amendment touched the provision in the window; rating kept. Low confidence: art. 74 is present as a plausible grant (see concern) even though the starting answer 'No' was retained.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "No protection provisions were cited by the starting answer; art. 74 was read in both 2022-02-12 and 2025-04-01 consolidated versions (identical). Nothing in the amendments of the window (Ley 21.589, 21.610, 21.655) touches it. The 2026-dated '01-ABR-2025' consolidated version was read and is textually identical for arts. 13/14/70/73/74.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Texto Original (art. 74)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325, 2025-04-01 version (arts. 73-74)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "starting_answer_concern": "Looks wrong: Art. 74 of Ley 21.325 states that 'El cónyuge o conviviente del residente temporal' qualifies as a 'dependiente' and that 'Los dependientes estarán habilitados para realizar actividades remuneradas'. The spouse/conviviente of a temporary resident therefore has an automatic route to work (temporal-residence permit required, not unrestricted). A 'No' answer for the spouse of a principal migrant conflicts with this provision; flagged, not changed (no dated event in the window).",
+   "confidence": "low",
+   "notes": "No dated event explains any difference between 2023 and 2026; starting answer retained."
+  },
+  "q103": {
+   "question_id": 103,
+   "answer_2023": "Yes, migrants have a right to the same employment conditions and protections",
+   "implementation_2023": "Effectively Always",
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Law 21.325)",
+     "article": "Art. 14",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código del Trabajo",
+     "article": "Arts. 1-3, 5",
+     "enacted": "2003-01-16",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "article": "(Ley 21.325 reconducción provisions; unverified)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "d) Reemplázase la expresión \"seis meses\" por \"un año\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Reconducción/expulsión provisions; art. 14 (derechos laborales) untouched in this window."
+    }
+   ],
+   "implementation_then_now": "No period-specific practice evidence was read; the MRD's starting rating ('Effectively Always') is retained for both dates. No documented shift; low confidence on implementation, with the provision itself verified as unchanged.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 14 verified identical in 2022-02-12 and 2025-04-01 consolidated versions. Código del Trabajo arts. 1-3, 5 were NOT verified; no practice sources were read. Ley 21.561/21.643/21.628/21.690 (40-hour workweek, Ley Karin, seguro de desempleo, etc.) were not verified and could not be confirmed to leave arts. 1-3, 5 untouched.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, 2025-04-01 version (art. 14)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325, Texto Original (art. 14)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 full version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "starting_answer_concern": "Código del Trabajo arts. 1-3, 5 not verified; only arts. 13-14-equivalent provisions and Ley 20.430/21.325 rights-side history were read. The starting citation nonetheless captures the core grant (same employment rights for all extranjeros) and is retained.",
+   "confidence": "medium",
+   "notes": "No change in the window."
+  },
+  "q135": {
+   "question_id": 135,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Law 21.325)",
+     "article": "Arts. 1, 3, 7, 13",
+     "enacted": "2021-04-11",
+     "history_read": "version_history",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 No. 2",
+     "enacted": "1980-09-11",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [
+    {
+     "article": "(Ley 21.325 reconducción provisions; unverified)",
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655",
+     "kind": "amended",
+     "passage": "d) Reemplázase la expresión \"seis meses\" por \"un año\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Reconducción/expulsión rules (with Ley 20.430); arts. 1, 3, 7, 13 (rights/non-discrimination) are untouched in this window."
+    }
+   ],
+   "implementation_then_now": "No period-specific practice evidence was read; the MRD's starting rating ('Usually') is retained for both dates. No documented shift in practice; low confidence on implementation. Law side: art. 13 verified identical in 2022-02-12 and 2025-04-01 versions; arts. 1, 3, 7 not individually read but the window's amendments (Ley 21.589, 21.610, 21.655) target reconducción/expulsión/transporte, not the rights provisions.",
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 13 verified identical; arts. 1, 3, 7 verified only via the portal version-history listing (their text was not fully read). Constitución art. 19 No. 2 not verified in this window. No practice sources read. Ley 21.589/21.610 content unread; Ley 21.816 post-dates 1 Jan 2026.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, 2025-04-01 version (arts. 13-14)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325, Texto Original (arts. 13-14)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326"
+    },
+    {
+     "title": "Ley 21.325 full version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21.655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    }
+   ],
+   "starting_answer_concern": "Constitución art. 19 No. 2 (no discrimination by race/ethnicity) is not verified in either window; law side overall is carried over from the starting answer plus the verified-identical art. 13. Retained, with low confidence on the parts not read.",
+   "confidence": "medium",
+   "notes": "No change in the window; starting answer retained for both dates."
+  }
+ },
+ "meta": {
+  "turns": 40,
+  "calls": 40,
+  "searches": 10,
+  "reads": 30,
+  "out_tokens": 29389,
+  "peak_context": 63275,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 468
+ },
+ "opened": [
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+   "find": "Ley 21.610 | Ley 21.655 | Versión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+   "find": "Artículo 13"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 13"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 13"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "01-ABR-2025"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0&idVersion=2025-04-01",
+   "find": "Artículo 14"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Derechos y obligaciones de los extranjeros"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 13"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Igualdad de derechos y obligaciones | Principio pro homine | Artículo 14"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 70"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Los dependientes estarán"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 73."
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "artículo 1 | artículo 2 | artículo 3"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "ley 21.325 | Ley N° 21.325, en"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "reconduc|132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo segundo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "21.325, en relación con"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 14"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2025-04-01&idParte=10221326",
+   "find": "Artículo 14.-"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326",
+   "find": "Artículo 14.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326",
+   "find": "Artículo 14.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326",
+   "find": "Artículo 70.-|Artículo 73.-|Artículo 7.-|Artículo 3.-|Artículo 1.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2022-02-12&idParte=10221326",
+   "find": "Párrafo I | Objetivo"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=207436&idVersion=2025-01-01&idParte=10223497",
+   "find": "Artículo 1.-|Artículo 5.-"
+  },
+  {
+   "url": "https://www.pjud.cl/docs/download/630",
+   "find": "Artículo 1 | Artículo 2 | Artículo 3 | Artículo 5"
+  },
+  {
+   "url": "https://www.dt.gob.cl/legislacion/1624/w3-propertyvalue-145759.html",
+   "find": "Artículo 2"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idVersion=2022-05-14&idParte=10333807",
+   "find": "Artículo 19"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile versiones modificación Ley 21.655",
+  "LeyChile Ley 21.325 versiones",
+  "Ley 21.610 Chile modifica Ley 21.325 qué artículos",
+  "Ley 21.816 Chile 2025 modifica Ley 21.325",
+  "Ley 21.325 \"01-ABR-2025\" OR \"1 de abril de 2025\" versión",
+  "Diario Oficial 2025 ley que modifica \"Ley N° 21.325\" migración",
+  "Código del Trabajo modificación 2023 OR 2024 OR 2025 ley Chile",
+  "Código del Trabajo Chile Artículo 1 Artículo 2 Artículo 3 texto",
+  "\"Código del Trabajo\" Chile \"Artículo 2\" \"no discriminación\" texto",
+  "Chile \"Decreto 177\" migración subcategorías residencia temporal"
+ ]
+}

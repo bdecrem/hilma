@@ -1,0 +1,174 @@
+{
+ "name": "forward-colombia-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 089 de 2025 (replaces Libro 2, Parte 2, Título 3 of Decreto 1067 de 2015; modifies art. 2.2.1.11.4.9)",
+     "article": "Arts. 2.2.3.1.1.1-2.2.3.1.1.8; art. 3 (entry into force)",
+     "kind": "replaced",
+     "what_changed": "Replaced the refugee-procedure title. Art. 1 took effect on 1 July 2025 (art. 3: 'entrará en vigor a partir del 1 de julio de 2025'). The text I read sets out the procedural phases, the CONARE and the SC-2 safe-conduct. It contains no duty to tell a person facing expulsion or refusal of entry that asylum may be available ('frontera' and 'informar' do not appear). The indicator answer stays No.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Holdings on due process and non-refoulement at El Dorado airport",
+     "kind": "practice",
+     "what_changed": "The Court found that Migración Colombia breached due process and non-refoulement for three inadmitted migrants in the transit zone. It did not assess their risk and did not explain why their refugee request could not proceed. This is a finding on one case's facts and is practice evidence only. The Court ordered an information booklet on migrants' rights, which binds Migración but creates no statutory duty to advise.",
+     "relied_on": [
+      "P12"
+     ]
+    }
+   ],
+   "reason": "There was no provision in 2023 and there is none in 2026 that requires migrants to be told about the availability of asylum before expulsion or inadmission. The expulsion articles of Decreto 1067 de 2015 (2.2.1.13.2.1-2.2.1.13.2.4) are unchanged and silent on this. Decreto 089 de 2025 rewrote the refugee procedure without adding such a duty. T-060-25 is a case-specific finding, and its booklet order is not a general legal requirement to advise before removal.",
+   "packet": "enough",
+   "missing": "The Cancillería implementing resolution under art. 2.2.3.1.1.7 of Decreto 089 de 2025 (not read). It could in principle contain information duties for border officials.",
+   "confidence": "medium"
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "events": [
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025 (Sala Segunda de Revisión)",
+     "article": "Consideraciones, para. 148; Resuelve Segundo and Tercero",
+     "kind": "ruling",
+     "what_changed": "The Court states as a general rule that the State must respect non-refoulement 'incluida la prohibición de devolución indirecta, sin importar su estatuto legal o condición migratoria'. It defines 'devolución en cadena (devolución indirecta)' as 'el retorno de una persona a un país o territorio desde donde será devuelta a un país donde su vida, libertad o integridad personal están en peligro'. It then warns Migración Colombia to act in line with this framework from now on. This is the first express rule in Colombian law against chain refoulement covering all migrants.",
+     "relied_on": [
+      "E2",
+      "P12"
+     ]
+    },
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 089 de 2025",
+     "article": "Art. 2.2.3.1.1.1(c); art. 3",
+     "kind": "replaced",
+     "what_changed": "Replaced the old refugee title, which included Decreto 2840 de 2013 art. 32 as compiled in art. 2.2.3.1.6.20 ('No se devolverá al solicitante de refugio a otro país, sea o no de origen...'). The new text I read contains no express chain-refoulement clause. The old rules still apply to claims already pending. Ley 2136 de 2021 art. 4 principle 11 and para. 2 remain unchanged.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P11",
+      "P13"
+     ]
+    }
+   ],
+   "reason": "In 2023 the coder found no ban on expulsion to a country that would send the person on, even though Decreto 2840 art. 32 and Ley 2136 principle 11 already said 'sea o no de origen'. The starting answer of No stands for 2023. In T-060-25 (17 Feb 2025) the Constitutional Court stated a general rule in its reasoning (para. 148): the prohibition of 'devolución indirecta' / 'devolución en cadena' binds the State regardless of a person's migration status. Under Colombian precedent doctrine this reaches the indicator, so the answer for 2026 is Yes. The rule comes from a tutela review chamber and not from statute, which is why confidence is only medium.",
+   "packet": "thin",
+   "missing": "Any later SU- ruling or regulation codifying or narrowing the chain-refoulement rule. The Cancillería resolution regulating Decreto 089 de 2025. Practice reports from 2025 (UNHCR, Defensoría del Pueblo) on airport inadmissions and returns to third countries.",
+   "confidence": "medium"
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-01-25",
+     "instrument": "Decreto 089 de 2025",
+     "article": "Art. 2 (art. 2.2.1.11.4.9 Decreto 1067 de 2015, salvoconducto)",
+     "kind": "amended",
+     "what_changed": "Re-enacted the SC-1 exit safe-conduct for deported or expelled persons (up to 30 days, or immediate departure under art. 2.2.1.13.2.2). It does not touch the grounds for expulsion or the requirement of a reasoned decision ('resolución motivada', art. 2.2.1.13.2.1). It has no effect on the indicator.",
+     "relied_on": [
+      "E2",
+      "P7",
+      "P9"
+     ]
+    },
+    {
+     "date": "2025-08-28",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "Holdings on due process in deportation proceedings",
+     "kind": "practice",
+     "what_changed": "The Court found that Migración Colombia breached due process in a deportation proceeding. It did not notify the act, pressured the person to waive appeals and decided too summarily. The Court restated that the authority must give adequate reasons for deportation and expulsion acts. These are case facts, so this is practice evidence, and the statutory framework is unchanged.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    }
+   ],
+   "reason": "The legal basis was in force on both dates. Decreto 1067 de 2015 art. 2.2.1.13.2.1 allows expulsion only 'mediante resolución motivada' on listed grounds. Constitution art. 29 and CPACA (Ley 1437 de 2011) arts. 47 and 49 also apply, and none of these was amended in the window. T-357-25 and T-060-25 document individual breaches (summary procedures, no individual assessment), which supports a continued rating between Sometimes and Usually.",
+   "packet": "thin",
+   "missing": "The consolidated text of Resolución 2357 de 2020 and its version history (every portal tried failed: P1-P6, P8). Systematic practice data on expulsion decisions for 2022-2025 (Defensoría, UNHCR/IOM reports).",
+   "confidence": "medium"
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-08-28",
+     "instrument": "Corte Constitucional, Sentencia T-357 de 2025",
+     "article": "Holdings on the right of defence and on waiver of remedies",
+     "kind": "practice",
+     "what_changed": "The Court held that a migrant's right of defence requires that he know and understand the proceeding. It also held that any waiver of remedies must be voluntary and informed. It found that Migración Colombia prevented the right of defence in a deportation case. This is practice evidence of gaps and does not change the law.",
+     "relied_on": [
+      "E1",
+      "P14"
+     ]
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Section on 'Procedimiento migratorio', 'Deportación', 'Expulsión'",
+     "kind": "practice",
+     "what_changed": "The Court restates the existing law. Expulsion under art. 2.2.1.13.2.1 can be challenged through administrative remedies ('recursos de la vía gubernativa'). Expulsion under art. 2.2.1.13.2.2 ('otros eventos') cannot be challenged that way. It found a breach of due process in an airport inadmission case. This is practice evidence, and the law is unchanged.",
+     "relied_on": [
+      "E2",
+      "P12"
+     ]
+    }
+   ],
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.2.1 was unchanged in the window. It provides that 'Contra el acto administrativo que imponga la medida de expulsión procederán los recursos de la sede administrativa, que se concederán en el efecto suspensivo', and this works together with Constitution art. 29 and CPACA arts. 47 and 74. The gap is also unchanged: art. 2.2.1.13.2.2 expulsions on security or public-order grounds allow no administrative appeal. The 2025 tutela rulings document individual failures (no notification, pressure to waive appeals) consistent with the 2023 rating of Sometimes-Usually.",
+   "packet": "thin",
+   "missing": "The text of Resolución 2357 de 2020 and its amendment history (could not be opened). Broader practice reports on the defence rights of people facing expulsion in 2022-2025.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 4,
+  "calls": 2,
+  "searches": 0,
+  "reads": 2,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 54,
+  "out_tokens": 6139,
+  "tokens": {
+   "input": 1226,
+   "output": 6139,
+   "cache_read": 122440,
+   "cache_write": 66250
+  },
+  "cost_usd": 0.6722
+ },
+ "opened": [
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+   "find": "devolución indirecta | en cadena | informar sobre | derecho a solicitar | resuelve"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=172579",
+   "find": "frontera | informar | autoridad migratoria | 2.2.3.1.1.3 | 2.2.3.1.1.4"
+  }
+ ],
+ "searches": []
+}

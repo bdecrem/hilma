@@ -1,0 +1,170 @@
+{
+ "name": "back2000-colombia-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 100 de 1993 art. 3 ('El Estado garantiza a todos los habitantes del territorio nacional, el derecho irrenunciable a la seguridad social'), art. 153 no. 2 (health affiliation 'obligatoria para todos los habitantes en Colombia… corresponde a todo empleador la afiliación de sus trabajadores') and the original art. 15 (workers under a work contract are mandatory pension affiliates; the clause on foreigners with a work contract is already there) were in force, alongside Constitution arts. 13, 48 and 100. There is no nationality condition. I found no practice evidence for this period, so the implementation rating is carried over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 797 de 2003 art. 3 (29 Jan 2003) rewrote Ley 100 art. 15. It widened mandatory pension affiliation and kept the same sentence on foreigners with a work contract, so equal coverage of employed foreigners is unchanged. Ley 789 de 2002 art. 1 defines the 'sistema de protección social' as aimed at 'los colombianos', but it does not limit Ley 100 affiliation. I found no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions as in 2005. Corte Constitucional C-834 de 2007 (10 Oct 2007) held that Ley 789 art. 1 does not discriminate against foreigners or breach their rights to work and social security, and it confirmed that foreigners are entitled to join and remain in the Sistema General de Seguridad Social on the terms the law sets. Nothing narrowed the right. I found no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, immediate equal access to all types of social security protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions as before. Ley 1438 de 2011 is said to have restated art. 153 (universality for 'todos los residentes'), but that text was not shown, so I do not rely on it. In any case it would not narrow the right. I found no practice evidence for foreign workers with work visas in this period."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2003-01-29",
+     "instrument": "Ley 797 de 2003, art. 3 (modifies Ley 100 de 1993 art. 15)",
+     "article": "Ley 100 de 1993 art. 15",
+     "kind": "amended",
+     "what_changed": "Rewrote who must join the pension system: mandatory affiliation now also covers contractors and independent workers. Both the earlier text and the new one say 'Los extranjeros que en virtud de un contrato de trabajo permanezcan en el país y no estén cubiertos por algún régimen de su país de origen o de cualquier otro', so foreign workers' coverage did not change.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993.html"
+     ]
+    },
+    {
+     "date": "2007-10-10",
+     "instrument": "Corte Constitucional, Sentencia C-834 de 2007",
+     "article": "Ley 789 de 2002 art. 1",
+     "kind": "ruling",
+     "what_changed": "Upheld 'los colombianos' in the definition of the social protection system. The Court held that this wording 'no discriminó a los extranjeros, ni les vulneró sus derechos al trabajo y a la seguridad social', and that foreigners in Colombia may join and stay in the Sistema General de Seguridad Social on the terms the law sets. It confirms the existing right and does not change it.",
+     "relied_on": [
+      "https://www.corteconstitucional.gov.co/relatoria/2007/C-834-07.htm"
+     ]
+    }
+   ],
+   "reason": "The deciding words are Ley 100 de 1993 art. 3 ('a todos los habitantes del territorio nacional') and art. 153 ('obligatoria para todos los habitantes en Colombia… corresponde a todo empleador la afiliación de sus trabajadores'), with art. 15 placing everyone with a work contract in mandatory affiliation. These words, including the clause on foreigners, are in every version between 2000 and 2020. The only amendment, Ley 797 de 2003, kept that clause, and C-834 de 2007 confirmed that foreigners have the right to social security. So the starting answer holds on every date. Implementation is carried over because I found no practice evidence for 2000–2015.",
+   "packet": "thin",
+   "missing": "The consolidated text of Constitution arts. 48 and 100 and CST arts. 10 and 13 (the pages for these were blocked or failed to load); the text of Ley 1438 de 2011 art. 3 amending Ley 100 art. 153; and any practice evidence from 2000–2015 on whether foreign workers with work visas were actually affiliated (Ministry of Labour or ILO reports).",
+   "confidence": "medium"
+  },
+  "q111": {
+   "question_id": 111,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always",
+     "basis": "The starting answer rests on severance pay (cesantías, CST art. 249) and the employer's duty to pay it (CST art. 65), which apply to every worker regardless of nationality and were in force on this date. Equal treatment of workers comes from CST art. 10 and Constitution arts. 13 and 100. I did not read the CST text itself. I found no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 789 de 2002 (27 Dec 2002) art. 29 rewrote CST art. 65 (penalty for non-payment of wages and benefits at termination) without any nationality condition. The law also set up a 'Régimen de protección al desempleado' paid through the Cajas de Compensación (subsidy in art. 8, services in art. 9). Its art. 1 refers to 'los colombianos', but the Court later held that wording is not discriminatory. Cesantías were unchanged. I found no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same provisions as in 2005. C-834 de 2007 (10 Oct 2007) held that the reference to 'colombianos' in Ley 789 art. 1 does not breach foreigners' rights to work and social security. I found no practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 1636 de 2013 (18 June 2013) created the Mecanismo de Protección al Cesante (FOSFEC) and repealed Ley 789 art. 8. Its benefits go to workers 'que cumplan con el requisito de aportes a Cajas de Compensación Familiar', with no nationality condition, and cesantías remain one of its components. This adds a benefit and narrows nothing. I found no practice evidence on foreign workers' access in this period."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2002-12-27",
+     "instrument": "Ley 789 de 2002",
+     "article": "arts. 1, 8, 9, 29 (CST art. 65)",
+     "kind": "amended",
+     "what_changed": "Replaced CST art. 65 (non-payment penalty at termination) and created a scheme of subsidies and services for the unemployed through the Cajas de Compensación. Art. 1 frames the system as being for 'los colombianos'. None of these provisions sets a nationality condition on cesantías or severance-related payments.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2007-10-10",
+     "instrument": "Corte Constitucional, Sentencia C-834 de 2007",
+     "article": "Ley 789 de 2002 art. 1",
+     "kind": "ruling",
+     "what_changed": "Declared art. 1 constitutional and held that naming Colombians 'no discriminó a los extranjeros, ni les vulneró sus derechos al trabajo y a la seguridad social'. The answer does not change.",
+     "relied_on": [
+      "https://www.corteconstitucional.gov.co/relatoria/2007/C-834-07.htm"
+     ]
+    },
+    {
+     "date": "2013-06-18",
+     "instrument": "Ley 1636 de 2013",
+     "article": "arts. 1-2, 12; art. 48 (repeal of Ley 789 art. 8)",
+     "kind": "new_instrument",
+     "what_changed": "Created the Mecanismo de Protección al Cesante, made up of the employment service, training, FOSFEC benefits and cesantías accounts. Benefits are tied to contributions to the Cajas, not to nationality. It replaced Ley 789's unemployment subsidy, so protection grew and foreign workers were not excluded.",
+     "relied_on": [
+      "http://www.secretariasenado.gov.co/senado/basedoc/ley_1636_2013.html",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on cesantías (CST art. 249) and the CST art. 65 duty to pay them, which cover every worker regardless of nationality, together with the equality rules in Constitution arts. 13 and 100. Nothing between 2000 and 2020 added a nationality condition. Ley 789 de 2002 and Ley 1636 de 2013 changed and widened unemployment protection, with access tied to contributions to the Cajas. C-834 de 2007 held that the reference to 'colombianos' in Ley 789 does not breach foreigners' rights. So the answer is the same on every date. Implementation is carried over because I found no practice evidence for those dates.",
+   "packet": "thin",
+   "missing": "The consolidated text of CST arts. 10, 13 and 249 (all CST pages were blocked or failed to load); the repealed text of Ley 789 de 2002 art. 8 and its regulation (Decreto 827 de 2003), to check for any nationality or ID condition on the 2003–2013 subsidy; Ley 1636 art. 13 (access requirements); and practice evidence from 2000–2015 on foreign workers' access to cesantías or FOSFEC.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 6,
+  "calls": 4,
+  "searches": 0,
+  "reads": 4,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 66,
+  "out_tokens": 7021,
+  "tokens": {
+   "input": 1247,
+   "output": 7021,
+   "cache_read": 157554,
+   "cache_write": 62753
+  },
+  "cost_usd": 0.6704
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0789_2002.html",
+   "find": "ARTÍCULO 1o | para los colombianos | subsidio al desempleo | desempleados"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-834-07.htm",
+   "find": "RESUELVE | extranjeros | colombianos"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1636_2013.html",
+   "find": "ARTÍCULO 2o | ARTÍCULO 12 | ARTÍCULO 13 | requisitos"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0100_1993.html",
+   "find": "ARTÍCULO 15. AFILIADOS | extranjeros | Texto original de la Ley 100 de 1993"
+  }
+ ],
+ "searches": []
+}

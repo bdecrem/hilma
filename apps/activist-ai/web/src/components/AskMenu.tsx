@@ -6,6 +6,7 @@
 // first usable row, Up on the last; arrows, Home and End move; Escape and Tab close it; focus returns to
 // the button.
 import { createSignal, For, onCleanup } from 'solid-js'
+import type { JSX } from 'solid-js'
 import type { AskTarget } from '../lib/types.ts'
 
 export interface AskOption {
@@ -22,9 +23,21 @@ export interface AskOption {
 
 let menus = 0
 
-export function AskMenu(props: { options: AskOption[]; onAsk: (t: AskTarget) => void }) {
+/** A row of a MenuButton: its words, optionally where it runs or why it cannot be used, or a "/word" on the right; or a divider. */
+export type MenuRow =
+  | { label: string; where?: string; why?: string | null; hint?: string; word?: string; act: () => void }
+  | 'divider'
+
+/**
+ * A button that opens a menu, the ARIA menu-button pattern: Enter, Space or Down opens it on the
+ * first usable row, Up on the last; arrows, Home and End move; Escape and Tab close it; focus returns
+ * to the button. It opens above the button when it fits there, else below, and is never taller than
+ * the room it has in the drawer (or the window).
+ */
+export function MenuButton(props: { name: string; rows: MenuRow[]; button: JSX.Element; buttonLabel?: string; buttonClass?: string; class?: string }) {
   const id = `ask-menu-${++menus}`
   const [open, setOpen] = createSignal(false)
+  const [place, setPlace] = createSignal<{ down: boolean; max: number } | null>(null)
   let button: HTMLButtonElement | undefined
   let list: HTMLUListElement | undefined
   const items = () => [...(list?.querySelectorAll<HTMLButtonElement>('[role="menuitem"]') ?? [])]
@@ -33,8 +46,22 @@ export function AskMenu(props: { options: AskOption[]; onAsk: (t: AskTarget) => 
     const all = items()
     if (all.length) all[(i + all.length) % all.length].focus()
   }
+  /** Above when the whole menu fits there, else on the side with more room, capped to that room. */
+  const measure = () => {
+    if (!button || !list) return
+    const room = button.closest('.drawer')?.getBoundingClientRect() ?? { top: 0, bottom: window.innerHeight }
+    const b = button.getBoundingClientRect()
+    const gap = 8
+    const above = b.top - Math.max(room.top, 0) - gap
+    const below = Math.min(room.bottom, window.innerHeight) - b.bottom - gap
+    const need = list.scrollHeight + 2
+    const down = need > above && below > above
+    setPlace({ down, max: Math.floor(down ? below : above) })
+  }
   const show = (where: 'first' | 'last') => {
+    setPlace(null)
     setOpen(true)
+    measure()
     queueMicrotask(() => {
       const u = usable()
       const target = (where === 'first' ? u[0] : u[u.length - 1]) ?? items()[0]
@@ -62,53 +89,86 @@ export function AskMenu(props: { options: AskOption[]; onAsk: (t: AskTarget) => 
     else if (e.key === 'ArrowUp') (e.preventDefault(), focusAt(at - 1))
     else if (e.key === 'Home') (e.preventDefault(), focusAt(0))
     else if (e.key === 'End') (e.preventDefault(), focusAt(all.length - 1))
-    else if (e.key === 'Escape') (e.preventDefault(), close(true))
+    // Escape closes the menu only, not the drawer around it.
+    else if (e.key === 'Escape') (e.preventDefault(), e.stopPropagation(), close(true))
     else if (e.key === 'Tab') close(false)
   }
-  const pick = (o: AskOption) => {
-    if (o.why) return
+  const pick = (r: Exclude<MenuRow, 'divider'>) => {
+    if (r.why) return
     close(true)
-    props.onAsk(o.target)
+    r.act()
   }
 
   return (
-    <div class="ask-menu">
+    <div class={`ask-menu ${props.class ?? ''}`}>
       <button
         ref={button}
         type="button"
-        class="ask-menu-button"
+        class={props.buttonClass ?? 'ask-menu-button'}
+        aria-label={props.buttonLabel}
         aria-haspopup="menu"
         aria-expanded={open()}
         aria-controls={id}
         onClick={() => (open() ? close(false) : show('first'))}
         onKeyDown={onButtonKey}
       >
-        Ask another model
-        <span class="ask-menu-chev" aria-hidden="true" />
+        {props.button}
       </button>
-      <ul ref={list} id={id} class="ask-menu-list" role="menu" aria-label="Ask another model" hidden={!open()} onKeyDown={onMenuKey}>
-        <For each={props.options}>
-          {(o) => (
-            <li role="none">
-              <button
-                type="button"
-                role="menuitem"
-                tabindex="-1"
-                class="ask-menu-item"
-                aria-disabled={o.why ? 'true' : undefined}
-                title={o.why ? o.hint ?? o.why : undefined}
-                onClick={() => pick(o)}
-              >
-                <span class="ask-menu-name">
-                  {o.label}
-                  {o.where ? <span class="ask-menu-where"> · {o.where}</span> : null}
-                </span>
-                {o.why ? <span class="ask-menu-why">{o.why}</span> : null}
-              </button>
-            </li>
-          )}
+      <ul
+        ref={list}
+        id={id}
+        class="ask-menu-list"
+        classList={{ down: !!place()?.down }}
+        style={place() ? { 'max-height': `${place()!.max}px` } : undefined}
+        role="menu"
+        aria-label={props.name}
+        hidden={!open()}
+        onKeyDown={onMenuKey}
+      >
+        <For each={props.rows}>
+          {(r) =>
+            r === 'divider' ? (
+              <li role="separator" class="ask-menu-divider" />
+            ) : (
+              <li role="none">
+                <button
+                  type="button"
+                  role="menuitem"
+                  tabindex="-1"
+                  class="ask-menu-item"
+                  classList={{ 'has-word': !!r.word }}
+                  aria-disabled={r.why ? 'true' : undefined}
+                  title={r.why ? r.hint ?? r.why : undefined}
+                  onClick={() => pick(r)}
+                >
+                  <span class="ask-menu-name">
+                    {r.label}
+                    {r.where ? <span class="ask-menu-where"> · {r.where}</span> : null}
+                  </span>
+                  {r.why ? <span class="ask-menu-why">{r.why}</span> : null}
+                  {r.word ? <span class="ask-menu-word">/{r.word}</span> : null}
+                </button>
+              </li>
+            )
+          }
         </For>
       </ul>
     </div>
+  )
+}
+
+/** "Ask another model" under a finished reply. */
+export function AskMenu(props: { options: AskOption[]; onAsk: (t: AskTarget) => void }) {
+  return (
+    <MenuButton
+      name="Ask another model"
+      rows={props.options.map((o) => ({ label: o.label, where: o.where, why: o.why, hint: o.hint, act: () => props.onAsk(o.target) }))}
+      button={
+        <>
+          Ask another model
+          <span class="ask-menu-chev" aria-hidden="true" />
+        </>
+      }
+    />
   )
 }

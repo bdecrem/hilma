@@ -78,6 +78,8 @@ export function sitesConfig(env = process.env) {
   const origin = new URL(env.OLA_FD_SITES_ORIGIN ?? 'https://sites.ola.cx').origin
   return {
     origin,
+    // The app server's own address, where a published page's AI calls are passed on (aiRewrites).
+    aiOrigin: env.OLA_FD_ORIGIN && /^https:/.test(env.OLA_FD_ORIGIN) ? new URL(env.OLA_FD_ORIGIN).origin : null,
     api: (env.OLA_FD_SITES_API ?? 'https://api.vercel.com').replace(/\/$/, ''),
     // KEY=VALUE lines: OLA_SITES_VERCEL_TOKEN (scoped to the one project), OLA_SITES_PROJECT
     // (default ola-sites), OLA_SITES_TEAM_ID (only for a token that is not project-scoped).
@@ -253,7 +255,17 @@ const NOT_FOUND_PAGE = `<!doctype html>
 `
 // Compact, as JSON.stringify writes it (a tool that re-serializes JSON on the way, as the Vercel CLI's
 // `api --input` does for sites-live.mjs, then sends the very same bytes).
-export const vercelJson = () => JSON.stringify({ trailingSlash: true, headers: [{ source: '/(.*)', headers: SITE_HEADERS }] })
+/**
+ * A published page's AI address (README "AI in pages Ola builds"): `ola/ai` beside the page, passed on
+ * to the app server that published it (pageai.mjs, POST <app server>/ola/ai/site/<name>); its web
+ * search address `ola/search` the same way (pagesearch.mjs, <app server>/ola/search/site/<name>). The site's
+ * host proxies it; the page's own origin stays sites.ola.cx, which its CSP allows (connect-src 'self').
+ */
+export const aiRewrites = (aiOrigin) =>
+  aiOrigin
+    ? ['ai', 'search'].flatMap((what) => [`/:name/ola/${what}`, `/:name/ola/${what}/`, `/:name/:path*/ola/${what}`, `/:name/:path*/ola/${what}/`].map((source) => ({ source, destination: `${aiOrigin}/ola/${what}/site/:name` })))
+    : []
+export const vercelJson = (aiOrigin = null) => JSON.stringify({ trailingSlash: true, headers: [{ source: '/(.*)', headers: SITE_HEADERS }], ...(aiOrigin ? { rewrites: aiRewrites(aiOrigin) } : {}) })
 
 /**
  * What Publish reads, for a plain folder on this computer (the dev server and the tests; the front
@@ -565,7 +577,7 @@ export function makeSites({ cfg = sitesConfig(), dataDir, log = () => {}, reques
   async function deployAll(c, all) {
     const files = []
     for (const [slug, m] of Object.entries(all)) for (const f of m.files) files.push({ file: `${slug}/${f.as}`, sha: f.sha, size: f.size })
-    for (const [name, text] of [['index.html', ROOT_PAGE], ['404.html', NOT_FOUND_PAGE], ['vercel.json', vercelJson()]]) {
+    for (const [name, text] of [['index.html', ROOT_PAGE], ['404.html', NOT_FOUND_PAGE], ['vercel.json', vercelJson(cfg.aiOrigin)]]) {
       const buf = Buffer.from(text)
       const sha = sha1(buf)
       await upload(c, buf, sha)
@@ -683,7 +695,7 @@ export function makeSites({ cfg = sitesConfig(), dataDir, log = () => {}, reques
         put(`${slug}/${f.as}`, fs.readFileSync(b))
       }
     }
-    for (const [name, text] of [['index.html', ROOT_PAGE], ['404.html', NOT_FOUND_PAGE], ['vercel.json', vercelJson()]]) put(name, Buffer.from(text))
+    for (const [name, text] of [['index.html', ROOT_PAGE], ['404.html', NOT_FOUND_PAGE], ['vercel.json', vercelJson(cfg.aiOrigin)]]) put(name, Buffer.from(text))
     await git(g, ['add', '-A', '.'])
     const when = new Date().toISOString()
     await git(g, ['-c', `user.name=${g.author}`, '-c', `user.email=${g.email}`, 'commit', '-q', '--allow-empty', '-m', `sites: ${Object.keys(all).length} site(s) from this machine, ${theirs.length} kept from others, ${when}`])

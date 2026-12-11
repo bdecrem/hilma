@@ -12,6 +12,8 @@ import UserNotifications
 final class PhonePushState: NSObject, UNUserNotificationCenterDelegate {
   static let shared = PhonePushState()
   weak var store: OlaStore?
+  /// The Mac's store, whichever runtime is on screen: notifications come from the Mac only.
+  var mac: OlaStore? { store.flatMap { PhoneWhereState.shared.store(.local, $0) } }
   var token: String?
   /// A notification was tapped: the session to open.
   var openSession: String?
@@ -36,19 +38,19 @@ final class PhonePushState: NSObject, UNUserNotificationCenterDelegate {
 
   /// Tells the Mac app the token and the switches.
   func register() async {
-    guard let store, let token else { return }
+    guard let mac, let token else { return }
     #if DEBUG
     let sandbox = true
     #else
     let sandbox = false
     #endif
-    await store.postToMac("/ola/push", ["token": .string(token), "finished": .bool(finished), "needs": .bool(needs), "sandbox": .bool(sandbox)])
+    await mac.postToMac("/ola/push", ["token": .string(token), "finished": .bool(finished), "needs": .bool(needs), "sandbox": .bool(sandbox)])
   }
 
   /// The session on screen (nil when none, or the app is in the background).
   func setViewing(_ id: String?) {
     viewing = id
-    Task { await store?.postToMac("/ola/viewing", id.map { ["session": .string($0)] } ?? [:]) }
+    Task { await mac?.postToMac("/ola/viewing", id.map { ["session": .string($0)] } ?? [:]) }
   }
 
   nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent n: UNNotification) async -> UNNotificationPresentationOptions {

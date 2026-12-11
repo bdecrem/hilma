@@ -6,6 +6,20 @@ Every call he has made about how hard something is, in his words where they are 
 when it becomes a rule, it goes into CHARTING.md's numbered list, and a number into
 LEVELING.md, and this file keeps the pointer.
 
+- **2026-12-09.** On the Slow Burn chord lesson (B1): "This is great but now make the exact same
+  lesson approach but for a track in Aminor." The B1 shape (two picture cards, the chord on the
+  1, on every beat, a ramp to the song's speed, then the song's triad chart with an A) is an
+  approved template: a new key is a new `lesson-B<n>.json` and a `--triads` variant of the
+  song, no code. Done as B2 on Roosevelt Road (Am Dm Em).
+
+- **2026-12-09.** Same day, on B2: "after play the full song, add another more advanced chord
+  progression mode that's more musical ... which is i think the approach we take in many of the
+  songs in our catalog already", then the scale, "a companion melody line, in that scale", and
+  "a scale improv, just like we offer improv in other parts of the app". Read as: a key's
+  module is a suite (chords explained, practiced, the song plain, the song in the record's
+  rhythm, the scale, the melody, an improv). The "more musical" chart keeps the hand shapes the
+  lesson taught and changes only the rhythm (`--comp`), one new thing at a time.
+
 ## Lessons
 
 - **2026-10-26 (0.1 (23–24)).** The shuffle lesson wanted the chord on the 1 and again on the
@@ -236,6 +250,79 @@ LEVELING.md, and this file keeps the pointer.
   hearing my chords play at all": the record's pad is a haze (A3 E4 alone −36 dB against a
   −20.5 dB mix); a part now takes `level` (dB, `Song.Part.level`) for your keys, Gegenlicht's
   pad +12 (−24.3 dB alone).
+
+- **2026-12-08, 0.1 (138), a lesson of its own on one song's chords.** "USE or MAKE a chart
+  that faithfully uses the standard 3-finger chords in that progression in some really simple
+  form - eg hit every 1/4 note", then "practice that at various speeds until i can play that
+  progression and THEN it has me play the song and master it". Density, asked for by name: the
+  chords part of `song-slow-burn-triads` is the root-position triad on every beat, 1.48/s at
+  Medium (over the 0.9–1.2 band, his call), Easy 0.74, Beginner 0.38. The chart and the lesson
+  steps use the same keys and fingers (G3 B3 D4, C3 E3 G3, D3 F♯3 A3; 5 3 1), so the drill is
+  the song. Not yet played by him.
+
+- **2026-12-09, 0.1 (142), feedback while playing (not a chart).** "it gives me a b and 87 stray
+  keys, but i swear i'm hitting all the chords right" and, on the scale, "it's again marking me
+  doing stuff wrong and i don't know why". The charts were right: the key log showed a fourth key
+  in most chords (B with A C E, as hard as the others) and the scale played an octave up. What he
+  asked for: "fix those two lack of feedback issues ... throughout the app, in a way that makes
+  the UI less cluttered, more helpful, less wordy ... more musical, more fun". What moved: a wrong
+  key is red and breaks the streak, a repeated one is named, the wrong octave stops the step with
+  a picture of where to go (`apps/takt/CLAUDE.md`, 0.1 (142)). My reading: before calling a chart
+  too hard or the scoring wrong, read the run's key presses (the system log) and say which keys.
+- 2026-12-09, 0.1 (144), the E module (lesson-B3, Lake Street): "we want the same lessons approach
+  and overall difficulty but we want to add in more musical chords with swing and rhythmic
+  patterns that just have great taste at each difficulty and of course especially at the end of
+  chords and for the melody tracks". Both axes held where B1 and B2 are, the music added on top:
+  the triads on every beat are 1.58 a second at 96 (1.48 at 90); the boogie is the same 1.58 in
+  two notes; the sevenths are two notes (third and seventh) at 0.93. What "taste at each
+  difficulty" became (my reading): a level's rhythm is a real pattern, never a thinned one. The
+  comp is the 1 → the 1 and the answer bars' 3 → the Charleston (the 1 and the push) with the 3
+  and 4 in the answer bars → the pushes; the boogie is the 1 and the 3 → every beat → the lump.
+  The melody's Easy+ is the root and the pushed B (0.80, 0 hand moves, one position). Swing below
+  Hard has to be a push: a pickup four ticks before a beat is under every tier's gap but the
+  record's (0.208 s at 96 against 0.25). A riff's first note under a beat long (10 ticks) is not
+  on Beginner at all (`minBeats` 1): 0.23 until it was 12. Not played by him yet.
+
+- 2026-12-10, 0.1 (145), Flex (not a chart; the speed as a practice aid): "a toggle in the UI next
+  to the BPM ... it slows down automatically below the 100% speed if i make a bunch of mistakes,
+  and starts speeding up again if i do better. but only for practices ... it's OFF by default, and
+  if it's ON and it gets triggered, then that run will not count to pass the next treshold". What
+  moved: the Flex switch on the tempo knob, in lessons and songs (`FlexTempo.swift`: the third
+  mistake in eight notes takes a tenth off, eight right in a row or two clean bars give a
+  twentieth back, 60% to full speed; a chorus or a run it slowed does not count). The rule that a
+  level is never made easier by slowing the band stands: Flex cuts no chart and passes no gate,
+  it is the knob turned for you. My reading: when he says a step or a song is too fast to get
+  through, the answer is still the rung or the line, and Flex is what he practices with. The
+  thresholds are a first guess; his next word on them ("too jumpy", "too slow to come back")
+  changes the numbers in `FlexTempo`, nothing else. Not played by him yet.
+
+- 2026-12-10, 0.1 (146), after he played Flex on Roosevelt Road's melody (the B2 module's song,
+  an A to pass): "THAT TYPE of level should go like this: (1) Practice it, in flex mode (2) and
+  then when you're ready, it goes, 'now do the test' ... flex mode: on by default for these
+  types of cases, (ii) jump down / up in steps that are twice as big ... (iii) jumps are twice
+  as sticky: don't jump down or up as fast - take twice as long", and of the UI: "either (a) the
+  practice is a different step ... or (b) there are two buttons in the UI: Practice and Do It
+  ... THINK LIKE A DESIGNER AND PICK THE BEST ONE". What moved: every song played for a goal (a
+  module's song, a level's song on the map) has two modes on one switch, Practice and "For the
+  A"; it opens in Practice with Flex on, nothing in Practice counts, the run for the grade is
+  full speed with no Flex; a Practice run at full speed at the grade says "You're ready" and
+  offers the other side. Two buttons, not two steps: practice has nothing to pass and the way
+  between the two goes both ways. Flex's steps are a fifth down and a tenth up now, on the sixth
+  mistake in sixteen notes and after sixteen right (or four clean bars), everywhere it runs,
+  lessons included (my call: one feel under one name; he asked for it on these songs). The
+  goal's number in the HUD is the accuracy against the grade, not points. My reading: a gate
+  that wants a grade at full speed is two activities, rehearsing and performing, and he wants
+  the app to say which one he is in and when to move. His reaction to the feel is the next
+  line here.
+
+- **2026-12-10, 0.1 (147), the scoring, not the chart.** On Roosevelt Road's improv, after
+  Try my version: "it returned a cool loop, but when i play it back it never registers my notes
+  as correct - something wrong with the scoring of that". Neither axis: the loop was fine and
+  he played it clean (8/8 at 90 in the log). While playing, a key above C5 was marked wrong
+  (the live mark's range ended at C5; the verdict's covers the step's notes), so the keys lit
+  red and Flex slowed the band to 54, where no run counts. Fixed in `LessonEngine.markPress`.
+  My reading: when he says nothing registers, read `lesson-log.txt` first and compare the live
+  marks with the verdicts before touching a chart.
 
 ## How to add a line
 

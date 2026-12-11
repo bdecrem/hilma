@@ -1,0 +1,193 @@
+{
+ "name": "verify-costa_rica-labor_a",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 95,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Const. arts. 19 and 68 (foreigners enjoy the same individual and social rights; 'No podrá hacerse discriminación respecto al salario, ventajas o condiciones de trabajo entre costarricenses y extranjeros'), Labour Code art. 167 ('A trabajo igual, desempeñado en puesto, jornada y condiciones de eficiencia iguales, corresponde salario igual... No podrán establecerse diferencias por consideración a edad, sexo o nacionalidad') and art. 404 (discrimination prohibited on grounds incl. 'ascendencia nacional' and 'raza', as amended by Ley 10437). Pay equality applies to the employment relationship, independent of migratory status. Damaging facts not found; the only limit is a hiring preference for Costa Ricans (Const. art. 68 second sentence), not a pay differential.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is practice: 2026 Semanario Universidad/Coffee Watch report on migrant (Ngäbe-Buglé) coffee pickers paid low piece rates with 12-hour days, and the 2018 US State Department report (ecoi.net copy) on weak enforcement of wage rules in rural migrant-heavy areas and slow court sanctions. It covers migrant workers, though mainly irregular/informal ones rather than permit holders; formal-sector permit holders appear fairly protected. Rate 'Sometimes; Usually'; medium confidence.",
+    "read": [
+     {
+      "title": "Constitution arts. 19, 33, 56, 60, 68",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Labour Code arts. 13, 167, 200, 404",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC"
+     },
+     {
+      "title": "100% Noticias xenophobia study",
+      "url": "https://100noticias.tv/especiales/142042-xenofobia-migrantes-nicaraguenses-costa-rica/"
+     },
+     {
+      "title": "Semanario Universidad coffee exploitation",
+      "url": "https://semanariouniversidad.com/pais/amarga-cosecha-denuncian-explotacion-laboral-de-indigenas-ngabe-bugle-en-fincas-cafetaleras-de-coto-brus/"
+     }
+    ]
+   },
+   {
+    "question_id": 97,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+    "protection_reason": "Read Ley 8764 arts. 79 and 80 (temporary residents may only carry out activities 'que la Dirección General les autorice'), art. 175 (no hiring of foreigners not authorized for the activity), Regulation arts. 86 (employment contract and sworn employer statement, employment tied to a specific job) and 112 (occupation-specific category, one renewable year). Change of employer is possible but requires a new procedure: CRIE confirms art. 307 of the Regulation requires a signed change-of-employer application under art. 307; the consolidated SCIJ text does not show a plain free-change right. Const. art. 56 guarantees free choice of work, but the migration law operationalizes it through DGME authorisation. Permanent residents are less restricted, but the general rule for temporary workers (the bulk of migrants) is employer-tied with an application to change.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence is thin and partial: Semanario Universidad (2020) reports no sanctions against agricultural employers of undocumented workers and repeatedly postponed employer-fine regimes; 2026/2020 reports note many migrant coffee workers not linked to SITLAM. No report found of DGME systematically refusing change-of-employer applications, so formal compliance looks reasonable. 'Usually' is a fair residual rating; medium-low confidence because practice evidence is largely about irregular migrants.",
+    "read": [
+     {
+      "title": "Ley 8764 arts. 79, 80, 175",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Extranjería arts. 86, 112",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     },
+     {
+      "title": "CRIE change of employer (art. 307)",
+      "url": "https://crie.cr/costa-rica-change-of-employer-work-permit/"
+     }
+    ]
+   },
+   {
+    "question_id": 99,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No",
+    "protection_reason": "Read Ley 8764 art. 80: temporary residents (and their dependants) may only carry out authorized activities, and dependants 'podrán estudiar o laborar, previa autorización de la Dirección'; art. 79 grants dependants residence (e.g., spouses under subcategory 3 and spouses who have lived with the principal under subcategory 8) without automatic work authorization. Regulation art. 86(k) ties the spouse's dependant application to the principal's application. Spouses therefore require separate authorisation to work; there is no automatic right. Refugee dependants follow the refugee regulation's specific rules rather than the general dependant rule.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "Protection answer is the lowest option, so no implementation rating is given. The statutory text requires prior DGME authorisation; nothing more is needed.",
+    "read": [
+     {
+      "title": "Ley 8764 arts. 79, 80",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Extranjería art. 86(k)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 103,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, migrants have a right to the same employment conditions and protections",
+    "protection_reason": "Read Const. arts. 19 and 68 (equal individual and social rights; no discrimination in wages, advantages or working conditions between Costa Ricans and foreigners), Labour Code art. 200 ('Los trabajadores extranjeros, y sus derecho habientes, gozarán de los beneficios que prevé este Código', occupational-risk regime) and art. 404 (discrimination prohibited on grounds including 'ascendencia nacional'), and the Labour Code generally (hours, overtime, rest, holidays, sick leave, dismissal — not nationality-distinguishing; Code art. 13 quota annulled by Sala Constitucional Resolution 616-99). Const. art. 60 bars foreigners from trade-union leadership, but this does not reduce individual employment conditions. ICESCR art. 7 directly applicable.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence: the 2018 US State Department report (ecoi.net copy) notes slow labour sanctions; 2026 Semanario Universidad/Coffee Watch and Tico Times reports document 12-hour days and poor lodgings for migrant coffee pickers. Much of the poor practice concerns irregular migrants, not permit holders, and for permit holders in the formal sector no pattern of breach was documented. 'Usually' is defensible; medium confidence, and plausibly 'Sometimes; Usually' given the informal-sector weakness.",
+    "read": [
+     {
+      "title": "Labour Code arts. 13, 200, 404",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC"
+     },
+     {
+      "title": "Constitution arts. 19, 60, 68",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "100% Noticias xenophobia study",
+      "url": "https://100noticias.tv/especiales/142042-xenofobia-migrantes-nicaraguenses-costa-rica/"
+     },
+     {
+      "title": "Coffee Watch/Semanario Universidad",
+      "url": "https://semanariouniversidad.com/pais/amarga-cosecha-denuncian-explotacion-laboral-de-indigenas-ngabe-bugle-en-fincas-cafetaleras-de-coto-brus/"
+     }
+    ]
+   },
+   {
+    "question_id": 135,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Const. arts. 19 (equal individual and social rights for foreigners) and 33 ('Toda persona es igual ante la ley y no podrá practicarse discriminación alguna contraria a la dignidad humana', Ley 7880), Labour Code art. 404 (discrimination prohibited at work on grounds incl. 'etnia', 'raza', 'ascendencia nacional'), Penal Code art. 380 ('discriminatoria perjudicial, fundada en consideraciones raciales', 20-60 day-fines, as reformed by Ley 10156), and ICERD (ratified 1967) directly applicable under Const. art. 7. No comprehensive non-employment anti-discrimination statute found, but constitutional, labour and criminal prohibitions cover race/ethnicity.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Practice evidence: a 2025 UN in Costa Rica/COES study (100% Noticias, laprensani.com, lalupa.press) counts ~326k xenophobic posts against Nicaraguans and Venezuelans between June 2024 and May 2025; a 2024 Asidehu report (Nicaragua Investiga) finds ~90% of Nicaraguan migrants experienced xenophobia; CERD's 2007 concluding observations criticised the fine-only penal sanction. Evidence concerns racially/ethnically targeted migrants, i.e. the people the protection answer covers. 'Sometimes' fits; medium confidence.",
+    "read": [
+     {
+      "title": "Penal Code art. 380",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC"
+     },
+     {
+      "title": "Labor Code art. 404",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC"
+     },
+     {
+      "title": "100% Noticias xenophobia report",
+      "url": "https://100noticias.tv/especiales/142042-xenofobia-migrantes-nicaraguenses-costa-rica/"
+     },
+     {
+      "title": "Nicaragua Investiga Asidehu report",
+      "url": "https://nicaraguainvestiga.com/portada/154431-nicaraguenses-migrantes-en-costa-rica-han-sufrido-xenofobia-revela-informe/"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 11,
+  "calls": 11,
+  "searches": 3,
+  "reads": 8,
+  "out_tokens": 5467,
+  "peak_context": 41041,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 85
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 33 | Artículo 56 | Artículo 60 | Artículo 68"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 68"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "Artículo 13 | Artículo 167 | Artículo 200 | Artículo 404"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=8045&strTipM=TC",
+   "find": "Los trabajadores extranjeros | ARTICULO 404 | ARTICULO 400"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 79 | ARTÍCULO 80 | ARTÍCULO 175"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 86 | Artículo 112 | Artículo 307"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "cambio de empleador | TRÁMITE DE CAMBIO | modificación de ocupación"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC",
+   "find": "Artículo 380 | Artículo 381"
+  }
+ ],
+ "searches": [
+  "Costa Rica xenofobia migrantes nicaragüenses estudio 2025 100% Noticias discriminación",
+  "Costa Rica coffee pickers Ngäbe-Buglé exploitation 2026 Semanario Universidad",
+  "Costa Rica SITLAM migrantes cambio de empleador reglamento regulación extranjería"
+ ]
+}

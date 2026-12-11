@@ -1,0 +1,507 @@
+{
+ "name": "back2000-chile-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 ('Ley de Extranjería', promulgated 14-JUL-1975, published 19-JUL-1975) was in force. It contained no special protection for migrant children: its child-related rule was an admission requirement (unaccompanied minors must have authorization/guardianship; guardians obligated to impetrar permisos). I read the DL 1.094 index/version record; no child-specific protection for migrants was found in it. No practice evidence found for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as 2000: Decreto Ley 1.094 + Decreto Supremo 597 (1984) reglamento, no child-specific provisions of the migration system. No practice evidence was found for 2005 (UNICEF and other migrant-child reports are dated 2015 onward)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (protection of refugees) was not yet in force on 1 Jan 2010 (promulgation 8-ABR-2010, publication 15-ABR-2010); Decreto Ley 1.094 and its reglamento remained in force, with only the admission requirement for minors. Practice evidence for 2010: none read in this session."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 20.430 (2010) was in force and created a special procedure for unaccompanied/separated minors (Chapter IV, Arts. 38-40, 'Procedimiento Especial para Menores no Acompañados o Separados de sus Familias'). This is a special child protection, but it applies only to asylum-seekers/refugees, not to migrant children generally; no general child-protection provision existed. Practice is thin and only documented around that era through critiques of return procedures (Scielo/UNICEF reports of 2020-2022)."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (Ley de Extranjería)",
+     "article": "Index: Arts. 1-96; admission requirement for minors (art. 4; art. 14 guardians)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (Reglamento de Extranjería)",
+     "article": "Reglamento (not read)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 20.430 (Protección de Refugiados)",
+     "article": "Arts. 38-40 (Chapter IV, unaccompanied/separated minors)",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (Migración y Extranjería)",
+     "article": "Arts. 7, 22 no. 2, 28, 41, 70",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 177 (Humanitarian visas)",
+     "article": "Art. 10",
+     "role": "cited",
+     "in_force": "2022 (not read in session)",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094 (Ley de Extranjería)",
+     "article": "Whole text",
+     "kind": "enacted",
+     "what_changed": "Created the migration regime from 1975; contained only an admission requirement for minors (unaccompanied minors need written authorization), no special protection for migrant children.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Decreto Ley 1094 ESTABLECE NORMAS SOBRE EXTRANJEROS EN CHILE ... Promulgación: 14-JUL-1975 Publicación: 19-JUL-1975 Versión: Última Versión - 12-FEB-2022 ... Derogado ... 12-FEB-2022"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (Protección de Refugiados)",
+     "article": "Arts. 38-40",
+     "kind": "new_instrument",
+     "what_changed": "Created a special procedure for unaccompanied/separated minors (asylum-seekers) within the refugee system; no general child-protection provision for migrants.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+     "passage": "Capítulo IV Procedimiento Especial para Menores no Acompañados o Separados de sus Familias Artículo 38 Artículo 39 Artículo 40"
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería)",
+     "article": "Whole text",
+     "kind": "enacted",
+     "what_changed": "Approved after legislative process; came into force 12-FEB-2022, replacing Decreto Ley 1.094. Contains best-interest-of-child and vulnerability provisions (not in force by 2020).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "passage": "Artículo 22.- Fijación. ... 2. El respeto y promoción de los derechos humanos del migrante ... con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094 repealed / Decreto 296-2022",
+     "article": "Whole text",
+     "kind": "repealed",
+     "what_changed": "Decreto Ley 1.094 was repealed on 12-FEB-2022 when Ley 21.325 came into force; its reglamento (Decreto Supremo 597/1984) was replaced by Decreto 296/2022. Post-dates 2020.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Derogado Promulgación: 14-JUL-1975 Publicación: 19-JUL-1975 Versión: Última Versión - 12-FEB-2022 ... Derogado ... 12-FEB-2022"
+    }
+   ],
+   "repealed_search": "Searched for a child-protection scheme in force 2000-2020 and repealed or narrowed before 2020: found Ley 20.430 (in force since 2010, not repealed before 2020) with a special procedure for unaccompanied/separated minors restricted to asylum-seekers/refugees; before 2010, the DL 1.094 regime gave only an admission requirement, no special protection. No pre-2000 scheme was found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Niñez y adolescencia migrante en Chile: Estimación de población (UNICEF Chile)",
+     "url": "https://www.unicef.org/chile/media/8696/file/Informe%20estimaci%C3%B3n%20ni%C3%B1ez",
+     "year": null,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "El procedimiento de retorno asistido de los niños, niñas y adolescentes extranjeros no acompañados o separados de sus familias (Scielo)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502022000100237",
+     "year": 2022,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The cited provisions were read in current (2024-02-20 version) text, not as of each past date; 2000/2005 sourcing is thin (only the DL 1.094 registry page and index read in session; no 2000-2005 practice sources). The 2010 and 2015 child-protection dates rest partly on the un-read text of Ley 20.430 Arts. 38-40; only the chapter structure was verified. Decreto 177 not opened. 2020 is the MRD's starting answer (see starting_answer_concern).",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 21325 (Ley 21.325 de Migración y Extranjería)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21325 (current text, version 2024-02-20)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Historia de la Ley N° 21.325",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/"
+    },
+    {
+     "title": "Ley Chile - Decreto Ley 1094 (DL 1094)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 20430 (Protección de Refugiados), structure",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation for its 2020 starting answer points to Ley 21.325 Arts. 7, 22 no. 2, 28, 41, 70 and Decree 177 — none of which was in force on 1 January 2020 (Ley 21.325 entered into force 12-FEB-2022). The correct predecessor regime (Decreto Ley 1.094/597 and, from 2010, Ley 20.430) was not cited. Moreover, the 'No' answer of the starting answer is itself incomplete on its own date for 2010-2020: Ley 20.430 gives unaccompanied/separated minors (asylum-seekers) a special procedure (arts 38-40) — a special child protection, though only for refugee asylum-seekers, not for migrant children generally.",
+   "confidence": "medium",
+   "notes": "For 2000, 2005 and 2010 the lowest-option answers are correct (DL 1.094 regime, no child special protection); 2015 is differentiated because Ley 20.430 (2010) provides a special procedure for unaccompanied/separated minors (refugees). For q5/q7 see separate entries."
+  },
+  "q5": {
+   "question_id": 5,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 in force (promulgation 14-JUL-1975); no women-specific provision in the migration regime (only a general admission/registration requirement); no women-specific rule in the 1984 reglamento. No practice evidence found for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as 2000; no women-specific migration protection (no gender-based special consideration, humanitarian visa or maternity provision). No practice evidence found for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 and its reglamento in force; Ley 20.430 (2010) establishes refugee-protection provisions with no women-specific special protection. No practice evidence found for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (2010) in force for refugee asylum-seekers but contains no women- or gender-specific special protection; no special visas for expecting mothers, victims of gender violence or trafficking were provided by the migration system. No documented practice found for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (Ley de Extranjería)",
+     "article": "Whole text (no women-specific provisions)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (Reglamento de Extranjería)",
+     "article": "Reglamento (not read)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 20.430 (Protección de Refugiados)",
+     "article": "Arts. 1-50 (no women-specific provisions found)",
+     "role": "other_in_force",
+     "in_force": "2010-04-15 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.325 (Migración y Extranjería)",
+     "article": "Arts. 13, 22 no. 2, 70",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 177 (Humanitarian visas)",
+     "article": "Art. 10",
+     "role": "cited",
+     "in_force": "2022 (not read in session)",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094 (Ley de Extranjería)",
+     "article": "Whole text",
+     "kind": "enacted",
+     "what_changed": "Created the migration regime from 1975; contains no women-specific protection.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Decreto Ley 1094 ESTABLECE NORMAS SOBRE EXTRANJEROS EN CHILE ... Promulgación: 14-JUL-1975 Publicación: 19-JUL-1975 Versión: Última Versión - 12-FEB-2022"
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (Protección de Refugiados)",
+     "article": "Arts. 1-50",
+     "kind": "new_instrument",
+     "what_changed": "New refugee statute; contains no women-specific migration protection (children-specific procedure only for unaccompanied/separated minors).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+     "passage": "LEY NÚM. 20.430ESTABLECE DISPOSICIONES SOBRE PROTECCIÓN DE REFUGIADOS"
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería)",
+     "article": "Arts. 13, 22, 70",
+     "kind": "enacted",
+     "what_changed": "Approved April 2021, in force 12-FEB-2022: adds women-specific protection (article 13: expected mothers, victims of trafficking, gender/domestic violence, migrants smuggling 'trato especial'; article 22 no. 2: vulnerability). Not in force by 2020 — it is the basis of the 2023 citation.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "passage": "Artículo 22.- Fijación. ... 2. El respeto y promoción de los derechos humanos del migrante ... con especial preocupación por grupos vulnerables como niños, niñas, adolescentes, mujeres, personas con discapacidad y adultos mayores."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094 repealed",
+     "article": "Whole text",
+     "kind": "repealed",
+     "what_changed": "Decreto Ley 1.094 was repealed on 12-FEB-2022 when Ley 21.325 came into force; post-dates 2020.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Derogado ... 12-FEB-2022"
+    }
+   ],
+   "repealed_search": "Searched for a women-protection scheme in force 2000-2020 that was repealed before 2020: none found. The pre-2022 migration regime (DL 1.094 + DS 597 + Ley 20.430) provided no special protection for migrant women and was never repealed 2000-2020; it was replaced (with the same insufficiency) by Ley 21.325 on 12-FEB-2022.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Cited provisions read in current (2024-02-20 version) text, not as of 2000-2020 dates; Decreto 177 not read; no 2000-2020 practice sources were located. History of DL 1.094 amendments in 2000-2020 not read (only the registry index page).",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Decreto Ley 1094",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley Chile - Ley 20430 (structure)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley Chile - Ley 21325 (Ley 21.325)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21325 current text (2024-02-20)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Historia de la Ley N° 21.325",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation for the 2020 starting answer points to Ley 21.325 Arts. 13, 22 no. 2, 70 and Decree 177 — none of which was in force on 1 January 2020 (in force 12-FEB-2022). The correct predecessor regime (DL 1.094/597 + Ley 20.430) provided no women-specific protection, so the 'No' starting answer is consistent with 1 Jan 2020, but the citation is institutionally wrong for that date.",
+   "confidence": "medium",
+   "notes": "The 2023 'Yes' answer rests on the 2021/2022 instruments (Ley 21.325 art. 13 and Decreto 177 art. 10) which post-date 2020; neither existed in the indicator's 2020 window."
+  },
+  "q7": {
+   "question_id": 7,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 in force (1975); no disability-specific provisions in the migration regime. Ley 20.422 (2010, general equality-of-opportunity statute) did not yet exist. No practice evidence found for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as 2000; no disability-specific migration protection. No practice evidence found for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 and its reglamento in force; Ley 20.422 (disability equality law) not yet effective on 1 Jan 2010 (it took effect during 2010). No migration-specific disability protection. No practice evidence found for 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.422 in force for general equality of opportunities for persons with disabilities, but it contains no migration-specific special protection; DL 1.094/597 still in force and there is no requirement that authorities take disability into account in the context of migration. No practice evidence found for 2015."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto Ley 1.094 (Ley de Extranjería)",
+     "article": "Whole text (no disability-specific provisions)",
+     "role": "predecessor",
+     "in_force": "1975-07-19 to 2022-02-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Supremo 597 (Reglamento de Extranjería)",
+     "article": "Reglamento (not read)",
+     "role": "predecessor",
+     "in_force": "1984-11-24 to 2022-02-12",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 20.422 (Igualdad de oportunidades de personas con discapacidad)",
+     "article": "Whole text (no migration-specific provisions found)",
+     "role": "other_in_force",
+     "in_force": "2010 (not verified in session)",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 21.325 (Migración y Extranjería)",
+     "article": "Arts. 1 no. 13, 22 no. 2, 42",
+     "role": "cited",
+     "in_force": "2022-02-12 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1975-07-19",
+     "instrument": "Decreto Ley 1.094 (Ley de Extranjería)",
+     "article": "Whole text",
+     "kind": "enacted",
+     "what_changed": "Created the migration regime from 1975; no disability-specific protection.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Decreto Ley 1094 ESTABLECE NORMAS SOBRE EXTRANJEROS EN CHILE ... Promulgación: 14-JUL-1975 Publicación: 19-JUL-1975 Versión: Última Versión - 12-FEB-2022"
+    },
+    {
+     "date": "2010-12-20",
+     "instrument": "Ley 20.422",
+     "article": "Whole text",
+     "kind": "new_instrument",
+     "what_changed": "General equality-of-opportunity and inclusion-of-persons-with-disabilities statute (~2010); not read in session, not migration-specific.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+     "passage": "Ley 20.422 ... (referenced in Ley 21.325 art. 42; not opened)"
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 (Ley de Migración y Extranjería)",
+     "article": "Arts. 1 no. 13, 22 no. 2, 42",
+     "kind": "enacted",
+     "what_changed": "Approved April 2021, in force 12-FEB-2022: art. 1 no. 13 (discrimination definition includes disability) and art. 42 (State shall provide all necessary conditions for persons with disabilities under Law 20.422 to apply for residence permits, allowing proxies) and art. 22 no. 2 (vulnerability groups). Not in force by 2020 — basis of the 2023 citation.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "passage": "Artículo 42.- Personas con discapacidad. El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad ... soliciten sus permisos de residencia."
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094 repealed",
+     "article": "Whole text",
+     "kind": "repealed",
+     "what_changed": "Decreto Ley 1.094 was repealed on 12-FEB-2022 when Ley 21.325 came into force; post-dates 2020.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+     "passage": "Derogado ... 12-FEB-2022"
+    }
+   ],
+   "repealed_search": "Searched for a disability-protection scheme in force 2000-2020 that was repealed or narrowed before 2020: none found. Ley 20.422 (2010) provides general equality guarantees but no migration-specific special protection; DL 1.094/597 (1975/1984) provided none either. No pre-2000 disability-protection scheme is recorded.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Cited provisions read in current (2024-02-20 version) text, not as of 2000-2020 dates; Ley 20.422 and Decreto Supremo 597 not opened in this session (DL 1.094's 2000-2020 amendment history also not read). No 2000-2020 practice sources located for disability-related migrant protections. Ley 21.325 art. 42 text was read in the 2024-02-20 version (may differ from the 2021 original).",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 21325 (current text, 2024-02-20)",
+     "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326"
+    },
+    {
+     "title": "Ley Chile - Ley 21325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley Chile - Decreto Ley 1094",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12"
+    },
+    {
+     "title": "Historia de la Ley N° 21.325",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation for the 2020 starting answer cites Ley 21.325 Arts. 1 no. 13, 22 no. 2, 42 (and Ley 20.422) — Ley 21.325 was not in force on 1 January 2020 (in force 12-FEB-2022); the correct predecessor regime (DL 1.094/597) provides no disability-specific protection. The 'No' starting answer is consistent for 1 Jan 2020, but the citation is institutionally wrong for that date.",
+   "confidence": "medium",
+   "notes": "Note: Ley 20.422's exact publication date is unverified in this session (only as referenced by Ley 21.325 art. 42); treated as ~2010 without a verifiable day. Reported Ley 21.325 article 42 text reflects the current (2024) consolidated version."
+  }
+ },
+ "meta": {
+  "turns": 24,
+  "calls": 27,
+  "searches": 13,
+  "reads": 14,
+  "out_tokens": 23069,
+  "peak_context": 41829,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 376
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 7 | Artículo 13 | Artículo 42 | Artículo 70"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 7.- | Artículo 13.- | Artículo 22.- | Artículo 70.- | Artículo 42.- | Artículo 28.-"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": null
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Artículo 7.- | Artículo 70.- | Artículo 42.- | Artículo 22.-"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "interés superior | Artículo 70"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "número 7 | número 8 | Subcategorías"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+   "find": "Extranjeros cuya residencia en Chile se justifique por razones humanitarias"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+   "find": "Artículo 40 | menor | discapacidad | mujer"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483&idVersion=2022-02-12",
+   "find": "menor de 18 años | discapacidad | mujer"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "niños | mujeres | discapacidad | vulnerables | interés superior"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Menores no Acompañados | Artículo 38"
+  },
+  {
+   "url": "https://www.unicef.org/chile/media/8696/file/Informe%20estimaci%C3%B3n%20ni%C3%B1ez",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración Extranjería versiones historia",
+  "Decreto 177 Chile visas humanitarias niños mujeres víctimas violencia",
+  "Ley 21.325 artículo 7 \"interés superior\" niño",
+  "Ley 21.325 artículo 70 visas humanitarias niños niñas adolescentes mujeres violencia",
+  "\"Artículo 70\" Ley 21325 \"niños\" subcategorías humanitaria \"no registrada\" OR \"sin registro\" OR \"sin inspección\"",
+  "Ley 21.325 artículo 70 subcategorías \"humanitaria\"",
+  "Decreto Ley 1094 de 1975 artículo vulnerables niños mujeres personas discapacidad",
+  "Decreto Supremo 597 de 1984 reglamento DL 1094 niños mujeres",
+  "Decreto Ley 1094 chilena \"menor de 18\" padre madre guardador",
+  "Ley 20.430 refugiados artículo vulnerables niños mujeres discapacitados",
+  "Chile infancia migrante informe 2005 niños extranjeros sin acompañar",
+  "Chile migrantes report 2015 informe mujeres niños extranjeros",
+  "Chile 2015 refugiados menores no acompañados informe práctica"
+ ]
+}

@@ -103,3 +103,14 @@ test('OLA-489: the machine is full (the project cannot open yet): a request can 
   assert.deepEqual([s.button, s.enabled, s.submits, s.blocked], ['send', true, true, null])
   assert.match(st({ draft: 'make a flyer', connection: 'lost' }).blocked!, /connection to Ola’s computer is lost/)
 })
+
+test('a skill word is a request: nothing after it does not send, it waits while a run works, it does not go when the connection is lost', () => {
+  assert.deepEqual([st({ draft: '/design' }).enabled, st({ draft: '/design ' }).submits, st({ draft: '/design ' }).blocked], [false, false, null])
+  assert.deepEqual([st({ draft: '/design a page' }).button, st({ draft: '/design a page' }).enabled, st({ draft: '/design a page' }).submits], ['send', true, true])
+  const busy = st({ working: true, draft: '/design a page' })
+  assert.deepEqual([busy.button, busy.submits], ['stop', false])
+  assert.match(busy.blocked ?? '', /still working/)
+  assert.equal(st({ draft: '/design a page', connection: 'lost' }).enabled, false)
+  // Commands keep their way: /stop still goes while a run works.
+  assert.equal(st({ working: true, draft: '/stop' }).submits, true)
+})

@@ -17,7 +17,9 @@
     "melody": "The sax line"
    },
    "shelf": "set list",
-   "uses": []
+   "uses": [
+    "the band under the improv \"Your solo on Slow Burn\" in G Blues: Slow Burn (the melody left out for the solo)"
+   ]
   },
   {
    "name": "song-slow-burn-short",
@@ -115,6 +117,44 @@
    "uses": []
   },
   {
+   "name": "song-texas-moaner",
+   "title": "Texas Moaner Blues",
+   "style": "1920s record",
+   "key": "E♭",
+   "tempo": 78,
+   "bars": 62,
+   "seconds": 191,
+   "line": "Clarence Williams' Blue Five, 1924, with Louis Armstrong and Sidney Bechet. The record itself, slow. You are the piano.",
+   "sections": "Chorus 1 (bar 1), Chorus 2 (bar 13), Chorus 3 (bar 25), Chorus 4 (bar 37), Chorus 5 (bar 49), Ending (bar 61)",
+   "chorus": "1 Eb · 2 Bb7 · 3 Eb · 4 Eb7 · 5 Ab7 · 6 Abm · 7–8 Eb · 9 Bb7 · 10 Ab Bb7 · 11 Eb · 12 Eb7 Bb7",
+   "choruses": 5.2,
+   "parts": {
+    "chords": "The piano's chords",
+    "melody": null
+   },
+   "shelf": "all tracks",
+   "uses": []
+  },
+  {
+   "name": "song-dipper-mouth",
+   "title": "Dipper Mouth Blues",
+   "style": "1920s record",
+   "key": "C",
+   "tempo": 200,
+   "bars": 114,
+   "seconds": 137,
+   "line": "King Oliver's Jazz Band, 1923, young Louis Armstrong on second cornet. The record itself, fast. You are the piano.",
+   "sections": "Intro (bar 1), Ensemble (bar 5), Clarinet (bar 29), Ensemble (bar 53), Cornet (bar 65), Out chorus (bar 101), Tag (bar 113)",
+   "chorus": "1–5 C · 6 F7 · 7 C · 8 C7 · 9 F7 · 10 F#dim · 11 C · 12 A7",
+   "choruses": 9.5,
+   "parts": {
+    "chords": "The piano's chords",
+    "melody": null
+   },
+   "shelf": "all tracks",
+   "uses": []
+  },
+  {
    "name": "song-halsted",
    "title": "Halsted",
    "style": "Chicago boogie",
@@ -151,6 +191,48 @@
    },
    "shelf": "all tracks",
    "uses": []
+  },
+  {
+   "name": "song-roosevelt-road",
+   "title": "Roosevelt Road",
+   "style": "Minor blues",
+   "key": "A minor",
+   "tempo": 90,
+   "bars": 48,
+   "seconds": 128,
+   "line": "The guitar and the piano on one riff in A minor. A push on the two, a verse that sings, the breaks.",
+   "sections": "Head (bar 1), Verse (bar 13), Guitar (bar 25), Out (bar 37)",
+   "chorus": "1–4 Am7 · 5–6 Dm7 · 7–8 Am7 · 9 Em7 · 10 Dm7 · 11 Am7 · 12 Em7",
+   "choruses": 4,
+   "parts": {
+    "chords": "The stabs",
+    "melody": "Electric guitar"
+   },
+   "shelf": "all tracks",
+   "uses": [
+    "the band under the improv \"Your solo on Roosevelt Road\" in A Minor Blues: Roosevelt Road (the melody left out for the solo)"
+   ]
+  },
+  {
+   "name": "song-lake-street",
+   "title": "Lake Street",
+   "style": "Chicago shuffle",
+   "key": "E",
+   "tempo": 96,
+   "bars": 60,
+   "seconds": 150,
+   "line": "A shuffle in E under the L tracks. One riff with a push, four bars of breaks, the half-step ending.",
+   "sections": "Head (bar 1), Verse (bar 13), Breaks (bar 25), Guitar (bar 37), Out (bar 49)",
+   "chorus": "1–4 E7 · 5–6 A7 · 7–8 E7 · 9 B7 · 10 A7 · 11 E7 · 12 B7",
+   "choruses": 5,
+   "parts": {
+    "chords": "The comp",
+    "melody": "Electric guitar"
+   },
+   "shelf": "all tracks",
+   "uses": [
+    "the band under the improv \"Your solo on Lake Street\" in E Blues: Lake Street (the melody left out for the solo)"
+   ]
   },
   {
    "name": "song-blue-lantern-white",
@@ -458,6 +540,8 @@
    ],
    "uses": [
     "Blues Progressions (15 steps, 7 jams, 70–90 bpm)",
+    "G Blues: Slow Burn (10 steps, 60–90 bpm; some steps move it to G)",
+    "E Blues: Lake Street (14 steps, 60–96 bpm; some steps move it to E)",
     "Scales (C major) (27 steps, 13 jams, 60–72 bpm; some steps move it to F, G)",
     "Scales (A minor) (29 steps, 13 jams, 60–72 bpm; some steps move it to F, G)"
    ]
@@ -474,6 +558,7 @@
     "horns"
    ],
    "uses": [
+    "A Minor Blues: Roosevelt Road (10 steps, 60–90 bpm)",
     "Chord Shapes (16 steps, 8 jams, 70–80 bpm)",
     "Minor Chords (28 steps, 14 jams, 60–70 bpm; some steps move it to E♭ minor, E minor, F minor, F♯ minor, G minor, A♭ minor, B♭ minor, B minor, C minor, C♯ minor, D minor)"
    ]
@@ -481,6 +566,9 @@
  ],
  "modules": {
   "A1": "Blues Progressions",
+  "B1": "G Blues: Slow Burn",
+  "B2": "A Minor Blues: Roosevelt Road",
+  "B3": "E Blues: Lake Street",
   "H1": "Chord Shapes",
   "M1": "Minor Chords",
   "S1": "Scales (C major)",

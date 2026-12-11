@@ -12,6 +12,46 @@ export const SLUG = /^[a-z0-9][a-z0-9-]{1,30}[a-z0-9]$/
 /** A project's name as typed on the page: one line, 1 to 80 characters, no control characters. */
 export const validProjectName = (s) => typeof s === 'string' && s.trim().length >= 1 && s.trim().length <= 80 && !/[\u0000-\u001f\u007f]/.test(s)
 
+/**
+ * What a project made with "+" is called until its first request (Bart, Dec 7: "can you just start
+ * the chat and then the system names it for me?"). A project with exactly this name is named by its
+ * first request (nameByFirstRequest); "Rename" on its row works as always.
+ */
+export const UNNAMED = 'New project'
+
+const LEAD = /^(?:(?:hi|hey|hello|ola|ok|okay|so|please|pls)[,!. ]+)*(?:(?:can|could|would|will) you (?:please )?|i(?: would|'d|’d) like (?:you )?to |i (?:want|need) (?:you )?to |i (?:want|need) |help me (?:to )?|let(?:'|’)?s |please )?/i
+
+/** A project's name from the words of a request: its first line without the asking words, cut at a word near 40 characters. Null when nothing is left. */
+export function nameFrom(text) {
+  const line = String(text ?? '').split(/\r?\n/).map((l) => l.trim()).find(Boolean) ?? ''
+  let s = line.replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').replace(LEAD, '').replace(/^(?:make|build|create|write|draft) (?:me |us )?/i, (m) => (line.length - m.length > 12 ? m.replace(/ (?:me|us) $/i, ' ') : m)).trim()
+  if (s.length > 40) {
+    const cut = s.slice(0, 41)
+    s = cut.slice(0, cut.lastIndexOf(' ') > 15 ? cut.lastIndexOf(' ') : 40)
+  }
+  const tidy = (x) => x.replace(/[\s.,;:!?…-]+$/, '').replace(/^[\s.,;:!?-]+/, '')
+  s = tidy(s)
+  // A cut name does not end on a joining word ("…for the tenants union on").
+  if (line.length > 40) for (let i = 0; i < 3 && /\s(?:on|about|and|or|the|a|an|for|with|to|of|in|at|by|from|that|which|pick)$/i.test(s); i++) s = tidy(s.replace(/\s\S+$/, ''))
+  // A greeting alone names nothing: the next request names the project.
+  if (!s || /^(?:hi|hey|hello|ola|ok|okay|thanks|thank you|test|testing)$/i.test(s)) return null
+  return s[0].toUpperCase() + s.slice(1)
+}
+
+/**
+ * The first request names a project still called UNNAMED. Returns the new name, or null when the
+ * project has a name already or the request has no words to take one from. The address (slug) stays.
+ */
+export function nameByFirstRequest(db, { slug, text }) {
+  const w = db.prepare("SELECT id, name FROM workspaces WHERE slug = ? AND status = 'active'").get(slug)
+  if (!w || w.name !== UNNAMED) return null
+  const name = nameFrom(text)
+  if (!name || name === UNNAMED) return null
+  db.prepare('UPDATE workspaces SET name = ? WHERE id = ? AND name = ?').run(name, w.id, UNNAMED)
+  audit(db, { actorKind: 'system', action: 'workspace_renamed', workspace: w.id })
+  return name
+}
+
 /** `ws.mjs create <slug> [limits]`, without blocking the server. Resolves to its exit status. */
 export function makeVm(slug, limits = [], { stdio = 'inherit' } = {}) {
   return new Promise((ok) => {

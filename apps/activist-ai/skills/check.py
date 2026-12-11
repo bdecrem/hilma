@@ -5,7 +5,9 @@
 
 Every skill folder has a SKILL.md whose frontmatter has a name equal to the folder, a description,
 metadata ola/version, ola/evals, ola/needs (what it needs beyond the standard library: python:<module>,
-cmd:<program>, or none) and ola/mac (yes, or "no, why"); a CHANGELOG.md whose last line names that version; and a tests/
+cmd:<program>, or none) and ola/mac (yes, or "no, why"); ola/cloud is optional (yes, or "no, why": a skill
+that only works on a Mac, such as iphone-app, which the system config denies by ID and which has its own
+tests instead of evals in the sealed workspace); a CHANGELOG.md whose last line names that version; and a tests/
 folder. Every eval it names exists in evals/tasks and names this skill back (except a placeholder,
 version 0, which may point at existing tasks). The system config's allow list
 (workspace/opencode-system.jsonc) is exactly these folders, less the three loaded by name (OLA-497). Instructions stay under 500 lines.
@@ -17,6 +19,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 problems = []
+mac_only = []
 
 
 def frontmatter(text):
@@ -69,6 +72,18 @@ for name in skills:
         problems.append(f"{name}: no tests/ folder")
     elif version != "0" and not list((d / "tests").glob("test_*.py")):
         problems.append(f"{name}: no tests/test_*.py")
+    cloud = meta.get("ola/cloud", "yes")
+    if not (cloud == "yes" or cloud.startswith("no, ")):
+        problems.append(f"{name}: metadata ola/cloud must be yes, or no, and why")
+    if cloud != "yes":
+        mac_only.append(name)
+        if meta.get("ola/mac") != "yes":
+            problems.append(f"{name}: works neither in the cloud nor on a Mac")
+        if meta.get("ola/evals") != "none":
+            problems.append(f"{name}: a Mac-only skill has no evals in the sealed workspace: ola/evals must be none")
+        if version != "0" and not list((d / "tests").glob("test_*.py")):
+            problems.append(f"{name}: no tests/test_*.py")
+        continue
     for tid in (meta.get("ola/evals") or "").split():
         tj = ROOT / "evals" / "tasks" / tid / "task.json"
         if not tj.exists():
@@ -93,8 +108,9 @@ allowed = sorted(re.findall(r'"skill\.use", "resource": "([a-z0-9-]+)", "effect"
 # OLA-497: designer, app-designer and sound load only when a person names them (ola-skillcue BY_NAME):
 # denied by ID here, so the model never calls them itself. Every folder is either allowed or one of these.
 by_name = sorted(re.findall(r'"skill\.use", "resource": "([a-z0-9-]+)", "effect": "deny"', sysconf))
-if by_name != ["app-designer", "designer", "sound"]:
-    problems.append(f"opencode-system.jsonc denies by name {by_name}, expected app-designer, designer, sound (ola-skillcue BY_NAME)")
+# Mac-only skills (ola/cloud no) are denied by ID too: the cloud's computers cannot run them.
+if by_name != sorted(["app-designer", "designer", "sound"] + mac_only):
+    problems.append(f"opencode-system.jsonc denies by name {by_name}, expected app-designer, designer, sound (ola-skillcue BY_NAME) and the Mac-only {mac_only}")
 if sorted(allowed + by_name) != skills:
     problems.append(f"opencode-system.jsonc allows {allowed} and denies by name {by_name}, the folders are {skills}")
 if '"resource": "*", "effect": "deny"' not in sysconf:

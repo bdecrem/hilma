@@ -1,0 +1,138 @@
+{
+ "name": "forward-argentina-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer_2026": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025 (amending Ley de Migraciones 25.871)",
+     "article": "Art. 15 (substitutes Ley 25.871 art. 61)",
+     "kind": "amended",
+     "what_changed": "Before: the original art. 61 was back in force after Decreto 138/2021 repealed DNU 70/2017. It said DNM 'deberá conminarlo a regularizar su situación en el plazo perentorio que fije'. After: DNM 'podrá intimarlo a regularizar su situación en el plazo perentorio que fije'. The statutory grace period to regularise is now discretionary instead of mandatory. Decreto 616/2010 art. 61 still sets 30 days plus a 30-day extension, so the indicator's option does not change, but the statutory guarantee is weaker. In force from publication on 29/5/2025.",
+     "relied_on": [
+      "E2",
+      "P1",
+      "P2",
+      "P7",
+      "P11"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Arts. 12 and 16 (substitute Ley 25.871 arts. 53 and 62)",
+     "kind": "amended",
+     "what_changed": "New art. 53(d) treats as irregular anyone who 'hubiere desnaturalizado las condiciones que motivaron el otorgamiento de su residencia'. New art. 62 rewrites the grounds for cancelling a residence, including (f) 'hubiese desnaturalizado las razones que motivaron su concesión'. These are the routes by which a worker who loses the job behind the permit becomes irregular. They are background to the indicator and do not change its option.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The 2023 starting answer rests on Ley 25.871 art. 61 and Decreto 616/2010 art. 61. Under the decree, a migrant who has 'desnaturalizado los motivos' of admission is given 'un plazo que no exceda de TREINTA (30) días', extendable by 30 days, to regularise. DNU 366/2025 left that mechanism in place but changed the statutory duty from 'deberá conminarlo' (original text, P7) to 'podrá intimarlo' (P1/P2, in force 29/5/2025). The option therefore stays the same, but the protection is not the same: the statute now makes it discretionary. For 2026 practice, I rely on the Buenos Aires provincial ombudsman (Defensoría del Pueblo bonaerense, P13, covering 2025–26). It reports that DNM 'las conmina a hacer abandono del país' when migrants cannot prove the required means. That is practice evidence about regular migrants seeking residence, not specifically about job loss, so 2026 implementation is lowered to Sometimes with low confidence. The 2023 rating (Sometimes; Usually) is the MRD's own, and no practice source for 2023 was read.",
+   "packet": "thin",
+   "missing": "The amendment history of Decreto 616/2010 art. 61 (only page 1 of 69 amending norms was shown, and the texto actualizado was unavailable). The full pre-2025 text of Ley 25.871 art. 62 (the old incisos c–f). Practice evidence on regular migrant workers who lost their jobs, for both 2023 and 2025–26 (e.g. the DPN Informe II_2024003, which was not read).",
+   "confidence": "medium"
+  },
+  "q113": {
+   "question_id": 113,
+   "answer_2026": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025 (amending Ley 25.871)",
+     "article": "Art. 5 (substitutes Ley 25.871 art. 22)",
+     "kind": "amended",
+     "what_changed": "New art. 22 requires every applicant for permanent residence to 'acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales'. The P2 annotation reads 'Artículo sustituido por art. 5º del Decreto Nº 366/2025 ... Vigencia: a partir del día de su publicación'. The avenue from temporary to permanent residence stays open, but with new conditions.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2",
+      "P3",
+      "P13"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 4 (substitutes Ley 25.871 art. 20)",
+     "kind": "amended",
+     "what_changed": "Time spent on a 'residencia precaria' now expressly 'no ... resulta residencia válida a los efectos de acreditar arraigo, necesario para la obtención de la residencia permanente'. This narrows how the arraigo period can be counted.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "In both years the route to permanent residence is Decreto 616/2010 art. 22(c): 'Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más' for MERCOSUR nationals, three years for others (P11). No amendment to it was shown. So the answer is Yes on both dates. From 29/5/2025, Ley 25.871 art. 22 adds requirements of sufficient economic means and no criminal record, and precarious residence no longer counts toward arraigo. The protection therefore exists in both years but is not the same. For 2026 practice, the Defensoría del Pueblo bonaerense (P13) reports that 'medios económicos suficientes' is undefined and applied discretionarily, so implementation is lowered from Usually (2023, the MRD's rating) to Sometimes; Usually. The pre-2025 text of art. 22 was reconstructed from the substitution annotation and P13's statement that the new wording 'incorpora' the means requirement.",
+   "packet": "thin",
+   "missing": "The 2023 consolidated text of Ley 25.871 art. 22 and art. 20, to confirm the means requirement and the arraigo exclusion were new. The full list of amendments to Decreto 616/2010 art. 22 (page 2 of the norms list). The CAREF report (P12), which could not be read. Practice data on permanent-residence grants to temporary workers for 2022–23 and 2025.",
+   "confidence": "medium"
+  },
+  "q115": {
+   "question_id": 115,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Arts. 4–6 (Ley 25.871 arts. 20, 22, 23 ñ)",
+     "kind": "amended",
+     "what_changed": "Adds requirements for permanent residence (means, no criminal record), excludes residencia precaria from the arraigo period, and adds the 'reunificación familiar' temporary subcategory. The new requirements apply to every applicant whatever the temporary subcategory, so they do not make the switch depend on visa type.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Decreto 616/2010 art. 22(c) grants arraigo to anyone who has 'gozado de residencia temporaria' for 2 or 3 continuous years, with no restriction to particular art. 23 subcategories. This held in 2023 and, with no amendment shown, in 2026. DNU 366/2025's new conditions apply to all applicants regardless of visa type, so the answer stays Yes. A concern about the starting answer, separate from any change: transitory residents under art. 24, including 'trabajadores migrantes estacionales', do not hold 'residencia temporaria'. They therefore cannot accrue arraigo, in 2023 as in 2026. No practice evidence specific to visa type was found for either period, so implementation is kept at the MRD's Usually.",
+   "packet": "thin",
+   "missing": "The amendment list for Decreto 616/2010 art. 22 beyond page 1. Practice evidence on whether DNM grants arraigo-based permanence across all temporary subcategories, before and after 2025.",
+   "confidence": "low"
+  },
+  "q117": {
+   "question_id": 117,
+   "answer_2026": "Yes, same as citizens",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Ley 25.871 art. 56 does not appear in the list of articles amended by DNU 366/2025 (P7 lists arts. 6, 7, 8, 20, 22, 23, 25, 29, 34, 35, 37, 53, 54, 61, 62, 63 and others, but not 56). Decreto 616/2010 art. 56 still provides that, to protect the rights in Ley 25.871 art. 56, foreigners may use free legal services, which 'no podrán negarles atención debido a la falta de documentación argentina o a su calidad de extranjeros' (P11). The new art. 53 bars irregular or unauthorised migrants from working but does not touch employers' obligations or workers' redress. Nothing shown changed the Ley de Contrato de Trabajo's equal treatment of foreign workers. Concern about the starting answer: LCT art. 153 deals with vacations, so the equality basis is better placed in other LCT provisions such as arts. 17 and 81; LCT art. 153 was not read. No practice source for either period was read, so the MRD's Sometimes; Usually is kept with low confidence.",
+   "packet": "thin",
+   "missing": "The current and 2023 texts of Ley 20.744 (LCT), including arts. 17, 81 and 153, and whether Ley 27.742 (2024) or later reforms touched them. The current text of Ley 25.871 art. 56 itself. Practice evidence on migrant workers' labour claims (e.g. DPN Informe II_2024003, ILO, or labour-court data) for 2022–23 and 2025.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 60,
+  "out_tokens": 6501,
+  "tokens": {
+   "input": 1224,
+   "output": 6501,
+   "cache_read": 48368,
+   "cache_write": 54868
+  },
+  "cost_usd": 0.5782
+ },
+ "opened": [],
+ "searches": []
+}

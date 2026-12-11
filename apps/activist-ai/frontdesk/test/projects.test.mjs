@@ -7,7 +7,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { test } from 'node:test'
 import { audit, openDb } from '../db.mjs'
-import { createWorkspace, deleteProject, listProjects, renameProject, slugFor, validProjectName } from '../projects.mjs'
+import { createWorkspace, deleteProject, listProjects, nameByFirstRequest, nameFrom, renameProject, slugFor, UNNAMED, validProjectName } from '../projects.mjs'
 
 const fresh = () => {
   const db = openDb(mkdtempSync(path.join(os.tmpdir(), 'ola-projects-')))
@@ -89,4 +89,17 @@ test('OLA-597: a project is renamed in place; deleted, it is wiped first and the
   const row = db.prepare('SELECT status, deleted_at FROM workspaces WHERE id = ?').get(b.id)
   assert.ok(row.status === 'closed' && row.deleted_at > 0)
   assert.deepEqual(db.prepare("SELECT action FROM audit WHERE action LIKE 'workspace_%' ORDER BY id").all().map((x) => x.action), ['workspace_created', 'workspace_created', 'workspace_renamed', 'workspace_deleted'])
+})
+
+test('a project made with "+" is named by its first request, once; a greeting names nothing', async () => {
+  const { db, id } = fresh()
+  const r = await createWorkspace(db, { slug: 'project-ab12cd', name: UNNAMED, team: { slug: 'olga-team', name: 'Olga O.' }, ownerId: id, actor: { actor: id }, vm: async () => 0 })
+  assert.equal(nameByFirstRequest(db, { slug: 'project-ab12cd', text: 'hi' }), null)
+  assert.equal(nameByFirstRequest(db, { slug: 'project-ab12cd', text: 'Can you make me a website for the made-up tenants union on Maple Street with a sign-up form?' }), 'Make a website for the made-up tenants')
+  assert.equal(nameByFirstRequest(db, { slug: 'project-ab12cd', text: 'Now a second request' }), null)
+  assert.equal(db.prepare('SELECT name FROM workspaces WHERE id = ?').get(r.id).name, 'Make a website for the made-up tenants')
+  assert.equal(db.prepare("SELECT count(*) AS n FROM audit WHERE workspace_id = ? AND action = 'workspace_renamed' AND actor_kind = 'system'").get(r.id).n, 1)
+  assert.equal(nameFrom('Summarize the attached PDF'), 'Summarize the attached PDF')
+  assert.equal(nameFrom('\n  i want to compare three grant proposals and pick the strongest'), 'Compare three grant proposals')
+  assert.equal(nameFrom('???'), null)
 })

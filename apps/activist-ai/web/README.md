@@ -197,6 +197,12 @@ takes it back; after 15 minutes it says the machine stayed full. Never "did not 
 computer", which is for a connection that is really gone. `full-machine.mjs` plays it with
 `POST /__dev/full-sends?on=0|1` after `/new`, so the request is a conversation's first.
 
+**The "+" under the message box.** One button, the plus alone (named "Add"), opens a menu built on
+`MenuButton` in `src/components/AskMenu.tsx` (the same pattern and look as "Ask another model"):
+Add files, the eight skills (`/design`, `/app`, `/sound`, `/chart`, `/excel`, `/report`, `/quotes`,
+`/publish`), then the commands. The rules are in `../README.md`, "Slash commands and reactions (all
+surfaces)"; the words are `COMMANDS` and `SKILLS` in `src/lib/commands.ts`.
+
 ## What `check.mjs` proves (21 checks)
 
 The home renders its five kinds of things; both typefaces load from our origin; a request runs

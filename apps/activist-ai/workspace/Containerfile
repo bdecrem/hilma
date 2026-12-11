@@ -106,6 +106,21 @@
 # ability line and opencode.jsonc asks before `ola-build start`. Builds on 2.4.2-22.
 # 2.4.2-24 (OLA-576, apps with their own address): ola-build's facts tell the planner an app opened from the project has
 # its own web address (storage, cookies, a server.py with PORT and DATA_DIR), while its tests still run without them. Builds on 2.4.2-23.
+# 2.4.2-41 (Dec 9): the iphone-app skill is in the skills folder but denied here (it needs Xcode, a Mac only); AGENTS.md
+# names real iPhone apps among what is not offered here (the Ola Mac app makes them). Builds on 2.4.2-40.
+# 2.4.2-40 (Dec 9): the ai skill 5, never mentions its own look's error line to the person. Builds on 2.4.2-39.
+# 2.4.2-39 (Dec 9): the ai skill 4, web search in a page at `ola/search/`; ola-skillcue 2.7.0 without the `/ai` cue; AGENTS.md:
+# a failure in something Ola built is Ola's to fix, never a question to the person. Builds on 2.4.2-38.
+# 2.4.2-38 (Dec 9): the publish skill 12, under Lots of permissions `ola-publish` goes ahead with no card; the abilities line says so. Builds on 2.4.2-37.
+# 2.4.2-37 (Dec 9): the ai skill 3, never says the AI fails in the preview. Builds on 2.4.2-36.
+# 2.4.2-36 (Dec 9): the ai skill 2, `ola/ai/` with the end slash (published pages). Builds on 2.4.2-35.
+# 2.4.2-35 (Bart, Dec 9, "add commands for ... AI features"): the `ai` skill (a page asks Ola's own model at ola/ai
+# beside it), allowed in the system config; AGENTS.md names it in one line; ola-skillcue 2.6.0 loads it for "/ai".
+# Builds on 2.4.2-34.
+# 2.4.2-34 (Bart, Dec 8, a share image that read "Indie Terno"): ola-draw asks for a picture with no words in it, and
+# AGENTS.md says to describe the scene only and set any title on top in code. Builds on 2.4.2-33.
+# 2.4.2-33 (Bart, Dec 7: "let's just add these new instructions to those skills"): the No AI Slop Design rules in the
+# designer (11) and app-designer (4) skills. Both still load only when asked for by name. Builds on 2.4.2-32.
 # 2.4.2-32 (Bart, Dec 4: "use the ask instead button for this"): opencode.jsonc names `ola/second`, the second model on
 # Ola's computer (Qwen4 on the Studio), which the app server switches a conversation to for one request a person picks;
 # ola-db names a change it made as that model. Builds on 2.4.2-31.

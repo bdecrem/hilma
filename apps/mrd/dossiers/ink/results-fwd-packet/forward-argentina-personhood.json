@@ -1,0 +1,108 @@
+{
+ "name": "forward-argentina-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "The starting answer (1 January 2023) is 'No': no Argentine law gives migrant workers a specific right not to have their identity documents confiscated by private parties. The researcher shows no page recording a 2023–2025 statute, decree or ruling that adds such a protection. DNU 366/2025 (P1), the one major migration reform in the window, rewrote articles of Ley 25.871 on health, admission categories and residence, but none of the passages shown deal with confiscation of documents. With no event recorded, the answer stays 'No' on both dates and the implementation is 'Does Not Apply'.",
+   "packet": "thin",
+   "missing": "The researcher opened no page for this indicator. To confirm, I would need the consolidated texts and version histories ('normas que modifican') of: Ley 26.364/26.842 on trafficking (including art. 145 bis of the Criminal Code and any rule on keeping victims' documents); Ley 20.744 (Ley de Contrato de Trabajo); Ley 25.871 as amended by DNU 366/2025 (whole text, for any rule on document retention); and Criminal Code arts. 140 and 294, to see whether they reach an employer who withholds documents.",
+   "confidence": "medium"
+  },
+  "q29": {
+   "question_id": 29,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025 (B.O. 29/5/2025), amending Ley 346 de Ciudadanía",
+     "article": "Ley 346 arts. 2 (substituted by art. 37), 2 bis (added by art. 38), 3, 4, 5 (repealed by art. 43)",
+     "kind": "amended",
+     "what_changed": "Ley 346 art. 2 (naturalisation) now requires 2 years of 'continua y legal' residence and adds an investment route; arts. 3–5 were repealed, in force from publication on 29/5/2025. Art. 1 inc. 1 (citizenship for those born in Argentina 'sea cual fuere la nacionalidad de sus padres') is unchanged, and nothing here touches the duty to register births. It does not affect the indicator.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The starting answer rests on Ley 24.540 art. 1 ('Every child born alive or dead and his mother must be identified') and Ley 26.413 on civil registration. For Ley 24.540, the 'normas que modifican' page (P2) says 'No se encontraron normas vinculadas', so no amending act is listed. The only change in the window is DNU 366/2025, which amended the naturalisation articles of Ley 346. It left art. 1 inc. 1 (birthright citizenship regardless of the parents' nationality) and the registration rules intact. The answer is 'Yes' on both dates. No practice evidence covers either period, so the starting rating of Effectively Always is kept for both.",
+   "packet": "thin",
+   "missing": "I would need the consolidated text and amendment history of Ley 26.413 (arts. 27–40, 54), plus the Ley 24.540 text itself (P2 shows a heading of '3 normas' but lists none). For practice, I would need evidence for 2022–2025 on birth registration of children of irregular migrants, e.g. RENAPER statistics, UNICEF/CRC reports or Defensoría del Pueblo findings. None was read.",
+   "confidence": "medium"
+  },
+  "q31": {
+   "question_id": 31,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025 (B.O. 29/5/2025), amending Ley de Migraciones 25.871",
+     "article": "Ley 25.871 art. 20 (substituted by art. 4 of DNU 366/2025)",
+     "kind": "amended",
+     "what_changed": "Art. 20 now caps the 'residencia precaria' at 'hasta NOVENTA (90) días corridos', renewable by reasoned decision. It still lets holders 'permanecer, egresar, ingresar, trabajar y estudiar', but it no longer counts towards arraigo or naturalisation. This changes the conditions of the provisional status document, not the duty to issue identity documents (arts. 30–33).",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025 (B.O. 29/5/2025), amending Ley de Migraciones 25.871",
+     "article": "Ley 25.871 art. 22 (substituted by art. 5 of DNU 366/2025)",
+     "kind": "amended",
+     "what_changed": "Permanent-residence applicants must now prove 'medios económicos suficientes' and the absence of disqualifying criminal records. This tightens access to permanent status but does not change the issuing of the DNI to people admitted as residents. The consolidated text (P4) shows the substitution note, even though the researcher's quote was not matched by the script.",
+     "relied_on": [
+      "E2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "In the consolidated Ley 25.871 (P4), arts. 30–33 show no amendment note. Art. 30: 'Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria'. Art. 33: the document 'deberá dejarse expresa y visible constancia de' the holder's nationality, the permanent or temporary nature of the residence and its term. Decreto 616/2010 art. 30 (P6) still requires DNM to notify RENAPER and residents to apply for the DNI. DNU 366/2025 amended arts. 20 and 22 (residencia precaria and permanent-residence requirements) but not the provisions on documents, so the answer is 'Yes' on both dates. No practice source was read for either period, so the starting rating is kept.",
+   "packet": "thin",
+   "missing": "I would need the amendment history of Decreto 616/2010 art. 30, and confirmation that DNU 366/2025 was not rejected by Congress before 1/1/2026. For practice, I would need evidence for 2022–2025 on DNI issuance and residence-procedure backlogs at DNM/RENAPER, e.g. the Infobae 4 Jan 2026 article, CELS/PROMIGRA reports or Defensoría findings. None was read.",
+   "confidence": "medium"
+  },
+  "q33": {
+   "question_id": 33,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer rests on Criminal Code art. 294, which punishes anyone who suppresses or destroys 'in whole or in part, a document so that it may be detrimental' to another person; it applies to any document, migrants' included. The material shows no amendment to art. 294 in 2023–2025: P5 lists amending acts to Ley 11.179, but only page 1 of 17, all pre-2000. DNU 366/2025 (P1) amends Leyes 346, 24.521, 25.871 and 26.206, not the Criminal Code. The answer is 'Yes' on both dates. No practice evidence was read, so the starting rating of Usually is kept for both.",
+   "packet": "thin",
+   "missing": "I would need the current text of Criminal Code art. 294 and the full list of amending acts (P5 pages 2–17), especially any 2023–2025 entries; the text itself was not shown. For practice, I would need evidence on prosecution of destruction of migrants' documents in the window. None was read.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 35,
+  "out_tokens": 4187,
+  "tokens": {
+   "input": 1224,
+   "output": 4187,
+   "cache_read": 33817,
+   "cache_write": 34288
+  },
+  "cost_usd": 0.3575
+ },
+ "opened": [],
+ "searches": []
+}

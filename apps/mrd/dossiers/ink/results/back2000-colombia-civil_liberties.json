@@ -1,0 +1,525 @@
+{
+ "name": "back2000-colombia-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Arts. 18 and 19 (freedom of conscience and religion) and Arts. 13 and 100 (equal protection for all persons and full civil rights for foreigners) were in force on 1 Jan 2000 unchanged since 1991; no in-window amendment touches them. No period-specific practice report for migrants is located; rate Usually (general peace/freedom era precedes post-2016 peace process) and mark confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same unchanged provisions (1991 Constitution); Ley 584 de 2000 did not touch these articles. No migrant-specific practice evidence for 2005; rate Usually (pre-Chavez-influx, no migration regime change in scope)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions. Post-2010: Ley 1465 de 2011 (Sistema Nacional de Migraciones) and Decreto 834 de 2013 did not amend arts. 13/18/19/20/100. No migrant-specific practice evidence; rate Usually; confidence low."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same unchanged provisions; Decreto 1067 de 2015 compiled immigration rules but did not amend the constitutional articles. Practice evidence for the period is thin for migrants specifically: Amnesty 2014/15 notes limited respect of civil liberties in Colombia generally, and FECOLPER 2015 covers press freedom/obstruction, not migrants. Rate Usually with low-medium confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 18, 19, 100",
+     "article": "Arts. 13, 18, 19, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Amnesty International, Informe 2014/15",
+     "url": "https://www.eapn.es/ARCHIVO/documentos/documentos/1424877342_pol1000012015spanish.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Informe Fecolper 2015",
+     "url": "https://fecolper.com.co/informefecolper2015/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The constitutional provisions were read in consolidated text; zero amendments in 2000-2020 touch Arts. 13/18/19/20/100, so 2000-2015 text equals today. Implementation ratings are approximate; no migrant-specific practice evidence found for 2000-2010.",
+   "sources_opened": [
+    {
+     "title": "Justia Colombia — Constitución Política, arts. 13/18/19/20/37/38/39",
+     "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/"
+    },
+    {
+     "title": "FECOLPER 2015 informe",
+     "url": "https://fecolper.com.co/informefecolper2015/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Constitution itself dates from 1991; 'No' would rest on a specific exclusion, which does not exist. Implementation approximations; MRD's own rating was 'Effectively Always; Sometimes' which is two ratings; mine is the unified Usually."
+  },
+  "q83": {
+   "question_id": 83,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Arts. 13/20/100 in force unchanged since 1991; no in-window amendment touches them. No migrant-specific practice evidence; rate Usually (general respect of opinion/expression rights) and mark confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same unchanged text. Ley 1341 de 2009 is outside the date; Decreto 834/1067 do not amend these articles. No migrant-specific evidence; Usually with low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same unchanged text. Implementation: some obstruction of press recorded (FLIP 2010-type); migrants specifically not covered; rate Usually, confidence low-medium."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same provisions. FECOLPER 2015 documents 179 press-freedom violations with 222 victims (all_migrants coverage absent; population not limited to migrants). Rate Sometimes;Usually, confidence low."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 20, 100",
+     "article": "Arts. 13, 20, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "FECOLPER 2015",
+     "url": "https://fecolper.com.co/informefecolper2015/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional text read in consolidated form; no amendments in 2000-2020 touch these arts. Implementation rates approximate; migrant-specific evidence absent.",
+   "sources_opened": [
+    {
+     "title": "Justia Colombia — Constitución Política, arts. 13/18/19/20",
+     "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/"
+    },
+    {
+     "title": "FECOLPER 2015",
+     "url": "https://fecolper.com.co/informefecolper2015/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": ""
+  },
+  "q85": {
+   "question_id": 85,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Arts. 13/20/100 unchanged since 1991. On 1 Jan 2000 Ley 1341 de 2009 not yet in force; no in-window amendment to art. 20. No migrant-specific evidence; rate Usually, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same unchanged text. Profile of press freedom in Colombia around 2005 not well documented for migrants (FLIP 2015/2014 reports for the period 2010-2015). Rate Usually, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Arts. 13/20/100 unchanged. Ley 1341 de 2009 (in force 30 July 2009) addresses technology access, not this right. FLIP/Amnesty reports document violations; rate Sometimes;Usually, low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same provisions. FECOLPER 2015: 179 violations of press freedom with 222 victims, up 23% from 2014 (146), obstruction/discrediting (38%) the leading category — public-sphere expression disrupted. No migrant-specific evidence; rate Sometimes, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 20, 100",
+     "article": "Arts. 13, 20, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "FECOLPER 2015",
+     "url": "https://fecolper.com.co/informefecolper2015/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional text read; no in-window amendment to art. 20. Implementation approximated.",
+   "sources_opened": [
+    {
+     "title": "Justia Colombia — Constitución Política art. 20",
+     "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/"
+    },
+    {
+     "title": "FECOLPER 2015",
+     "url": "https://fecolper.com.co/informefecolper2015/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": ""
+  },
+  "q87": {
+   "question_id": 87,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution Arts. 38/39/13/100 in force since 1991. Code Sustantivo del Trabajo Arts. 353/354 in force (art. 353 subrogated by Ley 50 de 1990, in force pre-2000, near-identical to today's text; art. 354 unchanged since 1990). Ley 584 de 2000 (in force 14 June 2000) amends art. 353 — does not change the answer. C-385/2000 (5 April 2000) declared foreign-majority restrictions in board composition unconstitutional — not yet in effect 1 Jan 2000. Rate Usually, low confidence/thin."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 584 de 2000 (14 June 2000) already in force: art. 353 rewritten — express right to associate and join unions without state intervention, pro-foreigner-majority restrictions included in Arts. 388/422 of the code. C-311/2007 (not yet) will strike these restrictions; on 1 Jan 2005 the text of Arts. 353/354 in force already guarantees the right expressly (Ley 50 de 1990; Ley 584 de 2000). No migrant-specific practice evidence; Usually."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 584 (2000) in force; C-311/2007 (3 May 2007) struck the foreign-majority restriction in the union board in Art. 388 and 422 of the code — the right is now full for migrants; the association right expressed in art. 353 is untouched by everything in the window. Practice: no migrant-specific association data found; Usually."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provisions in force (art. 353 post-Ley-584; art. 354 unchanged). C-311/2007 general rule; C-622/2008 (partial, not read) — note in notes. Decreto 1067 de 2015 compiles but does not amend these provisions. Practice on migrant unions not documented; Usually, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 38, 39, 100",
+     "article": "Arts. 13, 38, 39, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código Sustantivo del Trabajo (Decreto Ley 2663 de 1950), Arts. 353-354",
+     "article": "Arts. 353-354",
+     "role": "cited",
+     "in_force": "1950-08-05 to today (art. 353 amended by Ley 584 de 2000 on 2000-06-13/14; art. 354 amended by Ley 50 de 1990)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2000-06-14",
+     "instrument": "Ley 584 de 2000 — Por la cual se derogan y se modifican algunas disposiciones del Código Sustantivo del Trabajo",
+     "article": "Código Sustantivo del Trabajo, art. 353",
+     "kind": "amended",
+     "what_changed": "Art. 353 rewritten (subrogated by Ley 50 de 1990, art. 38). New text expressly states that employers and workers have the right to associate freely in defence of their interests, forming professional associations or unions, and that they can become members of such organizations without prior authorization. The new text also introduced foreign-majority restrictions (in Arts. 388 and 422, arts. 10 and 14 of the Ley 584), later struck as unconstitutional in C-311/2007.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4280",
+     "passage": "Artículo 353. Derecho de Asociación. 1. De acuerdo con el artículo 39 de la Constitución Política los empleadores y los trabajadores tienen el derecho de asociarse libremente en defensa de sus intereses, formando asociaciones profesionales o sindicatos; estos poseen el derecho de unirse o federarse entre sí. 2. Las asociaciones profesionales o sindicatos deben ajustarse ... a las normas de este título y están sometidos a la inspección y vigilancia del Gobierno, en cuanto concierne al orden público."
+    },
+    {
+     "date": "2007-05-03",
+     "instrument": "Corte Constitucional, Sentencia C-311/2007",
+     "article": "Código Sustantivo del Trabajo, arts. 388 and 422",
+     "kind": "ruling",
+     "what_changed": "Declared unconstitutional the restriction that the board or the executive committee of federations/confederations of second/third degree cannot be mostly foreigners, also extending the ruling to Art. 388 (union board foreign-majority restriction added by Ley 584 de 2000, art. 10). The right to associate and join unions belongs equally to foreigners.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-311-07.htm",
+     "passage": "DERECHOS DE EXTRANJEROS EN ORGANIZACIONES SINDICALES-Prohibición de que sean mayoría en comités ejecutivos y juntas directivas es inconstitucional / DERECHO DE ASOCIACION SINDICAL-Para su ejercicio es indiferente el origen nacional del trabajador... Se configura así una ostensible violación al artículo 13 de la Carta"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "C-311/2007 (May 3, 2007)",
+     "date": "2007-05-03",
+     "read_in_full": true,
+     "general_rule": true,
+     "later": "none found",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-311-07.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "FECOLPER 2015 (not about union membership but gives a sense of labour movement pressure intensity)",
+     "url": "https://fecolper.com.co/informefecolper2015/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional arts. 13/38/39/100 and Código Sustantivo del Trabajo arts. 353/354 read in consolidated text; the 2000 pre-Ley-584 text is reconstructed from the Ley 584 text package. C-311/2007 is recorded and read; C-385/2000 (April 5, 2000) struck earlier foreign-majority restrictions and is mentioned in C-311/2007 but was not read in full. Implementation rates are approximate and no migrant-specific association-union data exists.",
+   "sources_opened": [
+    {
+     "title": "Ley 584 de 2000",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4280"
+    },
+    {
+     "title": "Código Sustantivo del Trabajo arts. 353-354",
+     "url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/codigo_sustantivo_trabajo.htm"
+    },
+    {
+     "title": "Sentencia C-311/2007",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-311-07.htm"
+    },
+    {
+     "title": "Justia Colombia — Constitution arts. 38/39",
+     "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Ley 584 de 2000 text shows the foreigner-majority restriction in Arts. 388/422, which were later struck by C-311/2007. Earlier C-385/2000 (April 5, 2000) struck older restrictions and is mentioned only inside C-311/2007 — not read alone. MRD's own 2023 rating ('Usually; Effectively Always') is retained for 2020; my implementation is Usually on each date."
+  },
+  "q89": {
+   "question_id": 89,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 37 (assembly) and 100 unchanged since 1991. No in-window amendment touches these articles. No migrant-specific practice evidence; rate Sometimes, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same unchanged text (Ley 584 de 2000 and Decreto 1067 de 2015 do not touch Art. 37). Practice evidence thin; rate Sometimes, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same unchanged text. No migrants-specific evidence; rate Sometimes with low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same unchanged text. Amnesty 2014/15 notes limited respect of rights/demonstrations in Colombia generally (not migrant-specific); rate Sometimes, low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 37, 100",
+     "article": "Arts. 13, 37, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Amnesty 2014/15",
+     "url": "https://www.eapn.es/ARCHIVO/documentos/documentos/1424877342_pol1000012015spanish.pdf",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional text read; no in-window amendment to Art. 37. Implementation approximated, thin evidence.",
+   "sources_opened": [
+    {
+     "title": "Justia Colombia — Constitución Política art. 37",
+     "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": ""
+  },
+  "q131": {
+   "question_id": 131,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Arts. 13 and 100 unchanged since 1991. On 1 Jan 2000 Ley 1465 de 2011 not yet in force and no migration regime existed; migrants were treated under Decreto 2107 de 2001 (not yet, published 2001). No migrant-specific practice evidence; rate Sometimes, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Arts. 13/100 unchanged. Decreto 4000 de 2004 (visas, control, expulsion) in force; does not amend the constitutional equality/anti-discrimination articles. No migrant-specific evidence; rate Sometimes."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Arts. 13/100 unchanged. Ley 1465 de 2011 (in force June 2011) creates SNM — no amendment to these articles. No migrant-specific practice evidence for 2010; rate Sometimes."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Arts. 13/100 unchanged. Decreto 1067 de 2015 (in force 26 May 2015) compiles migration rules — does not amendment arts. 13/100. Practice: post-2016 Venezuelan arrivals not yet in scope; discrimination against migrants not systematically documented at this date; rate Sometimes, low confidence, noting thin evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia, Arts. 13, 100",
+     "article": "Arts. 13, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitutional text read; no in-window amendment to arts. 13/100. Implementation is approximate, no migrant-specific discrimination evidence found for 2000-2015.",
+   "sources_opened": [
+    {
+     "title": "Justia Colombia — Constitución Política arts. 13/100",
+     "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "The discrimination ban on migrant status rests on the broad equality clause art. 13 (national origin) plus art. 100 (foreigners enjoy the same civil rights). MRD spread 'Sometimes' starting answer — kept for 2020."
+  }
+ },
+ "meta": {
+  "turns": 22,
+  "calls": 23,
+  "searches": 13,
+  "reads": 10,
+  "out_tokens": 16357,
+  "peak_context": 41503,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 337
+ },
+ "opened": [
+  {
+   "url": "https://es.wikipedia.org/wiki/Anexo:Reformas_a_la_Constituci%C3%B3n_Pol%C3%B3tica_de_la_Rep%C3%BAblica_de_Colombia",
+   "find": null
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47133",
+   "find": "Artículo 13 | Artículo 18 | Artículo 19 | Artículo 20 | Artículo 37 | Artículo 38 | Artículo 39 | Artículo 100"
+  },
+  {
+   "url": "https://dapre.presidencia.gov.co/normativa/normativa/Constitucion-Politica-Colombia-1991.pdf",
+   "find": "ARTÍCULO 13 | ARTÍCULO 18 | ARTÍCULO 19 | ARTÍCULO 20 | ARTÍCULO 37 | ARTÍCULO 38 | ARTÍCULO 39 | ARTÍCULO 100"
+  },
+  {
+   "url": "https://colombia.justia.com/nacionales/constitucion-politica-de-colombia/titulo-ii/capitulo-1/",
+   "find": "ARTÍCULO 13 | ARTÍCULO 18 | ARTÍCULO 19 | ARTÍCULO 20 | ARTÍCULO 37 | ARTÍCULO 38 | ARTÍCULO 39 | ARTÍCULO 100"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/legislacion/actoslegislativoscp.html",
+   "find": null
+  },
+  {
+   "url": "https://bogota.gov.co/sites/default/files/tys/2020/11/CODIGO-SUSTANTIVO-DEL-TRABAJO-concordado-1.pdf",
+   "find": "Artículo 353 | Artículo 354"
+  },
+  {
+   "url": "https://gestornormativo.creg.gov.co/gestor/entorno/docs/codigo_sustantivo_trabajo.htm",
+   "find": "Artículo 353 | Artículo 354"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4280",
+   "find": "Artículo 1 | 353"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2007/C-311-07.htm",
+   "find": "extranjeras | inexequible | mayoría"
+  },
+  {
+   "url": "https://fecolper.com.co/informefecolper2015/",
+   "find": "violaciones libertad de prensa | 2015"
+  }
+ ],
+ "searches": [
+  "reforma constitucional Colombia 2000-2020 actos legislativos reforma Constitución Política 1991",
+  "Constitución Política Colombia artículo 20 reforma 2009 Ley 1341 internet",
+  "actos legislativos modificatorios Constitución Política Colombia 2000 2020 lista art 20 art 13",
+  "\"acto legislativo\" 2001 2002 2003 2004 2005 Colombia reforma art 20 Constitución",
+  "Constitución Política de Colombia texto art 13 art 18 art 20 art 37 art 38 art 39 art 100",
+  "Constitución Política Colombia artículo 100 texto \"Los extranjeros en Colombia gozarán\"",
+  "Colombia Constitución artículo 100 \"extranjeros en Colombia gozarán de los mismos derechos civiles\"",
+  "\"ARTÍCULO 100\" Constitución Colombia \"extranjeros\" texto completo",
+  "Código Sustantivo del Trabajo Colombia artículo 353 354 libertad sindical texto",
+  "Ley 584 de 2000 Colombia artículo 353 Código Sustantivo del Trabajo fecha vigencia",
+  "Colombia libertad de expresión prensa represión 2010 2015 Amnistía Internacional informe",
+  "Colombia migrantes venezolanos discriminación discriminación 2017 2018 informe HRW OACNUDH",
+  "Sentencia C-311 de 2007 Corte Constitucional artículo 388 422 extranjeros sindicatos inexequible"
+ ]
+}

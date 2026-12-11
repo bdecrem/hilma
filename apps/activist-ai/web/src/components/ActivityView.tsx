@@ -17,9 +17,6 @@ export function ActivityView(props: { me?: string }) {
         <h1 id="activity-title" class="files-title" tabindex="-1">
           Activity
         </h1>
-        <p class="files-lede">
-          Everything that happened to this project’s files, newest first: who put a file here, opened, downloaded or deleted it, each request sent to Ola, and the files Ola read. Only the people in this project see it.
-        </p>
         <Show when={failed()}>
           {(m) => (
             <p class="activity-problem" role="alert">

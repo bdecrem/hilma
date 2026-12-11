@@ -137,6 +137,17 @@ public final class OlaStore {
     config = r == .cloud ? ServerConfig(url: URL(string: ServerConfig.defaultAddress)!, password: "", account: true) : ServerConfig(url: URL(string: ServerConfig.defaultAddress)!, password: "", viaMac: true, macName: "Bart\u{2019}s iMac")
   }
 
+  /// A fixture store only: what the files list shows after Add files, and the answers kept as a
+  /// test (screenshots of both).
+  public func previewFileWork(uploading: Uploading? = nil, status: String? = nil, notes: [String] = [], problem: String? = nil, wrong: Set<String> = []) {
+    guard !live else { return }
+    self.uploading = uploading
+    filesStatus = status
+    uploadNotes = notes
+    filesProblem = problem
+    wrongMarks = wrong
+  }
+
   /// A fixture store only: replaces a conversation, for frame-by-frame renders of a made-up run.
   public func previewSet(_ id: String, _ conversation: Conversation, running: Bool) {
     guard !live else { return }
@@ -181,6 +192,7 @@ public final class OlaStore {
     self.config = target
     client = target.map(OpenCodeClient.init)
     projectNames = OlaCloud.names
+    projectRoles = OlaCloud.roles
     sessions = []
     conversations = [:]
     files = [:]
@@ -192,6 +204,7 @@ public final class OlaStore {
     selectedID = nil
     macHello = nil
     forgetEarlier()
+    forgetFileWork()
     connection = target == nil ? .notSetUp : .connecting
     start()
   }
@@ -233,6 +246,8 @@ public final class OlaStore {
     // The first retry goes at once (250 ms), then doubling to 10 s (OLA-94).
     var backoff: UInt64 = 250
     var first = true
+    // A cloud project whose computer is off: what the app server kept is shown, once per rest.
+    var shownOff = false
     // A listener for a server the store has moved away from must not touch its state (2026-11-16:
     // after several switches an old listener set "connecting" over the new one's "open", for good).
     func current() -> Bool { !Task.isCancelled && self.client === client }
@@ -249,6 +264,7 @@ public final class OlaStore {
             backoff = 250
             await refresh(resync: !first)
             first = false
+            shownOff = false
             continue
           }
           handle(ev)
@@ -259,9 +275,26 @@ public final class OlaStore {
         return
       } catch {
         if !current() { return }
-        // A cloud project rests after a while unused, and its event stream alone does not wake it
-        // (as a website tab's does not). With the app in front, any other request does: the list.
-        if case OlaError.server(503, _) = error, config?.account == true, isActive { _ = try? await client.sessions() }
+        // A cloud project's computer is off (turned off, or stopped after a while unused). Looking
+        // never turns it on (Bart, Dec 8: "they just have some cached conversation history and turn
+        // on when the user engages by typing"): the conversation as it was at the stop is shown, and
+        // the stream is tried again every few seconds, so it is heard from the moment a request,
+        // here or anywhere else, turns the computer on.
+        if case OlaError.server(503, _) = error, config?.account == true {
+          if !shownOff, (try? await client.sessions(limit: 1)) != nil {
+            await refresh(resync: true)
+            shownOff = true
+            first = false
+          }
+          if shownOff {
+            guard current() else { return }
+            lostTimer?.cancel()
+            lostTimer = nil
+            connection = .open
+            try? await Task.sleep(nanoseconds: 3_000_000_000)
+            continue
+          }
+        }
         let why = (error as? OlaError)?.detail ?? error.localizedDescription
         if case .open = connection {
           // It was open: lost only if it is not back within lostAfter.
@@ -448,6 +481,16 @@ public final class OlaStore {
   /// The projects' names by address (`OlaCloud.names`), kept here so a screen that shows one follows it.
   public var projectNames: [String: String] = OlaCloud.names
 
+  /// The person's role in each project (`OlaCloud.roles`).
+  public var projectRoles: [String: String] = OlaCloud.roles
+
+  /// A cloud project this person can only read (role "viewer"): no request box, as on the website.
+  public var readOnly: Bool { Self.readOnly(config: config, roles: projectRoles) }
+  nonisolated public static func readOnly(config: ServerConfig?, roles: [String: String]) -> Bool {
+    guard config?.account == true, let slug = config?.cloudProject else { return false }
+    return roles[slug] == "viewer"
+  }
+
   /// What the project's one conversation is called: the project's name, as on the website.
   public var projectTitle: String {
     guard let slug = config?.cloudProject else { return "Your project" }
@@ -464,11 +507,15 @@ public final class OlaStore {
   /// What was said before the conversation's loaded turns, oldest first: turns like any other,
   /// from older pages of its session and from the project's older sessions.
   public private(set) var earlier: [Turn] = []
+  /// The session each of `earlier`'s turns is in (a mark on a turn names its session).
+  private var earlierSessions: [String: String] = [:]
   /// More was said before `earlier`.
   public var hasEarlier: Bool { older.map { $0.session != nil || $0.queue?.isEmpty != true } ?? false }
   public private(set) var loadingEarlier = false
   /// Messages a page (opencode serves at most 200). Tests make it small.
-  public var pageSize = 200
+  /// 60, not 200 (Bart, Dec 8: the phone said the earlier part could not be loaded): a page of 200
+  /// messages with their tool output can be megabytes, more than a phone gets in the 20 s a read has.
+  public var pageSize = 60
 
   /// Where the next older part comes from: a session and the cursor to its next older page (nil
   /// for its newest), the messages read but not yet shown (the part of a turn whose request is on
@@ -486,15 +533,16 @@ public final class OlaStore {
 
   private func forgetEarlier() {
     earlier = []
+    earlierSessions = [:]
     older = nil
     windowStart = nil
   }
 
   /// The session list: in a cloud project every page of it, so the conversation reaches back to
   /// the project's first session.
-  func listSessions() async throws -> [SessionInfo] {
+  func listSessions(look: Bool = true) async throws -> [SessionInfo] {
     guard let client else { return [] }
-    return try await client.sessions(pages: oneConversation ? 20 : 1)
+    return try await client.sessions(pages: oneConversation ? 20 : 1, look: look)
   }
 
   /// A cloud project shows the root session used last.
@@ -564,7 +612,7 @@ public final class OlaStore {
           o.carry = []
         }
         let sid = o.session!
-        let page = try await client.messagePage(sid, cursor: o.cursor, limit: pageSize)
+        let page = try await earlierPage(client, sid, cursor: o.cursor)
         let all = o.carry + page.messages
         let fold: [JSON]
         if let next = page.older {
@@ -579,9 +627,12 @@ public final class OlaStore {
           o.carry = []
         }
         added = Conversation.turns(fromMessages: fold, directory: sessions.first { $0.id == sid }?.directory)
+        for t in added { earlierSessions[t.id] = sid }
       }
     } catch {
       if selectedID == main { older = o }
+      // The project's computer is off: the earlier part is inside it, and scrolling does not turn it on.
+      if case OlaError.server(503, _) = error, config?.account == true { return }
       note(error, "The earlier part of the conversation could not be loaded.")
       return
     }
@@ -590,7 +641,23 @@ public final class OlaStore {
     older = o
   }
 
-  // MARK: sessions
+  /// One older page, tried again quietly twice (after 1 s, then 3 s) before the person is told:
+  /// a server restart or a weak signal lasts seconds, and the web app says nothing for those either.
+  private func earlierPage(_ client: OpenCodeClient, _ sid: String, cursor: String?) async throws -> (messages: [JSON], older: String?) {
+    var wait: UInt64 = 1
+    while true {
+      do { return try await client.messagePage(sid, cursor: cursor, limit: pageSize) }
+      catch {
+        if (error as? OlaError) == .unauthorized || wait > 3 || earlierRetryOff { throw error }
+        if case OlaError.server(503, _) = error, config?.account == true { throw error }
+        try? await Task.sleep(nanoseconds: wait * 1_000_000_000)
+        wait *= 3
+      }
+    }
+  }
+  /// Tests that plant a failing read turn the waits off.
+  public var earlierRetryOff = false
+
 
   /// Loads a session's history and any approval waiting in it.
   public func open(_ id: String) async {
@@ -754,7 +821,11 @@ public final class OlaStore {
 
   /// What Bart typed: a slash command, or a request for the engine chosen beside the composer.
   public func send(_ text: String) async {
-    let typed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+    let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+    // A skill word ("/design make a page") is a request in the skill's sentence, sent as any request;
+    // the word alone is not sent (the box keeps it).
+    if let (_, rest) = SkillCommand.parse(trimmed), rest.isEmpty { return }
+    let typed = SkillCommand.expand(trimmed)
     switch SlashCommand.parse(typed) {
     case .unknown:
       problem = Problem(text: "No such command. Type / to see the commands.")
@@ -830,7 +901,8 @@ public final class OlaStore {
       // A cloud project: its one conversation, asked of the server first; a session is made only
       // when the project has none (OLA-598). The website follows the same rule.
       if oneConversation {
-        sessions = try await listSessions()
+        // The person is sending a request: the real list, which turns the project's computer on.
+        sessions = try await listSessions(look: false)
         if let id = projectConversation {
           selectedID = id
           return id
@@ -1069,6 +1141,288 @@ public final class OlaStore {
 
   private var fixtureFiles: [String: Data] = [:]
 
+  /// Every folder of the files list that has been opened, read again (after an upload or a delete).
+  public func reloadFiles() async {
+    await loadFiles("")
+    for key in files.keys where !key.isEmpty { await loadFiles(key) }
+  }
+
+  // MARK: adding and deleting files (the cloud; Dec 8, as the website does)
+
+  /// A file on its way: how much of it has arrived.
+  public struct Uploading: Equatable, Sendable {
+    public var name: String
+    public var sent: Int
+    public var total: Int
+    public init(name: String, sent: Int, total: Int) {
+      self.name = name
+      self.sent = sent
+      self.total = total
+    }
+  }
+  public private(set) var uploading: Uploading?
+  /// The words above the files list after a change ("survey.csv is now on Ola's computer.").
+  public var filesStatus: String?
+  /// What the app server said it did with a file (a zip unpacked, a database added to Data).
+  public private(set) var uploadNotes: [String] = []
+  /// Why a file was not sent or not deleted, in the app server's words.
+  public var filesProblem: String?
+  /// A file whose name is already taken, waiting for the person's yes to replace it.
+  public private(set) var replaceAsk: URL?
+  private var replaceQueue: [URL] = []
+  private var sentNames: [String] = []
+
+  /// Files can be added and deleted here: a cloud project this person may change.
+  public var mayChangeFiles: Bool { config?.account == true && !readOnly }
+
+  private func forgetFileWork() {
+    uploading = nil
+    filesStatus = nil
+    uploadNotes = []
+    filesProblem = nil
+    replaceAsk = nil
+    replaceQueue = []
+    wrongMarks = []
+    wrongAsked = []
+    // Another project: its own list and settings, read when shown.
+    made = nil
+    site = nil
+    madeProblem = nil
+    projectSettings = nil
+    settingsProblem = nil
+  }
+
+  /// "Add files": each chosen file sent to the project, one after another, a big one in pieces. A
+  /// name already there is asked about once the rest are sent (`replaceAsk`).
+  public func upload(_ urls: [URL]) async {
+    guard mayChangeFiles, uploading == nil, !urls.isEmpty else { return }
+    filesProblem = nil
+    filesStatus = nil
+    uploadNotes = []
+    sentNames = []
+    for u in urls {
+      if case .exists = await sendFile(u, replace: false) { replaceQueue.append(u) }
+    }
+    await afterSending()
+  }
+
+  /// The answer to "Replace it with this one?": yes sends it again over the old one; either way the
+  /// next file waiting is asked about.
+  public func answerReplace(_ yes: Bool) async {
+    guard let u = replaceAsk else { return }
+    replaceAsk = nil
+    if yes { _ = await sendFile(u, replace: true) }
+    await afterSending()
+  }
+
+  private func afterSending() async {
+    if replaceQueue.isEmpty {
+      if let s = CloudFiles.sent(sentNames) { filesStatus = s }
+    } else {
+      replaceAsk = replaceQueue.removeFirst()
+    }
+    await reloadFiles()
+    await loadFileTimes()
+  }
+
+  enum Sent { case sent, exists, failed }
+
+  private func sendFile(_ url: URL, replace: Bool) async -> Sent {
+    guard let client else { return .failed }
+    let name = url.lastPathComponent
+    let scoped = url.startAccessingSecurityScopedResource()
+    defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+    let values = try? url.resourceValues(forKeys: [.fileSizeKey, .isDirectoryKey])
+    if values?.isDirectory == true {
+      filesProblem = CloudFiles.notSent(name, "It is a folder. Add the files in it.")
+      return .failed
+    }
+    let size = values?.fileSize ?? 0
+    filesStatus = CloudFiles.sending(name)
+    uploading = Uploading(name: name, sent: 0, total: size)
+    defer { uploading = nil }
+    do {
+      let r: JSON
+      if CloudFiles.goesInPieces(name: name, size: size) {
+        let handle = try FileHandle(forReadingFrom: url)
+        defer { try? handle.close() }
+        r = try await client.uploadInPieces(name: name, size: size, replace: replace, read: { offset, length in
+          try handle.seek(toOffset: UInt64(offset))
+          return try handle.read(upToCount: length) ?? Data()
+        }, progress: { [weak self] n in Task { @MainActor in if self?.uploading?.name == name { self?.uploading?.sent = n } } })
+      } else {
+        r = try await client.upload(name: name, data: try Data(contentsOf: url), replace: replace)
+      }
+      sentNames.append(name)
+      if let n = CloudFiles.note(r) { uploadNotes.append(n) }
+      return .sent
+    } catch is FileExists {
+      return .exists
+    } catch {
+      filesProblem = CloudFiles.notSent(name, CloudFiles.words(error))
+      return .failed
+    }
+  }
+
+  /// Delete, after the person's yes: the file is gone from the project's computer.
+  @discardableResult
+  public func deleteFile(_ path: String) async -> Bool {
+    guard mayChangeFiles, let client else { return false }
+    do {
+      try await client.deleteFile(path)
+      filesStatus = CloudFiles.deleted(path)
+      filesProblem = nil
+      await reloadFiles()
+      return true
+    } catch {
+      filesProblem = CloudFiles.words(error)
+      return false
+    }
+  }
+
+  // MARK: "This was wrong" (OLA-235, as the website's WrongMark)
+
+  /// The turns this person kept as a test, in the conversation on screen.
+  public private(set) var wrongMarks: Set<String> = []
+  private var wrongAsked: Set<String> = []
+
+  /// The session a shown turn is in: an earlier one's own, else the conversation on screen.
+  public func session(of t: Turn) -> String? {
+    if let s = earlierSessions[t.id] { return s }
+    return conversation?.turns.contains { $0.id == t.id } == true ? selectedID : nil
+  }
+
+  /// "This was wrong" goes under this turn.
+  public func offersWrong(_ t: Turn) -> Bool { mayChangeFiles && session(of: t) != nil && WrongWords.offered(t) }
+
+  /// Reads the marks of each session shown that was not read yet (a look).
+  public func loadWrongMarks() async {
+    guard config?.account == true, !readOnly, let client else { return }
+    for s in Set([selectedID].compactMap { $0 } + earlierSessions.values) where !wrongAsked.contains(s) {
+      wrongAsked.insert(s)
+      if let marked = try? await client.wrongMarks(session: s) { wrongMarks.formUnion(marked) }
+    }
+  }
+
+  /// The yes, or Undo. Throws the words to show under the card when it did not reach the app server.
+  public func setWrong(_ t: Turn, marked: Bool, why: String = "") async throws {
+    guard let client, let s = session(of: t) else { throw CloudProblem(WrongWords.failed) }
+    do {
+      if marked { try await client.markWrong(session: s, turn: t.id, why: why.trimmingCharacters(in: .whitespacesAndNewlines)) } else { try await client.unmarkWrong(session: s, turn: t.id) }
+    } catch let OlaError.server(_, m) where !m.isEmpty {
+      throw CloudProblem(m)
+    } catch {
+      throw CloudProblem(WrongWords.failed)
+    }
+    if marked { wrongMarks.insert(t.id) } else { wrongMarks.remove(t.id) }
+  }
+
+  // MARK: Made by Ola, Publish and the project's Settings (the cloud; Dec 8, as the website does)
+
+  /// What Ola made, its sources and the links elsewhere; nil until read (or away from the cloud).
+  public private(set) var made: MadeList?
+  /// What of the project is published, and whether this person may publish.
+  public private(set) var site: SiteStatus?
+  /// Why the list could not be read just now.
+  public private(set) var madeProblem: String?
+
+  /// Reads the list and what is published. Both are looks: a project whose computer is off shows
+  /// what it had at the last stop, and stays off.
+  public func loadMade() async {
+    guard live, config?.account == true, let client else { return }
+    do {
+      made = try await client.projectMade()
+      madeProblem = nil
+    } catch {
+      if made == nil { madeProblem = CloudFiles.words(error) }
+    }
+    if let s = try? await client.siteStatus() { site = s }
+  }
+
+  /// The app server's look at what a publish yes would put online (the website's sheet asks it the
+  /// same): `whole` asks for the page's whole folder. Throws the app server's sentence.
+  public func sitePlan(page: String, whole: Bool) async throws -> SitePlan {
+    guard let client else { throw CloudProblem(PublishWords.failed) }
+    let sel: JSON = whole ? ["folder": .string(PublishWords.folder(of: page) ?? "")] : ["page": .string(page)]
+    do {
+      guard let plan = SitePlan.from(try await client.sitePreview(sel), selection: sel) else { throw CloudProblem(PublishWords.failed) }
+      return plan
+    } catch let e as CloudProblem {
+      throw e
+    } catch {
+      throw CloudProblem(CloudFiles.words(error))
+    }
+  }
+
+  /// The owner's yes for exactly that list. What is published is read again.
+  public func publishSite(_ plan: SitePlan) async throws -> SiteDone {
+    guard let client else { throw CloudProblem(PublishWords.failed) }
+    do {
+      let d = try await client.publishSite(plan)
+      if let s = try? await client.siteStatus() { site = s }
+      return d
+    } catch {
+      throw CloudProblem(CloudFiles.words(error))
+    }
+  }
+
+  /// Unpublish, after the person's second yes.
+  public func unpublishSite() async throws {
+    guard let client else { throw CloudProblem(PublishWords.failed) }
+    do {
+      try await client.unpublishSite()
+      if let s = try? await client.siteStatus() { site = s }
+    } catch {
+      throw CloudProblem(CloudFiles.words(error))
+    }
+  }
+
+  /// The cloud project's Settings, as the website's page shows them; nil until read.
+  public private(set) var projectSettings: ProjectSettings?
+  /// Why a change or the read did not work, in the app server's words or the website's.
+  public var settingsProblem: String?
+  /// A fallback switch changed: the app refreshes what its box offers.
+  public var onProjectSettingsChanged: (() -> Void)?
+
+  public func loadProjectSettings() async {
+    guard live, config?.account == true, let client else { return }
+    do {
+      projectSettings = try await client.projectSettings()
+      if settingsProblem == SettingsWords.failed { settingsProblem = nil }
+    } catch {
+      if projectSettings == nil { settingsProblem = CloudFiles.words(error) }
+    }
+  }
+
+  /// One change, then the settings read again (the website's `act`).
+  private func changeSetting(_ f: (OpenCodeClient) async throws -> Void) async {
+    guard let client else { return }
+    settingsProblem = nil
+    do {
+      try await f(client)
+    } catch OlaError.server(_, let m) where !m.isEmpty {
+      settingsProblem = m
+    } catch {
+      settingsProblem = SettingsWords.failed
+    }
+    await loadProjectSettings()
+    onProjectSettingsChanged?()
+  }
+
+  /// A fallback switch; turning one on follows the person's yes to its consent.
+  public func setCloudFallback(_ f: Fallback, on: Bool) async { await changeSetting { try await $0.setFallback(f, on: on) } }
+  public func setStretch(_ m: StretchMode) async { await changeSetting { try await $0.setStretch(m) } }
+  public func setStretchTo(_ f: Fallback) async { await changeSetting { try await $0.setStretch(to: f) } }
+  public func setWebAlways(_ on: Bool) async { await changeSetting { try await $0.setWebAlways(on) } }
+
+  /// A fixture store only: the list, what is published and the settings, for screenshots.
+  public func previewMade(_ list: MadeList?, site: SiteStatus? = nil, settings: ProjectSettings? = nil) {
+    guard !live else { return }
+    made = list
+    self.site = site
+    projectSettings = settings
+  }
+
   public func loadMadeBy() async {
     guard let madeBy else { return }
     var out: [String: MadeByEntry] = [:]
@@ -1123,10 +1477,17 @@ public final class OlaStore {
     if let t = try? await client.madeFileTimes() { fileTimes = t }
   }
 
-  public func read(_ path: String) async throws -> Data {
+  public func read(_ path: String, look: Bool = false) async throws -> Data {
     if let d = fixtureFiles[path] { return d }
     guard let client else { throw OlaError.unreachable("not connected") }
-    return try await client.read(path)
+    return try await client.read(path, look: look)
+  }
+
+  /// A page's `ola/ai/` call from the page view (`OpenCodeClient.pageAI`): the app server's answer in a
+  /// cloud project; a plain refusal for a project on this Mac, or when nothing is connected.
+  public func pageAI(_ body: Data, search: Bool = false) async -> PageAIReply {
+    guard let client else { return search ? .searchFailed : .failed }
+    return await client.pageAI(body, search: search) ?? (search ? .searchNotHere : .notHere)
   }
 
   /// Open on a page in a cloud project (OLA-579): its own address on the apps domain, a one-time

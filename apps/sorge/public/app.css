@@ -1,0 +1,295 @@
+/* Hannelore (named Sorge until 2026-12-08). US superpower, circa 1990, taken from two real things of the period:
+   - Air Force One's livery (Loewy): white, a dark navy, one clear lighter blue; the name in widely spaced Caslon
+     capitals. That gives the navy bar, the wordmark, the Caslon of every heading and line of text.
+   - The documents themselves: memoranda of conversation and cables were typed. So what is quoted from a document,
+     and the reader, are set in Courier Prime, with the memo's own PARTICIPANTS / DATE blocks and wide margins.
+   The clear blue marks what is quoted from a document (as a highlighter would); red only for an error.
+   Structure comes from spacing and type size, not boxes. Spacing is on an 8 px grid. */
+@font-face { font-family: 'Caslon'; src: url(fonts/libre-caslon-text-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: 'Caslon'; src: url(fonts/libre-caslon-text-latin-400-italic.woff2) format('woff2'); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: 'Caslon'; src: url(fonts/libre-caslon-text-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: 'Typed'; src: url(fonts/courier-prime-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: 'Typed'; src: url(fonts/courier-prime-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-style: normal; font-display: swap }
+
+:root {
+  --navy: #14284b;        /* white on it 14:1 */
+  --blue: #2f73b5;        /* the livery's clear blue; 4.9:1 on white */
+  --mark: #cde2f6;        /* the clear blue as a highlighter; navy on it 11:1 */
+  --ink: #18202e;
+  --grey: #5b6474;        /* 5.8:1 on white */
+  --rule: #dfe3ea;
+  --field: #b9c1cd;
+  --hover: #f1f4f8;
+  --onnavy: #b8c5da;      /* secondary text on navy, 7.9:1 */
+  --red: #c8001e;
+  --head: 64px;
+  --side: 304px;
+  --measure: 704px;
+}
+* { box-sizing: border-box }
+html, body { margin: 0; height: 100%; background: #fff; color: var(--ink) }
+body { font: 400 16px/1.6 'Caslon', Georgia, serif; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100% }
+#app { height: 100dvh; display: flex; flex-direction: column }
+a { color: var(--blue) }
+button, input, textarea { font: inherit; color: inherit }
+button { cursor: pointer }
+h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.2; color: var(--navy) }
+p { margin: 0 }
+code, pre { font-family: 'Typed', ui-monospace, monospace; font-size: 14px }
+/* the name, as on the side of the aeroplane */
+.word { text-transform: uppercase; letter-spacing: .34em; margin-right: -.34em; font-weight: 400 }
+
+/* ---------- buttons and fields ---------- */
+.btn { display: inline-block; border: 1px solid var(--navy); background: var(--navy); color: #fff; border-radius: 2px;
+  height: 40px; padding: 0 20px; line-height: 38px; white-space: nowrap; letter-spacing: .02em }
+.btn:disabled { opacity: .45; cursor: default }
+.btn.second { background: #fff; color: var(--navy) }
+.link { border: 0; background: none; padding: 0; color: var(--grey); text-decoration: none }
+.link:hover { color: var(--navy) }
+input[type=text], input[type=password], input[type=search], textarea {
+  width: 100%; border: 1px solid var(--field); border-radius: 2px; background: #fff; padding: 8px 12px; outline: none; color: var(--ink) }
+input:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue) }
+.err { color: var(--red); font-size: 15px }
+.err:empty { display: none }
+.muted { color: var(--grey) }
+
+/* ---------- sign-in: the navy of the livery, the name large ---------- */
+.signin { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px; background: var(--navy); color: #fff }
+.signin form { width: 100%; max-width: 320px; display: flex; flex-direction: column; gap: 16px; margin-top: -8vh }
+/* nine spaced capitals at 32 px are about 300 px: the width of the form */
+.signin h1 { color: #fff; font-size: 32px; text-align: center; margin-bottom: 32px }
+.signin label { display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: var(--onnavy) }
+.signin input { height: 44px; font-size: 16px; border-color: #fff }
+.signin input:focus { box-shadow: 0 0 0 2px #7fb2e3 }
+.signin .btn { height: 44px; line-height: 42px; margin-top: 8px; background: #fff; color: var(--navy); border-color: #fff }
+.signin .err { color: #ffb4ba }
+
+/* ---------- top bar: 64 px of navy ---------- */
+.top { flex: none; height: calc(var(--head) + env(safe-area-inset-top)); padding: env(safe-area-inset-top) max(32px, env(safe-area-inset-right)) 0 max(32px, env(safe-area-inset-left));
+  display: flex; align-items: center; gap: 24px; background: var(--navy); color: #fff }
+.top .name { font-size: 20px; color: #fff; text-decoration: none; margin-right: auto }
+.top nav { display: flex; align-items: center; gap: 28px; font-size: 16px }
+.top nav a, .top nav button { color: var(--onnavy); text-decoration: none; border: 0; background: none; padding: 0 }
+.top nav a.on { color: #fff }
+.top nav a:hover, .top nav button:hover { color: #fff }
+.top .me { color: var(--onnavy); font-style: italic }
+.top .acct { display: contents }
+.top .menu-btn { display: none }
+
+/* ---------- main screen: conversation list | conversation ---------- */
+.chat { flex: 1; min-height: 0; display: grid; grid-template-columns: var(--side) 1fr }
+.side { min-height: 0; overflow-y: auto; border-right: 1px solid var(--rule); padding: 24px 0 calc(24px + env(safe-area-inset-bottom)) }
+.side .new { display: block; margin: 0 16px 16px; padding: 8px 16px; color: var(--blue); text-decoration: none; border-radius: 2px }
+.side .new:hover { background: var(--hover) }
+.side ul { list-style: none; margin: 0; padding: 0 16px }
+.side li a { display: block; padding: 10px 16px; border-radius: 2px; text-decoration: none; color: var(--ink) }
+.side li a:hover { background: var(--hover) }
+.side li a.on { background: #e6ecf4 }
+.side .t { font-size: 15px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+.side .m { font-size: 14px; color: var(--grey); font-style: italic; margin-top: 2px }
+/* the one quiet way to the page about Hannelore Kohl: small, at the foot of the column */
+.side { display: flex; flex-direction: column }
+.side .namesake { margin: auto 32px 0; padding-top: 24px; font-size: 13px; font-style: italic; color: var(--field); text-decoration: none }
+.side .namesake:hover { color: var(--grey) }
+.side .empty { padding: 8px 16px; color: var(--grey) }
+
+.convo { min-height: 0; display: flex; flex-direction: column }
+.thread { flex: 1; min-height: 0; overflow-y: auto; padding: 48px 40px 40px }
+.thread > * { max-width: var(--measure); margin-left: auto; margin-right: auto }
+.meta { display: flex; gap: 16px; font-size: 15px; color: var(--grey); font-style: italic; margin-bottom: 32px }
+.meta .link { font-style: normal }
+.confirm { display: inline-flex; gap: 12px; align-items: center; color: var(--ink); font-style: normal }
+.confirm button { border: 0; background: none; padding: 0; color: var(--grey) }
+.confirm button.yes { color: var(--red) }
+.intro { font-size: 22px; color: var(--navy); line-height: 1.35 }
+
+.turn + .turn { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--rule) }
+.q .who { font-size: 15px; color: var(--grey); font-style: italic; margin-bottom: 4px }
+.q .qtext { font-size: 22px; line-height: 1.4; color: var(--navy); white-space: pre-wrap; overflow-wrap: anywhere }
+.a { margin-top: 24px; min-width: 0; overflow-wrap: anywhere }
+.a > * + * { margin-top: 16px }
+.steps { overflow-wrap: anywhere; font-size: 15px; color: var(--grey); font-style: italic; display: flex; flex-direction: column; gap: 4px }
+.step .res::before { content: ' · ' }
+.step .res:empty::before { content: none }
+.step.bad .res { color: var(--red) }
+.step details { margin-top: 4px; font-style: normal }
+.step summary { cursor: pointer; display: inline; list-style: none }
+.step summary::-webkit-details-marker { display: none }
+.step pre { white-space: pre-wrap; color: var(--ink); margin: 4px 0 0; overflow-wrap: anywhere }
+.working { font-size: 15px; color: var(--grey); font-style: italic; margin-top: 16px }
+.note-err { color: var(--red); font-size: 15px }
+.note-stop { color: var(--grey); font-size: 15px; font-style: italic }
+
+/* answers */
+.md { font-size: 17px; line-height: 1.65; overflow-wrap: anywhere }
+.md > * + * { margin-top: 14px }
+.md h1, .md h2, .md h3 { font-size: 20px; margin-top: 28px }
+.md ul, .md ol { padding-left: 24px; margin-bottom: 0 }
+.md li + li { margin-top: 6px }
+.md a { text-underline-offset: 3px; text-decoration-thickness: 1px }
+.md strong { font-weight: 700 }
+/* a passage quoted from a document is set as typed, as the original was */
+.md blockquote { margin: 24px 0; font: 400 15px/1.75 'Typed', ui-monospace, monospace }
+.md blockquote a.cite { display: block; margin-top: 6px; font: italic 400 15px/1.5 'Caslon', Georgia, serif; color: var(--blue); text-decoration: none }
+.md blockquote a.cite:hover { text-decoration: underline }
+mark { background: var(--mark); color: var(--navy); padding: 2px 0; -webkit-box-decoration-break: clone; box-decoration-break: clone }
+.md table { border-collapse: collapse; font-size: 15px; display: block; overflow-x: auto }
+.md th, .md td { text-align: left; padding: 6px 16px 6px 0; border-bottom: 1px solid var(--rule); vertical-align: top }
+.md th { font-weight: 700; color: var(--navy) }
+.md pre { white-space: pre-wrap }
+
+/* the question box */
+.composer { flex: none; border-top: 1px solid var(--rule); padding: 16px 40px calc(16px + env(safe-area-inset-bottom)) }
+.composer form { max-width: var(--measure); margin: 0 auto; display: flex; gap: 8px; align-items: flex-end }
+.composer textarea { resize: none; min-height: 40px; max-height: 200px; line-height: 22px; display: block; font-size: 16px }
+.composer .err { max-width: var(--measure); margin: 8px auto 0 }
+
+/* ---------- library and reader: one scrolling column ---------- */
+.page { position: relative; flex: 1; min-height: 0; overflow-y: auto; padding: 48px max(40px, env(safe-area-inset-right)) calc(72px + env(safe-area-inset-bottom)) max(40px, env(safe-area-inset-left)) }
+.page > * { max-width: 880px; margin-left: auto; margin-right: auto }
+.page h1 { font-size: 40px }
+.page h2 { font-size: 24px; margin-top: 56px }
+.docs-head { display: flex; align-items: baseline; gap: 24px; margin-top: 40px }
+.page .docs-head h2 { margin: 0 }
+.docs-head input { max-width: 320px; margin-left: auto; height: 40px; font-size: 16px }
+.docs-head select { margin-left: auto; height: 40px; font: inherit; font-size: 16px; color: var(--ink); background: #fff;
+  border: 1px solid var(--field); border-radius: 2px; padding: 0 8px }
+.docs-head select + input, .docs-head select + select { margin-left: 0 }
+.docs-head { flex-wrap: wrap; row-gap: 16px }
+.page .docs-head h2 { flex: 1 0 100% }
+.docs-head select { min-width: 0; max-width: 320px; flex: 0 1 auto; margin-left: 0; padding-right: 28px; text-overflow: ellipsis }
+.docs-head input { flex: 1 1 200px; margin-left: 0; max-width: none }
+.side .out { display: none }
+.docs td.co { color: var(--grey); font-size: 15px }
+.empty-docs { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--navy); color: var(--grey); font-style: italic }
+table.docs { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 16px }
+.docs th { text-align: left; font-weight: 400; font-style: italic; color: var(--grey); font-size: 15px; padding: 8px 16px 8px 0; border-bottom: 1px solid var(--navy) }
+.docs td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top }
+.docs tr.row { cursor: pointer }
+.docs tr.row:hover td { background: var(--hover) }
+.docs td.date { white-space: nowrap; width: 128px; font-family: 'Typed', ui-monospace, monospace; font-size: 14px; padding-top: 14px }
+.docs .sub { display: none; color: var(--grey); font-size: 14px; font-style: italic }
+.docs a { text-decoration: none; color: var(--navy) }
+
+/* not online: one entry per box or folder; its status on the right */
+.offline { list-style: none; padding: 0; margin: 16px auto 0 }
+.offline li { display: grid; grid-template-columns: 1fr 120px; column-gap: 32px; padding: 16px 0; border-bottom: 1px solid var(--rule) }
+.offline li:first-child { border-top: 1px solid var(--navy) }
+.offline li > div { grid-column: 1 }
+.offline .ow { font-size: 17px; color: var(--navy) }
+.offline .oc { font-family: 'Typed', ui-monospace, monospace; font-size: 14px; margin-top: 4px }
+.offline .op, .offline .oh { color: var(--grey); font-size: 15px }
+.offline .op { font-style: italic }
+.offline .ob { color: var(--grey); font-size: 15px }
+.offline .os { grid-column: 2 !important; grid-row: 1; text-align: right; color: var(--grey); font-style: italic; font-size: 15px }
+/* the way to the Sources page, at the foot of the Library */
+.where { margin-top: 56px }
+.where a { text-decoration: none }
+.where a:hover { text-decoration: underline }
+
+/* ---------- sources: an index of names, then one entry per source as a list of terms ---------- */
+.src-index { list-style: none; padding: 0; margin: 32px auto 0 }
+.src-index li { display: flex; align-items: baseline; gap: 24px; padding: 8px 0; border-bottom: 1px solid var(--rule) }
+.src-index li:first-child { border-top: 1px solid var(--navy) }
+.src-index a { color: var(--navy); text-decoration: none; margin-right: auto }
+.src-index a:hover { text-decoration: underline }
+.src-index span { color: var(--grey); font-size: 15px; font-style: italic; white-space: nowrap }
+.src { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--navy) }
+.page .src h2 { margin: 0; font-size: 28px }
+.src-where { margin-top: 4px; color: var(--grey); font-style: italic; font-size: 15px }
+.src-where a { font-style: normal; text-decoration: none }
+.src-where a:hover { text-decoration: underline }
+.src dl { margin: 24px 0 0; display: grid; grid-template-columns: 176px 1fr; gap: 16px 32px }
+.src dt { color: var(--grey); font-style: italic; font-size: 15px; padding-top: 2px }
+.src dd { margin: 0; font-size: 17px; line-height: 1.6; max-width: 640px }
+.src dd p + p { margin-top: 8px }
+.src dd a { text-decoration: none }
+.src dd a:hover { text-decoration: underline }
+.src .complete { color: var(--navy) }
+/* leads: the Sources layout, then each source's documents as a dated list (date 176 + gap 32, the dl's columns) */
+.src-total { margin: 4px 0 24px; color: var(--grey) }
+.lead-intro { margin-top: 8px; color: var(--grey); font-style: italic }
+.lead-docs { list-style: none; padding: 0; margin: 32px 0 0 }
+.lead-docs li { display: grid; grid-template-columns: 176px 1fr; gap: 0 32px; padding: 12px 0; border-top: 1px solid var(--rule) }
+.lead-docs .lead-date { color: var(--grey); font-size: 15px; padding-top: 2px }
+.lead-docs div { max-width: 640px; font-size: 17px; line-height: 1.5 }
+.lead-docs a { text-decoration: none }
+.lead-docs a:hover { text-decoration: underline }
+.lead-docs p { margin: 4px 0 0; font-size: 15px; line-height: 1.5 }
+.lead-docs .lead-meta { color: var(--grey); font-style: italic }
+.lead-docs .lead-meta:empty { display: none }
+@media (max-width: 860px) { .lead-docs li { grid-template-columns: 1fr } }
+
+/* the reader: a typed page, wide margins, the memo's own heading block */
+.reader > * { max-width: 720px }
+.reader .back { text-decoration: none; font-size: 15px; display: block }
+.reader h1 { margin-top: 24px; font-size: 32px; line-height: 1.25 }
+.memo { margin-top: 32px; padding: 24px 0; border-top: 1px solid var(--navy); border-bottom: 1px solid var(--rule);
+  font: 400 15px/1.7 'Typed', ui-monospace, monospace; display: grid; grid-template-columns: 17ch 1fr; gap: 4px 0 }
+.memo dt { margin: 0 }
+.memo dd { margin: 0; overflow-wrap: anywhere }
+.reader .pdf { display: inline-block; margin-top: 16px; text-decoration: none }
+.reader .pdf:hover { text-decoration: underline }
+.reader .pg { margin-top: 48px }
+/* the page number centered; on a page not in English, the English / Original switch at the right of the same line */
+.reader .pg-h { position: relative; margin: 0 0 24px; min-height: 24px }
+.reader .pg h2 { font: 400 15px/24px 'Typed', ui-monospace, monospace; color: var(--grey); text-align: center; margin: 0 }
+.reader .pg .lang { position: absolute; right: 0; top: 0; height: 24px; line-height: 24px; font-size: 15px; color: var(--blue) }
+.reader .pg .lang:hover { color: var(--navy); text-decoration: underline }
+.reader .pg .lang:disabled { color: var(--grey); text-decoration: none; cursor: default }
+.reader .pg-err { margin: -16px 0 16px; text-align: right; font-size: 15px }
+/* the English of a page is ours, not the typed original: set in the text face */
+.reader .pg .tx[lang=en] { font: 400 17px/1.7 'Caslon', Georgia, serif }
+/* the summary in English, above the pages: ours too, in the text face */
+.reader .summary { margin-top: 40px }
+.reader .summary h2 { font-size: 20px; margin: 0 0 8px }
+.reader .summary p { font-size: 17px; line-height: 1.65 }
+.reader .pg .tx { font: 400 15px/1.75 'Typed', ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere }
+
+/* ---------- phone: one column; the conversation list is its own view ---------- */
+@media (max-width: 860px) {
+  .top { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); gap: 16px; height: calc(56px + env(safe-area-inset-top)) }
+  /* the four sections and the account do not fit beside the name: they open from Menu, as a panel under the bar */
+  .top { position: relative; z-index: 20 }
+  .top .name { font-size: 15px; letter-spacing: .24em; margin-right: auto }
+  .top .menu-btn { display: block; height: 44px; padding: 0 0 0 16px; border: 0; background: none; color: #fff; font-size: 16px }
+  .top nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--navy); padding: 0 max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left)); font-size: 20px;
+    border-top: 1px solid rgba(255,255,255,.14); box-shadow: 0 12px 24px rgba(20,40,75,.25) }
+  .top.open nav { display: flex }
+  .top nav a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.1) }
+  .top .acct { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; font-size: 16px }
+  .chat { grid-template-columns: 1fr }
+  .side { display: none; border-right: 0 }
+  .chat.list .side { display: block }
+  .chat.list .convo { display: none }
+  .side ul { padding: 0 8px }
+  .side .new { margin: 0 8px 8px }
+  .thread { padding: 24px 16px }
+  .intro { font-size: 20px }
+  .q .qtext { font-size: 20px }
+  .composer { padding: 12px 16px calc(12px + env(safe-area-inset-bottom)) }
+  .page { padding: 32px max(16px, env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)) }
+  .page h1 { font-size: 32px }
+  .page h2 { margin-top: 40px }
+  .offline li { grid-template-columns: 1fr auto; column-gap: 16px }
+  .docs-head { flex-wrap: wrap; gap: 12px; margin-top: 40px }
+  .docs-head input { max-width: none; margin-left: 0 }
+  .docs th.ty, .docs th.re, .docs td.ty, .docs td.re, .docs th.co, .docs td.co { display: none }
+  .docs-head select { margin-left: 0; width: 100%; max-width: none }
+  .src { margin-top: 56px }
+  .page .src h2 { font-size: 24px }
+  .src dl { grid-template-columns: 1fr; gap: 0 }
+  .src dt { margin-top: 16px }
+  .src dt:first-child { margin-top: 0 }
+  .src dd { font-size: 16px }
+  .src-index li { gap: 16px }
+  .docs .sub { display: block }
+  .docs td.date { width: 104px; font-size: 13px }
+  .reader h1 { font-size: 24px }
+  .memo { grid-template-columns: 1fr; font-size: 14px }
+  .memo dd { margin-bottom: 8px }
+  .reader .pg .tx { font-size: 14px }
+  .reader .pg .tx[lang=en] { font-size: 16px }
+  .reader .summary p { font-size: 16px }
+}

@@ -1,0 +1,361 @@
+{
+ "name": "back2000-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Starting answer (MRD, 1 Jan 2020) held for 2000. Law in force: Constitución Art 14 originally (enacted 1980, pre-2005): foreigners avecindados >5 years, Art 13 = ciudadanos; Ley 18.700 Arts 60/66 and Ley 18.556 Art 3. MRD's 'No' option does not reflect that noteworthy statutory protection, so this rating is necessarily 'Does Not Apply' with the MRD's choice kept. No practice evidence found for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "The 5-year version of Art 14 (1980) was still in force on 1 Jan 2005 (Ley 20.050, published 26-08-2005, took effect in August 2005). MRD's 'No' option kept; no practice evidence found for 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Post-2005 Art 14 (10-year continuous residency + definitive residency permit, Ley 20.050, 26-08-2005) in force. Ley 20.568 (2012) not yet in force (pre-2012 Ley 18.556 Art 3 in force). MRD's 'No' option kept. Practice: Servicio Electoral/later reporting shows foreigners registered in the electorate (in 2017, 267.116 foreigners registered; 50.752 voted) — that practice is documented for 2017-2020, not 2010; no practice source specifically for 2010 found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.568 (31-01-2012) Art 3 (permanent Registro Electoral including extranjeros) in force. Ley 20.337 (04-04-2009) (sufragio citizen right, Art 15/18) in force. MRD's 'No' option kept. No practice evidence specifically for 2015 found; only later evidence (2017/2020) that migrants were registered and voted, which the MRD's 'Does Not Apply'/answer do not capture."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980), Art. 13",
+     "article": "Art. 13",
+     "role": "cited",
+     "history_read": "version_history",
+     "in_force": "1980-11-19 → today"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980), Art. 14",
+     "article": "Art. 14",
+     "role": "cited",
+     "history_read": "amending_acts",
+     "in_force": "1980-11-19 → 2020 (5-year version); 2005-08-26 → today (10-year version)"
+    },
+    {
+     "instrument": "DFL N° 2 (06-SEP-2017), Art. 66",
+     "article": "Art. 66",
+     "role": "cited",
+     "history_read": "current_text_only",
+     "in_force": "2017-09-06 → today"
+    },
+    {
+     "instrument": "Ley N° 20.568 (31-ENE-2012), Art. 3",
+     "article": "Art. 3",
+     "role": "cited",
+     "history_read": "version_history",
+     "in_force": "2012-01-31 → today"
+    },
+    {
+     "instrument": "Ley N° 18.700 (06-MAY-1988), Art. 60",
+     "article": "Art. 60",
+     "role": "predecessor",
+     "history_read": "current_text_only",
+     "in_force": "2000-01-01 → 2017-09-06"
+    }
+   ],
+   "events": [
+    {
+     "date": "1980-08-11",
+     "instrument": "Constitución Política de la República de Chile (1980)",
+     "article": "Art. 14",
+     "kind": "enacted",
+     "what_changed": "Art 14, as enacted, gave foreigners avecindados >5 years (Art 13 requirements) the right to sufragio 'en los casos y formas que determine la ley'. Pre-2005 text (reconstructed from Ley 20.050 which replaced it).",
+     "url": "https://iura.cl/cpr/14",
+     "passage": null
+    },
+    {
+     "date": "2005-08-26",
+     "instrument": "Ley N° 20.050 (Reforma constitucional)",
+     "article": "Art. 14",
+     "kind": "amended",
+     "what_changed": "Art 14 replaced: 'los extranjeros avecindados en Chile por más de diez años ininterrumpidos' (not cinque), with condition of definitive residencia permit and no exterior exits >90 days per 12 months; also the 'nacionalizados' option for popular offices after 5 years.",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/modificaciones/2422/",
+     "passage": "Los extranjeros avecindados en Chile por más de diez años ininterrumpidos, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley."
+    },
+    {
+     "date": "2012-01-31",
+     "instrument": "Ley N° 20.568 (31-ENE-2012)",
+     "article": "Art. 3",
+     "kind": "amended",
+     "what_changed": "Ley 20.568 created the स्थायी Registro Electoral: the Registro Electoral permanently contains the nómina of chilenos AND extranjeros (>17 years, per Arts 13-14) and the Padrones Electorales are then constituted from it.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1035420",
+     "passage": "Artículo 3°.- Créase un Registro Electoral permanente bajo la dirección del Servicio Electoral... El Registro Electoral contendrá también la nómina de los demás chilenos y extranjeros mayores de 17 años, que cumplan con los requisitos para sufragar establecidos en los artículos 13 y 14 de la Constitución Política de la República."
+    },
+    {
+     "date": "2017-09-06",
+     "instrument": "DFL N° 2 (06-SEP-2017)",
+     "article": "Art. 66",
+     "kind": "replaced",
+     "what_changed": "Ley 18.700 refunded into DFL 2; the 'Son electores' rule moved into Art 66 — 'Son electores... ciudadanos con derecho a sufragio y extranjeros que figuren en los padrones de mesa y que tengan cumplidos dieciocho años de edad el día de la votación' (article body not rendered in this session).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229",
+     "passage": null
+    }
+   ],
+   "repealed_search": "No repeal of any protection for migrants' voting rights between 2000 and 2020; the only dated change (2005) raised, not removed, the time-with-residency requirement. Pre-2005 (5-year) version of Art 14 reconstructed from the 2005 amending act; not directly read.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Casi 380 mil extranjeros pueden votar en el Plebiscito constitucional (Cooperativa.cl, 2020-10-23)",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/constitucion/casi-380-mil-extranjeros-pueden-votar-en-el-plebiscito-constitucional/2020-10-23/214528.html",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating of the 2005 Art 14 amendment (Ley 20.050, D.O. 26-08-2005) and the 2012 Ley 20.568 Art 3 are from official LeyChile pages; the pre-2005 (5-year) text of Art 14 is reconstructed from the 2005 amending act (not directly read). DFL 2 Art 66 and the pre-2017 predecessor Art 60 of Ley 18.700 could not be fully rendered in this session; both marked current_text_only. No rulings found. Practice evidence is limited to one article reporting the 2020 plebiscito (378.829 habilitados; 2017: 267.116 registered, 50.752 voted); nothing found for 2000-2015.",
+   "sources_opened": [
+    {
+     "title": "Ley 20568 — LeyChile (version única 31-ENE-2012)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1035420"
+    },
+    {
+     "title": "Historial de La Ley modifica Art 14 CONSTITUCION (listado)",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/modificaciones/2422/"
+    },
+    {
+     "title": "Constitución chilena — Art 13/14/15 (Justia)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "title": "Constitución — Art 14 (iura.cl)",
+     "url": "https://iura.cl/cpr/14"
+    },
+    {
+     "title": "Decreto 100 (2005) — texto refundido (sufragio/Art 14)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302&idParte=8563487"
+    },
+    {
+     "title": "DFL 2 (2017) — LeyChile TOC",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229"
+    },
+    {
+     "title": "Ley 18700 — LeyChile (Art 66 current text + modification note)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30082"
+    },
+    {
+     "title": "Casi 380 mil extranjeros pueden votar (Cooperativa.cl)",
+     "url": "https://www.cooperativa.cl/noticias/pais/politica/constitucion/casi-380-mil-extranjeros-pueden-votar-en-el-plebiscito-constitucional/2020-10-23/214528.html"
+    },
+    {
+     "title": "Historia de La Ley modifica Artículo 14 — LeyChile",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/modificaciones/2422/aHR0cDovL2hpc3RvcmlhZGVsYWxleS5iY24uY2wvbmMvbGlzdGEtZGUtcmVzdWx0YWRvLWRlLWJ1c3F1ZWRhL2NvbnN0aXR1Y2lvbi8=/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer looks wrong on its own date. National law in the MRD's own cited instruments grants a conditional right to vote: Constitución Arts 13-14, Ley 18.700 (pre-2017 Art 60; post-2017 DFL 2 Art 66: 'Son electores... ciudadanos con derecho a sufragio y extranjeros que figuren en los padrones de mesa y que tengan cumplidos dieciocho años de edad'), Ley 20.568 Art 3 (permanent Registro Electoral including extranjeros). In the 2020 plebiscito, ~378,829 foreigners (10+ years continuous residence + definitive permit) were habilitados, and in 2017 267,116 were registered (50,752 voted). MRD's citation itself describes a statutory right while choosing 'No right to vote in any election' — this conflicts. The correct option for 2020 is at minimum 'Right to vote in local or regional elections' (municipal/plebiscito participation; even national elections to the extent plebiscite election is allowed) and the 'Does Not Apply' implementation does not match recorded practice. Per the task, the starting answer is kept here with that concern noted.",
+   "confidence": "medium",
+   "notes": "2005 reform (Ley 20.050) raised the avecindamiento requirement from 5 to 10 years with definitive residency and ≤90 exterior days/12 months; this is the only substantive dated change between 2000 and 2020, but it does not change the MRD's lowest-option answer. Practice evidence is concentrated in 2017-2020; 2000/2005 have very thin basis."
+  },
+  "q93": {
+   "question_id": 93,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Baseline answer: no right for migrants (foreigners) to stand for election. Constitución Art 13 (citizens opt to popular popular office) + arts 48/50 (diputatos/senadores require 'ciudadano con derecho a sufragio') + Art 113 (gobiernos regionales/concejales require same, pre-2005). No case of a foreign candidate standing in any election 1990-2005 found; MRD's 'No' kept."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000; 2005-08-26 reform (Ley 20.050) is to follow (renumerates regional-government provisions to Art 124). No foreign candidates found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Post-2005 status quo: Arts 13, 48, 50, 124; no foreign candidate in any election; no ruling allowing a foreign candidate; MRD's 'No' kept."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2010; the 2005 reform in force; Ley 20.568 (2012) and 20.337 (2009) do not change eligibility for popular offices. No foreign candidates found; MRD's 'No' kept."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile (1980), Art. 13",
+     "article": "Art. 13",
+     "role": "cited",
+     "history_read": "version_history",
+     "in_force": "1980-11-19 → today"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (1980), Arts. 48 and 50",
+     "article": "Arts. 48, 50",
+     "role": "other_in_force",
+     "history_read": "current_text_only",
+     "in_force": "1980-11-19 → today"
+    },
+    {
+     "instrument": "Constitución Política (Art. 113 → 2005 reform → Art. 124)",
+     "article": "Art. 113 / Art. 124",
+     "role": "other_in_force",
+     "history_read": "current_text_only",
+     "in_force": "1980-11-19 → today (renumbering/eligibility same)"
+    }
+   ],
+   "events": [
+    {
+     "date": "2005-08-26",
+     "instrument": "Ley N° 20.050 (Reforma constitucional)",
+     "article": "Art. 14 text also related; reorganization of regional administration",
+     "kind": "amended",
+     "what_changed": "2005 reform renumbered regional/municipal provisions (Art 113 → Art 124) and kept the eligibility requirement to popular office ('ser ciudadano con derecho a sufragio', Art 13). No textual change granting foreigners eligibility to stand for office.",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/modificaciones/2422/",
+     "passage": null
+    }
+   ],
+   "repealed_search": "No protection for migrants to stand for office between 2000 and 2020 was repealed or narrowed before 2020; the constitutional eligibility conditions for popular office (citizens, with residency in the district) have been unchanged throughout. No earlier text granting a foreign candidate's standing appears.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitution Arts 48/50/124 in force throughout 2000-2020; only the Ley 20.050 (2005-08-26) regional-administration provisions were amended (renumbered; eligibility unchanged). The 2005 reform's effects on regional/municipal provisions and the pre-2005 Art 113 were reconstructed from search/history pages; exact pre-2005 renumbering not fully read. No rulings or migrant-candidate cases found.",
+   "sources_opened": [
+    {
+     "title": "Constitución chilena — Cap. II (Justia)",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/"
+    },
+    {
+     "title": "Historia de La Ley · Constitución · modificaciones (LeyChile)",
+     "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/modificaciones/2422/"
+    },
+    {
+     "title": "Constitución — Art 14 (iura.cl)",
+     "url": "https://iura.cl/cpr/14"
+    },
+    {
+     "title": "DFL 2 (2017) — LeyChile TOC",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "No practice evidence found for stand-for-office; answer low-to-medium confidence driven by absence of any inclusive provision and absence of any foreign candidate in the period. No rulings were found either."
+  }
+ },
+ "meta": {
+  "turns": 36,
+  "calls": 38,
+  "searches": 22,
+  "reads": 16,
+  "out_tokens": 23739,
+  "peak_context": 57853,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 518
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1035420&idParte=9232379&idVersion=2012-01-31",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229",
+   "find": "Artículo 66 | extranjeros | avecindados"
+  },
+  {
+   "url": "https://www.camara.cl/camara/doc/leyes_normas/constitucion.pdf",
+   "find": "Artículo 13 | Artículo 14 | Artículo 15"
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+   "find": "Artículo 13 | Artículo 14 | Artículo 15"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1035420",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/modificaciones/2422/aHR0cDovL2hpc3RvcmlhZGVsYWxleS5iY24uY2wvbmMvbGlzdGEtZGUtcmVzdWx0YWRvLWRlLWJ1c3F1Y2RhL2NvbnN0aXR1Y2lvbi8=/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302&idParte=8563487",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302&idParte=8563487",
+   "find": "Artículo 14 | avecindados"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229&idParte=9836449&idVersion=2024-08-26",
+   "find": "Artículo 66"
+  },
+  {
+   "url": "https://iura.cl/cpr/14",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=30082&idParte=8602250",
+   "find": "Artículo 66"
+  },
+  {
+   "url": "https://tribunalelectoraliquique.cl/wp-content/uploads/2024/01/Ley-18.700-Ley-Organica-Constitucional-sobre-Votaciones-populares-y-escrutinios.pdf",
+   "find": "Artículo 66"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1108229&idParte=xxxx&idVersion=2017-09-06",
+   "find": null
+  },
+  {
+   "url": "https://chile.justia.com/nacionales/leyes-organicas-constitucionales/ley-n-18-700/",
+   "find": null
+  },
+  {
+   "url": "https://www.cooperativa.cl/noticias/pais/politica/constitucion/casi-380-mil-extranjeros-pueden-votar-en-el-plebiscito-constitucional/2020-10-23/214528.html",
+   "find": "extranjeros | votar | plebiscito"
+  }
+ ],
+ "searches": [
+  "Chile Constitución artículo 13 14 nacionalidad voto extranjeros 5 años",
+  "Ley 20.568 Chile comité electoral artículo 3 extranjeros votos",
+  "DFL 2 2017 artículo 66 extranjeros voto elecciones",
+  "Chile Constitución artículo 35 requisitos electores diputados senadores naturalizados extranjeros elegibilidad",
+  "bcn.cl Constitución Política versión historia artículo 14 reformas 2000 2015",
+  "Ley 20.337 artículo 15 18 sufragio inscripción automática texto",
+  "Historia de la Ley Artículo 14 Constitución 2005 20.050 \"extranjeros avecindados\"",
+  "\"Artículo 66\" \"DFL 2\" 2017 votaciones populares extranjeros sufragio",
+  "\"Artículo 66\" \"Son electores\" \"Padrones de mesa\" extranjeros \"18.700\"",
+  "Chile extranjeros votar elecciones nacionales congresos cuál elección Ley 18.700 artículo 66",
+  "Chile extranjeros votar alcaldes concejales municipios no senadores diputados reforma 2005",
+  "\"elecciones municipales\" extranjeros votar Ley 18.556 Art 66 años congreso consejo regional",
+  "Chile extranjeros derecho a voto plebiscito consejos regionales senadores diputados prohibida",
+  "plebiscito 2020 Chile extranjeros votar requisitos Ley 18.700",
+  "\"DFL 2\" 2017 \"Son electores\" \"dieciocho años de edad\" artículo 66",
+  "\"Son electores\" \"18.700\" artículo antiguo",
+  "Chile Constitución artículos 46 47 Diputados Senadores requisitos elegibilidad nacionales ciudadanos naturales",
+  "Chile Constitución artículo consejero regional \"ciudadano con derecho a sufragio\"",
+  "\"Para ser elegido gobernador regional\" Ley 20.050 2005 sustituye",
+  "plebiscito 2020 Chile extranjeros votos registrados cantidad migrantes",
+  "\"Para ser elegido senador se requiere\" \"ciudadano con derecho a sufragio\" mínimo años",
+  "\"Para ser elegido diputado\" \"ciudadano con derecho a sufragio\" Constitución artículo 48"
+ ]
+}

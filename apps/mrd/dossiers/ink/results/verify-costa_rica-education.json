@@ -1,0 +1,106 @@
+{
+ "name": "verify-costa_rica-education",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 125,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes (including irregular migrants)",
+    "protection_reason": "Read the Constitution (art. 19: foreigners have the same individual and social duties and rights as Costa Ricans; art. 78: preschool, general basic and diversified education are compulsory and, in the public system, free and paid for by the Nation, with higher study facilitation for those lacking pecuniary resources). Read the Children and Adolescents Code (Ley 7739): art. 3 applies it to every minor 'without distinction' of nationality or other condition of the child or parents; art. 59 makes free, compulsory education a fundamental right and failure by the State a violation of law; art. 60(a) requires equal conditions of access and continued attendance. Read the MEP regulation (Decreto 40529-MEP, Reglamento de Matrícula y de Traslados, SCIJ ID 84554): art. 5 states every minor has the right to receive free public education, and exercise of that right may never be subject to discrimination on grounds of 'irregular migratory status', being a student coming from abroad, etc.; art. 12(f) confirms the consular card is a valid identity document for enrolling migrant/refugee students with the same procedure as Costa Rican students; art. 13 provides placement testing for students without prior documents. These are all sector-wide, status-blind provisions, so the protection reaches all migrant children, not only regular migrants.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is practice, not just rules: UNICEF/DGME-MEP-PANI (2021) reports >50,000 foreign students enrolled in public schools, over 21,000 with no identity document, and ~2,440 students regularized with a temporary student category; UNHCR's Costa Rica page states requirements for refugee and asylum-seeking children are the same as for nationals; the Defensoría (May 2025) demanded the MEP report on schooling for the deported/migrant children held at CATEM, where 26 minors were still held; Semanario Universidad reports exclusion rates historically ~2x among migrants and anti-xenophobia directives from the MEP. These cover migrant/asylum-seeking children including irregular ones; dropout gaps and a few documented enforcement failures remain, so 'Usually' rather than 'Effectively Always'.",
+    "read": [
+     {
+      "title": "Constitución Política de la República de Costa Rica, arts. 19 and 78",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Código de la Niñez y la Adolescencia, Ley 7739, arts. 3, 59, 60",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC"
+     },
+     {
+      "title": "Decreto Ejecutivo 40529-MEP, Reglamento de Matrícula y de Traslados, arts. 5, 12, 13",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=84554&nValor3=109115&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 127,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+    "protection_reason": "Read the Fundamental Education Law (Ley 2160, 1957) art. 1 (every inhabitant of the Republic has the right to education) and art. 11 (the State shall organise and sponsor adult education), confirmed via SCIJ and SITEAL. Read Constitution art. 19 (foreigners have the same social rights as nationals) and art. 78 (free public general basic and diversified education; facilitation of higher studies for those without pecuniary resources). Read Decreto 40529-MEP arts. 9, 10, 11 and 12: adult-education modalities enrol students aged 15+, and migrant/refugee students enrol via a consular card with the same procedure as Costa Rican students. However, the MEP adult-education guarantee does not extend to degree-level or tertiary education, nor, on documented practice, to public university or INA admissions beyond the asylum-seeker/refugee/regular-document holders: UNHCR's Costa Rica guidance for adult education says INA courses require only >15 years and complete primary (open to asylum seekers and refugees), while public universities (UNA, TEC, UNED, UTN) and private universities require a current migratory document (asylum-seeker card or DIMEX). No statute guarantees migrants equal access to higher/vocational training on the same terms as nationals. The protection is therefore partial: open at the MEP basic adult-school level, conditional on a current document at INA/universities.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is operational guidance rather than a systematic monitoring report: UNHCR's adult-education guidance confirms MEP adult-education enrolment for migrants on the same procedure as nationals, that INA accepts asylum seekers and refugees with only age/primary-school requirements, and that public and private universities require a current migratory document plus a secondary title (with MEP recognition of foreign degrees); the very large asylum backlog (~178,000 pending cases in 2025) means many applicants depend on provisional documents. This evidence is about migrant/asylum-seeking adults, not irregular migrants as a separate group, and there is no systematic exclusion-rate data for irregular adults, so confidence is medium-low. Given partially-open access and document-based restrictions, 'Sometimes' is the fair rating.",
+    "read": [
+     {
+      "title": "Ley Fundamental de Educación, Ley 2160 (arts. 1, 11), SCIJ ID 31427",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=31427&nValor3=109849&strTipM=TC"
+     },
+     {
+      "title": "Decreto Ejecutivo 40529-MEP, Reglamento de Matrícula y de Traslados, arts. 9, 10, 11, 12",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=84554&nValor3=109115&strTipM=TC"
+     },
+     {
+      "title": "UNHCR Ayuda Costa Rica — Educación para personas adultas",
+      "url": "https://help.unhcr.org/costarica/educacion-para-personas-adultas"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 10,
+  "searches": 3,
+  "reads": 7,
+  "out_tokens": 3948,
+  "peak_context": 27635,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 70
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 78"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 3 | Artículo 59 | Artículo 60"
+  },
+  {
+   "url": "https://recursos.mep.go.cr/2023/matricula_preescolar2024/doc/reglamento2023.pdf",
+   "find": "Artículo 5 | Artículo 12 | Artículo 13"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=84554&nValor3=109115&strTipM=TC",
+   "find": "Artículo 5 | Artículo 12 | Artículo 13"
+  },
+  {
+   "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/ley_2160-1957.pdf",
+   "find": "Artículo 1 | Artículo 11"
+  },
+  {
+   "url": "https://help.unhcr.org/costarica/?p=2369",
+   "find": "education"
+  },
+  {
+   "url": "https://help.unhcr.org/costarica/educacion-para-personas-adultas",
+   "find": "requisitos | educación | adulta | INA | migrante"
+  }
+ ],
+ "searches": [
+  "Decreto Ejecutivo 40529-MEP Reglamento de Matrícula y de Traslados de los Estudiantes artículo 5 matrícula extranjera",
+  "Costa Rica INA educación adultos extranjeros requisito estatus migratorio",
+  "\"Ley 2160\" \"educación\" artículo 1 \"derecho a la educación\" artículo 11 adultas Costa Rica texto"
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "name": "back2000-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (Ley Videla) was in force. Its articles 37-39 allowed expulsion, including immediate expulsion under art. 39 'ante la sola constatación del hecho' (on the mere finding of the fact), and art. 25 made territorial asylum a discretionary ministerial grant. None of the text shown requires anyone to be told that asylum may be available. No practice evidence is needed because there is no protection."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871, in force from its publication on 21-01-2004, replaced Ley 22.439. Its expulsion and appeal provisions (arts. 61-62, 66, 70, 74 ff.) contain no duty to tell a person about asylum before expelling them or refusing entry. There was still no refugee statute."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 26.165 (2006) arts. 7-8 bar the return of refugees and asylum seekers whose cases are pending and give them procedural guarantees. The text shown imposes no duty to tell people at the border or in expulsion proceedings that asylum is available. Ley 25.871 was unchanged on this point."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same provisions as in 2010, with no amendment touching this point. DNU 70/2017 came later (2017) and added no such duty either."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "Arts. 61, 62, 66, 70, 74",
+     "kind": "replaced",
+     "what_changed": "A new migration regime replaced the Ley Videla. It sets rules on expulsion and review but, in the text shown, no duty to advise anyone that asylum is available. It does not change the answer.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P4",
+      "P7"
+     ]
+    },
+    {
+     "date": "2006-12-01",
+     "instrument": "Ley 26.165 General de Reconocimiento y Protección al Refugiado",
+     "article": "Arts. 7-8",
+     "kind": "new_instrument",
+     "what_changed": "Bars expelling or returning refugees and asylum seekers with pending cases. It contains no duty to inform people that asylum is available, so the answer stays No. The date is the publication date given by the researcher; the shown text does not state it.",
+     "relied_on": [
+      "E2",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "None of the texts read (Ley 22.439 arts. 25, 37-39; Ley 25.871 arts. 61-74; Ley 26.165 arts. 7-8) requires a person to be told that asylum may be available before expulsion or refusal of entry. Art. 7 of Ley 26.165 protects people who have already applied ('solicitante de asilo cuyo procedimiento ... esté todavía pendiente'); it does not require anyone to be informed. No protection existed between 2000 and 2020, so none was repealed, and the answer is No throughout.",
+   "packet": "thin",
+   "missing": "The full text of Ley 26.165 (especially its border and procedure provisions, arts. 31-50), Decreto 616/2010 (regulations of Ley 25.871) and the Ley 22.439 regulations (Decreto 1023/94), to confirm that none of them requires advice on asylum at the border or before expulsion. Only excerpts were shown.",
+   "confidence": "medium"
+  },
+  "q57": {
+   "question_id": 57,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 art. 37 allowed expulsion 'con destino a su país de origen, nacionalidad, procedencia, o a otro que lo admitiera' (to the country of origin, nationality or provenance, or another that would admit them). Nothing barred sending a person to a country that might send them on. There was no refugee statute."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 (in force 21-01-2004) contains no ban on expulsion to a country where the person risks onward refoulement. Ley 26.165 had not yet been enacted."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "From 2006, Ley 26.165 art. 8 lets an expelled refugee be sent only to a State that guarantees 'su protección contra la expulsión, devolución o extradición' (their protection against expulsion, return or extradition). This covers refugees only, not migrants generally. The starting answer (No in 2020) rests on the same unchanged text, so this date is coded No to match."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2010. Ley 26.165 art. 8 was unchanged and protects refugees only; there is no general ban for migrants in Ley 25.871. No practice evidence was found."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2006-12-01",
+     "instrument": "Ley 26.165 General de Reconocimiento y Protección al Refugiado",
+     "article": "Art. 8, third paragraph",
+     "kind": "new_instrument",
+     "what_changed": "Before this law nothing barred chain refoulement. After it, an expelled refugee may be sent only to a State that protects them against further expulsion, return or extradition. It covers refugees and asylum seekers only, not migrants generally. The date is the publication date given by the researcher.",
+     "relied_on": [
+      "E1",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Ley 26.165 art. 8: 'sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice ... su protección contra la expulsión, devolución o extradición' (the expulsion may be carried out only to a State that guarantees protection against expulsion, return or extradition). This applies only to refugees. Ley 22.439 art. 37 and Ley 25.871 have no equivalent for migrants generally. Concern about the starting answer: art. 8 has stood unchanged since 2006, yet the MRD coded No for 2020 and Yes for 2023 with the same citation. The two cannot both be right, and no event between 2020 and 2023 explains the difference. I kept the 2020 No and applied it consistently to 2010 and 2015.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q59": {
+   "question_id": 59,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Under Ley 22.439, expulsion was an administrative decision of the migration authority on grounds the law set out. Art. 37 covers an illegal entry or stay found by the authority ('al constatar la ilegalidad del ingreso o permanencia'); art. 38 covers violation of the law. Art. 39, however, allowed immediate expulsion 'ante la sola constatación del hecho' (on the mere finding of the fact). The version read is the original text; I found no amendments up to 2000. No practice evidence from this period was shown, so the rating is inferred from the law's summary powers."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (in force 21-01-2004) art. 61 requires the authority to order regularisation first, taking account of 'demás condiciones personales y sociales' (other personal and social circumstances). Expulsion is then decreed 'con efecto suspensivo' (with suspensive effect) and reviewed by a judge. Art. 62 sets the grounds for cancelling residence, and art. 66 provides 'Cada caso de expulsión será examinado y decidido individualmente' (each case examined and decided individually). No practice evidence from this period was shown."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The same Ley 25.871 provisions were unchanged; Decreto 616/2010 (May 2010) was not read. No direct practice source was shown for this period, so the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 61, 62 and 66 were unchanged; DNU 70/2017 later changed the grounds and procedure. As practice: the preamble of DNU 70/2017 describes expulsion proceedings taking about 400 working days and up to seven years. Infobae (2017) reports official figures of only two crime-related deportations in 2015. Both suggest expulsions followed individual, legally authorised proceedings."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "Arts. 61, 62, 66, 74",
+     "kind": "replaced",
+     "what_changed": "Before, expulsion was by discretionary administrative decision, with immediate expulsion allowed under art. 39. After, the law requires a prior order to regularise, examination of personal circumstances, a ban on collective expulsion with individual examination of every case, and judicial review with suspensive effect. The protection continues but in a different form.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P4",
+      "P7"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 6 (substituting art. 62 of Ley 25.871); art. 10 (art. 69, summary procedure)",
+     "kind": "amended",
+     "what_changed": "Widened the grounds for cancelling residence, including convictions 'aunque dicha condena no se encuentre firme' (even if not yet final), and created a summary procedure. Expulsion remains an individual decision authorised by law. This falls between the 2015 and 2020 dates and does not change the answer. The date is the B.O. publication date; the shown text does not state entry into force.",
+     "relied_on": [
+      "E2",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "In Ley 25.871 the decisive words are art. 61 ('atendiendo a ... demás condiciones personales y sociales' — taking account of other personal and social circumstances; 'decretará su expulsión con efecto suspensivo' — shall decree expulsion with suspensive effect; review by the judge), art. 62 (listed grounds) and art. 66 ('Cada caso de expulsión será examinado y decidido individualmente'). In Ley 22.439, arts. 37-38 already tied expulsion to individual facts found by the authority under the law, though art. 39 allowed summary expulsion. The answer is therefore Yes throughout, but the protection changed in substance in 2004 and was modified again in 2017.",
+   "packet": "thin",
+   "missing": "Ley 22.439 as amended up to 2000, with its list of amending norms, and its regulations (Decreto 1023/94); Decreto 616/2010; and practice reports on expulsions for 2000-2015 (CELS annual reports, CMW concluding observations 2011, UPR 2008/2012).",
+   "confidence": "low"
+  },
+  "q61": {
+   "question_id": 61,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 22.439 art. 37 provides for an order to leave 'en el plazo perentorio que fije' (within the deadline set) before expulsion, and the researcher reports an appeals chapter (arts. 73-78). That chapter's text was not shown, and art. 39 allowed immediate expulsion with no hearing. The answer carries over the starting answer because no text shows that review was absent. There is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (in force 21-01-2004) art. 61 requires an order to regularise before expulsion; the expulsion takes effect with suspensive effect and is reviewed by a judge. Art. 74 provides 'la revisión en sede administrativa y judicial' (administrative and judicial review) of final decisions of the Dirección Nacional de Migraciones. No practice evidence from this period was shown."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The same Ley 25.871 provisions were unchanged; Decreto 616/2010 was not read. No direct practice source was shown, so the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 61 and 74 ff. were unchanged; the shorter deadlines of DNU 70/2017 came later. As practice: the DNU 70/2017 preamble says appeal procedures ran about 400 working days and up to seven years, and Infobae reports two crime-related deportations in 2015. Both show the review was used and suspended removal."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "Arts. 61, 74 ff.",
+     "kind": "replaced",
+     "what_changed": "Replaced the Ley 22.439 regime, which had discretionary orders to leave and immediate expulsion under art. 39. The new law requires a prior order to regularise, gives expulsion suspensive effect with judicial review, and opens administrative and judicial review of expulsion decisions (art. 74).",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P4",
+      "P7"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 10 (art. 69 summary procedure); art. 22 (art. 74 bis); art. 5 (art. 54 notifications)",
+     "kind": "amended",
+     "what_changed": "Created a summary procedure with very short defence periods (three days, per Infobae), treated a person as having abandoned the appeal after more than 60 days outside the country, and let notices count as served by operation of law. This narrowed the right but did not remove it, and it falls after the 2015 date. The date is the B.O. publication date.",
+     "relied_on": [
+      "E2",
+      "P5",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "In Ley 25.871 the decisive words are art. 74 ('procederá la revisión en sede administrativa y judicial' — administrative and judicial review shall proceed) and art. 61 (an order to regularise first, then expulsion 'con efecto suspensivo' with review by a judge). Together they give a chance to contest an expulsion and have it reviewed before removal from 2004 onward. For 2000, Ley 22.439's order to leave with a deadline (art. 37) and its reported appeals chapter support carrying the Yes back, but the appeals text was not read and art. 39 allowed summary expulsion. The 2000 answer is therefore low-confidence.",
+   "packet": "thin",
+   "missing": "Ley 22.439 arts. 72-86 (appeals chapter) as in force in 2000, with any amending norms, and Decreto 1023/94, to see whether appeals suspended expulsion. Also the full Ley 25.871 art. 74 (subsection c), Decreto 616/2010, and practice reports on 2000-2015 expulsion proceedings (CELS, CMW 2011, UPR).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 98,
+  "out_tokens": 10721,
+  "tokens": {
+   "input": 1249,
+   "output": 10721,
+   "cache_read": 47000,
+   "cache_write": 53818
+  },
+  "cost_usd": 0.6539
+ },
+ "opened": [],
+ "searches": []
+}

@@ -2,8 +2,8 @@ import OlaKit
 import SwiftUI
 import VisionKit
 
-/// First run on the phone: pair with the Mac app. The phone then shows whatever the Mac app shows,
-/// through the Mac, and holds only the pairing secret.
+/// Pairing with the Mac app (the local runtime): the phone then shows what the Mac app shows, through
+/// the Mac, and holds only the pairing secret. The cloud needs no Mac (MachineSignIn).
 struct PairScreen: View {
   var store: OlaStore
   /// "Sign in to the Ola machine instead", on the first screen.
@@ -15,35 +15,38 @@ struct PairScreen: View {
   @State private var problem: String?
 
   var body: some View {
-    ScrollView {
-      VStack(alignment: .leading, spacing: 16) {
-        Image("Mark").resizable().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 11))
-        Text("Pair with your Mac").font(OlaFont.sans(26, .display)).foregroundStyle(Ola.ink)
-        Text("Ola on your phone works through Ola on your Mac. On the Mac, open Ola, Settings, Phone, and choose Pair a Phone.")
-          .font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
-        Text("Your phone needs Tailscale, signed in to the same account as the Mac.")
-          .font(OlaFont.sans(Metrics.ui, .medium)).foregroundStyle(Ola.ink).fixedSize(horizontal: false, vertical: true)
+    Form {
+      Section {
         if DataScannerViewController.isSupported {
-          Button { scanning = true } label: { Label("Scan the Code", systemImage: "qrcode.viewfinder").frame(maxWidth: .infinity) }
-            .buttonStyle(OlaButton(kind: .primary))
+          Button { scanning = true } label: { Label("Scan the Code", systemImage: "qrcode.viewfinder") }
         }
-        Text("Or type the code").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.ink2).padding(.top, 4)
         TextField("imac-m1.tail1234.ts.net:4330  ABCD-EFGH-\u{2026}", text: $typed, axis: .vertical)
-          .font(OlaFont.mono(Metrics.ui)).lineLimit(2...4).field()
+          .font(.body.monospaced()).lineLimit(2...4)
           .textInputAutocapitalization(.characters).autocorrectionDisabled()
-        HStack {
-          if busy { ProgressView() }
-          Spacer()
-          Button("Pair") { pair(typed) }.buttonStyle(OlaButton(kind: typed.isEmpty ? .ghost : .primary)).disabled(typed.isEmpty || busy)
+      } header: {
+        // The one thing to do first, on the Mac.
+        Text("In Ola on your Mac: Settings, Phone, Pair a Phone").textCase(nil)
+      }
+      .listRowBackground(Ola.field)
+      Section {
+        Button { pair(typed) } label: {
+          HStack { Spacer(); if busy { ProgressView().tint(Ola.onAction) } else { Text("Pair").font(.body.weight(.semibold)) }; Spacer() }
+            .frame(minHeight: 50)
         }
-        if let problem { Text(problem).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.vermilionText).fixedSize(horizontal: false, vertical: true) }
+        .buttonStyle(.borderedProminent).buttonBorderShape(.capsule).tint(Ola.action)
+        .disabled(typed.isEmpty || busy)
+        .accessibilityLabel("Pair")
+        .listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
+        if let problem { Text(problem).foregroundStyle(Ola.vermilionText).listRowBackground(Color.clear).listRowInsets(EdgeInsets(top: Space.s, leading: Space.xs, bottom: 0, trailing: Space.xs)) }
         if let other {
-          Button("Sign in to Ola instead", action: other).font(OlaFont.sans(Metrics.ui, .medium)).foregroundStyle(Ola.blue).padding(.top, 8)
+          Button("Sign in to Ola instead", action: other).font(.footnote).frame(maxWidth: .infinity).listRowBackground(Color.clear)
         }
       }
-      .padding(24)
     }
+    .scrollContentBackground(.hidden)
     .background(Ola.paper)
+    .navigationTitle("Pair with a Mac")
+    .navigationBarTitleDisplayMode(.large)
     .scrollDismissesKeyboard(.interactively)
     .sheet(isPresented: $scanning) {
       QRScanner { text in
@@ -69,7 +72,7 @@ struct PairScreen: View {
       } catch OlaError.unauthorized {
         problem = "Your Mac did not accept this code. Pair again on the Mac."
       } catch {
-        problem = "Your Mac is not reachable. Ola on your phone works through the Mac app: is Ola open on the Mac, with Let my phone connect on, and is Tailscale on here?"
+        problem = "Your Mac isn\u{2019}t reachable. Ola must be open on the Mac with Let my phone connect on, and Tailscale on here, signed in to the Mac\u{2019}s account."
       }
       busy = false
     }

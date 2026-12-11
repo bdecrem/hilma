@@ -1,0 +1,312 @@
+{
+ "name": "forward-colombia-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "read_the_version_in_force",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 28, 29, 86 (and 100)",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de Procedimiento Administrativo y de lo Contencioso Administrativo (Ley 1437 de 2011)",
+     "article": "Art. 51",
+     "enacted": "2011-01-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "Art. 8",
+     "enacted": "2004-06-08",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.3.2",
+     "enacted": "2015-05-26",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Resolución 2357 de 2020 (Migración Colombia)",
+     "article": "General",
+     "enacted": "2020-09",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia T-530 de 2019",
+     "article": "Whole ruling",
+     "enacted": "2019",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-08-28",
+     "instrument": "Sentencia T-357 de 2025 (Corte Constitucional)",
+     "article": "n/a",
+     "kind": "ruling",
+     "what_changed": "Reinforces (does not amend) the right of migrants to due process and the appeal of migration sanctioning acts, including deportation/expulsion decisions. Sets minimum guarantees: right to be informed, defence, notification of the sanctioning act, time limit and appeal. No change to the law; strengthens practice standards.",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+     "passage": "DEBIDO PROCESO ADMINISTRATIVO SANCIONATORIO EN MATERIA MIGRATORIA-Elementos esenciales/DEBIDO PROCESO ADMINISTRATIVO-Manifestación del principio de legalidad"
+    }
+   ],
+   "implementation_then_now": "Implementation is neither perfect nor unavailable: administrative detention for deportation/expulsion is capped at 36 hours per art. 2.2.1.13.3.2, and migrants may appeal sanctioning acts under Law 1437/2011 (art. 51) and must be informed and heard (T-530/2019; T-357/2025). In 2023, reliance on appeal rights in practice was uneven: sanctions were applied broadly (2024 rendición de cuentas: 8,007 sanctions imposed, incl. administrative deportations/expulsions; El Tiempo investigation: ~6,000 deportations/expulsions cumulatively under the Petro administration) with appeals used as a formality and due-process failures documented, including press/reports of expulsions express (72-h short-cuts). By late 2025, 1,652 deportations/expulsions were recorded in a single year (portal of Migración Colombia, April 2026) and T-357/2025 sets higher due-process standards, but systemic practice still relies on expulsion orders rather than regular appeals. No documented change in the legal options; standards have been strengthened rather than implementation improved.",
+   "practice_sources": [
+    {
+     "title": "ASÍ CUMPLIMOS 2024 (Unidad Administrativa Especial Migración Colombia, rendición de cuentas)",
+     "url": "https://unidad-administrativa-especial-migracion-colombia.micolombiadigital.gov.co/sites/unidad-administrativa-especial-migracion-colombia/content/files/001930/96478_rendicion-de-cuentas-c-vf--19052025.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración deportó y expulsó a casi 6.000 extranjeros durante los últimos cuatro años (El Tiempo)",
+     "url": "https://www.eltiempo.com/justicia/investigacion/migracion-deporto-y-expulso-a-casi-6-000-extranjeros-durante-los-ultimos-cuatro-anos-estas-fueron-las-principales-razones-3571618",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración Colombia registra más de 300 deportaciones y expulsiones en 2026 (portal)",
+     "url": "https://portal.migracioncolombia.gov.co/planeacion-y-estadistica/observatorio-om3/actualidad-y-recursos/notas-de-prensa/detalle/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-registra-mas-de-300-deportaciones-y-expulsiones-en-2026",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "T-357 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (Gestor Normativo)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    }
+   ],
+   "sourcing_note": "The 36-hour cap in art. 2.2.1.13.3.2 was read directly in the consolidated text (Decreto 4000/2004 art. 109 incorporated). No in-window amendment was found: Decreto 89 de 2025 only replaces Título 3 (refugee procedure) and modifies art. 2.2.1.11.4.9 (salvoconductos); the sanctions section of the decree is untouched. T-357/2025 (28 Aug 2025) reinforces due-process appeal standards. Article 51 of Law 1437/2011 and arts. 8 and 297/305 of the Criminal Procedure Code were not re-read in full; I rely on their known content as cited by the starting answer. Resolución 2357 de 2020 was cited at search level as still in force (only pre-2023 amendments by Res. 2945/2020, 971/2021, 3770/2021).",
+   "starting_answer_concern": "The starting answer says the right applies to all three aspects, but the practical protection is mostly for the appeal of legality/conditions; the 'length' aspect is a detention cap of 36 hours (art. 2.2.1.13.3.2) plus procedural control under Law 1437 — the first coder did not give a quote, and T-530/2019 and T-357/2025 confirm due-process but do not by themselves add an independent appeal-of-length mechanism. The starting answer is acceptable, but its citation does not quote any provision text.",
+   "confidence": "medium",
+   "notes": "No amendment in window touched detention, appeals, or migrant procedural rights. T-357/2025 (2025) is the key in-window standard-setting ruling (due process in sanctioning proceedings)."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "read_the_version_in_force",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 28, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de Policía Nacional (Ley 1801 de 2016)",
+     "article": "Art. 168",
+     "enacted": "2016-07-10",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "Arts. 297, 305",
+     "enacted": "2004-06-08",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "2.2.1.13.3.2",
+     "enacted": "2015-05-26",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 437 de 2011",
+     "article": "Art. 49",
+     "enacted": "2011",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Cumulative practice evidence is similar across the window: Migración Colombia rendición de cuentas 2024 (8,007 administrative sanctions in 2024) and El Tiempo investigation (~6,000 deportations/expulsions cumulatively under Petro) document large volumes of deportations/expulsions, with detention capped at 36 hours. Individualized determination is required under art. 2.2.1.13.3.2 ('cuando se haga necesario verificar su identidad... o cuando se adelante un procedimiento...') and under criminal procedure control, but it is not systematically evidenced; operators use individual or delegated identification/verification decisions. No new instrument or ruling changed this in window; T-357/2025 may strengthen individualized due process in sanctioning acts but does not change 36-hour detention practice. Implementation remains Sometimes on both dates.",
+   "practice_sources": [
+    {
+     "title": "ASÍ CUMPLIMOS 2024 (Migración Colombia, rendición de cuentas)",
+     "url": "https://unidad-administrativa-especial-migracion-colombia.micolombiadigital.gov.co/sites/unidad-administrativa-especial-migracion-colombia/content/files/001930/96478_rendicion-de-cuentas-c-vf--19052025.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración deportó y expulsó a casi 6.000 extranjeros (El Tiempo)",
+     "url": "https://www.eltiempo.com/justicia/investigacion/migracion-deporto-y-expulso-a-casi-6-000-extranjeros-durante-los-ultimos-cuatro-anos-estas-fueron-las-principales-razones-3571618",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015, art. 2.2.1.13.3.2 (Gestor Normativo)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "El Tiempo: deportaciones/expulsiones",
+     "url": "https://www.eltiempo.com/justicia/investigacion/migracion-deporto-y-expulso-a-casi-6-000-extranjeros-durante-los-ultimos-cuatro-anos-estas-fueron-las-principales-razones-3571618"
+    }
+   ],
+   "sourcing_note": "Art. 2.2.1.13.3.2 read directly in the consolidated text (36-hour custody cap). Ley 437 de 2011 art. 49 and Código de Policía art. 168 could not be verified in this session (not located in sources opened); the starting answer's citations were not re-read in full. Decreto 89 de 2025 (2025-01-25) does not touch this article.",
+   "starting_answer_concern": "The starting answer cites Ley 437 de 2011 art. 49 and Código de Policía art. 168, which I could not locate; the article-level text of those provisions is unverified. Also Ch. 13.3.2 (Decreto 1067) is the operative individualized-determination rule; it is unchanged.",
+   "confidence": "low",
+   "notes": "No in-window instrument changed individualized-detention requirements. Low confidence because 2 of 5 cited provisions could not be read."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "past_versions": "read_the_version_in_force",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 12, 13, 100",
+     "enacted": "1991-07-04",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia SU-397 de 2021",
+     "article": "Whole ruling",
+     "enacted": "2021",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Sentencia T-530 de 2019",
+     "article": "Whole ruling",
+     "enacted": "2019",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "No documented shift in torture/inhuman-treatment protection in the window. Right is constitutionally protected (arts. 12, 13, 100) and reinforced by SU-397/2021 and T-530/2019 (due process for migrants). In practice, Migración Colombia reported ~6,000 deportations/expulsions cumulated 2021-2025 and 8,007 sanctions in 2024, plus 1,652 in 2025, with reports of rough treatment of irregular migrants but no published findings of systematic torture against migrants. Implementation remains sometimes/usually on both dates, relying on constitutionally-based protection and remedies rather than a dedicated migrant-specific statute.",
+   "practice_sources": [
+    {
+     "title": "ASÍ CUMPLIMOS 2024 (Migración Colombia)",
+     "url": "https://unidad-administrativa-especial-migracion-colombia.micolombiadigital.gov.co/sites/unidad-administrativa-especial-migracion-colombia/content/files/001930/96478_rendicion-de-cuentas-c-vf--19052025.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Migración deportó y expulsó a casi 6.000 extranjeros (El Tiempo)",
+     "url": "https://www.eltiempo.com/justicia/investigacion/migracion-deporto-y-expulso-a-casi-6-000-extranjeros-durante-los-ultimos-cuatro-anos-estas-fueron-las-principales-razones-3571618",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 art. 2.2.1.13.3.2 (Gestor Normativo)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "T-357 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm"
+    }
+   ],
+   "sourcing_note": "Constitution unchanged in the window. SU-397/2021 and T-530/2019 are pre-window rulings not re-read in full; the starting answer's quotes are unverified. T-357/2025 is in-window but does not specifically address torture — it reinforces due process, not torture.",
+   "starting_answer_concern": "Starting answer relies entirely on the constitution and two rulings; no migrant-specific statute on torture is cited. This is a reasonable approach (Colombia has no separate migrant torture statute) but the implementation rating's basis (mostly law-only evidence; practice evidence covers expulsions, not treatment) is thin.",
+   "confidence": "low",
+   "notes": "Both dates keep the starting answer. Practical record of degrading treatment of migrants is anecdotal; no direct torture findings for migrants in window located."
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 15,
+  "searches": 12,
+  "reads": 3,
+  "out_tokens": 8984,
+  "peak_context": 28284,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 153
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+   "find": "2.2.1.13.3.2 | detención"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-357-25.htm",
+   "find": "detención | legalidad | garantías | principio de legalidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.3.2 | detención"
+  }
+ ],
+ "searches": [
+  "Decreto 1067 de 2015 artículo 2.2.1.13.3.2 detención migrantes",
+  "T-357-25 Corte Constitucional migración sanciones proceso",
+  "\"2.2.1.13.3.2\" Decreto 1067 modificación 2024 2025",
+  "Decreto 89 de 2025 condición refugiado detención alternativas",
+  "site:suin-juriscol.gov.co \"2.2.1.13.3.2\"",
+  "T-530 de 2019 Corte Constitucional detención extranjero migrante appeal",
+  "Ley 437 de 2011 artículo 49 detención extranjero",
+  "Resolución 2357 de 2020 Migración Colombia procedimiento sancionatorio expulsión",
+  "\"Resolución 2357 de 2020\" modificada 2023 OR 2024 OR 2025",
+  "detención extranjeros Colombia práctica 2024 2025 deportación Migración Colombia informe",
+  "\"Ley 437 de 2011\" artículo 49 Colombia",
+  "Ley 437 de 2011 Colombia de Policía reemplazo"
+ ]
+}

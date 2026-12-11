@@ -1,0 +1,722 @@
+{
+ "name": "acts-forward-chile",
+ "output": {
+  "acts": [
+   {
+    "instrument": "Ley 21.524, reforma constitucional que restablece el voto obligatorio (modifica arts. 15 y otros de la Constitución)",
+    "kind": "constitutional reform",
+    "date": "2023-01-04",
+    "in_force": null,
+    "amends": "Constitución Política, art. 15 (sufragio) and related provisions",
+    "what_changes": "Makes voting compulsory again for 'electores'. It sets the framework later changed by Ley 21.773 and Ley 21.779 on whether foreign residents who can vote also face the duty and its fines.",
+    "groups": [
+     "political"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.542, modifica la Carta Fundamental con el objeto de permitir la protección de infraestructura crítica por parte de las Fuerzas Armadas, en caso de peligro grave o inminente",
+    "kind": "constitutional reform",
+    "date": "2023-02-03",
+    "in_force": null,
+    "amends": "Constitución, art. 32 N° 21 (new presidential power) and a new transitory provision (quincuagésima tercera) that also covers 'áreas de zonas fronterizas'",
+    "what_changes": "By supreme decree, the President can deploy the Armed Forces to protect critical infrastructure and border areas. This is the constitutional basis for the military border deployment and its powers of control, detention and force against irregular entrants.",
+    "groups": [
+     "life",
+     "liberty_a",
+     "liberty_b"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1188583",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto con fuerza de ley N° 1, de 2023, Ministerio del Interior y Seguridad Pública: regulates the powers (facultades) of the Armed Forces and police in protecting critical infrastructure and border zones",
+    "kind": "decree with force of law",
+    "date": "2023-02-20",
+    "in_force": null,
+    "amends": "Implements Ley 21.542 / art. 32 N° 21 of the Constitution",
+    "what_changes": "Sets the powers of the Armed Forces in the deployment areas, including control and identity checks, detention in flagrante delicto and rules on the use of force. Decreto 78 applies these powers at the northern border.",
+    "groups": [
+     "life",
+     "liberty_a",
+     "liberty_b",
+     "personhood"
+    ],
+    "url": "https://www.aguirreygreene.cl/la-militarizacion-de-la-frontera-y-las-obligaciones-de-respetar-y-garantizar-los-derechos-humanos-de-las-personas-migrantes-y-refugiadas/",
+    "opened": false
+   },
+   {
+    "instrument": "Decreto 78 (Interior, 2023), delimita áreas de zonas fronterizas a resguardar por parte de las Fuerzas Armadas y de Orden y Seguridad Pública, designa oficiales generales e instruye lo que indica",
+    "kind": "decree or regulation",
+    "date": "2023-02-24",
+    "in_force": null,
+    "amends": "Applies DFL 1/2023 and Ley 21.542; also cites Ley 21.325",
+    "what_changes": "Deploys the Armed Forces for 90 days in border areas of Arica y Parinacota, Tarapacá and Antofagasta (later also Atacama, by a 2026 decree) 'to contribute to migration control and the detection of crimes'. It has been extended repeatedly; see the extension decrees below.",
+    "groups": [
+     "life",
+     "liberty_a",
+     "liberty_b"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 139 (Interior, 2023), prorroga las medidas del D.S. 78/2023 (despliegue FF.AA. en frontera norte)",
+    "kind": "decree or regulation",
+    "date": "2023-05-24",
+    "in_force": null,
+    "amends": "Decreto 78/2023, art. primero (term)",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 220 (Interior, 2023), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2023-08-22",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 338 (Interior, 2023), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2023-11-21",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 114 (Interior, 2024), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2024-02-16",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 182 (Interior, 2024), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2024-05-17",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days and designates the commanders.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1203670",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 273 (Interior, 2024), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2024-08-16",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 364 (Interior, 2024), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2024-11-14",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days. A LeyChile note citing 'Decreto 78, publicado el 14.11.2024' probably refers to this decree.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 50 (Interior, 2025), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2025-02-11",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1211012",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 150 (Interior, 2025), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2025-05-13",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 227 (Interior, 2025), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2025-08-11",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days, after Congress approved the extension.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/08/11/44222-B/01/2685435.pdf",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 269 (Interior, 2025), prorroga D.S. 78/2023",
+    "kind": "decree or regulation",
+    "date": "2025-11-08",
+    "in_force": null,
+    "amends": "Decreto 78/2023",
+    "what_changes": "Extends the military border deployment by 90 days, into February 2026.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/11/08/44294/01/2725345.pdf",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.568, reforma constitucional (Ministerio del Interior y Seguridad Pública)",
+    "kind": "constitutional reform",
+    "date": "2023-05-03",
+    "in_force": null,
+    "amends": "Constitución Política (LeyChile version history of the Constitution; content not verified). It probably concerns the infrastructure-protection/border transitory regime of Ley 21.542.",
+    "what_changes": "Lead only: an Interior ministry constitutional reform in the window. Check whether it changes the duration or scope of the military protection of border zones.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.654, reforma constitucional (Ministerio del Interior y Seguridad Pública)",
+    "kind": "constitutional reform",
+    "date": "2024-01-19",
+    "in_force": null,
+    "amends": "Constitución Política (from the version history; content not verified). It probably concerns art. 32 N° 21 / the infrastructure-protection transitory provision.",
+    "what_changes": "Lead only: an Interior ministry constitutional reform. Check its effect on the military border-protection regime.",
+    "groups": [
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.538, modifica la ley N° 21.419 que crea la Pensión Garantizada Universal",
+    "kind": "law",
+    "date": "2023-01-26",
+    "in_force": null,
+    "amends": "Ley 21.419 (PGU)",
+    "what_changes": "Amends the PGU, the main non-contributory old-age pension. The PGU has residence requirements that affect foreigners; check whether this law changes them.",
+    "groups": [
+     "labor_c"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1188263",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.545, establece la promoción de la inclusión, la atención integral y la protección de los derechos de las personas con trastorno del espectro autista en el ámbito social, de salud y educación (Ley TEA)",
+    "kind": "law",
+    "date": "2023-03-10",
+    "in_force": null,
+    "amends": "General disability/education/health rules",
+    "what_changes": "Creates protections for people with autism in education and health care, with no nationality limit. Possibly relevant to migrants with disabilities and to children.",
+    "groups": [
+     "vulnerable",
+     "education",
+     "health_housing"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.560 (Ley Naín-Retamal), modifica textos legales para fortalecer y proteger el ejercicio de la función policial y de Gendarmería de Chile",
+    "kind": "law",
+    "date": "2023-04-10",
+    "in_force": null,
+    "amends": "Código Penal (legítima defensa privilegiada of police officers, art. 10 N° 6 and related), Código Procesal Penal and other laws",
+    "what_changes": "Widens privileged self-defence and the protection given to police and Gendarmería when they use force, including lethal force. Relevant to use of force at the border and to torture/ill-treatment safeguards.",
+    "groups": [
+     "life",
+     "liberty_b"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.561, modifica el Código del Trabajo con el objeto de reducir la jornada laboral (Ley 40 horas)",
+    "kind": "law",
+    "date": "2023-04-26",
+    "in_force": "2024-04-26",
+    "amends": "Código del Trabajo, working-time provisions",
+    "what_changes": "Gradually cuts the working week from 45 to 40 hours for all workers, foreigners included.",
+    "groups": [
+     "labor_a"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.577, modifica diversos cuerpos legales para fortalecer la persecución de los delitos de delincuencia organizada, establecer técnicas especiales para su investigación y robustecer comiso de ganancias",
+    "kind": "law",
+    "date": "2023-06-15",
+    "in_force": null,
+    "amends": "Código Penal (asociación delictiva/criminal), Código Procesal Penal, Ley 20.000 and others; organized-crime rules that cover migrant smuggling and trafficking (arts. 411 bis–quáter)",
+    "what_changes": "Updates organized-crime offences and adds special investigative techniques, with effects on prosecuting smuggling and trafficking networks. Check whether it amends arts. 411 bis–411 octies.",
+    "groups": [
+     "life",
+     "due_process"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.590, modifica la ley N° 21.325, para ampliar el plazo de privación de libertad para la materialización de las expulsiones administrativas",
+    "kind": "law",
+    "date": "2023-08-07",
+    "in_force": null,
+    "amends": "Ley 21.325, art. 134, inciso final",
+    "what_changes": "Raises the maximum detention of a foreigner to carry out an administrative expulsion from 48 hours to 5 calendar days.",
+    "groups": [
+     "liberty_a",
+     "liberty_b",
+     "expulsion_b"
+    ],
+    "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.589, modifica la ley N° 21.325, Ley de Migración y Extranjería, con el objeto de agregar formas alternativas de notificación del inicio de los procedimientos de expulsión y otros",
+    "kind": "law",
+    "date": "2023-08-18",
+    "in_force": null,
+    "amends": "Ley 21.325, provisions on notification and the expulsion procedure (incl. arts. on the duty to report an address or email and the collection of contact information)",
+    "what_changes": "Allows expulsion proceedings to be notified to the last reported address or email. Foreigners must keep their address or email up to date (within 30 days), and the authority must show them the information it collected. This affects the right to present reasons against expulsion.",
+    "groups": [
+     "expulsion_b",
+     "due_process",
+     "personhood"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.595, Ley de Delitos Económicos",
+    "kind": "law",
+    "date": "2023-08-17",
+    "in_force": null,
+    "amends": "Código Penal and many special laws (economic crimes, including some labour and social security offences)",
+    "what_changes": "A general reform of economic crime. It may affect employer liability for labour exploitation and for evading social security contributions owed for migrant workers.",
+    "groups": [
+     "labor_a",
+     "labor_b"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.610 (Ministerio de Transportes y Telecomunicaciones), whose art. 2 amends art. 100 of Ley 21.325",
+    "kind": "law",
+    "date": "2023-09-22",
+    "in_force": null,
+    "amends": "Ley 21.325, art. 100 (obligations of transport companies)",
+    "what_changes": "Lets the police require passenger information from transport companies, tightening control of entry and exit and of irregular transport of migrants.",
+    "groups": [
+     "life",
+     "personhood"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 181 (Interior, 2023), establece la Política Nacional de Migración y Extranjería",
+    "kind": "decree or regulation",
+    "date": "2023-12-27",
+    "in_force": null,
+    "amends": "Implements Ley 21.325 arts. 22-23 (Política Nacional)",
+    "what_changes": "Sets the national migration policy, covering regularisation, children, the Número de Identificador Provisorio (NIP) for irregular migrants' access to services, health, education, integration, the languages for information, and border control.",
+    "groups": [
+     "vulnerable",
+     "personhood",
+     "nationality_b",
+     "health_housing",
+     "education",
+     "civil_liberties",
+     "labor_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1199553",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.643 (Ley Karin), modifica el Código del Trabajo y otros cuerpos legales en materia de prevención, investigación y sanción del acoso laboral, sexual o de violencia en el trabajo",
+    "kind": "law",
+    "date": "2024-01-15",
+    "in_force": "2024-08-01",
+    "amends": "Código del Trabajo (arts. 2, 160, 211-A ff. and others), Estatuto Administrativo",
+    "what_changes": "Defines workplace harassment and violence, including discriminatory conduct, and requires employers to run prevention protocols and investigations. It covers migrant workers.",
+    "groups": [
+     "labor_a",
+     "labor_b",
+     "vulnerable"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.644, reforma constitucional que crea la Fiscalía Supraterritorial (Ministerio Público)",
+    "kind": "constitutional reform",
+    "date": "2024-02-02",
+    "in_force": "2026-01-01",
+    "amends": "Constitución, chapter on the Ministerio Público",
+    "what_changes": "Creates a specialised prosecutor's office for organised crime, including smuggling and trafficking networks. Its constitutional text took effect on 1 January 2026.",
+    "groups": [
+     "life",
+     "due_process"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.655, modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución inmediata de personas extranjeras que ingresen de forma irregular al territorio nacional",
+    "kind": "law",
+    "date": "2024-02-20",
+    "in_force": null,
+    "amends": "Ley 20.430 arts. 2, 3, 6 (repeals the inciso on non-penalisation for clandestine entry), 26, new art. 28 bis and others; Ley 21.325 art. 131 (reconducción) and related",
+    "what_changes": "Refugee status is limited to those who 'arrive directly' (no more than 60 days in a third country). Claims must be filed within 7 working days of entry. It adds an admissibility stage that screens out 'manifestly unfounded' claims, after which expulsion can follow, and removes the non-sanction clause for irregular entry. It also widens immediate reconducción at the border.",
+    "groups": [
+     "expulsion_a",
+     "expulsion_b",
+     "due_process",
+     "life",
+     "liberty_a"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.675, estatuye medidas para prevenir, sancionar y erradicar la violencia en contra de las mujeres, en razón de su género (ley integral)",
+    "kind": "law",
+    "date": "2024-06-14",
+    "in_force": null,
+    "amends": "General law; amends the Código Penal, the Código Procesal Penal, Ley 20.066 and others",
+    "what_changes": "A comprehensive law on gender-based violence, with protection duties and support for victims regardless of nationality. Relevant to migrant women and to victims' access to justice.",
+    "groups": [
+     "vulnerable",
+     "due_process"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.694, modifica los cuerpos legales que indica para mejorar la persecución penal en materia de reincidencia y delitos de mayor connotación social",
+    "kind": "law",
+    "date": "2024-09-04",
+    "in_force": null,
+    "amends": "Código Procesal Penal arts. 131, 132 (detention can be extended to 5 days for foreign nationals whose criminal records are unknown or people of unknown identity), 140 (peligro de fuga), 149, 157 bis; Código Penal and others",
+    "what_changes": "Lets the judge extend police detention to 5 days in investigations against foreigners whose criminal records are unknown. Unknown identity, lacking reliable ID documents, or refusing to show them is now presumed to show a risk of flight for pre-trial detention, which mainly affects undocumented migrants.",
+    "groups": [
+     "liberty_a",
+     "liberty_b",
+     "due_process",
+     "personhood"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+    "opened": true
+   },
+   {
+    "instrument": "Decreto 359 (Interior, signed 8 Nov 2024), modifica el decreto supremo N° 23, de 2022, que establece las subcategorías migratorias de permanencia transitoria",
+    "kind": "decree or regulation",
+    "date": "2025-09-17",
+    "in_force": null,
+    "amends": "Decreto Supremo 23/2022 (subcategories of permanencia transitoria)",
+    "what_changes": "Changes the list and requirements of transitional-stay subcategories (tourists, family, business and others). This may affect entry, permits to work during the stay, and the routes for changing status.",
+    "groups": [
+     "labor_b",
+     "family",
+     "nationality_b"
+    ],
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/17/44253/01/2702355.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.719, regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales",
+    "kind": "law",
+    "date": "2024-12-13",
+    "in_force": "2026-12-01",
+    "amends": "Ley 19.628",
+    "what_changes": "A general data-protection law that also covers biometric and sensitive data. Possibly relevant to migration registers (Registro Nacional de Extranjeros, biometric enrolment). Low priority.",
+    "groups": [
+     "personhood",
+     "civil_liberties"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.730, crea el Ministerio de Seguridad Pública",
+    "kind": "law",
+    "date": "2025-02-05",
+    "in_force": "2025-04-01",
+    "amends": "Ley 21.325 (artículo sexto of Ley 21.730: transfers powers on border/migration control and police matters to the new Ministry); Ley 18.575, police organic laws and others",
+    "what_changes": "Moves responsibility for the police, border control and some migration-enforcement powers from the Ministerio del Interior to the new Ministerio de Seguridad Pública. Its amendment to Ley 21.325 took effect on 1 April 2025.",
+    "groups": [
+     "life",
+     "liberty_a",
+     "expulsion_b"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1210815",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.732, nueva Ley Antiterrorista (determina conductas terroristas y su penalidad)",
+    "kind": "law",
+    "date": "2025-02-08",
+    "in_force": null,
+    "amends": "Repeals and replaces Ley 18.314; amends the Código Penal and Código Procesal Penal",
+    "what_changes": "New terrorism offences and procedures, with consequences such as expulsion and entry bans for foreigners linked to terrorism, and effects on freedom of association and assembly. Publication date not verified.",
+    "groups": [
+     "civil_liberties",
+     "expulsion_a",
+     "liberty_b"
+    ],
+    "url": "https://www.bcn.cl/leychile",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.735, crea un nuevo Sistema Mixto de Pensiones y un Seguro Social en el Pilar Contributivo, mejora la Pensión Garantizada Universal y establece beneficios y modificaciones regulatorias que indica (reforma de pensiones)",
+    "kind": "law",
+    "date": "2025-03-26",
+    "in_force": null,
+    "amends": "DL 3.500, Ley 21.419 (PGU), Ley 19.728 (seguro de cesantía) and others",
+    "what_changes": "Adds an employer contribution and a contributory social insurance, raises the PGU and changes unemployment insurance. Check rules for foreign workers, such as residence requirements and refunds of contributions to departing migrants.",
+    "groups": [
+     "labor_c"
+    ],
+    "url": "https://www.spensiones.cl/portal/institucional/594/w3-article-16483.html",
+    "opened": false
+   },
+   {
+    "instrument": "Resolución exenta N° 19.106 (Servicio Nacional de Migraciones / Ministerio del Interior), modifica la resolución exenta N° 37.620",
+    "kind": "resolution or administrative act",
+    "date": "2025-06-30",
+    "in_force": null,
+    "amends": "Resolución exenta N° 37.620 (modifies its operative point 1); cites Ley 21.325 and Decreto 296/2022",
+    "what_changes": "Lead: an administrative act under Ley 21.325 and its reglamento. Its subject is unknown (it could concern procedures, fees or delegation of powers), so open it to see whether it affects residence permits, documents or expulsion procedure.",
+    "groups": [
+     "personhood",
+     "expulsion_b",
+     "labor_b"
+    ],
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/30/44186/01/2664615.pdf",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.773, reforma constitucional en materia de derecho de sufragio de personas extranjeras",
+    "kind": "constitutional reform",
+    "date": "2025-10-07",
+    "in_force": "2026-01-01",
+    "amends": "Constitución arts. 14 and 15, plus a transitory provision",
+    "what_changes": "Foreigners now need 10 years of residencia definitiva to vote, instead of 5 years of residence. Years in which the person was abroad for more than 90 days in a 12-month period do not count. The law will decide whether the duty to vote and its fines apply to foreign electors. The new rules apply from 2026.",
+    "groups": [
+     "political"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272",
+    "opened": true
+   },
+   {
+    "instrument": "Ley 21.779, modifica la ley N° 18.700, orgánica constitucional de Votaciones Populares y Escrutinios, para sancionar el incumplimiento de la obligación de sufragar",
+    "kind": "law",
+    "date": "2025-10-23",
+    "in_force": null,
+    "amends": "Ley 18.700",
+    "what_changes": "Fines of 0.5 to 1.5 UTM for not voting, with exceptions. According to the commentary, foreigners entitled to vote are exempt from the fine.",
+    "groups": [
+     "political"
+    ],
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217836",
+    "opened": false
+   },
+   {
+    "instrument": "Ley 21.780, crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+    "kind": "law",
+    "date": "2025-11-13",
+    "in_force": "2026-04-01",
+    "amends": "Replaces the Corporaciones de Asistencia Judicial; amends laws on legal aid and victims (its start was later postponed by Ley 21.854, outside the window)",
+    "what_changes": "A new public legal-aid and victims' advocacy service. Relevant to state-provided counsel in proceedings, including migration matters, and to victims' access to criminal proceedings.",
+    "groups": [
+     "due_process",
+     "vulnerable"
+    ],
+    "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1218455",
+    "opened": false
+   }
+  ],
+  "searched": "LeyChile version histories opened: Ley 21.325 (in-window amendments: Ley 21.590 07-08-2023, 21.589 18-08-2023, 21.610 22-09-2023, 21.655 20-02-2024, 21.730 in force 01-04-2025; next is 21.816 of 02-06-2026, outside the window); Ley 20.430 (only Ley 21.655); Decreto 296/2022 reglamento (single version, no amendments); Decreto 177/2022 residencia temporal subcategories (single version); Constitución Política (reforms 21.524, 21.533, 21.535, 21.542, 21.568, 21.574, 21.626, 21.654, 21.644 [in force 01-01-2026], 21.773; 21.810 is 2026); Decreto 78/2023 border deployment (all extension decrees from the LeyChile notes). Also opened: the texts of Ley 21.590, 21.655 and 21.694; the SERMIG regulations page (lists only 21.325, 296, 23, 177, 4.236 exento 2022, 21.655, 20.430, 837, 20.507). Searches: decrees modifying the subcategory decrees (found D.S. 359 modifying D.S. 23); Política Nacional (D.S. 181/2023); security-agenda lists (El Mostrador/Chile21: 21.595, 21.571, 21.633, 21.730, 21.732, 21.644, 21.635, 21.663, 21.713, 21.717); prisión preventiva of undocumented foreigners (21.694); voting (21.773, 21.779); legal aid (21.780); pensions/PGU (21.538, 21.735); the 2025 trafficking bill (still a bill, no law found); nationality/carta de nacionalización (only bills: the government's Ley 21.325 reform bill, Boletín 16.086-06, changes art. 85 and naturalisation; not enacted in the window); RUF use-of-force law (Ley 21.849, published 16-10-2026, outside the window). Searches for regularisation programmes or SERMIG children's resolutions in the Diario Oficial gave no specific act.",
+  "gaps": "I ran out of the call budget before checking:\n- **Unconfirmed details:** the publication dates and texts of Ley 21.560, 21.561, 21.577, 21.595, 21.643, 21.675, 21.719, 21.732 and 21.545 come from memory or secondary sources (opened=false); Ley 21.732's date in particular is unverified.\n- **Unidentified constitutional reforms:** I did not identify the content of 21.533, 21.535, 21.574 and 21.626 (probably the 2023 constitutional process, low relevance), or of 21.568 and 21.654 (Interior; probably the infrastructure/border regime).\n- **Security laws not checked:** 21.635, 21.633 (usurpaciones, possibly relevant to evictions of migrant camps), 21.571, 21.663, 21.717, 21.575, and whether any law changed Código Penal arts. 411 bis–octies (smuggling/trafficking) or Ley 20.507.\n- **Labour:** Código del Trabajo history (e.g. art. 19, the 85% Chilean-workforce rule) not reviewed.\n- **Social security:** Ley 19.728 (unemployment insurance) history not reviewed.\n- **Health:** FONASA/health-access decrees and Minsal circulars for irregular migrants not checked.\n- **Housing:** housing subsidy decrees (DS 49, DS 1) not checked.\n- **Education:** Mineduc circulars on school enrolment (IPE) and adult education not checked.\n- **Civil registry and nationality:** birth-registration (Registro Civil) rules, the 'hijo de extranjero transeúnte' practice, nationality and DL 5.142 (no in-window law found), and statelessness procedures not checked.\n- **Registration and documents:** the 2023 biometric empadronamiento of irregular migrants and its resolutions, and D.S. 23/2022's own LeyChile history, not checked.\n- **Fees:** SERMIG fee decrees (D.S. 296/1995 updates) not checked.\n- **SERMIG resolutions:** Resolución exenta 19.106/2025 and 37.620 not read (the PDF could not be parsed).\n- **Court rulings:** no court rulings checked, neither Corte Suprema amparo rulings on expulsions and reconducción nor Tribunal Constitucional rulings (e.g. the control of Ley 21.779/21.773 and inaplicabilidad on Ley 21.325).\n- **Refugee and trafficking regulations:** Decreto 837/2010 (refugee reglamento) and Ley 20.507 version histories not opened.\n- **Outside the window, for context:** Ley 21.816 (02-06-2026) amends Ley 21.325; Ley 21.849 (RUF, 16-10-2026); Ley 21.854 postpones Ley 21.780."
+ },
+ "meta": {
+  "turns": 47,
+  "calls": 45,
+  "searches": 27,
+  "reads": 18,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 285,
+  "out_tokens": 26469,
+  "tokens": {
+   "input": 1252,
+   "output": 26469,
+   "cache_read": 989634,
+   "cache_write": 90111
+  },
+  "cost_usd": 1.4481
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Ley 21 | modifica | versión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "Tipo Versión Desde Hasta"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573",
+   "find": "Tipo Versión Desde Hasta"
+  },
+  {
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/30/44186/01/2664615.pdf",
+   "find": null
+  },
+  {
+   "url": "https://serviciomigraciones.cl/en/immigration-regulations/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+   "find": "Tipo Versión Desde Hasta"
+  },
+  {
+   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=25059&tipodoc=docto_comision",
+   "find": "Ley 21. | publicada | decreto"
+  },
+  {
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/12/27/43735-B/01/2429646.pdf",
+   "find": "Subcategorías | decreto | Núm"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+   "find": "Tipo Versión Desde Hasta"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+   "find": "LEY 21626 MINISTERIO | LEY 21542 | LEY 21524 | Intermedio De 03-MAY-2023"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2025/10/12/congreso-aprueba-nuevas-reglas-para-el-voto-obligatorio-y-sufragio-de-extranjeros/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1194911",
+   "find": "Publicación | Resumen | Artículo único"
+  },
+  {
+   "url": "https://lyd.org/centro-de-prensa/noticias/2025/10/actualizacion-multa-por-no-votar-y-nuevo-regimen-del-voto-migrante/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 1 | Artículo 2 | reconducción | Artículo transitorio"
+  },
+  {
+   "url": "https://www.elmostrador.cl/noticias/pais/2025/06/18/seguridad-publica-70-leyes-aprobadas-y-una-disputa-abierta-por-el-merito-politico/",
+   "find": "Ley | (21."
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+   "find": "Publicación | peligro de fuga | Ley 21.325 | extranjer"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+   "find": "NOTA | Decreto | publicado el"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+   "find": "NOTA 6 El | NOTA 9 El | NOTA 12 El"
+  }
+ ],
+ "searches": [
+  "Ley 21.589 Ley 21.590 modifica ley 21.325 migración 2023",
+  "decreto 296 reglamento ley 21.325 modificación decreto 2024 2025 leychile",
+  "decreto fija subcategorías migratorias residencia temporal Ministerio del Interior 2023 2024 diario oficial modifica decreto 177",
+  "\"19.106 exenta\" Servicio Nacional de Migraciones 2025",
+  "leychile decreto 177 2022 subcategorías migratorias residencia temporal modificado decreto",
+  "Ley 21.610 modifica ley 21.325 transportes 2023 extranjeros",
+  "Ley 21.542 reforma constitucional infraestructura crítica fronteras Fuerzas Armadas 2023 decreto despliegue frontera norte",
+  "ley reglas del uso de la fuerza RUF Fuerzas Armadas Carabineros publicada Diario Oficial 2025 número ley",
+  "\"Ley 21.773\" reforma constitucional",
+  "\"Ley 21.654\" OR \"Ley 21.568\" OR \"Ley 21.626\" reforma constitucional modifica Carta Fundamental",
+  "\"Ley 21.644\" Constitución Ministerio de Justicia 2024 modifica",
+  "ley multa por no votar publicada Diario Oficial 2025 número ley extranjeros boletín 13.105-06",
+  "\"Ley N° 21.7\" multa no sufragar publicada octubre 2025 Ley 18.700 extranjeros exentos",
+  "Ley 21.655 publicada Diario Oficial reconducción ley 20.430 etapa preliminar refugio fecha publicación",
+  "leyes agenda de seguridad publicadas 2023 2024 2025 lista Ley 21.560 21.577 21.694 21.730 crimen organizado",
+  "ley 2024 Código Procesal Penal prisión preventiva extranjero situación migratoria irregular peligro de fuga identidad ley N° 21.694",
+  "Ley 21.730 Ministerio de Seguridad Pública publicación Diario Oficial modifica ley 21.325 Servicio Nacional de Migraciones",
+  "decreto supremo 78 2023 Fuerzas Armadas frontera Arica Tarapacá Antofagasta infraestructura crítica prórroga decreto 2024 2025",
+  "decreto aprueba Política Nacional de Migración y Extranjería 2023 Diario Oficial número decreto",
+  "nueva ley trata de personas Chile 2025 publicada modifica ley 20.507 Código Penal 411 quáter",
+  "\"decreto con fuerza de ley N° 1, de 2023\" Interior Fuerzas Armadas infraestructura crítica zonas fronterizas facultades uso de la fuerza",
+  "Chile ley 2023 2024 2025 extranjeros requisito residencia Pensión Garantizada Universal seguro de cesantía migrantes modificación",
+  "Servicio Nacional de Migraciones resolución exenta 2024 2025 Diario Oficial niños niñas adolescentes permiso residencia regularización empadronamiento biométrico",
+  "Chile 2023 2024 2025 decreto o ley acceso salud FONASA migrantes irregulares RUN provisorio educación matrícula estudiantes extranjeros identificador provisorio escolar cambio normativa",
+  "Chile ley 2023 2024 2025 nacionalidad carta de nacionalización modificación decreto 5142 apátridas nacionalidad hijos de extranjeros transeúntes ley publicada",
+  "ley crea Servicio Nacional de Acceso a la Justicia y Defensoría de las Víctimas publicada Diario Oficial número ley",
+  "decreto 359 2024 modifica decreto supremo 23 2022 subcategorías permanencia transitoria publicado septiembre 2025"
+ ]
+}

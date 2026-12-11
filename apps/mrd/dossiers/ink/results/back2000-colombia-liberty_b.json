@@ -1,0 +1,699 @@
+{
+ "name": "back2000-colombia-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "On 1 Jan 2000 the only migration regime was Decreto 2268 de 1995 (predecessor of Decreto 2107 de 2001; not fully read in session). It prescribed deportation/expulsion (arts. ~90-113) but no detention/retention. Constitutional rights (Arts. 28-29, 86, in force since 1991) and the general tutela mechanism guaranteed appeal of legality/conditions/length of any detention imposed, and tutela was used in practice (e.g. T-215/96, 1996, against a DAS expulsion decision). No dedicated detention accommodation existed, so appeals ran through the general tutela channel. Thin practice evidence; no 2000-documented migration detention case read in this session."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 (in force 1 Dec 2004) newly provided the 36-hour preventive retention (art. 109) and stated that recourses (reposición/apelación) lay against deportation/expulsion decisions (art. 101 text, compiled as Decreto 1067 art. 2.2.1.13.1.1). Pre-2005 the 2001 regime (Decreto 2107 de 2001) continued for other points; criminal proceedings governed by the new Code of Penal Procedure (Ley 906 de 2004, in force 1 Jan 2005) with general due-process and appeal rights (art. 8). Tutela channel (Constitution art. 86) remained available. No 2005-dated migrant-detention practice read; rate from general knowledge, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decree 4000 de 2004 governed (nothing intermediate 2005-2010; DAS powers had moved to Migración Colombia by 2011-31-10). The same appeal channels apply (tutela Art. 86; administrative recours against deportation/expulsion; Art. 28/29 due process). Practice: Global Detention Project (2020 report) records a national plan 2010-2014 to strengthen immigration control and first temporary immigration holding facilities in 2013 (salas transitorias), i.e. the first documented use of retention; no contemporaneous 2010 report of detention-appeal outcomes read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 (in force 24 Jun 2013) derogated Decree 4000 de 2004 in most of its articles but left arts. 99-113 in force (retention provision art. 109 preserved). Ley 1437 de 2011 (administrative procedure, in force 2 Jul 2012) provides administrative recours against migration acts. Tutela remains available. Practice: 2013 holding facilities and growing migration enforcement; no 2015-specific appeal findings read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Arts. 28, 29, 86 (and 12/13/100)",
+     "role": "cited",
+     "in_force": "1991-07-04 — today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "art. 8",
+     "role": "cited",
+     "in_force": "2005-01-01 — today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Procedimiento Administrativo (Ley 1437 de 2011)",
+     "article": "(code)",
+     "role": "cited",
+     "in_force": "2012-07-02 — today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Único Reglamentario (Decreto 1067 de 2015)",
+     "article": "art. 2.2.1.13.3.2 (Conducción extranjero; retention up to 36 h)",
+     "role": "cited",
+     "in_force": "2015-05-26 — today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "art. 109 (36-h retention); art. 101 (deportation - appeals)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 — 2020-01-01 (retained in 2013-2015 under Decreto 834 art. 76 derogations)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "deportation/expulsion (Arts. ~90-113); no retention provision",
+     "role": "predecessor",
+     "in_force": "2001-10-08 — 2004-12-01",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 2268 de 1995",
+     "article": "expulsion/deportation (Art. 91)",
+     "role": "predecessor",
+     "in_force": "1995 — 2001-10-08",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001 (Visas, control y regularización de extranjeros)",
+     "article": "(whole decree)",
+     "kind": "enacted",
+     "what_changed": "Predecessor migration regime: visa/admission and deportation/expulsion of foreigners; no preventive retention provision (deportation orders carried no detention). Derogated/replaced by Decreto 4000 de 2004 except arts. 29-38.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "passage": "ARTÍCULO 1º. Es competencia discrecional del Gobierno Nacional, fundado en el principio de la soberanía del Estado, autorizar el ingreso de extranjeros al país y su permanencia."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004 (Visas, control de extranjeros)",
+     "article": "Art. 109 (conducción extranjero, retention 36h); Art. 101 (deportación, appeals)",
+     "kind": "enacted",
+     "what_changed": "Replaced Decreto 2107 de 2001 (except arts. 29-38). Added preventive retention up to 36 h for deportation/expulsion and stated that recourses (reposición/apelación) lie against deportation decisions.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "Un extranjero podrá ser conducido ... El extranjero que sea objeto de un trámite de deportación o expulsión, podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia por las autoridades migratorias hasta que la medida se haga efectiva. (Decreto 4000 de 2004, art. 109)"
+    },
+    {
+     "date": "2013-06-24",
+     "instrument": "Decreto 834 de 2013 (disposiciones migratorias)",
+     "article": "Art. 76",
+     "kind": "amended",
+     "what_changed": "Derogated Decreto 4000 de 2004 arts. 1-98 and 114-125, keeping arts. 99-113 (including retention art. 109) and Decreto 2107 arts. 29-38 in force; decree effective 60 days after issue (24 Apr 2013).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "El presente decreto empezará a regir sesenta (60) días después de su expedición y deroga del Decreto 4000 de 2004 los artículos 1°... 97, 98... 114, 115... 125 con excepción de lo allí establecido respecto de la vigencia de los artículos 29, 30... 38 y, parcialmente el artículo 28 del Decreto 2107 de 2001..."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015 (Decreto Reglamentario Único, Sector Relaciones Exteriores)",
+     "article": "2.2.1.13.3.2 (conducción extranjero); 2.2.1.13.1.1 (deportación, recours)",
+     "kind": "replaced",
+     "what_changed": "Compiled/republished the migration chapter: deportation (appeals) and the 36-h retention/vigilancia became art. 2.2.1.13.1.1 and art. 2.2.1.13.3.2 respectively.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.13.1.1. Deportación. Contra dicho acto administrativo proceden los recursos del procedimiento administrativo. / ARTÍCULO 2.2.1.13.3.2. Conducción extranjero. Un extranjero podrá ser conducido en cualquier momento... retenido preventivamente hasta por treinta y seis (36) horas..."
+    },
+    {
+     "date": "2019-11-12",
+     "instrument": "Sentencia T-530 de 2019 (Corte Constitucional)",
+     "article": "(whole decision)",
+     "kind": "ruling",
+     "what_changed": "Confirms tutela is a viable remedy (not only the legal administrative appeal) against deportation/expulsion/visa-cancellation acts, particularly to protect the right to family unity of minor children; general rule reaching the indicator.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479",
+     "passage": "La acción de tutela... excepcionalmente... proteger los derechos que puedan verse afectados por las medidas administrativas migratorias..."
+    },
+    {
+     "date": "2019-12-20",
+     "instrument": "Ley 1437 de 2011 (Código de Procedimiento Administrativo y de lo Contencioso Administrativo)",
+     "article": "(code)",
+     "kind": "enacted",
+     "what_changed": "Administrative-procedure code governing recours against administrative migration acts (in force 2 Jul 2012, published 18 Jan 2011).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249",
+     "passage": ""
+    }
+   ],
+   "repealed_search": "Searched earlier versions of the visa/control decrees (Decreto 2107 de 2001, Decreto 2268 de 1995, Decreto 4000 de 2004, Decreto 834 de 2013) and the 1067 compilation for a specific retention/detention-appeal rule that existed between 2000 and 2020 and was repealed. Found: the 36 h preventive retention (art. 109, Decreto 4000 de 2004) was preserved through Decreto 834 de 2013 and compiled as art. 2.2.1.13.3.2 of Decreto 1067 de 2015; no repeal found for the window. The appeal-of-deportation rule (arts. 101 of Decreto 4000/2.2.1.13.1.1 of Decreto 1067) is also still in force. Tutela (Constitution art. 86) has remained in force throughout.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-530/2019",
+     "date": "2019-11-12",
+     "read_in_full": true,
+     "general_rule": true,
+     "later": "none found",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-215/1996",
+     "date": "1996",
+     "read_in_full": false,
+     "general_rule": false,
+     "later": "none found",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/1996/t-215-96.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Immigration Detention in Colombia: At the Crossroads of the Americas (Global Detention Project, 2020)",
+     "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "T-530/2019 - Corte Constitucional (tutela against deportation/expulsion)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Dating: Decreto 4000 de 2004 (in force 1 Dec 2004), Decreto 834 de 2013 (published 25 Apr 2013, in force 60 days later), Decreto 1067 de 2015 (published 26 May 2015, in force 26 May 2015), Ley 1437 de 2011 (in force 2 Jul 2012); Constitution 1991, Ley 906 de 2004 (in force 1 Jan 2005), T-530/2019 (12 Nov 2019) — all read in this session. What was NOT read: the pre-2001 Decreto 2268 de 1995 (predecessor); the constitutional text itself; the full text of Law 1437 de 2011; T-215/1996 (read only the headline in a search). Resolution 2357 de 2020, which the MRD's 2023 citation relies on, post-dates 1 Jan 2020 (in force 22 Oct 2020) and is NOT part of the 2020 starting answer. The pre-2005 detention channel rests mainly on the 1996 T-215 ruling (not read in full) and the 2001 decree. Immigration detention practice before 2013 is thin.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 (Funcion Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 834 de 2013 (Funcion Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 2107 de 2001 (Funcion Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "T-530/2019 (Secretaría Distrital de Bogotá/ alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479"
+    },
+    {
+     "title": "Ley 906 de 2004 (Funcion Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787"
+    },
+    {
+     "title": "Global Detention Project - Colombia immigration detention",
+     "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas"
+    }
+   ],
+   "starting_answer_concern": "Resolution 2357/2020 (in force 22 Oct 2020) is cited in the MRD's citation but is NOT in force on 1 Jan 2020 - it cannot support the 2020 answer. T-530/2019 (12 Nov 2019) is in force and supports it. The MRD's 2020 answer 'Yes' is therefore correct on its own date. Also note 'Ley 437 de 2011, art. 49' (L5, in the q23 citation) cannot be found - no such law exists; likely a mis-citation (perhaps Law 1437 de 2011 or Ley 1801 de 2016).",
+   "confidence": "low",
+   "notes": "Answer option 'Yes' (all three aspects). Implementation evidence is thin and mainly post-2013-2019; 2000 and 2005 ratings are low-confidence inferences. Ley 1437 de 2011 text and Constitution Arts. 28/29/86 not read in full in this session (only cited via search/summaries); Constitution 1991 as baseline only. T-215/96 not read in full."
+  },
+  "q23": {
+   "question_id": 23,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "No migrant-detention provision existed in the 2000 regime (Decreto 2268 de 1995 governed visa/control and deportation/expulsion but not pre-detention; retention only came via Decreto 4000 de 2004 in force 1 Dec 2004). General police-detention rules (Código de Policía Decreto-ley 1355 de 1970, in force until 2017) and Constitutional Art. 28 required an individualized, cause-based determination; migrant-receiving detention followed the same police-detention path (no 36 h retention yet). Practice: no migration-specific detention documented before 2005; T-215/1996 illustrates tutela in migration matters."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 (in force 1 Dec 2004) prescribed an individualized, cause-based decision to conduct/retain a foreigner (art. 109 - 36 h maximum retention pending deportation/expulsion decision). Police pre-capture (detention of any person, foreign or Colombian) remains governed by general code (pre-2017). Ley 906 de 2004 (in force 1 Jan 2005) requires individualized orders (captura by written court order, 36 h to juez, art. 297). Migración Colombia (created 31 Oct 2011) individualized each retention decision; no contemporaneous case law found."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decree 4000/2004 art. 109 governs (retention/conduct 36 h based on individual case requiring verification of identity or status or sanction procedure). Ley 906 de 2004 art. 297 governs criminal pre-capture; Constitution art. 28 governs liberty. No migration detention practice specifically documented for 2010 in this session; only the Global Detention Project record of 2010-2014 plan and first holding facilities in 2013."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decree 834 de 2013 (24 Jun 2013) kept retention art. 109 in force and Decree 1067 de 2015 (26 May 2015) compiled it as art. 2.2.1.13.3.2; police code (Decreto-ley 1355 de 1970) remained in force until 2017 (Ley 1801 de 2016 in force 29 Jan 2017). Ley 906 de 2004 unchanged. Practice from 2013-2019: holding/salas transitorias and court/complaint findings (T-530/2019)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Arts. 28, 100",
+     "role": "cited",
+     "in_force": "1991-07-04 — today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 1801 de 2016 (Código Nacional de Policía y Convivencia)",
+     "article": "Art. 168 (aprehensión con fin judicial)",
+     "role": "cited",
+     "in_force": "2017-01-29 — today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto-ley 1355 de 1970 (Código de Policía, predecessor)",
+     "article": "(code)",
+     "role": "predecessor",
+     "in_force": "1970 — 2017-01-29",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Código de Procedimiento Penal (Ley 906 de 2004)",
+     "article": "Arts. 297, 305",
+     "role": "cited",
+     "in_force": "2005-01-01 — today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2 (conducción extranjero; retención 36 h)",
+     "role": "cited",
+     "in_force": "2015-05-26 — today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 109 (36 h retention)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 — 2020-01-01 (retained through Decreto 834 art. 76; compiled)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 437 de 2011",
+     "article": "Art. 49 (claimed in MRD citation)",
+     "role": "cited",
+     "in_force": "not found",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "1970-12-30",
+     "instrument": "Decreto-ley 1355 de 1970 (Código de Policía)",
+     "article": "(code)",
+     "kind": "enacted",
+     "what_changed": "Pre-2016 police code governing police apprehension and detention; governed migrant-receiving detention under general police-detention rules.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=66661",
+     "passage": "(not read - link from search)"
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 109",
+     "kind": "enacted",
+     "what_changed": "Retains an individualized foreigner retention (36 h) clause requiring a case-specific determination (verification of identity/status or sanction procedure).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "Un extranjero podrá ser conducido en cualquier momento ... El extranjero que sea objeto de un trámite de deportación o expulsión, podrá ser retenido preventivamente hasta por treinta y seis (36) horas..."
+    },
+    {
+     "date": "2013-06-24",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "what_changed": "Derogates most of Decreto 4000 de 2004 but leaves retention art. 109 intact (not in the derogatory list).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Deroga del Decreto 4000 de 2004 los artículos 1°... 97, 98... 110, 111... 125 con excepción de lo allí establecido respecto de la vigencia de los artículos 29, 30... 38 y, parcialmente el artículo 28 del Decreto 2107 de 2001..."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2",
+     "kind": "replaced",
+     "what_changed": "Compiles: the 36 h retention/vigilancia clause renumbered as 2.2.1.13.3.2 for the foreigner object of deportation/expulsion.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "passage": "ARTÍCULO 2.2.1.13.3.2. Conducción extranjero. Un extranjero podrá ser conducido en cualquier momento por la autoridad migratoria... El extranjero que sea objeto de un trámite de deportación o expulsión, podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia..."
+    },
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016 (Código Nacional de Seguridad y Convivencia Ciudadana, in force 29 Jan 2017)",
+     "article": "Art. 168 (aprehensión con fin judicial)",
+     "kind": "replaced",
+     "what_changed": "Replaced the pre-2017 police code; individualized police-apprehension requirement now stated in art. 168. Ley 1801 art. 168 (read in session).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+     "passage": "ARTÍCULO 168. Aprehensión con fin judicial. El personal uniformado de la Policía Nacional, podrá aprehender a una persona en sitio público o abierto al público..."
+    }
+   ],
+   "repealed_search": "Searched for a specific migrant detention provision that existed 2000-2020 and was repealed: retention/vigilancia clause in Decree 4000 de 2004 art. 109 was preserved (not repealed) through Decreto 834 de 2013 (only arts. 1-98 and 114-125 derogated) and compiled into Decreto 1067 de 2015 (art. 2.2.1.13.3.2). Police Code replaced 2017 (Decreto-ley 1355 de 1970 -> Ley 1801 de 2016) but the notice governing police apprehension persisted. No repeal found that would reduce the right.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "C-303/2019",
+     "date": "2019",
+     "read_in_full": false,
+     "general_rule": false,
+     "later": "none found",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/Codigo%20de%20Policia.php"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Immigration Detention in Colombia: At the Crossroads of the Americas (Global Detention Project, 2020)",
+     "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "T-530/2019 (Corte Constitucional)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Dating of Decreto 4000 de 2004 (in force 1 Dec 2004), Decreto 834 de 2013 (in force 24 Jun 2013), Decreto 1067 de 2015 (in force 26 May 2015) and Ley 1801 de 2016 (in force 29 Jan 2017). Constitución text not read; Ley 1801 art. 168 read; pre-2017 police code not read (decrees outside this window). T-530/2019, a ruling about migration sanctions, not yet for detention-individualization per se. Ley 437 de 2011 (in MRD citation) does not exist.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 834 de 2013",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Ley 1801 de 2016 (Funcion Pública)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538"
+    },
+    {
+     "title": "T-530/2019",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479"
+    },
+    {
+     "title": "Global Detention Project",
+     "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation cites 'Ley 437 de 2011, art. 49', which does not exist; treat as mis-citation (likely Ley 1437 de 2011 or Ley 1801 de 2016). The starting answer 'Yes' holds on its own date. The starting citation's police-code citation (Ley 1801/2016 art. 168) post-dates 2017 but is the right code as of 1 Jan 2020.",
+   "confidence": "low",
+   "notes": "Answer 'Yes' (individualized determination). 2000 answers are inferred from general police-code rules; 2005-2015 supported by Decreto 4000 art. 109 (compiled in Decreto 1067). Ley 1801/2016 art. 168 applies from 2017-01-29; on 1 Jan 2015 the pre-2017 police code governed."
+  },
+  "q25": {
+   "question_id": 25,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution (Arts. 12, 13, 100, in force since 1991) and the prohibition of torture and cruel, inhuman, or degrading treatment apply to foreigners as nationals. Deportation/expulsion regime (Decreto 2268 de 1995) applied deportation consistently. No migration-specific torture findings documented in this session for ~2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same constitutional protection in force (Arts. 12/13/100). Decreto 4000 de 2004 (1 Dec 2004) gave the DAS an expulsion/deportation regime but did not discriminate against foreigners; no torture-linked provision. T-215/1996 illustrates tutela against a DAS expulsion decision. No 2005-documented torture case read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitucional prohibition plus T-530/2019 general rule (not in force yet); in 2010, no migration-specific torture protection beyond the constitution; administrative tutela remained a channel. No 2010 practice read; Global Detention Project documents 2010-2014 salas transitorias."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitucional prohibition (Art. 12) extended to migrants via Art. 100 & 13. No torture-specific migration rule; Tutela (Art. 86) used in migration cases (e.g., T-530/2019 as of 2019-2020). Global Detention Project (2020) documents first holding facilities 2013 and 36-h retention - early-warning victims of harsh conditions. No 2015-specific findings read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de 1991",
+     "article": "Arts. 12, 13, 100 (torture/treatment; equal treatment; foreigners as nationals)",
+     "role": "cited",
+     "in_force": "1991-07-04 — today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004 / Decreto 1067 de 2015",
+     "article": "Deportation/expulsion regime (Arts. 101-112; 2.2.1.13.1.x)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 — 2015-05-26 (compiled)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.1.1 (deportación - appeals)",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 — today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de 1991",
+     "article": "Arts. 12, 13, 100",
+     "kind": "enacted",
+     "what_changed": "Baseline: foreigners enjoy the same civil rights as nationals; all persons are prohibited from being subjected to torture or cruel, inhuman or degrading treatment or punishment.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125",
+     "passage": "ARTÍCULO 12. Nadie será sometido a desaparición forzada, a torturas ni a tratos o penas crueles, inhumanos o degradantes."
+    },
+    {
+     "date": "2019-11-12",
+     "instrument": "Sentencia T-530 de 2019 (Corte Constitucional)",
+     "article": "(whole decision)",
+     "kind": "ruling",
+     "what_changed": "Confirms due-process/torture protections on migration sanctions/decisions, including protection of family unity of children.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479",
+     "passage": "La autoridad migratoria debe valorar... los postulados constitucionales y los compromisos adquiridos por el Estado en tratados internacionales que versan sobre derechos humanos"
+    },
+    {
+     "date": "2021-??-??",
+     "instrument": "Sentencia SU-397 de 2021 (Corte Constitucional)",
+     "article": "(whole decision)",
+     "kind": "ruling",
+     "what_changed": "Post-dates 2020; confirms torture/inhumane-treatment prohibition for migrants; not in force at 1 Jan 2020. SU-397/2021 read in session (passage confirmed related to migrant transfer/restriction on treatment).",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2021/su397-21.htm",
+     "passage": "Artículo 12 de la Constitución y el artículo 5 de la Convención Americana Sobre Derechos Humanos"
+    }
+   ],
+   "repealed_search": "Searched for torture/treatment protection that existed between 2000 and 2020 and was repealed: none found - constitutional protection (Art. 12) has been continuous since 1991; SU-397/2021 and T-530/2019 extend it. No repeal found.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "T-530/2019",
+     "date": "2019-11-12",
+     "read_in_full": true,
+     "general_rule": true,
+     "later": "none found",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "SU-397/2021",
+     "date": "2021",
+     "read_in_full": true,
+     "general_rule": true,
+     "later": "none found",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2021/su397-21.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Immigration Detention in Colombia: At the Crossroads of the Americas (Global Detention Project, 2020)",
+     "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Defensoría del Pueblo - centro de detención - condiciones (comunicado 205/2021)",
+     "url": "https://www.defensoria.gov.co/en/-/centros-transitorios-de-detenci%C3%B3n-est%C3%A1n-en-peores-condiciones-que-las-c%C3%A1rceles-advierte-el-defensor-del-pueblo",
+     "year": 2021,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Constitution text not read in full; T-215/1996 (1996) not read in full. Global Detention Project practice evidence is post-2013 and covers migration detention. T-530/2019 and SU-397/2021 (post-2020) provide the torture-protection rulings. Practice for 2000 and 2005 is not documented.",
+   "sources_opened": [
+    {
+     "title": "SU-397/2021 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2021/su397-21.htm"
+    },
+    {
+     "title": "T-530/2019",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479"
+    },
+    {
+     "title": "Defensoría del Pueblo comunicado 205/2021",
+     "url": "https://www.defensoria.gov.co/en/-/centros-transitorios-de-detenci%C3%B3n-est%C3%A1n-en-peores-condiciones-que-las-c%C3%A1rceles-advierte-el-defensor-del-pueblo"
+    },
+    {
+     "title": "Global Detention Project - Colombia",
+     "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas"
+    }
+   ],
+   "starting_answer_concern": "The starting answer 'Yes' holds on its own date (1 Jan 2020), but two of its cited sources post-date it: SU-397/2021 (2021) is not in force on 1 Jan 2020 (T-530/2019, 12 Nov 2019, is in force and supports the same protection). The MRD's citation relies on SU-397/2021 as a separate supporting instrument, which is misplaced for a 2020 answer. In addition, Article 100 etc. are constitutional (in force since 1991) - no change from 2000.",
+   "confidence": "low",
+   "notes": "Answer 'Yes' throughout. Practice evidence for 2000-2005 is thin: no torture-related migration case read. SU-397/2021 is a 2021 ruling and not valid at 1 Jan 2020; T-530/2019 is the operative ruling on 1 Jan 2020."
+  }
+ },
+ "meta": {
+  "turns": 49,
+  "calls": 50,
+  "searches": 25,
+  "reads": 25,
+  "out_tokens": 24997,
+  "peak_context": 75774,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 518
+ },
+ "opened": [
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=88479",
+   "find": "contendedor | detention | retención | expulsión | recurso"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1067_2015.htm",
+   "find": "2.2.1.13.3.2 | 2.2.1.13.3.1 | 2.2.1.13.3.3 | 2.2.1.13.2"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.3.2 | 2.2.1.13.3.1 | 2.2.1.13.3.3 | 2.2.1.13.3"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes/1832846",
+   "find": "Artículo 49"
+  },
+  {
+   "url": "https://leyes.co/codigo_nacional_de_policia.htm",
+   "find": "Artículo 168"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=80538",
+   "find": "Artículo 168"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "retención | conducir | conducción"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Deportación | Expulsión | sanciones | reten"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 61 | Artículo 62 | Artículo 63 | Artículo 64 | Artículo 65 | Artículo 66 | Artículo 67 | Artículo 68"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "CAPÍTULO"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "deportación de | Medidas especiales | Artículo 53 | Artículo 54 | Artículo 55"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Derogatorio | derogat"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "fluencia de estancia | excepción"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 76"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Artículo 76. De la vigencia"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "excepción de lo allí establecido respecto de la vigencia"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_2107_2001.htm",
+   "find": "Artículo 29 | Artículo 30 | Artículo 31 | Artículo 32 | Artículo 33 | Artículo 34 | Artículo 35 | Artículo 36 | Artículo 37 | Artículo 38 | retener"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "retención | conducir | conducido"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "ARTÍCULO 111 | ARTÍCULO 109 | ARTÍCULO 110"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14787",
+   "find": "Artículo 297 | Artículo 305 | Artículo 8° | Artículo 6 | Artículo 7"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2021/su397-21.htm",
+   "find": "tortura | trato cruel inhumano degradante"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/wp-content/uploads/2020/12/Immigration-Detention-in-Colombia-At-the-Crossroads-of-the-Americas.pdf",
+   "find": "36 hours | retención | deportación | practice"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/immigration-detention-in-colombia-at-the-crossroads-of-the-americas",
+   "find": "detención | retención | 36 horas"
+  },
+  {
+   "url": "https://www.defensoria.gov.co/en/-/centros-transitorios-de-detenci%C3%B3n-est%C3%A1n-en-peores-condiciones-que-las-c%C3%A1rceles-advierte-el-defensor-del-pueblo",
+   "find": "detención | migrantes | condiciones"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "Expulsión | expulsar | deport"
+  }
+ ],
+ "searches": [
+  "T-530/2019 Corte Constitucional Colombia decisión",
+  "Resolución 2357 de 2020 Colombia migración",
+  "Decreto 1067 de 2015 \"2.2.1.13.3.2\" detención extranjeros",
+  "Ley 437 de 2011 Código de Policía artículo 49",
+  "Decreto 834 de 2013 \"conducción\" extranjero detención retención",
+  "Ley 437 de 2011 Colombia \"artículo 49\" detención",
+  "\"Ley 437\" 2011 Colombia",
+  "Ley 437 de 1998 Código de Policía Nacional Colombia artículo 49 detención",
+  "Código de Policía Colombia Ley 1801 de 2016 derogó código anterior Ley 548 de 1999",
+  "Ley 1801 de 2016 deroga Código de Policía anterior qué decreto",
+  "Ley 1801 de 2016 entró en vigencia fecha",
+  "Decreto 834 de 2013 artículo \"conducción\" o \"retención\" extranjero periodo 36 horas",
+  "Decreto 2107 de 2001 Colombia \"conducción\" OR \"retención\" extranjero artículo",
+  "Ley 906 de 2004 artículo 8 artículo 297 artículo 305 detención",
+  "Constitución Política Colombia artículo 28 artículo 29 artículo 86 tortura artículos 12 13 100 texto",
+  "Colombia detección retención extranjeros Migración Colombia 36 horas informe 2018 2019 2020 práctica",
+  "Colombia migrant detainees inhumane treatment salas transitorias malos tratos informe 2018 Defensoría",
+  "salas transitorias de migración Defensoría migrantes detenidos malos tratos",
+  "\"T-530 de 2019\" fecha sentencia Corte Constitucional",
+  "Decreto 4000 de 2004 \"sesenta\" días entrada en vigencia diciembre 2004",
+  "Colombia control de extranjeros Decreto 633 de 1998 migración",
+  "\"Decreto 633\" 1998 Colombia migración visas",
+  "Colombia decreto visas control extranjeros 1998 \"Decreto\" migración 1999",
+  "Decreto 2268 de 1995 Colombia expulsión deportación extranjeros texto",
+  "Ley 1437 de 2011 Código Administrativo entrada en vigencia"
+ ]
+}

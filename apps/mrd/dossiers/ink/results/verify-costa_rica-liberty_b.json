@@ -1,0 +1,144 @@
+{
+ "name": "verify-costa_rica-liberty_b",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 21,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Constitución Política art. 48 (habeas corpus for everyone to guarantee personal liberty and integrity, also guaranteeing fundamental rights from international human-rights instruments) and art. 19 (same individual/social rights for foreigners); Ley 7135 arts. 15-16 (habeas corpus against unlawful restraint of liberty and integrity, also connected violations) and art. 26-type remedies. Ley 8764 art. 31(1) (access to justice, due process, defense) and art. 31(5) (24h precautionary apprehension max, 30-day administrative detention max, dignified place); art. 194 (precautionary measures appealable to Tribunal Administrativo Migratorio within 3 days, not suspending); art. 211 (DGME chooses among periodic reporting, apprehension, bond, document seizure, house arrest); art. 229 (suspension of impugned acts on appeal, and when detained the DGME must decide whether to keep apprehension or replace with less burdensome measure). These give migrants an appeal on legality of detention (apprehension and its extension under 'resolución justificada', art. 31(5)(a)), its conditions (art. 31(5)(c)) and its length (24h/30-day caps; extension only by justified resolution; habeas corpus review). Habeas corpus extends to conditions and length. International law (ICCPR art. 9(4), ACHR art. 7(6)) is directly enforceable under Const. art. 7 and Ley 7135 art. 2(a).",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is practice, not regulation: Voto 2025-019485 (Sala Constitucional, ~200 US deportees held at CATEM; habeas corpus upheld ~4-3, ordered release within 15 days and damages), plus La Nación reporting incomplete compliance and the MNPT 2025 annual report (de facto detention, no judicial review access, retention of documents). The caveat: most petitions were brought by civil society and the Defensoría rather than by detainees themselves, and no independent routine review of ordinary deportation detention was found. That is a gap but not systematic failure of the appeal mechanism; 'Usually' is the right level.",
+    "read": [
+     {
+      "title": "Constitución Política, arts. 19, 40, 48",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 7135, Ley de la Jurisdicción Constitucional, art. 15",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, arts. 31, 194, 211, 229",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 23,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764: art. 31(5) limits detention to exceptional circumstances, 'siempre y cuando no exista otra medida menos gravosa', and requires a justified resolution by the director general to extend the 24h precautionary apprehension; deportation may only be initiated once the infraction is confirmed and a less burdensome measure ruled out. Art. 211 lists five precautionary measures the DGME 'podrá acordar' (periodic reporting, apprehension order, bond, document seizure, house arrest) — i.e. case-by-case choice. Art. 229 requires the DGME, whenever a detained person files an appeal, to decide whether to maintain the apprehension or replace it with a less burdensome measure. Art. 194 makes each measure appealable. Read with art. 19 and Constitution arts. 37/40, these require an individualized necessity/proportionality determination for each migrant rather than automatic detention; covers all foreigners subject to migration control, including irregular migrants (art. 31(5)) and with the asylum protections of art. 31(9).",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Sometimes; Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "The main documented breach is the 2025 CATEM episode: a single DGME resolution confined ~200 US deportees (mostly visa-restriction group 4) to CATEM as a group and without individual detention decisions; the Sala Constitucional in Voto 2025-019485 found this an illegitimate deprivation of liberty and demanded necessity/proportionality justification per case, and the MNPT 2025 report likewise found de facto detention with no precautionary apprehension measure. Outside this episode, the DGME states it conducts individual interviews and I found no independent monitoring of routine deportation detention. This is one group-wide pattern plus mixed routine practice — Hence between Sometimes and Usually; confidence medium-low for ordinary cases.",
+    "read": [
+     {
+      "title": "Ley 8764, art. 31(5)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, art. 211",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, art. 229",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 25,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Verfassung/Constitution art. 40 (no one subjected to cruel or degrading treatment; statements obtained through violence null); art. 19 (same individual rights for foreigners); penal Code art. 381 bis (Ley 10213, added 2022): punished 3-15 years for anyone who uses methods of torture causing serious physical/mental/emotional harm, on grounds of race, ethnicity, religion, age, sex, sexual orientation, political opinion, 'condición migratoria', disability, genetic characteristics or any other condition, and punishes public officials who order/instigate/fail to prevent torture; Ley 8764 art. 31(5)(c) (detained foreigner entitled to a place guaranteeing 'trato digno y respetuoso', respecting gender, generational, disability specificities) and art. 31(7) (dignified and adequate treatment on apprehension, with interpreter and consular access); art. 7(6) (asylum/protection from torture). CAT (1993) and OPCAT (2005, Defensoría as MNPT) and ACHR art. 5 are supra-legal under Const. art. 7 and enforceable via habeas corpus (Ley 7135 art. 15). All migrants covered regardless of status.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence is practice: MNPT 2025 annual report monitored CATEM Sur and airport holding area; reported good lighting/natural ventilation and good practices, but also flagged risks — an isolation cell without use protocol, heat, retention of identity documents, de facto deprivation of liberty, differential treatment of US deportees — and the DGME accepted several recommendations. The CAT/C/CRI/CO/3 findings focused mainly on prisons; the 2025 Delfino report warns of 'regressive' human-rights context but does not document systematic torture of migrants. No pattern of torture of migrants found, but real conditions gaps; 'Usually' fits.",
+    "read": [
+     {
+      "title": "Constitución Política, art. 40",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley 10213 / Código Penal art. 381 bis",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=97074&nValor3=130542"
+     },
+     {
+      "title": "Ley 8764, art. 31(5)(c), 31(7)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 12,
+  "calls": 14,
+  "searches": 4,
+  "reads": 10,
+  "out_tokens": 5153,
+  "peak_context": 35053,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 116
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Art. 48 | habeas corpus | art. 40 | cruel"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Art. 31 | precautionary measure | apprehension | 24 hours | 30 days | dignified"
+  },
+  {
+   "url": "https://www.icoder.go.cr/fileadmin/documentos/tramites/visas/1.4.1._Ley_General_de_Migraci%C3%B3n_y_Extranjer%C3%ADa_No_8764.pdf",
+   "find": "ARTÍCULO 31 | medidas cautelares | art. 194 | art. 211 | art. 229"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2009/7261.pdf",
+   "find": "ARTÍCULO 31 | medidas cautelares | artículo 194 | artículo 211 | artículo 229"
+  },
+  {
+   "url": "https://bufetedecostarica.com/wp-content/uploads/2026/04/ley-general-de-migracion-y-extranjeria_8764_v20260429.pdf",
+   "find": "ARTÍCULO 31 | medidas cautelares | artículo 194 | artículo 211 | artículo 229"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "24 horas | treinta | digna"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "medidas cautelares | Tribunal Administrativo Migratorio | less burdensome | menos gravosa"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 211 | ARTÍCULO 31"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=38533&strTipM=TC",
+   "find": "Artículo 15 | habeas corpus | Artículo 26"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=97074&nValor3=130542",
+   "find": "artículo 381 bis"
+  }
+ ],
+ "searches": [
+  "Ley 8764 Costa Rica artículo 31 derechos de extranjeros aprisionamiento 24 horas 30 días",
+  "Ley 8764 artículo 194 211 229 Tribunal Administrativo Migratorio apremio apelación tres días hábiles",
+  "Costa Rica Código Penal artículo 381 bis tortura Ley 10213 2022 migratory status",
+  "Voto 2025-019485 Sala Constitucional CATEM liberar migrantes"
+ ]
+}

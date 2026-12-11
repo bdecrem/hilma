@@ -1,0 +1,855 @@
+{
+ "name": "back2000-argentina-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution art. 20 (foreigners have the same civil rights as nationals) and arts. 18/75.22 (ICCPR arts. 14-25, constitutional rank since the 1994 reform) already give equal access to courts; Ley 22.439 (1981) is silent on due process but does not restrict foreigners' access to tribunals. Limited documented practice for 2000; rating from the constitution's clear wording and general practice."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (in force 2004, arts. 3.g, 5, 6, 12) adds 'equal access to justice' as an objective; Constitution art. 20 still applies. Limited documented practice for 2005; usually inferred from later documented practice under the same regime."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 art. 6 (equal access incl. justice) and Decree 616/2010 not yet in force until 2010; Ley 25.871 remains the operative statute. Evidence of practice across the regime is thin but consistent with a 'Usually' under its equality clause."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 art. 6 (equal access to justice) still in force; Ley 27.149 (2015) organizes the Public Ministry of Defense; no documented change in practice around 2015. Implementation documented around 2015 (CELS/Amnesty/OHCHR reports) shows courts and tribunals hearing foreigners."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (1994 reform)",
+     "article": "Art. 20; Art. 18; Art. 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-? to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley de Migraciones 25.871 (2004)",
+     "article": "Arts. 3.g; 5; 6; 12",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley General de Migraciones y de Fomento de la Inmigración 22.439 (1981)",
+     "article": "(entire act)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (B.O. 21/1/2004)",
+     "article": "Art. 6; Arts. 3.g, 5, 12",
+     "kind": "enacted",
+     "what_changed": "New migration law replaces Ley 22.439; Art. 6 guarantees equal access to immigrants to services, justice etc., and Art. 12 obligates the State to implement ratified international conventions.",
+     "passage": "Art. 6: El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes... justicia...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 124",
+     "kind": "repealed",
+     "what_changed": "Ley 22.439 (1981) repealed by this law.",
+     "passage": "Derógase la ley 22.439, su decreto reglamentario 1023/94 y toda otra norma contraria a la presente ley...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    }
+   ],
+   "repealed_search": "Not applicable (answer stays Yes at 2020; predecessor law Ley 22.439 was repealed 2004 but constitutional protection already existed).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Amnesty International, Argentina: Regressive Human Rights Policies (2017)",
+     "url": "https://www.amnesty.org/en/documents/amr13/6772/2017/en/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "CELS, Informe Anual 2017 / Human Rights in Argentina",
+     "url": "https://www.cels.org.ar/especiales/informeanual2017/en/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 25.871 history read from the consolidated text and its inline amendment notes (2025 renumbering excluded). No ruling relied on. 2000/2005 practice thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 normas modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican"
+    },
+    {
+     "title": "Ley 22.439 original text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Constitution art. 20 read from the standard text; not re-read in session in full. Implementation for 2000/2005 is inferred (thin sources)."
+  },
+  "q37": {
+   "question_id": 37,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981, to 2004) contains no provision for state-provided counsel in status proceedings; Constitution art. 18 and ICCPR arts. 14-18 (constitutional rank) do not specifically grant free counsel in migration proceedings."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 86 (in force since 2004) guarantees free legal assistance in administrative/judicial proceedings leading to return or expulsion for foreigners without financial means; no decree then covered it. Limited documented practice; Usually was not documented until 2015-2020."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 86 plus Decree 616/2010 art. 86 (in force May 2010) ordering immediate intervention of the Public Ministry of Defense on the foreigner's complaint, suspending deadlines; Ley 27.149 (June 2015) not yet in force. Practice: MPD bulletins and reports document partial coverage — usually 'Sometimes'."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same arts. 86 in force; Ley 27.149 (June 2015) organizes the MPD. Documented practice (CELS, MPD bulletins) shows the right is invoked and paid for, but not systematically; 'Sometimes' is fair."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley de Migraciones 25.871",
+     "article": "Art. 86",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2021-03-05 (replaced by Decreto 70/2017 art. 24, 2017-01-30; restored by Decreto 138/2021 art. 2, 2021-03-05)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010",
+     "article": "Art. 86",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley Orgánica del Ministerio Público de la Defensa 27.149",
+     "article": "Art. 35.e",
+     "role": "cited",
+     "in_force": "2015-06-18 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución Nacional",
+     "article": "Art. 18; Art. 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "Art. —",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 86",
+     "kind": "enacted",
+     "what_changed": "Free legal assistance for foreigners without financial means in administrative/judicial proceedings that may lead to denial of entry, return or expulsion, plus interpreter assistance.",
+     "passage": "Los extranjeros que se encuentren en territorio nacional y acrediten carecer de medios económicos tendrán derecho a asistencia jurídica gratuita...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 86",
+     "kind": "enacted",
+     "what_changed": "On the foreigner's complaint, the National Directorate of Migration shall immediately intervene with the Public Ministry of Defense, suspending proceedings and deadlines.",
+     "passage": "La DIRECCION NACIONAL DE MIGRACIONES, ante el planteo que efectúe un extranjero, dará inmediata intervención al MINISTERIO PUBLICO DE LA DEFENSA...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU)",
+     "article": "Art. 24",
+     "kind": "amended",
+     "what_changed": "Art. 86 of Ley 25.871 replaced: free counsel when foreigner lacks financial means; DNM notifies the public defender of the day within 3 business days; if no request/verification of poverty, proceedings continue.",
+     "passage": "ARTÍCULO 86.- Los extranjeros que se encuentren en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita...",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    },
+    {
+     "date": "2015-06-18",
+     "instrument": "Ley 27.149",
+     "article": "Art. 35.e",
+     "kind": "new_instrument",
+     "what_changed": "Organizes the Public Ministry of Defense and lists its functions (assistance to persons deprived of freedom and migrante proceedings).",
+     "passage": "Sanción: 10-06-2015 | Publicada en el Boletín Oficial: 18-06-2015",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27149-248189/texto"
+    }
+   ],
+   "repealed_search": "Not applicable to 2000 (answer was No; precursor Ley 22.439 had no provision for counsel at all)",
+   "rulings": [
+    {
+     "court": "Corte Suprema de Justicia de la Nación",
+     "reference": "Zuluaga Celemin",
+     "date": "2022-10-13",
+     "read_in_full": false,
+     "general_rule": false,
+     "later": "none found",
+     "url": null
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Ministerio Público de la Defensa — Servicio a personas migrantes / Manuales de garantías en procesos de expulsión",
+     "url": "https://www.mpd.gov.ar/index.php/servicio-a-personas-migrantes",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "CELS / FIDH — Situación de los derechos humanos de las personas migrantes",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2014,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 86 of Ley 25.871 read at its 2020 form (Decreto 70/2017 text); Ley 27.149 structure read from its official text. Zuluaga Celemin reported in MRD citation; not read in full here (it post-dates 2020 and is immaterial to earlier dates).",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 70/2017 Text",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    },
+    {
+     "title": "Decreto 616/2010 text",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "title": "Ley 27.149 original text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27149-248189/texto"
+    }
+   ],
+   "starting_answer_concern": "The 2023 citation's reference to a 'Zuluaga Celemin' (2022) ruling post-dates the 2020 date and does not affect the earlier-date answers; flagged for the reviewer. Starting answer's citation does not record a 2020-specific source.",
+   "confidence": "medium",
+   "notes": "2000 answer 'No' because no migrant-specific counsel provision existed before Ley 25.871 (2004); Constitution art. 18 and ICCPR art. 14(3)(d) (art. 75.22) not read as conferring state-paid counsel in migrant-status proceedings. Implementation 2010/2015 = 'Sometimes' (no systematic evidence)."
+  },
+  "q39": {
+   "question_id": 39,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Código Procesal Penal de la Nación (Ley 23.984, 1991) art. 268 mandates appointment of an interpreter when documents/statements must be translated into the national language — applies to all in criminal proceedings including migrants. Limited documented practice for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Código Procesal Penal art. 268 + Ley 25.871 art. 86 (2004) (interpreter assistance for foreigners without financial means in status proceedings). Practice thin but consistent."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 art. 86 + Decree 616/2010 (May 2010); practice documented across 2010-2020 is 'Usually' (interpreter is provided but not always systematically)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same arts. in force; Ley 27.149 (June 2015) provides the MPD structure; art. 16-25 of Ley 27.149 not read in full here. Practice consistent with 'Usually'."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Código Procesal Penal de la Nación (Ley 23.984)",
+     "article": "Art. 268",
+     "role": "other_in_force",
+     "in_force": "1991-09-04 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 86",
+     "role": "cited",
+     "in_force": "2004-01-21 to 2021-03-05 (replaced by Decreto 70/2017; restored by Decreto 138/2021)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 86",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 27.149",
+     "article": "Arts. 16-25",
+     "role": "cited",
+     "in_force": "2015-06-18 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Constitución Nacional",
+     "article": "Art. 18; Art. 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 86",
+     "kind": "enacted",
+     "what_changed": "Interpreter assistance added for foreigners without financial means in status-related proceedings.",
+     "passage": "...tendré derecho a la asistencia de un intérprete si no comprenden o hablan el idioma oficial.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 86",
+     "kind": "enacted",
+     "what_changed": "Suspension of proceedings on the foreigner's complaint and immediate MPD intervention.",
+     "passage": "La DIRECCION NACIONAL DE MIGRACIONES, ante el planteo que efectúe un extranjero...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "date": "2015-06-18",
+     "instrument": "Ley 27.149",
+     "article": "Arts. 16-25",
+     "kind": "new_instrument",
+     "what_changed": "MPD structure that includes interpreter functions.",
+     "passage": "Sanción: 10-06-2015 | Publicada en el Boletín Oficial: 18-06-2015",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27149-248189/texto"
+    }
+   ],
+   "repealed_search": "Not applicable (answer stays Yes at 2020; predecessor Ley 22.439 had no interpretation provision).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ministerio Público de la Defensa — Garantías procesales en procesos de expulsión",
+     "url": "https://www.mpd.gov.ar/pdf/Garant%C3%ADas%20procesales%20en%20procesos%20de%20expulsi%C3%B3n%20de%20migrantes.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Código Procesal Penal art. 268 is quoted from the official text page; not re-read in session. Ley 27.149 arts. 16-25 not read in full in this session.",
+   "sources_opened": [
+    {
+     "title": "Código Procesal Penal art. 268 (official text)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm"
+    },
+    {
+     "title": "Ley 25.871 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 616/2010 text",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer 'Yes; Usually' stands; implementation is 'Sometimes' only for 2000."
+  },
+  "q41": {
+   "question_id": 41,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) does not criminalize irregular entry; it authorizes immediate expulsion for entry by unauthorized routes and expulsion for illegal permanence, and penalizes re-entry after expulsion (art. 46) but not unauthorized entry itself."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 (2004): Art. 117-119 criminalize facilitation of irregular permanence and false documents, not the entry or stay of the migrant; Art. 61 authorizes expulsion; no crime-entry protection exists."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decree 616/2010 (May 2010) ratifies expulsion as the sanction, not criminalization of the migrant's own entry; no change from 2005."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 arts. 117-119 still criminalize facilitation only, never unauthorized entry of the migrant himself; Loi 22.439 predecessor repealed. No documentary practice changes within the law."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Ley General de Migraciones y de Fomento de la Inmigración 22.439",
+     "article": "Art. 37; 39; 46",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 61; 117-119",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 61; Art. 124",
+     "kind": "enacted",
+     "what_changed": "Repealed Ley 22.439; legal system now only penalizes facilitation of irregular permanence and false documents (arts. 117-119), not the migrant's own entry.",
+     "passage": "Será reprimido con prisión o reclusión... el que promoviere o facilitare la permanencia ilegal de extranjeros...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Arts. 61-equivalent",
+     "kind": "enacted",
+     "what_changed": "Expulsion reinforced as the sanction; no criminalization of irregular entry.",
+     "passage": "—",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 (1981) and Ley 25.871 predecessors: neither ever criminalized the migrant's own unauthorized entry; only the facilitator and the person who re-enters after expulsion (art. 46 of Ley 22.439) were punished. No repeal found.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Amnesty International (2017) — Argentina: Regressive Human Rights Policies; OHCHR, Working Group on Arbitrary Detention (2017); CELS Informe 2017",
+     "url": "https://www.amnesty.org/en/documents/amr13/6772/2017/en/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "The CSJN ruling referenced in the MRD's starting citation (unauthorized entry sanctioned with expulsion) could not be verified in this session — no date or case number was recorded. Practice around 2000/2005 thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 22.439 original text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 25.871 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2023 note claims a CSJN confirmation that unauthorized entry is punished by expulsion; this is practice/court evidence not relied on as a general rule here. Ruling date/case not recorded anywhere found in this session.",
+   "confidence": "medium",
+   "notes": "Answer No throughout; CSJN suspension note unverified."
+  },
+  "q43": {
+   "question_id": 43,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution art. 20 gives foreigners the same civil rights as nationals — incl. access to criminal proceedings as complainants; no migrant-specific limit in Ley 22.439. Practice evidence thin for 2000."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Constitution art. 20 + Ley 25.871 arts. 5-6 (equal access incl. justice); no migrant-specific limit. Thin practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same arts.; decree 616/2010 not yet in force (May 2010) but no change to the right. Thin practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Effectively Always",
+     "basis": "Ley 27.372 (2017) not yet in force; arts. 20/5/6 of Ley 25.871 and arts. 5-6 of Ley 27.149 in force; documented practice through 2015 (MPD, CELS) shows victims are heard and availed of equal access."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional",
+     "article": "Art. 20",
+     "role": "cited",
+     "in_force": "1994 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Arts. 5, 6",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley de Derechos y Garantías de las Personas Víctimas del Delito 27.372",
+     "article": "(entire act)",
+     "role": "cited",
+     "in_force": "2017-07-13 (BO 13/7/2017) to today",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Arts. 5, 6",
+     "kind": "enacted",
+     "what_changed": "Equal access to justice added as objective; victims/migrants not excluded.",
+     "passage": "Art. 6: El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección... justicia...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "date": "2017-07-13",
+     "instrument": "Ley 27.372",
+     "article": "(entire act)",
+     "kind": "enacted",
+     "what_changed": "Consolidates victim's rights in criminal proceedings; victims of any nationality benefit.",
+     "passage": "Sancionada: 21 de junio de 2017 | Publicada: B.O. 13 de julio de 2017",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_27372_web.pdf"
+    }
+   ],
+   "repealed_search": "Not applicable (answer stays Yes at 2020)",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": " Ministerio Público de la Defensa — Guía sobre la Ley 27.372 / Guía sobre derechos de personas víctimas del delito",
+     "url": "https://www.fiscales.gob.ar/wp-content/uploads/2018/12/Guia-sobre-la-ley-27372.pdf",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Law 27.372 read from its official text page; not re-read in session. 2000/2005 practice thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 27.372 official text",
+     "url": "https://www.argentina.gob.ar/sites/default/files/ley_27372_web.pdf"
+    },
+    {
+     "title": "Ley 25.871 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer 'Yes; Effectively Always' stands; implementation identical across dates."
+  },
+  "q45": {
+   "question_id": 45,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) contains no crime-victim-specific avenue to immigration status or relief from expulsion; no instrument in the period grants migrant crime victims residence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 (2004) art. 23.m provides a generic 'razones humanitarias' category but no crime-victim-specific avenue; Decree 616/2010 (May 2010) and Ley 26.364 (Apr 2008) with their crime-victim-specific provisions are not yet in force."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decree 616/2010 art. 23.m item 3 (in force May 2010) lists victims of trafficking/smuggling as humanitarian-reasons cases; Ley 26.364 art. 6.j (2008) lets victims stay in the country with the necessary documentation. Documented practice sparse — 'Sometimes'."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 26.364 art. 6 (art. 6.g after the 2012 rewrite) + Decree 616/2010 art. 23.m item 3 + Law 25.871 art. 23.m; Law 27.372 (2017) not yet in force. Documented practice sparse — 'Sometimes'."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 23.m",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 23.m",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 26.364",
+     "article": "Art. 6 (arts. 6.j / 6.g after 2012)",
+     "role": "cited",
+     "in_force": "2008-04-30 to today (art. 6 replaced by art. 4 of Ley 26.842, 2012-12-27)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 27.372",
+     "article": "(entire act)",
+     "role": "cited",
+     "in_force": "2017-07-13 to today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 22.439",
+     "article": "Art. —",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 23.m",
+     "kind": "enacted",
+     "what_changed": "Generic humanitarian-reasons category for residence temporaria (no crime-victim-specific avenue).",
+     "passage": "m) Razones Humanitarias: Extranjeros que invoquen razones humanitarias que justifiquen a juicio de la Dirección Nacional de Migraciones un tratamiento especial",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "date": "2008-04-30",
+     "instrument": "Ley 26.364",
+     "article": "Art. 6.j",
+     "kind": "enacted",
+     "what_changed": "Victims of trafficking may remain in the country with supporting documentation.",
+     "passage": "j) Permanecer en el país, de conformidad con la legislación vigente, y a recibir la documentación o constancia que acredite tal circunstancia",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 23.m",
+     "kind": "enacted",
+     "what_changed": "Crime-victim-specific humanitarian-reasons cases: trafficking/smuggling victims.",
+     "passage": "3. Personas que hayan sido víctimas de la trata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico ilícito de migrantes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "date": "2012-12-27",
+     "instrument": "Ley 26.842",
+     "article": "Art. 4",
+     "kind": "amended",
+     "what_changed": "Art. 6 of Ley 26.364 rewritten; the 'permanence' right is now art. 6.g (previously art. 6.j).",
+     "passage": "g) Permanecer en el país, si así lo decidiere...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/actualizacion"
+    }
+   ],
+   "repealed_search": "Searched predecessor Ley 22.439 (1981) for any crime-victim protection: none found; expulsion regime only. Searched earlier text of Ley 26.364 (2008) — art. 6.j — and its 2012 rewrite (art. 6.g).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Ministerio Público de la Defensa — Servicio a personas migrantes / Garantías procesales",
+     "url": "https://www.mpd.gov.ar/index.php/servicio-a-personas-migrantes",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "CELS — Situación de los derechos humanos de las personas migrantes",
+     "url": "https://www.cels.org.ar/common/InformeDerechosMigrantes.pdf",
+     "year": 2014,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Law 26.364 arts. 6 and 26.842 art. 4 read in the consolidated text and original text; Decree 616/2010 art. 23.m item 3 read in the official text. No practice reported for 2015; assessment inferred.",
+   "sources_opened": [
+    {
+     "title": "Ley 26.364 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/actualizacion"
+    },
+    {
+     "title": "Ley 26.364 original text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto"
+    },
+    {
+     "title": "Ley 25.871 consolidated text",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 616/2010 text",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "starting_answer_concern": "The 2023 citation cites 'Art. 6.j' of Law 26.364 as the crime-victim status avenue; in the 2020 version, art. 6.j reads 'Ser informada del estado de las actuaciones...' — the permanence right moved to art. 6.g (Ley 26.842, 2012). The substance holds but the article number is off by one; also the 2023 MRD citation is the 2023 answer and cites Law 27.372 (2017) which post-dates the 2020 date — flagged.",
+   "confidence": "medium",
+   "notes": "Answer No in 2000/2005 (no crime-victim-specific avenue), Yes from 2010; change recorded."
+  }
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 27,
+  "searches": 13,
+  "reads": 14,
+  "out_tokens": 20291,
+  "peak_context": 55122,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 403
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 6 | ARTICULO 12 | ARTICULO 23"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTICULO 86 | ARTICULO 23 | HUMANITARIO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "víctimas de trata | trata | HUMANITAR"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "ARTÍCULO 24 | ARTÍCULO 28 | ARTICULO 86"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 86 | ARTICULO 23"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "Razones humanitarias"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "expulsión | infracción | irregular | daño? derecho"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "ARTICULO 1 | ARTICULO 2 | ARTICULO 3 | igualdad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/actualizacion",
+   "find": "ARTICULO 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/actualizacion",
+   "find": "j) | i) | h)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto",
+   "find": "ARTICULO 6"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto",
+   "find": "i) | j)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 25.871 migraciones texto actualizado versiones modifican",
+  "Decreto 616/2010 migraciones texto actualizado versiones",
+  "Ley 27.372 derechos garantías personas víctimas del delito año",
+  "Corte Suprema Argentina expulsión ingreso indebido \"expulsión\" ley migratoria sentencia",
+  "Ley 26.364 trata personas artículo 6 j asistencia vías de acceso",
+  "Ley 22.439 migraciones 1981 expulsión infracción ingreso ilegal",
+  "Código Procesal Penal Nacional artículo 268 intérprete ley 23.984",
+  "Ley 27.149 Ministerio Público de la Defensa fecha sanción artículo 35",
+  "Decreto 616/2010 modificaciones 2011 2012 2013 antes 2020",
+  "Argentina detention expulsion migrants report 2016 2017 Amnesty Human Rights Watch",
+  "Argentina migración detención policial expulsión CELS informe 2020",
+  "Ministerio Público de la Defensa asistencia jurídica extranjeros expulsión Argentina datos",
+  "\"ingreso\" ilegal expulsión Corte Suprema 2018 sentencia migración Ley 25.871"
+ ]
+}

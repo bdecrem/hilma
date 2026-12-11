@@ -5,11 +5,11 @@ import { createEffect, createResource, createSignal, For, on, onCleanup, Show } 
 import type { JSX } from 'solid-js'
 import type { Ola } from '../lib/ola.ts'
 import type { AskTarget, CompareInfo, CompareResultLine, Problem, Step, Turn } from '../lib/types.ts'
-import { AskMenu, type AskOption } from './AskMenu.tsx'
+import { AskMenu, MenuButton, type AskOption, type MenuRow } from './AskMenu.tsx'
 import { runSummary, stepVerb } from '../lib/conversation.ts'
 import { JOB_PROPOSED } from '../lib/steps.ts'
 import { projectPaths } from '../lib/blocks.ts'
-import { COMMANDS, commandMatches, parseCommand, reactionOnly, REACTIONS, shown, turnReaction, type CommandName } from '../lib/commands.ts'
+import { COMMANDS, parseCommand, reactionOnly, REACTIONS, shown, SKILLS, slashMatches, turnReaction, withSkillWord, type CommandName } from '../lib/commands.ts'
 import { clock } from '../lib/format.ts'
 import { Answer } from './Answer.tsx'
 import { Icon } from './Icon.tsx'
@@ -17,6 +17,7 @@ import { StretchCard } from './StretchCard.tsx'
 import { QuestionCard } from './QuestionCard.tsx'
 import { canOpen, compare, desk, plainPath, wrong } from '../lib/api.ts'
 import { CompareLine, CompareSheet } from './Compare.tsx'
+import { heldStep } from './ApprovalSheet.tsx'
 
 // Requests that work in any project, empty or not: nothing here names a file the person may not have.
 
@@ -29,12 +30,6 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
   const [now, setNow] = createSignal(Date.now())
-  // On a phone the line under the Lots of permissions switch is shown before the first request
-  // and right after the switch is flipped; once a conversation is under way it gives its room to
-  // the conversation (2026-11-18: with it, the conversation had about a quarter of the screen).
-  const [switchTouched, setSwitchTouched] = createSignal(false)
-  // The next request puts it away again.
-  createEffect(on(() => [props.ola.state.turns.at(-1)?.request, props.ola.state.turns.length, props.ola.state.suggestion?.id], () => setSwitchTouched(false), { defer: true }))
   const tick = setInterval(() => working() && setNow(Date.now()), 1000)
   onCleanup(() => clearInterval(tick))
 
@@ -217,7 +212,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
   // "No such command" at once. Escape puts the menu away until the text changes.
   let input: HTMLTextAreaElement | undefined
   const typedWord = () => props.draft.trim()
-  const matches = () => commandMatches(typedWord())
+  const matches = () => slashMatches(typedWord())
   const [active, setActive] = createSignal(0)
   const [dismissed, setDismissed] = createSignal(false)
   createEffect((prev: string | undefined) => {
@@ -243,6 +238,25 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
     run(`/${name}`)
     queueMicrotask(() => input?.focus())
   }
+  /** A skill chosen (the "/" list or the "+" menu): its word at the start of the draft, the rest kept, the caret at the end. Nothing is sent. */
+  const pickSkill = (word: string) => {
+    const d = withSkillWord(props.draft, word)
+    props.setDraft(d)
+    queueMicrotask(() => {
+      if (!input) return
+      input.focus()
+      input.setSelectionRange(d.length, d.length)
+    })
+  }
+  const choose = (m: { word: string; skill: boolean }, fromKeys: boolean) => (m.skill ? pickSkill(m.word) : pick(m.word as CommandName, fromKeys))
+  /** The "+" under the box: Add files, then the skills, then the commands. */
+  const plusRows = (): MenuRow[] => [
+    { label: 'Add files', act: props.onAddFiles },
+    'divider',
+    ...SKILLS.map((k): MenuRow => ({ label: k.label, word: k.word, act: () => pickSkill(k.word) })),
+    'divider',
+    ...COMMANDS.map((c): MenuRow => ({ label: c.summary, word: c.name, act: () => pick(c.name, false) })),
+  ]
   const onKey = (e: KeyboardEvent) => {
     if (e.isComposing) return
     const list = matches()
@@ -254,7 +268,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
       }
       if ((e.key === 'Enter' && !e.shiftKey) || e.key === 'Tab') {
         e.preventDefault()
-        pick(list[Math.min(active(), list.length - 1)], true)
+        choose(list[Math.min(active(), list.length - 1)], true)
         return
       }
     }
@@ -346,13 +360,12 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
         <Show when={s().help}>
           <section class="command-help" aria-label="Commands">
             <p class="command-help-title">Commands</p>
-            <p class="command-help-lede">Type one at the start of a message. Only the request after it is sent.</p>
             <dl>
-              <For each={COMMANDS}>
+              <For each={[...COMMANDS.map((c) => ({ word: c.name, label: c.summary })), ...SKILLS]}>
                 {(c) => (
                   <div>
-                    <dt>/{c.name}</dt>
-                    <dd>{c.summary}</dd>
+                    <dt>/{c.word}</dt>
+                    <dd>{c.label}</dd>
                   </div>
                 )}
               </For>
@@ -386,7 +399,7 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                 ? 'Claude works in your project too, but your request and the parts of your files it reads go to Anthropic.'
                 : s().engine === 'hosted'
                   ? `The hosted open model works in your project too, but your request, this conversation and the parts of your files it reads go to ${s().hosted?.provider ?? 'an outside company'}.`
-                  : 'Ola works on this machine. Nothing you ask leaves it.'}
+                  : ''}
             </span>
           </fieldset>
         </Show>
@@ -405,18 +418,18 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                 <Show when={matches().length}>
                   <ul id="command-list" role="listbox" aria-label="Commands">
                     <For each={matches()}>
-                      {(name, i) => (
+                      {(m, i) => (
                         <li
-                          id={`command-${name}`}
+                          id={`command-${m.word}`}
                           role="option"
                           aria-selected={i() === active()}
                           classList={{ active: i() === active() }}
                           onMouseDown={(e) => e.preventDefault()}
                           onMouseEnter={() => setActive(i())}
-                          onClick={() => pick(name, false)}
+                          onClick={() => choose(m, false)}
                         >
-                          <span class="command-name">/{name}</span>
-                          <span class="command-summary">{COMMANDS.find((c) => c.name === name)!.summary}</span>
+                          <span class="command-name">/{m.word}</span>
+                          <span class="command-summary">{m.label}</span>
                         </li>
                       )}
                     </For>
@@ -437,9 +450,9 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
               aria-autocomplete="list"
               aria-expanded={menuOpen() && matches().length > 0}
               aria-controls={menuOpen() && matches().length ? 'command-list' : undefined}
-              aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)]}` : undefined}
+              aria-activedescendant={menuOpen() && matches().length ? `command-${matches()[Math.min(active(), matches().length - 1)].word}` : undefined}
               value={props.draft}
-              placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Work is under way. You can write your next request.' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Make something new, or change one of your things…'}
+              placeholder={composer().placeholder === 'answer' ? 'Or write your answer here…' : composer().placeholder === 'working' ? 'Your next request…' : s().engine === 'claude' && s().claude?.enabled ? 'Ask Claude to make or change something…' : s().engine === 'hosted' && s().hosted?.enabled ? 'Ask the hosted open model to make or change something…' : 'Ask Ola…'}
               onInput={(e) => props.setDraft(e.currentTarget.value)}
               onKeyDown={onKey}
             />
@@ -463,15 +476,13 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
           </div>
           <div class="composer-tools">
             <div class="composer-foot">
-              <button type="button" class="link-button on-paper" onClick={props.onAddFiles}>
-                <Icon name="plus" size={16} /> Add files
-              </button>
+              <MenuButton name="Add" buttonLabel="Add" buttonClass="link-button on-paper composer-add" class="composer-add-menu" rows={plusRows()} button={<Icon name="plus" size={18} />} />
             </div>
             <div class="autonomy lots-perms" classList={{ on: s().autonomy === 'go' }}>
               {/* One switch, not two look-alike buttons (OLA-127: tapping the chosen one seemed to do nothing),
                   under its one name everywhere, "Lots of permissions" (OLA-139; one per runtime, OLA-142). */}
               <label class="lots-toggle" for="lots-switch">
-                <input id="lots-switch" type="checkbox" role="switch" checked={s().autonomy === 'go'} onChange={(e) => (setSwitchTouched(true), props.ola.setAutonomy(e.currentTarget.checked ? 'go' : 'ask'))} />
+                <input id="lots-switch" type="checkbox" role="switch" checked={s().autonomy === 'go'} onChange={(e) => props.ola.setAutonomy(e.currentTarget.checked ? 'go' : 'ask')} />
                 {/* Drawn like Settings' switches: the knob moves across, the pill turns blue, Off becomes On. */}
                 <span class="switch" aria-hidden="true" aria-checked={s().autonomy === 'go'}>
                   <span class="switch-knob" />
@@ -479,19 +490,6 @@ export function Drawer(props: { ola: Ola; open: boolean; onClose: () => void; on
                 </span>
                 <span class="lots-toggle-label">Lots of permissions</span>
               </label>
-              <span class="autonomy-hint" classList={{ quiet: (s().turns.length > 0 || !!s().suggestion) && !switchTouched() }}>
-                {s().engine === 'claude' && s().claude?.enabled
-                  ? s().autonomy === 'ask'
-                    ? 'Claude asks before it runs code or writes a file.'
-                    : 'Claude works inside this project without asking. It cannot reach the internet from here.'
-                  : s().engine === 'hosted' && s().hosted?.enabled
-                    ? s().autonomy === 'ask'
-                      ? 'The hosted open model asks before it runs code or writes a file.'
-                      : 'The hosted open model works inside this project without asking. It cannot reach the internet from here.'
-                    : s().autonomy === 'ask'
-                    ? 'Ola asks before it runs code or writes a file.'
-                    : 'Ola works inside this project without asking, web searches and downloads included.'}
-              </span>
             </div>
           </div>
         </div>
@@ -550,14 +548,9 @@ function TurnView(props: { turn: Turn; now: number; last: boolean; alsoMade: str
       </div>
       <Show when={!only()}>
       <div class="said-ola" classList={{ 'said-claude': byClaude(), 'said-hosted': byHosted(), 'said-second': bySecond() }}>
-        <Show
-          when={byOther()}
-          fallback={
-            <p class="who">
-              <span class="ola-dot" aria-hidden="true" /> Ola
-            </p>
-          }
-        >
+        {/* Ola's own answer has no name or mark: the request sits in its box on the right, and what
+            is outside it is Ola's (Bart, Dec 8). An answer by another model still says whose it is. */}
+        <Show when={byOther()}>
           <p class="who">
             <span class={byClaude() ? 'claude-dot' : bySecond() ? 'second-dot' : 'hosted-dot'} aria-hidden="true" />
             <span>
@@ -765,7 +758,7 @@ function StepRow(props: { step: Step; current: boolean; engine?: Turn['engine'] 
             {' '}
             <strong>{s().object}</strong>
           </Show>
-          <Show when={s().status === 'waiting'}>
+          <Show when={s().status === 'waiting' && heldStep() !== s().id}>
             <span class="waiting-tag">{s().tool === 'question' ? ' waiting for your answer' : ' waiting for your yes'}</span>
           </Show>
           <Show when={s().status === 'failed'}>

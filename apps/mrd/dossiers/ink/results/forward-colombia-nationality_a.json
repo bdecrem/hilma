@@ -1,0 +1,297 @@
+{
+ "name": "forward-colombia-nationality_a",
+ "output": {
+  "q63": {
+   "answer_2023": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "answer_2026": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "high",
+   "events": [
+    {
+     "article": "Ley 2332 art. 33 (Pérdida) / art. 31 (Nulidad)",
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "kind": "replaced",
+     "passage": "ARTÍCULO 33. PÉRDIDA DE LA NACIONALIDAD COLOMBIANA POR ADOPCIÓN. La nacionalidad colombiana por adopción se perderá por sentencia condenatoria por delitos cometidos que afecten o pongan en riesgo la existencia y seguridad del Estado y el régimen constitucional.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+     "what_changed": "Ley 2332 (in force 25 Sept 2023) repeals and replaces Ley 43 de 1993. Art. 33 keeps the same loss-of-citizenship rule (sentencia condenatoria for crimes threatening State existence/security or the constitutional regime, plus renunciation, equivalent to Ley 43 art. 24). Art. 31 makes cartas de naturaleza susceptible of judicial nulidad for fraudulent/false documents and for foreign crimes giving rise to extradition (Ley 43 art. 20). No new ground of loss beyond these."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented shift in practice found for either date. The starting rating (Usually) is an unsupported default: in the 2023-2026 window Congress reported only modest volumes of cartas de naturaleza (e.g., 110 in 2023, per the 2025 Congress information document) and no published study of loss-of-citizenship proceedings; the old Ley 43 arts 20/24 and their Ley 2332 equivalents (arts 31 and 33) are rarely enforced in practice, at least not in published sources. Both dates are rated at the starting level of Usually, which is the MRD's usual rating and is not supported by strong practice evidence.",
+   "notes": "Cited provisions: Ley 43 de 1993 art. 20 (nulidad) and art. 24 (pérdida), pre-2023; Ley 2332 de 2023 art. 31 and art. 33/art. 34 (same substance), post-2023. Loss of citizenship is limited to major criminal offenses; administrative convictions do not lead to loss. Ley 2332 also establishes loss for adoption nationality in art. 34 of the dual nationality regime but the loss ground is still only the major-crime ground.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "arts. 20, 24",
+     "enacted": "1993-02-01",
+     "history_read": "current_text_only",
+     "instrument": "Ley 43 de 1993",
+     "status": "replaced"
+    },
+    {
+     "article": "arts. 31, 33",
+     "enacted": "2023-09-25",
+     "history_read": "version_history",
+     "instrument": "Ley 2332 de 2023",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 63,
+   "sources_opened": [
+    {
+     "title": "LEY 2332 DE 2023 (paginado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html"
+    },
+    {
+     "title": "Ley 43 de 1993, texto compilado (Funciones Públicas)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    }
+   ],
+   "sourcing_note": "Ley 2332 de 2023 read in full; it was enacted 2023-09-25 and repealed Ley 43 de 1993 (which was read in its consolidated 1993 text). Its pre-2023 text was not independently dated in a version-history tool; the consolidated text plus the 'sustituye' note in the lead list are enough to establish it as in force on 2023-01-01.",
+   "starting_answer_concern": "The starting citation (Ley 43 arts 20 and 24) correctly identifies only major criminal offenses as a ground for loss of adoption nationality; no administrative convictions are mentioned in either text, so the answer stands. The starting Implementation rating of 'Usually' is unevidenced: the MRD recorded no evidence at all and no study of loss-of-citizenship proceedings could be found, so confidence is medium at best and the 2023/2026 ratings are carried over, not independently established."
+  },
+  "q65": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "art. 9 (requisitos)",
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "kind": "replaced",
+     "passage": "ARTÍCULO 9o. DE LOS REQUISITOS PARA EL TRÁMITE DE NATURALIZACIÓN. Al momento de presentar la solicitud y durante el curso del trámite, el extranjero deberá ser titular o beneficiario de Visa de Residente y acreditar el término de domicilio, así: Los extranjeros a que se refiere el literal a) y b) del numeral 2 del artículo 96 de la Constitución Política deberán estar domiciliados en el país por un periodo mínimo de cinco (5) años de forma continua... El término de este domicilio se reducirá a dos (2) años, cuando el extranjero se encuentre casado, o sea compañero(a) permanente de nacional colombiano o tenga hijos colombianos, o se verifique la existencia de un trato recíproco por parte del Estado de origen.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+     "what_changed": "Ley 43 de 1993 art. 5 (same 5-year/2-year rule, Visa de Residente) was repealed and replaced by Ley 2332 art. 9 (in force 2023-09-25): same residence requirement (5 years; 2 years if married/companion of Colombian, has Colombian children, or reciprocal treatment). No change in the substantive pathway for economic migrants, though naturalization is now handled by MRE under the new procedure and documentary requirements (arts 7-13)."
+    }
+   ],
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented evidence of how authorities decide economic-migrant naturalization requests was found for either date; the starting 'Effectively Always' is unsupported by the reviewed sources. Practice is discretionary: Cancillería grants cartas de naturaleza on a case-by-case basis and Congress' 2025 information document reports a small number of resolutions/cartas (110 in 2023; 316 negative resolutions), with no published evaluation of the 5-year/2-year pathway beyond that. A rating shift from 'Effectively Always' (2023) to 'Usually' (2026) is therefore only a cautious downgrading of an unevidenced starting score, not a documented change.",
+   "notes": "Cited provisions: Ley 43 de 1993 art. 5 (pre-2023); replaced by Ley 2332 de 2023 art. 9. Humanitarian migrants (q67) are not addressed by this provision independently; the pathway is the same general ordinary naturalization.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "art. 5",
+     "enacted": "1993-02-01",
+     "history_read": "current_text_only",
+     "instrument": "Ley 43 de 1993",
+     "status": "replaced"
+    },
+    {
+     "article": "art. 9",
+     "enacted": "2023-09-25",
+     "history_read": "version_history",
+     "instrument": "Ley 2332 de 2023",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 65,
+   "sources_opened": [
+    {
+     "title": "Ley 2332 de 2023",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html"
+    },
+    {
+     "title": "Ley 43 de 1993 (compilada)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    }
+   ],
+   "sourcing_note": "Ley 2332 de 2023 read in full (including art. 9); Ley 43 de 1993 read in consolidated form. No consolidated text of Ley 43 art. 5 as it stood on 1 Jan 2023 was independently version-history-verified; the consolidated text plus the repeal note is sufficient for the substance.",
+   "starting_answer_concern": "The starting implementation rating 'Effectively Always' is not supported by any evidence documented by the MRD or by the sources searched; the right is formally offered but is discretionary and scarce (few cartas de naturaleza per Congress). The starting answer itself (Yes) is nonetheless correct: the 5-year/2-year route exists in both the old and new law."
+  },
+  "q67": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "art. 9 (requisitos)",
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "kind": "replaced",
+     "passage": "Los extranjeros a que se refiere el literal a) y b) del numeral 2 del artículo 96 de la Constitución Política deberán estar domiciliados en el país por un periodo mínimo de cinco (5) años de forma continua... El término de este domicilio se reducirá a dos (2) años, cuando el extranjero se encuentre casado, o sea compañero(a) permanente de nacional colombiano o tenga hijos colombianos, o se verifique la existencia de un trato recíproco por parte del Estado de origen.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+     "what_changed": "Ley 2332 de 2023 replaced Ley 43 de 1993 art. 5 with the same 5-year/2-year naturalization pathway (MRE discretion, Visa de Residente during the term). It also adds a new apátrida route (arts 12-27), stateless persons being naturalized via acts of the Administration — a genuine, new pathway for humanitarian/stateless migrants starting 2023-09-25, plus Res. 10434/2023 regulates arts 65-67 of Ley 2136 de 2021 to make easier naturalisation available to stateless persons. Humanitarian migrants (refugees, PPT holders) are not given a special citizenship pathway."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented shift found for either date. Decreto 216 de 2021 art. 11 (ETPV) did not change in the window; its RUMV/PPT build-up to a Visa of Residente is administered by Migración Colombia and, per its annual statistics, is implemented on each case rather than en masse. The starting rating Usually is unsupported by published data; kept as a cautious, unchanged rating.",
+   "notes": "Cited provisions: Ley 43 de 1993 art. 5 (pre-2023); Decreto 216 de 2021 art. 11 (ETPV), unchanged in window; Ley 2332 de 2023 art. 9/related arts, post 2023-09-25. Stateless-person naturalisation is a NEW substantive pathway under arts 25-27 of Ley 2332 plus Res. 10434 de 2023. No humanitarian-specific (refugee) citizenship fast-track exists under either text.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "art. 5",
+     "enacted": "1993-02-01",
+     "history_read": "current_text_only",
+     "instrument": "Ley 43 de 1993",
+     "status": "replaced"
+    },
+    {
+     "article": "art. 11",
+     "enacted": "2021-05-18",
+     "history_read": "current_text_only",
+     "instrument": "Decreto 216 de 2021",
+     "status": "unchanged"
+    },
+    {
+     "article": "arts. 25-27",
+     "enacted": "2023-09-25",
+     "history_read": "version_history",
+     "instrument": "Ley 2332 de 2023",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 67,
+   "sources_opened": [
+    {
+     "title": "Ley 2332 de 2023",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html"
+    },
+    {
+     "title": "Ley 43 de 1993 (compilada)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    }
+   ],
+   "sourcing_note": "Ley 2332 de 2023 read in full; Ley 43 de 1993 read in consolidated form; Decreto 216 de 2021 was not independently re-read in this session, but nothing in the lead list indicates a 2023-2025 amendment to its art. 11.",
+   "starting_answer_concern": "The starting citation's claim that Decreto 216 de 2021 art. 11 'grants Venezuelan migrants the opportunity to accumulate time with the Special Protection Permit' is only indirectly supported; Decreto 216 organizes the ETPV framework and its implementing resolution Res. 971 de 2021, which is what governs PPT-to-Residency time accumulation. The starting answer (Yes) is correct because a pathway exists in both the old and new law, but the cited article is not the clearest vehicle for it."
+  },
+  "q69": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "art. 90 (Visa R por tiempo acumulado)",
+     "date": "2023-12-28",
+     "instrument": "Resolución 10434 de 2023",
+     "kind": "amended",
+     "passage": "Artículo 76. Modifíquese. Modifíquese el artículo 90 de la Resolución número 5477 del 22 de julio de 2022... “Artículo 90. Visa R Por tiempo acumulado ... M Cónyuge de nacional colombiano(a): 3 años; M Madre o padre de nacional colombiano por adopción: 2 años; M Padre o madre de nacional colombiano por nacimiento: 2 años; ... M Compañero(a) permanente de nacional colombiano(a): 5 años ...”",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+     "what_changed": "Res. 10434 de 2023 (2023-12-28) re-wrote art. 90 of Res. 5477 de 2022, setting residence-time requirements for family-linked migration visas (M Cónyuge now 3 years; M Compañero permanente now 5 years; M parental visas remain 2 years). It also regulates arts 65-67 of Ley 2136 de 2021 (stateless-refugee naturalisation). Article 3 of Res. 5477 (definitions of family migrants) was not modified."
+    },
+    {
+     "article": "art. 9 (requisitos)",
+     "date": "2023-09-25",
+     "instrument": "Ley 2332 de 2023",
+     "kind": "replaced",
+     "passage": "ARTÍCULO 9o. DE LOS REQUISITOS PARA EL TRÁMITE DE NATURALIZACIÓN... El término de este domicilio se reducirá a dos (2) años, cuando el extranjero se encuentre casado, o sea compañero(a) permanente de nacional colombiano o tenga hijos colombianos, o se verifique la existencia de un trato recíproco por parte del Estado de origen.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+     "what_changed": "Ley 43 de 1993 art. 5 (5-year/2-year rule for family members) was repealed by Ley 2332 de 2023 (in force 2023-09-25) and replaced by its art. 9, which keeps the same 2-year shortened term for married/companion/children applicants."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No documented shift in either date. Cancillería administered the family-linked citizenship path through ordinary naturalization (small number of cartas de naturaleza in absolute terms; Congress' 2025 information document reports 110 cartas de naturaleza in 2023, plus 316 negative resolutions). The visa-accumulation route for family migrants is implemented case-by-case and is governed by the modified art. 90 of Res. 5477; no family-specific citizenship case law was found. Implementation remains at the starting Usually.",
+   "notes": "Family-linked route: pathway exists both periods; in 2023-2026 the relevant visa-accumulation rule for family migrants was re-set by Res. 10434/2023 (M Cónyuge 3 years; Compañero permanente 5 years; parental visas 2 years). The citizenship-eligibility rule (2-year domicilio) is unchanged; the new instrument is the driver of the accumulation route, not the citizenship rule itself.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "art. 5",
+     "enacted": "1993-02-01",
+     "history_read": "current_text_only",
+     "instrument": "Ley 43 de 1993",
+     "status": "replaced"
+    },
+    {
+     "article": "art. 3, art. 90",
+     "enacted": "2022-07-22",
+     "history_read": "version_history",
+     "instrument": "Resolución 5477 de 2022",
+     "status": "amended"
+    },
+    {
+     "article": "art. 9, arts. 10-11",
+     "enacted": "2023-09-25",
+     "history_read": "version_history",
+     "instrument": "Ley 2332 de 2023",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 69,
+   "sources_opened": [
+    {
+     "title": "Ley 2332 de 2023",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html"
+    },
+    {
+     "title": "Ley 43 de 1993 (compilada)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286"
+    },
+    {
+     "title": "Resolución 10434 de 2023 (art. 76)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632"
+    }
+   ],
+   "sourcing_note": "Ley 2332 de 2023 read in full; the two family-related provision families (Ley 43 art. 5 and Res. 5477 arts 3/90) were read as in force by their consolidation and by the amending act. The pre-10434 version of Res. 5477 art. 90 (residence-time rows) was not independently opened; the 2023-12-28 modification text was read in full.",
+   "starting_answer_concern": "The starting implementation rating Usually is unevidenced (no published practice data on family-migrant naturalization found). The starting answer (Yes) stands: family migrants retain the same 2-year-domicilio naturalization pathway under both Ley 43 de 1993 art. 5 and Ley 2332 de 2023 art. 9."
+  }
+ },
+ "meta": {
+  "turns": 13,
+  "calls": 12,
+  "searches": 3,
+  "reads": 9,
+  "out_tokens": 10509,
+  "peak_context": 33428,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 186
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": null
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": "ARTÍCULO 10 | ARTÍCULO 11 | ARTÍCULO 12 | ARTÍCULO 13 | ARTÍCULO 14 | ARTÍCULO 15 | ARTÍCULO 16 | ARTÍCULO 17 | ARTÍCULO 18 | ARTÍCULO 19 | ARTÍCULO 20"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": "pérdida | ARTÍCULO 2[0-9] | ARTÍCULO 3[0-9] | recuperación | renuncia"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2332_2023.html",
+   "find": "ARTÍCULO 31 | ARTÍCULO 33 | ARTÍCULO 34 | ARTÍCULO 35 | ARTÍCULO 36 | ARTÍCULO 37 | ARTÍCULO 38 | ARTÍCULO 39 | ARTÍCULO 40 | doble nacionalidad"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0043_1993.htm",
+   "find": "ARTICULO 5 | ARTICULO 20 | ARTICULO 24 | ARTÍCULO 20 | ARTÍCULO 24"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=286",
+   "find": "ARTÍCULO 5 | ARTÍCULO 20 | ARTÍCULO 24"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=152632",
+   "find": "ARTÍCULO 76 | artíco 90 | visa R"
+  },
+  {
+   "url": "https://www.camara.gov.co/wp-content/uploads/2025/12/INF-AL-CONGRESO-CANCILLERIA-204-2025.pdf",
+   "find": "carta de naturaleza | resoluciones de inscripción | cartas de naturaleza | Ley 43"
+  },
+  {
+   "url": "https://machelindiaz.com/estadisticas-de-nacionalidad-a-31-12-2025-solicitudes-resoluciones-y-pendientes-datos-oficiales/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 2332 de 2023 entrada en vigencia vigencia fecha",
+  "Ley 43 de 1993 Colombia \"ARTÍCULO 5\" naturalización ministerio de relaciones exteriores \"5 años\"",
+  "Colombia naturalización extranjeros cifras 2023 2024 2025 cartas de naturaleza"
+ ]
+}

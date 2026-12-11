@@ -8,13 +8,14 @@ import SwiftUI
 /// stacked cards. Two layouts were drawn and compared, apple-shots/settings: a toolbar of panes,
 /// chosen, and a sidebar like System Settings.)
 enum SettingsPane: String, CaseIterable, Identifiable {
-  case general, account, models, skills, phone, advanced
+  case general, account, models, project, skills, phone, advanced
   var id: String { rawValue }
   var title: String {
     switch self {
     case .general: "General"
     case .account: "Account"
     case .models: "Models"
+    case .project: "Project"
     case .skills: "Skills"
     case .phone: "Phone"
     case .advanced: "Advanced"
@@ -25,6 +26,7 @@ enum SettingsPane: String, CaseIterable, Identifiable {
     case .general: "gearshape"
     case .account: "person.crop.circle"
     case .models: "cpu"
+    case .project: "folder"
     case .skills: "wand.and.stars"
     case .phone: "iphone"
     case .advanced: "gearshape.2"
@@ -49,6 +51,8 @@ struct SettingsView: View {
   var fallbacksPreview: FallbackSettings? = nil
   /// Screenshots: Advanced as it would look (on, with a count), without asking the server.
   var keptPreview: KeptSettings.Preview? = nil
+  /// Screenshots: a cloud project's store with its settings in it (Models and Project).
+  var cloudPreview: OlaStore? = nil
   @AppStorage("ola.settingsPane") private var chosen = SettingsPane.general.rawValue
   /// Redraws when the runtime on screen changes (the Cloud group reads its store).
   @AppStorage(LocalSettings.shownKey) private var shown = Runtime.cloud.rawValue
@@ -59,6 +63,7 @@ struct SettingsView: View {
       switch p {
       case .account: account != nil
       case .models: whereOla != nil
+      case .project: projectStore != nil
       case .skills: skills != nil
       case .phone: phoneLink != nil || phonePush != nil
       case .general, .advanced: true
@@ -101,7 +106,9 @@ struct SettingsView: View {
     case .account:
       if let account { AccountSettings(account: account, cli: cli) }
     case .models:
-      if let whereOla { ModelsSettings(controller: whereOla, preview: fallbacksPreview) }
+      if let whereOla { ModelsSettings(controller: whereOla, preview: fallbacksPreview, previewCloud: cloudPreview) }
+    case .project:
+      if let p = projectStore { ProjectSettingsPane(store: p, name: projectName) }
     case .skills:
       if let skills { SkillsSettings(info: skills) }
     case .phone:
@@ -126,6 +133,13 @@ struct SettingsView: View {
 
   /// The store holding the cloud runtime's sessions (on screen, or the other one).
   var cloudStore: OlaStore { whereOla?.store(.cloud) ?? store }
+
+  /// The cloud project whose Settings the Project pane shows: one this Mac is signed in to.
+  var projectStore: OlaStore? { cloudPreview ?? (cloudStore.config?.account == true ? cloudStore : nil) }
+  var projectName: String? {
+    guard let slug = projectStore?.config?.cloudProject else { return nil }
+    return whereOla?.cloudProjects.first { $0.slug == slug }?.name ?? OlaCloud.names[slug]
+  }
 
   /// The cloud runtime: one status line, and "Connect Again…" only when it is not connected
   /// (OLA-210, Bart: "it should just show status and 'connect again' if the status is Not
@@ -273,10 +287,13 @@ final class FallbackSwitches {
 /// and what is true in the cloud. Which runtime is on screen does not change what this pane shows.
 struct ModelsSettings: View {
   var controller: WhereOlaWorks
+  /// Screenshots: the cloud project's store with its settings already in it.
+  var previewCloud: OlaStore?
   @State private var local: FallbackSwitches
 
-  init(controller: WhereOlaWorks, preview: FallbackSettings?) {
+  init(controller: WhereOlaWorks, preview: FallbackSettings?, previewCloud: OlaStore? = nil) {
     self.controller = controller
+    self.previewCloud = previewCloud
     _local = State(initialValue: FallbackSwitches(controller: controller, runtime: .local, preview: preview))
   }
 
@@ -308,10 +325,6 @@ struct ModelsSettings: View {
       Text("Off unless you turn them on. Type /claude or /hosted before a request to hand over just that one.")
         .font(.callout).foregroundStyle(.secondary)
     }
-    Section(Runtime.cloud.label) {
-      LabeledContent("Fallbacks") { Text("Not yet").foregroundStyle(.secondary) }
-      SettingNote("Cloud sessions from this Mac use Ola\u{2019}s own model only, for now.")
-    }
     .onAppear { local.reload() }
     .alert(local.asking == .claude ? "Turn on Fallback to Claude?" : "Turn on Fallback to the hosted open model?", isPresented: Binding(get: { local.asking != nil }, set: { if !$0 { local.asking = nil } })) {
       Button("Turn On") { local.accept() }
@@ -319,10 +332,33 @@ struct ModelsSettings: View {
     } message: {
       Text(local.asking == .claude ? FallbackWords.claudeConsent : FallbackWords.hostedConsent(provider))
     }
+    // The cloud project's own, as the website's Settings shows them (its owner changes them).
+    if let cloud = cloudStore {
+      CloudProjectSettingsSections(store: cloud, parts: .fallbacks, header: cloudHeader)
+        .onAppear { cloud.onProjectSettingsChanged = { Task { await controller.refreshCloudHosted() } } }
+    }
   }
 
   func binding(_ w: Fallback) -> Binding<Bool> {
     Binding(get: { local.f.isOn(w) }, set: { local.set(w, $0) })
+  }
+
+  /// The cloud project's store, when this Mac is signed in to one.
+  var cloudStore: OlaStore? { previewCloud ?? (controller.store(.cloud).config?.account == true ? controller.store(.cloud) : nil) }
+  var cloudHeader: String { Runtime.cloud.label + (cloudName.map { ": \($0)" } ?? "") }
+  var cloudName: String? {
+    guard let slug = cloudStore?.config?.cloudProject else { return nil }
+    return controller.cloudProjects.first { $0.slug == slug }?.name ?? OlaCloud.names[slug]
+  }
+}
+
+/// Project: the cloud project's web search and downloads, and the room it takes, as the website's
+/// Settings page shows them (its fallbacks are under Models, beside this Mac's).
+struct ProjectSettingsPane: View {
+  var store: OlaStore
+  var name: String?
+  var body: some View {
+    CloudProjectSettingsSections(store: store, parts: [.web, .room], header: name)
   }
 }
 

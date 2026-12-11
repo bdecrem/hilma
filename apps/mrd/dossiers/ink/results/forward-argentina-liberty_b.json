@@ -1,0 +1,300 @@
+{
+ "name": "forward-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 43",
+     "article": "Art. 43",
+     "enacted": "1994",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 23.098 (Hábeas Corpus), Art. 3",
+     "article": "Art. 3",
+     "enacted": "1997",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871, Art. 70",
+     "article": "Art. 70",
+     "enacted": "2004",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Decreto 616/2010, Art. 70",
+     "article": "Art. 70",
+     "enacted": "2010",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025), art. 19",
+     "article": "Ley 25.871, Art. 70",
+     "kind": "amended",
+     "what_changed": "Pre-2025 Art. 70 (restored by Decreto 138/2021, B.O. 5/3/2021, repealing the 2017 version) allowed suspension for two business days when a detained foreigner claimed the right to protection under art. 29/62. The substituted Art. 70 requires that when the expulsion becomes firm, the DNM asks the judge to order retención mediante resolución fundada, with retención limited to the sole purpose of carrying out the expulsion; excepcional retención before the expulsion becomes firm only for reasons of public safety, national defence or public health; and if a new fact is alleged (parent/child/spouse of a native Argentine), the DNM may suspend retención briefly (up to 48 business hours) without more procedural cushion for length of detention.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+     "passage": "ARTÍCULO 70.- Cuando se encuentre firme la expulsión de un extranjero y no habiendo orden de retención dictada de oficio por la justicia, la DIRECCIÓN NACIONAL DE MIGRACIONES solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada. La medida tendrá como único objetivo cumplir con la expulsión."
+    }
+   ],
+   "implementation_then_now": "In 2023, habeas corpus remained available against unlawful detention and expulsion orders were individually decided; PPN and migrant-rights observers reported routine use of habeas corpus and of individual expulsion review, so 'Usually'. In 2026, the 2025 reform (DNU 366/2025) hardened retención rules and increased deportations (~1.74 per day in Q1 2025 vs 1.21/day in 2023, ~620 in 2024), with organized criticism that due process is weakened; habeas corpus practice still exists but access to quick remedies against retención appears to have tightened, so the rating is kept at Usually rather than upgraded. No systematic failure is documented; no evidence of general collapses in habeas-corpus practice either.",
+   "practice_sources": [
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei: qué muestran los datos sobre expulsiones de extranjeros que delinquen",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 70's 2023 text (restored by Decreto 138/2021) is reconstructed from the consolidated text's antecedente notes and the 2023 coding's quoted text; the actual pre-2021 text was not re-opened. Habeas Corpus art. 43/3 were not re-read. DNU 366/2025 published 2025-05-29 with immediate vigencia, so it applies on 2026-01-01.",
+   "sources_opened": [
+    {
+     "title": "Decreto 366/2025 — boletín oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Ley 25871 — texto actualizado, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer cites art. 70 as the basis for appealing length of detention; the citation actually rests on Constitution art. 43 and Ley 23.098 for the appeal right, while art. 70 is a detention/suspension provision. The decree citation ('Decreto for the Law N°25.871, Article 70') is ambiguous (retention provision of Decreto 616/2010). Implementation should be judged mainly by habeas-corpus practice, which was not documented in the starting answer.",
+   "confidence": "medium",
+   "notes": "Covers all migrants (constitucional right; Habeas Corpus available to anyone in favor of the detained; arts. 70/75/76-78 of Ley 25.871). Decreto 616/2010 art. 70 still reads 'firme y consentida' and is now out of step with the 2025 Ley; flag for reviewer."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871, Art. 66",
+     "article": "Art. 66",
+     "enacted": "2003",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871, Art. 70",
+     "article": "Art. 70",
+     "enacted": "2004",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Convención sobre las Trabajadoras Migrantes y sus Familiares, arts. 16, 22",
+     "article": "arts. 16, 22",
+     "enacted": "unknown",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Convención Americana sobre Derechos Humanos, Art. 22.9",
+     "article": "Art. 22(9)",
+     "enacted": "1969",
+     "history_read": "not_found",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025), art. 19",
+     "article": "Ley 25.871, Art. 70",
+     "kind": "amended",
+     "what_changed": "Art. 70 was rewritten: retención now requires a judicial order (fundada) after expulsion is firm, and on exception may be requested even before it is firm when safety/defence/health reasons intervene; individual examination of expulsion cases (Art. 66) is untouched and remains the rule for individual determination of expulsion.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+     "passage": "ARTÍCULO 70.- Cuando se encuentre firme la expulsión de un extranjero y no habiendo orden de retención dictada de oficio por la justicia, la DIRECCIÓN NACIONAL DE MIGRACIONES solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada. La medida tendrá como único objetivo cumplir con la expulsión."
+    }
+   ],
+   "implementation_then_now": "In 2023 each expulsion was examined and decided individually (Art. 66 unchanged) and the 2023 starting rating of Effectively Always is consistent with that rule being a fixed, unaltered textual requirement. In 2026 Art. 66 remains unchanged and no ruling or documented practice shows individual examination being skipped; the 2025 reform affects the retención stage after individual expulsion decisions, not the underlying individualized-determination requirement, so the rating is kept at Effectively Always, with confidence that the textbook rule is observed in individual expulsions.",
+   "practice_sources": [
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei: qué muestran los datos sobre expulsiones de extranjeros que delinquen",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 66 text was read; no substitutions appear in the consolidated text's antecedentes (only 2004 sanction and no amendments). Art. 70 2023 text reconstructed from restoration history. Art. 22(9) of the American Convention was not read.",
+   "sources_opened": [
+    {
+     "title": "Ley 25871 — texto actualizado, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 366/2025 — boletín oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    }
+   ],
+   "starting_answer_concern": "Art. 66 governs examination of expulsion cases (i.e. the expulsion decision itself), not the individual determination of a detention; the citation is fine for individualized expulsion but over-claims for detention. The starting rating of Effectively Always has no specific practice evidence behind it and should be read as to individual expulsion, not detention duration.",
+   "confidence": "medium",
+   "notes": "Art 66 (individualized examination of expulsion) applies to all migrants; no discriminatory exception. No ruling recorded in the window."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer_2023": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+   "answer_2026": "Yes, right to be free from torture but not cruel, inhumane, or degrading treatment or punishment",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Convención contra la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes (Ley 23.945)",
+     "article": "Convención — Incorporación vía art. 75, inc. 22",
+     "enacted": "1988",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Nacional, Art. 75, inc. 22",
+     "article": "Art. 75(22)",
+     "enacted": "1994",
+     "history_read": "not_found",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871 (Migraciones), Art. 5",
+     "article": "Art. 5",
+     "enacted": "2004",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025), art. 1",
+     "article": "Ley 25.871, Art. 6 (not cited)",
+     "kind": "amended",
+     "what_changed": "The equality/guarantees provision Art. 6 was rewritten ('El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección…'). Art. 5 itself was untouched, and the prohibition of torture/inhumane treatment (Convención art. 16 + Constitución art. 75 inc. 22) is unchanged.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+     "passage": "ARTICULO 6° — El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria"
+    }
+   ],
+   "implementation_then_now": "In 2023 the constitution and the incorporated UNCAT have long guaranteed protection from torture and cruel, inhumane or degrading treatment to everyone, including migrants; documented penitentiary-rights reports indicate ordinary habeas-corpus/PPN corrective action. In 2026 no constitutional or statutory change to the prohibition occurred (the 2025 DNU touched Art. 6, not Arts. 5, 6?/75), so the ratifying framework is identical. Practice evidence specifically on migrants is thin; the usual rating of Usually (constitutional protection honoured in the main) is retained for both years, with a low-confidence caveat.",
+   "practice_sources": [
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei: qué muestran los datos sobre expulsiones de extranjeros que delinquen",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Art. 5 and Art. 75(22) were not re-read in this session (their text is stable); UNCAT not re-opened. Art. 6 substitution shown in the consolidated text's notes. The 2023 coding quoted art 5 as saying equality 'between nationals and migrants' — that phrasing is closer to art. 6; art 5's actual wording (guarantee of conditions for equality of trato) shows the starting answer's quote slightly mismatches its citation.",
+   "sources_opened": [
+    {
+     "title": "Ley 25871 — texto actualizado, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Chequeado — Reforma migratoria de Javier Milei",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    },
+    {
+     "title": "Decreto 366/2025 — boletín oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's selected option (torture but NOT cruel/inhumane/degrading) under-reads the protection: the Convention against Torture (incorporated by constitutional rank via art. 75 inc. 22) and the constitutional/human-rights framework both prohibit cruel, inhumane or degrading treatment in the same terms, so the accurate answer is arguably 'Yes' (full protection). Held as starting answer regardless.",
+   "confidence": "low",
+   "notes": "Covers all migrants (treaty incorporated in constitutional hierarchy; no nationality exclusion). No practice source covering torture of migrants specifically — rating is based on the general constitutional regime; confidence low."
+  }
+ },
+ "meta": {
+  "turns": 15,
+  "calls": 17,
+  "searches": 9,
+  "reads": 8,
+  "out_tokens": 11282,
+  "peak_context": 32136,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 159
+ },
+ "opened": [
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 19 | artículo 70 | artículo 66 | individualiz | expulsión"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 70 | entrará en vigencia | vigencia | entrada en vigencia"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 70 | inexistencia de orden de retención | suspenda la ejecución"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=413297",
+   "find": "ARTÍCULO 70"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "hecho nuevo"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTÍCULO 66 | ARTÍCULO 70 | ARTÍCULO 5 | ARTÍCULO 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 66 | ARTICULO 70 | ARTICULO 67 | ARTICULO 68"
+  },
+  {
+   "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+   "find": "2024 | 2025 | expul | por día | retención"
+  }
+ ],
+ "searches": [
+  "Decreto 366/2025 Argentina Ley 25.871 migraciones texto",
+  "Argentina Ley 25.871 artículo 66 70 artículo 70 suspensión expulsión",
+  "Ley de Hábeas Corpus 23.098 texto vigente 2025 modificaciones",
+  "Argentina Ley 25.871 retención preventiva expulsiones 2024 2025 datos Dirección Nacional de Migraciones",
+  "Decreto 616/2010 artículo 70 retención expulsión migraciones",
+  "Argentina detención extranjeros 2024 2025 retención informe derechos humanos habeas corpus",
+  "\"Ley 23.098\" modificada 2024 OR 2025 OR 2026 hábeas corpus",
+  "retención preventiva expulsión migrantes Argentina 2024 2025 estadísticas habeas corpus",
+  "Decreto 138/2021 art 2 artículo 70 Ley 25.871 texto original \"hecho nuevo\""
+ ]
+}

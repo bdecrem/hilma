@@ -1,0 +1,89 @@
+{
+ "name": "forward-argentina-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Regulatory Decree 616/2010 (Decreto 616/2010), art. 61, still reads (P15): \"Se deberá resguardar el derecho de la persona a la información sobre la asistencia consular conforme lo dispuesto por la Convención de Viena sobre Relaciones Consulares ... aprobada por Ley Nº 17.081\" (the person's right to information on consular assistance must be protected under the Vienna Convention, approved by Law 17.081). The list of amending norms for Decreto 616/2010 (P6) shows only Dirección Nacional de Migraciones dispositions on residence permits in 2023-2024, none touching art. 61. DNU 366/2025 replaced art. 61 of Ley 25.871 (P1), but the decree's art. 61, which carries the consular clause, was not amended. The Vienna Convention, approved by Ley 17.081, still binds Argentina, so the answer is Yes on both dates. There is no practice evidence in the packet for either period. The MRD's starting rating, \"Usually; Rarely\", is not one of the allowed options because the two levels are not neighbours. I kept \"Usually\" for both dates on the basis of that starting rating, not new evidence.",
+   "packet": "thin",
+   "missing": "I would need the text of Ley 17.081 (Vienna Convention, arts. 36-37) as published on InfoLEG. I would also need practice evidence on consular notification of detained or expelled foreigners for 2021-2025, for example from the Comité Nacional para la Prevención de la Tortura (CNPT) guide (P8, which could not be read), Defensoría General de la Nación (MPD) reports, or UN treaty-body observations.",
+   "confidence": "low"
+  },
+  "q17": {
+   "question_id": 17,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025",
+     "article": "arts. 13, 25 (amending Ley 25.871 arts. 53 bis-type inspection powers, 70, 78)",
+     "kind": "amended",
+     "what_changed": "The decree widened preventive retention (detention) of foreigners. The excerpts shown contain no exception for children. Its only reference to minors, in the preamble, protects family reunification. It does not create a ban on detaining child migrants.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P7",
+      "P12"
+     ]
+    }
+   ],
+   "reason": "The starting answer was No: no statute expressly prohibits detaining children because of their migrant status. The provisions on retention (detention) in Ley 25.871, arts. 70-72, and Decreto 616/2010, arts. 70-71 (P4, P15), have no child exception. The excerpts of DNU 366/2025 shown (P7, P12, P1) say nothing about detaining minors. Its only mention of minors is a preamble line that \"quedarán a salvo los derechos de los menores\" (the rights of minors affected by residence cancellations and entry bans will be safeguarded), and that is about family reunification. No amendment or ruling in the window creates the protection, so the answer is No on both dates.",
+   "packet": "thin",
+   "missing": "I would need the full text of DNU 366/2025, checked for any provision on children. I would also need Ley 26.061 (comprehensive protection of children) and any 2023-2025 rulings on detaining migrant children. The Convention on the Rights of the Child and Ley 26.202 were not re-read.",
+   "confidence": "medium"
+  },
+  "q19": {
+   "question_id": 19,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025 (B.O. 29/5/2025, in force from publication)",
+     "article": "Ley 25.871 art. 70 (new text), art. 78 (replaced by art. 25 DNU 366/2025), inspection power 'g) solicitar la retención preventiva' (incorporated by art. 13)",
+     "kind": "amended",
+     "what_changed": "Before: on 1 January 2023, art. 70 of Ley 25.871 was in its 2004 text, restored by Decreto 138/2021. It allowed retention once expulsion was final, and only exceptionally before that, \"al solo y único efecto de cumplir aquélla\" (solely to carry out the expulsion). After: art. 70 allows retention before expulsion is final \"cuando mediaren razones de seguridad pública, defensa nacional o salud pública\" (on grounds of public security, national defence or public health), and art. 78 allows retention at any stage of the appeal. This widens detention; it does not prohibit it.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P4",
+      "P2",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "In 2023, Ley 25.871, art. 70 (original text, P4, restored by Decreto 138/2021, P1/P2/P5) allowed courts to order retention of a foreigner \"al solo y único efecto de cumplir aquélla\" (solely to carry out the expulsion). Decreto 616/2010, art. 70 (P15) allowed retention for up to 15 days. That limits detention but does not prohibit it, so the answer was No. DNU 366/2025, in force from 29 May 2025, widened retention: it can be requested \"aun cuando el acto de expulsión no se encuentre firme ni consentido\" (even when the expulsion order is not yet final) on security, defence or public-health grounds, and art. 78 allows it during appeal. The answer is therefore still No on 1 January 2026, and implementation does not apply. The practice sources (Chequeado, P11; CAREF, P10) count expulsions, not detention.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 33,
+  "out_tokens": 3408,
+  "tokens": {
+   "input": 1221,
+   "output": 3408,
+   "cache_read": 42840,
+   "cache_write": 42886
+  },
+  "cost_usd": 0.4194
+ },
+ "opened": [],
+ "searches": []
+}

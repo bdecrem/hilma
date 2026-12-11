@@ -1,0 +1,354 @@
+{
+ "name": "forward-colombia-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "The Vienna Convention on Consular Relations (Law 17 de 1971) and Decreto 1067 de 2015 art. 2.2.1.3.1 are unchanged by any act in the window. T-056-24 (2024) catalogues 'notificación del derecho a recibir asistencia consular y tener acceso efectivo a ella' as a due-process guarantee, reaffirming the standard. Cancillería's consular-assistance programme continued in 2024-2025 (assistance to nationals held abroad). No documented change in the way consular assistance is delivered; the starting rating is retained.",
+   "provisions": [
+    {
+     "instrument": "Vienna Convention on Consular Relations, 1963 (approved by Colombia by Ley 17 de 1971)",
+     "article": "Whole convention (arts. 36-41)",
+     "enacted": "1971",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 17 de 1971",
+     "article": "Whole law",
+     "enacted": "1971",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.3.1",
+     "enacted": "2015-05-26",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "practice_sources": [
+    {
+     "title": "Sentencia T-056 de 2024 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Cancillería - Asistencia a connacionales (consulares)",
+     "url": "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/asistencia-connacionales",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Decreto 1067 art. 2.2.1.3.1 was read in the current Gestor Normativo text and its last amendment is Decreto 952 de 2014 (art. 1); no 2023-2026 amendment found. Decreto 657 de 2023 (28 Apr 2023) was opened and is about frontier zones ('Declaratoria de Zonas de Frontera'), not consular assistance, so it is not an event for this indicator. Law 17 de 1971 text not opened in full; dated 1971 from the legal citation, not verified against the Diario Oficial.",
+   "sources_opened": [
+    {
+     "title": "Decreto 657 de 2023",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=140540"
+    },
+    {
+     "title": "Decreto 1067 de 2015 (Gestor Normativo) - art. 2.2.1.3.1",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Sentencia T-056 de 2024",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm"
+    },
+    {
+     "title": "Cancillería - Asistencia a Connacionales",
+     "url": "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/asistencia-connacionales"
+    }
+   ],
+   "starting_answer_concern": "The cited art. 2.2.1.3.1 is the chapeau of the honorary-consular chapter ('Ámbito normativo') saying honorary offices are governed by the Vienna Convention; it is not itself a consular-assistance right. The real protection is the Vienna Convention itself (arts. 36-41), the substance of which the coder relied on. No substantive change 2023-2026.",
+   "confidence": "medium",
+   "notes": "No event in the window touched the consular-assistance protection or the cited provision. Consular-assistance guarantees for detainees are reaffirmed by T-056-24 (2024) and T-060-25 (2025) as due-process guarantees; Cancillería continues asistencia consular abroad. Practice for non-detainee regular/irregular migrants is not separately documented; the rating is carried over from the starting coding with medium confidence."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "implementation_then_now": "Law in force both dates equally: Constitución arts. 28 and 44 (n.d. 1991, no amendment 2023-2026), Código de Policía art. 168 (Ley 1801 de 2016; Ley 2318 de 2023 modified art. 8 of Ley 1801, not art. 168), Ley 1098 arts. 21 and 187 (Ley 2530 de 2025 modifies Ley 1098 but adds a desamparo numeral, not arts. 21/187). Practice is mixed: the ICBF/Migración Colombia 2024-2025 joint balance shows ~61,000 migrant children attended per year (services, not detention), while T-060-25 records that Migración Colombia still detained/held migrants (passage: 'no se trató de una privación de la libertad, sino el resultado del control migratorio') and T-056-24 (2024) denounces underestimation of consular/family-unity guarantees. No documented case of a child detained on migrant status found, but that is also true of 2023. Rating retained at Sometimes; Usually, unchanged.",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 28, 44",
+     "enacted": "1991",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de Policía (Ley 1801 de 2016)",
+     "article": "Art. 168",
+     "enacted": "2016-08-02",
+     "history_read": "amending_acts",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código de la Infancia y la Adolescencia (Ley 1098 de 2006)",
+     "article": "Arts. 21, 187",
+     "enacted": "2006-11-08",
+     "history_read": "amending_acts",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-25",
+     "instrument": "Ley 2318 de 2023",
+     "article": "Ley 1801 de 2016, arts. 8 and 166 (not art. 168)",
+     "kind": "amended",
+     "what_changed": "Amends Ley 1801 de 2016 (use of force/animals, art. 8) but leaves art. 168 'Aprehensión con fin judicial' untouched; no effect on protection of child migrants.",
+     "passage": "Artículo 2. Modifíquese el artículo 8° de la Ley 1801 de 2016",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577"
+    },
+    {
+     "date": "2025-08-05",
+     "instrument": "Ley 2530 de 2025",
+     "article": "Ley 1098 de 2006, desamparo (not arts. 21/187)",
+     "kind": "amended",
+     "what_changed": "Partially modifies Ley 1098 de 2006 adding a desamparo numeral (art. 17 of Ley 2530); arts. 21 (derecho a la libertad) and 187 (privación de la libertad) are not replaced. No change to the child-detention protection.",
+     "passage": "Numeral adicionado por el artículo 17 de la Ley 2530 de 2025. El nuevo texto es el siguiente: El desamparo derivado por la pérdida de la madre o mujer...",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=188794&dt=S"
+    },
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Decreto 1067 de 2015 (control migratorio); Ley 1098 de 2006",
+     "kind": "ruling",
+     "what_changed": "Confirms Migración Colombia must not violate the migrant population rights it is given (no detention of children on migration status); sets a due-process standard for migration control.",
+     "passage": "no se trató de una privación de la libertad, sino el resultado del control migratorio ordenado por [Migración Colombia]",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "ICBF/Migración Colombia balance nacional sobre la niñez migrante (2025)",
+     "url": "https://www.migracioncolombia.gov.co/detalle-noticia/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-y-el-icbf-presentan-primer-balance",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-056 de 2024 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Constitución arts. 28/44 and Ley 1801 art. 168 texts read from current portals (funcionpublica/alcaldiabogota) without a full version history; Ley 1098 arts. 21/187 reconstructed from Ley 2530 de 2025 (2025-08-05) and earlier amendment acts noted in the CRA compilation; arts. 21/187 confirmed unchanged.",
+   "sources_opened": [
+    {
+     "title": "Ley 1098 de 2006 (Ley de Infancia) - CRA Gestor Normativo",
+     "url": "https://normas.cra.gov.co/gestor/docs/ley_1098_2006.htm"
+    },
+    {
+     "title": "Ley 2318 de 2023 - Alcaldía Mayor de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577"
+    },
+    {
+     "title": "Ley 2530 de 2025 - Alcaldía Mayor de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=188794&dt=S"
+    },
+    {
+     "title": "Ley 1098 de 2006 (Secretaría del Senado)",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html"
+    },
+    {
+     "title": "Sentencia T-060 de 2025",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    },
+    {
+     "title": "Migración Colombia/ICBF balance (2025)",
+     "url": "https://www.migracioncolombia.gov.co/detalle-noticia/agenda-migcol/comunicaciones-y-prensa/migracion-colombia-y-el-icbf-presentan-primer-balance"
+    }
+   ],
+   "starting_answer_concern": "The coder's cited Código de Policía art. 168 ('Aprehensión con fin judicial', under Ley 1801 de 2016) is not, prima facie, a provision prohibiting detention of children on migrant status; the operative protection comes from Constitución art. 44 (children's rights), Ley 1098 art. 21 (right to liberty, incl. non-detention) and art. 187 (privation limited to due adolescents). The citing is loose but the 'Yes' answer stands on the Ley 1098 and Constitution provisions; nothing in the window changes them.",
+   "confidence": "medium",
+   "notes": "No event in the window repealed or replaced the cited child-protection provisions. Ley 2318 de 2023 (25 Aug 2023) amended Ley 1801 de 2016's art. 8 (use of force), not art. 168; Ley 2530 de 2025 (5 Aug 2025) partially modified Ley 1098 via a desamparo numeral, not arts. 21/187. Practice evidence covers regular migrants (PPT holders) and irregular (detained) migrants; child-specific detention cases are not documented in the sources opened, so medium confidence."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "Art. 2.2.1.13.3.2 (Decreto 1067 de 2015) is unchanged: 'El extranjero que sea objeto de un trámite de deportación o expulsión, podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia por las autoridades migratorias hasta que la medida se haga efectiva'. Decreto 657 de 2023 (border zones), Decs. 1405-1407/2024 (consular circumscriptions), Decs. 498 and 1439/2025 (Venezuela consular circumscriptions) and Resolución 4278 de 2022/Res. 515 de 2023 (PPT) do not touch this provision. Rulings T-056-24 (2024), T-060-25 and T-357-25 set due-process standards (notification of consular assistance, proportionality, alternatives to retention) but do not repeal the detention rule. No new instrument in the window prohibits detention of migrants on migrant status. Practice remains as in the starting coding; T-060-25 documents that Migración Colombia detains migrants in flight-boarding custody without full due-process, and that 'no se trató de una privación de la libertad' for migrants in ADU facilities.",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2",
+     "enacted": "2015-05-26",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "Decreto 1067 de 2015, 2.2.1.13.3.2 (control migratorio)",
+     "kind": "ruling",
+     "what_changed": "Confirms that Migración Colombia may detain/restrict migrants for migration control, but must respect due-process and proportional-measure guarantees (notification of consular assistance, alternatives to restriction, dignified conditions). It does not repeal the 36-hour rule.",
+     "passage": "no se trató de una privación de la libertad, sino el resultado del control migratorio ordenado por [Migración Colombia]",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Sentencia T-060 de 2025 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Sentencia T-056 de 2024 (Corte Constitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Current text of art. 2.2.1.13.3.2 read from funcionpublica Gestor Normativo (origin: Decreto 4000 de 2004, art. 109); no amendments recorded in the 2023-2026 window. T-060-25 quoted verbatim from the Corte Constitucional relatoria page. No version history of the article beyond that provenance was read.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 - Art. 2.2.1.13.3.2",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Sentencia T-060 de 2025",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm"
+    },
+    {
+     "title": "Sentencia T-056 de 2024",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting answer says detention is 'strictly limited' and uses 36-hour preventive retention as the limit; that is accurate, and the answer 'No' correctly reflects that law does not prohibit migration-status detention (only limits it). The 'Does Not Apply' implementation rating matches the MRD's coding rule for a 'No' protection, and is retained.",
+   "confidence": "medium",
+   "notes": "No new instrument in the window prohibits or substantially narrows detention of migrants on migrant status; T-060-25/T-056-24 set due-process standards for how retention is exercised but do not repeal the rule. The Decreto Art. 2.2.1.13.3.2 article is version-checked only at the current-text level, not reconstructed fully; medium confidence."
+  }
+ },
+ "meta": {
+  "turns": 23,
+  "calls": 25,
+  "searches": 15,
+  "reads": 10,
+  "out_tokens": 11131,
+  "peak_context": 36745,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 240
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/FOTOS2020/DECRETO%200657%20DEL%2028%20DE%20ABRIL%20DE%202023.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=140540",
+   "find": "artículo | Capítulo 5 | consular"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.3.1"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.3.2"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=188794",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://dapre.presidencia.gov.co/normativa/normativa/LEY%202318%20DEL%2025%20DE%20AGOSTO%20DE%202023.pdf",
+   "find": "168 | aprehen"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=145577",
+   "find": "168 | aprehensi"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2024/t-056-24.htm",
+   "find": "asistencia consular"
+  },
+  {
+   "url": "https://www.dejusticia.org/wp-content/uploads/2024/05/Informe-sobre-la-situacion-de-derechos-humanos-de-las-personas-migrantes-y-refugiadas-en-Colombia_2024.pdf",
+   "find": "reterción | retención | custodia | detención"
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+   "find": "retención | custodia | detención | migr"
+  }
+ ],
+ "searches": [
+  "Decreto 657 de 2023 Colombia reglamenta artículo 9 Ley 2135 de 2021",
+  "Decreto 1067 de 2015 artículo 2.2.1.3.1 consular",
+  "Código de Policía artículo 168 menores de edad retención",
+  "2.2.1.13.3.2 Decreto 1067 retención migrantes 36 horas",
+  "Código de Policía Colombia modificado 2023 2024 2025 artículo 168",
+  "\"2.2.1.13.3.2\" modificado",
+  "Código de la Infancia y la Adolescencia artículo 21 derechos",
+  "Ley 1098 artículo 187",
+  "Ley 1098 de 2006 modificada 2023 OR 2024 OR 2025 artículo 187",
+  "Ley 2530 de 2025 Colombia infancia adolescentes",
+  "Ley 2318 de 2023 Colombia Código de Policía",
+  "Colombia retención de migrantes menores de edad 2024 Migración Colombia práctica",
+  "Colombia asistencia consular detenidos migrantes derechos 2024",
+  "Colombia migrantes retenidos detención menores privación libertad migración 2024",
+  "Ley 2530 de 2025 modifica parcialmente Ley 1098 artículos"
+ ]
+}

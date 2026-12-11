@@ -1,0 +1,1361 @@
+{
+ "test": "update",
+ "country": "colombia",
+ "compared_with": null,
+ "cost": 10.29,
+ "alone_cost": null,
+ "questions": [
+  {
+   "id": 3,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take child status into consideration in the context of migration and provide special protections for migrant children in comparison to migrant adults?",
+   "start": "Yes",
+   "reason": "I keep the starting 'Yes' for 2023. Res. 971/2021 Título IV was read in its current text and shows no amendment notes. Art. 25 applies \"los principios de corresponsabilidad, no discriminación, interés superior, prevalencia de derechos y unidad familiar\". Art. 26 par. 1 keeps the RUMV open for children until 2031. Art. 34 exempts children from most PPT cancellation grounds. Between 2023 and 2026 the framework was added to: Decreto 1209/2024 created the PEP-TUTOR to regularise the caregivers of child PPT holders, and Res. 12509/2024 added an age-differential approach. The answer stays 'Yes', but the protections are not the same. Practice: Decreto 1209's recitals note that RUMV registration for adults closed on 24 Nov 2023 while it stayed open for children, and the PEP-TUTOR became operational on 1 Sep 2025 (press report). That points to continued, broadly effective application, so I keep 'Usually'. I found no systematic-failure evidence for either period.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2024-09-26: Decreto 1209 de 2024 (Ministerio de Relaciones Exteriores), amending Decreto 1067 de 2015 Art. 1 (replaces art. 2.2.1.11.2.5) and new Subsección 1, Sección 2, Cap. 11, Tít. 1, Parte 2, Libro 2 of Decreto 1067 de 2015",
+     "url": null,
+     "note": "Creates a new child-centred permit, the PEP-TUTOR, for Venezuelan legal representatives or custodians of children who hold a PPT: \"para crear y regular el Permiso Especial de Permanencia para representantes legales o custodios de niñas, niños y adolescentes (PEP-TUTOR)\". The recitals rest it on the best interest of the child and on \"la obligación de protección integral de las niñas, niños y adolescentes\". It adds to the child-specific protections in migration that existed in 2023. Under Art. 3 of the decree it was in force from publication and enforceable three months later. Migración Colombia began issuing the permit on 1 Sep 2025 (press report P16)."
+    },
+    {
+     "name": "2024-12-04: Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), adding to Resolución 5477 de 2022 Art. 3, par. 3 (new Visa V – Visitante Especial); Art. 4 (vigencia)",
+     "url": null,
+     "note": "For the new Visitante Especial visa for Venezuelans, the migration authority \"aplicará el enfoque diferencial por razón de género, edad, situación de discapacidad ... removiendo cualquier obstáculo administrativo\". This adds an age-based differential approach to the visa procedure. The resolution was in force from issuance, enforceable within three months, and valid for two years, so it was in force on 1 Jan 2026."
+    }
+   ],
+   "missing": "Not read: Decreto 216/2021 art. 12; Res. 2357/2020 arts. 11 and 16; the version history of Ley 1098/2006; the text of Res. 2451/2025; Sentencia T-356/2023 and Circular 038/2023 on school access for migrant children. Also missing are independent practice reports for 2022–2025 (UNICEF, Defensoría, R4V) on unaccompanied children and access to the PPT.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 5,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take the vulnerability of women into consideration in the context of migration and provide special protection for migrant women who are vulnerable in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "I keep the starting 'Yes'. It rests on the violence-against-women and trafficking statutes and on the tutela precedent on pregnant migrant women. The researcher did not re-read those statutes, and no amending act touching them is shown. Res. 12509/2024 par. 3 adds an express gender-differential approach to the Visitante Especial visa, so the protections in 2026 are not the same as in 2023. T-213/2025 documents health authorities and a lower court denying prenatal care to an irregular migrant woman in 2024, which supports keeping 'Sometimes' for 2026. I found no evidence of a shift in practice from 2023.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2024-12-04: Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), adding to Resolución 5477 de 2022 Art. 3, par. 3 (Visa V – Visitante Especial); Art. 4",
+     "url": null,
+     "note": "Adds a gender-differential rule to a migration procedure: the authority \"aplicará el enfoque diferencial por razón de género ... removiendo cualquier obstáculo administrativo que impida a los nacionales venezolanos adelantar este trámite\". This is a new gender-specific migration provision alongside the 2023 framework. It was in force on 1 Jan 2026, within its two-year validity."
+    },
+    {
+     "name": "2025: Corte Constitucional, Sentencia T-213 de 2025 —",
+     "url": null,
+     "note": "Practice evidence from a tutela ruling. A hospital denied prenatal check-ups to an irregular pregnant Venezuelan woman with HIV, and the first-instance judge refused protection in October 2024. The Court reiterated that the State must \"proteger especial y reforzadamente los derechos de las mujeres migrantes en estado de gestación\". The ruling shows a continuing gap in practice. It does not change the law."
+    }
+   ],
+   "missing": "Not re-read: the version histories of Leyes 360/1997, 1146/2007, 1257/2008, 1719/2014 and 985/2005, and Decretos 1069/2014 and 1066/2015. Ley 2292/2023 was not read; it needs checking for whether it applies to foreign women. The practice sources missing are reports on migrant women for both periods (Defensoría, R4V GBV sub-sector, UNHCR, CEDAW).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 7,
+   "topic": "Vulnerable migrants",
+   "question": "Does the law take disabilities into consideration in the context of migration and provide special protection for migrants with disabilities in comparison to other migrants?",
+   "start": "Yes",
+   "reason": "Res. 5477/2022 art. 93 was read in its current consolidated text and is unchanged. Beneficiaries include children who, \"siendo mayores de 25, presenten algún tipo de discapacidad debidamente calificada que les impida tener independencia económica\". The starting 'Yes' therefore holds for both dates. Res. 12509/2024 added an express disability-differential approach for the Visitante Especial visa, so the protections are not the same. There is little practice evidence. T-507/2025 states the differential-assistance standard, and the T-365/2024 case on an applicant with a cognitive impairment was not read. I keep 'Usually' with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2024-12-04: Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), adding to Resolución 5477 de 2022 Art. 3, par. 3 (Visa V – Visitante Especial); Art. 4",
+     "url": null,
+     "note": "Adds a disability-differential rule to a visa procedure: the authority will apply the \"enfoque diferencial por razón de ... situación de discapacidad\" and remove administrative obstacles, provided the applicant proves the barrier they face. This sits alongside the unchanged Res. 5477/2022 art. 93 and was in force on 1 Jan 2026."
+    },
+    {
+     "name": "2025: Corte Constitucional, Sentencia T-507 de 2025 —",
+     "url": null,
+     "note": "Tutela ruling on regularisation after a refugee claim is rejected. It states that the authorities' duty to inform includes \"ofrecer asistencia diferenciada a mujeres, personas adultas mayores, personas con discapacidad, niñas, niños y adolescentes\". It confirms the differential-assistance standard. I use it as supporting and practice evidence, not as the basis for the answer."
+    }
+   ],
+   "missing": "Not read: the full version history of Res. 5477/2022 art. 93 (the Cancillería normograma was blocked); Decreto 89/2025 (refugee procedure) for vulnerability or disability provisions; Sentencia T-365/2024. Also missing are practice reports on migrants with disabilities for 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 9,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "No",
+   "reason": "The starting answer (No, 1 Jan 2023) stands. Neither Ley 1801 art. 166 as amended by Ley 2318 de 2023 nor the police use-of-force rules contain any prohibition on using force to stop migrants from entering. Force is regulated in general terms, as a 'último recurso físico' for coexistence and public safety. No event in the window adds such a prohibition, so the answer is No on both dates and implementation is Does Not Apply.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2023-08-25: Ley 2318 de 2023 (amending Código Nacional de Seguridad y Convivencia Ciudadana, Ley 1801 de 2016) Art. 4 (replaces art. 166 of Ley 1801 de 2016)",
+     "url": null,
+     "note": "Art. 166 (use of force) was reworded and a least-harm paragraph was added ('sólo podrá utilizar los medios de fuerza autorizados por ley o reglamento ... aquellos que causen menor daño'). The listed cases where force may be used ('prevenir ... comportamientos contrarios a la convivencia', 'hacer cumplir ... obligaciones de ley') still say nothing on migrants or border entry, so the answer stays No. In force on promulgation, 25 Aug 2023 (art. 7 'rige a partir de la fecha de su promulgación')."
+    },
+    {
+     "name": "2025-12-01: Resolución 04240 de 2025 (Policía Nacional), modelo para el uso diferenciado y proporcional de la fuerza whole resolution",
+     "url": null,
+     "note": "A new police regulation on graduated use of force was issued before 17 Dec 2025 (El Espectador report). Its text was not readable. A search snippet says it repealed Resolución 02903 de 2017, but no page text shown confirms this. Nothing reported suggests it prohibits force to prevent migrants from entering, so the answer stays No."
+    }
+   ],
+   "missing": "The primary text of Resolución 04240 de 2025 and of Resolución 02903 de 2017 (both PDFs could not be read), to confirm the repeal and that neither mentions border or migrant entry. Also the current text of Decreto 1067 de 2015 Cap. 11 (border control, inadmission) with its version history.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 11,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law prohibit the use of lethal force by its officers or agents as a means of preventing migrants from entering the state's territory?",
+   "start": "Yes",
+   "reason": "The starting answer (Yes, Usually, 1 Jan 2023) rests on Constitution art. 11, Police Code art. 166 and the use-of-force regulation. Art. 166 as amended in 2023 still confines force to a necessary, proportional last resort to protect life. The 2025 police resolution, as reported, still bars extreme measures to protect interests worth less than life. No event in the window removes the restraint on lethal force, so the answer stays Yes. No practice evidence on border lethal force was found for either date, so implementation is left at the starting 'Usually'.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-08-25: Ley 2318 de 2023 (amending Ley 1801 de 2016) Art. 4 (replaces art. 166 of Ley 1801 de 2016)",
+     "url": null,
+     "note": "Art. 166 still defines force as 'necesario, proporcional y racional ... como último recurso físico para proteger la vida e integridad física de las personas'. The amendment adds that police must choose the means 'que causen menor daño a la integridad de las personas'. The restraint on force that the starting answer relied on is kept and slightly tightened, and nothing is removed. In force 25 Aug 2023."
+    },
+    {
+     "name": "2025-12-01: Resolución 04240 de 2025 (Policía Nacional) whole resolution",
+     "url": null,
+     "note": "A new use-of-force model was reported on 17 Dec 2025. Firearms may be used only when dissuasive means prove ineffective, and 'en ningún caso está permitido emplear medidas extremas para salvaguardar un bien jurídico o bienes materiales que resulten inferiores a la vida o a la integridad física de las personas'. It reportedly replaces Resolución 02903 de 2017, one of the cited sources, but that repeal appears only in a search snippet, not in page text read. The lethal-force restraint continues, so the answer is unchanged."
+    }
+   ],
+   "missing": "The primary text of Resolución 04240 de 2025 (its repeal clause, firearms articles and date of entry into force) and Resolución 02903 de 2017 arts. 7-13 (PDFs could not be read). Practice evidence on lethal force at the Venezuelan border, 2021-2025 (Defensoría del Pueblo, OHCHR Colombia, HRW).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 13,
+   "topic": "Life: force at the border, trafficking",
+   "question": "Does the national law exempt trafficked and smuggled migrants from criminal prosecutions?",
+   "start": "Yes, the national law provides exemption",
+   "reason": "No amendment to Código Penal art. 188, Ley 985 de 2005 or Decreto 1069 de 2014 was shown entering into force between 1 Jan 2023 and 1 Jan 2026. Ley 985 art. 2 gained an express non-criminalisation principle ('no sean revictimizadas, criminalizadas o perseguidas, exclusivamente por la comisión de delitos como consecuencia de la trata de personas') only through Ley 2608 de 2026, which is after the window. Ley 2356 de 2024 concerns penal benefits for convicted offenders and is not a change for victims; its quoted list was not verified on the page shown. The starting answer therefore carries through to 2026, with implementation kept at 'Sometimes' in the absence of practice evidence. Concern about the starting answer: before 2026, neither art. 188, Ley 985 nor Decreto 1069 art. 2 (as read) expressly exempts trafficked or smuggled migrants from prosecution; smuggled migrants in particular have no exemption. On the MRD's rules the 2023 answer looks doubtful, but it is kept as the starting answer.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The date of entry into force of Ley 2608 de 2026 (to confirm it is after 1 Jan 2026) and the full pre-2026 version history of Ley 985 de 2005 and Código Penal arts. 188-188A. Practice evidence on criminalisation of trafficking and smuggling victims, 2021-2025 (US TIP Report on Colombia, Defensoría, UNODC).",
+   "ours": "Yes, the national law provides exemption",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 15,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law entail an obligation to allow consular officials and migrants (who are nationals of the consular sending state) to communicate?",
+   "start": "Yes",
+   "reason": "The Vienna Convention on Consular Relations, approved by Ley 17 de 1971, imposes the obligation, and it was in force on both dates. Decreto 1067 de 2015 art. 2.2.1.3.1 reads 'se regirán por la Convención de Viena sobre Relaciones Consulares de 1963, aprobada mediante la Ley 17 de 1971' and its only source note is '(Decreto 952 de 2014, art. 1)', with no 2023-2025 amendment note (P3). Decreto 657 de 2023 concerns frontier zones only. Concern about the starting answer: art. 2.2.1.3.1 governs Colombia's honorary consuls abroad, so the protection for foreigners in Colombia really rests on the Convention as incorporated by Ley 17 de 1971 (VCCR art. 36). T-060-25 records one documented lapse in an airport inadmission case (2024), and T-056-24 restates the notification standard. One case does not show a systematic shift, so implementation is kept at both dates.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025: Corte Constitucional, Sentencia T-060 de 2025 Decreto 1067 de 2015 art. 2.2.1.11.3.1 (inadmission); due process of migrants",
+     "url": null,
+     "note": "Tutela ruling, binding only on the parties. It found that in February 2024 Migración Colombia 'no se demostró que se les hubiere proporcionado asistencia jurídica y consular o diplomática' to three Cameroonian women refused entry at the Bogotá airport. This is evidence of a gap in practice. It does not change the law."
+    },
+    {
+     "name": "2023-04-29: Decreto 657 de 2023 adds Libro 2 Parte 2 Título 2 Cap. 5 to Decreto 1067 de 2015",
+     "url": null,
+     "note": "Adds a chapter on declaring frontier zones and special frontier development units. It has nothing on consular communication and does not touch the indicator."
+    }
+   ],
+   "missing": "I did not open the text of Ley 17 de 1971. Practice evidence for 2022-2023 is lacking, and so is wider evidence beyond a single 2024 case (for example a Defensoría del Pueblo report on consular notification of detained foreigners). The implementation rating therefore has low-medium support.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 17,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of children on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Ley 1098 de 2006 art. 21 still reads 'Los niños, las niñas y los adolescentes no podrán ser detenidos ni privados de su libertad, salvo por las causas y con arreglo a los procedimientos previamente definidos en el presente código', with no amendment note. Art. 187's last change was by Ley 1453 de 2011 (secretariasenado). Ley 1801 de 2016 art. 168 carries no 2023-2025 amendment, and Ley 2318 de 2023 touched only other articles. The cited provisions were therefore the same on both dates, and the starting 'Yes' stands. I found no practice evidence specific to children in migration custody in either period, so the starting implementation rating is kept.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-08-05: Ley 2530 de 2025 art. 17 (adds numeral 20 to art. 20 of Ley 1098 de 2006)",
+     "url": null,
+     "note": "Adds 'El desamparo derivado por la pérdida de la madre o mujer ... víctima del delito de feminicidio' to the list of threats children are protected against in art. 20. Arts. 21 and 187 are untouched, so the indicator is not affected."
+    },
+    {
+     "name": "2023-08-25: Ley 2318 de 2023 Modifies arts. 8 and 166 of Ley 1801 de 2016",
+     "url": null,
+     "note": "Bans the use of animals to deter protests and amends the Police Code's principles. Art. 168 (aprehensión con fin judicial) is not amended, so the indicator is not affected."
+    }
+   ],
+   "missing": "No practice evidence on whether migrant children were held in migration custody in 2022-2025 was available, such as ICBF/Migración Colombia data or Defensoría reports. The implementation rating carries over from the starting answer. I did not read Decreto 89 de 2025 (the new refugee procedure) for rules on children.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 19,
+   "topic": "Liberty: consular access, detention",
+   "question": "Does the national law prohibit the detention of migrants on the basis of their status as a migrant?",
+   "start": "No",
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.3.2 still allows that a foreigner subject to deportation or expulsion 'podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia por las autoridades migratorias hasta que la medida se haga efectiva'. Its only source note is '(Decreto 4000 de 2004, art. 109)', with no 2023-2025 amendment (P3). No act or general ruling in the window prohibits detention on the basis of migration status. The answer is 'No' on both dates, so implementation is 'Does Not Apply'.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025: Corte Constitucional, Sentencia T-060 de 2025 Decreto 1067 de 2015 arts. 2.2.1.11.3.1, 2.2.1.13.3.2",
+     "url": null,
+     "note": "Tutela ruling, binding only on the parties. It found that Migración Colombia violated the personal liberty of women refused entry and held about five days in February 2024 ('se les restringió la libertad por un tiempo no contemplado en la legislación nacional'). It requires proportionality and consideration of alternatives, but it does not prohibit migration-status detention or repeal the 36-hour preventive retention."
+    }
+   ],
+   "missing": "I did not read Decreto 89 de 2025 (new refugee procedure, in force from mid-2025). It could contain rules on retaining asylum seekers, but a refugee-specific rule would not change the answer for migrants generally.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 21,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law allow migrants to appeal legality, conditions, or length of detention?",
+   "start": "Yes",
+   "reason": "The 36-hour cap on preventive retention in Decreto 1067 de 2015 art. 2.2.1.13.3.2 still reads 'podrá ser retenido preventivamente hasta por treinta y seis (36) horas', and the consolidated Gestor Normativo text shows no note amending it after 'Decreto 4000 de 2004, art. 109' (P3). Habeas corpus and tutela under the Constitution (arts. 28, 29, 30, 86) are the remedies, and no constitutional amendment in the window touches them. None of the listed 2023–2025 acts reaches detention remedies; Decreto 89 de 2025 is described as replacing only the refugee title and the safe-conduct article. So the answer is 'Yes' on both dates. In T-060/2025 a habeas corpus did not stop a deportation in time, which shows gaps but not a systematic shift. The mixed 'Sometimes; Usually' rating stands for both dates.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 (expediente T-10.187.941) Whole ruling (tutela, Sala Segunda de Revisión)",
+     "url": null,
+     "note": "No change to the law. The ruling documents that in February 2024 three Cameroonian women were held in the El Dorado airport transit zone for days 'sin una orden judicial o administrativa'. Their habeas corpus was filed 'horas después de que se efectuara la deportación'. The Court declared 'carencia actual de objeto por daño consumado' and found violations of 'la libertad personal, al debido proceso y a la no devolución'. It is a finding on these facts with a warning to Migración Colombia, so it counts as practice evidence of gaps in the remedy at airports, not as a new general rule."
+    },
+    {
+     "name": "2025-08-28: Corte Constitucional, Sentencia T-357 de 2025 Whole ruling (tutela, Sala Séptima de Revisión)",
+     "url": null,
+     "note": "Found that Migración Colombia breached due process in a 2015 deportation, citing 'omitir información acerca de la naturaleza y consecuencias de la actuación administrativa'. The ruling restates minimum guarantees in sanction procedures, including notice, defence and remedies. It concerns the deportation sanction rather than detention and binds only the parties, so it is practice evidence and leaves the law unchanged."
+    }
+   ],
+   "missing": "Not re-read in this session: Constitución arts. 28, 29, 30 and 86; Ley 1095 de 2006 (habeas corpus); Ley 906 de 2004 art. 8; Ley 1437 de 2011; Resolución 2357 de 2020; and the text of Decreto 89 de 2025 (the Cancillería normograma was blocked). Practice evidence on detention covering 2022–2023 (for example Defensoría del Pueblo or Dejusticia reports; the Dejusticia 2024 PDF could not be read).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 23,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law require an individualized determination for the detention of a migrant?",
+   "start": "Yes",
+   "reason": "Art. 2.2.1.13.3.2 of Decreto 1067 de 2015 permits retention only of 'el extranjero que sea objeto de un trámite de deportación o expulsión', for up to 36 hours. That ties detention to an individual sanction procedure, and the consolidated text shows no amendment in 2023–2025 (P3). The other cited provisions were not changed by any listed act. The answer stays 'Yes'. T-060/2025 documents detention without any order at the airport, which is consistent with the starting 'Sometimes' rather than a shift.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 Whole ruling",
+     "url": null,
+     "note": "Practice evidence from February 2024: migrants refused entry were 'detenidas en el aeropuerto durante varios días sin una orden judicial o administrativa'. The Court found a violation of personal liberty. No change to the law; this is a confined finding with a forward-looking warning to Migración Colombia."
+    }
+   ],
+   "missing": "Not re-read: Ley 1801 de 2016 (Código de Policía) art. 168, Ley 906 de 2004 arts. 297 and 305, and Constitución arts. 28 and 100. 'Ley 437 de 2011 art. 49' in the starting answer is probably Ley 1437 de 2011 and could not be verified. Decreto 89 de 2025 was not opened.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 25,
+   "topic": "Liberty: review of detention, torture",
+   "question": "Does the national law provide that migrants have a right to be free from torture and cruel, inhumane, or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "The protection rests on the Constitution: art. 12 ('Nadie será sometido a ... torturas ni a tratos o penas crueles, inhumanos o degradantes') and art. 100 (equal civil rights for foreigners). Neither was amended between 2023 and 2026, and no listed act touches them. The answer is 'Yes' on both dates. Alleged ill-treatment in airport detention in 2024 (T-060/2025) is a documented gap but not evidence of a systematic change. The rating stays 'Sometimes; Usually'.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 Whole ruling",
+     "url": null,
+     "note": "Practice evidence from February 2024. Migrants held at El Dorado airport alleged 'condiciones degradantes' (no food, water or hygiene) and 'malos tratos, como coerción para tomar el vuelo de regreso y un electroshock'. The Court restated that non-refoulement protects against 'tratos o penas crueles, inhumanos o degradantes' whatever a person's migration status. No change to the law."
+    }
+   ],
+   "missing": "Not re-read: Constitución arts. 12, 13 and 100, and SU-397/2021 and T-530/2019. Also needed: the migrant-related paragraphs of the CAT concluding observations CAT/C/COL/CO/6 (2023); the OHCHR page did not show the text.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 27,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Do migrant workers have the right not to have identity documents confiscated by anyone, other than a public official duly authorized by the law?",
+   "start": "Yes",
+   "reason": "Decreto 2150 de 1995 art. 18, as replaced by Ley 962 de 2005 art. 23, reads in the consolidated text (P2): \"Ninguna autoridad podrá retener la cédula de ciudadanía, la cédula de extranjería, el pasaporte ... o cualquier otro documento de las personas ... Queda prohibido retenerlos para ingresar a cualquier dependencia pública o privada\" (no authority may retain the cédula de extranjería, passport or any other document, and retaining them to enter any public or private premises is prohibited). The compilation's notes list only the 2005 amendment, plus two earlier decrees that were struck down, and nothing between 2023 and 2026. The answer is therefore Yes on both dates. I did not open the 2011 ministry concept. Concern about the starting answer: the article mainly binds authorities. It reaches private parties only when documents are held as a condition of entry, so it does not squarely cover confiscation by employers. That is a question about the original coding, not a change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "A dated version history of Decreto 2150/1995 art. 18 on SUIN-Juriscol (the Alcaldía compilation lists no post-2005 change). Practice evidence on document retention for each period. The 2025 US TIP report I opened mentions trafficking victims who are given identity documents, and victims prosecuted for false documents, but says nothing about employers confiscating documents. So the 'Usually' rating on both dates is inferred, not documented.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 29,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law require birth registration of children of migrants regardless of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Decreto 1260 de 1970 art. 44 (P1) requires the birth register to include \"Los nacimientos que ocurran en el territorio nacional\" (births occurring in the national territory), whatever the parents' status. Ley 1098 de 2006 art. 25 says children \"deberán ser inscritos inmediatamente después de su nacimiento, en el registro del estado civil\" (must be entered in the civil register immediately after birth), and art. 29 says \"En el primer mes de vida deberá garantizarse el registro civil de todos los niños y las niñas\" (civil registration of all children must be guaranteed in their first month). I read both articles in the current text, with no amendment notes on them. The only event in the window, Res. 9820/2025, extends the Venezuelan nationality measure, so the answer is Yes on both dates. For practice, FIP and Universidad de los Andes (P10, 2025) report 94,305 children registered with Colombian nationality between Aug 2019 and Mar 2025. They also report persistent structural barriers, and the Cancillería concept quoted in P6 notes unregistered children. The rating stays Sometimes; Usually on both dates.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-08-21: Resolución 9820 de 2025 (Registraduría Nacional del Estado Civil), Diario Oficial 53.211 of 13 Aug 2025 Art. 1 (modifies art. 3 of Resolución 8617 de 2021)",
+     "url": null,
+     "note": "The 'Primero la Niñez' measure for children of Venezuelans born in Colombia was due to run until 20 Aug 2025. This resolution extends it for two more years from 00:00 on 21 Aug 2025, with a further automatic two-year extension. It keeps the registration documents, which now include the PEP-Tutor and PPT. It concerns the nationality annotation on the birth record rather than the duty to register, so it continues the protection and does not change the answer."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 31,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law mandate the issuing of documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "Resolución 5477 de 2022 art. 102 (P8, current consolidated text) requires the electronic visa to contain the holder's identity, \"Tipo de visa\" (type of visa), \"La actividad autorizada\" (the authorised activity) and \"La mención sobre el permiso de trabajo cuando proceda\" (a note of the work permit where applicable). The 2023-2025 amending resolutions (10434/2023, 9316/2024, 12509/2024) touch other articles (22, 80, 90, 106, 118, 123), not art. 102. I could not open Res. 2061/2020 art. 8 (cédula de extranjería). New Venezuelan documents (the PPT certificate and the PEP-Tutor) widen documentation but do not change the answer. Yes on both dates. I keep the original 'Effectively Always' for implementation. No practice source from the window was opened. A September 2026 press report of more than 150,000 PPTs issued but uncollected falls outside the window and concerns collection, not issuance.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Res. 2061 de 2020 art. 8, with its vigencia notes (SUIN returned an empty page). Res. 1054/2023, Res. 2189/2024, Decreto 1209/2024 and Res. 2451/2025 in full. Practice data on visa and cédula de extranjería issuance times for 2022-2025.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 33,
+   "topic": "Legal personhood: documents, birth registration",
+   "question": "Does the national law make it illegal for anyone to destroy documents that recognize migrants’ residency status, work status, and identity?",
+   "start": "Yes",
+   "reason": "Código Penal (Ley 599 de 2000) art. 292, read in the Gestor Normativo consolidated text: \"El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba, incurrirá en prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses\" (whoever destroys, suppresses or conceals a public document that can serve as evidence faces 32 to 144 months in prison), with a higher penalty for public servants. Art. 293 covers private documents. A cédula de extranjería, visa or PPT is a public document. The only amendment notes on these articles are the 2004 penalty increase (Ley 890). Ley 2292 de 2023 does not touch arts. 286-296. Yes on both dates. Implementation is carried over from the starting rating; no practice evidence specific to migrants was found for either period.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence on prosecution of document destruction affecting migrants. A 2023 academic study (Rochlin) reportedly mentions migrants' documents torn up by officials or armed actors; it was not opened.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 35,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrants with the right of equal protection of the law before administrative, civil, and criminal courts and tribunals, commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Constitution art. 100 (foreigners enjoy the same civil rights as Colombians), arts. 29 and 229, and the Código General del Proceso. None of the material shows any amendment to these between 2023 and 2026, and none of the listed acts touches them. T-357/25, dated 28 Aug 2025, applies the guarantees to a migrant in a Migración Colombia sanction proceeding and finds lapses in practice (no information about the nature and consequences of the proceeding, no reasonable time). That is consistent with the starting rating of 'Sometimes; Usually' and does not show a shift. The answer is Yes on both dates, with no change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-08-28: Corte Constitucional, Sentencia T-357 de 2025 n/a (tutela against Migración Colombia)",
+     "url": null,
+     "note": "A review chamber found that Migración Colombia breached a migrant's due process in a sanction proceeding. It had not told him what the proceeding was or what it could lead to, and it ignored the reasonable-time guarantee. The ruling applies existing constitutional guarantees and binds only the parties, so it is evidence of practice and the law did not change."
+    }
+   ],
+   "missing": "Version history of Constitution arts. 29, 100 and 229 and of Ley 1564 de 2012 (only general knowledge that they are unamended). Practice evidence for 2022–2023 and 2025 on migrants' access to courts (Defensoría del Pueblo reports, UPR/CERD/CMW observations).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 37,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to counsel at government expense in proceedings related to their legal status as a migrant?",
+   "start": "Yes",
+   "reason": "The starting answer cites Constitution art. 29 and Ley 941 de 2005 arts. 2 and 43. The consolidated Ley 941 on secretariasenado (updated Nov 2026) shows art. 2 with no amendment note: it covers persons who 'por sus condiciones económicas o sociales se encuentran en circunstancias de desigualdad manifiesta para proveerse, por sí mismas, la defensa de sus derechos'. No act in the window amends these provisions. Concern about the starting answer, kept apart from any change: art. 1 of Ley 941 limits the system's purpose to access to justice 'en materia penal', so it does not clearly reach migration-status proceedings before Migración Colombia. That disagreement is with the first coder and is not a change in the law. T-357/25 concerns information and defence rights in sanction proceedings, not state-funded counsel. Because no event changes anything, the answer stays Yes with no change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Ley 941 de 2005 art. 43 text and its vigencia notes. Any rule providing free legal aid in Migración Colombia expulsion or deportation proceedings. Practice evidence on public defenders in migration proceedings, 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 39,
+   "topic": "Due process and victims of crime",
+   "question": "Do migrants have a right to interpretation at government expense in criminal proceedings?",
+   "start": "Yes",
+   "reason": "The starting answer rests on Ley 906 de 2004 art. 144, the CSJ interpreter agreements (Acuerdo 1518/2002, PSAA10-7339/2010) and tutela case law. I opened the consolidated Ley 906 on secretariasenado, but the passage with art. 144 was not returned. None of the acts listed for the window (Ley 2292 de 2023 deals with women heads of household) amends interpretation in criminal proceedings. No practice source for 2023–2026 was found, so the 'Usually' rating is carried over unchanged with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Text and vigencia notes of Ley 906 de 2004 art. 144. Current status of Acuerdo 1518/2002 and PSAA10-7339/2010. Practice evidence on interpreters for foreign defendants, 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 41,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law exempt migrants from criminal sanctions for unauthorized entry?",
+   "start": "Yes",
+   "reason": "The consolidated Decreto 1067 de 2015 defines irregular entry in art. 2.2.1.11.2.4 ('Ingreso al país por lugar no habilitado… sin la correspondiente documentación'). The sanctions it carries are administrative (fines under Resolución 2357 de 2020 arts. 14–15, deportation); none of the texts shown makes irregular entry a crime. Art. 2.2.1.11.2.4 carries no amendment note. Decreto 89 de 2025 replaces the refugee title from 1 Jul 2025 and changes the salvoconducto article, but it does not criminalise entry. Concern about the starting answer: Decreto 4062 arts. 3 and 23 are organisational provisions, not an exemption. The answer is Yes on both dates, with no change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025: Corte Constitucional, Sentencia T-187 de 2025 n/a (footnote 52 quoting SU-543 de 2023)",
+     "url": null,
+     "note": "The ruling restates, for refugees, 'la obligación de no penalizar o sancionar por ingreso o presencia irregular' and orders late RUMV/PPT registration for an elderly Venezuelan woman. It reflects that regularisation is the response to irregular entry; it binds only the parties and does not change the law."
+    }
+   ],
+   "missing": "Código Penal (Ley 599 de 2000), to confirm there is no offence of irregular entry and that art. 188 punishes smugglers only. Practice data on how irregular entrants are handled, 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 43,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime with the right of access to criminal proceedings commensurate with citizens, such as by allowing them to serve as complainants?",
+   "start": "Yes",
+   "reason": "In the consolidated Ley 906 de 2004 (secretariasenado), art. 4 forbids using 'el origen nacional… la lengua' as a ground of discrimination in criminal proceedings. Art. 11 provides that 'El Estado garantizará el acceso de las víctimas a la administración de justicia', with no distinction by nationality. Neither article shows an amendment in the window, and no listed act touches them. No practice source on migrant victims was read, so the starting rating is carried over.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Vigencia notes of Ley 906 arts. 4 and 11 for 2023–2025. Practice evidence on migrant victims filing complaints (Fiscalía, Defensoría, UNHCR/IOM, GIFMM reports), 2022–2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 45,
+   "topic": "Due process and victims of crime",
+   "question": "Does the national law provide migrant victims of crime an avenue to immigration status or relief from expulsion as a result of being a victim of a crime?",
+   "start": "No",
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.2, in the MinTIC consolidated text with no amendment note, allows exoneration only for 'caso fortuito o fuerza mayor; … indigencia…; … acuerdo internacional…; o, así lo considere conveniente la autoridad migratoria'. Resolución 2357 de 2020 art. 23 repeats the same list. Being a crime victim appears in neither. The window's acts (Decreto 1209/2024 PEP-Tutor, Res. 12509/2024 Visitante Especial, Decreto 89/2025 refugee procedure) do not create a status tied to victimisation. Possible concern about the starting answer: trafficking-victim assistance rules (Ley 985 de 2005, Decreto 1066 de 2015) may provide migration documentation for foreign victims, but these predate 2023 and were not read. The answer is No on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "Ley 985 de 2005 and Decreto 1066 de 2015 (trafficking-victim assistance), to see whether they provide migration regularisation for foreign victims. Resolución 5477 de 2022 visa categories (any humanitarian or victim visa) and their amendments in 2023–2025.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 47,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "How, if at all, do convictions for criminal or other offenses affect migrants’ residence status?",
+   "start": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.2.1, in the current consolidated text with no modification note, still lets Migración Colombia order expulsion of a foreigner who has 'sido condenado en Colombia a pena de prisión cuya sentencia no contemple como accesoria la expulsión'. Migration infractions under Res. 2357 de 2020 remain grounds for sanctions (deportation, cancellation). No act in 2023-2026 that was shown or read narrows these grounds: Decreto 89 de 2025 only changed the safe-conduct article, and Res. 9316 de 2024 changed art. 118 of Res. 5477 (registration exceptions). The starting answer therefore stands on both dates. Concern about the starting answer: item 3 of the expulsion article needs a prison sentence, so the starting answer may overstate the severity. This is a disagreement with the first coder, not a change in the law.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-01-25: Decreto 89 de 2025, art. 2 (modifies Decreto 1067 de 2015 art. 2.2.1.11.4.9) Art. 2",
+     "url": null,
+     "note": "Rewrote the safe-conduct article (SC-1 exit safe-conduct for deported or expelled foreigners, SC-2 for refugee applicants); art. 3 says art. 2 takes effect on publication. It does not touch the expulsion grounds in art. 2.2.1.13.2.1, so it does not affect this indicator."
+    }
+   ],
+   "missing": "Resolución 2357 de 2020 (Migración Colombia) art. 15 and its version history (normograma/Cancillería pages blocked or returning 500); full text of item 3 of art. 2.2.1.13.2.1 beyond the cut; Resolución 12509 de 2024 (Visa V Visitante Especial exclusions for criminal records), not opened; practice data on expulsions after convictions (the Presidencia page on 6,465 sanctions returned 404).",
+   "ours": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 49,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to torture or cruel, inhuman or degrading treatment or punishment?",
+   "start": "Yes",
+   "reason": "Ley 2136 de 2021 art. 4 num. 11, unchanged in the secretariasenado text, provides: 'No se devolverá a persona alguna ... o cuando existan razones fundadas para considerar que estaría en peligro de ser sometida a tortura y otros tratos o penas crueles, inhumanos o degradantes'. Art. 3 par. 2 adds that deportation or expulsion measures 'no deben socavar el principio de no devolución'. Decreto 89 de 2025 replaced the regulatory refugee title from 1 July 2025, but it keeps the torture ground in the refugee definition, and the statutory ban stands on both dates. Implementation: T-060-25 (removal of asylum seekers at the airport in 2024) and T-156-25 (non-refoulement extended to a rejected applicant family) show breaches and court corrections in practice, so 'Sometimes' on both dates, with no documented shift.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-07-01: Decreto 89 de 2025, art. 1 (replaces Título 3, Parte 2, Libro 2 of Decreto 1067 de 2015) Art. 1 and art. 3",
+     "url": null,
+     "note": "The refugee title, including old art. 2.2.3.1.6.20 'Principio de no devolución a otro país', is replaced from 1 July 2025 for applications filed afterwards; pending cases stay under the old title (art. 3). The new title keeps the refugee definition (c), which covers people at risk of 'tortura u otros tratos o penas crueles, inhumanos o degradantes en caso de que se procediera a la expulsión, devolución o extradición'. The statutory ban in Ley 2136 art. 4 num. 11 is untouched, so the answer does not change."
+    },
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 —",
+     "url": null,
+     "note": "Tutela ruling: Migración Colombia breached non-refoulement by returning asylum seekers from the El Dorado airport transit zone without assessing their risk. It restates that no person may be returned where they 'sería sometida a tortura, tratos o penas crueles, inhumanos o degradantes', whatever their migration status. The order binds only the parties, so it counts as practice evidence."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 51,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of return to persecution on the basis of race, religion, nationality, membership of a particular social group, or political opinion?",
+   "start": "Yes",
+   "reason": "Ley 2136 de 2021 art. 4 num. 11 is unchanged: 'No se devolverá a persona alguna al país, sea o no de origen, en el cual su vida, libertad e integridad esté en riesgo por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas'. The regulatory article (Decreto 1067 art. 2.2.3.1.6.20) that the starting answer cites was replaced by Decreto 89 de 2025 from 1 July 2025 for new applications. The statutory ban covers all persons on both dates, so the answer is Yes on both. Practice: T-060-25 and T-156-25 document lapses corrected by the courts, so 'Sometimes' throughout.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-07-01: Decreto 89 de 2025, art. 1 (replaces Título 3 of Decreto 1067 de 2015) Art. 1 and art. 3",
+     "url": null,
+     "note": "Old art. 2.2.3.1.6.20 ('No se devolverá al solicitante de refugio a otro país ... por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas') was in force until 30 June 2025. It is replaced for applications filed from 1 July 2025; pending cases stay under the old title. The new title does not repeat a separate non-refoulement article, but Ley 2136 art. 4 num. 11 bans return on the same five grounds, so the answer does not change."
+    },
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 —",
+     "url": null,
+     "note": "Tutela ruling: Migración Colombia breached non-refoulement for asylum seekers refused entry at the airport. It is practice evidence and states no new general rule."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 53,
+   "topic": "Expulsion: convictions, non-refoulement",
+   "question": "Does the national law ban refoulement on the basis of a risk of serious deprivations of fundamental human rights (such as the right to life)?",
+   "start": "Yes",
+   "reason": "Ley 2136 de 2021 art. 4 num. 11 bans return where a person's 'vida, libertad e integridad esté en riesgo'. Art. 3 num. 20(b) of the same law, and the refugee definition that Decreto 89 de 2025 keeps, extend protection to people fleeing generalised violence or massive human-rights violations. Both texts stand on both dates; the only event is the replacement of the regulatory article, which does not change the answer. Implementation is 'Sometimes' on both dates (T-060-25, T-156-25), with no evidence of a shift.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-07-01: Decreto 89 de 2025, art. 1 (replaces Título 3 of Decreto 1067 de 2015) Art. 1 and art. 3",
+     "url": null,
+     "note": "The old regulatory non-refoulement article was replaced for applications filed after 1 July 2025. The new art. 2.2.3.1.1.1 keeps the broad refugee definition (b): people whose 'vida, seguridad o libertad han sido amenazadas por violencia generalizada ... violación masiva de los derechos humanos'. Ley 2136 art. 4 num. 11 is unchanged, so the answer does not change."
+    },
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 —",
+     "url": null,
+     "note": "Tutela ruling: no person may be returned where 'su vida o libertad peligren', whatever their status, and Migración Colombia breached this at the airport. It binds only the parties and counts as practice evidence."
+    }
+   ],
+   "missing": "",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 55,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law require a person to be advised of the possible availability of asylum before being expelled or prevented entry?",
+   "start": "No",
+   "reason": "There was no provision in 2023 and there is none in 2026 that requires migrants to be told about the availability of asylum before expulsion or inadmission. The expulsion articles of Decreto 1067 de 2015 (2.2.1.13.2.1-2.2.1.13.2.4) are unchanged and silent on this. Decreto 089 de 2025 rewrote the refugee procedure without adding such a duty. T-060-25 is a case-specific finding, and its booklet order is not a general legal requirement to advise before removal.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2025-07-01: Decreto 089 de 2025 (replaces Libro 2, Parte 2, Título 3 of Decreto 1067 de 2015; modifies art. 2.2.1.11.4.9) Arts. 2.2.3.1.1.1-2.2.3.1.1.8; art. 3 (entry into force)",
+     "url": null,
+     "note": "Replaced the refugee-procedure title. Art. 1 took effect on 1 July 2025 (art. 3: 'entrará en vigor a partir del 1 de julio de 2025'). The text I read sets out the procedural phases, the CONARE and the SC-2 safe-conduct. It contains no duty to tell a person facing expulsion or refusal of entry that asylum may be available ('frontera' and 'informar' do not appear). The indicator answer stays No."
+    },
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 Holdings on due process and non-refoulement at El Dorado airport",
+     "url": null,
+     "note": "The Court found that Migración Colombia breached due process and non-refoulement for three inadmitted migrants in the transit zone. It did not assess their risk and did not explain why their refugee request could not proceed. This is a finding on one case's facts and is practice evidence only. The Court ordered an information booklet on migrants' rights, which binds Migración but creates no statutory duty to advise."
+    }
+   ],
+   "missing": "The Cancillería implementing resolution under art. 2.2.3.1.1.7 of Decreto 089 de 2025 (not read). It could in principle contain information duties for border officials.",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 57,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law ban expulsion to any country where a migrant is likely to be subjected to refoulement through a subsequent expulsion? .",
+   "start": "No",
+   "reason": "In 2023 the coder found no ban on expulsion to a country that would send the person on, even though Decreto 2840 art. 32 and Ley 2136 principle 11 already said 'sea o no de origen'. The starting answer of No stands for 2023. In T-060-25 (17 Feb 2025) the Constitutional Court stated a general rule in its reasoning (para. 148): the prohibition of 'devolución indirecta' / 'devolución en cadena' binds the State regardless of a person's migration status. Under Colombian precedent doctrine this reaches the indicator, so the answer for 2026 is Yes. The rule comes from a tutela review chamber and not from statute, which is why confidence is only medium.",
+   "change": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "sources": [
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 (Sala Segunda de Revisión) Consideraciones, para. 148; Resuelve Segundo and Tercero",
+     "url": null,
+     "note": "The Court states as a general rule that the State must respect non-refoulement 'incluida la prohibición de devolución indirecta, sin importar su estatuto legal o condición migratoria'. It defines 'devolución en cadena (devolución indirecta)' as 'el retorno de una persona a un país o territorio desde donde será devuelta a un país donde su vida, libertad o integridad personal están en peligro'. It then warns Migración Colombia to act in line with this framework from now on. This is the first express rule in Colombian law against chain refoulement covering all migrants."
+    },
+    {
+     "name": "2025-07-01: Decreto 089 de 2025 Art. 2.2.3.1.1.1(c); art. 3",
+     "url": null,
+     "note": "Replaced the old refugee title, which included Decreto 2840 de 2013 art. 32 as compiled in art. 2.2.3.1.6.20 ('No se devolverá al solicitante de refugio a otro país, sea o no de origen...'). The new text I read contains no express chain-refoulement clause. The old rules still apply to claims already pending. Ley 2136 de 2021 art. 4 principle 11 and para. 2 remain unchanged."
+    }
+   ],
+   "missing": "Any later SU- ruling or regulation codifying or narrowing the chain-refoulement rule. The Cancillería resolution regulating Decreto 089 de 2025. Practice reports from 2025 (UNHCR, Defensoría del Pueblo) on airport inadmissions and returns to third countries.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 59,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide that a migrant can only be expelled when justified by facts relevant to the individual concerned and only pursuant to a decision reached in accordance with and authorized by law?",
+   "start": "Yes",
+   "reason": "The legal basis was in force on both dates. Decreto 1067 de 2015 art. 2.2.1.13.2.1 allows expulsion only 'mediante resolución motivada' on listed grounds. Constitution art. 29 and CPACA (Ley 1437 de 2011) arts. 47 and 49 also apply, and none of these was amended in the window. T-357-25 and T-060-25 document individual breaches (summary procedures, no individual assessment), which supports a continued rating between Sometimes and Usually.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-01-25: Decreto 089 de 2025 Art. 2 (art. 2.2.1.11.4.9 Decreto 1067 de 2015, salvoconducto)",
+     "url": null,
+     "note": "Re-enacted the SC-1 exit safe-conduct for deported or expelled persons (up to 30 days, or immediate departure under art. 2.2.1.13.2.2). It does not touch the grounds for expulsion or the requirement of a reasoned decision ('resolución motivada', art. 2.2.1.13.2.1). It has no effect on the indicator."
+    },
+    {
+     "name": "2025-08-28: Corte Constitucional, Sentencia T-357 de 2025 Holdings on due process in deportation proceedings",
+     "url": null,
+     "note": "The Court found that Migración Colombia breached due process in a deportation proceeding. It did not notify the act, pressured the person to waive appeals and decided too summarily. The Court restated that the authority must give adequate reasons for deportation and expulsion acts. These are case facts, so this is practice evidence, and the statutory framework is unchanged."
+    }
+   ],
+   "missing": "The consolidated text of Resolución 2357 de 2020 and its version history (every portal tried failed: P1-P6, P8). Systematic practice data on expulsion decisions for 2022-2025 (Defensoría, UNHCR/IOM reports).",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 61,
+   "topic": "Expulsion: asylum, chain refoulement, procedure",
+   "question": "Does the national law provide migrants with an opportunity to submit the reasons against expulsion and to have their case reviewed by the competent authority before being expelled?",
+   "start": "Yes",
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.2.1 was unchanged in the window. It provides that 'Contra el acto administrativo que imponga la medida de expulsión procederán los recursos de la sede administrativa, que se concederán en el efecto suspensivo', and this works together with Constitution art. 29 and CPACA arts. 47 and 74. The gap is also unchanged: art. 2.2.1.13.2.2 expulsions on security or public-order grounds allow no administrative appeal. The 2025 tutela rulings document individual failures (no notification, pressure to waive appeals) consistent with the 2023 rating of Sometimes-Usually.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-08-28: Corte Constitucional, Sentencia T-357 de 2025 Holdings on the right of defence and on waiver of remedies",
+     "url": null,
+     "note": "The Court held that a migrant's right of defence requires that he know and understand the proceeding. It also held that any waiver of remedies must be voluntary and informed. It found that Migración Colombia prevented the right of defence in a deportation case. This is practice evidence of gaps and does not change the law."
+    },
+    {
+     "name": "2025-02-17: Corte Constitucional, Sentencia T-060 de 2025 Section on 'Procedimiento migratorio', 'Deportación', 'Expulsión'",
+     "url": null,
+     "note": "The Court restates the existing law. Expulsion under art. 2.2.1.13.2.1 can be challenged through administrative remedies ('recursos de la vía gubernativa'). Expulsion under art. 2.2.1.13.2.2 ('otros eventos') cannot be challenged that way. It found a breach of due process in an airport inadmission case. This is practice evidence, and the law is unchanged."
+    }
+   ],
+   "missing": "The text of Resolución 2357 de 2020 and its amendment history (could not be opened). Broader practice reports on the defence rights of people facing expulsion in 2022-2025.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 63,
+   "topic": "Nationality: naturalisation",
+   "question": "How, if at all, do convictions for criminal or other offenses affect the citizenship status of naturalized migrants (other than matters such as misrepresentation or fraud specific to the underlying naturalization process)?",
+   "start": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "reason": "On both dates, naturalised Colombians can lose nationality only for serious crimes against the existence and security of the State and the constitutional order. On 1 Jan 2023 this was Ley 43 de 1993 art. 24 ('por delitos contra la existencia y seguridad del Estado y el régimen constitucional'). From 25 Sep 2023 it is Ley 2332 de 2023 art. 33 ('por sentencia condenatoria por delitos ... que afecten o pongan en riesgo la existencia y seguridad del Estado'). Función Pública marks Ley 43 'Derogado por Ley 2332 de 2023'. Ordinary or administrative offences are not a ground for loss, so 'only major convictions' fits both dates, and the replacement is a change of instrument, not of substance. I found no practice evidence for either period: no documented cases of nationality being stripped or protected. I therefore keep the starting implementation rating ('Usually') for both dates, as inferred rather than evidenced.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-25: Ley 2332 de 2023 (nationality), replacing Ley 43 de 1993 Ley 2332 arts. 31 and 33 (replacing Ley 43 arts. 20 and 24)",
+     "url": null,
+     "note": "Ley 43 de 1993 art. 24 provided: 'La nacionalidad colombiana por adopción se perderá por renuncia, por delitos contra la existencia y seguridad del Estado y el régimen constitucional.' Ley 2332 (Diario Oficial 52.529, 25 Sep 2023) art. 33 now provides: 'La nacionalidad colombiana por adopción se perderá por sentencia condenatoria por delitos cometidos que afecten o pongan en riesgo la existencia y seguridad del Estado y el régimen constitucional.' Art. 31 repeats Ley 43 art. 20's judicial annulment for falsified evidence or for a crime committed abroad before settling in Colombia that gives rise to extradition. The grounds for loss are the same; the new law only spells out that a conviction ('sentencia condenatoria') is required. The answer does not change."
+    }
+   ],
+   "missing": "Practice evidence for either period, such as Cancillería reports to Congress on loss or annulment of cartas de naturalización (P5, the Cancillería report to Congress, could not be read). I also did not see Ley 2332's own repeal and entry-into-force article; the find did not locate it, so the repeal of Ley 43 is confirmed only by Función Pública's note.",
+   "ours": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 65,
+   "topic": "Nationality: naturalisation",
+   "question": "Do economic migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "On both dates, foreigners such as M Trabajador visa holders who obtain a resident visa and complete 5 years of continuous domicile may apply for naturalisation. The basis was Ley 43 art. 5 until 25 Sep 2023 and is Ley 2332 art. 9 after that. Art. 9's words 'domiciliados en el país por un periodo mínimo de cinco (5) años de forma continua' and its requirement of a 'Visa de Residente' reproduce the earlier rule, so the pathway exists on both dates. Res. 10434 de 2023 keeps M Trabajador at 5 years for the R visa by accumulated time. I found no practice evidence for either period; the starting rating is kept on inference only.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-25: Ley 2332 de 2023, replacing Ley 43 de 1993 Ley 2332 art. 9 (replacing Ley 43 art. 5, as modified by Ley 962 de 2005 art. 39)",
+     "url": null,
+     "note": "Ley 43 art. 5 allowed a carta de naturaleza for foreigners domiciled continuously for 5 years and holding a resident visa. Ley 2332 art. 9 keeps this: the applicant must hold a 'Visa de Residente' and be 'domiciliados en el país por un periodo mínimo de cinco (5) años de forma continua', reduced to 2 years in listed cases. The application now goes to the Ministerio de Relaciones Exteriores, which must check documents within 3 months (art. 12), and naturalisation remains discretionary (art. 6). The pathway for economic migrants continues."
+    }
+   ],
+   "missing": "Practice evidence on how naturalisation is processed for labour migrants, such as Cancillería figures on cartas de naturaleza granted and refused in 2022-2025 or the 2025 report to Congress (P5, unreadable). I also did not see the version of Res. 5477 art. 90 that applied before Res. 10434 de 2023.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 67,
+   "topic": "Nationality: naturalisation",
+   "question": "Do humanitarian migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "On both dates, refugees holding an M Refugiado visa can accumulate time towards a resident visa and then naturalise under the 5-year domicile rule. Ley 43 art. 5 provided this, and since 25 Sep 2023 Ley 2332 art. 9 provides it ('deberá ser titular o beneficiario de Visa de Residente ... cinco (5) años'). Res. 5477 art. 90 as rewritten by Res. 10434 lists 'M Refugiado 5 años'. Venezuelan PPT holders under Decreto 216 de 2021 keep the R-visa route, which the R category 'Por aplicación del Estatuto Temporal de Protección para Migrantes Venezolanos' shows in the visa types as consolidated. I saw nothing amending Decreto 216 art. 11. Ley 2332 arts. 25-27 add easier naturalisation for stateless persons, but the binary answer stays Yes. I have no practice evidence for either period, so the starting 'Usually' is kept on inference only.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-25: Ley 2332 de 2023, replacing Ley 43 de 1993 Ley 2332 art. 9; arts. 25-27 (stateless persons)",
+     "url": null,
+     "note": "The general 5-year resident-visa route moved from Ley 43 art. 5 to Ley 2332 art. 9 unchanged, and it remains open to refugees once they hold a resident visa. New arts. 25-27 let recognised stateless persons apply for naturalisation free of charge after 1 year of domicile counted from the resident visa, with no knowledge exams. Minors recognised as stateless receive nationality by administrative act. The new rules widen the routes for stateless persons, but the Yes answer for humanitarian migrants does not change."
+    },
+    {
+     "name": "2023-12-28: Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores) art. 76 (replacing Res. 5477 de 2022 art. 90); art. 77 (adding art. 92.1, Visa R Apátrida)",
+     "url": null,
+     "note": "Rewrites the table of time on an M visa needed for the R visa by accumulated time; 'M Refugiado' requires 5 years. Adds a 'Visa R Apátrida' for persons recognised as stateless. In force from publication (art. 78). The refugees' route to a resident visa, and from there to naturalisation, continues."
+    }
+   ],
+   "missing": "The text of Decreto 216 de 2021 art. 11 and its vigencia notes. The version of Res. 5477 art. 90 in force before Res. 10434, to see the M Refugiado time on 1 Jan 2023. Practice evidence on naturalisation of refugees and PPT holders, such as UNHCR or Cancillería data.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 69,
+   "topic": "Nationality: naturalisation",
+   "question": "Do family migrants have a pathway to citizenship?",
+   "start": "Yes",
+   "reason": "On both dates, spouses, permanent partners and parents of Colombians can obtain M visas (Res. 5477 arts. 67-70), accumulate time towards a resident visa (art. 90), and naturalise after only 2 years of domicile. The 2-year rule was in Ley 43 art. 5 until 25 Sep 2023 and is in Ley 2332 art. 9 after that. Res. 10434 de 2023 rewrote art. 90's time table, but every family M category still leads to an R visa, so the answer stays Yes on both dates. I found no practice evidence for either period; the starting 'Usually' is kept on inference only.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-25: Ley 2332 de 2023, replacing Ley 43 de 1993 Ley 2332 arts. 9, 10, 11 (replacing Ley 43 art. 5)",
+     "url": null,
+     "note": "Ley 43 art. 5 cut the domicile period to 2 years for foreigners married to or the permanent partner of a Colombian, or with Colombian children. Ley 2332 art. 9 keeps the same rule: 'se reducirá a dos (2) años, cuando el extranjero se encuentre casado, o sea compañero(a) permanente de nacional colombiano o tenga hijos colombianos'. It adds that naturalisation can be extended to the applicant's minor children holding beneficiary resident visas (art. 10). Adult beneficiaries can apply in parallel with the main applicant (art. 11). The family pathway continues."
+    },
+    {
+     "name": "2023-12-28: Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores) art. 76, replacing Res. 5477 de 2022 art. 90 (Visa R por tiempo acumulado)",
+     "url": null,
+     "note": "New residence times for an R visa: M Cónyuge 3 years, M Compañero(a) permanente 5 years, M parent of a Colombian 2 years, and R Beneficiario 5 years. In force from publication (art. 78). This changes how long family migrants wait for a resident visa, but they still have a route to it and then to naturalisation. The text in force before the amendment was not seen."
+    }
+   ],
+   "missing": "The version of Res. 5477 de 2022 art. 90 in force before Res. 10434 de 2023, to compare the earlier times for spouses and partners. Practice evidence such as Cancillería figures on naturalisation by marriage or partnership, or the 2025 Cancillería report to Congress (P5, unreadable).",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 71,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law allow migrants who naturalize to obtain dual nationality by retaining their nationality of origin?",
+   "start": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "reason": "On 1 Jan 2023, art. 14 of Ley 43 de 1993 let naturalised persons keep their nationality of origin. That is the starting answer; I did not read the article myself and reconstruct it from its replacement. Ley 2332 de 2023 repealed Ley 43 and has been in force since 25 Sep 2023. Its art. 28 says 'Los naturalizados no están obligados a renunciar a su nacionalidad de origen o de adopción'. That rule covers all naturalised foreigners and has no country-of-origin condition, so the answer is 'Yes' on both dates: the instrument changed, but the protection did not. I found no practice evidence of shifts or breaches, so implementation stays at the starting level.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-25: Ley 2332 de 2023 (Diario Oficial No. 52.529 de 25 de septiembre de 2023) Arts. 28, 34, 54, 55",
+     "url": null,
+     "note": "Ley 43 de 1993 is repealed ('La presente ley deroga la Ley 43 de 1993', art. 54) with effect from promulgation, 25 Sep 2023 ('tendrá vigencia desde su promulgación', art. 55). The rule that naturalised persons keep their nationality of origin is restated in art. 28: 'Los naturalizados no están obligados a renunciar a su nacionalidad de origen o de adopción'. Art. 34 confirms dual nationality. The substance of the protection is unchanged."
+    }
+   ],
+   "missing": "The text and version history of Ley 43 de 1993 art. 14, as consolidated on SUIN or the Senate site, to confirm the 2023 wording. Practice sources on naturalisation without renunciation in 2022-2025, such as Cancillería naturalisation statistics.",
+   "ours": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "ours_impl": "Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 73,
+   "topic": "Family reunification",
+   "question": "Does the national law provide settled migrants with legal avenues to facilitate reunification with immediate or non-dependent family members?",
+   "start": "Conditional",
+   "reason": "Art. 93 of Resolution 5477 of 2022 is the same in the consolidated text, with no amendment note. It still limits beneficiary visas to 'cónyuge, compañero(a) permanente y los hijos(as) menores de veinticinco (25) años que dependan económicamente del titular principal', or disabled children over 25. Non-dependent family members remain outside the route. The 2023–2026 amending resolutions (10434/2023, 9316/2024, 12509/2024) touch other articles. Res. 12509/2024 only adds a transitory visitor-visa route, so the answer is 'Conditional' on both dates. I found no practice evidence of a shift, so the starting rating 'Usually' stays.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-12-04: Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), amending Resolución 5477 de 2022 (art. 22; new transitory art. 57A, Visa V – Visitante Especial) Art. 3 (new art. 57A, 'Beneficiarios'); Art. 4 (vigencia)",
+     "url": null,
+     "note": "This resolution created a transitory visitor visa for Venezuelans who entered before 4 Dec 2024. Holders can apply for beneficiary visas under art. 93 without numeral 4 (proof of income), but only for family members already in Colombia. Art. 93 itself and its list of family members were not changed. Visa V holders are visitors, not settled migrants, so the indicator's answer does not move. Under art. 4 it entered into force on its issue date, with provisions executable within 3 months."
+    }
+   ],
+   "missing": "No practice evidence on how beneficiary visas are processed in 2022–2025 (for example Cancillería visa statistics on refusals of beneficiary visas). No version history ('notas de vigencia' list) for art. 93 beyond the consolidated Defensoría text.",
+   "ours": "Conditional",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 75,
+   "topic": "Family reunification",
+   "question": "Is there a judicial remedy to appeal the refusal by the authorities to allow family formation/reunification?",
+   "start": "Conditional",
+   "reason": "There is no specific judicial appeal against refusals of family visas. The only route is the tutela action (Constitution art. 86; Decreto 2591 de 1991), which requires showing that a fundamental right was violated. I found no amendment to either text in the window. T-056/24 shows tutela being used on family unity in 2024 but is not a general rule, so the answer stays 'Conditional' and the rating 'Rarely'. The unverified T-166/24 was not relied on.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2024-02-01: Corte Constitucional, Sentencia T-056 de 2024 n/a (tutela ruling)",
+     "url": null,
+     "note": "In this tutela ruling the Court found that Migración Colombia ignored that cancelling the claimant's PPT 'suponía una separación de su familia'. It shows tutela being used for family-unity claims by migrants. The order is confined to the parties, so it is practice evidence only and does not change the law."
+    }
+   ],
+   "missing": "Art. 86 and Decreto 2591 de 1991 were not read in this session (the SUIN page failed). I also did not check whether Resolution 5477 of 2022 or Ley 1437 de 2011 (CPACA) allows or excludes appeals and nulidad y restablecimiento against visa refusals.",
+   "ours": "Conditional",
+   "ours_impl": "Rarely",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 77,
+   "topic": "Family reunification",
+   "question": "Are same sex marital relationships recognized under the migrant family reunification framework?",
+   "start": "Yes",
+   "reason": "Art. 93 of Resolution 5477 of 2022 still covers the 'cónyuge, compañero(a) permanente' without any sex restriction, and the consolidated text shows no amendment in the window. The Constitutional Court rulings that extend partner and marriage status to same-sex couples were not reversed in the window, as far as the material shows. So the answer is 'Yes' and the rating 'Effectively Always' on both dates. Possible problem with the starting answer: the same-sex marriage unification ruling is usually cited as SU-214 de 2016, not SU-216 de 2016. This is not a change in the law.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The full texts of C-075/2007, C-577/2011, SU-214/2016 and C-131/2018 were not read. I have no practice evidence on beneficiary visas issued to same-sex spouses or partners.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 79,
+   "topic": "Family reunification",
+   "question": "Does the national law allow migrants a right to family reunification regardless of resource conditions (such as income, insurance, etc.)?",
+   "start": "No",
+   "reason": "The general beneficiary route in art. 93 of Resolution 5477 of 2022 was unchanged on both dates. Numeral 3 requires a declaration of economic responsibility including health coverage. Numeral 4 requires 'promedios en extractos bancarios de los últimos 6 meses, o certificación laboral' showing sufficient income. Res. 12509/2024 drops only numeral 4, and only for a narrow, transitory group of Venezuelans; numeral 3's health-coverage and financial-responsibility condition remains. So the answer is 'No' on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2024-12-04: Resolución 12509 de 2024 (Ministerio de Relaciones Exteriores), new transitory art. 57A of Resolución 5477 de 2022 (Visa V – Visitante Especial) Art. 3 (art. 57A 'Beneficiarios'); Art. 4 (vigencia)",
+     "url": null,
+     "note": "Beneficiaries of Visa V holders 'deberán presentar los requisitos previstos en dicho artículo 93 con excepción del numeral 4', so they are exempt from proof of income. The exemption is transitory (2 years), covers only Venezuelans and family members already in Colombia before 4 Dec 2024, and keeps numeral 3, the sponsor's declaration of 'responsabilidad económica… incluyendo servicios de cobertura en salud'. It does not create a general right free of resource conditions. The resolution entered into force on issue (4 Dec 2024), with provisions executable within 3 months."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 81,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect the right of freedom of thought, conscience and religion or belief of migrants commensurate with citizens?",
+   "start": "Yes",
+   "reason": "The consolidated Constitution (Senado, updated 30 Nov 2026) still reads, art. 18: \"Se garantiza la libertad de conciencia. Nadie será molestado por razón de sus convicciones o creencias\"; art. 19: \"Toda persona tiene derecho a profesar libremente su religión\"; art. 13 bars discrimination for \"origen nacional ... religión\"; and art. 100 says \"Los extranjeros disfrutarán en Colombia de los mismos derechos civiles que se conceden a los colombianos\". No amendment to these articles appears in the vigencia notes, and none of the acts listed for the window affects them. So the answer is Yes on both dates. The MRD's 2023 rating, \"Effectively Always; Sometimes\", pairs two ratings that are not neighbours and cannot be entered on the scale. The 2026 rating sets out the same picture: no documented pattern of interference with migrants' religion or belief. It is not a change in practice.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence on migrants' religious freedom in Colombia in 2022-2025, for example the US State Department International Religious Freedom Report on Colombia or Defensoría del Pueblo reports. HRW World Report 2025 (P2) does not mention religion. The implementation rating is inferred from the absence of reported breaches.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 83,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with full freedom to hold opinions without interference commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 20 of the Constitution, which I read in the current consolidated text, says \"Se garantiza a toda persona la libertad de expresar y difundir su pensamiento y opiniones\". Art. 18 says no one will be \"molestado por razón de sus convicciones\". Art. 100 gives foreigners \"los mismos derechos civiles que se conceden a los colombianos\". Neither the vigencia notes nor the listed acts of 2023-2025 change these articles, so the answer is Yes on both dates. The MRD's non-adjacent 2023 rating cannot be entered on the scale, and I found no documented shift in practice.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Migrant-specific practice evidence on freedom of opinion for 2022-2025. HRW 2025 (P2) covers threats to journalists in general, not migrants.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 85,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law provide migrants with the right to freedom of expression commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Art. 20 of the Constitution, unchanged in the consolidated text, says \"Se garantiza a toda persona la libertad de expresar y difundir su pensamiento y opiniones ... No habrá censura.\" Arts. 13 and 100 extend this equally to foreigners (\"los mismos derechos civiles que se conceden a los colombianos\"). The power in art. 100 to restrict foreigners' civil rights for public-order reasons has not been used in the window, as far as the material shows. The answer is Yes on both dates. HRW 2025 (P2) says Colombia \"sigue siendo uno de los países más peligrosos para los periodistas\". That is general practice, not about migrants, and it is not a shift between 2023 and 2026.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence specific to migrants' expression, for example FLIP or Defensoría reports on threats to Venezuelan journalists and migrant leaders in 2022-2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 87,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of association, including the right to join trade unions, commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Constitution art. 38: \"Se garantiza el derecho de libre asociación\". Art. 39: \"Los trabajadores y empleadores tienen derecho a constituir sindicatos\". CST art. 353, last amended by Ley 584 de 2000, and art. 354, last amended by Ley 50 de 1990, give workers the right to join unions with no nationality condition, and the consolidated text shows no amendment in 2023-2025. Art. 100 extends these rights to foreigners. Ley 2466 art. 37 confirms equal labour guarantees regardless of migration status but does not alter what the cited provisions already gave. The answer is Yes on both dates, with no change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 (labour reform) Art. 37; Art. 70",
+     "url": null,
+     "note": "Art. 37 adds that \"Las personas trabajadoras extranjeras sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales\". Art. 70 says the law \"rige a partir de su promulgación\" (June 2025). It reinforces equal labour guarantees, union rights among them, for all migrant workers, but it does not amend arts. 353-354 of the Código Sustantivo del Trabajo or the constitutional basis."
+    }
+   ],
+   "missing": "Practice evidence on migrant workers' unionisation in 2022-2025, for example from the ILO, ENS (Escuela Nacional Sindical) or CUT. None was found.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 89,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law recognize and protect migrants’ right of freedom of peaceful assembly commensurate with that afforded to citizens?",
+   "start": "Yes",
+   "reason": "Constitution art. 37, which I read in the current text: \"Toda parte del pueblo puede reunirse y manifestarse pública y pacíficamente. Sólo la ley podrá establecer de manera expresa los casos en los cuales se podrá limitar\". Together with art. 100's equal civil rights for foreigners, this is unchanged throughout the window. The answer is Yes on both dates. No migrant-specific evidence of a shift in practice was found.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "Practice evidence on migrants' participation in protests and on any expulsions linked to protest, for example Migración Colombia expulsions of foreigners during protests or Defensoría reports for 2022-2025.",
+   "ours": "Yes",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 91,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to vote in local, regional, or national elections?",
+   "start": "No right to vote in any election",
+   "reason": "Ley 1070 de 2006 (P1, P2) is unchanged. The secretariasenado consolidated text, updated 30 Nov 2026, shows no amendment notes for any article in the window; the only note is an old inexequibility of art. 4 par. 2. Art. 1 still provides that \"Los extranjeros residentes en Colombia podrán votar en las elecciones y consultas populares de carácter municipal y distrital\" (foreign residents may vote in municipal and district elections and referendums). Art. 5 requires a resident visa, five continuous years of residence, a resident cédula de extranjería and registration. Constitution art. 100 likewise allows the vote only in municipal or district elections; I read it with no amendment notes. No act in the window touches the electoral franchise, so the 2023 starting answer carries to 2026 unchanged. Concern about the starting answer: the starting citation itself describes this local vote for resident-visa holders. Under the option wording this would be \"Right to vote in local or regional elections\". The 2023 coder chose \"No right\", apparently because the right reaches only a subset of lawfully present migrants (residents with five years). That is a coding disagreement, not a change in the law, so I keep the starting answer for both dates. Implementation is Does Not Apply because the answer is the lowest option. The Registraduría FAQ (P3) shows the law only and confirms the scope (mayors, councils, JALs; not governor or assembly).",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "",
+   "ours": "No right to vote in any election",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 93,
+   "topic": "Civil and political life: voting, standing for election",
+   "question": "Does being lawfully present create a legal right for migrants to stand for election (run for public office)?",
+   "start": "No right to run for public office in any election",
+   "reason": "I read Constitution art. 99 on secretariasenado (constitucion_politica_1991_pr003). It shows no amendment notes: \"La calidad de ciudadano en ejercicio es condición previa e indispensable para ejercer el derecho de sufragio, para ser elegido y para desempeñar cargos públicos\" (active citizenship is a prior and indispensable condition for voting, for being elected and for holding public office). Art. 100 adds: \"Los derechos políticos se reservan a los nacionales\" (political rights are reserved to nationals), with an exception for voting only, not candidacy. Ley 1070 de 2006 grants only the municipal vote, not the right to stand. None of the 2023-2025 acts on the country list touch electoral eligibility. So the answer is no right to stand in any election on both dates, and implementation is Does Not Apply.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "",
+   "ours": "No right to run for public office in any election",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 95,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to fair wages and equal remuneration for work of equal value commensurate with that afforded to citizens doing the same work?",
+   "start": "Yes",
+   "reason": "CST art. 143, as amended by Ley 1496 de 2011, still reads: 'No pueden establecerse diferencias en el salario por razones de edad, género, sexo nacionalidad, raza...'. I found no amendment to it in the window, so the answer is 'Yes' on both dates. Ley 2466 de 2025 art. 37 (in force 25 June 2025) adds that foreign workers 'sin consideración de su situación migratoria ... gozarán de las mismas garantías laborales concedidas a las nacionales'. The 2023 citation limited the protection to regular, formally hired migrants; the 2026 protection is broader. Implementation is kept at the starting rating because I could not read any practice source for either period.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 (reforma laboral para el trabajo decente y digno) Art. 37 (Trabajadores Migrantes); Art. 70 (vigencia)",
+     "url": null,
+     "note": "Before: equal pay rested on CST art. 143 (no wage differences 'por razones de ... nacionalidad, raza'), which the starting coding applied to regular, formally hired migrants. After: a statute expressly provides that foreign workers 'sin consideración de su situación migratoria' enjoy the same labour guarantees as nationals and that migration status is no bar to claiming them. This extends the express guarantee to irregular migrants. In force on promulgation (art. 70; Gestor Normativo gives 25 June 2025 as the date of entry into force)."
+    }
+   ],
+   "missing": "Readable practice evidence for both periods: the ILO 2024 'Barreras' report on Colombia, the IOM/R4V 2024 labour-market bulletin and the Servicio de Empleo 2025 bulletin. Two of these could not be fetched (no PDF tool; HTTP 403). Search snippets mention high informality and a wage gap for Venezuelan migrants, which suggests the starting 'Effectively Always' is too high. Starting-answer concern: the starting citation names CST art. 138, but the quoted text is CST art. 143.",
+   "ours": "Yes",
+   "ours_impl": "Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 97,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Do migrant workers have the right to free choice of employment?",
+   "start": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "reason": "Res. 5477 de 2022 art. 109, as shown on the consolidated JEP normograma, still ends a visa early 'cuando cambien las circunstancias por las cuales fue otorgada'. The amending resolutions of 2023-2024 (10434, 9316, 12509) touched other articles. A worker on a closed, employer-sponsored permit therefore still needs a new visa to change employer. Ley 2466 art. 37 only announces that regularisation will be facilitated; I was shown no implementing regulation. Answer and implementation are unchanged.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 Art. 37",
+     "url": null,
+     "note": "Provides that once a work contract is signed 'se facilitará la regulación migratoria de la persona trabajadora' and directs the Foreign Ministry to regulate this within 6 months. It does not change the visa rules that tie closed-permit visas to the sponsoring employer, so it does not change the answer."
+    }
+   ],
+   "missing": "Art. 111 of Res. 5477 (the 30-day window) and the notes of vigencia for arts. 109/111 were not fully shown. I would also need any Foreign Ministry regulation issued under Ley 2466 art. 37 by 1 January 2026, and practice evidence on employer changes.",
+   "ours": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 99,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the spouse/partner of the principal migrant automatically have the right to work (without having to apply for permission)?",
+   "start": "No",
+   "reason": "Res. 5477 de 2022 art. 93, paragraph 2, as shown in the current consolidated text, states: 'La visa en calidad de beneficiario no permite trabajar.' No amendment to art. 93 appears; the 2023-2024 resolutions modified arts. 22, 80, 90, 106, 118 and 123 and added categories. Ley 2466 art. 37 concerns workers' guarantees and does not give beneficiary-visa holders work authorisation. The answer is 'No' on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 101,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Is immigration status protected despite the loss of employment for all migrants who are in a regular legal status?",
+   "start": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "reason": "Res. 5477 de 2022 art. 109 says early termination happens 'cuando cambien las circunstancias por las cuales fue otorgada' or at the request of the person or company that backed the visa. Par. 3 adds: 'Dentro de los treinta (30) días calendario siguientes a la notificación, el extranjero deberá salir del país o solicitar una nueva visa.' The consolidated text (forseti.defensoria) has no amendment note on arts. 109-110; it shows such a note on art. 80, which Res. 10434 de 2023 repealed. Res. 9316 de 2024 (arts. 106, 118, 123) could not be opened, but by its title it covers visa transfers and the foreigner ID card (cédula), not termination. Both dates therefore keep the 30-day rule for employment-linked visas, while family, refugee and other visa holders are not affected. I found no practice evidence for either period, so the 'Usually' rating is the starting coder's.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-12-28: Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores) Arts. 74-76 (amending arts. 22 and 90 and repealing art. 80 of Resolución 5477 de 2022)",
+     "url": null,
+     "note": "Repealed art. 80 (Visa M Apátrida) and redrafted arts. 22 and 90 of Res. 5477. It did not touch arts. 107-111 on early termination of a visa, so the indicator is unaffected."
+    }
+   ],
+   "missing": "Text of Resolución 9316 de 2024 (Cancillería normograma blocked by Cloudflare; leyex blocked), to confirm it leaves arts. 109-111 alone. Practice evidence on termination of M Trabajador / V visas after job loss, for 2023 and 2025.",
+   "ours": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 103,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Beyond the issue of equal pay, do migrant workers with a valid work permit have the same rights to equal employment conditions and protections (e.g., overtime, hours of work, weekly rest, paid holidays, sick pay, health and safety at work, protection against dismissal) commensurate with that afforded to citizens?",
+   "start": "Yes, migrants have a right to the same employment conditions and protections",
+   "reason": "The cited bases (Constitution arts. 13, 25, 100; CST arts. 10 and 13) show no amendment in the window. For workers with a valid work permit, which is the group this indicator covers, Ley 2466 art. 37 restates equal guarantees, 'salvo las limitaciones que establezcan la Constitución o la Ley'. The reform's general changes to hours and pay apply equally to nationals and foreigners. Answer and implementation are unchanged.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 Art. 37",
+     "url": null,
+     "note": "Expressly restates that foreign workers 'gozarán de las mismas garantías laborales concedidas a las nacionales' and guarantees them access to labour justice. Workers with a valid permit already had equal treatment under CST arts. 10/13, so this reinforces their position rather than changing it."
+    }
+   ],
+   "missing": "The current text and notes of vigencia for CST arts. 10 and 13 (not opened), and readable practice evidence on labour conditions for regular migrant workers in 2022-2025 (the ILO and IOM/R4V reports could not be fetched).",
+   "ours": "Yes, migrants have a right to the same employment conditions and protections",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 109,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to social security protections commensurate with citizens?",
+   "start": "Yes, immediate equal access to all types of social security protections",
+   "reason": "The starting answer (1 Jan 2023) rests on Constitution arts. 13, 48 and 100, Labour Code (CST) arts. 10 and 13, and Ley 100 de 1993 arts. 3, 4 and 153. Mandatory affiliation of all inhabitants and employers' duty to affiliate their workers apply without regard to nationality. No amendment to those provisions between 2023 and 2026 is shown. The one new instrument, Ley 2466 de 2025 art. 37 (in force 25 June 2025 under art. 70), confirms that 'migration status shall not be an impediment to claiming labour and social-security guarantees.' The suspended pension reform (Auto A-841/2025) did not change the rule for migrants. So the answer stays 'immediate equal access' on both dates. Neither period has practice evidence: the only practice-type source (MinSalud's affiliation page) describes the law only, so the implementation rating is carried over from the starting answer.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 (Labour Reform Act), Diario Oficial 53.160 Art. 37 (Trabajadores Migrantes); art. 70 (vigencia: 'rige a partir de su promulgación')",
+     "url": null,
+     "note": "Adds an express statutory rule: 'El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social', and foreign workers 'gozarán de las mismas garantías laborales concedidas a las nacionales'. It was in force from 25 June 2025. It backs up the existing equal-access answer and does not change the answer category."
+    },
+    {
+     "name": "2025-06-17: Corte Constitucional, Auto A-841 de 2025 (Expediente D-15.989) on Ley 2381 de 2024 (pension reform) Ley 2381 de 2024 (whole law); section 'Suspensión de la entrada en vigencia de la Ley 2381 de 2024'",
+     "url": null,
+     "note": "The Court found a curable procedural defect and suspended the pension reform's entry into force. No text shown places a nationality-based rule in the reform. The pension rules that cover migrant workers therefore did not change in a way that touches the indicator."
+    }
+   ],
+   "missing": "I did not read the version histories of Ley 100 de 1993 arts. 3, 4, 15 and 153 (secretariasenado notas de vigencia) or of CST arts. 10 and 13. Art. 15 of Ley 100 also needs checking: it has an optional-affiliation rule for foreign workers in pensions. Several other items were not shown: Ley 2294/2023 art. 154; Resoluciones 1271/2023 and 1823/2024 (health affiliation documents); and the Court's later decision on Ley 2381 after Auto 841. No practice evidence was found for 2023 or 2025: the R4V labour-market bulletin was not readable, and no ILO, Defensoría or DANE data on social-security affiliation of migrant workers was shown.",
+   "ours": "Yes, immediate equal access to all types of social security protections",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 111,
+   "topic": "Labor: social security, unemployment benefits",
+   "question": "Do migrant workers with a valid work permit have the right to unemployment benefits commensurate with citizens?",
+   "start": "Yes, immediate equal access to all types of unemployment benefits",
+   "reason": "The starting answer rests on Constitution arts. 13, 25 and 100 and on CST arts. 65 and 249 (severance pay and the employer's payment obligations at the end of a contract), which make no distinction by nationality. The material shows no amendment or repeal of these articles between 1 Jan 2023 and 1 Jan 2026. Ley 2466 de 2025 art. 37, in force on promulgation on 25 June 2025, guarantees foreign workers 'the same labour guarantees granted to nationals.' That reinforces the existing protection without changing it. The answer is the same on both dates, and with no practice evidence the starting implementation rating is carried over.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 (Labour Reform Act), Diario Oficial 53.160 Art. 37 (Trabajadores Migrantes); art. 70 (vigencia)",
+     "url": null,
+     "note": "From 25 June 2025, foreign workers 'gozarán de las mismas garantías laborales concedidas a las nacionales' whatever their migration status, and migration status is no bar to labour and social-security guarantees. This confirms equal treatment for end-of-employment entitlements. It does not change the answer category, and nothing shown amends CST arts. 65 or 249."
+    }
+   ],
+   "missing": "I did not read the notas de vigencia for CST arts. 65 and 249. Ley 1636 de 2013 (Mecanismo de Protección al Cesante) was not shown either: it is the actual unemployment-benefit scheme, and its rules for foreigners matter here. No practice evidence covers either date, such as Cajas de Compensación or Ministerio del Trabajo data on migrants receiving cesante benefits or severance pay.",
+   "ours": "Yes, immediate equal access to all types of unemployment benefits",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 113,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Does the national law provide temporary migrant workers with avenues to become lawful permanent residents?",
+   "start": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "reason": "The consolidated art. 90 is marked '<Artículo modificado por el artículo 76 de la Resolución 10434 de 2023>'. It grants an R visa to 'el extranjero que ha permanecido en el territorio nacional como titular de las visas Migrante (M) vigentes', with 'M Trabajador 5 años'. The starting citation gives the same 5-year requirement for the original 2022 text. Holders of an M Trabajador visa could therefore reach permanent residence on both dates. In force from 28 Dec 2023 (Diario Oficial 52.622). No practice evidence was found for either period, so 'Usually' is the starting rating.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-12-28: Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores) Art. 76 (replacing art. 90 of Resolución 5477 de 2022, Visa R por tiempo acumulado)",
+     "url": null,
+     "note": "Art. 90 was rewritten as part of the statelessness reform. The new table still lets M visa holders move to an R visa and still sets 'M Trabajador 5 años' (also 5 years for Socio, Profesional Independiente and Inversionista). The route for temporary workers is unchanged."
+    }
+   ],
+   "missing": "The pre-2023 wording of art. 90 (the consolidated page's 'Legislación Anterior' note was not displayed); practice data on R visa grants by accumulated time.",
+   "ours": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 115,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "If your answer to Q59 is yes (in other words, if there is an opportunity for temporary migrant workers to switch to permanent status after certain conditions are met), is it unconditional on visa type?",
+   "start": "No",
+   "reason": "Before and after Res. 10434 de 2023, art. 90 limits the accumulated-time R visa to holders of 'las visas Migrante (M) vigentes', listed by category. Art. 23 adds that 'La Visa de Visitante se expide para aquellas actividades en las que el titular realiza una actividad temporal en el país, sin ánimo de establecer domicilio.' Whether a temporary worker can settle therefore depends on visa type on both dates.",
+   "change": "There have been no right protections neither in 2023 nor in 2026",
+   "sources": [
+    {
+     "name": "2023-12-28: Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores) Arts. 74 and 76 (arts. 22 and 90 of Resolución 5477 de 2022)",
+     "url": null,
+     "note": "Art. 22 (visa types) and art. 90 were redrafted, but only Migrante (M) visas still count toward a Visa R por tiempo acumulado. Visitor work categories (V Trabajador agrícola de temporada, Asistencia Técnica, Prestador de Servicios-obra o labor, Práctica laboral) still cannot lead to permanent status, so the answer does not change."
+    }
+   ],
+   "missing": "",
+   "ours": "No",
+   "ours_impl": "Does Not Apply",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 117,
+   "topic": "Labor: status after job loss, settlement, contract redress",
+   "question": "Do migrant workers have the right to redress if the terms of their employment contract have been violated by their employer?",
+   "start": "Yes, but limited",
+   "reason": "On 1 January 2023 the starting answer 'Yes, but limited' rested on Constitution arts. 13, 25 and 100 and Labour Code arts. 10, 64 and 65, read as covering regular migrants with formal contracts. Ley 2466 de 2025, in force since 25 June 2025, expressly gives every foreign worker, whatever their migration status, the same labour guarantees as nationals and guaranteed access to labour courts. On 1 January 2026 the statutory protection is therefore the same as for citizens. I could not obtain practice evidence: the ILO and IOM PDFs would not open and the El Tiempo article was paywalled. The implementation rating is the starting coder's 'Sometimes; Usually' for both dates, unchanged for lack of evidence of a shift.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 (Reforma Laboral), Diario Oficial 53.160 Art. 37 (Trabajadores migrantes); art. 70 (vigencia)",
+     "url": null,
+     "note": "Before this law, the protection relied on Constitution art. 100 and Labour Code art. 10, and the starting coding treated it as limited to regular migrants with a formal contract. Art. 37 now provides that 'El estatus migratorio no será impedimento para la exigencia de las garantías laborales' and that foreign workers 'sin consideración de su situación migratoria en el país gozarán de las mismas garantías laborales concedidas a las nacionales'. It adds 'a los trabajadores migrantes se les garantizará el acceso a la justicia laboral'. Under art. 70 the law 'rige a partir de su promulgación', which was 25 June 2025."
+    }
+   ],
+   "missing": "Practice evidence for 2022-2023 and 2025: ILO 'Informe Barreras Colombia' (2024), ILO 'Trabajo decente para personas desplazadas' (Jan 2024), IOM informe final (2024), Ministry of Labour inspection data on claims by migrant workers. Also Corte Constitucional T-246 de 2024, read in full.",
+   "ours": "Yes, same as citizens",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 119,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee migrants’ access to health care services commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "The cited provision, Decreto 780 de 2016 art. 2.5.3.2.2, still reads that institutions 'están obligadas a prestar atención inicial de urgencia independientemente de la capacidad socioeconómica'. No amendment from the 2023-2025 window appears in the consolidated text (P2). Beyond emergency care, access still depends on SGSSS affiliation with a valid document (PPT, PEP, CE, salvoconducto). Ley 2294/2023 art. 154 only co-finances care for unaffiliated migrants, so the 'certain statuses' answer holds on both dates. On practice: affiliation grew to 1.55 million Venezuelans by 2024 (MinSalud figures reported by Consultorsalud, P9), while T-200/2025 shows non-emergency services still refused to irregular migrants. 'Sometimes' stands for both dates, with no documented shift.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-05-19: Ley 2294 de 2023 (Plan Nacional de Desarrollo 2022-2026) Art. 154",
+     "url": null,
+     "note": "Adds a financing rule: 'La Nación cofinanciará las atenciones en salud de la población migrante no afiliada', using surplus resources that go through ADRES to departments and districts, and 'Esto podrá aplicarse una vez garantizado el aseguramiento en salud.' It funds care for unaffiliated migrants but leaves the entitlement rules unchanged: full services still depend on affiliation, which requires a valid document, and others get initial emergency care. It does not change the answer."
+    },
+    {
+     "name": "2025: Corte Constitucional, Sentencia T-200 de 2025 N/A (tutela)",
+     "url": null,
+     "note": "The health bodies refused the services his doctor ordered for a Venezuelan migrant in an irregular situation with terminal cancer 'por no contar con afiliación al Sistema General de Seguridad Social en Salud (SGSSS) ni documento válido'. The Court restates its case-law rules on emergency care for migrants 'regularizadas o no'. This is evidence that in 2024-2025 services were still denied to irregular migrants beyond emergency care. It is a ruling on one person's facts and does not change the law."
+    }
+   ],
+   "missing": "Version histories of Decreto 780/2016 arts. 2.5.3.2.2 and 2.1.3.5 (documents valid for affiliation). The texts of Resolución 1823 de 2024 (affiliation form, PDF unreadable) and Resolución 1271 de 2023: the copy opened (P7) is a PILA resolution, not the migrant-affiliation act it was listed as. The MinSalud June 2024 affiliation report (PDF unreadable). Practice reports for around 2022-2023 (Defensoría, UNHCR health bulletins) to confirm the 2023 rating independently.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 123,
+   "topic": "Health care and housing",
+   "question": "Does the national law guarantee access to publicly supported housing to migrants commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "Decreto 1077 de 2015, Section 9 (arts. 2.1.1.6.9.1-2.1.1.6.9.4, added by Decreto 57 de 2021), still provides the rental housing subsidy for a 'hogar migrante' of Venezuelan nationals whose adult members 'cuenten con cédula de extranjería vigente, Permiso Especial de Permanencia (PEP), vigente, o el instrumento que defina el Gobierno nacional'. The last amendment shown is Decreto 1104 de 2022 (art. 2.1.1.6.9.3, subsidy amounts), which predates the window. No amending act from 2023-2025 appears in the consolidated text. Irregular migrants remain excluded, so the regular-migrant answer holds on both dates. The listed 2023-2025 acts (PND, health and visa resolutions) do not touch Section 9.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [],
+   "missing": "The Notas de Vigencia for Section 9, which were collapsed on the page (needed to confirm no 2023-2025 amendment). The texts of MinVivienda Resoluciones 0845/2025 and 0926/2025 on subsidy allocations to migrant households (PDFs not read). SU-016/2021. Practice evidence on housing-subsidy uptake by migrants around 2022-2023 and 2025: none was read, so the 'Sometimes; Usually' rating is carried over without support from documented practice.",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 125,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to free primary educational institutions and services to migrant children commensurate with citizens?",
+   "start": "Yes (including irregular migrants)",
+   "reason": "Decreto 1075 de 2015, art. 2.3.3.1.2.3 (current text, P5) says: \"Todos los residentes en el país sin discriminación alguna, recibirán como mínimo un año de educación preescolar y nueve años de educación básica\" (\"All residents of the country without any discrimination shall receive at least one year of preschool and nine years of basic education\"). Nothing in the material shows an amendment to it, to the Constitution (arts. 44 and 67) or to Ley 146 de 1994 between 2023 and 2026. T-356/2023 binds only its parties, and Circular 038/2023 is guidance in the same direction as the circulars already cited, so the answer is 'Yes (including irregular migrants)' on both dates. Practice evidence: El Tiempo (19 Nov 2024), citing MEN SIMAT figures, reports 623,059 Venezuelan pupils enrolled in 2023 and 609,160 in 2024, with coverage close to 90% in both years, so there was no shift in practice between the two dates. Gaps remain: in Apartadó (Casa de las Estrategias, 2024) schools still require a PPT, visa or cédula de extranjería before a migrant can graduate, despite the circular, and in T-356 the school refused the diploma. I keep 'Sometimes' as the starting rating. Concern about the starting answer: the enrolment data would support 'Usually', but that is a disagreement with the first coder, not a change.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-12: Corte Constitucional, Sentencia T-356 de 2023 (Expediente T-8.977.661) paras. 108-113 and resolutive part",
+     "url": null,
+     "note": "This tutela ruling protected an undocumented Venezuelan student whose school refused her diploma because she had no PPT, and it urged the Ministry of Education to issue guidelines. It applies the existing constitutional right to education to one case and binds only the parties, so it adds no new general rule. It counts as practice evidence (a school and Migración Colombia failing in 2021-2022) and leaves the answer as it was."
+    },
+    {
+     "name": "2023-11-21: Circular 038 de 2023, Ministerio de Educación Nacional full text (lineamientos de acceso y permanencia de población migrante)",
+     "url": null,
+     "note": "This is ministerial guidance, not a regulation. It tells schools to enrol, keep and graduate migrant pupils who show any identification document, even when no regularisation process is under way. That confirms and operationalises the protection that already existed for children of every status, which the 2023 coding cited through Circulares Conjuntas 1/2017 and 16/2018. The answer does not change."
+    }
+   ],
+   "missing": "The full text of Circular 038 de 2023 (MEN PDF articles-422283_recurso_02.pdf could not be parsed; I used the circular's operative sentence as quoted by casadelasestrategias.com). The version history of Decreto 1075 art. 2.3.3.1.2.3 (only the current text was read). Constitution arts. 44 and 67, Ley 146 de 1994 art. 30, and Circulares Conjuntas 1/2017 and 16/2018 were not read. Practice evidence covers Venezuelan migrants (regular and irregular), not other nationalities.",
+   "ours": "Yes (including irregular migrants)",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 127,
+   "topic": "Education",
+   "question": "Does the national law guarantee access to public adult educational institutions and services to migrants (such as degree-level course and vocational training) commensurate with citizens?",
+   "start": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "reason": "The provisions cited for 2023 (Constitution arts. 13 and 67, Ley 30 de 1992 arts. 5 and 14, Decreto 860 de 2003 arts. 1-3, T-068/2012) were not amended by any act shown in the material, and regular status remains the legal requirement for admission. Circular 038/2023 asks institutions to 'facilitate' access with any ID document. It is soft guidance and does not create a right to admission on equal terms with citizens for irregular migrants, so the answer stays 'regular migrants only' on both dates. The only practice evidence after 2023 (Casa de las Estrategias, Apartadó, 2024) shows the circular going unapplied: a valid Colombian document is still required. That source concerns school graduation, not adult or higher education, so I keep 'Sometimes' with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2023-09-12: Corte Constitucional, Sentencia T-356 de 2023 para. 110",
+     "url": null,
+     "note": "The Court notes that \"la falta de un documento de identificación válido en Colombia puede impedir que los migrantes venezolanos accedan al grado de bachiller y continúen su proceso de formación\" (lack of a valid Colombian ID can stop Venezuelan migrants from graduating and continuing their education) and only \"instará\" (urges) the Ministry to issue guidelines on access to higher and technical/technological education. It sets no binding general rule on higher-education admission, so the answer does not change."
+    },
+    {
+     "name": "2023-11-21: Circular 038 de 2023, Ministerio de Educación Nacional lineamientos for higher education institutions",
+     "url": null,
+     "note": "The circular says that where no regularisation process is under way, school and institution heads \"facilitarán el acceso, permanencia y la graduación de los programas de educación básica y superior en los niveles de educación profesional, técnica profesional y tecnológica, con la presentación de cualquier documento que permita identificar al estudiante\" (shall facilitate access to, continued study in and graduation from basic and higher education programmes on presentation of any identifying document). It touches the indicator, but it is non-binding ministerial guidance addressed to autonomous universities. It does not amend Ley 30 de 1992 or Decreto 860 de 2003, and its annexed procedure still pushes families to regularise status before higher-education access. I therefore do not treat it as changing the legal answer."
+    }
+   ],
+   "missing": "The full text of Circular 038 de 2023 and its annexed instructivo (the MEN PDF could not be parsed; I relied on the secondary quote and search snippets). Ley 30 de 1992 arts. 5 and 14 and Decreto 860 de 2003 arts. 1-3 with their version histories. SENA and ICETEX admission rules for foreigners in 2023-2025. Practice evidence specific to migrants' access to universities and SENA in 2022-2025 (e.g. Defensoría, R4V/GIFMM, MEN reports).",
+   "ours": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 131,
+   "topic": "Religion, opinion, expression, association, assembly, equal protection",
+   "question": "Does the national law prohibit discrimination against migrants on the basis of their status as a migrant?",
+   "start": "Yes",
+   "reason": "Constitution art. 13, unchanged, grants equal treatment \"sin ninguna discriminación por razones de ... origen nacional\", and art. 100 equal civil rights and guarantees for foreigners. Both carry the Yes on both dates. Between the two dates, Ley 2466 de 2025 art. 37 added an express statutory rule that migration status cannot bar labour and social-security guarantees, and CST art. 57 num. 14 added an employer duty to place migrants without discrimination. The protection exists on both dates but its content widened, so it is not the same. The 'Sometimes' rating is carried over: there is no documented practice shift, and HRW 2025 (P2) still reports gaps for migrants.",
+   "change": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 (labour reform) Art. 37; Art. 15 (amending CST art. 57, num. 14); Art. 70",
+     "url": null,
+     "note": "Before this law, the prohibition rested on Constitution arts. 13 (\"origen nacional\") and 100. Art. 37 now states expressly: \"El estatus migratorio no será impedimento para la exigencia de las garantías laborales y de seguridad social. Las personas trabajadoras extranjeras sin consideración de su situación migratoria ... gozarán de las mismas garantías laborales concedidas a las nacionales\". CST art. 57 num. 14, as amended, obliges employers to place workers \"sin ningún tipo de discriminación, especialmente de mujeres, jóvenes, migrantes\". The law took effect on promulgation (art. 70), before 1 Jan 2026. This adds an express statutory bar on discrimination by migration status in employment."
+    }
+   ],
+   "missing": "Practice evidence on xenophobic discrimination against migrants in 2022-2025, for example Defensoría del Pueblo, R4V/GIFMM surveys, or CERD/CMW concluding observations on Colombia. HRW 2025 covers Darién, trafficking and the PPT, not discrimination as such.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 133,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law provide opportunities for irregular migrant workers to regularize their status as a migrant? .",
+   "start": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "reason": "Art. 16 of Resolución 2357 de 2020 is still in the consolidated text with no amendment note. It lets Migración Colombia commute deportation for irregular stay into a fine, 'a criterio de la autoridad migratoria', where there is proven family unity, a special medical situation, or employment or study. After that, the foreigner 'deberá tramitar una visa en la categoría que corresponda… dentro de los 30 días calendario'. That gives irregular migrants a conditional route to regularise on both dates. The ETPV framework (Decreto 216 de 2021 / Res. 971 de 2021) also remained in place. The answer is 'Yes' in 2023 and 2026. Later Venezuelan-specific routes (PEP-Tutor under Decreto 1209 de 2024, Visa V Visitante Especial under Res. 12509 de 2024) may widen the route, but I have not read them and do not rely on them. I read no practice evidence, so implementation stays at the starting 'Usually', with low confidence.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025: Resolución 2451 de 2025 (Migración Colombia) Art. 24 (amending art. 17 of Resolución 2357 de 2020)",
+     "url": null,
+     "note": "The consolidated text of Resolución 2357 de 2020 shows only art. 17 (delegation of sanctioning competence) as amended: 'Artículo modificado por el artículo 24 de la Resolución 2451 de 2025'. Art. 16 carries no amendment note. This is a procedural change only and does not touch the regularisation route in art. 16."
+    }
+   ],
+   "missing": "Texts of Decreto 216 de 2021 and Res. 971 de 2021 and their amendments in 2023-2025 (Res. 515/2023, Res. 1054/2023, Res. 2189/2024). Decreto 1209 de 2024 (PEP-Tutor) and Res. 12509 de 2024 (Visa V Especial), to judge whether the routes widened. Practice data: Migración Colombia PPT issuance figures, R4V/IOM/UNHCR reports on PPT delays and pending applications, and Defensoría reports for 2022-2025.",
+   "ours": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "ours_impl": "Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 135,
+   "topic": "Labor: pay, choice of employment, spouses, conditions, discrimination",
+   "question": "Does the national law prohibit discrimination against migrants on the ground of race or ethnicity?",
+   "start": "Yes",
+   "reason": "Ley 2136 de 2021 art. 4 no. 19 (read on Gestor Normativo) states: 'Las disposiciones de esta Ley, se aplicarán sin discriminación por motivo de raza, color, ... nacionalidad'. Constitution art. 13 bars discrimination 'por razones de ... raza, origen nacional'. Neither was amended in the window. Ley 2466 de 2025 art. 16 adds an employment-specific prohibition that includes race, ethnicity and national origin, which reinforces a protection that already existed. Implementation is kept at the starting rating because I found no readable practice source for either period.",
+   "change": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "sources": [
+    {
+     "name": "2025-06-25: Ley 2466 de 2025 Art. 16 (modifies CST art. 23 lit. b)",
+     "url": null,
+     "note": "Adds that the employer's power of subordination cannot become 'un factor de discriminación basado en ... la raza, el color, etnia, el origen nacional', to be sanctioned by the Ministry of Labour. This adds a labour-specific prohibition; the general prohibition already existed, so the Yes is unaffected."
+    }
+   ],
+   "missing": "Readable practice evidence on racial or ethnic discrimination against migrants, for example Defensoría del Pueblo reports and UN CERD concluding observations on Colombia. The starting rating 'Usually; Effectively Always' may be high given xenophobia documented against Venezuelans.",
+   "ours": "Yes",
+   "ours_impl": "Usually; Effectively Always",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  },
+  {
+   "id": 137,
+   "topic": "Nationality: dual nationality, regularisation, statelessness",
+   "question": "Does the national law guarantee citizenship to migrants and children of migrants who would otherwise be stateless?",
+   "start": "No",
+   "reason": "The starting answer for 1 Jan 2023 was 'No'. It rested on Res. 5477 de 2022 art. 80, which gave only a stateless visa leading to discretionary naturalisation; I keep it as given. Ley 2332 de 2023, in force since 25 Sep 2023, now gives statutory entitlements. Under art. 4 par. 2, stateless children born in Colombia to foreign parents 'podrán inscribirse como colombianos por nacimiento sin la exigencia del domicilio'. Under art. 27, minors recognised as stateless are granted nationality ('les otorgará la nacionalidad colombiana por adopción'). Stateless adults get facilitated naturalisation under art. 25. Res. 10434 de 2023 regulates the recognition procedure. So the 2026 answer is 'Yes'. A possible concern about the starting answer: constitutional case law and the temporary rule for Venezuelan children under Ley 1997 de 2019 might already have supported a 'Yes' in 2023, but that is a disagreement with the first coder, not a change in the law. I read no practice evidence, so the 2026 implementation rating is inferred.",
+   "change": "There was no right protection (as of January 1, 2023), but there is now (as of January 1, 2026)",
+   "sources": [
+    {
+     "name": "2023-09-25: Ley 2332 de 2023 Art. 4 parágrafo 2; arts. 25, 26, 27",
+     "url": null,
+     "note": "A new statute in force since promulgation on 25 Sep 2023 (art. 55). Under art. 4 par. 2, children of foreigners born in Colombia 'a los cuales ningún Estado les reconozca la nacionalidad podrán inscribirse como colombianos por nacimiento sin la exigencia del domicilio', once recognised as stateless. Under art. 27, minors born abroad and recognised as stateless 'les otorgará la nacionalidad colombiana por adopción mediante acto administrativo'. Under art. 25, recognised stateless adults may apply free of charge after one year of residence-visa domicile, without knowledge exams."
+    },
+    {
+     "name": "2023-12-28: Resolución 10434 de 2023 (Ministerio de Relaciones Exteriores), Diario Oficial 52622 Whole resolution (regulates arts. 65-67 Ley 2136 de 2021; implements arts. 25-27 Ley 2332)",
+     "url": null,
+     "note": "In force 28 Dec 2023. Sets the procedure for recognising stateless persons and the facilities for their naturalisation, and modifies Resolución 5477 de 2022 (the cited art. 80 stateless visa is reportedly repealed; not verified in the text). It puts into operation the recognition step that Ley 2332 arts. 4 par. 2 and 27 require."
+    }
+   ],
+   "missing": "Text of Res. 5477 de 2022 art. 80 and of Res. 10434 de 2023 art. 75, to verify the repeal. Ley 2136 de 2021 arts. 65-67 (my read could not locate them on the Senate page), and Ley 1997 de 2019 / Ley 43 art. 2 as of 2023. Practice evidence for 2024-2025: UNHCR/Registraduría data on stateless-recognition and nationality decisions under Res. 10434, and the 'Primero la Niñez' registrations.",
+   "ours": "Yes",
+   "ours_impl": "Sometimes; Usually",
+   "key": null,
+   "key_impl": null,
+   "same": null
+  }
+ ]
+}

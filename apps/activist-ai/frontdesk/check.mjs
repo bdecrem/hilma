@@ -1869,6 +1869,69 @@ await check('apps with their own address (OLA-576): Open goes to the project’s
   }
 })
 
+// AI in pages Ola builds (pageai.mjs, README "AI in pages Ola builds"): a page asks ola/ai beside it and gets the
+// model's answer, in the preview (/v/) and on the project's own address; the caps refuse in plain words. That a
+// person's request is served before a waiting page call is the gateway's own test (gateway/test.mjs, "pages").
+const AI_PAGE = `<!doctype html><html><head><meta charset="utf-8"><title>Made-up summarizer</title></head><body>
+<textarea id="t">say hi on one line</textarea><button id="go">Summarize</button><p id="out"></p>
+<script>
+async function askOla(prompt, system) {
+  const res = await fetch('ola/ai/', { method: 'POST', body: JSON.stringify({ system, prompt }) })
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(data.message || 'The AI could not answer just now. Try again in a minute.')
+  return data.text
+}
+const go = document.getElementById('go'), out = document.getElementById('out')
+go.addEventListener('click', async () => {
+  go.disabled = true
+  try { out.textContent = 'ANSWER ' + await askOla(document.getElementById('t').value, 'Answer briefly.') }
+  catch (e) { out.textContent = 'ERROR ' + e.message }
+  finally { go.disabled = false }
+})
+</script></body></html>`
+await check('AI in pages Ola builds: a page asks ola/ai and shows the model’s answer, in the preview and on the project’s own address; the caps refuse in plain words', async () => {
+  const py = 'import os, sys\nos.makedirs("/work/aitry", exist_ok=True)\nopen("/work/aitry/index.html", "w").write(sys.stdin.read())\n'
+  const w = spawnSync(CTR, ['exec', '-i', `ola-${FA}`, 'python3', '-I', '-c', py], { input: AI_PAGE, encoding: 'utf8' })
+  assert(w.status === 0, 'could not write the page inside the workspace')
+  const press = async (frame) => {
+    await frame.locator('#go').click()
+    await frame.locator('#out', { hasText: /^(ANSWER|ERROR) / }).waitFor({ timeout: 120_000 })
+    const t = await frame.locator('#out').textContent()
+    await frame.locator('#out').evaluate((e) => (e.textContent = ''))
+    return t
+  }
+  // The preview on Ola's own address: the page in its wrapper's frame, under its grant.
+  const page = await A.ctx.newPage()
+  const P3 = PORT + 3
+  const O3 = `http://localhost:${P3}`
+  const HOST = `${FA}.ola-app.localhost:${P3}`
+  const fd3 = start('frontdesk-ai', 'frontdesk/server.mjs', { OLA_FD_ORIGIN: O3, OLA_FD_PORT: String(P3), OLA_FD_APP_DOMAIN: 'ola-app.localhost', OLA_FD_IDLE_STOP_MIN: '0', OLA_FD_PAGE_AI_PER_PAGE_DAY: '4', OLA_FD_PAGE_AI_PER_ADDRESS_MINUTE: '50' })
+  try {
+    await page.goto(`${ORIGIN}/api/open?w=${FA}&path=aitry/index.html`)
+    const inner = page.frameLocator('iframe')
+    const a1 = await press(inner)
+    assert(/^ANSWER \S/.test(a1), `the preview: ${a1}`)
+    // The project's own address, with a cap of 4 answers a day for the page (one went to the preview): three answer, the fourth is refused.
+    await until(async () => (await fetch(`${O3}/api/health`)).ok, 30_000, 'the second front desk answering')
+    await page.goto(`${O3}/api/open?w=${FA}&path=aitry/index.html`)
+    await page.waitForURL(`http://${HOST}/aitry/index.html`, { timeout: 30_000 })
+    // Too long: refused before the model and not counted, in the visitor's words.
+    const long = await page.evaluate(async () => { const r = await fetch('ola/ai/', { method: 'POST', body: JSON.stringify({ prompt: 'x'.repeat(13000) }) }); return [r.status, (await r.json()).message] })
+    assert(long[0] === 413 && /too long/.test(long[1]), `too long: ${long}`)
+    const got = []
+    for (let i = 0; i < 4; i++) got.push(await press(page))
+    assert(got.slice(0, 3).every((t) => /^ANSWER \S/.test(t)), `own address: ${got.join(' | ')}`)
+    assert(got[3] === 'ERROR This page has reached today’s limit of AI answers. Try again tomorrow.', `over the cap: ${got[3]}`)
+    // The app server's caller is in the gateway's tokens file beside the workspaces'.
+    assert(/(^|,)pages:[0-9a-f]{48}(,|\n|$)/.test(readFileSync(path.join(env.OLA_HOME, 'gateway-tokens'), 'utf8')), 'no pages caller in the tokens file')
+    return `preview answered; own address: 3 answers, the 4th "${got[3].slice(6, 40)}…"; 13,000 characters refused`
+  } finally {
+    await page.close()
+    fd3.kill('SIGTERM')
+    spawnSync(CTR, ['exec', `ola-${FA}`, 'rm', '-rf', '/work/aitry'])
+  }
+})
+
 await check('a viewer reads but cannot upload, delete or run', async () => {
   const base = { cookie: v.cookie, csrf: v.csrf, ws: FA }
   const reads = await Promise.all(['/api/project', '/api/files', '/oc/api/session'].map((p) => api(p, base)))

@@ -34,9 +34,9 @@ struct TransportClock {
     func position(atHost host: UInt64) -> Position {
         let s = snapshot
         let frame = Double(s.refFrame) + (Double(host) - Double(s.refHostTime)) / hostTicksPerSecond * s.sampleRate
-        // Within half a frame of the anchor is on it: a tick mapped to a host time and back can
-        // land a hair early in floating point, and must not read as the transport before it.
-        let a = frame >= Double(s.anchor.frame) - 0.5 ? s.anchor : s.previousAnchor
+        // The anchor in force at that frame (a record re-anchors on every beat: a press just
+        // after one, read once the render thread is a beat or two further on, maps through its own).
+        let a = s.anchorAt(frame: frame)
         guard a.rolling else {
             return Position(tick: a.tick, msPerTick: .infinity, tempo: a.tempo, rolling: false)
         }
@@ -47,7 +47,18 @@ struct TransportClock {
     /// The host time a tick is heard at (the inverse of `position`); nil while held.
     func hostTime(atTick tick: Double) -> UInt64? {
         let s = snapshot
-        let a = s.anchor.rolling && (tick >= s.anchor.tick || !s.previousAnchor.rolling) ? s.anchor : s.previousAnchor
+        var a = s.previousAnchor
+        if s.anchor.rolling && (tick >= s.anchor.tick || !s.previousAnchor.rolling) {
+            a = s.anchor
+        } else {
+            // Earlier than the previous one starts: back through the rolling anchors before it
+            // (a record's beats), never past a hold (a stop starts the ticks over).
+            var i = 0
+            while a.rolling, tick < a.tick, i < s.olderCount, s.olderAnchor(i).rolling {
+                a = s.olderAnchor(i)
+                i += 1
+            }
+        }
         guard a.rolling else { return nil }
         let frame = Double(a.frame) + (tick - a.tick) * a.samplesPerTick
         let host = Double(s.refHostTime) + (frame - Double(s.refFrame)) / s.sampleRate * hostTicksPerSecond

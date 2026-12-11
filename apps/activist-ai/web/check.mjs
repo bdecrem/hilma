@@ -191,6 +191,12 @@ await check('the home renders the project, its conversation, and its Artifacts b
   for (const k of ['dashboard', 'document', 'chart', 'table', 'site']) assert(kinds.includes(k), `no ${k}`)
   assert(await page.getByRole('link', { name: 'Data' }).first().isVisible(), 'no Data tab beside the conversation')
   assert(await page.getByRole('button', { name: 'Add files' }).first().isVisible(), 'no Add files')
+  // The composer's "+" opens a menu: Add files, the skills, the commands.
+  const plus = page.locator('.drawer .composer').getByRole('button', { name: 'Add', exact: true })
+  await plus.click()
+  const rows = await page.locator('.drawer .composer [role="menu"] [role="menuitem"]').allInnerTexts()
+  assert(rows[0] === 'Add files' && rows.some((r) => r.includes('Design a page') && r.includes('/design')) && rows.some((r) => r.includes('/help')), `the + menu has ${rows.join(' | ')}`)
+  await page.keyboard.press('Escape')
   assert(await page.locator('#ask-input').isVisible(), 'no place to ask on the page')
   return `${kinds.length} things`
 })
@@ -1362,7 +1368,7 @@ async function fallbackChecks(engine, label) {
   })
   // After the card's 180 ms entrance, so a screenshot shows it as it rests.
   const shot = async (name, page = pg) => SHOTS && (await page.waitForTimeout(400), await page.screenshot({ path: path.join(SHOTS, `${label}-${name}.png`), fullPage: false }))
-  const who = async () => (await lastTurn(pg).locator('.said-ola .who').innerText()).replace(/\s+/g, ' ').trim()
+  const who = async () => ((await lastTurn(pg).locator('.said-ola .who').count()) ? await lastTurn(pg).locator('.said-ola .who').innerText() : 'Ola').replace(/\s+/g, ' ').trim()
   const dev = (p, method = 'GET') => pg.evaluate(([p, method]) => fetch(p, { method }).then((r) => r.json()), [p, method])
   const settings = (p, body) => pg.evaluate(([p, body]) => fetch(p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.status), [p, body])
   const card = () => pg.locator('.stretch-card')
@@ -2081,7 +2087,7 @@ async function commandChecks(engine, label) {
       await type('/')
       const names = await pg.locator('.command-menu .command-name').allInnerTexts()
       const lines = await pg.locator('.command-menu .command-summary').allInnerTexts()
-      assert(JSON.stringify(names) === JSON.stringify(['/claude', '/ola', '/hosted', '/stop', '/files', '/help']) && lines.every((l) => l.length > 8), `menu: ${names} / ${lines}`)
+      assert(JSON.stringify(names) === JSON.stringify(['/claude', '/ola', '/hosted', '/stop', '/files', '/help', '/design', '/app', '/sound', '/chart', '/excel', '/report', '/quotes', '/publish']) && lines.every((l) => l.length >= 4), `menu: ${names} / ${lines}`)
       await pg.press('#ask-input', 'ArrowDown')
       const active = await pg.locator('.command-menu li[aria-selected="true"] .command-name').innerText()
       assert(active === '/ola', `after ArrowDown: ${active}`)
@@ -2108,7 +2114,7 @@ async function commandChecks(engine, label) {
       await enter() // Return on an exact command in the menu runs it
       await pg.locator('.command-help').waitFor()
       const rows = await pg.locator('.command-help dt').allInnerTexts()
-      assert(rows.length === 6 && (await turns()) === 0 && (await pg.inputValue('#ask-input')) === '', `help rows ${rows.length}, turns ${await turns()}`)
+      assert(rows.length === 14 && (await turns()) === 0 && (await pg.inputValue('#ask-input')) === '', `help rows ${rows.length}, turns ${await turns()}`)
       await shot('command-help')
     })
     await check(`${label}: /claude as the owner with the switch off: one request through the one-time path, the command not in the request, marked Claude; the switch stays off`, async () => {
@@ -2118,7 +2124,7 @@ async function commandChecks(engine, label) {
       await waitDone(pg)
       const req = await lastTurn(pg).locator('.request').innerText()
       const mark = await lastTurn(pg).locator('.said-you .engine-mark').innerText()
-      const who = (await lastTurn(pg).locator('.said-ola .who').innerText()).replace(/\s+/g, ' ').trim()
+      const who = ((await lastTurn(pg).locator('.said-ola .who').count()) ? await lastTurn(pg).locator('.said-ola .who').innerText() : 'Ola').replace(/\s+/g, ' ').trim()
       const after = (await dev('/__dev/role?to=owner', 'POST')).claudeOnce
       const info = await dev('/api/claude')
       const files = await dev('/api/files')
@@ -2165,7 +2171,7 @@ async function commandChecks(engine, label) {
       await ask('/ola say hi on one line')
       await pg.waitForFunction(() => document.querySelectorAll('.drawer .turn:not([data-old])').length === 2)
       await waitDone(pg)
-      const who = (await lastTurn(pg).locator('.said-ola .who').innerText()).trim()
+      const who = ((await lastTurn(pg).locator('.said-ola .who').count()) ? await lastTurn(pg).locator('.said-ola .who').innerText() : 'Ola').trim()
       const req = await lastTurn(pg).locator('.request').innerText()
       assert(who === 'Ola' && req === 'say hi on one line', `${who} / ${req}`)
     })

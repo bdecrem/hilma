@@ -119,9 +119,9 @@
 .upload-note {
   margin: var(--s2) 0;
   padding: var(--s3) var(--s4);
-  border-left: 3px solid var(--lamp);
   background: var(--lamp-wash);
   color: var(--ink);
+  border-radius: var(--radius);
 }
 .disk-bar {
   display: flex;

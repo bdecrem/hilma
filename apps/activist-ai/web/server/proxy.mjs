@@ -64,7 +64,8 @@ export function permissionsFor(autonomy, web = 'ask') {
   // same rules as the Mac's and the mini's (the model often adds "|| true"; true does nothing).
   if (autonomy === 'ask') rules.push(...MADE_BY_READ)
   rules.push(...webRules(web === 'always' && autonomy !== 'ask' ? 'allow' : 'ask'))
-  // Publishing from the conversation (OLA-230): always the person's yes, in both modes.
+  // Publishing from the conversation (OLA-230): always asked of opencode, in both modes; under Lots
+  // the front desk answers it itself, as for a web search (server.mjs onPublishAsk), so no one is asked.
   rules.push(...publishRules())
   // The big build (OLA-575): its start is always the person's yes, in both modes; its other commands never asked.
   rules.push(...buildRules())

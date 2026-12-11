@@ -24,8 +24,6 @@ final class PhoneWhereState {
   var problem: String?
   /// The other runtime's store (the app sets it).
   var peer: OlaStore?
-  /// New Session's chooser on screen.
-  var chooserShown = false
 
   /// Screenshots: no network, nothing kept but the choice.
   var fixture: Bool { ProcessInfo.processInfo.arguments.contains("-OlaFixture") }
@@ -93,6 +91,9 @@ final class PhoneWhereState {
       signedInName = AccountKeeper.name
       setup = nil
       use(.machine, store: store)
+      // The person's projects for the list (and "+" for an admin): until Dec 8 only a launch asked,
+      // so a phone just signed in showed "No sessions yet" over a project that was there.
+      await refreshCloud(store: store)
       // An admin's Ola sign-in also brings the Voice Chat tab (OLA-151).
       Task { await AdminState.shared.refresh() }
       return true
@@ -102,12 +103,161 @@ final class PhoneWhereState {
     }
   }
 
+  /// The projects whose computer is on now (the orange dot by the project's name, as on the website).
+  private(set) var cloudOn: [String: Bool] = [:]
+
+  /// Asks which projects are on (every few seconds while the app is in front). Changes nothing else.
+  func refreshOn() async {
+    if fixture { return } // a fixture's dots stay as it set them
+    guard PhoneWhere.signedIn, let s = AccountKeeper.session else { if !cloudOn.isEmpty { cloudOn = [:] }; return }
+    let on = await OlaCloud.on(s)
+    if on != cloudOn { cloudOn = on }
+  }
+
+  /// The dot by the open project's name was clicked: which project, and which way (the projects'
+  /// dialogs ask "Turn on/off this project's computer?" while this is set).
+  var powerAsk: PowerAsk?
+  /// A yes to the dot is on its way: the project's address.
+  private(set) var powerBusy: String?
+
+  /// The dot's yes (Bart, Dec 9): the computer turned on or off, then the dots read again. A refusal
+  /// is shown in the app server's words.
+  func flipPower(_ ask: PowerAsk) async {
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session else { return }
+    powerBusy = ask.slug
+    defer { powerBusy = nil }
+    if ask.turnOn {
+      if case .failure(let e) = await OlaCloud.turnOn(s, project: ask.slug) { projectProblem = e.text }
+      await refreshOn()
+    } else {
+      if await OlaCloud.turnOff(s, project: ask.slug) { cloudOn[ask.slug] = nil } else { projectProblem = "Ola\u{2019}s computer could not turn this project off just now. Try again in a moment." }
+      await refreshOn()
+    }
+  }
+
+  /// "Turn off" on a project: its computer stops, and the dot goes out.
+  func turnOff(_ slug: String) async {
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session else { return }
+    if await OlaCloud.turnOff(s, project: slug) { cloudOn[slug] = nil }
+    await refreshOn()
+  }
+
+  // The person's projects, as the Mac's sidebar and the website's column list them (Rail.tsx): the
+  // list on the home screen, "+" for an admin, Rename and Delete for a project's owner. The app
+  // server applies the same rules to all three.
+
+  /// The person's projects as the server last listed them, the one changed last first.
+  private(set) var projects: [CloudProject] = []
+
+  #if DEBUG
+  /// Screenshots (`-OlaProjects`): made-up projects, changed today, yesterday and earlier.
+  func fixtureProjects() {
+    let now = Date()
+    projects = [
+      CloudProject(slug: "pagoda", name: "Tenants meeting notes", changedAt: now.addingTimeInterval(-600)),
+      CloudProject(slug: "rent", name: "Rent increase letter", changedAt: now.addingTimeInterval(-3 * 3600)),
+      CloudProject(slug: "flyer", name: "Flyer for Saturday", changedAt: now.addingTimeInterval(-26 * 3600)),
+      CloudProject(slug: "survey", name: "Survey results", changedAt: now.addingTimeInterval(-4 * 86400)),
+      CloudProject(slug: "budget", name: "Budget 2027", changedAt: now.addingTimeInterval(-9 * 86400)),
+      CloudProject(slug: "site", name: "Website for the block association", changedAt: now.addingTimeInterval(-15 * 86400)),
+    ]
+    cloudOn = ["rent": true]
+    mayMakeProjects = true
+  }
+  /// Screenshots (`-OlaPowerOn`): one project's computer on.
+  func fixtureOn(_ slug: String) { cloudOn[slug] = false }
+  #endif
+  /// The person may make projects (an admin, as the website's "+" shows only to them).
+  private(set) var mayMakeProjects = false
+  /// "+" is making a project (it takes up to a minute).
+  private(set) var makingProject = false
+  /// What went wrong with the last change to a project, in the app server's words.
+  var projectProblem: String?
+  /// The project whose Rename or Delete dialog is up (the list's row and the conversation's "…" share them).
+  var renamingProject: CloudProject?
+  var deletingProject: CloudProject?
+
+  /// The cloud project on screen (its address), nil when the cloud is not.
+  func openSlug(_ store: OlaStore) -> String? { self.store(.cloud, store)?.config?.cloudProject }
+
+  /// A tap on a project in the list: the cloud shows that project, on its one conversation (the
+  /// store follows it as its sessions arrive, OLA-598). Reading never turns its computer on.
+  func openProject(_ slug: String, store: OlaStore) {
+    guard !fixture, let s = AccountKeeper.session else { return }
+    OlaCloud.chosen = slug
+    if mode == .machine {
+      let c = OlaCloud.config(token: s.token, project: slug)
+      if store.config != c { store.attach(c, orSaved: false) }
+    } else {
+      // The cloud comes on screen; `use` reads the project just chosen.
+      use(.machine, store: store)
+    }
+  }
+
+  /// "+": a project made at once, with no name asked; its first request names it (Bart, Dec 7).
+  /// True when it was made and is now on screen.
+  func newProject(store: OlaStore) async -> Bool {
+    guard !fixture, !makingProject, let s = AccountKeeper.session else { return false }
+    makingProject = true
+    projectProblem = nil
+    defer { makingProject = false }
+    switch await OlaCloud.newProject(s) {
+    case .success(let p):
+      projects.insert(p, at: 0)
+      OlaCloud.names[p.slug] = p.name
+      OlaCloud.roles[p.slug] = p.role
+      openProject(p.slug, store: store)
+      return true
+    case .failure(let e):
+      projectProblem = e.text
+      return false
+    }
+  }
+
+  func renameProject(_ slug: String, to name: String, store: OlaStore) async {
+    let name = name.trimmingCharacters(in: .whitespacesAndNewlines)
+    guard !fixture, !name.isEmpty, let s = AccountKeeper.session else { return }
+    switch await OlaCloud.rename(s, project: slug, to: name) {
+    case .success(let kept):
+      if let i = projects.firstIndex(where: { $0.slug == slug }) { projects[i].name = kept }
+      OlaCloud.names[slug] = kept
+      // The open project's title follows at once.
+      store.projectNames[slug] = kept
+      peer?.projectNames[slug] = kept
+    case .failure(let e): projectProblem = e.text
+    }
+  }
+
+  /// Delete: true when the project is gone. The cloud then shows the next project, or none.
+  func deleteProject(_ slug: String, store: OlaStore) async -> Bool {
+    guard !fixture, let s = AccountKeeper.session else { return false }
+    switch await OlaCloud.delete(s, project: slug) {
+    case .success:
+      projects.removeAll { $0.slug == slug }
+      cloudOn[slug] = nil
+      if OlaCloud.chosen == slug {
+        OlaCloud.chosen = nil
+        if let next = projects.first { openProject(next.slug, store: store) } else if let st = self.store(.cloud, store) { st.attach(nil, orSaved: false) }
+      }
+      await refreshCloud(store: store)
+      return true
+    case .failure(let e):
+      projectProblem = e.text
+      return false
+    }
+  }
+
   /// The cloud's project, asked of the server (at launch; OLA-150): attached to whichever store
   /// holds the cloud, when it differs from the remembered one (or none was remembered yet).
   func refreshCloud(store: OlaStore) async {
-    guard !fixture, PhoneWhere.signedIn, let c = await PhoneWhere.refreshCloud() else { return }
-    store.projectNames = OlaCloud.names
-    peer?.projectNames = OlaCloud.names
+    guard !fixture, PhoneWhere.signedIn, let s = AccountKeeper.session, let (found, list) = try? await OlaCloud.resolve(s) else { return }
+    projects = list
+    mayMakeProjects = s.person.admin
+    for st in [store, peer].compactMap({ $0 }) {
+      st.projectNames = OlaCloud.names
+      st.projectRoles = OlaCloud.roles
+    }
+    guard let c = found else { return }
     if mode == .machine {
       if store.config != c { store.attach(c, orSaved: false) }
     } else if let peer, peer.config != c {
@@ -138,6 +288,64 @@ final class PhoneWhereState {
 }
 
 extension PhoneMode: Identifiable { public var id: String { rawValue } }
+
+/// A project's commands, as on the website's "…" (Rail.tsx): Turn Off while its computer is on and
+/// the person is not a reader; Rename and Delete for its owner only, on the list's row.
+struct PhoneProjectMenu: View {
+  var project: CloudProject
+  @Bindable private var place = PhoneWhereState.shared
+  var body: some View {
+    if place.cloudOn[project.slug] != nil, project.role != "viewer" {
+      Button("Turn Off", systemImage: "power") { Task { await place.turnOff(project.slug) } }
+    }
+    if project.role == "owner" {
+      Button("Rename", systemImage: "pencil") { place.renamingProject = project }
+      Button("Delete Project", systemImage: "trash", role: .destructive) { place.deletingProject = project }
+    }
+  }
+}
+
+extension View {
+  /// The projects' Rename and Delete dialogs and a refusal in the app server's words, once, at the
+  /// root (both the list and the conversation ask for them). `deleted` runs after the open project went.
+  func phoneProjectDialogs(store: OlaStore, deleted: @escaping () -> Void) -> some View { modifier(PhoneProjectDialogs(store: store, deleted: deleted)) }
+}
+
+private struct PhoneProjectDialogs: ViewModifier {
+  var store: OlaStore
+  var deleted: () -> Void
+  @Bindable private var place = PhoneWhereState.shared
+  @State private var newName = ""
+  func body(content: Content) -> some View {
+    content
+      .alert("Rename", isPresented: Binding(get: { place.renamingProject != nil }, set: { if !$0 { place.renamingProject = nil } })) {
+        TextField("The project\u{2019}s name", text: $newName)
+        Button("Rename") { if let p = place.renamingProject { let n = newName; Task { await place.renameProject(p.slug, to: n, store: store) } } }
+        Button("Cancel", role: .cancel) {}
+      }
+      .onChange(of: place.renamingProject) { _, p in if let p { newName = p.name } }
+      .confirmationDialog("Delete \u{201C}\(place.deletingProject?.name ?? "")\u{201D}?", isPresented: Binding(get: { place.deletingProject != nil }, set: { if !$0 { place.deletingProject = nil } }), titleVisibility: .visible) {
+        Button("Delete it for good", role: .destructive) {
+          if let p = place.deletingProject {
+            let wasOpen = place.openSlug(store) == p.slug
+            Task { if await place.deleteProject(p.slug, store: store), wasOpen { deleted() } }
+          }
+        }
+        Button("Keep it", role: .cancel) {}
+      } message: {
+        Text("Its files, its conversation and any pages it published are removed, for everyone in the project. This cannot be undone.")
+      }
+      .alert(PowerWords.title(turningOn: place.powerAsk?.turnOn ?? false), isPresented: Binding(get: { place.powerAsk != nil }, set: { if !$0 { place.powerAsk = nil } })) {
+        Button(PowerWords.yes(turningOn: place.powerAsk?.turnOn ?? false)) {
+          if let a = place.powerAsk { Task { await place.flipPower(a) } }
+        }
+        Button("Cancel", role: .cancel) {}
+      }
+      .alert(place.projectProblem ?? "", isPresented: Binding(get: { place.projectProblem != nil }, set: { if !$0 { place.projectProblem = nil } })) {
+        Button("OK", role: .cancel) {}
+      }
+  }
+}
 
 /// "Lots of permissions" on the phone, one switch per runtime (OLA-142, meeting of 2026-11-18:
 /// "settings follow the runtime, not the product"): the cloud's, this phone's own, sent with each cloud
@@ -211,23 +419,15 @@ struct PermissionsSection: View {
   @Bindable private var perms = PhonePermissions.shared
   @Bindable private var place = PhoneWhereState.shared
   var body: some View {
-    Section {
+    Section("Lots of permissions") {
       ForEach(Runtime.allCases) { r in
         let ready = place.fixture || PhoneWhere.ready(PhoneMode(r))
-        VStack(alignment: .leading, spacing: 4) {
-          Toggle(isOn: Binding(get: { perms.mode(r) == .lots }, set: { on in
-            Task { await perms.set(on ? .lots : .ask, r) }
-          })) {
-            Text(r.label)
-          }
-          .disabled(!ready)
-          Text(!ready ? (r == .cloud ? "Sign in to Ola first." : "Pair with your Mac first.") : perms.mode(r) == .lots ? "Ola goes ahead without asking." : "Ola asks before each step.")
-            .font(.footnote).foregroundStyle(Ola.ink2)
-          if let p = perms.problem[r] { Text(p).font(.footnote).foregroundStyle(Ola.vermilionText) }
-        }
+        Toggle(r == .cloud ? "Ola account" : "Your Mac", isOn: Binding(get: { perms.mode(r) == .lots }, set: { on in
+          Task { await perms.set(on ? .lots : .ask, r) }
+        }))
+        .disabled(!ready)
+        if let p = perms.problem[r] { Text(p).font(.footnote).foregroundStyle(Ola.vermilionText) }
       }
-    } header: { Text("Lots of permissions") } footer: {
-      Text("One switch for each place Ola works, the same in every app there. Under it Ola runs commands, changes files, searches the web and downloads without asking, and never works outside its folder.")
     }
     .task(id: store.config?.url) { if !place.fixture { await perms.refresh() } }
   }
@@ -240,7 +440,7 @@ extension OlaStore {
 
 // MARK: the first screen
 
-/// Nothing set up yet: pair with the Mac, or sign in to the Ola machine.
+/// Nothing set up yet (build 54): the icon and "Ola" in the upper half, Sign In, and Pair with a Mac.
 struct PhoneStart: View {
   var store: OlaStore
   @Bindable private var place = PhoneWhereState.shared
@@ -248,16 +448,17 @@ struct PhoneStart: View {
   @State private var started = false
 
   var body: some View {
-    Group {
-      switch picked {
-      case .mac?:
-        PairScreen(store: store, other: { picked = .machine })
-      case .machine?:
-        MachineSignIn(store: store, other: { picked = .mac })
-      case nil:
-        choice
-      }
+    NavigationStack {
+      choice
+        .navigationDestination(item: $picked) { m in
+          switch m {
+          case .mac: PairScreen(store: store)
+          case .machine: MachineSignIn(store: store)
+          }
+        }
     }
+    .tint(Ola.blue)
+    .toggleStyle(SwitchToggleStyle(tint: Ola.action))
     .onAppear {
       guard !started else { return }
       started = true
@@ -266,44 +467,27 @@ struct PhoneStart: View {
   }
 
   var choice: some View {
-    ScrollView {
-      VStack(alignment: .leading, spacing: 16) {
-        Image("Mark").resizable().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 11))
-        Text("Ola").font(OlaFont.sans(26, .display)).foregroundStyle(Ola.ink)
-        Text("Choose where Ola works for this phone. You can change it later in Settings.")
-          .font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
-        StartChoice(title: "Pair with your Mac", detail: "Your phone shows what Ola on your Mac is doing, including work on the Mac itself.", symbol: "laptopcomputer") { picked = .mac }
-        StartChoice(title: "Sign in to Ola", detail: "Your phone works in your Ola projects, the same sessions as the website, even when your Mac is off.", symbol: "cloud") { picked = .machine }
+    VStack(spacing: 0) {
+      Spacer()
+      VStack(spacing: Space.l) {
+        Image("Mark").resizable().frame(width: 88, height: 88).clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+          .accessibilityHidden(true)
+        Text("Ola").font(.largeTitle.weight(.bold)).foregroundStyle(Ola.ink)
       }
-      .padding(24)
+      Spacer()
+      Spacer()
+      VStack(spacing: Space.s) {
+        // An Ola account is all the phone needs; the Mac is the other way in.
+        Button { picked = .machine } label: { Text("Sign In").font(.body.weight(.semibold)).frame(maxWidth: .infinity, minHeight: 50) }
+          .buttonStyle(.borderedProminent).buttonBorderShape(.capsule).tint(Ola.action)
+          .accessibilityLabel("Sign in to Ola")
+        Button { picked = .mac } label: { Text("Pair with a Mac").font(.body).frame(maxWidth: .infinity, minHeight: 44) }
+          .accessibilityLabel("Pair with your Mac")
+      }
+      .padding(.horizontal, Space.xl).padding(.bottom, Space.l)
     }
+    .frame(maxWidth: .infinity, maxHeight: .infinity)
     .background(Ola.paper)
-  }
-}
-
-struct StartChoice: View {
-  var title: String
-  var detail: String
-  var symbol: String
-  var go: () -> Void
-  var body: some View {
-    Button(action: go) {
-      HStack(alignment: .top, spacing: 14) {
-        Image(systemName: symbol).font(.system(size: 20)).foregroundStyle(Ola.blue).frame(width: 28).padding(.top, 2)
-        VStack(alignment: .leading, spacing: 4) {
-          Text(title).font(OlaFont.sans(Metrics.ui + 2, .semibold)).foregroundStyle(Ola.ink)
-          Text(detail).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true).multilineTextAlignment(.leading)
-        }
-        Spacer(minLength: 0)
-        Image(systemName: "chevron.right").font(.system(size: 13, weight: .semibold)).foregroundStyle(Ola.ink3).padding(.top, 4)
-      }
-      .padding(16)
-      .frame(maxWidth: .infinity, alignment: .leading)
-      .background(Ola.field, in: RoundedRectangle(cornerRadius: 12))
-      .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Ola.rule, lineWidth: 1))
-      .contentShape(Rectangle())
-    }
-    .buttonStyle(.plain)
   }
 }
 
@@ -327,46 +511,47 @@ struct MachineSignIn: View {
   @FocusState private var field: Int?
 
   var body: some View {
-    ScrollView {
-      VStack(alignment: .leading, spacing: 16) {
-        Image("Mark").resizable().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 11))
-        Text("Sign in to Ola").font(OlaFont.sans(26, .display)).foregroundStyle(Ola.ink).fixedSize(horizontal: false, vertical: true)
-        Text(reason ?? "Your phone works in your Ola projects, the same sessions as the website, even when your Mac is off. Use your Ola name and password.")
-          .font(OlaFont.serif(Metrics.reading)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
-        VStack(spacing: 10) {
-          TextField("Name", text: $name).textContentType(.username).textInputAutocapitalization(.never).autocorrectionDisabled()
-            .font(OlaFont.sans(Metrics.ui + 1)).field().focused($field, equals: 0).submitLabel(.next).onSubmit { field = 1 }
-          SecureField("Password", text: $password).textContentType(.password)
-            .font(OlaFont.sans(Metrics.ui + 1)).field().focused($field, equals: 1).submitLabel(.go).onSubmit(go)
+    Form {
+      if let reason { Section { Text(reason).foregroundStyle(Ola.ink2) } }
+      Section {
+        TextField("Name", text: $name).textContentType(.username).textInputAutocapitalization(.never).autocorrectionDisabled()
+          .focused($field, equals: 0).submitLabel(.next).onSubmit { field = 1 }
+        SecureField("Password", text: $password).textContentType(.password)
+          .focused($field, equals: 1).submitLabel(.go).onSubmit(go)
+      }
+      .listRowBackground(Ola.field)
+      Section {
+        Button(action: go) {
+          HStack { Spacer(); if busy { ProgressView().tint(Ola.onAction) } else { Text("Sign In").font(.body.weight(.semibold)) }; Spacer() }
+            .frame(minHeight: 50)
         }
-        HStack {
-          if busy { ProgressView() }
-          Spacer()
-          Button("Sign In", action: go).buttonStyle(OlaButton(kind: ready ? .primary : .ghost)).disabled(!ready || busy)
-        }
-        if let p = place.problem { Text(p).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.vermilionText).fixedSize(horizontal: false, vertical: true) }
-        // Which Ola this is (OLA-456): app.ola.cx, or the server the person named.
+        .buttonStyle(.borderedProminent).buttonBorderShape(.capsule).tint(Ola.action)
+        .disabled(!ready || busy)
+        .listRowInsets(EdgeInsets()).listRowBackground(Color.clear)
+        if let p = place.problem { Text(p).foregroundStyle(Ola.vermilionText).listRowBackground(Color.clear).listRowInsets(EdgeInsets(top: Space.s, leading: Space.xs, bottom: 0, trailing: Space.xs)) }
+      }
+      // Which Ola this is (OLA-456): app.ola.cx, or the server the person named.
+      Section {
         Button { changingServer = true } label: {
-          HStack(spacing: 6) {
-            Text("Server").foregroundStyle(Ola.ink2)
-            Text(server).foregroundStyle(Ola.ink).lineLimit(1).truncationMode(.middle)
-            Spacer(minLength: 8)
+          HStack(spacing: Space.s) {
+            Text(server).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle)
             Text("Change").foregroundStyle(Ola.blue)
           }
-          .font(OlaFont.sans(Metrics.ui))
-          .contentShape(Rectangle())
+          .font(.footnote).frame(maxWidth: .infinity)
         }
-        .buttonStyle(.plain).padding(.top, 8)
         .accessibilityLabel("Server, \(server). Change")
+        .listRowBackground(Color.clear)
         if let other {
-          Button("Pair with your Mac instead", action: other).font(OlaFont.sans(Metrics.ui, .medium)).foregroundStyle(Ola.blue).padding(.top, 8)
+          Button("Pair with your Mac instead", action: other).font(.footnote).frame(maxWidth: .infinity).listRowBackground(Color.clear)
         }
       }
-      .padding(24)
     }
+    .scrollContentBackground(.hidden)
     .background(Ola.paper)
+    .navigationTitle("Sign In")
+    .navigationBarTitleDisplayMode(.large)
     .scrollDismissesKeyboard(.interactively)
-    .onAppear { place.problem = nil; server = AccountServer.name() }
+    .onAppear { place.problem = nil; server = AccountServer.name(); field = 0 }
     .sheet(isPresented: $changingServer) { ServerSheet { server = AccountServer.name(); place.problem = nil } }
   }
 
@@ -399,8 +584,6 @@ struct ServerSheet: View {
           TextField("app.ola.cx", text: $typed)
             .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled().submitLabel(.done).onSubmit(save)
           if bad { Text("That is not an address this phone can use.").foregroundStyle(Ola.vermilionText) }
-        } footer: {
-          Text("The Ola this phone signs in to. Leave it empty for app.ola.cx. For another Ola, type its address.")
         }
         if !AccountServer.isDefault {
           Section { Button("Use app.ola.cx") { AccountServer.use(nil); onDone(); dismiss() } }
@@ -420,66 +603,6 @@ struct ServerSheet: View {
     else { bad = true; return }
     onDone()
     dismiss()
-  }
-}
-
-/// New Session (OLA-143, meeting of 2026-11-18): Bart, "there will be a new session button in the
-/// iPhone app and in the Mac app, and there'll be a nice UI where you get to pick if it's in the
-/// cloud or if it's in the local runtime. For the iPhone, local means the Mac runtime." A sheet with
-/// the system's own grouped list: the two runtimes, one line each, the last choice ticked; one tap
-/// starts the session. A runtime not set up yet says so, and a tap sets it up.
-struct PhoneNewSessionSheet: View {
-  var store: OlaStore
-  /// After the choice: the new session's screen.
-  var started: () -> Void
-  @Bindable private var place = PhoneWhereState.shared
-  @Environment(\.dismiss) private var dismiss
-  @State private var setup: PhoneMode?
-
-  var body: some View {
-    NavigationStack {
-      List {
-        Section {
-          ForEach(Runtime.allCases) { r in row(r) }
-        } header: {
-          Text("Where should Ola work?").textCase(nil)
-        }
-      }
-      .listStyle(.insetGrouped)
-      .navigationTitle("New Session")
-      .navigationBarTitleDisplayMode(.inline)
-      .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() } } }
-      .sheet(item: $setup) { m in WhereSetupSheet(mode: m, store: store) }
-    }
-    .presentationDetents([.height(300), .medium])
-    .tint(Ola.blue)
-  }
-
-  func ready(_ r: Runtime) -> Bool { place.fixture ? !ProcessInfo.processInfo.arguments.contains("-OlaNotPaired") || r == .cloud : PhoneWhere.ready(PhoneMode(r)) }
-
-  func row(_ r: Runtime) -> some View {
-    let ok = ready(r)
-    return Button {
-      guard ok else { setup = PhoneMode(r); return }
-      place.startSession(r, store: store)
-      dismiss()
-      started()
-    } label: {
-      HStack(spacing: 14) {
-        Image(systemName: r.symbol).font(.title3).foregroundStyle(ok ? Ola.blue : Ola.ink3).frame(width: 30)
-        VStack(alignment: .leading, spacing: 2) {
-          Text(r.label).foregroundStyle(ok ? Ola.ink : Ola.ink2)
-          Text(ok ? r.detail(phone: true) : r == .cloud ? "Not set up yet. Tap to sign in to Ola." : "Not set up yet. Tap to pair with your Mac.")
-            .font(.footnote).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
-        }
-        Spacer(minLength: 8)
-        if ok, r == place.defaultRuntime { Image(systemName: "checkmark").font(.body.weight(.semibold)).foregroundStyle(Ola.blue) }
-      }
-      .padding(.vertical, 4)
-      .contentShape(Rectangle())
-    }
-    .buttonStyle(.plain)
-    .accessibilityAddTraits(r == place.defaultRuntime ? [.isSelected] : [])
   }
 }
 

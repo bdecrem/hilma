@@ -1,0 +1,215 @@
+{
+ "name": "back2000-chile-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The regime in force was Decreto Ley 1.094 (1975) and its regulation DS 597 (1984). The researcher's term search of the DL 1.094 page (P5) found no 'menor de 18 años', and no child-specific protection was shown. Nothing that would set this date apart from the 2020 'No' was found. There is no practice evidence for this period, and the protection answer is No in any case."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as in 2000 (DL 1.094 / DS 597). The packet shows no amendment between 2000 and 2005 that adds protections for children. No practice sources for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430, published 15 April 2010, was not yet in force on this date, so the DL 1.094 regime still governed, with no specific protection for migrant children. No practice sources for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (from April 2010) was in force. Its Chapter IV ('Procedimiento Especial para Menores no Acompañados o Separados de sus Familias', Arts. 38-40) covers only child asylum seekers and refugees. That same law was in force on 1 January 2020, when the MRD coded 'No', so it gives no basis for a different answer here. No practice sources were located for this period."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430, Establece disposiciones sobre protección de refugiados",
+     "article": "Arts. 38-40 (Título IV, Capítulo IV); Art. 49",
+     "kind": "new_instrument",
+     "what_changed": "Created a refugee statute containing a 'Procedimiento Especial para Menores no Acompañados o Separados de sus Familias', limited to asylum seekers and refugees. Art. 49 repealed DL 1.094's refugee provisions. It was still in force in 2020, when the MRD coded 'No', so it does not change the answer between the task's dates.",
+     "relied_on": [
+      "E2",
+      "P6",
+      "P5"
+     ]
+    },
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Arts. 22 No. 2, 28, 41, 70",
+     "kind": "new_instrument",
+     "what_changed": "Introduced the best interest of the child and special rules for migrant children. Art. 22 No. 2 calls for 'especial preocupación por grupos vulnerables como niños, niñas, adolescentes'. The law was published in 2021 and took effect in 2022, after every date in this task.",
+     "relied_on": [
+      "E3",
+      "P1",
+      "P4"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094",
+     "article": "Whole text",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 was repealed ('Esta norma ha sido derogada el 12-FEB-2022'). This is after 2020.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "The 2023 'Yes' rests on Ley 21.325 (Arts. 7, 22 No. 2, 28, 41, 70) and Decreto 177, all published in 2021 or later. Before that, the DL 1.094 page shows no child-specific terms. The only child-specific statutory rule before 2020 is Ley 20.430 Chapter IV (unaccompanied or separated minors), and it is confined to asylum seekers. Because it was in force on the MRD's 2020 'No' date, it cannot justify a different answer for 2015. Possible concern about the starting answer: if Ley 20.430 Arts. 38-40 were read as a special child protection, the 2020 'No' (and the 2015 answer) could be questioned. The packet does not show the text of those articles.",
+   "packet": "thin",
+   "missing": "Text of Ley 20.430 Arts. 38-40 and the version history of Ley 20.430. The 2000-2020 version history of DL 1.094 and DS 597, including any provision on minors in DL 1.094 Arts. 4/14 and DS 597. Any executive measures of 2017-2019 on visas for children (e.g., Ministry of the Interior circulars or the 2018 visa decrees). Practice sources for 2000-2015.",
+   "confidence": "medium"
+  },
+  "q5": {
+   "question_id": 5,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under DL 1.094 / DS 597, the researcher's term search of the DL 1.094 page (P5) found no 'mujer', and no provision specific to migrant women was shown. There is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as in 2000. The packet shows no amendment adding a protection specific to women. No practice sources."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The DL 1.094 regime was still in place; Ley 20.430 was not yet in force, and the term 'mujeres' does not appear in the part of the page that was read. No practice sources."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094, together with Ley 20.430 for refugees, contains no protection specific to women in the text shown. Any trafficking-victim residence introduced by Ley 20.507 (2011) was in force in 2020 too, when the MRD coded 'No', and it was not read in the packet. No practice sources."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Arts. 13, 22 No. 2, 70",
+     "kind": "new_instrument",
+     "what_changed": "Introduced special consideration for women. Art. 22 No. 2 lists 'mujeres' among the 'grupos vulnerables', and Art. 70 mandates humanitarian subcategories that Decreto 177 implements. The law took effect in 2022, after every date in this task.",
+     "relied_on": [
+      "E3",
+      "P1",
+      "P4"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094",
+     "article": "Whole text",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 was repealed on 12 February 2022, which is after 2020.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "The provisions behind the 2023 'Yes' (Ley 21.325 Arts. 13, 22 No. 2, 70 and Decreto 177 Art. 10) all postdate 2020. Their predecessor, DL 1.094, shows no women-specific terms ('mujer' is not found on P5). No women-specific protection was found that was enacted and later repealed between 2000 and 2020. The answer is therefore 'No' on every date, consistent with the starting answer.",
+   "packet": "thin",
+   "missing": "The 2000-2020 version history of DL 1.094, particularly Art. 33 bis (the temporary residence for trafficking victims reportedly added by Ley 20.507 in 2011). DS 597 and its amendments. Ley 20.507. Any pre-2020 circulars on residence for pregnant women or victims of violence. Practice sources for 2000-2015.",
+   "confidence": "medium"
+  },
+  "q7": {
+   "question_id": 7,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under DL 1.094 / DS 597, the term search found no 'discapacidad' on the DL 1.094 page (P5), and no disability-specific provision was shown. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime as in 2000. No amendment adding a disability-specific protection is shown. No practice sources."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. Ley 20.422, the general disability statute, is not migration-specific and was not read. No practice sources."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The DL 1.094 regime has no disability-specific migration provision in the text shown, and Ley 20.430 does not mention 'discapacidad'. No practice sources."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2021-04-20",
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Arts. 1 No. 13, 22 No. 2, 42",
+     "kind": "new_instrument",
+     "what_changed": "Art. 42 provides that 'El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad ... soliciten sus permisos de residencia', and allows applications through a caregiver or representative. The law took effect in 2022, after every date in this task.",
+     "relied_on": [
+      "E3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "instrument": "Decreto Ley 1.094",
+     "article": "Whole text",
+     "kind": "repealed",
+     "what_changed": "DL 1.094 was repealed on 12 February 2022, which is after 2020.",
+     "relied_on": [
+      "E4",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "The cited protection, Ley 21.325 Art. 42 with its reference to Ley 20.422, entered into force in 2022. Its predecessor, DL 1.094, contains no 'discapacidad' in the text searched, and Ley 20.430 is likewise silent. No disability protection was found that existed between 2000 and 2020 and was later repealed. The answer is 'No' on all dates.",
+   "packet": "thin",
+   "missing": "The DS 597 text and its amendment history. The DL 1.094 version history for 2000-2020. Ley 20.422, to check for any migration-related provision. Practice sources for 2000-2015.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 39,
+  "out_tokens": 4355,
+  "tokens": {
+   "input": 1245,
+   "output": 4355,
+   "cache_read": 43613,
+   "cache_write": 47969
+  },
+  "cost_usd": 0.4792
+ },
+ "opened": [],
+ "searches": []
+}

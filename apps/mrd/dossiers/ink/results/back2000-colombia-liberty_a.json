@@ -1,0 +1,493 @@
+{
+ "name": "back2000-colombia-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No amendment to Ley 17 de 1971 (adopting the Vienna Convention on Consular Relations 1963) in the window; Decreto 1067/2015 Art. 2.2.1.3.1 (which references the Convention) entered into force only in May 2015, so this date rests on the Convention alone. No practice evidence found (thin): no report or data on consular communication with migrants in Colombia was located in this session; rating mirrors the MRD's 2020 rating at low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same as 2000: Ley 17 de 1971 in force; Decreto 1067 not yet in force. No practice evidence found, so the rating mirrors MRD's 2020 level at low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 17 de 1971 in force; Decreto 1067/2015 (which adds Art. 2.2.1.3.1) not yet in force — protection rests on the Convention. No practice evidence located for this period (low confidence)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 17 de 1971 in force; Decreto 1067 (May 2015, not yet in force on 1 Jan 2015) adds Art. 2.2.1.3.1 but the protection was already in force via the Convention. No practice evidence located (low confidence)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Convención de Viena sobre Relaciones Consulares, 1963 (incorporada por Ley 17 de 1971, Diario Oficial No. 33.462 de 18 de noviembre de 1971)",
+     "article": "Art. 36 a 37 (detention: communication with consular officials)",
+     "role": "cited",
+     "in_force": "1971-11-18 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto Único Reglamentario del Sector Relaciones Exteriores, Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.3.1 (Ámbito normativo)",
+     "role": "cited",
+     "in_force": "2015-05-26 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 952 de 2014",
+     "article": "Art. 1",
+     "role": "other_in_force",
+     "in_force": "2014-05-29 today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2014-05-29",
+     "instrument": "Decreto 952 de 2014",
+     "article": "Art. 1",
+     "kind": "amended",
+     "passage": "ARTÍCULO 2.2.1.3.1. Ámbito normativo. El funcionamiento de las Oficinas Consulares Honorarias y las actuaciones de los Cónsules Honorarios se regirán por la Convención de Viena sobre Relaciones Consulares de 1963, aprobada mediante la Ley 17 de 1971. (Decreto 952 de 2014, art. 1)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "what_changed": "Added Art. 2.2.1.3.1 to the later consolidated Decreto 1067 de 2015, expressly subordinating honorary consular offices to the 1963 Vienna Convention (Ley 17 de 1971). Does not itself create a standalone migrant-communication right; it references the Convention."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.3.1",
+     "kind": "replaced",
+     "passage": "ARTÍCULO 2.2.1.3.1. Ámbito normativo. El funcionamiento de las Oficinas Consulares Honorarias y las actuaciones de los Cónsules Honorarios se regirán por la Convención de Viena sobre Relaciones Consulares de 1963, aprobada mediante la Ley 17 de 1971.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "what_changed": "Decreto Único Reglamentario del Sector Relaciones Exteriores compiled the sector's normative acts; Art. 2.2.1.3.1 keeps Vienna Convention as the framework for honorary consular conduct."
+    }
+   ],
+   "repealed_search": "Not applicable (answer is Yes in 2020; protection persists since 1971)",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 17 de 1971 (1971-11-18) and the 1963 Vienna Convention are cited by the MRD for 2020; no amendment to Ley 17 de 1971 was found in 2000-2020. Decreto 952 de 2014 (DO No. 49.166 of 29 May 2014) added Art. 2.2.1.3.1 to the later 2015 compilation; the 2015 decree was read in full (its Art. 2.2.1.3.1 and its source annotation). What could not be read: the exact Art. 2.2.1.3.1 version in force in 2000-2015 (the 2015 consolidated text is what the portal shows today); Ley 17 de 1971's text was not re-read line-by-line (its existence and scope are confirmed via search).",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 citation names Decreto 1067/2015 Art. 2.2.1.3.1 as the protection, but that article covers the operation of honorary consular offices and states the Convention as its framework; it is not a standalone migrant-communication obligation. The operative right for migrants is Article 36 (communication with, and access to, consular officials by a detained national) of the 1963 Vienna Convention, approved by Ley 17 de 1971 — the argument of the citation is sound but the cited article is the mirror of the Convention, not the source. Also, on 1 Jan 2015 the cited article was not yet in force; the answer rests on Ley 17 de 1971.",
+   "notes": "Implementation rests on no documented practice in this session (note: the blanket 'Usually; Effectively Always' mirrors the MRD's rating, not an observed trend). Directive UAEMC 0066 de 2013 (Migración Colombia) was referenced via an unreadable host and not evidence; not relied on.",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "No statutory child-detention prohibition yet (Ley 1098 de 2006 enters into force May 2007); protection rests on the 1991 Constitution (Arts. 28, 44): Art. 28 due process for any detention and Art. 44 priority of children's rights (the exact Arts. 28/44 wording not re-read in this session). No practice evidence located for this date — rate from what there is, low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same as 2000 (Ley 1098 promulgated Nov 2006, in force 2007-05; not yet in force on 1 Jan 2005). Constitutional protection only; no practice evidence located, low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 1098 de 2006 in force (Arts. 21, 187): children may not be detained except per the Code's own procedures (Art. 21, read). Global Detention Project (Dec 2020) and other reports document migration detention (salas transitorias) but none specifically on child-migrant detention — practice gap, low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 1098 de 2006 in force; Ley 1801 de 2016 not yet in force (promulgated 2016-07-29, in force ~2017-01). No practice evidence on child migrants located; low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 28, 44",
+     "role": "cited",
+     "in_force": "1991-07-04 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de Policía / Código Nacional de Policía y Convivencia, Ley 1801 de 2016",
+     "article": "Art. 168",
+     "role": "cited",
+     "in_force": "2017-01 today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Código de la Infancia y la Adolescencia, Ley 1098 de 2006",
+     "article": "Arts. 21, 187",
+     "role": "cited",
+     "in_force": "2007-05 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto-ley 1355 de 1970 (Código de Policía)",
+     "article": "whole Code",
+     "role": "predecessor",
+     "in_force": "1970-01-29 2017-01",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2007-05",
+     "instrument": "Ley 1098 de 2006",
+     "article": "Arts. 21, 187",
+     "kind": "enacted",
+     "passage": "Esta ley entró a regir seis (6) meses después de su promulgación, según lo dispuso el Art. 216 (Diario Oficial No. 46.446 de 8 de noviembre de 2006). ARTÍCULO 21. DERECHO A LA LIBERTAD Y SEGURIDAD PERSONAL. Los niños, las niñas y los adolescentes no podrán ser detenidos ni privados de su libertad, salvo por las causas y con arreglo a los procedimientos previamente definidos en el presente código.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+     "what_changed": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia) gave children a statutory anti-detention right: Art. 21 bars detention except via the Code's own procedures, and Art. 187 bars privation of liberty. Entered into force six months after promulgation (~2007-05)."
+    },
+    {
+     "date": "2017-01",
+     "instrument": "Ley 1801 de 2016",
+     "article": "Arts. 242, 243",
+     "kind": "replaced",
+     "passage": "ARTÍCULO 242. DEROGATORIAS. El presente Código deroga todas las disposiciones que le sean contrarias, en especial el Decreto-ley 1355 de 1970, la Ley 1356 de 2009 excepto los artículos 4o y del 218A al 218L. ARTÍCULO 243. VIGENCIA. La presente ley regirá seis (6) meses después de su promulgación.",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr005.html",
+     "what_changed": "Ley 1801 de 2016 (Código Nacional de Policía y Convivencia) derogated the 1970 Código de Policía (Decreto-ley 1355 de 1970) and Ley 1356 de 2009 (except arts 4 and 218A-218L), bringing the current Art. 168 into force (~2017-01). It contains no child-specific detention ban; the detention protection rests on the Código de la Infancia (Ley 1098)."
+    }
+   ],
+   "repealed_search": "Searched the earlier Código de Policía (Decreto-ley 1355 de 1970, Art. 168 read — it governs bullfighting, not children), Ley 1356 de 2009 (not a children-detention statute), and Decreto 2107 de 2001 / Decreto 4000 de 2004 (surviving arts 29-38, not detention rules): no child-migrant anti-detention provision among these; Ley 1098 de 2006 (in force 2007-05) is the only child anti-detention statute in the window.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Immigration Detention in Colombia: At the Crossroads of the Americas (Global Detention Project) - Colombia country page",
+     "url": "https://www.globaldetentionproject.org/countries/americas/colombia",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 1098 de 2006 was read on the Senado portal (Arts. 21 and the vigencia note were read; Art. 187 (which bars privation of liberty) was verified only through a snippet, not in full). Código de Policía art. 168 (Ley 1801 de 2016) read from the alcaldiabogota page — it addresses judicial apprehension, not children. Constitution arts 28/44 cited by the MRD but not re-read here. No child-migrant detention practice evidence located (the one detention-practice source (GDI) covers general foreigners).",
+   "sources_opened": [
+    {
+     "title": "LEY 1098 de 2006 — Secretaría General del Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html"
+    },
+    {
+     "title": "Ley 1801 de 2016 — Secretaría General del Senado",
+     "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr005.html"
+    },
+    {
+     "title": "Ley 1801 de 2016 — alcaldiabogota",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=66661"
+    },
+    {
+     "title": "Decreto 1355 de 1970 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6945"
+    },
+    {
+     "title": "Global Detention Project — Colombia",
+     "url": "https://www.globaldetentionproject.org/countries/americas/colombia"
+    },
+    {
+     "title": "Suin-juriscol Ley 1801 de 2016",
+     "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes%2F30021736"
+    }
+   ],
+   "starting_answer_concern": "The MRD's citation 'Código de Policía, Art. 168' does not deliver the protection: Ley 1801 de 2016 Art. 168 ('Aprehensión con fin judicial') is about police apprehension with judicial purpose, not child detention. The operative child anti-detention protection is Ley 1098 de 2006 Arts. 21 and 187 plus Constitution Arts. 28 and 44 (the latter not re-read here). In addition, in 2000-2007 the child-anti-detention protection was only constitutional (Ley 1098 not in force), so the answer's scope tightened between 2000 and 2007.",
+   "notes": "Implementation for all four dates mirrors the MRD's 2020 rating at low confidence due to absent child-specific practice evidence; the GDI source covers general foreigners and shows salas transitorias de migración (first opened 2013, ~11 by 2018, 2,911 confined in 2018), not children.",
+   "confidence": "low"
+  },
+  "q19": {
+   "question_id": 19,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No migration-detention provision was read for 2000 (Decreto 2107 de 2001, in force Oct 2001, did not contain a 36-hour retention rule; it was later derogated in part); constitutional framework applies. No practice evidence found; low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 109 (in force from Dec 2004): preventive retention up to 36 hours plus vigilance/custody of a person in deportation/expulsion — allows detention on migration status; no statutory prohibition. No practice evidence located for this date."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 109 still in force (in force 2004-12 to 2013, surviving 834's derogation as arts 99-113); same 36-hour rule. No practice evidence located for this date (low confidence)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 (Apr 2013, in force ~June 2013) did not itself add a 36-hour rule; it kept art. 109 of Decreto 4000 in force (arts 99-113 survived, art. 109 included). Decreto 1067 de 2015 (May 2015) not yet in force on 1 Jan 2015. No practice evidence located for this date."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto 1067 de 2015 (Decreto Único Reglamentario del Sector Relaciones Exteriores)",
+     "article": "Art. 2.2.1.13.3.2 (Conducción extranjero)",
+     "role": "cited",
+     "in_force": "2015-05-26 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 109",
+     "role": "predecessor",
+     "in_force": "2004-12-01 2015-05-26",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76 (derogaciones)",
+     "role": "other_in_force",
+     "in_force": "2013-06 today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 29, 30, 31, 32, 33, 34, 35, 36, 37, 38",
+     "role": "predecessor",
+     "in_force": "2001-10-08 2013-06",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "whole text",
+     "kind": "enacted",
+     "passage": "DECRETO 2107 DE 2001 (Octubre 08). Por el cual se dictan disposiciones sobre la expedición de visas, control y regularización de extranjeros y se dictan otras disposiciones en materia de inmigración.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "what_changed": "Created Colombia's first dedicated migration decree (visas, control, regularización). Contained no 36-hour detention rule."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 109",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 2.2.1.13.3.2: El extranjero que sea objeto de un trámite de deportación o expulsión, podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia por las autoridades migratorias hasta que la medida se haga efectiva. (Decreto 4000 de 2004, art. 109)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "what_changed": "Created the 36-hour preventive retention rule for persons in deportation/expulsion (and the right of the immigration authority to conduct a foreigner to migration-office facilities). The 1067 compilation keeps it (annotated to the 2004 art. 109)."
+    },
+    {
+     "date": "2013-06",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "passage": "Artículo 76. De la vigencia y derogatorias. El presente decreto empezará a regir sesenta (60) días después de su expedición y deroga del Decreto 4000 de 2004 los artículos 1° ... 98 solamente la expresión ... 114, 115 ... 125 con excepción de lo allí establecido respecto de la vigencia de los artículos 29, 30, 31, 32, 33, 34, 35, 36, 37 y 38 y, parcialmente el artículo 28 del Decreto 2107 de 2001 ... los cuales continuarán vigentes y sin modificación alguna.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "what_changed": "Repealed Decretos 4000 de 2004 (arts 1-98 and 114-125), 4248 de 2004, 2622 de 2009, 3914 de 2011 and 107 de 2012. Preserved the 2004 arts 99-113 (incl. art. 109, 36-hour retention) and Decreto 2107 de 2001 arts 29-38 (and partial art. 28). In force 60 days after 25 April 2013."
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2",
+     "kind": "replaced",
+     "passage": "ARTÍCULO 2.2.1.13.3.2. Conducción extranjero. Un extranjero podrá ser conducido en cualquier momento por la autoridad migratoria ... El extranjero que sea objeto de un trámite de deportación o expulsión, podrá ser retenido preventivamente hasta por treinta y seis (36) horas y/o sometido a vigilancia o custodia por las autoridades migratorias hasta que la medida se haga efectiva. (Decreto 4000 de 2004, art. 109)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+     "what_changed": "Decreto Único Reglamentario del sector Relaciones Exteriores compiled the decrees, renumbering the detention/transport provision as Art. 2.2.1.13.3.2 (keeping the 36-hour rule and its 2004 annotation). No change in the right or the protection level."
+    }
+   ],
+   "repealed_search": "Searched earlier regime versions: Decreto 2107 de 2001 arts 29-38 (surviving arts) — visa/category provisions, no 36-hour or child-detention rule found; Decreto 4000 de 2004 arts 1-125 (incl. art. 109) — detention allowed; Decreto 834 de 2013 — no child-detention rule; no protection (other than 36-hour preventive retention) existed in the window and was repealed before 2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Immigration Detention in Colombia: At the Crossroads of the Americas (Global Detention Project, Dec 2020) - Colombia country page",
+     "url": "https://www.globaldetentionproject.org/countries/americas/colombia",
+     "year": 2020,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Decreto 4000 de 2004 art. 109 text is quoted as compiled in Decreto 1067 de 2015 (the 1067 text, whose source annotation names the 2004 article); the 2004 version itself was not re-read in full (the cancilleria host blocked the direct read, so the text comes from the compiled 1067 page read in this session). Decreto 834 de 2013 art. 76 was read in full. Decreto 2107 de 2001 was read only at the first page; surviving arts 29-38 were identified by the 2013 decree's derogation and not re-read. No 2000-2001 or pre-2001 migration decree was located for the 1 Jan 2000 date.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1067 de 2015 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000"
+    },
+    {
+     "title": "Decreto 834 de 2013 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 2107 de 2001 — Gestor Normativo",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Global Detention Project — Colombia",
+     "url": "https://www.globaldetentionproject.org/countries/americas/colombia"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is correct for 2020 (no statutory prohibition), but its citation does not name the predecessor in force for most of 2004-2015 (it names only 1067/2015). Corrections: for 2004-2013 the operative text is Decreto 4000 de 2004 art. 109 (in force 1 Dec 2004 to June 2013); for 2013-2015 it is the same 2004 article preserved by Decreto 834 de 2013 art. 76 (arts 99-113 survived); for 2015-2020 it is Decreto 1067 de 2015 Art. 2.2.1.13.3.2. Note that the MRD's 36-hour paragraph is not a prohibition, so the 'No' holds on every date.",
+   "notes": "Implementation is 'Does Not Apply' on every date (protection answer is No). Practice: GDI 2020 documents the salas transitorias de migración (first opened 2013, ~11 by 2018, 2,911 non-nationals confined in 2018) and that foreigners subject to deportation are held up to 36h, with civil society calling detention 'frequent', despite lack of official data — this is about general foreigners, not children; no child-specific child-detention practice located in this session.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 42,
+  "calls": 46,
+  "searches": 21,
+  "reads": 25,
+  "out_tokens": 25856,
+  "peak_context": 60804,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 542
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.3.1"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=74000",
+   "find": "2.2.1.13.3.2"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+   "find": "Artículo 21 | Artículo 187"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6945",
+   "find": "168"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes%2F30021736",
+   "find": "derog"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=66661",
+   "find": "Artículo 168"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1098_2006.html",
+   "find": "privación de la libertad | rige seis meses | entrada en vigencia | articulo 187"
+  },
+  {
+   "url": "https://www.minjusticia.gov.co/programas-co/politica-criminal/Documents/SNCRPA/1098%20Ley%20de%20infancia.pdf",
+   "find": "Artículo 187 | privación de la libertad"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+   "find": "109 | consular | reten"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "retenido | 36 horas | conducido"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "verificaci"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "derogat"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "artículo 109 | 109 del Decreto 4000"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "Decreto 2107 de 2001"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "consul"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=64526",
+   "find": "consul"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/wp-content/uploads/2020/12/Immigration-Detention-in-Colombia-At-the-Crossroads-of-the-Americas.pdf",
+   "find": "detention | 36 | children | consular"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/colombia",
+   "find": null
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/directiva_uaemc_0066_2013.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/directiva_uaemc_0066_2013.htm",
+   "find": null
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/directiva_uaemc_0066_2013.htm",
+   "find": null
+  },
+  {
+   "url": "https://portalsuin.icbf.gov.co/sites/suin/Documents/Notas%20t%C3%A9cnicas%20DATO%20SUIN/DATO%20SUIN%20FEBRERO.pdf",
+   "find": "detención | migr"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "artículo 29 | Artículo 30"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "ARTÍCULO 30"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_1801_2016_pr005.html",
+   "find": "derog"
+  }
+ ],
+ "searches": [
+  "Decreto 1067 de 2015 artículo 2.2.1.3.1 consular",
+  "Decreto 1067 de 2015 artículo 2.2.1.13.3.2 retención extranjeros",
+  "Código de Policía Colombia artículo 168 menores",
+  "Ley 1098 de 2006 artículo 21 niños adolescentes libertad",
+  "Ley 1098 de 2006 artículo 187",
+  "\"Código de Policía\" 2009 Colombia ley 1355 artículo 168",
+  "Código de Policía Ley 1355 de 2009 artículo 168",
+  "Colombia \"Código de Policía\" anterior Ley 1801 de 2016 deroga",
+  "\"Código de Policía\" 2009 ley Colombia menores aprehensión",
+  "Decreto 4000 de 2004 artículo 109 retención extranjero 36 horas",
+  "Colombia 2020 Migración Colombia retención extranjeros 36 horas expulsión",
+  "Colombia consular comunicación detenidos extranjeros cónsul respeto",
+  "Directiva UAEMC 0066 de 2013 Migración Colombia consular comunicación",
+  "\"Directiva\" \"0066\" 2013 Migración Colombia comunicar representación diplomática o consular Estado de origen",
+  "Ley 17 de 1971 Colombia Convención de Viena Relaciones Consulares 1963",
+  "Decreto 952 de 2014 Colombia fecha Diario Oficial",
+  "Colombia menores detención consular niños migrantes 2017 2018 2019 ONU",
+  "Decreto 2107 de 2001 artículo 29 divorcio menores capitulo",
+  "Decreto 2107 de 2001 Colombia artículos 29 30 31 32 33 34 35 36 37 38",
+  "Colombia legislación migratoria 2000 extranjeros antes Decreto 2107 de 2001",
+  "Ley 1801 de 2016 deroga Código de Policía Decreto 1355 de 1970"
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "name": "forward-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (modifica Ley 20.430 y Ley 21.325)",
+     "article": "Ley 20.430 Art. 26 inciso tercero (replaced); Art. 29 (information to applicants)",
+     "kind": "amended",
+     "what_changed": "From 20 Feb 2024, a foreigner who tells the border authority they intend to seek refuge is taken to the PDI for registration, and 'se les informará sobre los requisitos y plazos que contempla el procedimiento'. This information duty starts only once the person has said they want refuge. The law still does not require anyone facing expulsion or refusal of entry to be told that asylum may be available, so the indicator is touched but not met.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P11"
+     ]
+    }
+   ],
+   "reason": "In both 2023 and 2026, neither Ley 21.325 nor Ley 20.430 requires the authorities to tell a person facing expulsion or refusal of entry that asylum may be available. Ley 21.655 (in force 20 Feb 2024) added Art. 26 inciso tercero, but that duty ('se les informará sobre los requisitos y plazos') arises only after the foreigner 'deberá informar ... sobre su intención de solicitar refugio'. That makes it information about the procedure for someone who has already asked, not advice about availability given before removal. The answer stays No on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 20.430 new Art. 28 bis",
+     "kind": "amended",
+     "what_changed": "Ley 21.655 added an initial stage to the asylum procedure. During that stage 'se dará cumplimiento al principio de no devolución, de conformidad con lo dispuesto en el artículo 4º'. It does not change Art. 4 and adds no ban on removal to a third country that might return the person onward (chain refoulement).",
+     "relied_on": [
+      "E1",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Art. 4 of Ley 20.430 is identical in the 1 Jan 2023 version (P12) and the current text (P11). It bars removal 'al país donde su vida o libertad personal peligren' and 'hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona'. That is direct non-refoulement for asylum seekers and refugees only. It does not prohibit removal to a country that would then send the person on. Art. 5 (2023 text) only gives refugees 30 days to arrange admission elsewhere. Since no amendment in the window added a chain-refoulement ban, the starting No stands on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Ley 21.325 Art. 134 inciso final",
+     "kind": "amended",
+     "what_changed": "The maximum detention allowed to carry out an administrative expulsion rose from 'cuarenta y ocho horas' to 'cinco días corridos'. This concerns how an expulsion is enforced, not its grounds or the individualised decision.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589",
+     "article": "Ley 21.325 Arts. 5, 132, 132 bis (new), 147, 166",
+     "kind": "amended",
+     "what_changed": "The start of an expulsion procedure may now be notified personally, by certified letter or by email. Notice by letter is deemed given on the third day after it reaches the post office, and by email on the third day after sending. The PDI now issues and notifies the act opening the procedure in Art. 32 N°3 cases. The individualised expulsion procedure itself remains.",
+     "relied_on": [
+      "E2",
+      "P7"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 Art. 131 inciso segundo",
+     "kind": "amended",
+     "what_changed": "Before: immediate reconducción, with no expulsion resolution, applied to those caught 'intentando ingresar'. After: it also applies to those who have already entered, up to 10 km from the land border or in territorial waters ('intentando ingresar o habiendo ingresado ... hasta 10 kilómetros del límite fronterizo'). Registration is now required, and the provisional entry ban went from six months to one year. This widens summary removal outside the expulsion-decision procedure.",
+     "relied_on": [
+      "E3",
+      "P5",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "In both 2023 (P9) and today, Art. 126 requires expulsion by 'resolución fundada' of the authority or by a criminal court, for grounds 'previstas en la ley'. Art. 130 adds that 'debiéndose analizar y decidir cada caso en forma individual', so the answer is Yes on both dates. Between the dates the protection changed. Ley 21.589 (18 Aug 2023) changed how expulsion procedures are notified. Ley 21.655 (20 Feb 2024) extended Art. 131 summary reconducción, which needs no expulsion resolution, to people already inside the territory near the border. I found no practice evidence to move the implementation rating, so I keep the starting level.",
+   "packet": "thin",
+   "missing": "Practice evidence for both periods. The CNN Chile 2024 and 2026 articles and El Buho 2026 were named but not read, and the SERMIG Cuenta Pública 2025 PDF failed to load. Also: the full Arts. 126-136 as in force on 1 Jan 2026, and which law produced the version change at 31 Mar 2025 shown on P2.",
+   "confidence": "low"
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589",
+     "article": "Ley 21.325 Art. 132 (and new Art. 132 bis, Arts. 5, 147)",
+     "kind": "amended",
+     "what_changed": "In Art. 132, 'en conformidad al artículo 147 y' was replaced by notification 'personalmente o por carta certificada ... salvo que éste hubiere registrado ... un correo electrónico', with deemed notice on the third day. 'Excepcionalmente, solo' became 'Sólo'. The period for filing descargos (defence submissions) after notification is kept, but it can now start from a presumed rather than actual notice.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P7"
+     ]
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 Art. 131 inciso segundo",
+     "kind": "amended",
+     "what_changed": "Immediate reconducción, which involves no descargos stage, now also covers people who have already entered up to 10 km from the land border. More people can be removed without first being able to submit reasons.",
+     "relied_on": [
+      "E3",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Art. 132 still lets the person submit descargos after being notified that an expulsion procedure has started. Art. 141 is unchanged: 'El afectado por una medida de expulsión podrá reclamar ... ante la Corte de Apelaciones ... dentro del plazo de diez días corridos', and 'Su interposición suspenderá la ejecución de la orden de expulsión'. So the answer is Yes on both dates. The protection is not the same, however. Ley 21.589 allows notice by certified letter or email deemed given on the third day, and Ley 21.655 widened reconducción, which has no hearing. No practice evidence was read, so I keep the starting implementation rating with low confidence.",
+   "packet": "thin",
+   "missing": "The full text of Art. 132 before and after Ley 21.589, to confirm the 10-day descargos period survives (P9 and P3 passages did not show it). Practice evidence for both periods: the CNN Chile 2026 article on more than 3,000 expulsions halted in court, El Buho 2026, the SERMIG Cuenta Pública, and INDH or Defensoría reports. Also which law produced the 31 Mar 2025 version change.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 47,
+  "out_tokens": 5087,
+  "tokens": {
+   "input": 1223,
+   "output": 5087,
+   "cache_read": 63081,
+   "cache_write": 64804
+  },
+  "cost_usd": 0.6323
+ },
+ "opened": [],
+ "searches": []
+}

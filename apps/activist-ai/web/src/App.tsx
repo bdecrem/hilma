@@ -3,21 +3,21 @@
 // Routes are hash routes (#/ and #/files) so the front desk serves one page for every path.
 import type { Me, Problem, ProjectPayload, RemoteModel, Role, SourceThing } from './lib/types.ts'
 import { createEffect, createResource, createSignal, For, on as onChange, onCleanup, onMount, Show } from 'solid-js'
-import { desk, DeskError, site, workspace } from './lib/api.ts'
+import { desk, DeskError, site, UNNAMED, workspace } from './lib/api.ts'
 import { createOla } from './lib/ola.ts'
 import { count, people } from './lib/format.ts'
 import { Icon, Wordmark } from './components/Icon.tsx'
 import { Elsewhere, EmptyProject, groupThings, Sources, ThingCard } from './components/Things.tsx'
 import { Drawer, ProblemBox } from './components/Drawer.tsx'
 import { FilesView } from './components/FilesView.tsx'
-import { ApprovalSheet } from './components/ApprovalSheet.tsx'
+import { ApprovalSheet, shownApproval } from './components/ApprovalSheet.tsx'
 import { PublishSheet } from './components/PublishSheet.tsx'
 import { SettingsView } from './components/Settings.tsx'
 import { DataView, FileTableView } from './components/DataView.tsx'
 import { JobsView } from './components/JobsView.tsx'
 import { ActivityView } from './components/ActivityView.tsx'
 import { QualityView } from './components/Compare.tsx'
-import { openRail, PowerPill, Rail, type OnEntry, type RailProps } from './components/Rail.tsx'
+import { openRail, PowerDot, Rail, type OnEntry, type RailProps } from './components/Rail.tsx'
 
 type Route = 'home' | 'files' | 'data' | 'settings' | 'jobs' | 'table' | 'quality' | 'activity' | 'made' | 'view'
 const routeOf = (hash: string): Route => (hash.startsWith('#/made') ? 'made' : hash.startsWith('#/view') ? 'view' : hash.startsWith('#/files') ? 'files' : hash.startsWith('#/data') ? 'data' : hash.startsWith('#/settings') ? 'settings' : hash.startsWith('#/jobs') ? 'jobs' : hash.startsWith('#/table') ? 'table' : hash.startsWith('#/quality') ? 'quality' : hash.startsWith('#/activity') ? 'activity' : 'home')
@@ -57,7 +57,7 @@ export const remoteOfferSentence = (r: RemoteModel) =>
 export const remoteNote = (r: RemoteModel) =>
   `This project is running on ${remoteWords(r)}, because Ola’s computer was full when it opened. Your files are on Ola’s computer. It goes back to Ola’s own model the next time it opens with a place free.`
 
-export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: RailProps; on: () => OnEntry | undefined; onTurnOff: () => Promise<void> }) {
+export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: RailProps; on: () => OnEntry | undefined; onKnown: () => boolean; onTurnOff: () => Promise<void>; refreshOn: () => Promise<unknown> }) {
   const canRun = () => props.role !== 'viewer'
   const [route, setRoute] = createSignal<Route>(routeOf(location.hash))
   const [jobId, setJobId] = createSignal<string | null>(jobOf(location.hash))
@@ -185,13 +185,28 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   // places open in a panel beside it; on a phone they are pages of their own. A viewer, who cannot
   // ask, keeps the page of things.
   const docked = () => !isNarrow() && canRun()
-  const panelOpen = () => docked()
+  // The panel beside the conversation (Artifacts, Data, Activity) starts closed (Bart, Dec 7: "make
+  // that collapsible ... the default state should probably be: collapsed"). The button at the top
+  // right opens and closes it, and the choice is kept in this browser. Opening a thing or one of its
+  // places (a link in an answer, a tab) opens it too.
+  const [panelShown, setPanelShown] = createSignal(localStorage.getItem('ola.panel') === 'open')
+  createEffect(() => localStorage.setItem('ola.panel', panelShown() ? 'open' : 'closed'))
+  createEffect(() => route() !== 'home' && docked() && setPanelShown(true))
+  const panelOpen = () => docked() && panelShown()
+  const togglePanel = () => {
+    if (panelShown()) {
+      setPanelShown(false)
+      if (route() !== 'home') location.hash = '#/'
+      setPanelWide(false)
+    } else setPanelShown(true)
+  }
   const [panelWide, setPanelWide] = createSignal(false)
   const navHref = (r: Route) => (r === 'table' ? '#/data' : r === 'view' ? '#/made' : `#/${r}`)
   /** Closes the panel; focus goes back to the place in the row that opened it. */
   const closePanel = () => {
     const from = route()
     location.hash = '#/'
+    setPanelShown(false)
     setPanelWide(false)
     setTimeout(() => document.querySelector<HTMLElement>(`.rail a[href="${navHref(from)}"], .side-tabs a[href="${navHref(from)}"], .project-links a[href="${navHref(from)}"]`)?.focus(), 0)
   }
@@ -216,8 +231,10 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
     return !!t && (t.status === 'working' || t.status === 'sending')
   }
 
-  // A question from Ola opens the drawer, so the answer it waits for is in view.
-  createEffect(() => (ola.state.approval || ola.state.question) && setDrawer(true))
+  // A question from Ola opens the drawer, so the answer it waits for is in view; one the front desk
+  // answers itself under Lots of permissions (a web search, a publish) only if it is still waiting.
+  const asking = shownApproval(ola)
+  createEffect(() => (asking() || ola.state.question) && setDrawer(true))
   // Things Ola made appear on the home when a run finishes.
   createEffect((prev: string | undefined) => {
     const status = lastTurn()?.status
@@ -235,9 +252,22 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
     if (r === 'settings') void ola.loadClaude()
     return r
   })
+  // The project's name: the list's copy first, which is read again when the first request names a
+  // project made with "+" (the app server does the naming; a few looks after each request until it has one).
+  const projectName = () => props.me.workspaces.find((w) => w.slug === workspace())?.name ?? project()?.project.name
+  createEffect(
+    onChange(
+      () => ola.state.turns.length,
+      (n, before) => {
+        if (before === undefined || n <= before || projectName() !== UNNAMED) return
+        const looks = [1500, 5000, 12000].map((ms) => setTimeout(() => projectName() === UNNAMED && props.rail.onNamed?.(), ms))
+        onCleanup(() => looks.forEach(clearTimeout))
+      },
+    ),
+  )
   createEffect(() => {
     const p = project()?.project
-    document.title = p ? `${route() !== 'home' ? `${ROUTE_TITLE[route()]} · ` : ''}${p.name} · Ola` : 'Ola'
+    document.title = p ? `${route() !== 'home' ? `${ROUTE_TITLE[route()]} · ` : ''}${projectName() ?? p.name} · Ola` : 'Ola'
   })
 
   onMount(() => {
@@ -437,7 +467,18 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   })
   // On again: the things and files as they are now.
   createEffect(onChange(() => ola.state.off, (off, was) => was === true && !off && void refetch(), { defer: true }))
-  const Power = () => <PowerPill on={props.on()} off={ola.state.off} waking={ola.state.waking} canTurnOff={canRun()} onTurnOff={turnOff} onTurnOn={() => ola.wakeUp()} />
+  // The dot's yes to "Turn on": as a first request does (wakeUp), then the list reads again so the
+  // column's dot follows.
+  const turnOn = async () => {
+    if (ola.state.off) await ola.wakeUp()
+    else await desk.wake()
+    await props.refreshOn()
+  }
+  const Power = () => (
+    <Show when={props.onKnown()}>
+      <PowerDot on={!!props.on()} working={!!props.on()?.working} mayChange={canRun()} onTurnOff={turnOff} onTurnOn={turnOn} />
+    </Show>
+  )
 
   // OLA-603: under the full machine's sentence, the choice: the hosted model now, or wait. "Wait"
   // only puts the offer away; the page was waiting all along and opens the project by itself.
@@ -478,7 +519,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
   // a phone's), or the "Made by Ola" panel on a laptop.
   const MadeContent = () => (
     <Show when={project()} fallback={<Show when={!loadProblem()}><p class="loading" classList={{ 'loading-full': !!full() }} role="status">{full() ?? (waking() ? 'Waking your project. This takes a few seconds…' : 'Opening your project…')}</p><Show when={!docked() && !drawer()}>{FullOffer()}</Show></Show>}>
-      <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={<EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
+      <Show when={madeThings().length || sources().length || project()!.files?.length} fallback={docked() ? <p class="made-none">Nothing yet.</p> : <EmptyProject canRun={canRun()} onAsk={openDrawer} onAddFiles={addFiles} />}>
         <div class="made" classList={{ 'tab-hidden': isNarrow() && tab() !== 'made' }}>
           {/* What Ola made, by kind: pages, charts and images, tables, documents. */}
           <For each={groupThings(madeThings())}>
@@ -500,7 +541,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             )}
           </For>
           <Show when={!madeThings().length}>
-            <p class="made-none">Nothing yet. Charts, pages, documents and tables Ola makes in this project show up here.</p>
+            <p class="made-none">Nothing yet.</p>
           </Show>
         </div>
       </Show>
@@ -601,12 +642,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             <span class="crumb-sep" aria-hidden="true">
               /
             </span>
-            <span class="crumb-here" aria-current="page">
-              {p()?.name ?? 'Your project'}
-            </span>
             <Show when={!isNarrow()}>
               <Power />
             </Show>
+            <span class="crumb-here" aria-current="page">
+              {projectName() ?? 'Your project'}
+            </span>
           </Show>
           <Show when={p() && route() !== 'home' && !docked()}>
             <a href="#/">{p()!.name}</a>
@@ -618,6 +659,14 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             </span>
           </Show>
         </nav>
+        <Show when={docked()}>
+          <button type="button" class="ghost-button quiet icon-button panel-toggle" aria-label={panelOpen() ? 'Close the side panel' : 'Open Artifacts, Data and Activity'} aria-expanded={panelOpen()} onClick={togglePanel}>
+            <Icon name="panel" size={20} />
+            <Show when={!panelOpen() && madeThings().length}>
+              <span class="tab-count">{madeThings().length}</span>
+            </Show>
+          </button>
+        </Show>
         <div class="topbar-right">
           <a class="ghost-button quiet icon-button on-room-wide" href="/#/account" aria-label="Your account" title="Your account">
             <Icon name="gear" size={18} />
@@ -654,8 +703,8 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
                   <button type="button" class="to-projects" aria-label="Your projects" onClick={openRail}>
                     <span class="menu-lines" aria-hidden="true" />
                   </button>
-                  <p class="project-title">{p()?.name ?? 'Your project'}</p>
                   <Power />
+                  <p class="project-title">{projectName() ?? 'Your project'}</p>
                   <button type="button" class="ghost-button quiet icon-button head-menu" aria-haspopup="dialog" aria-label="Settings and more" onClick={() => setMenu(true)}>
                     <Icon name="gear" size={20} />
                   </button>
@@ -669,12 +718,12 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             <button type="button" class="to-projects" onClick={openRail}>
               <span class="menu-lines" aria-hidden="true" /> <span class="to-projects-word">Your projects</span>
             </button>
-            <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
-              {p()?.name ?? 'Your project'}
-            </h1>
             <Show when={isNarrow()}>
               <Power />
             </Show>
+            <h1 id="project-title" class="project-title" ref={heading} tabindex="-1">
+              {projectName() ?? 'Your project'}
+            </h1>
             <Show when={p()}>
               <p class="project-sub">
                 {p()!.group} · {p()!.people.length > 1 ? `with ${people(p()!.people.filter((x) => x !== 'you'))}` : 'just you'}
@@ -753,7 +802,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
           <label for="askbar-input" class="sr-only">
             Your request
           </label>
-          <input id="askbar-input" ref={barInput} type="text" autocomplete="off" placeholder={isNarrow() ? 'Ask for something…' : 'Make something new, or change one of these…'} value={draft()} onInput={(e) => setDraft(e.currentTarget.value)} />
+          <input id="askbar-input" ref={barInput} type="text" autocomplete="off" placeholder={isNarrow() ? 'Ask for something…' : 'Ask Ola…'} value={draft()} onInput={(e) => setDraft(e.currentTarget.value)} />
           <button type="button" class="link-button on-paper askbar-files" onClick={addFiles}>
             <Icon name="plus" size={16} /> Add files
           </button>
@@ -761,13 +810,13 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
             <Icon name="up" />
           </button>
         </form>
-          <Show when={working() || ola.state.connection === 'lost' || ola.state.approval || ola.state.question}>
+          <Show when={working() || ola.state.connection === 'lost' || asking() || ola.state.question}>
             <p class="askbar-status" role="status">
               <Show when={ola.state.connection === 'lost'} fallback={
-                <Show when={ola.state.approval || ola.state.question} fallback={<>
+                <Show when={asking() || ola.state.question} fallback={<>
                   <span class="lamp-dot" aria-hidden="true" /> Ola is working on your request · {count(lastTurn()?.steps.length ?? 0, 'step')} so far ·{' '}
                 </>}>
-                  <span class="mark-dot" aria-hidden="true" /> {ola.state.question && !ola.state.approval ? 'Ola is asking you something' : 'Ola is waiting for your yes'} ·{' '}
+                  <span class="mark-dot" aria-hidden="true" /> {ola.state.question && !asking() ? 'Ola is asking you something' : 'Ola is waiting for your yes'} ·{' '}
                 </Show>
               }>
                 <span class="mark-dot" aria-hidden="true" /> {ola.state.held ? 'Ola’s computer is full. Your project opens when a place frees' : 'Lost the connection to Ola’s computer. Trying again'} ·{' '}
@@ -787,7 +836,7 @@ export function App(props: { me: Me; role: Role; onSignOut: () => void; rail: Ra
         <div class="sheet-inner">
           <div class="menu-head">
             <h2 id="menu-title" class="sheet-title" tabindex="-1">
-              {p()?.name ?? 'Your project'}
+              {projectName() ?? 'Your project'}
             </h2>
             <button type="button" class="ghost-button quiet small sheet-close" onClick={() => setMenu(false)}>
               <Icon name="close" size={16} /> Close

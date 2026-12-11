@@ -125,7 +125,7 @@ public struct ModelInfo: Identifiable, Equatable, Sendable, Hashable {
 /// opencode 2.3.0's V2 HTTP API, the routes the apps use. Every call is async and throws OlaError.
 public final class OpenCodeClient: @unchecked Sendable {
   public let config: ServerConfig
-  private let http: URLSession
+  let http: URLSession
   private let streamSession: URLSession
 
   public init(_ config: ServerConfig) {
@@ -142,7 +142,7 @@ public final class OpenCodeClient: @unchecked Sendable {
     streamSession = URLSession(configuration: s)
   }
 
-  private var authorization: String {
+  var authorization: String {
     config.viaMac || config.account ? "Bearer \(config.password)" : "Basic " + Data("opencode:\(config.password)".utf8).base64EncodedString()
   }
 
@@ -168,13 +168,23 @@ public final class OpenCodeClient: @unchecked Sendable {
       path.removeFirst("/project".count)
     }
     c.percentEncodedPath = base + path
-    if !query.isEmpty { c.queryItems = query }
+    if !query.isEmpty {
+      c.queryItems = query
+      // A "+" left as it is reads as a space on the server (URLSearchParams): a file called
+      // "a+b.csv" would arrive as "a b.csv".
+      c.percentEncodedQuery = c.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+    }
     return c.url!
   }
 
-  func request(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, timeout: TimeInterval? = nil) -> URLRequest {
+  /// `look`: a read made only to show a cloud project says so (the website's x-ola-look). With the
+  /// project's computer off the app server answers it from what it kept at the last stop, and the
+  /// computer stays off (Bart, Dec 8: "all 3 apps should not turn on a VM just by looking at it").
+  /// A request, an answer, or a file the person opens goes without the mark and turns it on.
+  func request(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, timeout: TimeInterval? = nil, look: Bool = true) -> URLRequest {
     var r = URLRequest(url: url(path, query))
     r.httpMethod = method
+    if config.account, method == "GET", look { r.setValue("1", forHTTPHeaderField: "x-ola-look") }
     r.setValue(authorization, forHTTPHeaderField: "Authorization")
     r.setValue("application/json", forHTTPHeaderField: "Accept")
     if let timeout { r.timeoutInterval = timeout }
@@ -186,14 +196,19 @@ public final class OpenCodeClient: @unchecked Sendable {
   }
 
   @discardableResult
-  func send(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil) async throws -> (Data, HTTPURLResponse) {
+  func send(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, look: Bool = true) async throws -> (Data, HTTPURLResponse) {
     let data: Data
     let response: URLResponse
     do {
-      (data, response) = try await http.data(for: request(method, path, query: query, body: body))
+      (data, response) = try await http.data(for: request(method, path, query: query, body: body, look: look))
     } catch {
       throw OlaError.unreachable(error.localizedDescription)
     }
+    return try Self.checked(data, response)
+  }
+
+  /// A reply as `send` reads it: a 401 is `unauthorized`, any other refusal the server's own sentence.
+  static func checked(_ data: Data, _ response: URLResponse) throws -> (Data, HTTPURLResponse) {
     guard let res = response as? HTTPURLResponse else { throw OlaError.badReply("no HTTP response") }
     if res.statusCode == 401 { throw OlaError.unauthorized }
     if !(200..<300).contains(res.statusCode) {
@@ -204,8 +219,8 @@ public final class OpenCodeClient: @unchecked Sendable {
     return (data, res)
   }
 
-  func json(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil) async throws -> JSON {
-    let (data, _) = try await send(method, path, query: query, body: body)
+  func json(_ method: String, _ path: String, query: [URLQueryItem] = [], body: JSON? = nil, look: Bool = true) async throws -> JSON {
+    let (data, _) = try await send(method, path, query: query, body: body, look: look)
     if data.isEmpty { return .null }
     guard let j = JSON.parse(data) else { throw OlaError.badReply(String(decoding: data.prefix(200), as: UTF8.self)) }
     return j
@@ -220,13 +235,13 @@ public final class OpenCodeClient: @unchecked Sendable {
 
   /// The sessions, the one used last first. `pages`: how many pages of `limit` to follow
   /// (`cursor.next`); a cloud project's one conversation reaches back through all of them (OLA-598).
-  public func sessions(limit: Int = 100, pages: Int = 1) async throws -> [SessionInfo] {
+  public func sessions(limit: Int = 100, pages: Int = 1, look: Bool = true) async throws -> [SessionInfo] {
     var out: [SessionInfo] = []
     var cursor: String?
     for _ in 0..<max(1, pages) {
       var q = [URLQueryItem(name: "limit", value: String(limit))]
       if let cursor { q.append(URLQueryItem(name: "cursor", value: cursor)) }
-      let j = try await json("GET", "/api/session", query: q)
+      let j = try await json("GET", "/api/session", query: q, look: look)
       out += j["data"].array.map(SessionInfo.init)
       guard j["data"].array.count == limit, let next = j["cursor"]["next"].string else { break }
       cursor = next
@@ -360,6 +375,34 @@ public final class OpenCodeClient: @unchecked Sendable {
     }
   }
 
+  /// AI in a page Ola built, opened in the apps' own page view (Dec 9): the page's POST to `ola/ai/`,
+  /// its body as it is, passed on as this device (`POST /api/device/w/<project>/api/page-ai`, the app
+  /// server's pageai.mjs, the preview's caps). The answer comes back as it is, any status, so the page
+  /// shows its own words for a limit or busy. A cloud project only; nil elsewhere.
+  /// `search`: the page's POST to `ola/search/` instead (`/api/page-search`, pagesearch.mjs).
+  public func pageAI(_ body: Data, search: Bool = false) async -> PageAIReply? {
+    guard config.account else { return nil }
+    do {
+      let (data, response) = try await http.data(for: pageAIRequest(body, search: search))
+      guard let res = response as? HTTPURLResponse else { return search ? .searchFailed : .failed }
+      return PageAIReply(status: res.statusCode, body: data, retryAfter: res.value(forHTTPHeaderField: "Retry-After"))
+    } catch {
+      return search ? .searchFailed : .failed
+    }
+  }
+
+  func pageAIRequest(_ body: Data, search: Bool = false) -> URLRequest {
+    var r = URLRequest(url: url(search ? "/project/api/page-search" : "/project/api/page-ai"))
+    r.httpMethod = "POST"
+    r.setValue(authorization, forHTTPHeaderField: "Authorization")
+    r.setValue("application/json", forHTTPHeaderField: "Accept")
+    r.setValue("text/plain", forHTTPHeaderField: "Content-Type")
+    r.httpBody = body
+    // The app server waits up to 2 minutes for the model, after the page line's queue.
+    r.timeoutInterval = 150
+    return r
+  }
+
   // MARK: models
 
   /// Models the server offers through Ola's gateway (the config allows no other provider).
@@ -429,10 +472,12 @@ public final class OpenCodeClient: @unchecked Sendable {
   }
 
   /// A file's bytes, relative to the project folder.
-  public func read(_ path: String) async throws -> Data {
+  /// `look`: a picture shown in the conversation, not a file the person opened; with the cloud
+  /// project's computer off it is not read, and the computer stays off.
+  public func read(_ path: String, look: Bool = false) async throws -> Data {
     let encoded = path.split(separator: "/").map { $0.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? String($0) }.joined(separator: "/")
     // The cloud: the website's own download of one of the project's files.
-    if config.account { return try await send("GET", "/project/api/files/\(encoded)").0 }
+    if config.account { return try await send("GET", "/project/api/files/\(encoded)", look: look).0 }
     return try await send("GET", "/api/fs/read/\(encoded)").0
   }
 

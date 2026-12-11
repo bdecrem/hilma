@@ -1,0 +1,184 @@
+{
+ "name": "forward-colombia-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2025-01-25",
+     "instrument": "Decreto 89 de 2025, art. 2 (modifies Decreto 1067 de 2015 art. 2.2.1.11.4.9)",
+     "article": "Art. 2",
+     "kind": "amended",
+     "what_changed": "Rewrote the safe-conduct article (SC-1 exit safe-conduct for deported or expelled foreigners, SC-2 for refugee applicants); art. 3 says art. 2 takes effect on publication. It does not touch the expulsion grounds in art. 2.2.1.13.2.1, so it does not affect this indicator.",
+     "relied_on": [
+      "P2",
+      "P6",
+      "E1"
+     ]
+    }
+   ],
+   "reason": "Decreto 1067 de 2015 art. 2.2.1.13.2.1, in the current consolidated text with no modification note, still lets Migración Colombia order expulsion of a foreigner who has 'sido condenado en Colombia a pena de prisión cuya sentencia no contemple como accesoria la expulsión'. Migration infractions under Res. 2357 de 2020 remain grounds for sanctions (deportation, cancellation). No act in 2023-2026 that was shown or read narrows these grounds: Decreto 89 de 2025 only changed the safe-conduct article, and Res. 9316 de 2024 changed art. 118 of Res. 5477 (registration exceptions). The starting answer therefore stands on both dates. Concern about the starting answer: item 3 of the expulsion article needs a prison sentence, so the starting answer may overstate the severity. This is a disagreement with the first coder, not a change in the law.",
+   "packet": "thin",
+   "missing": "Resolución 2357 de 2020 (Migración Colombia) art. 15 and its version history (normograma/Cancillería pages blocked or returning 500); full text of item 3 of art. 2.2.1.13.2.1 beyond the cut; Resolución 12509 de 2024 (Visa V Visitante Especial exclusions for criminal records), not opened; practice data on expulsions after convictions (the Presidencia page on 6,465 sanctions returned 404).",
+   "confidence": "medium"
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025, art. 1 (replaces Título 3, Parte 2, Libro 2 of Decreto 1067 de 2015)",
+     "article": "Art. 1 and art. 3",
+     "kind": "replaced",
+     "what_changed": "The refugee title, including old art. 2.2.3.1.6.20 'Principio de no devolución a otro país', is replaced from 1 July 2025 for applications filed afterwards; pending cases stay under the old title (art. 3). The new title keeps the refugee definition (c), which covers people at risk of 'tortura u otros tratos o penas crueles, inhumanos o degradantes en caso de que se procediera a la expulsión, devolución o extradición'. The statutory ban in Ley 2136 art. 4 num. 11 is untouched, so the answer does not change.",
+     "relied_on": [
+      "P2",
+      "P6",
+      "P7",
+      "E1"
+     ]
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Tutela ruling: Migración Colombia breached non-refoulement by returning asylum seekers from the El Dorado airport transit zone without assessing their risk. It restates that no person may be returned where they 'sería sometida a tortura, tratos o penas crueles, inhumanos o degradantes', whatever their migration status. The order binds only the parties, so it counts as practice evidence.",
+     "relied_on": [
+      "T-060-25 read by coder"
+     ]
+    }
+   ],
+   "reason": "Ley 2136 de 2021 art. 4 num. 11, unchanged in the secretariasenado text, provides: 'No se devolverá a persona alguna ... o cuando existan razones fundadas para considerar que estaría en peligro de ser sometida a tortura y otros tratos o penas crueles, inhumanos o degradantes'. Art. 3 par. 2 adds that deportation or expulsion measures 'no deben socavar el principio de no devolución'. Decreto 89 de 2025 replaced the regulatory refugee title from 1 July 2025, but it keeps the torture ground in the refugee definition, and the statutory ban stands on both dates. Implementation: T-060-25 (removal of asylum seekers at the airport in 2024) and T-156-25 (non-refoulement extended to a rejected applicant family) show breaches and court corrections in practice, so 'Sometimes' on both dates, with no documented shift.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025, art. 1 (replaces Título 3 of Decreto 1067 de 2015)",
+     "article": "Art. 1 and art. 3",
+     "kind": "replaced",
+     "what_changed": "Old art. 2.2.3.1.6.20 ('No se devolverá al solicitante de refugio a otro país ... por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social, o de sus opiniones políticas') was in force until 30 June 2025. It is replaced for applications filed from 1 July 2025; pending cases stay under the old title. The new title does not repeat a separate non-refoulement article, but Ley 2136 art. 4 num. 11 bans return on the same five grounds, so the answer does not change.",
+     "relied_on": [
+      "P2",
+      "P6",
+      "P7",
+      "E1"
+     ]
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Tutela ruling: Migración Colombia breached non-refoulement for asylum seekers refused entry at the airport. It is practice evidence and states no new general rule.",
+     "relied_on": [
+      "T-060-25 read by coder"
+     ]
+    }
+   ],
+   "reason": "Ley 2136 de 2021 art. 4 num. 11 is unchanged: 'No se devolverá a persona alguna al país, sea o no de origen, en el cual su vida, libertad e integridad esté en riesgo por causa de su raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas'. The regulatory article (Decreto 1067 art. 2.2.3.1.6.20) that the starting answer cites was replaced by Decreto 89 de 2025 from 1 July 2025 for new applications. The statutory ban covers all persons on both dates, so the answer is Yes on both. Practice: T-060-25 and T-156-25 document lapses corrected by the courts, so 'Sometimes' throughout.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-07-01",
+     "instrument": "Decreto 89 de 2025, art. 1 (replaces Título 3 of Decreto 1067 de 2015)",
+     "article": "Art. 1 and art. 3",
+     "kind": "replaced",
+     "what_changed": "The old regulatory non-refoulement article was replaced for applications filed after 1 July 2025. The new art. 2.2.3.1.1.1 keeps the broad refugee definition (b): people whose 'vida, seguridad o libertad han sido amenazadas por violencia generalizada ... violación masiva de los derechos humanos'. Ley 2136 art. 4 num. 11 is unchanged, so the answer does not change.",
+     "relied_on": [
+      "P3",
+      "P6",
+      "P7",
+      "E1"
+     ]
+    },
+    {
+     "date": "2025-02-17",
+     "instrument": "Corte Constitucional, Sentencia T-060 de 2025",
+     "article": "—",
+     "kind": "ruling",
+     "what_changed": "Tutela ruling: no person may be returned where 'su vida o libertad peligren', whatever their status, and Migración Colombia breached this at the airport. It binds only the parties and counts as practice evidence.",
+     "relied_on": [
+      "T-060-25 read by coder"
+     ]
+    }
+   ],
+   "reason": "Ley 2136 de 2021 art. 4 num. 11 bans return where a person's 'vida, libertad e integridad esté en riesgo'. Art. 3 num. 20(b) of the same law, and the refugee definition that Decreto 89 de 2025 keeps, extend protection to people fleeing generalised violence or massive human-rights violations. Both texts stand on both dates; the only event is the replacement of the regulatory article, which does not change the answer. Implementation is 'Sometimes' on both dates (T-060-25, T-156-25), with no evidence of a shift.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 120,
+  "out_tokens": 8095,
+  "tokens": {
+   "input": 1234,
+   "output": 8095,
+   "cache_read": 347335,
+   "cache_write": 73079
+  },
+  "cost_usd": 0.8157
+ },
+ "opened": [
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "ARTÍCULO 2.2.1.13.2.1 | ARTÍCULO 2.2.3.1.3 | no devolución | NO DEVOLUCIÓN"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=259622",
+   "find": "devolución | DEVOLUCIÓN | VIGENCIA | entrará a regir"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_2136_2021.html",
+   "find": "devolución | ARTÍCULO 4o | ARTÍCULO 4. | tortura | ARTÍCULO 62"
+  },
+  {
+   "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1067_2015.htm",
+   "find": "Haber sido condenado en Colombia | ARTÍCULO 2.2.1.13.2.2"
+  },
+  {
+   "url": "https://www.presidencia.gov.co/prensa/Paginas/En-los-ultimos-cuatro-anos-Migracion-Colombia-aplico-6465-sanciones-administrativas-entre-deportaciones-260716.aspx",
+   "find": null
+  },
+  {
+   "url": "https://www.corteconstitucional.gov.co/relatoria/2025/t-060-25.htm",
+   "find": "no devolución | expulsión | condena | RESUELVE"
+  }
+ ],
+ "searches": [
+  "Resolución 9316 de 2024 Cancillería artículo 118 Resolución 5477 cancelación visa antecedentes texto",
+  "Colombia expulsión refugiados principio de no devolución Defensoría informe 2024 solicitantes de asilo deportados"
+ ]
+}

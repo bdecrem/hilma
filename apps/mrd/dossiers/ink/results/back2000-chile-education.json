@@ -1,0 +1,424 @@
+{
+ "name": "back2000-chile-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Rarely",
+     "basis": "LOCE (Ley 18.962, arts. 2-3, 1990): education is a right of all persons; constitutional Art. 19 N°10, which guarantees basic and media education and financial gratuity to ensure access to toda la población. No migrant-specific statute; Decreto Ley 1.094 (1975) has no education provision. No practice evidence is documented for 2000 (Mineduc's 2005 Ordinario only arrived later); rating is inferred from the law, not from documented practice."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "LOCE art. 2 (1990) still in force; Mineduc Ordinario (bitar-era, 2005) allows matrícula de niños y niñas migrantes al margen de la situación migratoria de sus familias (Scielo/2017, 2015 data: 30,625 foreign children enrolled; provisory enrollment and many benefit barriers persisted). No independent evidence for the date itself; implementation inferred from the 2005 ordinance and delayed barriers."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 20.370 (Ley General de Educación, 2009) in force; art. 4: education right, basic/media mandatory, gratuity for toda la población. Documented practice: provisory identifier/enrollment via Identificador Provisorio Escolar (PIE) since 2017; 2015 Mineduc data: <1% of enrolled students foreign; known barriers for irregular migrants (provisional enrollment, benefit exclusion)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Usually",
+     "basis": "Ley 20.370 in force; practice documented (Scielo 2017; UNICEF 2020; IADB SAE enrollment): migrant children generally enroll, although irregular migrants face provisional enrollment and benefit barriers; 2017 normative (PIE) largely cured documentation issues. Implementation usually with known gaps."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provision_history": "LOCE Ley 18.962 art. 2 (1990); Ley 20.370 (Ley General de Educación, 2009; restated by DFL-2/2010). Ley 21.325 art. 17 only from 17-2021/02-2022 — cited by MRD but not in force in 2000-2020.",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 N°10",
+     "role": "other_in_force",
+     "in_force": "2000 to 2020",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley Orgánica Constitucional de Enseñanza (Ley 18.962)",
+     "article": "Art. 2",
+     "role": "predecessor",
+     "in_force": "1990-03-10 to 2009-09-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley General de Educación (Ley 20.370)",
+     "article": "Arts. 1, 2, 4",
+     "role": "predecessor",
+     "in_force": "2009-09-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley de la Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 17",
+     "role": "cited",
+     "in_force": "2021-04-20 (in force 2022-02-12) to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1990-03-10",
+     "instrument": "Ley Orgánica Constitucional de Enseñanza (Ley 18.962)",
+     "article": "Art. 2",
+     "kind": "enacted",
+     "what_changed": "Establishes LOCE; 'La educación es un derecho de todas las personas'; no migrant-specific provision.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30330",
+     "passage": "La educación es un derecho de todas las personas. Corresponde, preferentemente, a los padres de familia el derecho y el deber de educar a sus hijos; al Estado, el deber de otorgar especial protección al ejercicio de este derecho;"
+    },
+    {
+     "date": "2005-01-01",
+     "instrument": "Mineduc Ordinario (2005-06 ordinario; bitar)",
+     "article": "Matrícula provisoria / IPE",
+     "kind": "practice",
+     "what_changed": "Mineduc rule allowing enrollment of migrant children regardless of family migration status (provisional enrollment and identificador provisorio).",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014",
+     "passage": "Desde el año 2005 existe una normativa del Ministerio de Educación que permite la matrícula en el sistema educativo de niños y niñas migrantes al margen de la situación migratoria de sus familias (Mineduc, 2005)"
+    },
+    {
+     "date": "2009-09-12",
+     "instrument": "Ley General de Educación (Ley 20.370)",
+     "article": "Art. 4",
+     "kind": "new_instrument",
+     "what_changed": "Replaces the LOCE (except Título III); global education right and gratuity for all persons, including toda la población.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+     "passage": "Artículo 4º.- La educación es un derecho de todas las personas... La educación básica y la educación media son obligatorias, debiendo el Estado financiar un sistema gratuito destinado a asegurar el acceso a ellas de toda la población"
+    },
+    {
+     "date": "2010-07-02",
+     "instrument": "Decreto con Fuerza de Ley N°2, del Ministerio de Educación (2010)",
+     "article": "Ley 20.370 (refundición)",
+     "kind": "amended",
+     "what_changed": "Restates Ley 20.370; same substance.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1014974",
+     "passage": null
+    },
+    {
+     "date": "2017-01-01",
+     "instrument": "Mineduc (Ordinario) — Identificador Provisorio Escolar (PIE/IPE)",
+     "article": "Identificador Provisorio Escolar",
+     "kind": "practice",
+     "what_changed": "Children of irregular families get a provisory identifier and matrícula under the systemu escolar (barrier reduction).",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014",
+     "passage": "A partir del año 2017 ha entrado en vigencia una nueva normativa ... el Ministerio de Educación entregará a través de las oficinas de atención ciudadana un identificador provisorio escolar (PIE) que operará para todos los efectos como un rut o número de identidad temporal (Mineduc, 2016)"
+    }
+   ],
+   "orphan": false,
+   "repealed_search": "Not applicable: the lowest option (No) was not the 2020 answer; the right was protected continuously (LOCE/LGE) throughout 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Aperturas y cierres para la inclusión educativa de niños/as migrantes en Chile (Poblete Melisa & Galaz Valderrama, Estudios Pedagógicos 43(3), 2017)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Estado de arte sobre inserción de niños y niñas migrantes en el sistema escolar chileno (Revista estudios pedagógicos 2019)",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0718-07052019000300201&script=sci_arttext",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "The MRD citation (Ley 21.325 art. 17) only applies from 2021-04-20 (in force 2022-02-12). Pre-2020 law (LOCE/LGE) was read from today's consolidated texts; pre-2020 versions were not individually read, and only reconstructed from amending acts and 2015-2019 practice literature.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 18.962 LOCE",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30330"
+    },
+    {
+     "title": "Ley Chile - Ley 20.370 (Ley General de Educación)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043"
+    },
+    {
+     "title": "Ley Chile - Decreto Ley 1094",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483"
+    },
+    {
+     "title": "Ley Chile - Ley 21.325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283"
+    },
+    {
+     "title": "Aperturas y cierres para la inclusión educativa de niños/as migrantes en Chile (Scielo 2017)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014"
+    }
+   ],
+   "starting_answer_concern": "The starting MRD answer cites Ley 21.325 art. 17, which was not in force on 1 Jan 2020 (promulgated 2021-04-20). In 2020 the substance rested on the constitutional right (Art. 19 N°10) plus LOCE/Ley 20.370 — the same right, so the substance holds, but the citation and dates must be corrected. MRD's implementation rating 'Effectively Always' overstates documented practice pre-2015 (documented barriers for irregular migrants).",
+   "confidence": "medium",
+   "notes": "Constitutional right and LOCE/LGE give universal recognition; Decreto Ley 1.094 contains no education provision; practice data show provisory enrollment barriers for irregular migrants persisted until 2017.",
+   "sources_for_q127_below": "https://iura.cl/21091/103"
+  },
+  "q127": {
+   "question_id": 127,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "No statute conditioned access to higher education on migration status in 2000; LOCE (Ley 18.962, arts. 2-3, Título III) and LGE (2009) — 'La educación es un derecho de todas las personas'. Decreto Ley 1.094 has no education provision; gratuidad/funding rules do not exist for non-resident students at that time. Implementation: no direct practice evidence; general public access to universities is documented only by 2018 policy literature; rating inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Same regime (LOCE, Ley 18.962 in force until 2009). No migration-status conditioning for access. Implementation not documented; evidence about access to public higher education for migrants is only from 2018 onward (Mineduc Política Nacional de Estudiantes Extranjeros 2018-2022); rating low-confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes",
+     "basis": "Ley 20.370 (LGE) in force; same general right. No status conditioning for access; no documented cases of denial. Gratuidad/funding rules did not exist yet; integration practices in place per 2017 studies (school enrollment, not higher education). Honest rating: sometimes, low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 20.370 in force; 2015 data show ~1% of enrolled migrant children — no documented bar to higher education. Mineduc Política Nacional de Estudiantes Extranjeros (2018-2022) precedes this date and documents open access; higher-education access for migrants is generally available, though gratuidad is conditioned on residencia/permanencia. Rating usually, moderate confidence, evidence thin."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provision_history": "Ley 18.962 (LOCE) Título III 1990 → Ley 20.370 (2009) (not re-cited by MRD) → Ley 21.091 (2018, in force 2018-05-29). Ley 21.325 art. 17/17.2 only from 2021-04-20 — cited by MRD but not in force in 2000-2020.",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 19 N°10",
+     "role": "other_in_force",
+     "in_force": "2000 to 2020",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley Orgánica Constitucional de Enseñanza (Ley 18.962)",
+     "article": "Arts. 2-3, Título III",
+     "role": "predecessor",
+     "in_force": "1990-03-10 to 2009-09-12",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley General de Educación (Ley 20.370)",
+     "article": "Arts. 1, 3-4",
+     "role": "other_in_force",
+     "in_force": "2009-09-12 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 21.091 Sobre Educación Superior",
+     "article": "Art. 1, Art. 103",
+     "role": "cited",
+     "in_force": "2018-05-29 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley de la Migración y Extranjería (Ley 21.325)",
+     "article": "Art. 17, 17.2",
+     "role": "cited",
+     "in_force": "2021-04-20 (in force 2022-02-12) to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1990-03-10",
+     "instrument": "Ley Orgánica Constitucional de Enseñanza (Ley 18.962)",
+     "article": "Arts. 2-3, Título III",
+     "kind": "enacted",
+     "what_changed": "General education right; higher-ed recognition framework (Título III).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30330",
+     "passage": "La educación es un derecho de todas las personas."
+    },
+    {
+     "date": "2009-09-12",
+     "instrument": "Ley General de Educación (Ley 20.370)",
+     "article": "Arts. 1, 3-4",
+     "kind": "new_instrument",
+     "what_changed": "Replaces LOCE (except Título III); global education right and gratuity.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+     "passage": "La educación es un derecho de todas las personas. Corresponde preferentemente a los padres... el Estado, el deber de otorgar especial protección al ejercicio de este derecho"
+    },
+    {
+     "date": "2018-05-29",
+     "instrument": "Ley 21.091 Sobre Educación Superior",
+     "article": "Art. 1, Art. 103",
+     "kind": "new_instrument",
+     "what_changed": "Higher education is a right; gratuidad requires residencia/permanencia/completing middle school in Chile — conditions introduced by this Ley, not by the prior framework (LOCE Título III).",
+     "url": "https://iura.cl/21091/1",
+     "passage": "Artículo 1.- La educación superior es un derecho, cuya provisión debe estar al alcance de todas las personas, de acuerdo a sus capacidades y méritos, sin discriminaciones arbitrarias"
+    },
+    {
+     "date": "2018-05-29",
+     "instrument": "Ley 21.091 Sobre Educación Superior",
+     "article": "Art. 103",
+     "kind": "new_instrument",
+     "what_changed": "Gratuid add for higher education conditioned on status: chilen/permanencia definitiva/residencia + completed middle school in Chile.",
+     "url": "https://iura.cl/21091/103",
+     "passage": "a) Ser chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile"
+    }
+   ],
+   "repealed_search": "No repeal between 2000 and 2020 identified; the pre-2018 regime (LOCE Título III + LGE) existed continuously. The 'lowest option' (No) was not the 2020 answer, so the repeal search is not applicable.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Aperturas y cierres para la inclusión educativa de niños/as migrantes en Chile (Poblete Melisa & Galaz Valderrama, 2017) — higher-ed follow-up of 2015 Mineduc data",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Pre-2020 texts were reconstructed from amending acts and consolidated texts; Ley 18.962/Ley 20.370 pre-2018 versions were not individually read. Practice for adult/higher-ed access is thin; the 2018-2022 Mineduc policy document could not be read in this session.",
+   "sources_opened": [
+    {
+     "title": "Ley Chile - Ley 18.962",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30330"
+    },
+    {
+     "title": "Ley Chile - Ley 20.370",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043"
+    },
+    {
+     "title": "Ley Chile - Ley 21.325",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283"
+    },
+    {
+     "title": "Iura Chile - Ley 21.091 Art. 1",
+     "url": "https://iura.cl/21091/1"
+    },
+    {
+     "title": "Iura Chile - Ley 21.091 Art. 103",
+     "url": "https://iura.cl/21091/103"
+    },
+    {
+     "title": "Scielo 2017 - inclusión educativa de niños/as migrantes",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014"
+    }
+   ],
+   "starting_answer_concern": "MRD citation: Ley 21.325 art. 17/17.2 (in force 2022-02-12) and Ley 21.091 art. 1/103 (2018-05-29) — neither governed 1 Jan 2020. For access to higher education, Chile 2020 had no statutory status-conditioned right; MRD's 'Yes, but only for certain visa types' conflates access (unconditional) with gratuidad (conditioned). The substance of the 2020 answer cannot be traced to law in force in 2020.",
+   "confidence": "low",
+   "notes": "Access to public higher education was universally available pre-2018; conditioning came with the gratuidad system (Ley 21.091 art. 103) and then with Ley 21.325 art. 17. Adult access for irregular migrants: no denial documented in 2000-2020."
+  }
+ },
+ "meta": {
+  "turns": 34,
+  "calls": 35,
+  "searches": 18,
+  "reads": 17,
+  "out_tokens": 22742,
+  "peak_context": 51749,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 478
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283",
+   "find": "Artículo 17"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283",
+   "find": "Acceso a la educación"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221283",
+   "find": "gratuidad universitaria"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=30330",
+   "find": "extranjer"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+   "find": "extranjer"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=30330",
+   "find": "derecho de la educación|derecho a la educación|es un derecho de todas las personas"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+   "find": "Artículo 1|Artículo 2|Artículo 3"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+   "find": "derecho que asiste a todas las personas|todos tienen derecho a|todos los niños"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=6483",
+   "find": "educ"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1118991&idParte=9917404",
+   "find": "Artículo 1"
+  },
+  {
+   "url": "https://iura.cl/21091/103",
+   "find": null
+  },
+  {
+   "url": "https://migrantes.mineduc.cl/wp-content/uploads/sites/88/2020/04/Pol%C3%ADtica-Nacional-Estud-Extranjeros.pdf",
+   "find": "educación superior|gratuidad|requisitos|migrantes"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+   "find": "derechos|deberes|secundaria"
+  },
+  {
+   "url": "http://www.deusto-publicaciones.es/deusto/pdfs/cuadernosdcho/cuadernosdcho58.pdf",
+   "find": "normativa|matricul|escol|extranjero|educación"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-07052017000300014",
+   "find": "2005|ordinario|matrícula|normativa|extranjer"
+  },
+  {
+   "url": "https://iura.cl/21091/1",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Chile Ley 21.325 artículo 17 educación migrantes infantes",
+  "Chile Decreto Ley 1.094 1975 extranjería educación derecho niños",
+  "Chile Ley General de Educación 1990 18.962 extranjeros",
+  "\"Artículo 17\" \"Ley 21.325\" \"Acceso a la educación\"",
+  "Decreto Ley 1094 Chile \"educación\" extranjeros menores",
+  "Ley General de Educación 20.370 artículo derecho enseñanza extranjeros nacionales",
+  "Chile Constitución artículo 19 N°10 educación gratuidad",
+  "Ley 20.091 educación superior 2000 Chile",
+  "Ley 20.091 educación superior Chile 2000",
+  "Ley 21091 deroga anterior educación superior reformas 2018",
+  "Ley 21091 artículo 103 gratuidad universitaria",
+  "Ley 21091 \"reforma\" \"Ley N° 20.091\" OR \"20.091\" OR \"LOCE\" anterior",
+  "\"Ley 21.091\" deroga DFL Título III LOCE",
+  "Ley 21.091 \"deroga\" OR \"reemplaza\" Título III LOCE 18.962 educación superior",
+  "Ley 21091 \"Artículo 1\" \"educación superior es un derecho\" \"alcance de todas las personas\"",
+  "Chile 2018-2019 niños migrantes inscripción colegios regularizar práctica Servicio Nacional de Migraciones",
+  "Chile niñez migrante colegio matrícula 2005 2010 2015 práctica",
+  "\"21.091\" \"Ley 18.962\" Título III reemplaza educación superior"
+ ]
+}

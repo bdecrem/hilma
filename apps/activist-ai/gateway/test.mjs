@@ -247,6 +247,36 @@ test('streaming callers get a well-formed stream; text beside tool calls is drop
   await g.stop()
 })
 
+test('a slow reply opens the stream early and keeps it alive; a failure after that is an error event (Dec 7)', async () => {
+  const up = await fakeUpstream()
+  const g = await gateway({ ...baseEnv(up.url), GATEWAY_STREAM_HOLD_MS: '200', GATEWAY_STREAM_KEEPALIVE_MS: '100' })
+  const body = (cmd) => JSON.stringify(chat(cmd, 'general', { stream: true, stream_options: { include_usage: true } }))
+  // headers arrive at the hold time, long before the reply (opencode gives up after 300 s without them)
+  const t0 = Date.now()
+  const res = await fetch(g.url + '/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${T.a}`, 'Content-Type': 'application/json' }, body: body({ delay: 1200, reply: 'late but whole' }) })
+  const headersAt = Date.now() - t0
+  assert.equal(res.status, 200)
+  assert.match(res.headers.get('content-type'), /text\/event-stream/)
+  assert.ok(headersAt >= 150 && headersAt < 900, `headers after ${headersAt} ms`)
+  const text = await res.text()
+  assert.ok((text.match(/^: the model is still writing$/gm) || []).length >= 3, 'keep-alive comment lines while the model writes')
+  assert.ok(text.includes('"content":"late but whole"') && text.includes('"usage"') && text.trimEnd().endsWith('data: [DONE]'))
+  // a quick reply and a quick failure are answered as before, with their own status
+  const quick = await call(g, T.a, chat({ reply: 'fast' }, 'general', { stream: true }))
+  assert.equal(quick.status, 200)
+  assert.ok(!quick.text.includes('still writing'))
+  const quickFail = await call(g, T.a, chat({ status: 400 }, 'general', { stream: true })) // a 400 is not retried
+  assert.ok(quickFail.status >= 400 && quickFail.json?.error?.message, `quick failure ${quickFail.status}`)
+  // a failure after the stream is open: an error event, and the stream ends
+  const late = await call(g, T.a, chat({ delay: 600, status: 400 }, 'general', { stream: true }))
+  assert.equal(late.status, 200)
+  assert.match(late.text, /^data: \{"error":\{"message":"the model server rejected the request"/m)
+  assert.ok(!late.text.includes('[DONE]') && !late.text.includes('"choices"'))
+  const held = await waitFor(() => { const l = g.logs(); return l.length >= 4 ? l : null })
+  assert.deepEqual(held.map((l) => [l.status === 200, l.held ?? 0]), [[true, 1], [true, 0], [false, 0], [false, 1]])
+  await g.stop()
+})
+
 // ---------------------------------------------------------------- body cap
 
 test('an oversize body is refused before it is read whole', async () => {
@@ -2785,6 +2815,86 @@ test('published change: a change to a page this conversation published is not a 
     await waitFor(() => g.logs().find((l) => l.published_change === 1), 3000, 'the log line says the note was added')
     await call(g, T.a, { model: 'general', max_tokens: 400, messages: ask('publish it again') })
     assert.doesNotMatch(up.st.seen.at(-1).system ?? '', /not public yet/)
+  } finally {
+    await g.stop()
+  }
+})
+
+test('pages (AI in pages Ola builds): general only, no tools, thinking none, short replies; only when no person is in flight, stopped when one comes, one at a time, a short wait then busy', async () => {
+  const up = await fakeUpstream()
+  const P = tok()
+  const g = await gateway({ ...baseEnv(up.url), GATEWAY_TOKENS: `a:${T.a},b:${T.b},pages:${P}`, GATEWAY_MAX_INFLIGHT: '4', GATEWAY_PAGES_WAIT_MS: '800', GATEWAY_PAGES_MAX_TOKENS: '600', GATEWAY_PAGES_QUEUED: '2' })
+  try {
+    // A call answers: the model is general, the reply is capped, thinking at none, no tools reach it.
+    const r = await call(g, P, chat({ reply: 'A short summary.' }, 'general', { max_tokens: 5000, reasoning: { effort: 'high' } }))
+    assert.equal(r.status, 200)
+    assert.equal(r.json.choices[0].message.content, 'A short summary.')
+    const seen = up.st.seen.at(-1)
+    assert.equal(seen.maxTokens, 600)
+    assert.equal(seen.effort, 'none')
+    assert.ok(!seen.keys.includes('reasoning') && !seen.keys.includes('tools'))
+    assert.equal((await call(g, P, chat({}, 'fast'))).status, 400, 'a page may ask only for general')
+    assert.equal((await call(g, P, chat({}, 'general', { tools: [{ type: 'function', function: { name: 'x', parameters: { type: 'object' } } }] }))).status, 400, 'no tools from a page')
+    assert.equal((await call(g, P, null, { path: '/v1/usage', method: 'GET' })).status, 403, 'the chat route only')
+    assert.equal((await call(g, P, chat({ reply: 'x'.repeat(70 * 1024) }))).status, 413, 'a small body')
+
+    // The model server answers one at a time: a page call waits while a person's request is in flight,
+    // and a person who comes while it waits still goes first.
+    const slow = (tag, ms) => chat({ tag, delay: ms })
+    const n0 = up.st.seen.length
+    const p1 = call(g, T.a, slow('person1', 500))
+    await waitFor(() => up.st.seen.length === n0 + 1, 3000, 'a person upstream')
+    const pg = call(g, P, slow('page1', 10))
+    await sleep(150)
+    assert.equal(up.st.seen.length, n0 + 1, 'the page waits while a person is in flight')
+    const p2 = call(g, T.b, slow('person2', 10))
+    await waitFor(() => up.st.seen.some((s) => s.tag === 'person2'), 3000, 'the second person upstream')
+    assert.ok(!up.st.seen.some((s) => s.tag === 'page1'), 'the person was served first')
+    assert.deepEqual([(await p1).status, (await p2).status], [200, 200])
+    assert.equal((await pg).status, 200, 'then the page call answers')
+    const order = up.st.seen.slice(n0).map((s) => s.tag)
+    assert.deepEqual(order, ['person1', 'person2', 'page1'])
+
+    // A person who comes while a page call runs stops it: the person is served at once, the page hears busy.
+    const n1 = up.st.seen.length
+    const cancelledBefore = up.st.cancelled
+    const long = call(g, P, slow('pageLong', 3000))
+    await waitFor(() => up.st.seen.length === n1 + 1, 3000, 'the page call upstream')
+    const t0 = Date.now()
+    const p3 = await call(g, T.a, slow('person3', 10))
+    assert.equal(p3.status, 200)
+    assert.ok(Date.now() - t0 < 1500, `the person waited ${Date.now() - t0} ms`)
+    const stopped = await long
+    assert.equal(stopped.status, 503, 'the stopped page call hears busy')
+    assert.equal(stopped.headers.get('retry-after'), '30')
+    await waitFor(() => up.st.cancelled > cancelledBefore, 3000, 'the model server told to stop the page call')
+
+    // One page call at a time, and busy after the short wait.
+    const n2 = up.st.seen.length
+    const a = call(g, P, slow('pageA', 1200))
+    await waitFor(() => up.st.seen.length === n2 + 1, 3000, 'the first page call upstream')
+    const busy = await call(g, P, slow('pageB', 10))
+    assert.equal(busy.status, 503, 'the second page call waited its short wait and got busy')
+    assert.equal((await a).status, 200)
+    assert.ok(!up.st.seen.some((s) => s.tag === 'pageB'))
+    await waitFor(() => g.logs().filter((l) => l.caller === 'pages' && l.route === 'chat').length >= 8, 3000, 'the page log lines')
+    assert.ok(g.logs().filter((l) => l.caller === 'pages' && l.status === 200).every((l) => l.lane === 'page'))
+    assert.ok(g.logs().some((l) => l.caller === 'pages' && l.preempted === 1 && l.status === 503))
+  } finally {
+    await g.stop()
+  }
+})
+
+test('pages (web search in pages Ola builds): the pages caller searches with no grant; no downloads, no lookups', async () => {
+  const P = tok()
+  const { g, brave } = await webGateway({}, `,pages:${P}`)
+  try {
+    const r = await webCall(g, P, 'search', { q: 'made-up rivers news', count: 3 })
+    assert.equal(r.status, 200)
+    assert.equal(r.json.results[0].url, 'https://www.example.org/a')
+    assert.equal(new URL(brave.st.seen.at(-1).url, 'http://x').searchParams.get('q'), 'made-up rivers news')
+    assert.equal((await webCall(g, P, 'fetch', { url: 'https://good.test/a' })).status, 403, 'no downloads for pages')
+    assert.equal((await webCall(g, P, 'lookup', { q: '10.1000/x' })).status, 403, 'no lookups for pages')
   } finally {
     await g.stop()
   }

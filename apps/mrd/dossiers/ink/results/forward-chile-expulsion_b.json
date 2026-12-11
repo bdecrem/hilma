@@ -1,0 +1,449 @@
+{
+ "name": "forward-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No documented shift in implementation; no practice evidence of any affirmative advise-before-expulsion duty.",
+   "provisions": [
+    {
+     "instrument": "Ley 21325 de Migración y Extranjería",
+     "article": "Art. 99",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20430 de Protección a Refugiados",
+     "article": "Arts. 4, 6, 26, 29",
+     "enacted": "2010-04-15",
+     "history_read": "amending_acts",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (Modifica la ley Nº 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley Nº 21.325, en relación con la medida de reconducción o devolución inmediata de personas extranjeras que ingresen de forma irregular al territorio nacional)",
+     "article": "Ley 20.430 Arts. 2, 3, 6, 26, 28 Bis, 28 Ter, 29; Ley 21.325 Art. 131 inciso 2",
+     "kind": "amended",
+     "what_changed": "Border authority at entry must inform those who express intent to seek asylum of requirements/plazos; refugees (new Art. 28 bis) get a 90-day initial stage with no-devolución protection; new Art. 29 requires detailed information on steps and UNHCR contact. It adds asylum-procedure information rights but does not create a duty to advise persons of asylum availability before expulsion or prevention of entry.",
+     "passage": "Al ingresar al territorio nacional, los extranjeros deberán informar a la autoridad contralora de frontera sobre su intención de solicitar refugio en Chile, en cuyo caso serán trasladados a la dependencia más cercana de la Policía de Investigaciones para llevar a cabo un registro biométrico o cualquier otra tecnología que permita la identificación de datos que se encuentre vigente, y se les informará sobre los requisitos y plazos que contempla el procedimiento conducente al reconocimiento de la condición de refugiado.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Cuenta Pública Participativa SERMIG 2025 / Informe Final Gestión 2022-2026 SERMIG",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/10/Cuenta-Publica-Participativa-SERMIG-2025.pdf",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "2024 text read from Ley 21.655 and the LeyChile consolidated text; the pre-2024 Art. 26/29 text of Ley 20.430 was reconstructed from Ley 21.655's passage of the amendments; no pre-2024 consolidated text was read.",
+   "sources_opened": [
+    {
+     "title": "Ley 21655 (D.O. 2024-02-20)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169"
+    },
+    {
+     "title": "Ley 21325 (current)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 20430 (current)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    }
+   ],
+   "starting_answer_concern": "The starting 'No' is consistent with the text as it stands today - no duty to advise of asylum availability before expulsion/prevention of entry exists. However, reviewers should note Ley 20.430 (2010) arts. 4-5 protect asylum seekers/refugees from refoulement and from expulsion except exceptionally, and Ley 21.655 (2024) (Art. 26/29) informs asylum seekers at the border of procedure requirements and plazos once they declare intent; this narrows but does not close the gap.",
+   "confidence": "medium",
+   "notes": "q55: Ley 21325 Art. 99 unchanged; Ley 20.430 arts. 26/29 amended by Ley 21.655 on 20-02-2024. Implementation unchanged."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No shift; rating remains Does Not Apply.",
+   "provisions": [
+    {
+     "instrument": "Ley 20430 de Protección a Refugiados",
+     "article": "Art. 4",
+     "enacted": "2010-04-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21325 de Migración y Extranjería",
+     "article": "Art. 97",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20430 de Protección a Refugiados",
+     "article": "Art. 5",
+     "enacted": "2010-04-15",
+     "history_read": "amending_acts",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 20.430 arts. 2, 3, 6, 26, 28 bis, 29, 32, 33",
+     "kind": "amended",
+     "what_changed": "Refugees/asylum seekers get a 90-day initial stage with no-devolución protection (Art. 4) and detailed-information duties; the chain-refoulement/no-frontier-expulsion rule (Art. 4) is unchanged.",
+     "passage": "Durante esta etapa inicial se dará cumplimiento al principio de no devolución, de conformidad con lo dispuesto en el artículo 4°.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CNN Chile - Crisis migratoria: Radiografía a los mecanismos de expulsión y cómo son ejecutados",
+     "url": "https://www.cnnchile.com/pais/migracion-chile-mecanismos-expulsion/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 4 of Ley 20.430 unchanged in the window (no bracket markings in consolidated text); the 2023 text is reconstructed, not read. Art. 5 read from the 2023-01-01 source file (showing no changes to the chain-refoulement rule).",
+   "sources_opened": [
+    {
+     "title": "Ley 20430 (current)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 21325 (current)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169"
+    }
+   ],
+   "starting_answer_concern": "The starting 'No' is consistent with the law as it stands today, but reviewers should know Ley 20.430 art. 4 (2010) does enshrine a chain-refoulement-style ban for asylum seekers and refugees (no expulsion to frontiers where safety is at risk) - a partial protection the MRD starting answer does not cite. The question's frame (all migrants) and the starting answer are nonetheless defensible.",
+   "confidence": "medium",
+   "notes": "q57: Ley 20.430 art. 4 (chain-refoulement-like protection, 2010) unchanged in window; starting 'No' kept."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "Notification methods improved (Ley 21.589), custody cap extended (Ley 21.590) - a modest expansion of legal bases, not a worsening of legal-judgment protection. Execution numbers rose over the window; legal challenge and judicial review proliferated (3.738 expulsions blocked in 2026).",
+   "provisions": [
+    {
+     "instrument": "Ley 21325 de Migración y Extranjería",
+     "article": "Arts. 126-136",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590 (Modifica la ley N°21.325, para ampliar el plazo de privación de libertad para la materialización de las expulsiones administrativas)",
+     "article": "Art. 134 inciso final",
+     "kind": "amended",
+     "what_changed": "Maximum custody pending execution of an expulsion extended from 48 hours to 5 days ('cinco días corridos').",
+     "passage": "Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión \"cuarenta y ocho horas\" por la frase \"cinco días corridos\".",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589 (Modifica la ley Nº 21.325... agregar formas alternativas de notificación...)",
+     "article": "Arts. 5, 132, 132 bis, 147, 166",
+     "kind": "amended",
+     "what_changed": "Art. 132 notifications: person must be notified personally or by carta certificada (previously under art. 147); new electronic notification alternatives; new Art. 132 bis (PDI initiates the procedure for art. 32 N°3 cases); Art. 147 fallback notifications; Art. 5 new incisos (apercepción, electronic notify); Art. 166 new N°5.",
+     "passage": "En el artículo 132: a) En el inciso único, que pasa a ser inciso primero: i. Sustitúyese la frase \"en conformidad al artículo 147 y\" por la siguiente: \"personalmente o por carta certificada dirigida al último domicilio registrado en el Servicio o en la Policía de Investigaciones de Chile, salvo que éste hubiere registrado, ante cualquiera de ellas, un correo electrónico para su notificación. Efectuada dicha notificación\"",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1195178"
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (Modifica la ley Nº 20.430... y la ley Nº 21.325, en relación con la medida de reconducción...)",
+     "article": "Art. 131 inciso 2",
+     "kind": "amended",
+     "what_changed": "Art. 131 (immediate reconducción): catches those who enter eluding control even after entry; added 'y de su registro' (registration); extension of provisory prohibition from 6 months to 1 year (prohibición provisoria); added 'intentando ingresar o habiendo ingresado'.",
+     "passage": "Modifícase el inciso segundo del artículo 131 de la ley Nº 21.325, de Migración y Extranjería, del siguiente modo: a) Reemplázase la expresión \"intentando ingresar\" por \"intentando ingresar o habiendo ingresado\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CNN Chile - Crisis migratoria: Radiografía a los mecanismos de expulsión y cómo son ejecutados",
+     "url": "https://www.cnnchile.com/pais/migracion-chile-mecanismos-expulsion/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "El Buho - ¿Chile ha expulsado cerca de un millón de extranjeros...?",
+     "url": "https://elbuho.pe/2026/10/chile-ha-expulsado-cerca-de-un-millon-de-extranjeros-como-afirmo-lourdes-alcorta/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "SERMIG Cuenta Pública Participativa 2025",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/10/Cuenta-Publica-Participativa-SERMIG-2025.pdf",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Versioned history read via LeyChile on the consolidated text and from the amending acts (Ley 21.589, 21.590, 21.655, 21.610). Ley 21.610 (22.09.2023) modifies Arts. 100-101 (API/PNR) and was not re-checked in detail - it does not touch expulsion grounds.",
+   "sources_opened": [
+    {
+     "title": "Ley 21325 (2023-01-01 version, Título VIII)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01&idParte=10221418"
+    },
+    {
+     "title": "Ley 21325 (current, Título VIII)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221418"
+    },
+    {
+     "title": "Ley 21589",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1195178"
+    },
+    {
+     "title": "Ley 21590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Ley 21655",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169"
+    }
+   ],
+   "starting_answer_concern": "None per se: answer Yes held in both years; the implementation rating 'Usually; Effectively Always' was kept, though the 2026 statistics (larger numbers of expulsions and 3.738 judicial blocking) qualify it as 'Usually' rather than 'Effectively Always'.",
+   "confidence": "high",
+   "notes": "q59: Arts. 126-136 retained as legal bases; notification/custody amendments (no substance change to lawfulness of expulsion)."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "Expulsions increased while Art. 141 review proliferated; in both years the mechanism functions (10-day defense, Art. 132; judicial review with suspension effect, Art. 141) but the court system frequently suspends execution - implementation is Usually for both periods.",
+   "provisions": [
+    {
+     "instrument": "Ley 21325 de Migración y Extranjería",
+     "article": "Art. 132",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 21325 de Migración y Extranjería",
+     "article": "Art. 141",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589",
+     "article": "Art. 132",
+     "kind": "amended",
+     "what_changed": "Art. 132 notifications: replaced 'en conformidad al artículo 147 y' with 'personalmente o por carta certificada dirigida al último domicilio registrado... salvo que éste hubiere registrado... un correo electrónico' plus electronic notification rule; old 10-day defense period (after notification) unchanged.",
+     "passage": "En el artículo 132: a) ... Sustitúyese la frase \"en conformidad al artículo 147 y\" por la siguiente: \"personalmente o por carta certificada dirigida al último domicilio registrado en el Servicio o en la Policía de Investigaciones de Chile, salvo que éste hubiere registrado, ante cualquiera de ellas, un correo electrónico para su notificación. Efectuada dicha notificación\"",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1195178"
+    },
+    {
+     "date": "2023-08-18",
+     "instrument": "Ley 21.589",
+     "article": "Art. 132 bis (new)",
+     "kind": "amended",
+     "what_changed": "New Art. 132 bis: for Art. 32 N°3 cases, the PDI (not SERMIG) initiates and notifies the expulsion procedure at the time of denunciation.",
+     "passage": "Agrégase el siguiente artículo 132 bis: \"Artículo 132 bis.- En el caso de extranjeros que se encuentren en la causal del numeral 3 del artículo 32, la circunstancia de dar inicio al procedimiento establecido en el artículo anterior, consistente en la emisión del respectivo acto administrativo y su posterior notificación, deberá ser realizada por la Policía de Investigaciones de Chile al momento de efectuarse la respectiva denuncia, sin perjuicio de las facultades del Servicio Nacional de Migraciones.\"",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1195178"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "CNN Chile - Servicio de Migraciones alerta por 'limbo migratorio' tras frenarse más de 3 mil expulsiones en tribunales",
+     "url": "https://www.cnnchile.com/pais/servicio-de-migraciones-alerta-por-limbo-migratorio-tras-frenarse-mas-de-3-mil-expulsiones-en-tribunales/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "El Buho - ¿Chile ha expulsado cerca de un millón de extranjeros...?",
+     "url": "https://elbuho.pe/2026/10/chile-ha-expulsado-cerca-de-un-millon-de-extranjeros-como-afirmo-lourdes-alcorta/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 141 read both as 2023-01-01 (identical to current) and current; Art. 132 version history read via leychile (Ley 21.589) and Ley 21.589 act. No 2023-01-01 consolidated text for Art. 141 was re-read; reconstructed from the 2023-01-01 version file.",
+   "sources_opened": [
+    {
+     "title": "Ley 21325 (2023-01-01 version, Título VIII and X)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01&idParte=10221418"
+    },
+    {
+     "title": "Ley 21325 (current)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Ley 21589",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1195178"
+    }
+   ],
+   "starting_answer_concern": "No concern on protection: yes in both periods. Implementation rating kept at starting 'Usually; Effectively Always', although 2026 practice (wide judicial suspension) suggests 'Usually' without 'Effectively Always'.",
+   "confidence": "high",
+   "notes": "q61: Art. 132 and 141 kept in substance; notifications amended Aug 2023; Art. 141 unchanged."
+  }
+ },
+ "meta": {
+  "turns": 35,
+  "calls": 33,
+  "searches": 13,
+  "reads": 20,
+  "out_tokens": 22559,
+  "peak_context": 64657,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 351
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 132 BIS | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221418&idVersion=2024-02-20",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136 | Artículo 141"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221418",
+   "find": "Artículo 126 | Artículo 127 | Artículo 128 | Artículo 129 | Artículo 130 | Artículo 131 | Artículo 132 | Artículo 133 | Artículo 134 | Artículo 135 | Artículo 136"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&t=versiones",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169",
+   "find": "Artículo 2º | artículo 99 | artículo 131 | reconducción | no devolución"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1191295",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1195178",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221418",
+   "find": "Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142 | Artículo 5.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2023-01-01&idParte=10221418",
+   "find": "Artículo 131 | Artículo 132 | Artículo 134 | Artículo 141"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260",
+   "find": "Artículo 4 | Artículo 26 | Artículo 28 bis | Artículo 29 | Artículo 41"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "no devolución | no devolución | No devolución | devolver | rechaze"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "prohibición de rechazo en frontera"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2023-01-01",
+   "find": "Artículo 26 | Artículo 29 | Artículo 26 y 29"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 26.- | Artículo 29.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2023-01-01",
+   "find": "solicitar | presentarse | solicitud deberá ser presentada"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/10/Cuenta-Publica-Participativa-SERMIG-2025.pdf",
+   "find": "expulsión | expulsión administrativa | recurso judicial | 141 | defensoría | asistencia judicial"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Migración y Extranjería Chile versiones modificaciones artículos 120-141",
+  "\"Artículo 126\" \"Ley 21325\" expulsión Chile texto",
+  "Ley 21325 modificaciones 2023 2024 2025 \"artículo 132\" OR \"expulsión\" ley",
+  "Ley 21.655 Chile reconducción fecha publicación entrada en vigencia",
+  "Ley 21.589 Chile 18 agosto 2023 migración",
+  "site:bcn.cl Ley 21589",
+  "bcn.cl Ley 21590",
+  "Ley 21.325 versiones 2024 2025 modificaciones \"artículo 132\" OR \"artículo 131\" OR \"artículo 141\"",
+  "bcn.cl Ley 20430 artículos 4 26 28 29",
+  "Ley 20.430 artículo 26 \"presentación de la solicitud\" antes de 2024 texto",
+  "Chile expulsiones administrativas 2023 2024 2025 Servicio Nacional de Migraciones cifras",
+  "SERMIG 2024 expulsiones administrativas judicial review Corte de Apelaciones reclamo",
+  "\"Ley 21.325\" expulsiones 2024 2025 SERMIG cuántos revocaciones recursos reclamación judicial"
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "name": "back2000-argentina-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 25.871 (and its arts. 6–8) was not in force on 1 Jan 2000; the only protection is the ICESCR/CAT-wise constitutional route: Ley 23.313 (1986) approved the ICESCR, and Constitution art. 75 inc. 22 (1994) gives it constitutional rank; art. 12 assures health care to 'every person'. No 2000-era practice is documented; Ley 22.439 (1981) contains no health-access provision. Rate from thin evidence; confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 25.871 entered into force 21 Jan 2004 (arts. 6 and 8 binding; confirmed by annotations showing no amendment until 366/2025) — in force since 2000-01-01 without touching arts. 6/8; Ley 22.439 was repealed by art. 124. Still no practice evidence from that moment; the UPR-2012/2010-2015 evidence below is not yet seen as documented practice."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 art. 6 (equal access incl. health) and art. 8 (health/assist/healthcare for all foreigners, any status) in force; Decreto 616/2010 (BO 6-05-2010) regulated the law without touching the arts. 2012 UPR response indicates programs to remove barriers for migrant women to access health care 'reproductive and sexual rights' — practice, around 2010-2015, weakly documented for irregular migrants."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, for all visa types (including irregular migrants)",
+     "implementation": "Sometimes; Usually",
+     "basis": "No amendment to arts. 6/8 2004-2017 (DNU 70/2017, Jan 2017, left arts. 6/8 untouched). 2012 UPR-2014 practice and IOM 2019 'Acceso a servicios sociales' show guaranteed but often impeded access; 2020 starting evidence (UPR) remains the best in-window reference. Practice evidence is thin and mostly non-specific; confidence medium."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 (Ley de Migraciones)",
+     "article": "Art. 6",
+     "role": "cited",
+     "in_force": "2004-01-21 to present",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871 (Ley de Migraciones)",
+     "article": "Art. 8",
+     "role": "cited",
+     "in_force": "2004-01-21 to present",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Constitución Nacional",
+     "article": "Art. 75 inc. 22",
+     "role": "cited",
+     "in_force": "1994-12-24 to present",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Pacto Internacional de Derechos Económicos, Sociales y Culturales (vía Ley 23.313)",
+     "article": "Art. 12",
+     "role": "cited",
+     "in_force": "1986-05-13 to present",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (Ley Videla)",
+     "article": "Not cited; no health-access provision",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Ley General de Migraciones y su Adaptación)",
+     "article": "Arts. 6, 8",
+     "kind": "enacted",
+     "what_changed": "Art. 6: equal access incl. health for persons in each category; art. 8: no denial of health/assist/healthcare to any foreigner, any status. Both provisions unchanged 2004-2020 (no amendment until Decreto 366/2025, outside the window).",
+     "passage": "ARTICULO 8° — No podrá negársele o restringírsele en ningún caso, el acceso al derecho a la salud, la asistencia social o atención sanitaria a todos los extranjeros que lo requieran, cualquiera sea su situación migratoria.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (art. 124)",
+     "article": "Art. 124",
+     "kind": "repealed",
+     "what_changed": "Repealed Ley 22.439 (1981), including its lack of health-access provision, effective on publication in the Boletín Oficial (21/1/2004).",
+     "passage": "Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación en el Boletín Oficial",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "Arts. 20, 62, 63, 74 bis, 82 (not arts. 6/8)",
+     "kind": "amended",
+     "what_changed": "Amends Ley 25.871 (expulsion, detention, summary procedure); leaves the health/housing scope of arts. 6/8 and 8 unchanged for all dates 2000-2020.",
+     "passage": "ARTÍCULO 2° — Sustitúyese el artículo 20 de la Ley N° 25.871 y su modificatoria por el siguiente: 'ARTÍCULO 20.- Los extranjeros serán admitidos para ingresar y permanecer en el país en las categorías de “residentes...",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    }
+   ],
+   "repealed_search": "Ley 22.439 (1981) contains no health-access provision (its arts. 1-27 cover admisión/expulsar/asilo/trabajo; health not addressed) — checked the full text; its repeal by Ley 25.871 art. 124 (2004) is the relevant change. No other instrument was repealed that provided this protection; Ley 25.871 arts. 6/8 were never repealed in the window (only narrowed by Decreto 366/2025 in May 2025, outside the window).",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "UPR response (2012) — Argentina, Human Rights Council 2012 Universal Periodic Review",
+     "url": "https://www.ohchr.org/SP/HRBodies/UPR/Pages/Sessions.aspx?LangID=E&Session=9",
+     "year": 2012,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "IOM Argentina — Estudio sobre acceso a servicios sociales de las personas migrantes en la República Argentina (2019)",
+     "url": "https://argentina.iom.int/es/resources/estudio-sobre-acceso-servicios-sociales-de-las-personas-migrantes-en-la-republica-argentina",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Arts. 6 and 8 of Ley 25.871: text in force 2004-2025 (original; no amendment until Decreto 366/2025, which narrowed art. 8 to emergency-only access after the window). ICESCR: approval by Ley 23.313 (1986, B.O. 13-05-1986), constitutional rank from the 1994 reform. Ley 22.439 (1981) read in full; no health provision. DNU 70/2017 (30-01-2017) amendment of other arts. without touching arts. 6/8; confirmed via Boletín Oficial. Implementation thin before 2010; 2012 UPR and IOM 2019 give the best practice evidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 — Texto actualizado",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Decreto 366/2025 — Boletín Oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Ley 22.439 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 23.313 — Pactos Internacionales (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23313-23782/texto"
+    },
+    {
+     "title": "Decreto DNU 70/2017 — Boletín Oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    },
+    {
+     "title": "Constitución Nacional — texto",
+     "url": "https://sherloc.unodc.org/cld/en/legislation/arg/constitucion_de_la_nacion_de_argentina/primera_parte_-_capitulo_primero/constitucion_de_la_nacion_de_argentina_.html"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "No binding court ruling on this right found in the period (CSJN not located). The 2026-current narrowed art. 8 (emergency-only) post-dates the window and must not be used. The MRD's 2020 rating 'Usually' is in keeping with the UPR/IOM evidence but is higher than what is documented before 2010."
+  },
+  "q123": {
+   "question_id": 123,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 (housing-relevant art. 6 and its whole-act regime) not yet in force; Constitution art. 14 bis (1994) guarantees 'el acceso a una vivienda digna' to workers (+ art. 20 electoral rights for foreigners, art. 14 of workers); Ley 24.464 (1995) creates the Sistema Federal de la Vivienda for 'la población de recursos insuficientes' with no nationality restriction; Ley 22.439 (1981) silent. Thin evidence; MRD's own 2020 note (local exclusions) and no documented practice of that year — rate Rarely, confidence low."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 (21-01-2004) now covers 'bienes públicos' and 'servicios sociales' in art. 6 (equal access for inmigrantes and their familias, per original text) — housing included; Ley 24.464 unchanged. Still no housing-specific practice for migrants; local exclusions documented by MRD (2023) and by the 2022 Informe Migrantes y Vivienda (RID UNRN) post-window."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "Arts. 6 of Ley 25.871, 14 bis and 24.464 unchanged 2004-2020 (Ley 26.182, 2006, only amends art. 12 inc. e of Ley 24.464, the discapacidad cupo; DNU 70/2017 does not modify the housing aspects). No housing-specific migrant practice documented in this window."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+     "implementation": "Rarely",
+     "basis": "No changes 2006-2020; art. 14 bis unchanged; Decreto 616/2010 regulates Ley 25.871 without touching housing. MRD's 2020 implementation rating 'Rarely' rests on local exclusions (some programs require Argentine/naturalized citizenship or permanent residency); 2022 report documents ongoing exclusions in the pandemic-era — practice consistent with 'Rarely'."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional — Art. 14 bis",
+     "article": "Art. 14 bis",
+     "role": "cited",
+     "in_force": "1994-12-24 to present",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871 (Ley de Migraciones)",
+     "article": "Art. 6",
+     "role": "cited",
+     "in_force": "2004-01-21 to present",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 24.464 (Sistema Federal de la Vivienda)",
+     "article": "Art. 1; arts. 11-13 (Sistema Federal de la Vivienda); art. 12 inc. e",
+     "role": "cited",
+     "in_force": "1995-04-04 to present",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (Ley Videla)",
+     "article": "Not cited; no housing guarantee",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Ley General de Migraciones)",
+     "article": "Arts. 6",
+     "kind": "enacted",
+     "what_changed": "Adds equal access incl. 'servicios sociales, bienes públicos, salud' (incl. housing/public goods) for inmigrantes and their familias — broadens the constitutional 14 bis basis; the specific housing-relevant provision is not articulated.",
+     "passage": "ARTICULO 6° — El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (art. 124)",
+     "article": "Art. 124",
+     "kind": "repealed",
+     "what_changed": "Repealed Ley 22.439 (1981) including any housing-related provisions (none for migrants).",
+     "passage": "Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación en el Boletín Oficial",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "date": "2006-12-20",
+     "instrument": "Ley 26.182",
+     "article": "Art. 12 inc. e of Ley 24.464",
+     "kind": "amended",
+     "what_changed": "Replaces art. 12 inc. e of Ley 24.464 (discapacidad cupo); does not touch the housing-access scope; confirms Ley 24.464 remains in force unchanged in housing terms for migrants.",
+     "passage": "(Inciso e) sustituido por art. 1° de la Ley N° 26.182 B.O. 20/12/2006)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16331/actualizacion"
+    }
+   ],
+   "repealed_search": "Ley 22.439 (1981) — checked in full (arts. 1-27): no housing provision; its repeal by Ley 25.871 art. 124 (2004) is the relevant change. Ley 24.464 (1995): no repeal and no nationality clause found; only Ley 26.182's 2006 amendment of art. 12 inc. e (disability cupo) — no protection was lost. Constitution art. 14 bis unchanged 2000-2020. No repeal of housing protection in the window; nothing provided before 2000 other than Ley 24.464 and Constitution art. 14 bis, both still in force.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Garay & Alava, Informe Migrantes y Vivienda (RID UNRN, 2022)",
+     "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/9496/1/2022%20INFORME%20MIGRANTES%20Y%20VIVIENDA.pdf",
+     "year": 2022,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "MRD 2023-coding note (local exclusions) — cited in starting answer evidence",
+     "url": "https://www.migraciones.gob.ar",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 25.871 arts 6 (housing-relevant) unchanged 2004-2025 (only Decreto 366/2025, post-window, replaced it). Ley 24.464 unchanged in housing terms (2006 amendment only to art. 12 inc. e). Ley 22.439 (1981) checked — no housing guarantee; repealed by art. 124. Constitution arts. 14 and 20 read via WIPO Lex/UNAK. Practice is thin: local exclusions through the 2020 window documented by MRD (2023 note) and by the 2022 RID UNRN report (post-window).",
+   "sources_opened": [
+    {
+     "title": "Constitución Nacional — texto (UNAK)",
+     "url": "https://sherloc.unodc.org/cld/en/legislation/arg/constitucion_de_la_nacion_de_argentina/primera_parte_-_capitulo_primero/constitucion_de_la_nacion_de_argentina_.html"
+    },
+    {
+     "title": "Ley 25.871 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 — Texto actualizado",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Ley 22.439 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 24.464 — Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24464-16331/texto"
+    },
+    {
+     "title": "Ley 24.464 — Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16331/actualizacion"
+    },
+    {
+     "title": "Ley 23.313 — Pactos Internacionales",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23313-23782/texto"
+    },
+    {
+     "title": "Decreto DNU 70/2017 — Boletín Oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Implementation rests mostly on MRD's 2020 rating and the 2022 RID UNRN report (post-window); the constitutional basis (art. 14 bis, worker-centered) leaves irregular migrants outside the worker-based protection, consistent with the MRD's 'Yes, but only for certain visa types' and Rarely rating. No binding ruling on housing for migrants found in the window."
+  }
+ },
+ "meta": {
+  "turns": 24,
+  "calls": 30,
+  "searches": 15,
+  "reads": 15,
+  "out_tokens": 25580,
+  "peak_context": 48522,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 661
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6|ARTICULO 8|ARTÍCULO 6|ARTÍCULO 8|salud"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "ARTICULO|salud|familia|vivienda"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTÍCULO 6|ARTÍCULO 8|ARTICULO 6|ARTICULO 8"
+  },
+  {
+   "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_70-2017.pdf",
+   "find": "artículo 8|ARTICULO 8|salud|emergencia"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+   "find": "artículo 8|ARTÍCULO 8|salud|emergencia"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 1|ARTÍCULO 2|ARTÍCULO 3|ARTÍCULO 4"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "Sustitúyese el artículo 6|Sustitúyese el artículo 8|Sustitúyese el artículo 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/constitucion-nacional",
+   "find": "14 bis|14Bis|vivienda"
+  },
+  {
+   "url": "https://abc.gob.ar/secretarias/sites/default/files/2021-08/Constitucion%20Nacional.pdf",
+   "find": "Art. 16|Artículo 16|Art. 14 bis|Artículo 14 bis|Artículo 20|Artículo 75"
+  },
+  {
+   "url": "https://sherloc.unodc.org/cld/en/legislation/arg/constitucion_de_la_nacion_de_argentina/primera_parte_-_capitulo_primero/constitucion_de_la_nacion_de_argentina_.html",
+   "find": "Artículo 75|Artículo 20|vivienda"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24464-16331/texto",
+   "find": "nacionalidad|ciudadania|extranjero|residente|ARTICULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16331/actualizacion",
+   "find": "modific|derog|abarca|Nacional|fonavi|FONAVI"
+  },
+  {
+   "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2019-acceso-a-serv-sociales_version-digital.pdf",
+   "find": "salud|vivienda|ciudadania|requisito"
+  },
+  {
+   "url": "https://rid.unrn.edu.ar/bitstream/20.500.12049/9496/1/2022%20INFORME%20MIGRANTES%20Y%20VIVIENDA.pdf",
+   "find": "requisito|ciudadania|extranjero|regular|vivienda"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23313-23782/texto",
+   "find": "Sanción|BO|ARTICULO"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina texto actualizado art 6 art 8 salud infoleg",
+  "Argentina Ley 22.439 migraciones 1981 texto art 6",
+  "DNU 70/2017 Ley 25.871 modificaciones artículo 6",
+  "texto original Ley 25871 \"ARTICULO 8°\" salud",
+  "Constitución Argentina artículo 14 bis texto vivienda salud trabajadores",
+  "Constitution Argentina art 16 \"derechos civiles\" foreigners \"habitant\" text",
+  "Ley 24.464 Argentina vivienda texto art 1 histórica",
+  "art 75 inc 22 Argentina tratados con jerarquía constitucional texto ICESCR Pacto Internacional Derechos Económicos Sociales Culturales",
+  "Argentina migrantes irregulares acceso salud servicios públicos informe",
+  "Argentina hogaños local housing irregular migrants citizenship requirement",
+  "cadena nacional vivienda migrantes Argentina requisito naturalización ciudadano",
+  "Argentina housing plan irregular migrants exclusión ciudadanía informe",
+  "Argentina UNHCR OIM 2019 acceso servicios sociales salud vivienda migrantes informe",
+  "Argentina ratificó Pacto Internacional de Derechos Económicos Sociales y Culturales fecha 1979",
+  "Decreto 616/2010 Ley 25.871 reglamentación fecha publicación"
+ ]
+}

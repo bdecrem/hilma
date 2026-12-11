@@ -1,0 +1,413 @@
+{
+ "name": "forward-chile-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_then_now": "By 1 January 2023 Chile provided appeal of legality, conditions and length of detention through amparo (Constitución art. 21, CPP arts 95 and 132) and migration-specific detention limited to 48 hours under Ley 21.325 art. 134. In 2023 Ley 21.590 (published 2023-08-07) extended administrative expulsion detention to 5 days, and in 2024 Ley 21.694 (published 2024-09-04) extended police detention to up to 5 days for foreign nationals whose criminal records are unknown. Amparo recours were still granted (e.g., 2025 rulings on detention of a foreigner by lack of RUN provisorio) but the longer detention periods and reported gaps in judicial control of expulsion detention (El País, Aug. 2026) mean the appeal is effectively more nominal in 2026. This is law/practice at medium confidence; evidence covers expulsion/migration detention and criminal detention jointly, and most reports document irregular migrants at the border.",
+   "provisions": [
+    {
+     "instrument": "Constitución Política, art. 21",
+     "article": "21",
+     "enacted": "1980",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Procesal Penal, art. 95",
+     "article": "95",
+     "enacted": "2000",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Procesal Penal, art. 132",
+     "article": "132",
+     "enacted": "2000",
+     "history_read": "amending_acts",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley N° 21.590 (modifica la ley N° 21.325...)",
+     "article": "134, inciso final, Ley 21.325",
+     "kind": "amended",
+     "what_changed": "Raised the maximum privation of liberty for the materialisation of administrative expulsion from 48 hours to 5 calendar days. The appeal options (legality, conditions, length) are unchanged; only the length changed.",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "passage": "Artículo único.- Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión \"cuarenta y ocho horas\" por la frase \"cinco días corridos\"."
+    },
+    {
+     "date": "2024-09-04",
+     "instrument": "Ley N° 21.694 (modifica cuerpos legales... reincidencia y delitos de mayor connotación social)",
+     "article": "132 Código Procesal Penal",
+     "kind": "amended",
+     "what_changed": "Added: in investigations against asociaciones delictivas/criminales or persons of unknown identity or foreign nationals with unknown criminal records, the judicial/detention period may be extended by the juez de garantía up to 5 days upon fiscal request. Length of detention (not the appeal) changed.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+     "passage": "Tratándose de las investigaciones de asociaciones delictivas o criminales,... de investigaciones dirigidas contra personas de nacionalidad extranjera cuyos antecedentes criminales son desconocidos, el plazo contemplado en el inciso tercero podrá ser ampliado por el juez de garantía hasta por el término de cinco días, cuando el fiscal así lo solicite"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Acción de amparo de un extranjero: prisión preventiva por falta de RUN provisorio",
+     "url": "https://www.diarioconstitucional.cl/2025/09/04/prision-preventiva-de-extranjero-por-falta-de-run-provisorio-en-causa-por-amenazas-en-contexto-de-violencia-intrafamiliar-es-ilegal/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Detención sin control judicial en proceso de expulsión de migrantes",
+     "url": "https://elpais.com/chile/2026-08-06/detencion-sin-control-judicial-en-proceso-de-expulsion-de-migrantes.html",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Amicable: Amnesty International, refugees and migrants face criminalization (UPR 2024)",
+     "url": "https://www.amnesty.org/en/documents/amr22/6685/2023/en/",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "LeyChile confirms the Ley 21.590 wording and the Ley 21.694 text; CPP art 95/134 were checked on their current pages only. Openamparo rulings were read as search results. The change is legal in nature (length), not one of the appeal rights themselves.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.590 (Boletín 11.000)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Ley 21.325, Arts. 133-134 (ver por print view)",
+     "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion="
+    },
+    {
+     "title": "Ley 21.694 (Boletín 15.654-07)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373"
+    },
+    {
+     "title": "CPP (Ley 19.696) version note",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646678&idVersion=2023-11-23"
+    },
+    {
+     "title": "El País: Detención sin control judicial (2026-08-06)",
+     "url": "https://elpais.com/chile/2026-08-06/detencion-sin-control-judicial-en-proceso-de-expulsion-de-migrantes.html"
+    }
+   ],
+   "starting_answer_concern": "The MRD starting answer records an 'Effectively Always' implementation rating with no cited evidence; nothing in the version history shows a protected right lapse, but the longer detention of migrants since 2023, and reporting on weak judicial control of expulsion detention, make a high rating hard to sustain.",
+   "notes": null,
+   "confidence": "medium"
+  },
+  "q23": {
+   "question_id": 23,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_then_now": "Detention of a migrant still requires a decision by an individual authority (judge/court order or the expulsion authority) under Ley 21.325 art. 134 and CPP art. 134; the answer 'Yes' does not change. However, by 1 Jan 2023 administrative expulsion detention was limited to 48 hours; since Ley 21.590 (2023-08-07) it is up to 5 corridos days, and Ley 21.694 (2024-09-04) allows up to 5 days for persons whose criminal records are unknown. The MRD's 'Effectively Always' recorded in 2023 is not sustainable: El País (Aug 2026) reported expulsion detention without effective judicial control and extended retention proposals, while amparo rulings (e.g., 2025 Puerto Montt ruling) show courts do intervene. I rate 2026 as Usually, with medium confidence; evidence is mostly about irregular migrants and does not cover labour/regular migrants.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325, art. 134",
+     "article": "134",
+     "enacted": "2021-04-11",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 21.325, art. 133",
+     "article": "133",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Procesal Penal, art. 134",
+     "article": "134",
+     "enacted": "2000",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley N° 21.590",
+     "article": "134, inciso final, Ley 21.325",
+     "kind": "amended",
+     "what_changed": "Maximum administrative-expulsion detention rose from 'cuarenta y ocho horas' to 'cinco días corridos'; the requirement of an individualized decision remains.",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "passage": "Artículo único.- Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión \"cuarenta y ocho horas\" por la frase \"cinco días corridos\"."
+    },
+    {
+     "date": "2024-09-04",
+     "instrument": "Ley N° 21.694",
+     "article": "132, CPP",
+     "kind": "amended",
+     "what_changed": "Judicial extension of detention up to 5 days for foreign nationals with unknown criminal records in criminal investigations (individualized judicial/fiscal determination preserved).",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+     "passage": "de investigaciones dirigidas contra personas de nacionalidad extranjera cuyos antecedentes criminales son desconocidos, el plazo contemplado en el inciso tercero podrá ser ampliado por el juez de garantía hasta por el término de cinco días, cuando el fiscal así lo solicite"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "El País: Detención sin control judicial en proceso de expulsión de migrantes",
+     "url": "https://elpais.com/chile/2026-08-06/detencion-sin-control-judicial-en-proceso-de-expulsion-de-migrantes.html",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Prisión preventiva de extranjero por falta de RUN provisorio — Corte de Puerto Montt (2025)",
+     "url": "https://www.diarioconstitucional.cl/2025/09/04/prision-preventiva-de-extranjero-por-falta-de-run-provisorio-en-causa-por-amenazas-en-contexto-de-violencia-intrafamiliar-es-ilegal/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 21.325 art 134 text confirmed with Ley 21.590 note; CPP art 134 text confirmed on page but no version-history read. Events recorded from LeyChile and the law's official text.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 art. 134 (print view)",
+     "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion="
+    },
+    {
+     "title": "Ley 21.590",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911"
+    },
+    {
+     "title": "Ley 21.694",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373"
+    },
+    {
+     "title": "CPP version note (2023-11-23)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646678&idVersion=2023-11-23"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's 'Effectively Always' implementation rating cites no practice; the answer 'Yes' is correct.",
+   "notes": null,
+   "confidence": "medium"
+  },
+  "q25": {
+   "question_id": 25,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_then_now": "The protection (free from torture and cruel/inhuman/degrading treatment) is constitutionally and statutorily enshrined and unchanged: Constitución art. 19 n°6 and n°7 1/2; Ley 21.325 arts. 1(#7), 3, 13; Código Penal arts. 150 A-D (Ley 20.968, 2016); ratification of the Convention Against Torture (Decree 808/1988) are all stable in the window. Practice documented in 2023-2026 shows gaps: Amnesty International reported in 2023 the risk of arbitrary detention and criminalization of refugees/migrants, and UPR and torture-committee reports flag ill-treatment/detention concerns around the border; courts did not materially change. I therefore rate implementation Usually for both dates; the MRD's starting range (Usually; Effectively Always) is kept for 2023. Confidence medium: practice evidence is policy-oriented and mostly covers irregular migrants/asylum seekers.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325, art. 1(#7)",
+     "article": "1",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325, art. 3",
+     "article": "3",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325, art. 13",
+     "article": "13",
+     "enacted": "2021-04-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Código Penal, arts. 150 A-150 D",
+     "article": "150 A, 150 B, 150 C, 150 D",
+     "enacted": "2016-11-22",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 808/1988",
+     "article": "—",
+     "enacted": "1988-12-19",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política, art. 19 n° 6",
+     "article": "19",
+     "enacted": "1980",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "practice_sources": [
+    {
+     "title": "Amnesty International: Refugees and migrants face criminalization (2023)",
+     "url": "https://www.amnesty.org/en/documents/amr22/6685/2023/en/",
+     "year": 2023,
+     "shows": "law_only",
+     "groups": [
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Amnesty International: Chile report to UN HR Committee, 140th session (2024)",
+     "url": "https://www.amnesty.org/en/documents/amr22/7667/2024/en/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "No amending act touched the torture provisions or the cited migration/constitution provisions in the window; version histories confirmed for CPP/Ley 21.325 only. Practice evidence is second-hand (Amnesty reports, 2023-2024).",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 arts 133/134 (LeyChile)",
+     "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion="
+    },
+    {
+     "title": "Código Penal 150 A/D (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984"
+    },
+    {
+     "title": "Amnesty 2023 criminalization submission",
+     "url": "https://www.amnesty.org/en/documents/amr22/6685/2023/en/"
+    }
+   ],
+   "starting_answer_concern": "The MRD starting range 'Usually; Effectively Always' rests on no cited evidence; documented ill-treatment and detention risks justify a lower 2026 rating.",
+   "notes": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 31,
+  "searches": 13,
+  "reads": 18,
+  "out_tokens": 10691,
+  "peak_context": 44929,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 235
+ },
+ "opened": [
+  {
+   "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": null
+  },
+  {
+   "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": "Artículo 133 | Artículo 134"
+  },
+  {
+   "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": "cinco días | cuarenta y ocho horas"
+  },
+  {
+   "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": "En todo caso | máximo de cinco días | restricciones y privaciones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646607",
+   "find": "Artículo 95 | Artículo 132 | Artículo 134"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646607",
+   "find": "Artículo 132.- | Artículo 134.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646607",
+   "find": "132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=176595&idParte=8646607",
+   "find": "detenido"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646678&idVersion=2023-11-23",
+   "find": "Artículo 132"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=8646607",
+   "find": "Comparecencia judicial"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1206373",
+   "find": "132 | detención | extranjeros"
+  },
+  {
+   "url": "https://leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": "Artículo 1.- | Artículo 3.- | Artículo 13.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": "Artículo 1 | Artículo 3 | Artículo 13"
+  },
+  {
+   "url": "https://www.amnesty.org/en/documents/amr22/6685/2023/en/",
+   "find": "detention | detained | torture | ill-treatment | expulsion"
+  },
+  {
+   "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+   "find": "detención | 5 días | expulsión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+   "find": "Artículo único"
+  },
+  {
+   "url": "https://elpais.com/chile/2026-08-06/detencion-sin-control-judicial-en-proceso-de-expulsion-de-migrantes.html",
+   "find": "detachment | juez | expulsión | días"
+  },
+  {
+   "url": "https://academiajudicial.cl/wp-content/uploads/2025/11/Derecho_Migratorio_en_Chile.pdf",
+   "find": "amparos | expulsión | detención | Venezuela"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile art. 133 134 deprivation of liberty expulsión versiones",
+  "Ley 21.590 modifica artículo 134 Ley 21.325 5 días privación libertad",
+  "Código Procesal Penal Chile artículo 95 habeas corpus artículo 132 artículo 134 versiones",
+  "Constitucion Chile art 21 habeas corpus versiones",
+  "Código Procesal Penal Chile \"Artículo 134\" detención",
+  "Ley 21.325 Chile \"Artículo 13\" derechos de los extranjeros \"dignidad\" texto",
+  "Código Penal Chile 150 A 150 B 150 C 150 D tortura versiones Ley 20.968",
+  "Constitucion Chile artículo 21 amparo versiones última modificación Ley 21.",
+  "Chile detención extranjeros expulsión Servicio Nacional de Migraciones 2024 2025 amparo",
+  "Chile migrantes detención tortura 2023 2024 informe Amnistía Human Rights Watch",
+  "Chile detención migratoria 2024 2025 amparo extranjeros ley 21.590 cinco días práctica",
+  "Ley 21.694 Chile publicaton 2024-09-04 promulgación texto",
+  "Chile tortura 2023 2024 2025 tribunal constitucional imputado extranjero amparo"
+ ]
+}

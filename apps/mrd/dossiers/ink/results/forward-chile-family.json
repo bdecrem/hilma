@@ -1,0 +1,391 @@
+{
+ "name": "forward-chile-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 19",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20.430 que establece disposiciones sobre protección de refugiados",
+     "article": "Arts. 3 y 9",
+     "enacted": "2010-04-15",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 de 2024 - Modifica la Ley Nº 20.430 ... y la Ley Nº 21.325 ...",
+     "article": "Art. 3 de la Ley 20.430 (incisos agregados)",
+     "kind": "amended",
+     "passage": "2) Agrégase, en el artículo 3º, el siguiente inciso final: \"Se entenderá por refugiado la persona a quien se haya reconocido dicha calidad por la autoridad administrativa competente.\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Law 20.430 art. 3 gained a definitions inciso (refugee = person recognized by competent administrative authority). Art. 9 (reunificación familiar) was not touched; no resource conditions were added to family reunification. Ley 21.655 also amended Law 21.325 art. 131 (reconducción), which does not affect family reunification."
+    },
+    {
+     "date": "2025-10-20",
+     "instrument": "Tribunal Constitucional",
+     "article": "Arts. 9 y 32 de la Ley 20.430 y Art. 70 N°1 de la Ley 21.325",
+     "kind": "ruling",
+     "passage": "El Tribunal Constitucional admitió a trámite, con suspensión, un requerimiento de inaplicabilidad por inconstitucionalidad respecto de los artículos 9 y 32, de la Ley N° 20.430... y artículo 70, N° 1, de la Ley N° 21.325, Ley de Migración y Extranjería.",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "what_changed": "TC admitted (with suspension) an inaplicabilidad request against the refugee-reunification provisions (arts. 9, 32 Ley 20.430) and art. 70 N°1 Ley 21.325 concerning a minor Cuban seeking reunification with its (refugee) mother. Ruling is only an admission; final decision still pending as of 2026-01-01. Suspension temporarily keeps those norms inoperant."
+    }
+   ],
+   "implementation_then_now": "In 2023 the SERMIG portal processes 'Reunificación Familiar' residencias temporales (visas) and Corte Suprema amparos have recognized the reunificación familiar principle (injunction for expelled/resident migrants), hence Usually; Effectively Always. In 2025-2026 the same track continued and the TC, in October 2025, admitted with suspension an inaplicabilidad against the refugee reunification norms (arts. 9 and 32 Ley 20.430, art. 70 Ley 21.325) for a minor Cuban — this extends/strengthens the protection pending a final ruling. No opposite pattern documented. Ratings held at MRD's Usually; Effectively Always for both dates. Evidence is largely one-sided (TC report and case-law snippets, not a body of statistics).",
+   "practice_sources": [
+    {
+     "title": "TC admite inaplicabilidad de normas que impiden reunificación familiar de refugiados",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Law 21.325 art. 19 text read identical at idVersion 2023-01-01, 2023-09-22, 2024-02-20 and 2026-01-01 (BCN.cl); Law 20.430 art. 19/3/9 read at 2024-02-20 text (BCN.cl) plus the Ley 21.655 text for art. 3. Law 21.325 art. 131 amendment via Ley 21.655 text read. Ley 21.655 in force from 2024-02-20 publication. Implementation evidence is thin and second-hand (case-law reports, not SERMIG statistics); TC admission ruling is an admission, not a final ruling.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (BCN), Art. 19",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20"
+    },
+    {
+     "title": "Ley 21.325, version 2023-01-01",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2023-01-01"
+    },
+    {
+     "title": "Ley 21.325, version 2023-09-22",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2023-09-22"
+    },
+    {
+     "title": "Ley 21.325, version 2026-01-01",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2026-01-01"
+    },
+    {
+     "title": "Ley 21.655 text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Ley 20.430 (2024-02-20 version)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20"
+    },
+    {
+     "title": "TC admisión de inaplicabilidad de normas de reunificación (Diario Constitucional, 2025-10-20)",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/"
+    }
+   ],
+   "starting_answer_concern": "No issue with the legal answer itself; the MRD's implementation note ('Effectively Always; Usually') matches the rating given. No resource condition is codified in art. 19; the permit procedure still requires proof of the family link and sponsor documentation.",
+   "confidence": "medium",
+   "notes": "Art. 19 unchanged 2023-2026; Law 20.430 art. 9 (family reunification) unchanged by the 2024 and 2025 amendments (only art. 3 gained an inciso). TC admission with suspension (2025-10-20) is pending; not a final ruling. Refugee family reunification appears in both laws (art. 19 Ley 21.325 for residents and art. 9 Ley 20.430 for refugees)."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer_2023": "Conditional",
+   "implementation_2023": "Usually",
+   "answer_2026": "Conditional",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de la República de Chile",
+     "article": "Art. 20",
+     "enacted": "1980-12-11",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 169",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-10-20",
+     "instrument": "Tribunal Constitucional",
+     "article": "Arts. 9 y 32 de la Ley 20.430; Art. 70 N°1 de la Ley 21.325",
+     "kind": "ruling",
+     "passage": "El Tribunal Constitucional admitió a trámite, con suspensión, un requerimiento de inaplicabilidad por inconstitucionalidad respecto de los artículos 9 y 32, de la Ley N° 20.430... y artículo 70, N° 1, de la Ley N° 21.325",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "what_changed": "TC used the remedy track (inaplicabilidad) to suspend reunification norms for the petitioner; it is an admission with suspension, pending final decision."
+    }
+   ],
+   "implementation_then_now": "In 2023 the courts (Corte Suprema, action/recurso de protección, and the admin-procedural route under Ley 19.880) provided a workable track to appeal denial or expulsion affecting family reunification; the right is exercised regularly (amparo/protección rulings recognizing reunificación familiar). In 2026 the same track continues, and the TC additionally admitted (with suspension) an inaplicabilidad request in October 2025 — so implementation is Usually, unchanged. One case on record in 2025 (Corte Suprema rejecting protección for lack of residencia definitiva) shows the remedy is not granted for every migrant.",
+   "practice_sources": [
+    {
+     "title": "TC admite inaplicabilidad de normas que impiden reunificación familiar de refugiados",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Law 21.325 art. 169 (Foreign Ministry functions) was read in BCN's 2024-02-20 and 2026-01-01 versions and is identical. Constitución art. 20 was not read; the real judicial-remedy provisions are Título X (arts. 139-142, incl. art. 141 court appeal for expulsions) and Ley 19.880 (recurso de reposición/jerárquico). Practice evidence is one admission ruling plus case-law snippets; no administrative databases.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Art. 139-142 and Art. 169 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475"
+    },
+    {
+     "title": "TC admisión de inaplicabilidad (Diario Constitucional, 2025-10-20)",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer cites Law 21325 art. 169 as the remedy; in fact art. 169 covers Foreign Ministry functions in the exterior, not remedies. The actual judicial remedy lies in arts. 139-142 (esp. art. 141 for expulsions) and Constitución art. 20 (acción de protección); the conditional 'Conditional' answer is therefore grounded in the constitution and the remedies chapter, not in the cited art. 169. Also note: TC admitted inaplicabilidad only for a refugee case with suspension; no final ruling as of 2026-01-01.",
+   "confidence": "medium",
+   "notes": "Judicial remedy is conditional: the admin-procedure route (Ley 19.880) plus Constitución art. 20 protection (amparo) covers it; only expulsion is subject to a dedicated court appeal (art. 141). Answer 'Conditional' stands, but the MRD citation to art. 169 is wrong."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 19",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "Chile legalized same-sex marriage by Ley 20.830 (2015, not in window); art. 19 Ley 21.325 explicitly covers 'cónyuge' and persons in equivalent unions ('una relación que, de conformidad con el derecho aplicable, produzca efectos equivalentes al matrimonio'), so same-sex couples are recognized for family reunification. Implementation is Usually; Effectively Always both dates: SERMIG's family reunification permit distinguishes no sex; courts have recognized the reunificación principle for third-party couples. No amendment in the window.",
+   "practice_sources": [
+    {
+     "title": "TC admite inaplicabilidad de normas que impiden reunificación familiar de refugiados (Diario Constitucional, 2025)",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 21.325 art. 19 text read identical across 2023, 2024 and 2026 versions on BCN.cl; no same-sex amendment in window. No final TC ruling on same-sex recognition; recognition flows from the 2015 marriage statute (not re-dated here).",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Art. 19 (BCN), versions 2023-01-01/2024-02-20/2026-01-01",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2026-01-01"
+    }
+   ],
+   "starting_answer_concern": "Starting answer is accurate as to text: 'cónyuge' and equivalent relationships are expressly covered; no concern.",
+   "confidence": "medium",
+   "notes": "Recognition of same-sex marriages rests on the Civil Code (Law 20.830, 2015) plus art. 19's equivalent-unions clause; both unchanged in window."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer_2023": "Yes",
+   "implementation_2023": "Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 de Migración y Extranjería",
+     "article": "Art. 19",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "No resource requirement is codified: art. 19 grants reunification to residents with spouses/equivalent unions, parents, minor children, children with disabilities, unmarried children under 24 studying, and minors under care/guardianship, with no income/insurance condition. SERMIG's family-reunification permit procedure requires documentation of the family link and sponsor details but not a cash-resource floor; courts recognize the principle and do not set income conditions. Ratings held Usually both dates.",
+   "practice_sources": [
+    {
+     "title": "TC admite inaplicabilidad de normas que impiden reunificación familiar de refugiados (Diario Constitucional, 2025)",
+     "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers",
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Art. 19 text read at 2023 and 2026 versions (BCN.cl); identical. No resource condition in the law. Practice evidence is limited (TC admission ruling and case-law snippets); SERMIG's permit procedure not read as a full document.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Art. 19 (BCN)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2026-01-01"
+    }
+   ],
+   "starting_answer_concern": "The 'Yes' is accurate as to the law, but the MRD's 'Usually' implementation rating is thin: no cash-resource condition is codified, but practice requires documented family links and sponsor documentation; no income/insurance floor is imposed.",
+   "confidence": "medium",
+   "notes": "Same text in both dates; no resource conditions codified; implementation unchanged."
+  }
+ },
+ "meta": {
+  "turns": 39,
+  "calls": 40,
+  "searches": 11,
+  "reads": 29,
+  "out_tokens": 19093,
+  "peak_context": 53235,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 524
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "Versiones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2023-01-01",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2023-09-22",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2026-01-01",
+   "find": "Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293&idVersion=2026-01-01",
+   "find": "Versión:"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326&idVersion=2024-02-20",
+   "find": "Artículo 169"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10220963&idVersion=2024-02-20",
+   "find": "Artículo 139"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20",
+   "find": "Artículo 139 | Artículo 169"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221507&idVersion=2024-02-20",
+   "find": "Artículo 139"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idParte=10221452&idVersion=",
+   "find": null
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 139 | Artículo 169 | Artículo 19"
+  },
+  {
+   "url": "https://leyes-cl.com/ley_de_migracion_y_extranjeria/139.htm",
+   "find": null
+  },
+  {
+   "url": "https://minsegpublica.cl/wp-content/uploads/2025/06/Ley-21325-20-ABR-2021-MINISTERIO-DEL-INTERIOR-Y-SEGURIDAD-PUBLICA.pdf",
+   "find": "Artículo 139 | Artículo 169 | Artículo 19"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+   "find": "Artículo 139 | Artículo 140 | Artículo 141 | Artículo 142 | Artículo 169"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "artículo 9 | artículo 21 | 21325 | artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Num. 6 | artículo 156 | Artículo 2 | 12166"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "reconducción"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "s meses"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Artículo 9"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+   "find": "Reunificación"
+  },
+  {
+   "url": "https://www.diarioconstitucional.cl/2025/10/20/tc-admite-a-tramite-inaplicabilidad-de-normas-que-impiden-reunificacion-familiar-de-refugiados/",
+   "find": null
+  },
+  {
+   "url": "https://www.doe.cl/alerta/09012026/202601093010",
+   "find": null
+  },
+  {
+   "url": "https://www.rindhca.org/corte-suprema-acoge-amparo-indh-en-favor-de-migrantes-y-reconoce-principio-de-reunificacion-familiar/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 19 reunificación familiar version histórica",
+  "Ley 21.655 Chile Chile migración 2024 modificación Ley 21.325",
+  "Ley 21730 \"modifica\" Ley 21325 Chile 2025",
+  "Ley 21655 Chile 20-febrero-2024 modifica Ley 21325 artículos",
+  "\"Artículo 169\" \"Ley 21325\" Chile",
+  "Ley 21325 \"Artículo 139\" Recursos",
+  "bcn.cl/leychile idParte \"Articulo 139\" OR \"Artículo 140\" Ley 21325 Recursos",
+  "Ley 20430 artículo 3 \"Se entenderá por refugiado\" artículo 9 familia",
+  "Ley 20430 Chile \"Artículo 9\" refugiados familia residencia",
+  "Chile reunificación familiar extranjeros práctica SERMIG solicitudes 2024",
+  "Chile acción de protección reunificación familiar refugiado fallo"
+ ]
+}

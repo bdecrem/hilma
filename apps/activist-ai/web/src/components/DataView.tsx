@@ -39,9 +39,8 @@ export function DataView() {
             <p class="files-lede">
               <Show when={data()} fallback="Looking at what Ola has put in order…">
                 <strong>
-                  {cap(count(tables().length, 'table'))} and {count(docs()?.count ?? 0, 'document')},
-                </strong>{' '}
-                in one database on this machine, kept with your project. Ola adds to it as it works; here you can look, search and take a copy.
+                  {cap(count(tables().length, 'table'))} and {count(docs()?.count ?? 0, 'document')}
+                </strong>
               </Show>
             </p>
           </div>
@@ -96,7 +95,7 @@ export function DataView() {
                                 <span>{t.name}</span>
                               </button>
                               <Show when={machineCoded(t)}>
-                                <span class="machine-coded" title="Values a model read from each document, each with its quote and a program's check. Not source data.">
+                                <span class="machine-coded">
                                   Machine-coded
                                 </span>
                               </Show>

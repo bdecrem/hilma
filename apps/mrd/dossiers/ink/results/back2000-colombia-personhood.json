@@ -1,0 +1,564 @@
+{
+ "name": "back2000-colombia-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decree 2150 de 1995, art. 18 (in force since 1995-12-05) prohibits any authority from retaining identity documents (tarjeta de identidad, cédula de ciudadanía, cédula de extranjería, pasaporte) — it expressly covers the cédula de extranjería held by migrant workers. Ley 962 de 2005 (art. 23) came into force 2005-07-08, so the original text applies on this date. No practice evidence located; rating thin, based on the text alone."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Original art. 18 of Decreto 2150 de 1995 applies (Ley 962 de 2005 in force 2005-07-08, after this date). Prohibits retention of identity documents including the cédula de extranjería. Thin practice evidence for this period; rating based on the text."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 18 as amended by Ley 962 de 2005 (2005-07-08): 'Ninguna autoridad podrá retener la cédula de ciudadanía, la cédula de extranjería, el pasaporte, la licencia de conducción, el pasado judicial, la libreta militar, o cualquier otro documento de las personas.' No further change before 2020. Practice evidence thin for this period; no ombudsman or court findings found that document this right's enforcement; rating is inferred from the text with the MRD's own 2020 rating as baseline."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same provision (art. 18, modified by Ley 962 de 2005), unchanged through 2020. Practice evidence for migrant-document retention is sparse; the enforcement rating is inferred and low-confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2150 de 1995 (Decreto 2150 de 1995)",
+     "article": "Art. 18",
+     "role": "cited",
+     "in_force": "1995-12-05 to today (original text until 2005-07-08, then amended by Ley 962 de 2005 art. 23)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 962 de 2005 (Ley 962 de 2005)",
+     "article": "Art. 23",
+     "role": "cited",
+     "in_force": "2005-07-08 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1995-12-05",
+     "instrument": "Decreto 2150 de 1995",
+     "article": "art. 18",
+     "kind": "enacted",
+     "what_changed": "Enacted prohibition on retaining identity documents by public authorities (original text: tarjeta de identidad, cédula de ciudadanía, cédula de extranjería, pasaporte).",
+     "url": "https://normativa.archivogeneral.gov.co/decreto-2150-de-1995/",
+     "passage": null
+    },
+    {
+     "date": "2005-07-08",
+     "instrument": "Ley 962 de 2005 (Ley 962 de 2005)",
+     "article": "art. 23",
+     "kind": "amended",
+     "what_changed": "Replaced the text of art. 18 of Decreto 2150 de 1995, expanding the prohibited list (cédula de ciudadanía, cédula de extranjería, pasaporte, licencia de conducción, pasado judicial, libreta militar, 'o cualquier otro documento de las personas') and prohibiting retention to enter any public or private office.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17004",
+     "passage": "Ninguna autoridad podrá retener la cédula de ciudadanía, la cédula de extranjería, el pasaporte, la licencia de conducción, el pasado judicial, la libreta militar, o cualquier otro documento de las personas."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The post-2005 text of art. 18 was read directly (funcionpublica/AGN/normograma). The original 1995 text was not re-read in full in this session (only the AGN/normograma pages display the post-amendment text), so the pre-2005 content is reconstructed from the amendment note and the AGN source; confidence is medium-low. No practice evidence was located for any of the four dates (no ombudsman findings, court decisions or reports on document retention documented in 2000-2015); implementation ratings are therefore inferred and low-confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 962 de 2005 — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17004"
+    },
+    {
+     "title": "Decreto 2150 de 1995 — normativa.archivogeneral.gov.co",
+     "url": "https://normativa.archivogeneral.gov.co/decreto-2150-de-1995/"
+    },
+    {
+     "title": "Decreto 2150 de 1995 — normograma.com CRC",
+     "url": "https://normograma.com/crc/compilacion/docs/decreto_2150_1995.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting citation also relies on Concepto No. 3 de 2011 (Ministerio de Relaciones Exteriores), an administrative legal concept, not a statute; it does not add a protection beyond art. 18. The substance stands for 2020-01-01, but the 2020 coding's reliance on the 2011 concept is styling, not a change.",
+   "confidence": "medium",
+   "notes": "The MRD citation's 'Concepto No. 3 de 2011 del Ministerio de Relaciones Exteriores' was not read in full in this session (only its title and subject); it is noted, not relied on."
+  },
+  "q29": {
+   "question_id": 29,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Decree 1260 de 1970 (Decreto 1260 de 1970), art. 44 requires registration of births occurring in the national territory in the registro de nacimientos. Ley 1098 de 2006 (2006-11-08) is not yet in force; the child-registration text is therefore Decre 1260 art. 44 only. Registration of children of migrants (their parents' migratory status irrelevant) is the same rule; thin documentation on how far this was applied for children of irregular migrants."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Decree 1260 art. 44 still governs; Ley 1098 de 2006 is not yet in force. Same basis as 2000-01-01. Thin practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decree 1260 art. 44 (registration of births in the national territory) plus Ley 1098 de 2006 art. 25 (children must be registered immediately after birth in the registro oficial) and art. 29 (first month: registration civil of all children). Status-blind. Practice: registration of children of Venezuelan migrants is documented for the 2010s (Registraduría Migraciones data: ~1,783 children of Venezuelans registered, and 26,533 registrations by 31 July 2019), though this is mostly 2019-2020 and thinner for 2010; no ruling on migrant children's registration was found."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same two provisions in force. Registraduría data on Venezuelan children's registrations became available around 2017-2019; thin evidence for 2015 specifically; rating from text plus later data."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 1260 de 1970 (Estatuto del Registro del Estado Civil de las Personas)",
+     "article": "Art. 44",
+     "role": "cited",
+     "in_force": "1970-08-05 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 1098 de 2006 (Código de la Infancia y la Adolescencia)",
+     "article": "Arts. 25, 29",
+     "role": "cited",
+     "in_force": "2006-11-08 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "1970-08-05",
+     "instrument": "Decreto 1260 de 1970",
+     "article": "art. 44",
+     "kind": "enacted",
+     "what_changed": "Enacted the registration regime: art. 44 requires births occurring in the national territory to be inscribed in the registro de nacimientos (as well as children of Colombian parents born abroad and children of foreigners residing in the country).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8256",
+     "passage": "ARTÍCULO 44._ En el registro de nacimientos se inscribirán: 1. Los nacimientos que ocurran en el territorio nacional."
+    },
+    {
+     "date": "2006-11-08",
+     "instrument": "Ley 1098 de 2006",
+     "article": "arts. 25, 29",
+     "kind": "enacted",
+     "what_changed": "Enacted the Childhood and Adolescence Code: art. 25 gives every child the right to an identity and requires immediate registration ('(i)n mediatamente después de su nacimiento, en el registro del estado civil'); art. 29 requires that within the first month of life every child's registration civil be guaranteed.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22106",
+     "passage": "Artículo 25. Derecho a la identidad. Los niños, las niñas y los adolescentes tienen derecho a tener una identidad... Para estos efectos deberán ser inscritos inmediatamente después de su nacimiento, en el registro del estado civil. Artículo 29... En el primer mes de vida deberá garantizarse el registro civil de todos los niños y las niñas."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Registraduría Nacional del Estado Civil — Migración (registro de niños migrantes)",
+     "url": "https://www.registraduria.gov.co/Grupo-Migraciones-2469.html",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2020"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Decreto 1260 art. 44 and Ley 1098 arts. 25/29 were read in force; Decreto 1260 has no known amendments in the window. The cited Resolution 8617 de 2021 (2021, post-window) concerns Venezuelan new-borns and not the position on 2020-01-01. Implementation evidence for 2000, 2005 and 2015 is thin; the 2019 Registraduría figure shows registration gains in the 2017-2019 period, mostly after 2015.",
+   "sources_opened": [
+    {
+     "title": "Decreto 1260 de 1970 — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8256"
+    },
+    {
+     "title": "Ley 1098 de 2006 — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22106"
+    },
+    {
+     "title": "Registraduría — Migración",
+     "url": "https://www.registraduria.gov.co/Grupo-Migraciones-2469.html"
+    }
+   ],
+   "starting_answer_concern": "The MRD citation relies on Resolución 8617 de 2021 (post-window) in addition to the two provisions that actually govern 2020-01-01. Substance unchanged on 2020-01-01; the citation is stale for that date.",
+   "confidence": "medium",
+   "notes": "No ombudsman or court decisions found on migrant children's registration; ratings are text-plus-later-data based."
+  },
+  "q31": {
+   "question_id": 31,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No directly-read cédula mandate was found for 2000-01-01 in the sources read; this is reconstructed — the cédula de extranjería regime dates from the Decreto 666 de 1992 ('Tarjeta de Extranjería para los menores de edad, entre los siete (7) y dieciocho (18) años'; 'Cédula de Extranjería, para los mayores de dieciocho (18) años'), confirmed only via search snippets. On this date the mandate (issued via the registration of foreigners) was in force; evidence is thin."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 4000 de 2004 (Dec. 1, 2004), art. 77: DAS issues 'a los mayores de edad un documento de identidad, denominado Cédula de Extranjería' to holders of visas with more than 3 months' validity, except visitors and Visa Preferencial holders. Decreto 2107 de 2001 (art. 117, 2001-10-08) was derogated (except arts. 29-38) by Decreto 4000 de 2004."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same Decreto 4000 de 2004 art. 77 in force (Decreto 834 de 2013 not yet in force; Decreto 4062 de 2011 moved cédula issuance to the new Migración Colombia agency without changing the mandate). No changes to art. 77 in the window."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Decreto 834 de 2013 (in force 2013-04-25), art. 33: 'La Unidad Administrativa Especial Migración Colombia, expedirá a los extranjeros un documento de identidad, denominado Cédula de Extranjería'; issued to major and minor holders of visas valid more than 3 months. (Decreto 1067 de 2015 compiled Decreto 834 de 2013 in May 2015, after this date.) The visa regime (Resolución 6045 de 2017) not yet in force."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 117",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 77",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-25 (derogated by art. 76, Decreto 834 de 2013)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 33",
+     "role": "other_in_force",
+     "in_force": "2013-04-25 to 2015-05-26 (compiled in Decreto 1067 de 2015)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Decreto 1067 de 2015",
+     "article": "part 2 (Decreto 834 art. 33 compiled)",
+     "role": "other_in_force",
+     "in_force": "2015-05-26 to 2022-10-20 (ARS: replaced by Resolución 5477 de 2022)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 24 (residency proof = cédula de extranjería)",
+     "role": "other_in_force",
+     "in_force": "2017-08-02 to 2022-10-20",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Resolución 2061 de 2020 (post-window; cited by the MRD)",
+     "article": "Art. 8",
+     "role": "cited",
+     "in_force": "2020-09-01 to today",
+     "history_read": "not_found"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "art. 117",
+     "kind": "enacted",
+     "what_changed": "Enacted the first consolidated 2001 migration regime: art. 117 requires that, 'Con base en el registro de extranjeros', the DAS issue a 'documento de identidad, denominado cédula de extranjería' to foreigners over 18 years, with validity equal to the visa.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "passage": "ARTÍCULO 117. Con base en el registro de extranjeros, el Departamento Administrativo de Seguridad -DAS-, otorgará un documento de identidad, denominado cédula de extranjería, para los mayores de dieciocho (18) años, con una vigencia igual a la duración de la visa."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "art. 77",
+     "kind": "enacted",
+     "what_changed": "Replaced Decreto 2107 de 2001 (except arts. 29-38). Art. 77: DAS will issue 'a los mayores de edad un documento de identidad, denominado Cédula de Extranjería' to holders of visas valid more than 3 months (except visitors and Visa Preferencial holders); renewed every 5 years for visas of indefinite validity.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+     "passage": "Artículo 77. Derogado por el art. 76, Decreto Nacional 834 de 2013. Con base en el registro de extranjeros, el Departamento Administrativo de Seguridad, DAS, expedirá a los mayores de edad un documento de identidad, denominado Cédula de Extranjería."
+    },
+    {
+     "date": "2013-04-25",
+     "instrument": "Decreto 834 de 2013",
+     "article": "art. 33",
+     "kind": "amended",
+     "what_changed": "Derogated (art. 76) Decreto 4000 de 2004 and re-enacted the cédula mandate in art. 33: Migración Colombia issues the Cédula de Extranjería to foreigners holding visas valid over 3 months (majors and minors), in two classes (majors/minors).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+     "passage": "Artículo 33. Cédula de Extranjería. La Cédula de Extranjería cumple única y exclusivamente fines de identificación de los extranjeros en el territorio nacional... Con base en el Registro de Extranjeros, la Unidad Administrativa Especial Migración Colombia, expedirá a los extranjeros un documento de identidad, denominado Cédula de Extranjería."
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "arts. 24, 23",
+     "kind": "enacted",
+     "what_changed": "Enacted visa-admission/identity regime (replacing Resolución 5512 de 2017). Art. 24: residency is proved by 'cédula de extranjería o la visa de residente' (under 7 years: visa sticker; over 7: cédula or sticker). Entirely derogated in 2022 by Resolución 5477 de 2022.",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+     "passage": "ARTÍCULO 24. DE LA PRUEBA DE RESIDENTE EXTRANJERO EN COLOMBIA... se considerarán como pruebas de la residencia colombiana, la cédula de extranjería o la visa de residente."
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Decreto 834 art. 33 and Resolución 6045 de 2017 were read directly; the Decretos 1089/2011-style compiled text of Decreto 1067 de 2015 was NOT independently re-read (only that the 2013 art. 33 was compiled in December 2015/May 2015); the pre-2001 mandate (Decreto 666 de 1992) is reconstructed from search snippets, not read. The over-3-month-visa mandate is continuous 2001-2020. No practice evidence was located for the cédula mandate (no ombudsman/court/report citing cédula issuance documented for 2000-2015); ratings are usually-confidence, low for 2000 and 2005.",
+   "sources_opened": [
+    {
+     "title": "Decreto 4000 de 2004 — Alcaldía Mayor de Bogotá",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013 — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926"
+    },
+    {
+     "title": "Decreto 2107 de 2001 — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Resolución 6045 de 2017 — Jurinfo",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "starting_answer_concern": "The MRD's starting citation rests wholly on Resolución 5477 de 2022 (2022, post-window) and Resolución 2061 de 2020 art. 8 (2020-09-01, after 2020-01-01); neither exists on 2020-01-01. The operative provisions on 2020-01-01 are Decreto 834 de 2013 art. 33 (compiled in Decreto 1067 de 2015) and Resolución 6045 de 2017 art. 24 — the substance (mandate to issue cédula de extranjería to holders of visas valid over 3 months) is the same, but the citation is stale for the 2020 date and the starting answer's 'Effectively Always' implementation is not documented for that date.",
+   "confidence": "medium",
+   "notes": "Resolución 2061 de 2020 art. 8 was NOT read in full in this session (Cancilleria returned a Cloudflare verification page); only its subject and the MRD citation are relied on. Decreto 1067 de 2015 compiled text not re-read: art. 33 of Decreto 834 de 2013 is treated as the operative text."
+  },
+  "q33": {
+   "question_id": 33,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Código Penal Decreto 100 de 1980 (in force until Ley 599 de 2000 took effect 2001-07-24), arts. 223-224: destruction, suppression or concealment of a public or private document — total or partial — is a crime (art. 223: 2-8 years; 3-10 years for an official in the exercise of his functions, amended by Ley 43 de 1982). Applies to identity/residency documents issued to migrants as 'documento público' (e.g., cédula de extranjería). No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 599 de 2000 (in force since 2001-07-24) arts. 292-293: destruction, suppression or concealment, in whole or in part, of a public document or a private document that can serve as proof — prison of 32 to 144 months (art. 292, and 180 months for an official) and of 16 to 108 months for a private document (art. 293). Ley 890 de 2004 (in force 2005-01-01) increased penas (art. 292/293: penas aumentadas)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 599 arts. 292-293, in force and unchanged through 2020 (penas increased effective 2005-01-01 by Ley 890 de 2004 art. 14). Applies to identity/residency documents of migrants (cédula de extranjería, visa stickers, pasaportes) as public/private documents. No practice evidence — no court or ombudsman findings documented."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same text as 2010-01-01. No further amendment in the window."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 100 de 1980 (Código Penal)",
+     "article": "Arts. 223-224",
+     "role": "predecessor",
+     "in_force": "1980-02-20 to 2001-07-24 (derogated by Ley 599 de 2000, art. 476)",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 599 de 2000 (Código Penal)",
+     "article": "Arts. 292-293",
+     "role": "cited",
+     "in_force": "2001-07-24 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 890 de 2004",
+     "article": "Art. 14",
+     "role": "other_in_force",
+     "in_force": "2005-01-01 to today (penas aumentadas)",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "1980-02-20",
+     "instrument": "Decreto 100 de 1980 (Decreto-Ley 100 de 1980)",
+     "article": "arts. 223-224",
+     "kind": "enacted",
+     "what_changed": "Enacted the crime of destruction, suppression or concealment of public and private documents (art. 223: 'El que destruya, suprima u oculte, total o parcialmente, documento público que pueda servir de prueba, incurrirá en prisión de dos (2) a ocho (8) años').",
+     "url": "https://normas.cra.gov.co/gestor/docs/codigo_penal_1980.htm",
+     "passage": "ARTICULO 223. DESTRUCCION, SUPRESION Y OCULTAMIENTO DE DOCUMENTO PUBLICO. <Decreto derogado por la Ley 599 de 2000> <Modificado por el artículo 3o. de la Ley 43 de 1982. El nuevo texto es el siguiente:> El que destruya, suprima u oculte, total o parcialmente, documento público que pueda servir de prueba, incurrirá en prisión de dos (2) a ocho (8) años."
+    },
+    {
+     "date": "1982-01-01",
+     "instrument": "Ley 43 de 1982",
+     "article": "art. 3",
+     "kind": "amended",
+     "what_changed": "Modified art. 223 of Decreto 100 de 1980 (the penal text quoted above). Entry into force date not independently verified in this session.",
+     "url": "https://normas.cra.gov.co/gestor/docs/codigo_penal_1980.htm",
+     "passage": "<Modificado por el artículo 3o. de la Ley 43 de 1982. El nuevo texto es el siguiente:> El que destruya, suprima u oculte, total o parcialmente, documento público que pueda servir de prueba, incurrirá en prisión de dos (2) a ocho (8) años."
+    },
+    {
+     "date": "2001-07-24",
+     "instrument": "Ley 599 de 2000 (Código Penal — promulgated 2000-07-24; in force one year later per art. 476)",
+     "article": "arts. 292-293",
+     "kind": "enacted",
+     "what_changed": "Enacted the Código Penal, replacing Decreto 100 de 1980; arts. 292-293 criminalize destruction/suppression/concealment of public or private documents.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
+     "passage": "ARTÍCULO 292. Destruccion, supresión u ocultamiento de documento público. El que destruya, suprima u oculte total o parcialmente documento público que pueda servir de prueba, incurrirá en prisión de treinta y dos (32) a ciento cuarenta y cuatro (144) meses. ARTÍCULO 293. Destruccion, supresión y ocultamiento de documento privado. El que destruya, suprima u oculte, total o parcialmente un documento privado que pueda servir de prueba, incurrirá en prisión de dieciséis (16) a ciento ocho (108) meses."
+    },
+    {
+     "date": "2005-01-01",
+     "instrument": "Ley 890 de 2004",
+     "article": "art. 14",
+     "kind": "amended",
+     "what_changed": "Increased the penalties for art. 292 (and 293) from 1 January 2005 (penas aumentadas por el artículo 14 de la Ley 890 de 2004, a partir del 1o. de enero de 2005).",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
+     "passage": "ARTÍCULO 292. Destruccion, supresión u ocultamiento de documento público. ... (Penas aumentadas por el artículo 14 de la Ley 890 de 2004)"
+    }
+   ],
+   "repealed_search": "not applicable",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Both the Código Penal arts. 292-293 (current text read with the Ley 890 de 2004 note) and the Decreto 100 de 1980 predecessors (art. 223 read with its Ley 43 de 1982 modification note) were read. No ombudsman, court or report confirming the enforcement of these crimes against migrant documents was found in 2000-2015; implementation is Usually with low confidence.",
+   "sources_opened": [
+    {
+     "title": "Cod. Penal — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388"
+    },
+    {
+     "title": "Decreto 100 de 1980 — CRA Gestor Normativo",
+     "url": "https://normas.cra.gov.co/gestor/docs/codigo_penal_1980.htm"
+    },
+    {
+     "title": "Ley 890 de 2004 — Gestor Normativo — Función Pública",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14137"
+    }
+   ],
+   "starting_answer_concern": "The starting citation is accurate on its own date (2001-07-24 onward through 2020); no concern.",
+   "confidence": "medium",
+   "notes": "Decreto 100 de 1980 arts. 223-224 are the operative pre-2001 text; the Código Penal arts. 292-293 are operative since 2001-07-24. No document-related criminal rulings were read or cited."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 37,
+  "searches": 15,
+  "reads": 22,
+  "out_tokens": 23986,
+  "peak_context": 53268,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 542
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=17004",
+   "find": "Artículo 23 | Artículo 1"
+  },
+  {
+   "url": "https://normativa.archivogeneral.gov.co/decreto-2150-de-1995/",
+   "find": "Artículo 18 | texto original | versión"
+  },
+  {
+   "url": "https://dmsjuridica.com/CODIGOS/LEGISLACION/decretos/1995/DECRETO_2150_1995.htm",
+   "find": "Artículo 18 | PROHIBIC"
+  },
+  {
+   "url": "https://www.dane.gov.co/files/acerca/Normatividad/decreto-1170-2015/Decreto-2150-de-1995.pdf",
+   "find": "Artículo 18"
+  },
+  {
+   "url": "https://normograma.com/crc/compilacion/docs/decreto_2150_1995.htm",
+   "find": "Artículo 18"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8256",
+   "find": "ARTÍCULO 44 | ARTICULO 44"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=22106",
+   "find": "Artículo 25 | Artículo 29"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_uaemc_2061_2020.htm",
+   "find": "ARTÍCULO 8 | CÉDULA DE EXTRANJERÍA"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "cédula de extranjería | cédula de Extranjería | identificación"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_uaemc_2061_2020.htm",
+   "find": "ARTÍCULO 8 | CÉDULA"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "cédula de extranjería"
+  },
+  {
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Resolucion/30051731",
+   "find": "ARTÍCULO 8 | CÉDULA DE EXTRANJERÍA"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "cédula de extranjería"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "cédula | CEDULA | documentos"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52926",
+   "find": "cédula de extranjería"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_4000_2004.htm",
+   "find": "cédula de extranjería"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "Cédula de extranjería"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6388",
+   "find": "Artículo 292 | Artículo 293"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/normograma/compilacion/docs/decreto_0666_1992.htm",
+   "find": "Tarjeta de Extranjería"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "cédula de extranjería"
+  },
+  {
+   "url": "https://normas.cra.gov.co/gestor/docs/codigo_penal_1980.htm",
+   "find": "ARTICULO 223"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=14137",
+   "find": "ARTÍCULO 14"
+  }
+ ],
+ "searches": [
+  "Decreto 2150 de 1995 artículo 18 nacionalidad documentos",
+  "Ley 962 de 2005 artículo 23 Decreto 2150 de 1995",
+  "Decreto 1260 de 1970 artículo 44 registro civil nacimiento",
+  "Ley 1098 de 2006 artículo 25 29 identidad registro nacimiento",
+  "Resolución 2061 de 2020 Colombia artículo 8 cédula de extranjería",
+  "Resolución 6045 de 2017 visa cédula de extranjería requisitos residencia",
+  "Decreto 4000 de 2004 cédula de extranjería artículo",
+  "Decreto 2107 de 2001 cédula de extranjería artículo 29",
+  "Ley 599 de 2000 entrada en vigencia 1 enero 2001",
+  "Decreto 100 de 1980 artículo destrucción supresión ocultamiento documento público",
+  "Ley 1098 de 2006 artículo 29 modificado registro civil primera infancia",
+  "Colombia registro civil nacimientos niños migrantes Venezolanos cifras implementación",
+  "Colombia autoridad retención cédula de extranjería tutela prohibido registros",
+  "Colombia decreto migración extranjeros antes de 2001 cédula de extranjería 1990",
+  "Ley 890 de 2004 artículos 292 293 penas aumentadas entrada vigencia"
+ ]
+}

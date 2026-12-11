@@ -1,0 +1,119 @@
+{
+ "name": "forward-argentina-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer_2026": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025 (DNU-2025-366-APN-PTE), Title III",
+     "article": "arts. 37-43 (substituting arts. 2 and 6 of Ley 346, adding arts. 2 bis, 6 bis, 6 ter; repealing arts. 3, 4, 5 and 11)",
+     "kind": "amended",
+     "what_changed": "Naturalization under Ley 346 art. 2 now requires 2 years of 'continua y legal' residence with no trips abroad, or a 'inversión relevante', and the DNM now grants it instead of the courts. Nothing in the text shown requires naturalized persons to give up their nationality of origin. The terms 'nacionalidad de origen', 'doble nacionalidad' and 'renuncia' do not appear in the decree, so this does not touch the indicator.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The 2023 answer rests on the absence of any renunciation requirement in Argentine law and on the CSJN 'Padilla, Miguel' ruling. The only change to Ley 346 in the window, DNU 366/2025 (in force from publication on 29/5/2025), rewrites the naturalization conditions (arts. 2 and 6). It adds no requirement to give up the nationality of origin, and searches of the decree for 'nacionalidad de origen', 'doble nacionalidad' and 'renuncia' found nothing. No new ruling was shown. The answer and the inherited implementation rating therefore stay the same. I have a concern about the starting answer: Padilla was never read in full, and its citation and dual-nationality holding are taken from secondary sources only.",
+   "packet": "thin",
+   "missing": "The full text of Ley 346 as consolidated on 1/1/2023 and 1/1/2026 (P3 failed to load). The full text of CSJN 'Padilla, Miguel' (Fallos 330:1436, 2007) and any later CSJN rulings on keeping the nationality of origin. Any DNM practice data or reports on naturalizations after the 2025 transfer of competence.",
+   "confidence": "low"
+  },
+  "q133": {
+   "question_id": 133,
+   "answer_2026": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025, art. 15",
+     "article": "Ley 25.871 art. 61 (substituted)",
+     "kind": "amended",
+     "what_changed": "Before, DNM had to ('shall', per the MRD's 2023 quote) order an irregular migrant to regularize before ordering expulsion. Now it has discretion: 'la DIRECCIÓN NACIONAL DE MIGRACIONES podrá intimarlo a regularizar su situación en el plazo perentorio que fije a tal efecto'. The consolidated text records 'Artículo sustituido por art. 15 del Decreto Nº 366/2025 ... Vigencia: a partir del día de su publicación'. A regularization route survives, but it is now discretionary.",
+     "relied_on": [
+      "E1",
+      "P5",
+      "P2"
+     ]
+    },
+    {
+     "date": "2024-09-16",
+     "instrument": "Disposición DI-2024-388-APN-DNM#JGM (Régimen Especial de Regularización Migratoria para Nativos de la República Bolivariana de Venezuela), extended by Disposición 1177/2024",
+     "article": "arts. 1-3; Anexo I art. 2",
+     "kind": "new_instrument",
+     "what_changed": "A temporary special regularization regime for Venezuelan nationals, in force 10 days after publication on 6/9/2024, running 90 days, then extended 'por única vez' for 30 days from 20/12/2024. While it ran, art. 61 expulsions of applicants were suspended. It had lapsed before 1/1/2026, so it does not change the 2026 answer.",
+     "relied_on": [
+      "E2",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Ley 25.871 art. 17 is unchanged: 'El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros'. Art. 61 still lets DNM, taking into account profession, family ties and length of stay, call on the migrant to regularize before expulsion. However, DNU 366/2025 replaced the mandatory duty with 'podrá intimarlo', so the opportunity exists on both dates but is no longer guaranteed. I kept implementation at Usually because the material does not quantify any shift in practice. CAREF (2026) shows only that administrative expulsion orders follow failures to regularize, for example for lack of a valid document from the country of origin. That covers irregular migrants generally for 2019-2026, with no rates given.",
+   "packet": "thin",
+   "missing": "The 1/1/2023 consolidated text of Ley 25.871 art. 61 (the 'deberá' wording is reconstructed from the MRD quote, not read). Any judicial suspension or congressional rejection of DNU 366/2025 before 1/1/2026. Full DNM and CAREF data on regularizations granted versus administrative expulsion orders for 2022-2025.",
+   "confidence": "medium"
+  },
+  "q137": {
+   "question_id": 137,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia 366/2025, arts. 37, 39, 43",
+     "article": "Ley 346 arts. 2 and 6 (substituted); arts. 3, 4, 5, 11 (repealed)",
+     "kind": "amended",
+     "what_changed": "Ley 27.512 art. 17 sends stateless persons' naturalization to Ley 346, and Ley 346 now requires 2 years of 'continua y legal' residence 'sin haber realizado ninguna salida al exterior'. The DNM now grants the carta de naturalización instead of the federal courts. The decree's recitals call this a change to the 'supuestos bajo los cuales se puede acceder a la ciudadanía argentina'. The route to citizenship stays, under stricter conditions.",
+     "relied_on": [
+      "E1",
+      "P2"
+     ]
+    },
+    {
+     "date": "2023-11-27",
+     "instrument": "Resolución CONARE 1016/2023, Plan Nacional de Reasentamiento y Vías Complementarias de Admisión",
+     "article": "art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Creates a resettlement and admission plan for refugees, stateless persons and others needing international protection. It concerns admission, not citizenship, and leaves Ley 27.512 arts. 17 and 59 untouched.",
+     "relied_on": [
+      "P8"
+     ]
+    }
+   ],
+   "reason": "Ley 27.512 art. 17 ('Toda persona apátrida tiene derecho a naturalizarse, de conformidad con la ley 346 ... y las facilidades otorgadas en la presente ley') and art. 59 (priority treatment, fee waivers, free legal aid, document exemptions, and applications by guardians for unaccompanied stateless children) read the same in the text shown, and no amendment is recorded. The answer is Yes on both dates. However, Ley 346, which art. 17 incorporates, was tightened by DNU 366/2025 (legal residence, no trips abroad, DNM as the granting authority), so the protection is not the same. Implementation carries the MRD rating forward. No practice evidence specific to stateless naturalizations was found; the CONARE and UNHCR sources named cover mostly refugees and were not read.",
+   "packet": "thin",
+   "missing": "The version history of Ley 27.512 (the actualización page failed). The 1/1/2023 text of Ley 346 arts. 1-2 (P3 failed), and whether art. 1 on ius soli was touched. Whether any court or Congress suspended DNU 366/2025's Ley 346 provisions before 1/1/2026. CONARE statistics on stateless recognitions and naturalizations for 2022-2025.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 57,
+  "out_tokens": 6221,
+  "tokens": {
+   "input": 1221,
+   "output": 6221,
+   "cache_read": 37182,
+   "cache_write": 43399
+  },
+  "cost_usd": 0.4786
+ },
+ "opened": [],
+ "searches": []
+}

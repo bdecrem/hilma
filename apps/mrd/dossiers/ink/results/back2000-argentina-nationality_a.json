@@ -1,0 +1,729 @@
+{
+ "name": "back2000-argentina-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "Ley 22.439 ('Ley General de Migraciones', 1981) was in force until 21/1/2004 (derogated by Ley 25.871) and contained no provision revoking citizenship for convictions; the 1869 Ley 346 contained no such provision either (Art. 8 only bars political rights for naturalized citizens serving an infamante or de muerte sentence). No revocation ruling or practice document exists. Law-only basis; no practice evidence for that period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "Ley 25.871 (in force since 21/1/2004) and its regulation (Decreto 616/2010 only in May 2010) contain no citizenship-loss provision; Ley 346 restored by Ley 23.059 (1984) still contained none. No practice evidence found for that period. Law-only basis."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "Decreto 616/2010 (BO 6/5/2010) regulates Ley 25.871 and does not alter citizenship status on conviction. Law-only basis; no practice of revocation documented at that date."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Convictions do not affect citizenship status",
+     "implementation": "Effectively Always",
+     "basis": "Ley 25.871 (2004-2017) and Ley 346 in force (1984-2017); no provision removes citizenship on conviction. DNU 70/2017 (2017-2020), which amended Ley 346 (Art. 2, inciso 1) and Ley 25.871, likewise contains no loss-of-citizenship provision. Law-only basis; no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 346 (Ley de Ciudadanía), 01-10-1869",
+     "article": "Art. 8 (no loss of citizenship; political rights limited to naturalized citizens serving infamante/de muerte sentences)",
+     "role": "other_in_force",
+     "in_force": "01-10-1869 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 346 (Ley de Ciudadanía), 01-10-1869",
+     "article": "Art. 2 (naturalization, 2-year residence)",
+     "role": "cited",
+     "in_force": "01-10-1869 to 02-11-2012 (as amended); 2-year pre-2017 formulation per Art. 1/Art. 2 original",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Constitución Nacional (ley 24.430, 1994)",
+     "article": "Art. 20 (nationalization after 2 continuous years)",
+     "role": "other_in_force",
+     "in_force": "10-12-1994 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina), 17-12-2003 (BO 21/01/2004)",
+     "article": "entire text (repealed Ley 22.439)",
+     "role": "other_in_force",
+     "in_force": "21-01-2004 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (Ley General de Migraciones y de Fomento de la Inmigración), 1981",
+     "article": "entire text",
+     "role": "predecessor",
+     "in_force": "1981 to 21-01-2004",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (BO 21/1/2004)",
+     "article": "Art. 124",
+     "kind": "amended",
+     "what_changed": "Enacted; derogated Ley 22.439 and Decreto 1023/94. No citizenship-loss provision added.",
+     "passage": "ABROGACION DE LA LEY 22439 Y EL DECRETO 1023/94",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "entire text",
+     "kind": "amended",
+     "what_changed": "Regulates Ley 25.871; does not modify citizenship rules or create any citizenship-loss power.",
+     "passage": "REGLAMENTACION DE LA LEY DE MIGRACIONES N° 25.871 Y SUS MODIFICATORIAS.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "date": "2012-11-02",
+     "instrument": "Ley 26.774 (BO 02/11/2012)",
+     "article": "Art. 7 of Ley 346",
+     "kind": "amended",
+     "what_changed": "Sustituyen Art. 7 of Ley 346 (political rights for Argentines from 16). Does not touch citizenship status.",
+     "passage": "ARTICULO 1° — Modifícase el artículo 7° de la ley 346, que quedará redactado de la siguiente manera: Artículo 7°: Los argentinos que hubiesen cumplido la edad de dieciséis (16) años, gozan de todos los derechos políticos conforme a la Constitución y a las leyes de la República.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/204176/texto"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU 70/2017; BO 30/01/2017)",
+     "article": "Art. 27 (Art. 2 inciso 1 de Ley 346)",
+     "kind": "amended",
+     "what_changed": "Replaced Art. 2 inciso 1 of Ley 346 (residentes permanentes o temporarios, jueces federales). No loss-of-citizenship provision added. In force until 05/03/2021.",
+     "passage": "Sustitúyese el inciso 1° del artículo 2° de la Ley N° 346 por el siguiente: “1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA de acuerdo al marco normativo migratorio vigente, como residentes permanentes o temporarios, en forma continua durante los DOS (2) años anteriores a la solicitud y manifestasen ante los jueces federales su voluntad de serlo.”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    }
+   ],
+   "repealed_search": "Searched the textes and version-history pages of Ley 346, Ley 25.871, Ley 22.439, Decreto 616/2010, Decreto 70/2017 and Constitution Art. 20 for any provision revoking citizenship for convictions: none found in 2000-2020. Ley 346 Art. 8 (political rights) bars only the exercise of political rights for naturalized citizens serving infamante or de muerte sentences — not loss of citizenship.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Dating of Ley 346: original 1869 text read; 1984-2017 version reconstructed from the version-history notes (ley 23.059 repealed the 1977 modifications) + pre-70/2017 texto actualizado note. For 2020, the DNU 70/2017 wording (Art. 2, inciso 1) was read in full. No practice evidence exists for any cited date; this is law-only, and the starting answer is retained as given.",
+   "sources_opened": [
+    {
+     "title": "Ley 346 - Texto original (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 - Texto actualizado y antecedentes normativos",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion"
+    },
+    {
+     "title": "Ley 346 - Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican"
+    },
+    {
+     "title": "Ley 346 - Resumen",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854"
+    },
+    {
+     "title": "Ley 25.871 - Resumen (BO 21/01/2004)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "title": "Decreto 70/2017 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Ley 26.774 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/204176/texto"
+    },
+    {
+     "title": "Decreto 138/2021 - Texto original",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305"
+    },
+    {
+     "title": "Constitución Nacional - Texto original (Art. 20)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "No ruling found; the MRD's citation rests on Constitution Art. 20 + Ley 346. The answer does NOT rest on any loss-of-citizenship provision (there is none). Ley 346 Art. 8 concerns only political rights of naturalized citizens convicted of infamante or de muerte sentences, not loss of citizenship. No practice evidence for any date; law-only basis."
+  },
+  "q65": {
+   "question_id": 65,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution Art. 20 (2-year residence) and Ley 346 Art. 2 (2-year residence) in force; no practice evidence for that date. Law-only basis; MRD 2020 rating is Usually; Effectively Always. No practice evidence: low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) in force (renewed migration regime); Ley 346 Art. 2 in force (1984-2017 original text). No practice evidence for that date; law-only."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Decreto 616/2010 (May 2010) regulates Ley 25.871 and the naturalization process; SAAp journal article (2015) reports ~1,000-1,800 naturalizations/year 1991-2010 (practice, regular migrants). Sparse but real practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same legal framework; RENAPER report (2013-2023 data) documents ongoing grants; ~1,000-2,200 naturalizations/yr (SAAp, 2015). Thin practice evidence: low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional Art. 20 (ley 24.430, 1994)",
+     "article": "Art. 20",
+     "role": "cited",
+     "in_force": "10-12-1994 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 346 (Ley de Ciudadanía), 01-10-1869",
+     "article": "Art. 2 (inciso 1, 2-year residence; inciso 2 services-based; services item 7 spouse of Argentine)",
+     "role": "cited",
+     "in_force": "01-10-1869 to today (1984-2017 original text; 2017-2021 DNU 70/2017 version)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Constitución Nacional Art. 20 (ley 24.430, 1994)",
+     "article": "predecessor (1853 original Art. 20)",
+     "role": "predecessor",
+     "in_force": "1853 to 10-12-1994",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley 22.439 (Ley General de Migraciones), 1981",
+     "article": "entire text",
+     "role": "predecessor",
+     "in_force": "1981 to 21-01-2004",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina), 17-12-2003",
+     "article": "entire text",
+     "role": "other_in_force",
+     "in_force": "21-01-2004 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (BO 21/1/2004)",
+     "article": "(Ley 22.439 repealed; Art. 124)",
+     "kind": "amended",
+     "what_changed": "Enacted; derogated Ley 22.439 and its regulation Decreto 1023/94. Does not change the citizenship pathway.",
+     "passage": "ABROGACION DE LA LEY 22439 Y EL DECRETO 1023/94",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "entire text",
+     "kind": "amended",
+     "what_changed": "Regulates Ley 25.871 (incl. naturalization-adjacent matters). Does not change citizenship pathway.",
+     "passage": "REGLAMENTACION DE LA LEY DE MIGRACIONES N° 25.871 Y SUS MODIFICATORIAS.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU 70/2017; BO 30/01/2017)",
+     "article": "Art. 27 (Art. 2 inciso 1 de Ley 346)",
+     "kind": "amended",
+     "what_changed": "Art. 2 inciso 1 restricted to 'residentes permanentes o temporarios' and required 'jueces federales'; before 2017: original 1869 text ('dos años continuos', 'jueces federales de sección'). In force 30/01/2017 to 05/03/2021.",
+     "passage": "Sustitúyese el inciso 1° del artículo 2° de la Ley N° 346 por el siguiente: “1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA de acuerdo al marco normativo migratorio vigente, como residentes permanentes o temporarios, en forma continua durante los DOS (2) años anteriores a la solicitud y manifestasen ante los jueces federales su voluntad de serlo.”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    }
+   ],
+   "repealed_search": "Searched May-2000-era versions of Ley 346 (pre-2017 restored original text), Ley 22.439 (1981) text, Decreto 1023/94 and their version-history pages for a citizenship-pathway protection that did not exist: none repealed for economic migrants; the pathway (2-year continuous residence) has existed continuously since 1869. No earlier text restricted or abolished the pathway.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada Argentina, RENAPER (2013-2023)",
+     "url": "https://www.argentina.gob.ar/interior/renaper/estadistica-de-poblacion/caracterizacion-sociodemografica-de-la-poblacion",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "(im)posible ciudadano extranjero. Ciudadanía y nacionalidad en Argentina (Revista SAAp)",
+     "url": "https://revista.saap.org.ar/index.php/revista/article/download/237/rsaap.9.2.a6/923",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "In-force text for 2000-2016 reconstructed from the version-history notes on the texto actualizado page (ley 23.059 repealed the 1977 Ley 21.610 modifications) plus the original texto of 1869. 2017-2020 version read in full (DNU 70/2017). Practice evidence thin before 2010.",
+   "sources_opened": [
+    {
+     "title": "Ley 346 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion"
+    },
+    {
+     "title": "Ley 346 - Normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican"
+    },
+    {
+     "title": "Decreto 70/2017 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Ley 25.871 - Resumen",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "title": "Ley 26.774 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/204176/texto"
+    },
+    {
+     "title": "Constitución Nacional Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+    },
+    {
+     "title": "RENAPER población nacionalizada",
+     "url": "https://estadisticas.renaper.gob.ar/app_naturalizados/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "No ruling found. MRD starting answer (Yes) retained. Pathway is Constitution Art. 20 + Ley 346 Art. 2."
+  },
+  "q67": {
+   "question_id": 67,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution Art. 20 and Ley 346 Art. 2 apply to all foreigners (humanitarian or economic) without distinction; Ley 26.165 (2006), predecessor Decretos/CEPARE practice, regulate refugees but do not modify the citizenship pathway. No practice evidence for that date."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) in force. Ley 26.165 not yet in force (2006). Pathway unchanged. No practice evidence for that date."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Decreto 616/2010 (May, 2010), Ley 25.871. SAAp data (~1,000-1,800/yr 1991-2010) — regular migrants; refugees/asylum seekers practice not documented in that source."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same framework; RENAPER data 2013-2023 documents regular-migrant grants; refugees/asylum-seekers to date undocumented. Low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional Art. 20 (ley 24.430, 1994)",
+     "article": "Art. 20",
+     "role": "cited",
+     "in_force": "10-12-1994 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 346 (Ley de Ciudadanía), 01-10-1869",
+     "article": "Art. 2",
+     "role": "cited",
+     "in_force": "01-10-1869 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado), 08-11-2006",
+     "article": "entire text",
+     "role": "other_in_force",
+     "in_force": "01-12-2006 to today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Decreto 1023/1994 (ley 22.439 regulation)",
+     "article": "entire text",
+     "role": "predecessor",
+     "in_force": "1994 to 21-01-2004",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "entire text",
+     "role": "predecessor",
+     "in_force": "1981 to 21-01-2004",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (BO 21/1/2004)",
+     "article": "(derogated Ley 22.439)",
+     "kind": "amended",
+     "what_changed": "Enacted; derogated Ley 22.439 and Decreto 1023/94. Does not change the citizenship pathway.",
+     "passage": "ABROGACION DE LA LEY 22439 Y EL DECRETO 1023/94",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "date": "2006-12-01",
+     "instrument": "Ley 26.165 (BO 01/12/2006)",
+     "article": "entire text",
+     "kind": "new_instrument",
+     "what_changed": "Enacted the General Law on Recognition and Protection of the Refugee; does not modify the citizenship pathway.",
+     "passage": "LEY GENERAL DE RECONOCIMIENTO Y PROTECCION AL REFUGIADO",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-122609/texto"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "entire text",
+     "kind": "amended",
+     "what_changed": "Regulates Ley 25.871; does not modify the citizenship pathway.",
+     "passage": "REGLAMENTACION DE LA LEY DE MIGRACIONES N° 25.871 Y SUS MODIFICATORIAS.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU 70/2017; BO 30/01/2017)",
+     "article": "Art. 27 (Art. 2 inciso 1 de Ley 346)",
+     "kind": "amended",
+     "what_changed": "Replaces Art. 2 inciso 1 (residentes permanentes o temporarios, jueces federales). The refugee-citizenship pathway is unchanged in principle.",
+     "passage": "Sustitúyese el inciso 1° del artículo 2° de la Ley N° 346 por el siguiente: “1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA de acuerdo al marco normativo migratorio vigente, como residentes permanentes o temporarios, en forma continua durante los DOS (2) años anteriores a la solicitud y manifestasen ante los jueces federales su voluntad de serlo.”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    }
+   ],
+   "repealed_search": "Searched the 2000-2020 history of the Constitution Art. 20, Ley 346 Art. 2, Ley 26.165, Ley 25.871 and Decreto 616/2010 for a protection that existed then and was repealed: none. The humanitarian-migrant citizenship pathway rests entirely on the same 2-year continuous-residence rule as economic migrants; no special refugee-citizenship provision was abolished between 2000 and 2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada (RENAPER, 2013-2023)",
+     "url": "https://www.argentina.gob.ar/interior/renaper/estadistica-de-poblacion/caracterizacion-sociodemografica-de-la-poblacion",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "(im)posible ciudadano extranjero (Revista SAAp)",
+     "url": "https://revista.saap.org.ar/index.php/revista/article/download/237/rsaap.9.2.a6/923",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same as q65; Ley 26.165 not read in full (only summary page). Practice evidence does not cover refugees/asylum seekers specifically; law-only for that group.",
+   "sources_opened": [
+    {
+     "title": "Ley 346 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 - Resumen",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "title": "Decreto 70/2017 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Ley 26.774 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/204176/texto"
+    },
+    {
+     "title": "Constitución Nacional Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+    },
+    {
+     "title": "RENAPER población nacionalizada",
+     "url": "https://estadisticas.renaper.gob.ar/app_naturalizados/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "low",
+   "notes": "Answer (Yes) rests on Constitution Art. 20 + Ley 346 Art. 2 (no distinguishing provision for humanitarian migrants); Ley 26.165 only recognizes refugees, no citizenship right. No practice evidence for refugees/asylum seekers specifically."
+  },
+  "q69": {
+   "question_id": 69,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitution Art. 20 and Ley 346 Art. 2 (inciso 2, item 7: 'haberse casado con mujer argentina' — spouse of Argentine, any time of residence) in force. No practice evidence for that date."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (2004) in force; Ley 346 Art. 2 (spouse-of-Argentine item). No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Decreto 616/2010; same as q67: SAAp data (~1,000-1,800/yr). No family-specific data; thin practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Same framework; RENAPER data (2013-2023) documents regular-migrant grants; no family-specific practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional Art. 20 (ley 24.430, 1994)",
+     "article": "Art. 20",
+     "role": "cited",
+     "in_force": "10-12-1994 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 346 (Ley de Ciudadanía), 01-10-1869",
+     "article": "Art. 2 (inciso 2, item 7: spouse of Argentine; inciso 1: 2-year residence)",
+     "role": "cited",
+     "in_force": "01-10-1869 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 346 (Ley de Ciudadanía), 01-10-1869",
+     "article": "Art. 12 (children of Argentine nativos opt in)",
+     "role": "cited",
+     "in_force": "01-10-1869 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "entire text",
+     "role": "predecessor",
+     "in_force": "1981 to 21-01-2004",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 25.871 (2004)",
+     "article": "entire text",
+     "role": "other_in_force",
+     "in_force": "21-01-2004 to today",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (BO 21/1/2004)",
+     "article": "(derogated Ley 22.439)",
+     "kind": "amended",
+     "what_changed": "Enacted; derogated Ley 22.439 and Decreto 1023/94. Does not change the citizenship pathway.",
+     "passage": "ABROGACION DE LA LEY 22439 Y EL DECRETO 1023/94",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU 70/2017; BO 30/01/2017)",
+     "article": "Art. 27 (Art. 2 inciso 1 de Ley 346)",
+     "kind": "amended",
+     "what_changed": "Replaces inciso 1; does not modify the inciso 2 (services) pathway, incl. spouse-of-Argentine item. In force until 05/03/2021.",
+     "passage": "Sustitúyese el inciso 1° del artículo 2° de la Ley N° 346 por el siguiente: “1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA de acuerdo al marco normativo migratorio vigente, como residentes permanentes o temporarios, en forma continua durante los DOS (2) años anteriores a la solicitud y manifestasen ante los jueces federales su voluntad de serlo.”",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    }
+   ],
+   "repealed_search": "Searched the Ley 346 history (1869-1984-2017) and Ley 22.439 for a family-migrant citizenship pathway repealed between 2000 and 2020: none. The services-based pathway (inciso 2, item 7: spouse of Argentine, any time of residence) survived into 2020; only inciso 1 (2-year residence) was amended by DNU 70/2017.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Caracterización sociodemográfica de la población nacionalizada (RENAPER, 2013-2023)",
+     "url": "https://www.argentina.gob.ar/interior/renaper/estadistica-de-poblacion/caracterizacion-sociodemografica-de-la-poblacion",
+     "year": 2023,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "(im)posible ciudadano extranjero (Revista SAAp)",
+     "url": "https://revista.saap.org.ar/index.php/revista/article/download/237/rsaap.9.2.a6/923",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Same as q65; the services-based pathway (inciso 2 item 7) in pre-2025 text read from texto original of 1869 (restored 1984). Practice evidence does not document family migrants specifically; only regular migrants overall.",
+   "sources_opened": [
+    {
+     "title": "Ley 346 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    },
+    {
+     "title": "Ley 346 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 - Resumen",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016"
+    },
+    {
+     "title": "Decreto 70/2017 - Texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Constitución Nacional Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+    },
+    {
+     "title": "RENAPER población nacionalizada",
+     "url": "https://estadisticas.renaper.gob.ar/app_naturalizados/"
+    }
+   ],
+   "starting_answer_concern": "The MRD citation ('Article 12 of Act 346 says children of citizens automatically have citizenship') is incomplete: Art. 12 covers children of Argentine nativos opting for origin citizenship; the operative family-migrant pathway is Art. 2 inciso 2 item 7 (spouse of Argentine, any residence time) and Art. 3 for children of naturalized citizens. Starting answer (Yes) retained.",
+   "confidence": "low",
+   "notes": "No ruling found. Family-specific practice evidence absent; rate from general-migrants evidence."
+  }
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 33,
+  "searches": 14,
+  "reads": 19,
+  "out_tokens": 24740,
+  "peak_context": 49125,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 921
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/versiones",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2002/01005.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.refworld.org/sites/default/files/2024-05/14234.pdf",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
+   "find": "Art. 2|Artículo 2|inciso 1|ley 21610|ley 346"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "artículo 2"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "artículo 27"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/texact.htm",
+   "find": "Articulo 2|Artículo 2|Artículo 1°|Artículo 12|inciso"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/241471/20210305",
+   "find": "Artículo 2|Artículo 1|artículo 2"
+  },
+  {
+   "url": "https://www2.hcdn.gob.ar/export/hcdn/secparl/dgral_info_parlamentaria/dip/archivos/Ley_346_TA.pdf",
+   "find": "Artículo 2|inciso 1|ley 21610|ley 23059"
+  },
+  {
+   "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_616_2010.pdf",
+   "find": "346|ciudad|nacionalización|Articulo 2"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto",
+   "find": "Artículo 20"
+  },
+  {
+   "url": "https://estadisticas.renaper.gob.ar/app_naturalizados/",
+   "find": null
+  },
+  {
+   "url": "https://estadisticas.renaper.gob.ar/app_naturalizados/tramites",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/204176/texto",
+   "find": "ARTICULO 1"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto",
+   "find": "Artículo 2|Artículo 8|Artículo 12"
+  }
+ ],
+ "searches": [
+  "Ley 346 ciudadanía Argentina artículo 2 texto actualizado",
+  "Constitución Argentina artículo 20 nacionalización texto 1994",
+  "Ley 346 artículo 2 versión anterior texto 2020 \"dos años\" naturalización",
+  "Ley 346 artículo 2 inciso 1 sustituido Ley 21610 1977 \"residido\"",
+  "DNU 70/2017 ley 346 artículo 2 inciso 1 texto",
+  "Decreto 616/2010 ley 346 artículo 2 naturalización texto",
+  "Decreto 138/2021 artículo 2 ley 346 inciso 1 texto",
+  "Decreto 616/2010 reglamentación Ley 25.871 naturalización ciudadanía modificación ley 346",
+  "Ley 25871 2004 derogación Ley 22439 texto",
+  "naturalizaciones Argentina anuario migraciones 2005 cartas de ciudadanía N° otorgadas",
+  "Argentina naturalisation naturalización 2000 2003 procedimiento Jueces Federales legajos",
+  "Argentina naturalización carta de ciudadanía número tramitaciones 2010 2015 datos",
+  "Ley 26774 2012 modificación Ley 346 artículo texto",
+  "Ley 26165 2006 Boletín Oficial fecha registro refugiados texto"
+ ]
+}

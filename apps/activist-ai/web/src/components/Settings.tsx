@@ -156,9 +156,8 @@ export function SettingsView(props: { ola: Ola; titleRef?: (el: HTMLHeadingEleme
             <h1 id="settings-title" class="files-title" ref={props.titleRef} tabindex="-1">
               Settings
             </h1>
-            <p class="files-lede">How this project works, and what may leave this machine.</p>
             <p class="files-lede">
-              Your password, passkeys and Macs are in <a href="#/account">Your account</a>.
+              <a href="#/account">Your account</a>
             </p>
           </div>
         </div>
@@ -243,7 +242,6 @@ export function SettingsView(props: { ola: Ola; titleRef?: (el: HTMLHeadingEleme
             <Show when={setUp()}>
               <fieldset class="setting-stops" disabled={busy() || !st().owner}>
                 <legend class="setting-name small">When a request looks like a stretch</legend>
-                <p class="setting-note stretch-note">Ola says a request may be a stretch for its own model only from what it can see: an error, reaching the most it may do for one request, three steps in a row that did not work, files far larger than it can read at once, or a long build in many parts.</p>
                 <div class="stops">
                   <For each={STRETCH.filter((o) => o.value !== 'handover' || onList().length)}>
                     {(o) => (

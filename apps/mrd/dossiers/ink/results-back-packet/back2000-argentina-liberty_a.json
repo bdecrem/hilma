@@ -1,0 +1,241 @@
+{
+ "name": "back2000-argentina-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 17.081 (BO 12-01-1967) approved the 1963 Vienna Convention on Consular Relations: \"Apruébase la 'Convención de Viena de 1963, sobre Relaciones Consulares'\". The Convention, ratified and approved by statute, is part of Argentine law. The migration statute then in force, Ley 22.439, added no consular rule. There is no practice evidence for this period in the material: the CELS 2002 report was not readable (P13). The rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same basis: Ley 17.081 / the Vienna Convention, with no amendments (P11 lists no linked norms). Ley 25.871 (BO 21-01-2004) replaced Ley 22.439 but added no consular-communication rule; its only mentions of consuls concern diplomatic exemptions and visas. No practice evidence for this period; the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same basis: Ley 17.081. Decreto 616/2010 was not yet in force; it was published 06-05-2010. No practice evidence for this period; the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 17.081, plus Decreto 616/2010 art. 61 (BO 06-05-2010). Art. 61 requires that, in the procedure declaring a stay irregular and ordering expulsion, \"Se deberá resguardar el derecho de la persona a la información sobre la asistencia consular conforme lo dispuesto por la Convención de Viena\". The only practice evidence is the Global Detention Project's 2017 UPR submission (P14), about migrants facing expulsion around 2016–17. It describes three Chinese nationals held for more than 150 days in Rafaela \"sin protección consular\". That is an isolated case after this date, so the rating is low confidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "1967-01-12",
+     "instrument": "Ley 17.081 (Vienna Convention on Consular Relations 1963)",
+     "article": "Art. 1 (approval of the Convention)",
+     "kind": "enacted",
+     "what_changed": "Approved the Vienna Convention on Consular Relations. It is the basis of the protection on every date. InfoLEG shows no amending norms.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P11"
+     ]
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 122, 124",
+     "kind": "replaced",
+     "what_changed": "Repealed Ley 22.439 and Decreto 1023/94 and replaced the migration regime. It added no consular-communication provision, so the indicator is unaffected.",
+     "relied_on": [
+      "E2",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010 (Reglamentación de la Ley 25.871)",
+     "article": "Art. 61",
+     "kind": "new_instrument",
+     "what_changed": "Added an express domestic duty to safeguard the person's right to information on consular assistance under the Vienna Convention, within the procedure declaring a stay irregular and ordering expulsion. It strengthens, but does not create, the protection.",
+     "relied_on": [
+      "E3",
+      "P3",
+      "P4",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "Ley 17.081 approves the Vienna Convention, which Argentina ratified and which is part of the national legal order. That carries the \"Yes\" on all four dates. From May 2010, Decreto 616/2010 art. 61 adds a domestic rule that the right to consular information \"se deberá resguardar\". That addition is why the change is coded \"not the same\". DNU 70/2017 did not touch the consular rule. Practice evidence is limited to one GDP-documented case (P14, around 2016–17) of detention without consular protection; earlier periods have none.",
+   "packet": "thin",
+   "missing": "Art. 36 of the Convention text annexed to Ley 17.081 (P2 showed only arts. 1 and 5). Practice sources on consular notification for 2000–2015, such as the CELS 2002 report (unreadable, P13) and Procuración Penitenciaria reports.",
+   "confidence": "medium"
+  },
+  "q17": {
+   "question_id": 17,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 arts. 40–42 let the Ministerio del Interior or the DNM order the \"detención\" of a foreigner whose expulsion had been decreed, with no exception for children. No child-specific prohibition existed. The CRC has constitutional rank (art. 75 inc. 22) but contains no express ban on migration detention of children."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 arts. 70–72 (from 21-01-2004) allow judicial \"retención\" for expulsion with no exemption for children. Ley 26.061 was not yet in force; it was published 26-10-2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 arts. 70–72 unchanged. Ley 26.061 (2005) sets general best-interests principles but does not use the terms detención or detenido and does not prohibit migration detention of children. Ley 26.165 art. 53 (2006) only provides specialised care for refugee minors. Ley 26.202 (2007) approves the Migrant Workers Convention, which has no such ban."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 arts. 70–72 and Decreto 616/2010 arts. 70–71 govern retention with no child-specific prohibition. Nothing changed before DNU 70/2017, which widened retention and also contains no child exemption."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 70–72, 124",
+     "kind": "replaced",
+     "what_changed": "Replaced Ley 22.439's administrative detention (arts. 40–42) with judicially ordered retention. Neither text bars detaining children.",
+     "relied_on": [
+      "P1",
+      "P9"
+     ]
+    },
+    {
+     "date": "2005-10-26",
+     "instrument": "Ley 26.061 (Protección Integral de los Derechos de las Niñas, Niños y Adolescentes)",
+     "article": "Arts. 1–3",
+     "kind": "new_instrument",
+     "what_changed": "Made the CRC and the best-interests principle mandatory in every administrative act, but contains no prohibition on migration detention of children. The answer is unchanged.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "Art. 21 (substituting Ley 25.871 art. 70); arts. 69 bis–undecies",
+     "kind": "amended",
+     "what_changed": "Broadened retention (preventive retention from the start of the summary procedure; 30-day terms). It adds no child exemption, so the answer is unchanged.",
+     "relied_on": [
+      "P6",
+      "P14"
+     ]
+    }
+   ],
+   "reason": "No instrument in force on any date between 2000 and 2020 contains words prohibiting the detention of children for migration reasons. Ley 22.439 art. 40 and Ley 25.871 art. 70 authorise detention or retention of \"un extranjero\" without excepting minors. Ley 26.061, Ley 26.165 art. 53 and Ley 26.202 contain only general child-protection principles. Under the instrument, those principles do not make a \"Yes\".",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q19": {
+   "question_id": 19,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 art. 40: \"Decretada la expulsión de un extranjero, el Ministerio del Interior o la Dirección Nacional de Migraciones, podrán ordenar su detención mediante resolución fundada\". This is administrative detention for expulsion, so there is no prohibition."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 art. 70 (in force from 21-01-2004): once expulsion is final, the authority \"solicitarán a la autoridad judicial competente que ordene su retención\". Exceptionally, retention may be ordered before the order is final. Detention is limited and judicial but still permitted."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 arts. 70–72 unchanged; Decreto 616/2010 was not yet in force (BO 06-05-2010)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 art. 70 plus Decreto 616/2010 art. 70. The decree permits retention of up to 15 days, extendable by up to 30 more with reports to the court every 10 days. Detention is still allowed. DNU 70/2017, which widened retention further, came later."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 70–72, 124",
+     "kind": "replaced",
+     "what_changed": "Replaced Ley 22.439 arts. 40–42 (administrative detention by the Ministry or DNM) with retention ordered by a judge, mainly after the expulsion is final. This limits detention but does not prohibit it.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P9"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Arts. 70–71",
+     "kind": "new_instrument",
+     "what_changed": "Regulated retention: 15-day limit, extension of up to 30 days with reports every 10 days, provisional release on bail, and a ban on bail that is impossible to meet. Detention is regulated, not prohibited.",
+     "relied_on": [
+      "E2",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto DNU 70/2017",
+     "article": "Art. 21 (new Ley 25.871 art. 70); art. 11 (art. 69 bis)",
+     "kind": "amended",
+     "what_changed": "Allowed \"retención preventiva\" at any stage of the summary procedure and set 30-day terms that courts can extend. This expanded detention; the answer remains No. It was repealed by Decreto 138/2021, outside the window.",
+     "relied_on": [
+      "E3",
+      "P6",
+      "P14"
+     ]
+    }
+   ],
+   "reason": "On every date the governing text authorises detention or retention of foreigners for expulsion. Ley 22.439 art. 40 says the authorities \"podrán ordenar su detención\". Ley 25.871 art. 70 lets them ask a judge to order \"retención\", and DNU 70/2017 adds \"retención preventiva\". None of these prohibits detention based on migration status, so the answer is No throughout.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 51,
+  "out_tokens": 6045,
+  "tokens": {
+   "input": 1246,
+   "output": 6045,
+   "cache_read": 64477,
+   "cache_write": 66318
+  },
+  "cost_usd": 0.658
+ },
+ "opened": [],
+ "searches": []
+}

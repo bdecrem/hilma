@@ -401,6 +401,9 @@ def transcribe(argv):
     print(text[:3000] + ("\n[…]" if len(text) > 3000 else ""))
 
 
+NO_WORDS = "The picture contains no text at all: no letters, words, numbers, captions, labels, logos, signs or watermarks anywhere."
+
+
 def draw(argv):
     cmd = "ola-draw"
     js = take_flag(argv, "--json", False)
@@ -408,7 +411,9 @@ def draw(argv):
     size = take_flag(argv, "--size")
     if len(argv) != 1 or not out:
         fail(cmd, 'usage: ola-draw "<what to draw>" --out picture.png [--size 1024x1024] [--json]', 2)
-    body = {"prompt": argv[0]}
+    # Words in a made picture come out misspelled (Bart, Dec 8: a share image titled "Indie Terno"
+    # for "Indie Techno"), so every brief asks for none: a title or label is set on top in code.
+    body = {"prompt": argv[0].rstrip(" .") + ". " + NO_WORDS}
     if size:
         body["size"] = size
     status, j = call(cmd, "/v1/images/generations", body, timeout=900, tries=2)
@@ -421,7 +426,7 @@ def draw(argv):
         f.write(base64.b64decode(d["b64_json"]))
     if js:
         return out_json({"saved": out, "type": d.get("type")})
-    print("Drew the picture and saved it as %s. Words in a picture come out badly: set any text on top with HTML or SVG instead." % out)
+    print("Drew the picture and saved it as %s. It was asked to hold no words. If it needs a title or label, put the real words on top in code (HTML or SVG on a page; drawn onto the file with Pillow for a share image), and look at the picture before you use it." % out)
 
 
 def lookup(argv):

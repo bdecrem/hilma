@@ -21,8 +21,13 @@ struct TurnView: View {
   var load: ((String) async -> Data?)?
   /// Files this turn made that neither its steps nor the record know (the cloud's file list by time).
   var alsoMade: [String] = []
+  /// "This was wrong" under it (a cloud project, as the website's WrongMark): kept as a test or not,
+  /// and the yes or the Undo (nil: not offered here).
+  var wrongMarked = false
+  var markWrong: ((_ marked: Bool, _ why: String) async throws -> Void)? = nil
   /// "and 2 more pictures" pressed: every picture inline.
   @State private var allPictures = false
+  @State private var askingWrong = false
 
   var body: some View {
     VStack(alignment: .leading, spacing: Space.l) {
@@ -51,6 +56,7 @@ struct TurnView: View {
         }
         if let e = turn.error { ProblemView(problem: e) }
         else if turn.status == .stopped { Text("Stopped. What it finished is in the folder.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3) }
+        #if os(macOS)
         if retry == nil, turn.engine == .ola, !turn.isRunning, askClaude != nil || askHosted != nil {
           // One small, quiet pull-down (OLA-156), in the style of the one in the box.
           // On the right, under the answer's last line (Bart, 2026-11-18: "move it to the RIGHT side").
@@ -62,18 +68,125 @@ struct TurnView: View {
             }
           }
         }
+        #endif
+      }
+      // Once marked, or while the person is asked: the card, or the kept line with Undo.
+      if let markWrong, wrongMarked || askingWrong {
+        WrongCard(marked: wrongMarked, asking: $askingWrong, act: markWrong)
       }
       // Every finished request, whatever came of it and whoever did it (OLA-337): a failed one, the
       // first of a session, one after a question card, one with files, a thank-you.
-      if let retry, TryAgain.offered(turn, choices: tryAgain) {
+      let again = retry != nil && TryAgain.offered(turn, choices: tryAgain)
+      let wrongLink = markWrong != nil && !wrongMarked && !askingWrong
+      #if os(iOS)
+      // The iPhone (build 54): every action on an answer behind one quiet "…" under it (and a long
+      // press on the answer), instead of loose grey words under every answer.
+      if !turn.isRunning, !turn.steps.contains(where: { $0.status == .waiting }), again || wrongLink || oldTryAgain || !turn.shownAnswer.isEmpty {
         HStack {
+          Menu { answerActions(again: again, wrongLink: wrongLink) } label: {
+            Image(systemName: "ellipsis").font(.body.weight(.semibold)).foregroundStyle(Ola.ink3)
+              .frame(width: 44, height: 32, alignment: .leading).contentShape(Rectangle())
+          }
+          .accessibilityLabel("More for this answer")
           Spacer(minLength: 0)
-          QuietMenu(label: "Try again with", help: "Send this request again, to the model you choose") {
-            ForEach(tryAgain) { c in Button(c.name) { retry(c) } }
+        }
+        .padding(.top, -Space.s)
+        .background(GeometryReader { g in Color.clear.preference(key: LastTryAgainFrame.self, value: isLast ? g.frame(in: .named(LastTryAgainFrame.space)) : nil) })
+      }
+      #else
+      if again || wrongLink {
+        HStack(alignment: .firstTextBaseline) {
+          if wrongLink {
+            Button(WrongWords.ask) { askingWrong = true }.buttonStyle(LinkButton(color: Ola.ink3, weight: .regular))
+          }
+          Spacer(minLength: 0)
+          if again, let retry {
+            QuietMenu(label: "Try again with", help: "Send this request again, to the model you choose") {
+              ForEach(tryAgain) { c in Button(c.name) { retry(c) } }
+            }
           }
         }
         // Where the latest one is drawn, so the conversation can say whether all of it is in view.
         .background(GeometryReader { g in Color.clear.preference(key: LastTryAgainFrame.self, value: isLast ? g.frame(in: .named(LastTryAgainFrame.space)) : nil) })
+      }
+      #endif
+    }
+    #if os(iOS)
+    .contextMenu { if !turn.isRunning { answerActions(again: retry != nil && TryAgain.offered(turn, choices: tryAgain), wrongLink: markWrong != nil && !wrongMarked && !askingWrong) } }
+    #endif
+  }
+
+  #if os(iOS)
+  /// The Hosted / Claude pull-down of a phone with only the switches' way (no picked choices).
+  var oldTryAgain: Bool { retry == nil && turn.engine == .ola && (askClaude != nil || askHosted != nil) }
+
+  /// The "…" under an answer: Try again with, This was wrong, Copy.
+  @ViewBuilder func answerActions(again: Bool, wrongLink: Bool) -> some View {
+    if again, let retry {
+      Menu("Try Again With") { ForEach(tryAgain) { c in Button(c.name) { retry(c) } } }
+    } else if oldTryAgain {
+      Menu("Try Again With") {
+        if let askHosted { Button("Hosted", action: askHosted) }
+        if let askClaude { Button("Claude", action: askClaude) }
+      }
+    }
+    if !turn.shownAnswer.isEmpty {
+      Button("Copy Answer", systemImage: "doc.on.doc") { UIPasteboard.general.string = turn.shownAnswer }
+    }
+    if wrongLink { Button(WrongWords.ask, systemImage: "hand.thumbsdown") { askingWrong = true } }
+  }
+  #endif
+}
+
+/// "This was wrong" (OLA-235), the website's WrongMark: one yes that says exactly what is kept, an
+/// optional reason, and Undo once kept.
+struct WrongCard: View {
+  var marked: Bool
+  @Binding var asking: Bool
+  var act: (_ marked: Bool, _ why: String) async throws -> Void
+  @State private var why = ""
+  @State private var busy = false
+  @State private var problem: String?
+
+  var body: some View {
+    if marked {
+      HStack(alignment: .firstTextBaseline, spacing: Space.s) {
+        Text(WrongWords.kept).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+        Button(WrongWords.undo) { run(false) }.buttonStyle(LinkButton()).disabled(busy)
+      }
+    } else {
+      VStack(alignment: .leading, spacing: Space.s) {
+        Text(WrongWords.title).font(OlaFont.sans(Metrics.ui, .semibold)).foregroundStyle(Ola.ink)
+        Text(WrongWords.body).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+        VStack(alignment: .leading, spacing: 4) {
+          Text(WrongWords.why).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2)
+          TextField("", text: $why, axis: .vertical).lineLimit(2...5).textFieldStyle(.plain).font(OlaFont.sans(Metrics.ui)).field()
+            .accessibilityLabel(WrongWords.why)
+        }
+        if let problem { Text(problem).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.vermilionText) }
+        HStack(spacing: Space.s) {
+          Button(WrongWords.yes) { run(true) }.buttonStyle(OlaButton(kind: .primary))
+          Button(WrongWords.notNow) { asking = false; problem = nil }.buttonStyle(OlaButton(kind: .ghost))
+        }
+        .disabled(busy)
+      }
+      .padding(Space.m)
+      .frame(maxWidth: .infinity, alignment: .leading)
+      .background(RoundedRectangle(cornerRadius: 8).fill(Ola.details))
+    }
+  }
+
+  func run(_ mark: Bool) {
+    busy = true
+    problem = nil
+    Task {
+      defer { busy = false }
+      do {
+        try await act(mark, String(why.prefix(2000)))
+        asking = false
+        why = ""
+      } catch {
+        problem = (error as? CloudProblem)?.text ?? WrongWords.failed
       }
     }
   }
@@ -111,33 +224,82 @@ struct ClaudeMark: View {
   }
 }
 
-/// Your words: set in the interface face at reading size, so they read as yours and Ola's answer
-/// (in Literata) as its. "You" and the time are small and out of the way.
+/// Your words: a shaded box on the right, as on the website; everything outside it is Ola's, so
+/// neither side needs a mark (Bart, Dec 8: "the claude code app just does right flush for the user,
+/// left flush for claude"). The time is small and out of the way.
 struct RequestView: View {
   var turn: Turn
   var body: some View {
-    HStack(alignment: .firstTextBaseline, spacing: Space.m) {
-      Text(turn.nudge == true ? "Ola" : "You").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.ink3)
-        .frame(width: Metrics.youColumn, alignment: .leading)
-      Text(turn.request).font(OlaFont.sans(Metrics.reading)).foregroundStyle(Ola.ink).lineSpacing(2)
-        .fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
-      Spacer(minLength: Space.s)
-      if turn.engine == .claude { ClaudeMark() }
-      if turn.engine == .hosted { ClaudeMark(text: HostedPick.name(turn.model) ?? "Hosted open model") }
-      Text(turn.at.formatted(date: .omitted, time: .shortened)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).monospacedDigit()
+    #if os(iOS)
+    phone
+    #else
+    mac
+    #endif
+  }
+
+  #if os(iOS)
+  /// The iPhone (build 54): a soft navy-tinted bubble on the right, no time inside (the conversation
+  /// prints the day and time between turns when the gap is long; a long press shows it too). Ola's
+  /// reaction sits beside the bubble, never over it.
+  var phone: some View {
+    HStack(alignment: .bottom, spacing: Space.s) {
+      Spacer(minLength: 48)
+      if let r = turn.reaction {
+        Text(r.emoji).font(.callout).accessibilityLabel("Reaction \(r.rawValue)").padding(.bottom, Space.xs)
+      }
+      VStack(alignment: .leading, spacing: Space.xs) {
+        if turn.nudge == true || turn.engine != .ola {
+          HStack(spacing: Space.s) {
+            if turn.nudge == true { Text("Ola").font(PhoneType.small.weight(.semibold)).foregroundStyle(Ola.ink2) }
+            if turn.engine == .claude { ClaudeMark() }
+            if turn.engine == .hosted { ClaudeMark(text: HostedPick.name(turn.model) ?? "Hosted open model") }
+          }
+        }
+        Text(turn.request).font(.body).foregroundStyle(Ola.ink)
+          .fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
+      }
+      .padding(.horizontal, 14).padding(.vertical, 10)
+      .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Ola.bubble))
+      .contextMenu {
+        Button("Copy", systemImage: "doc.on.doc") { UIPasteboard.general.string = turn.request }
+        Text(turn.at.formatted(date: .abbreviated, time: .shortened))
+      }
     }
-    .padding(.bottom, turn.reaction == nil ? Space.m : Space.m + 8)
-    .overlay(alignment: .bottom) { Rectangle().fill(Ola.rule).frame(height: 1) }
-    // On the left, under "You" (Bart, 2026-11-18: "put reactions on the left").
-    .overlay(alignment: .bottomLeading) {
-      if let r = turn.reaction { ReactionChip(reaction: r).offset(y: 11) }
+  }
+  #endif
+
+  var mac: some View {
+    HStack(spacing: 0) {
+      Spacer(minLength: 56)
+      VStack(alignment: .leading, spacing: 3) {
+        HStack(alignment: .firstTextBaseline, spacing: Space.s) {
+          // A nudge is Ola's own words to itself; a request needs no name.
+          if turn.nudge == true { Text("Ola").font(OlaFont.sans(Metrics.meta, .semibold)).foregroundStyle(Ola.ink3) }
+          Text(turn.at.formatted(date: .omitted, time: .shortened)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).monospacedDigit()
+          if turn.engine == .claude { ClaudeMark() }
+          if turn.engine == .hosted { ClaudeMark(text: HostedPick.name(turn.model) ?? "Hosted open model") }
+        }
+        Text(turn.request).font(OlaFont.sans(Metrics.reading)).foregroundStyle(Ola.ink).lineSpacing(2)
+          .fixedSize(horizontal: false, vertical: true).textSelection(.enabled)
+      }
+      .padding(.horizontal, Space.m).padding(.vertical, Space.s + 2)
+      .background(RoundedRectangle(cornerRadius: 10).fill(Ola.details))
+      // On the box's lower left edge (Bart, 2026-11-18: "put reactions on the left").
+      .overlay(alignment: .bottomLeading) {
+        if let r = turn.reaction { ReactionChip(reaction: r).offset(x: Space.s, y: 13) }
+      }
     }
+    .padding(.bottom, turn.reaction == nil ? Space.s : Space.s + 12)
   }
 }
 
 extension Metrics {
-  /// The box's model pick: one width whatever it says (OLA-344).
+  /// The box's model pick: one width whatever it says (OLA-344); narrower on a phone's box.
+  #if os(macOS)
   static let pickWidth: CGFloat = 196
+  #else
+  static let pickWidth: CGFloat = 128
+  #endif
   /// The step icons and "You" share one left column, so the words after them line up.
   static let youColumn: CGFloat = 24
 }
@@ -161,7 +323,11 @@ struct RunView: View {
           RunMark(turn: turn, isOpen: isOpen)
             .frame(width: Metrics.youColumn - Space.s, alignment: .leading)
           TimelineView(.periodic(from: .now, by: 1)) { ctx in
+            #if os(iOS)
+            Text(turn.summary(now: ctx.date)).font(.subheadline).foregroundStyle(Ola.ink2).monospacedDigit()
+            #else
             Text(turn.summary(now: ctx.date)).font(OlaFont.sans(Metrics.ui, .medium)).foregroundStyle(over ? Ola.ink : Ola.ink2).monospacedDigit()
+            #endif
           }
           Spacer()
         }
@@ -366,9 +532,12 @@ struct ApprovalPanel: View {
     .padding(Space.l)
     .frame(maxWidth: .infinity, alignment: .leading)
     .background(Ola.field)
-    .overlay(alignment: .top) { Rectangle().fill(Ola.vermilion).frame(height: 2) }
-    .clipShape(RoundedRectangle(cornerRadius: 8))
-    .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Ola.ruleStrong, lineWidth: 1))
+    .clipShape(RoundedRectangle(cornerRadius: .panel, style: .continuous))
+    .boxEdge(8, Ola.ruleStrong)
+    #if os(iOS)
+    // It waits on the person: a thin orange edge, the one place the phone draws one.
+    .overlay(RoundedRectangle(cornerRadius: .panel, style: .continuous).strokeBorder(Ola.vermilion.opacity(0.55), lineWidth: 1))
+    #endif
     .shadow(color: .black.opacity(0.14), radius: 18, y: 6)
     .onChange(of: approval.id) { _, _ in busy = false; shown = [0] }
   }
@@ -461,9 +630,12 @@ struct QuestionPanel: View {
     .padding(Space.l)
     .frame(maxWidth: .infinity, alignment: .leading)
     .background(Ola.field)
-    .overlay(alignment: .top) { Rectangle().fill(Ola.vermilion).frame(height: 2) }
-    .clipShape(RoundedRectangle(cornerRadius: 8))
-    .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Ola.ruleStrong, lineWidth: 1))
+    .clipShape(RoundedRectangle(cornerRadius: .panel, style: .continuous))
+    .boxEdge(8, Ola.ruleStrong)
+    #if os(iOS)
+    // It waits on the person: a thin orange edge, the one place the phone draws one.
+    .overlay(RoundedRectangle(cornerRadius: .panel, style: .continuous).strokeBorder(Ola.vermilion.opacity(0.55), lineWidth: 1))
+    #endif
     .shadow(color: .black.opacity(0.14), radius: 18, y: 6)
     .onChange(of: question.id) { _, _ in busy = false; picked = [:]; typed = [:] }
   }
@@ -489,8 +661,8 @@ struct QuestionPanel: View {
       }
       .frame(maxWidth: .infinity, alignment: .leading)
       .padding(.horizontal, Space.m).padding(.vertical, Space.s)
-      .background(RoundedRectangle(cornerRadius: 6).fill(on ? Ola.paperPressed : Ola.paper))
-      .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(on ? Ola.action : Ola.ruleStrong, lineWidth: 1))
+      .background(RoundedRectangle(cornerRadius: .box(6)).fill(on ? Ola.paperPressed : Ola.paper))
+      .overlay(RoundedRectangle(cornerRadius: .box(6)).strokeBorder(on ? Ola.action : Ola.ruleStrong.opacity(phoneEdge), lineWidth: 1))
       .contentShape(Rectangle())
     }
     .buttonStyle(.plain)
@@ -501,6 +673,23 @@ struct QuestionPanel: View {
   func send(_ a: [String: JSON]) async {
     busy = true
     if !(await answer(a)) { busy = false }
+  }
+}
+
+#if os(iOS)
+private let phoneEdge = 0.0
+#else
+private let phoneEdge = 1.0
+#endif
+
+extension CGFloat {
+  /// The approval and question cards' corner: 8 on the Mac, 16 on the iPhone.
+  static var panel: CGFloat {
+    #if os(iOS)
+    16
+    #else
+    8
+    #endif
   }
 }
 
@@ -536,8 +725,14 @@ struct OlaButton: ButtonStyle {
         .lineLimit(1)
         .padding(.horizontal, h).padding(.vertical, v)
         .foregroundStyle(kind == .primary ? Ola.onAction : kind == .danger ? Ola.vermilionText : kind == .onRoom ? Ola.onRoom : Ola.ink)
+        #if os(iOS)
+        // The iPhone (build 54): filled shapes, no outlines; the second choices one step above the card.
+        .frame(minHeight: 30)
+        .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(kind == .primary ? fill : configuration.isPressed ? Ola.paperHover : Ola.paperPressed))
+        #else
         .background(RoundedRectangle(cornerRadius: 6).fill(fill))
         .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(kind == .primary ? .clear : kind == .onRoom ? Ola.roomRule : Ola.ruleStrong, lineWidth: 1))
+        #endif
         .brightness(kind == .primary ? (configuration.isPressed ? -0.1 : over ? -0.05 : 0) : 0)
         .opacity(enabled ? 1 : 0.45)
         .contentShape(Rectangle())
@@ -555,6 +750,12 @@ struct Composer: View {
   var stop: () -> Void
   /// Beside the send button: the engine pull-down (OLA-155), when more than Ola is on.
   var accessory: AnyView? = nil
+  /// The Mac app's picked choices (/deepseek), for the "+" menu's commands as in the "/" list.
+  var picks = false
+  /// "Lots of permissions" under the box, as on the website, in a cloud project (nil elsewhere).
+  var lots: Binding<Bool>? = nil
+  /// "Add files" first in the "+" menu, in a cloud project the person may change (nil elsewhere).
+  var addFiles: AddFiles? = nil
   @FocusState private var focused: Bool
 
   var empty: Bool { text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
@@ -569,7 +770,25 @@ struct Composer: View {
   #endif
 
   var body: some View {
+    VStack(alignment: .trailing, spacing: Space.s) {
+      box
+      if let lots {
+        Toggle("Lots of permissions", isOn: lots)
+          .toggleStyle(.switch)
+          #if os(macOS)
+          .controlSize(.mini)
+          #else
+          .fixedSize()
+          #endif
+          .font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink2)
+          .tint(Ola.blue)
+      }
+    }
+  }
+
+  private var box: some View {
     HStack(alignment: .bottom, spacing: Space.s) {
+      plus.frame(height: button)
       TextField("Ask, or tell it what to do next", text: $text, axis: .vertical)
         .textFieldStyle(.plain)
         .font(OlaFont.serif(Metrics.reading))
@@ -591,7 +810,8 @@ struct Composer: View {
           .help("Send (Return)").accessibilityLabel("Send")
       }
     }
-    .padding(.leading, Space.m).padding(.trailing, 6).padding(.vertical, 6)
+    .padding(.leading, 6)
+    .padding(.trailing, 6).padding(.vertical, 6)
     .background(RoundedRectangle(cornerRadius: corner).fill(Ola.field))
     .overlay(RoundedRectangle(cornerRadius: corner).strokeBorder(focused ? Ola.ink3.opacity(0.6) : Ola.ruleStrong, lineWidth: 1))
     .shadow(color: .black.opacity(focused ? 0.06 : 0.03), radius: 3, y: 1)
@@ -599,7 +819,143 @@ struct Composer: View {
     .onAppear { focused = true }
     #endif
   }
+
+  /// "+" at the left of the box, as in Messages: Ola's skills, then the commands of the "/" list.
+  /// Nothing is sent from it: a skill puts "/word " at the start of the draft, a command does what
+  /// picking it in the "/" list does.
+  private var plus: some View {
+    Menu {
+      if let addFiles {
+        // The iPhone has two places to pick from: the Files app and the photo library.
+        if let photos = addFiles.photos {
+          Menu("Add files") {
+            Button("Files", systemImage: "folder", action: addFiles.files)
+            Button("Photos", systemImage: "photo", action: photos)
+          }
+        } else {
+          Button("Add files", action: addFiles.files)
+        }
+        Divider()
+      }
+      ForEach(SkillCommand.allCases, id: \.self) { s in
+        Button { text = s.put(in: text); focused = true } label: { Text(s.label); Text("/\(s.rawValue)") }
+      }
+      Divider()
+      ForEach(SlashCommand.matches("/", picks: picks), id: \.self) { c in
+        Button { text = "/\(c.rawValue) "; focused = true } label: { Text(c.summary); Text("/\(c.rawValue)") }
+      }
+    } label: {
+      Image(systemName: "plus").font(.system(size: button * 0.55, weight: .medium))
+        .foregroundStyle(Ola.ink3).frame(width: button, height: button).contentShape(Rectangle())
+    }
+    .menuStyle(.button).buttonStyle(.plain).menuIndicator(.hidden).fixedSize()
+    .accessibilityLabel("Add")
+  }
 }
+
+#if os(iOS)
+/// The iPhone's box (build 54): "+" at the left, one rounded field the full width, send inside it at
+/// the right (the accent when there is something to send). No border, no shadow: the raised tone.
+/// The home screen and the conversation use the same one.
+struct PhoneComposer<Items: View>: View {
+  @Binding var text: String
+  var placeholder = "Ask Ola"
+  var running: Bool
+  var enabled: Bool
+  var send: () -> Void
+  var stop: () -> Void
+  @ViewBuilder var items: Items
+  @FocusState private var focused: Bool
+
+  var empty: Bool { text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+
+  var body: some View {
+    HStack(alignment: .bottom, spacing: Space.s) {
+      Menu { items } label: {
+        Image(systemName: "plus").font(.system(size: 18, weight: .medium)).foregroundStyle(Ola.ink2)
+          .frame(width: 44, height: 44).background(Circle().fill(Ola.field)).contentShape(Circle())
+      }
+      .accessibilityLabel("Add")
+      HStack(alignment: .bottom, spacing: Space.xs) {
+        TextField(placeholder, text: $text, axis: .vertical)
+          .font(.body).foregroundStyle(Ola.ink)
+          .lineLimit(1...6)
+          .focused($focused)
+          .onSubmit { if !running { send() } }
+          .padding(.leading, Space.l).padding(.vertical, 11)
+        Group {
+          if running {
+            Button(action: stop) {
+              Image(systemName: "stop.fill").font(.system(size: 12, weight: .bold)).foregroundStyle(Ola.ink)
+                .frame(width: 32, height: 32).background(Circle().fill(Ola.paperPressed))
+            }
+            .accessibilityLabel("Stop")
+          } else {
+            Button(action: send) {
+              Image(systemName: "arrow.up").font(.system(size: 15, weight: .bold)).foregroundStyle(empty ? Ola.ink3 : Ola.onAction)
+                .frame(width: 32, height: 32).background(Circle().fill(empty ? Ola.paperPressed : Ola.action))
+            }
+            .disabled(empty || !enabled)
+            .accessibilityLabel("Send")
+          }
+        }
+        .buttonStyle(.plain)
+        .padding(.trailing, 6).padding(.bottom, 6)
+      }
+      .frame(minHeight: 44)
+      .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Ola.field))
+    }
+  }
+}
+
+/// What the conversation's "+" holds: add files, Ola's skills and commands, who does the next request,
+/// and the cloud's Lots of permissions (the same switch as in Settings).
+struct PhoneComposerMenu: View {
+  @Bindable var store: OlaStore
+  @Binding var text: String
+  var lots: Binding<Bool>?
+  var addFiles: AddFiles?
+
+  var body: some View {
+    if let addFiles {
+      Button("Files", systemImage: "folder", action: addFiles.files)
+      if let photos = addFiles.photos { Button("Photos", systemImage: "photo", action: photos) }
+      Divider()
+    }
+    Menu("Skills", systemImage: "wand.and.stars") {
+      ForEach(SkillCommand.allCases, id: \.self) { s in
+        Button { text = s.put(in: text) } label: { Text(s.label); Text("/\(s.rawValue)") }
+      }
+    }
+    Menu("Commands", systemImage: "slash.circle") {
+      ForEach(SlashCommand.matches("/", picks: store.offersEveryChoice), id: \.self) { c in
+        Button { text = "/\(c.rawValue) " } label: { Text(c.summary); Text("/\(c.rawValue)") }
+      }
+    }
+    if store.offersEveryChoice {
+      Menu {
+        Picker("Model", selection: $store.nextChoice) {
+          ForEach(store.choices.contains(store.nextChoice) ? store.choices : store.choices + [store.nextChoice]) { c in Text(c.name).tag(c) }
+        }
+        .pickerStyle(.inline)
+      } label: { Label { Text("Model"); Text(store.nextChoice.boxLabel(nextOnly: store.nextOnly)) } icon: { Image(systemName: "cpu") } }
+    } else if store.claudeOn || store.hostedOn || store.nextEngine != .ola {
+      Menu {
+        Picker("Model", selection: $store.nextEngine) {
+          Text("Ola").tag(Turn.Engine.ola)
+          if store.hostedOn || store.nextEngine == .hosted { Text("Hosted").tag(Turn.Engine.hosted) }
+          if store.claudeOn || store.nextEngine == .claude { Text("Claude").tag(Turn.Engine.claude) }
+        }
+        .pickerStyle(.inline)
+      } label: { Label { Text("Model"); Text(EngineMenu.name(store.nextEngine)) } icon: { Image(systemName: "cpu") } }
+    }
+    if let lots {
+      Divider()
+      Toggle(isOn: lots) { Label("Lots of permissions", systemImage: "checkmark.shield") }
+    }
+  }
+}
+#endif
 
 /// A small, quiet pull-down: the label in small grey type with a chevron, the system menu under it.
 /// The engine choice in the box and "Try again with" under an answer (OLA-155, OLA-156).
@@ -682,6 +1038,10 @@ struct ConversationPane: View {
   @State private var endInView = true
   /// Where the "earlier" row's bottom is in the viewport (nil: not drawn).
   @State private var earlierEdge: CGFloat?
+  /// The cloud's "Lots of permissions", the same setting as in Settings (each app supplies it).
+  @Environment(\.cloudLots) private var cloudLots
+  /// "Add files" (each app opens its own pickers).
+  @Environment(\.addFiles) private var addFiles
 
   var body: some View {
     let convo = store.conversation
@@ -709,10 +1069,18 @@ struct ConversationPane: View {
             }
             if convo != nil, !turns.isEmpty {
               ForEach(Array(turns.enumerated()), id: \.element.id) { i, t in
+                #if os(iOS)
+                // The day and time between turns an hour or more apart (none inside the bubble).
+                if i == 0 || t.at.timeIntervalSince(turns[i - 1].at) >= 3600 {
+                  Text(dayTime(t.at)).font(.footnote).foregroundStyle(Ola.ink3)
+                    .frame(maxWidth: .infinity).padding(.bottom, -Space.l)
+                }
+                #endif
                 TurnView(turn: t, isLast: i == turns.count - 1, askClaude: store.claudeOn ? { Task { await store.askClaude(t.request) } } : nil,
                          askHosted: store.hostedOn ? { Task { await store.askHosted(t.request) } } : nil, hostedProvider: store.hosted.provider,
-                         tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0) },
-                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < turns.count ? turns[i + 1].at : nil))
+                         tryAgain: store.offersEveryChoice ? store.choices : [], retry: store.offersEveryChoice ? { c in Task { await store.ask(c, t.request) } } : nil, view: store.onView ?? { _ in }, load: { try? await store.read($0, look: true) },
+                         alsoMade: store.fileTimes.isEmpty ? [] : TurnPictures.madeDuring(store.fileTimes, turn: t, next: i + 1 < turns.count ? turns[i + 1].at : nil),
+                         wrongMarked: store.wrongMarks.contains(t.id), markWrong: store.offersWrong(t) ? { marked, why in try await store.setWrong(t, marked: marked, why: why) } : nil)
                   .id(t.id)
               }
             } else if store.selectedID == nil {
@@ -749,6 +1117,8 @@ struct ConversationPane: View {
         }
         .onChange(of: convo?.turns.last?.steps.count) { _, _ in withAnimation(.easeOut(duration: 0.12)) { proxy.scrollTo("end", anchor: .bottom) } }
         .onChange(of: store.selectedID) { _, _ in proxy.scrollTo("end", anchor: .bottom) }
+        // Which answers this person kept as a test, for each conversation shown (a look).
+        .task(id: "\(store.selectedID ?? "")|\(store.earlier.count)|\(store.mayChangeFiles)") { await store.loadWrongMarks() }
       }
       .overlay(alignment: .bottom) {
         if let a = convo?.approval {
@@ -797,15 +1167,34 @@ struct ConversationPane: View {
           .frame(maxWidth: columnWidth)
           .padding(.horizontal, sidePadding).padding(.top, Space.s)
       }
-      SlashMenu(draft: $draft, picks: store.offersEveryChoice)
+      if store.readOnly {
+        // A person who can only read the project: the website's one sentence where the box would be.
+        Text("You can read this project. Asking Ola and adding or deleting files are for its owner and members.")
+          .font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink2).fixedSize(horizontal: false, vertical: true)
+          .frame(maxWidth: columnWidth, alignment: .leading)
+          .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
+      } else {
+        SlashMenu(draft: $draft, picks: store.offersEveryChoice)
+          .frame(maxWidth: columnWidth)
+          .padding(.horizontal, sidePadding)
+        #if os(iOS)
+        // The iPhone (build 54): one rounded field, "+" at its left holding files, skills, commands,
+        // the model and Lots of permissions, so the words always have the room.
+        PhoneComposer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } }) {
+          PhoneComposerMenu(store: store, text: $draft, lots: store.runtime == .cloud ? cloudLots : nil, addFiles: store.mayChangeFiles ? addFiles : nil)
+        }
         .frame(maxWidth: columnWidth)
-        .padding(.horizontal, sidePadding)
-      // While Ola waits on a question, what is typed in the box is the answer, whatever the card's
-      // shape (OLA-301, OLA-320: a two-question card ignored it; the website's rule since OLA-311).
-      Composer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } },
-               accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil)
-        .frame(maxWidth: columnWidth)
-        .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
+        .padding(.horizontal, Space.m).padding(.top, Space.s).padding(.bottom, Space.s)
+        #else
+        // While Ola waits on a question, what is typed in the box is the answer, whatever the card's
+        // shape (OLA-301, OLA-320: a two-question card ignored it; the website's rule since OLA-311).
+        Composer(text: $draft, running: answering ? false : (convo?.isRunning ?? false) || store.claudeRunning(store.selectedID ?? ""), enabled: store.connection == .open, send: send, stop: { Task { await store.stop() } },
+                 accessory: store.offersEveryChoice || store.claudeOn || store.hostedOn || store.nextEngine != .ola ? AnyView(EngineMenu(store: store)) : nil, picks: store.offersEveryChoice,
+                 lots: store.runtime == .cloud ? cloudLots : nil, addFiles: store.mayChangeFiles ? addFiles : nil)
+          .frame(maxWidth: columnWidth)
+          .padding(.horizontal, sidePadding).padding(.top, Space.s).padding(.bottom, Space.l)
+        #endif
+      }
     }
     .background(Ola.paper)
   }
@@ -822,6 +1211,17 @@ struct ConversationPane: View {
     if atEnd { proxy.scrollTo("end", anchor: .bottom) } else if let first { proxy.scrollTo(first, anchor: .top) }
   }
 
+  #if os(iOS)
+  /// "Today 9:41 AM", "Yesterday 6:02 PM", "Mon, Dec 7 at 10:15 AM".
+  func dayTime(_ d: Date) -> String {
+    let time = d.formatted(date: .omitted, time: .shortened)
+    let c = Calendar.current
+    if c.isDateInToday(d) { return "Today \(time)" }
+    if c.isDateInYesterday(d) { return "Yesterday \(time)" }
+    return d.formatted(.dateTime.weekday(.abbreviated).month(.abbreviated).day()) + " at " + time
+  }
+  #endif
+
   /// A question waits and an approval does not: the box answers it (any card, cards.mjs answerFromWords).
   var answering: Bool {
     guard let c = store.conversation, c.approval == nil else { return false }
@@ -836,7 +1236,11 @@ struct ConversationPane: View {
       return
     }
     // An unknown command is not sent: the text stays, and the menu says so.
-    if case .unknown = SlashCommand.parse(t.trimmingCharacters(in: .whitespacesAndNewlines)) { return }
+    let trimmed = t.trimmingCharacters(in: .whitespacesAndNewlines)
+    // A skill word with nothing after it ("/design") is not sent: the text stays.
+    if let (_, rest) = SkillCommand.parse(trimmed) {
+      if rest.isEmpty { return }
+    } else if case .unknown = SlashCommand.parse(trimmed) { return }
     // Claude asked for where it cannot run (the phone): the red line says why, the words stay (OLA-421).
     if store.refusesClaudeHere(t) { return }
     draft = ""
@@ -878,6 +1282,15 @@ struct EmptyConversation: View {
   }
 
   var body: some View {
+    #if os(iOS)
+    // The iPhone: an empty conversation is the box and nothing else (build 54).
+    Color.clear.frame(height: 1)
+    #else
+    mac
+    #endif
+  }
+
+  var mac: some View {
     VStack(alignment: .leading, spacing: Space.xs) {
       Text("What should Ola do?").font(OlaFont.sans(Metrics.title, .semibold)).foregroundStyle(Ola.ink)
       Text(Self.line(folder: folder, runtime: runtime))
@@ -924,7 +1337,7 @@ struct ConnectionBar: View {
     case .lost(let since, _):
       bar(icon: "wifi.exclamationmark") {
         TimelineView(.periodic(from: .now, by: 5)) { ctx in
-          (Text("The machine is not answering. ").font(OlaFont.sans(Metrics.ui, .semibold))
+          (Text(store.config?.account == true ? "Ola is not answering. " : store.config?.viaMac == true ? "Your Mac is not answering. " : "The machine is not answering. ").font(OlaFont.sans(Metrics.ui, .semibold))
            + Text("\(store.config?.account == true ? "Is this device online?" : "Is it on, and is this device on Tailscale?") Trying again (\(waited(ctx.date.timeIntervalSince(since)))).").font(OlaFont.sans(Metrics.ui)))
             .monospacedDigit().lineLimit(2)
         }
@@ -996,8 +1409,8 @@ struct SlashMenu: View {
   var picks = false
   var body: some View {
     let typed = draft.trimmingCharacters(in: .whitespaces)
-    let matches = SlashCommand.matches(typed, picks: picks)
-    let unknown: Bool = { if case .unknown = SlashCommand.parse(typed), !typed.isEmpty, matches.isEmpty { return true }; return false }()
+    let matches = SlashItem.matches(typed, picks: picks)
+    let unknown: Bool = { if case .unknown = SlashCommand.parse(typed), SkillCommand.parse(typed) == nil, !typed.isEmpty, matches.isEmpty { return true }; return false }()
     if typed.hasPrefix("/") && (!matches.isEmpty || unknown) {
       VStack(alignment: .leading, spacing: 0) {
         if unknown {
@@ -1005,10 +1418,10 @@ struct SlashMenu: View {
         }
         ForEach(matches, id: \.self) { c in
           Button {
-            draft = "/\(c.rawValue) "
+            draft = "/\(c.word) "
           } label: {
             HStack(spacing: 10) {
-              Text("/\(c.rawValue)").font(OlaFont.mono(Metrics.ui)).foregroundStyle(Ola.ink)
+              Text("/\(c.word)").font(OlaFont.mono(Metrics.ui)).foregroundStyle(Ola.ink)
               Text(c.summary).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink2)
               Spacer()
             }
@@ -1018,8 +1431,8 @@ struct SlashMenu: View {
           .buttonStyle(.plain)
         }
       }
-      .background(RoundedRectangle(cornerRadius: 6).fill(Ola.details))
-      .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Ola.rule, lineWidth: 1))
+      .background(RoundedRectangle(cornerRadius: .box(6)).fill(Ola.details))
+      .boxEdge(6)
       .padding(.top, 6)
     }
   }
@@ -1057,8 +1470,8 @@ struct ResultList: View {
           .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 12).padding(.vertical, 7)
       }
     }
-    .background(RoundedRectangle(cornerRadius: 6).fill(Ola.details))
-    .overlay(RoundedRectangle(cornerRadius: 6).strokeBorder(Ola.rule, lineWidth: 1))
+    .background(RoundedRectangle(cornerRadius: .box(6)).fill(Ola.details))
+    .boxEdge(6)
   }
 
   func symbol(_ k: ResultItem.Kind) -> String {
@@ -1103,8 +1516,8 @@ struct StretchCard: View {
       }
     }
     .padding(Space.l)
-    .background(RoundedRectangle(cornerRadius: 8).fill(Ola.field))
-    .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Ola.ruleStrong, lineWidth: 1))
+    .background(RoundedRectangle(cornerRadius: .panel, style: .continuous).fill(Ola.field))
+    .boxEdge(8, Ola.ruleStrong)
     .alert(suggestion.target == .claude ? "Turn on Fallback to Claude?" : "Turn on Fallback to the hosted open model?", isPresented: $consent) {
       Button("Turn On") { Task { await store.answerSuggestion(.always) } }
       Button("Cancel", role: .cancel) {}
@@ -1112,4 +1525,129 @@ struct StretchCard: View {
       Text(suggestion.target == .claude ? FallbackWords.claudeConsent : FallbackWords.hostedConsent(provider))
     }
   }
+}
+
+/// The cloud runtime's "Lots of permissions" for the box under a cloud conversation: the Mac's and
+/// the iPhone's own stored switch, the one their Settings show, so the two always agree.
+private struct CloudLotsKey: EnvironmentKey {
+  static let defaultValue: Binding<Bool>? = nil
+}
+
+extension EnvironmentValues {
+  var cloudLots: Binding<Bool>? {
+    get { self[CloudLotsKey.self] }
+    set { self[CloudLotsKey.self] = newValue }
+  }
+}
+
+/// "Add files" in a cloud project: the app's own pickers, the Files app's and, on the iPhone, the photo library's.
+struct AddFiles {
+  var files: () -> Void
+  var photos: (() -> Void)? = nil
+}
+
+private struct AddFilesKey: EnvironmentKey {
+  static let defaultValue: AddFiles? = nil
+}
+
+extension EnvironmentValues {
+  var addFiles: AddFiles? {
+    get { self[AddFilesKey.self] }
+    set { self[AddFilesKey.self] = newValue }
+  }
+}
+
+extension View {
+  /// "There is already a file called … Replace it with this one?", as the website asks it.
+  func replaceFileAlert(_ store: OlaStore) -> some View {
+    alert(CloudFiles.replaceQuestion(store.replaceAsk?.lastPathComponent ?? ""), isPresented: Binding(get: { store.replaceAsk != nil }, set: { _ in })) {
+      Button("Replace") { Task { await store.answerReplace(true) } }
+      Button("Cancel", role: .cancel) { Task { await store.answerReplace(false) } }
+    }
+  }
+}
+
+/// Left of a cloud project's name in its conversation: a filled orange dot while its computer is on,
+/// a hollow ring while it is off, the same size in both (Bart, Dec 9: "just show either an ORANGE dot
+/// (virtual machine is up) or a light stroke hollow dot (virtual machine is off), and the user can tap
+/// or click on that to flip that state (throw a modal to avoid fat-finger mistakes)"). `ask` puts up
+/// the confirmation (the projects' dialogs hold it); a reader's dot does nothing.
+struct PowerDot: View {
+  var on: Bool
+  var working: Bool
+  var mayChange: Bool
+  /// A yes is on its way to the server: the dot stays as it was, fainter, until the server says.
+  var busy: Bool = false
+  var size: CGFloat = 8
+  var ask: () -> Void
+
+  var body: some View {
+    Group {
+      if mayChange {
+        Button(action: ask) { face }
+          .buttonStyle(.plain)
+          .disabled(busy)
+      } else {
+        face
+      }
+    }
+    .accessibilityElement(children: .ignore)
+    .accessibilityLabel(on ? "Computer on" : "Computer off")
+    .accessibilityAddTraits(mayChange ? .isButton : [])
+  }
+
+  private var face: some View {
+    Group {
+      if on { OnDot(working: working, size: size) } else { Circle().strokeBorder(Ola.ink3, lineWidth: 1.25).frame(width: size, height: size) }
+    }
+    .opacity(busy ? 0.4 : 1)
+    .frame(width: 24, height: 24)
+    .contentShape(Rectangle())
+  }
+}
+
+/// The dot was clicked: the project and which way it would go.
+struct PowerAsk: Equatable {
+  var slug: String
+  var turnOn: Bool
+}
+
+/// What the dot asks before it changes anything: the words, the same on the Mac and the iPhone.
+enum PowerWords {
+  static func title(turningOn: Bool) -> String { turningOn ? "Turn on this project\u{2019}s computer?" : "Turn off this project\u{2019}s computer?" }
+  static func yes(turningOn: Bool) -> String { turningOn ? "Turn On" : "Turn Off" }
+}
+
+/// The orange dot of a project whose computer is on, as on the website (Rail.tsx, `on-dot` in
+/// app.css). While Ola is working there it pulses gently, so a glance at the list says where work
+/// is going on; it holds still under Reduce Motion.
+struct OnDot: View {
+  var working: Bool
+  var size: CGFloat = 7
+  @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+  var body: some View {
+    Group {
+      if working && !reduceMotion {
+        TimelineView(.animation(minimumInterval: 1 / 30)) { t in
+          // One breath every 0.9 s, the website's pace while working; never fully out.
+          let phase = t.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 0.9) / 0.9
+          dot.opacity(OnDot.low + (1 - OnDot.low) * (0.5 + 0.5 * cos(phase * 2 * .pi)))
+        }
+      } else {
+        dot
+      }
+    }
+    .accessibilityElement()
+    .accessibilityLabel(working ? "On, Ola is working" : "On")
+  }
+
+  private var dot: some View { Circle().fill(Ola.vermilion).frame(width: size, height: size) }
+  /// The breath's low point: 0.3 on the Mac; on the phone's near-black it never drops below 0.6,
+  /// so the dot reads orange, not brown.
+  #if os(iOS)
+  static let low = 0.6
+  #else
+  static let low = 0.3
+  #endif
 }

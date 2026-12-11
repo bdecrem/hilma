@@ -86,6 +86,17 @@
       }
     },
     {
+      "id": "iphone-app",
+      "what": "Make an iPhone app (a real app for the iPhone, not a web page)",
+      "short": "real iPhone apps (they are made in the Ola Mac app, with the project on that Mac; offer a web app that works on an iPhone instead)",
+      "cloud": {
+        "notOffered": "Real iPhone apps are made in the Ola Mac app, with the project on that Mac. Here I can make a web app that works on an iPhone."
+      },
+      "local": {
+        "tell": "load the `iphone-app` skill and follow it: it writes a SwiftUI app, builds it, fixes its own errors, runs it in the iPhone simulator and shows a screenshot, with no technical questions to the person"
+      }
+    },
+    {
       "id": "app-server",
       "what": "An app where people sign up, or that keeps what people save",
       "cloud": {
@@ -129,7 +140,7 @@
       "id": "drawing",
       "what": "Draw a picture, diagram or illustration",
       "cloud": {
-        "tell": "for an illustration run `ola-draw \"what it shows\" --out art/name.png`; draw diagrams and icons in code as SVG"
+        "tell": "for an illustration run `ola-draw \"what it shows\" --out art/name.png`, describing the scene only, never a title or any words to write in it (the picture is made without words; set a title or label on top in code, in the page's font); draw diagrams and icons in code as SVG"
       },
       "local": {
         "tell": "draw it in code as an SVG file"
@@ -149,10 +160,10 @@
       "id": "publish",
       "what": "Publish a page on the web, or give a link anyone can open",
       "cloud": {
-        "tell": "load the `publish` skill and run `ola-publish` as it says; the person says yes in the app. A request for a link to a page is a request to publish it. A change to a page that is published is not: change the page's own file, do not publish, and say the change is not public until they say \"publish it again\""
+        "tell": "load the `publish` skill and run `ola-publish` as it says; under \"Lots of permissions\" it goes ahead with no question, otherwise the person says yes in the app (never ask in words). A request for a link to a page is a request to publish it. A change to a page that is published is not: change the page's own file, do not publish, and say the change is not public until they say \"publish it again\""
       },
       "local": {
-        "tell": "load the `publish` skill and run `ola-publish` as it says; the person says yes in the app. A request for a link to a page is a request to publish it. A change to a page that is published is not: change the page's own file, do not publish, and say the change is not public until they say \"publish it again\""
+        "tell": "load the `publish` skill and run `ola-publish` as it says; under \"Lots of permissions\" it goes ahead with no question, otherwise the person says yes in the app (never ask in words). A request for a link to a page is a request to publish it. A change to a page that is published is not: change the page's own file, do not publish, and say the change is not public until they say \"publish it again\""
       },
       "screens": [
         "cloud-web:screen",

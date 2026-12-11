@@ -1,0 +1,525 @@
+{
+ "name": "back2000-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Ley 22.439 (1981) regulates asylum territorial (art. 25 'Del asilo territorial') but no article requires the state to advise a person before expulsion of any availability of asylum or refuge. The law is silent on this duty; asilo territorial is a discretionary institution granted by the Ministry of the Interior and not linked to a pre-expulsion advisory duty. No specific provision in force anywhere in 2000 protects the right to be advised of the availability of asylum before expulsion or prevention of entry."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Ley 25.871 entered into force 2004-01-21 (B.O. 21/01/2004). Its text does not require advice on the availability of asylum before expulsion: arts. 61-68 (expulsion), 74-89 (recursos) and the original text show no advisory duty. There is no provision in Ley 26.165 (not yet enacted; it entered into force 2006-12-01) either. The law is silent on this protection. (Sourcing thin: no practice evidence located; rating based on silence.)"
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Ley 25.871 + Decreto 616/2010 (2010) and Ley 26.165 (2006, arts. 7-8) are in force; none requires that a person facing expulsion be told of the possibility of lodging an asylum application. Ley 26.165 arts. 7-8 protect asylum seekers and refugees from expulsion/return on substantive grounds but impose no advisory duty. Same as 2020 answer."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Same as 2010: arts. 61-62, 69-70, 74-89 of Ley 25.871 (original text, still in force until DNU 70/2017 in Feb. 2017) and Ley 26.165 (2006); no requirement to advise availability of asylum on expulsion. No practice evidence found; rating from silence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "Arts. 25 (asilo territorial), 37-43 (expulsión/detención), 73-78 (recursos)",
+     "role": "predecessor",
+     "in_force": "1981-03-16 to 2003-12-17",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Arts. 61, 62, 69, 70, 74-89",
+     "role": "cited",
+     "in_force": "2004-01-21 to today (as amended by DNU 70/2017 in Feb. 2017; original text pre-2017; current 2026 text re-amended by Decreto 366/2025)",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 26.165 (2006)",
+     "article": "Arts. 7-8",
+     "role": "other_in_force",
+     "in_force": "2006-12-01 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Migraciones), Boletín Oficial 21/01/2004, núm. 30322",
+     "article": "Ley 25.871 arts. 61, 62, 69-70, 74-89",
+     "kind": "enacted",
+     "passage": "ARTICULO 61. — Al constatar la irregularidad de la permanencia de un extranjero en el país ... la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "New immigration regime replacing Ley 22.439: individualized expulsion, judicial review, appeals; no advisory duty re asylum."
+    },
+    {
+     "date": "2006-12-01",
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado), Boletín Oficial 01/12/2006",
+     "article": "Arts. 7-8",
+     "kind": "new_instrument",
+     "passage": "ARTICULO 7º — Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento ... esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "what_changed": "Refugee protection; no advice duty."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017, B.O. 30/01/2017",
+     "article": "Arts. 69, 69 ter, 69 quinquies, 74 bis, 82",
+     "kind": "amended",
+     "passage": "ARTÍCULO 10. — Sustitúyese el artículo 69 de la Ley N° 25.871 y su modificatoria... \"ARTÍCULO 69.- Respecto de los extranjeros que se encuentren comprendidos en alguno de los impedimentos previstos en los artículos 29 ... y 62 ... se aplicará el Procedimiento Migratorio Especial Sumarísimo...\"",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Introduces the Procedimiento Migratorio Especial Sumarísimo; does not add an asylum-availability advice duty."
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 (1981) and Ley 25.871 (2003-2020) for any provision requiring advice of asylum availability before expulsion: none found. Ley 22.439 art. 25 (asilo territorial) provides asilo territorial as a discretionary institution, and Ley 26.165 (2006) arts. 7-8 protect asylum seekers and refugees from expulsion/return but impose no pre-expulsion advisory duty. No protection existed or was repealed for this indicator in 2000-2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Expulsiones de migrantes: continúa el litigio por el DNU 70/2017 - CELS",
+     "url": "https://www.cels.org.ar/web/2017/10/apelamos-el-fallo-en-primera-instancia-sobre-el-dnu-702017/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 22.439 (1981) and Ley 25.871 originals were read in full; Ley 26.165 (2006) text was read. No advisory-duty censorship found. Practice evidence thin for pre-2004 and pre-2010; 2017 practice (DNU 70/2017) documented by CELS and Infobae. 2000/2005 implementation inferred from law, confidence low.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 26.165 (norma)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "title": "DNU 70/2017 (texto)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "CELS sobre DNU 70/2017",
+     "url": "https://www.cels.org.ar/web/2017/10/apelamos-el-fallo-en-primera-instancia-sobre-el-dnu-702017/"
+    }
+   ],
+   "sourcing_note_2": "n/a",
+   "starting_answer_concern": null,
+   "confidence": "high",
+   "notes": "Starting answer No (2020) stands. No provision anywhere in 2000-2020 requires advising of asylum availability pre-expulsion."
+  },
+  "q57": {
+   "question_id": 57,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Ley 22.439 (1981) has no provision banning expulsion to a country where a migrant is likely to be subjected to refoulement through a subsequent expulsion. Asilo territorial (art. 25) confers a discretionary right to reside in Argentina, not chain-refoulement protection. No provision in force in 2000 prohibits expulsion to a state of refoulement."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Ley 25.871 (2004) arts. 61-62, 69-70 and Ley 26.165 have no such provision. The latter was enacted 2006-12-01 (after 2005-01-01). Ley 25.871 itself has no chain-refoulement prohibition. No protection in force in 2005."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Ley 26.165 (2006) arts. 7-8: art. 7 protects asylum seekers and refugees from expulsion/return to a state where their life/liberty/security is in danger, and art. 8 permits exceptional expulsion of refugees (security/public-order) but only to a state guaranteeing life/liberty/security and the same protection against expulsion/return/extradition as art. 7. This protects refugees from chain refoulement, but not all migrants; the general indicator covers all migrants, so the answer remains No (same as 2020). No practice evidence located; rating from law."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": " Same as 2010: Ley 26.165 arts. 7-8 (in force since Dec. 2006, unchanged through 2020) cover refugees and asylum seekers; Ley 25.871 (2004-2017 original text) has no chain-refoulement prohibition for any migrant class. Same as 2020 answer No."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "Arts. 37-43, 73-78",
+     "role": "predecessor",
+     "in_force": "1981-03-16 to 2003-12-17",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 26.165 (2006)",
+     "article": "Arts. 7-8",
+     "role": "other_in_force",
+     "in_force": "2006-12-01 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Arts. 61, 62, 69-70",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2006-12-01",
+     "instrument": "Ley 26.165 (2006)",
+     "article": "Arts. 7-8",
+     "kind": "new_instrument",
+     "passage": "En caso de prosperar la expulsión, luego de concederse al refugiado un plazo razonable para gestionar su admisión legal en un tercer país, la medida respectiva sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice su derecho a la vida, a la libertad y a la seguridad de su persona al igual que su protección contra la expulsión, devolución o extradición en iguales términos que los establecidos en el artículo anterior.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "what_changed": "Protection against chain refoulement for refugees only; does not extend to all migrants."
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 (1981), Ley 25.871 (2003-2020) and Ley 26.165 (2006-2020) for a prohibition on expulsion where the migrant is likely to be subjected to refoulement through a subsequent expulsion. Found: none for all migrants; only Ley 26.165 arts. 7-8 (2006) for refugees and asylum-seekers pending determination (in force through 2020; unchanged). No such general prohibition was ever enacted or repealed.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 26.165 (2006) read in full. Ley 22.439 original read; arts. 37-43/73-78 presumed unchanged until 2003 replacement (uncertain). Practice evidence absent; rating from law.",
+   "sources_opened": [
+    {
+     "title": "Ley 26.165 (norma)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "title": "Ley 25.871 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22.439 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "MRD's 2023 answer changed to 'Yes'; the 2020 answer (No) reflects that the refugee-only art. 8 of Ley 26.165 does not cover all migrants. Kept as-is.",
+   "confidence": "medium",
+   "notes": "2023 MRD answer differs (Yes); see note."
+  },
+  "q59": {
+   "question_id": 59,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Ley 22.439 (1981) arts. 37-43 and 73-78: expulsion and detention are ordered by the autoridad de migración by individual decision; art. 40-43 require retention only after expulsion decided (with grounds); arts. 73-78 provide reconsideración/revocatoria and apelación. Art. 39 allows immediate expulsion for those entering through unauthorized border posts, but this is entry-control, not a general expulsion ground. Protection exists in 2000: expulsion only after individual decision and review path. Implementation thin: no periodic expulsion data located for 2000; rating Usually on law."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Ley 25.871 (in force since 2004-01-21) arts. 61-62: arts 61 decreed expulsion with efeito suspensivo after conmination to regularize; judicial review on expulsion decision; art. 62 cancels residencia with individual grounds. Implementation thin (no practice evidence for 2005); Usually from law."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Ley 25.871 arts. 61-62 and 69-70 (regime unchanged pre-2017; Decreto 616/2010 in force May 2010, no changes to these articles). Expulsion requires individualized facts and review. No periodic practice evidence located for 2010; Usually from law."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Same text in force through 2016. Infobae (2017) reports 2015: only 2 inmigrantes deportados, 2016: 33, 2017: 65 (post-DNU 70/2017). Law honoured; low expulsion volume (and a documented problem of failure to execute expulsions); Usually with known gaps."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "Arts. 37-43, 73-78",
+     "role": "predecessor",
+     "in_force": "1981-03-16 to 2003-12-17",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Arts. 61, 62, 69, 70, 74-89",
+     "role": "cited",
+     "in_force": "2004-01-21 to today (as amended by DNU 70/2017 in Feb. 2017)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (2003), B.O. 21/01/2004",
+     "article": "Arts. 61-62, 69-70, 74-89",
+     "kind": "enacted",
+     "passage": "ARTICULO 61. — Al constatar la irregularidad ... la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Replaces Ley 22.439; individualized expulsion and judicial review retained."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017, B.O. 30/01/2017",
+     "article": "Art. 61 (unchanged), art. 69 (substituted), arts. 69 bis-69 noveno?, art. 74 bis, art. 82",
+     "kind": "amended",
+     "passage": "ARTÍCULO 13. — Incorpórase como artículo 69 quater ... El pedido de vista suspende los plazos para interponer recursos por única vez.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Introduces Procedimiento Migratorio Especial Sumarísimo with very short defence timelines (3 days) and accelerated review; preserves individualized, legally authorized expulsion decision but changes the procedure."
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 (1981) for expulsion protections repealed or narrowed before 2020: arts. 37-43, 73-78 were replaced en bloc by Ley 25.871 (2004, arts. 61-62, 74-89). No narrower expulsion ground (e.g. art. 39 immediate expulsion) survived 2020 as general rule: it survived but is entry-control, not general expulsion. No pre-2020 repeal of the expulsion-judgment protection for all migrants.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "La Justicia avaló el decreto de Macri para echar extranjeros: las deportaciones aumentaron 3150% en dos años - Infobae",
+     "url": "https://www.infobae.com/sociedad/policiales/2017/10/25/la-justicia-avalo-el-decreto-de-macri-para-echar-extranjeros-las-deportaciones-aumentaron-3150-en-dos-anos/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Expulsiones de migrantes: continúa el litigio por el DNU 70/2017 - CELS",
+     "url": "https://www.cels.org.ar/web/2017/10/apelamos-el-fallo-en-primera-instancia-sobre-el-dnu-702017/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 (2003) original read; pre-2017 regime unchanged since 2004. Ley 22.439 original read; arts 37-43/73-78 presumed unchanged until 2004 replacement (uncertain). Practice: 2015 (2 deportados), 2016 (33), 2017 (65) documented by Infobae; CELS 2017 litigation documenting shortened defence times.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "DNU 70/2017 (texto)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "Ley 22.439 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Infobae (2017) deportaciones",
+     "url": "https://www.infobae.com/sociedad/policiales/2017/10/25/la-justicia-avalo-el-decreto-de-macri-para-echar-extranjeros-las-deportaciones-aumentaron-3150-en-dos-anos/"
+    },
+    {
+     "title": "CELS (2017) DNU 70/2017 litigio",
+     "url": "https://www.cels.org.ar/web/2017/10/apelamos-el-fallo-en-primera-instancia-sobre-el-dnu-702017/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "high",
+   "notes": "Protection substance (individualized expulsion + judicial review) unchanged 2000-2020; the 2017 summary-procedure amendment changed the procedure, not the existence of the right. Starting answer (Yes, Usually) is consistent."
+  },
+  "q61": {
+   "question_id": 61,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Ley 22.439 (1981) arts. 73-78: recurso de reconsideración/revocatoria (art. 73), resolved in 30 days (art. 75), apelación to the Ministry of the Interior (art. 76) and judicial review; migrants are notified and may submit reasons against expulsion/abandonment decisions. Implementation thin (no period-specific practice evidence for 2000); Usually from law."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Ley 25.871 (2004) arts. 74-89: recurso de reconsideración and recurso jerárquico; elección de la vía administrativa o judicial (art. 79); suspensión de la ejecución of the measure during review (art. 82); excusado of costs (arts. 86-88). Implementation thin (no 2005-specific evidence); Usually from law."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": " Ley 25.871 arts. 74-89 (original text); Decreto 616/2010 (regulation) does not change the due-process scheme. No periodic practice evidence located for 2010; Usually from law."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": " Ley 25.871 arts. 74-89 (still the original text pre-2017) with Decreto 616/2010: full review scheme exists on paper. Infobae (2017) documents only 2 deportations in 2015 and litigation around DNU 70/2017 (filed Feb. 2017). Protection is formally provided but narrowly used/under-applied; Usually-to-Sometimes."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "Arts. 73-78",
+     "role": "predecessor",
+     "in_force": "1981-03-16 to 2003-12-17",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Arts. 74-89 (74, 75-78, 82, 84-89)",
+     "role": "cited",
+     "in_force": "2004-01-21 to today (as amended by DNU 70/2017 in Feb. 2017)",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (2003), B.O. 21/01/2004",
+     "article": "Arts. 74-89",
+     "kind": "enacted",
+     "passage": "ARTICULO 74. — Contra las decisiones ... procederá la revisión en sede administrativa y judicial, cuando: ... c) Se conmine a un extranjero a hacer abandono del país o se decrete su expulsión ...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "what_changed": "Repeals the Ley 22.439 recurso framework; preserves an opportunity to submit reasons and review before expulsion."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017, B.O. 30/01/2017",
+     "article": "Arts. 69 bis et seq., 74 bis, 82, 86",
+     "kind": "amended",
+     "passage": "ARTÍCULO 22. — Incorpórase como artículo 74 bis ... \"ARTÍCULO 74 bis.- En todos los casos se tendrá por desistida la vía administrativa o judicial cuando se comprobare que el extranjero se encontrare fuera del territorio nacional por un plazo mayor a SESENTA (60) días...\"",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+     "what_changed": "Shortens the defence window (3-day procedural times in summary procedure), adds art. 74 bis (desistimiento), changes arts. 82 and 86; review opportunity narrowed but not abolished."
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 (1981) arts. 73-78 for repeal or narrowing before 2020: replaced en bloc by Ley 25.871 (arts. 74-89, Dec. 2003, in force Jan. 2004). Searched Ley 25.871 arts. 74-89 for pre-2020 repeal/narrowing: DNU 70/2017 narrowed (art. 74 bis, shortened procedural times, art. 82 change) but did not repeal the review right. No protection was fully lost.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "La Justicia avaló el decreto de Macri para echar extranjeros: las deportaciones aumentaron 3150% en dos años - Infobae",
+     "url": "https://www.infobae.com/sociedad/policiales/2017/10/25/la-justicia-avalo-el-decreto-de-macri-para-echar-extranjeros-las-deportaciones-aumentaron-3150-en-dos-anos/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Expulsiones de migrantes: continúa el litigio por el DNU 70/2017 - CELS",
+     "url": "https://www.cels.org.ar/web/2017/10/apelamos-el-fallo-en-primera-instancia-sobre-el-dnu-702017/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 (2003) original read; regime pre-2017 unchanged. Ley 22.439 (1981) original read; arts 73-78 presumed unchanged until 2004 replacement (uncertain). Practice: 2015 (2 expulsados), 2016 (33), 2017 (65) per Infobae; CELS (2017) litigation noting short defence times.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "DNU 70/2017 (texto)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto"
+    },
+    {
+     "title": "Ley 22.439 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Infobae (2017)",
+     "url": "https://www.infobae.com/sociedad/policiales/2017/10/25/la-justicia-avalo-el-decreto-de-macri-para-echar-extranjeros-las-deportaciones-aumentaron-3150-en-dos-anos/"
+    },
+    {
+     "title": "CELS (2017)",
+     "url": "https://www.cels.org.ar/web/2017/10/apelamos-el-fallo-en-primera-instancia-sobre-el-dnu-702017/"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting implementation (Usually;Sometimes per MRD) consistent with 2017 narrowing. Protection unchanged."
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 20,
+  "searches": 8,
+  "reads": 12,
+  "out_tokens": 17336,
+  "peak_context": 39531,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 368
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "ARTÍCULO 61 | ARTÍCULO 62 | ARTÍCULO 69 | ARTÍCULO 74 | ARTÍCULO 89"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=92016",
+   "find": "versiones | redacción anterior | artículo 61 | artículo 69 | artículo 74"
+  },
+  {
+   "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 69 | ARTICULO 74 | ARTICULO 89"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": "ley | decreto | modificación"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-70-2017-271245/texto",
+   "find": "ARTICULO 9 | ARTICULO 10 | ARTICULO 11 | ARTICULO 12 | ARTICULO 13 | procedimiento | ARTICULO 74 bis"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 69 | ARTICULO 74 | ARTICULO 89"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "expulsión | expulsión | expulsa | abandono del país"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26165-47551/texto",
+   "find": "artículo 8 | expulsión | expulsión"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 8 | ARTICULO 16 | expulsión"
+  },
+  {
+   "url": "https://www.infobae.com/sociedad/policiales/2017/10/25/la-justicia-avalo-el-decreto-de-macri-para-echar-extranjeros-las-deportaciones-aumentaron-3150-en-dos-anos/",
+   "find": "expulsiones | deportaciones | porcentaje | porcentaje | estadísticas"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/migraciones/estadisticas",
+   "find": "Expulsiones | expulsiones"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "ARTICULO 25 | ARTICULO 26 | asilo"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 texto actualizado artículos 61 62 69 74 89 infoleg",
+  "Ley 22.439 texto artículos expulsión texto original infoleg",
+  "Ley 25.871 artículo 69 artículo 74 texto 2019 DNU 70/2017 modificación",
+  "DNU 70/2017 ley 25.871 artículo 61 expulsión reformas",
+  "Ley 26.165 artículo 8 expulsión refugiado texto",
+  "Argentina expulsiones extranjeros 2000 2005 2010 Dirección Nacional de Migraciones cifras",
+  "DNU 70/2017 expulsión sumarísimo práctica CELS amparo migrantes",
+  "Argentina asilo migrantes cifras refugiados 2010 2015 2020 informe CEPARE OIM"
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "name": "back2000-argentina-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) was in force on 1 Jan 2000 and its Art. 108 authorizes the Dirección Nacional de Migraciones to call on the concurso de la fuerza pública; it neither prohibits nor limits force at entry. Constitution arts. 18 and 25 are in force but do not prohibit force (same rationale as the 2020 citation). No practice evidence documented for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 (BO 21/01/2004), not yet regulated by Decree 616/2010, was in force on 1 Jan 2005; arts. 107 ff. (Policía Migratoria Auxiliar) do not mention force to prevent entry, and there is no 'Border Rejection' regulation yet. Constitution arts. 18 and 25 still in force, unchanged. No practice evidence documented for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 remained in force; on 1 Jan 2010 Decreto 616/2010 (BO 6 May 2010) was not yet in force, so Art. 35 of that decree ('arrest/reject at border', shortest time) did not exist yet. Constitution arts. 18 and 25 unchanged. No practice evidence documented for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 616/2010 Art. 35 was in force (BO 6 May 2010): border-rejection must be carried out in the shortest time and obliges observance of refugee obligations (Ley 26.165), but nothing prohibits use of force to prevent entry. Ley 25.871 arts. 107 ff. unchanged. No practice evidence documented for this period."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (1994 reform)",
+     "article": "Arts. 18, 25",
+     "role": "cited",
+     "in_force": "1994-08-17 → today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Arts. 107 ff.",
+     "role": "cited",
+     "in_force": "2004-01-21 → today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 35",
+     "role": "cited",
+     "in_force": "2010-05-06 → today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (Ley General de Migraciones y del Fomento de la Inmigración, 'Ley Videla')",
+     "article": "Art. 108 and framework",
+     "role": "predecessor",
+     "in_force": "1981-03-27 → 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (NUEVO REGIMEN LEGAL)",
+     "article": "Geral (repeals Ley 22.439 via art. 124)",
+     "kind": "enacted",
+     "what_changed": "Ley 22.439, in force 1981-03-27→2004-01-21, is derogated by art. 124 of Ley 25.871, which replaces the entire migratory regime; arts. 107 ff. (Dirección Nacional de Migraciones and the Policía Migratoria Auxiliar) do not expressly prohibit force at entry.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+     "passage": "A requerir la fuerza pública: f) intimar ... bajo apercibimiento del concurso de la fuerza pública; g) requerir directamente el concurso de la fuerza pública cuando sea necesario"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 35",
+     "kind": "enacted",
+     "what_changed": "Regulates Ley 25.871. Art. 35 sets the 'rechazo en frontera': the immigration authority must act so that reconduction outside Argentine territory be carried out in the shortest time possible, observing the refugee obligations of art. 39-40 of Ley 26.165; it does not prohibit force.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "ARTICULO 35.- a) Rechazo en frontera: Cuando se dispusiere el rechazo en frontera de un extranjero, la autoridad migratoria arbitrará los medios necesarios para que su reconducción fuera del territorio argentino se realice en el menor tiempo posible"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU 70/2017)",
+     "article": "Ley 25.871 (modificatoria)",
+     "kind": "amended",
+     "what_changed": "Amends Ley 25.871 (expulsion, detention and the summary procedure). It does not change the silence on use of force to prevent entry; repealed by Decreto 138/2021 (2021), after 1 Jan 2020, so it is in force for 1 Jan 2020.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+     "passage": "ARTÍCULO 7° — Incorpórase como artículo 62 bis de la Ley N° 25.871 y su modificatoria..."
+    }
+   ],
+   "repealed_search": "Legal framework searched: Ley 22.439 (1981), its provisions on border rejection and police force, and the regulations in force before Ley 25.871 — no protection amounting to an express prohibition of use of force to prevent entry existed then either (Ley 22.439 Art. 108 permits calling in the fuerza pública; no border-rejection mechanism until Ley 25.871/Decreto 616/2010). Nothing repealed.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 22.439 text was read in its original form; its consolidated-law (actualizado) page was unavailable. Ley 25.871 and Decreto 616/2010 were read in force. No ruling, regulator or court decision was found; no practice evidence for 2000-2015.",
+   "sources_opened": [
+    {
+     "title": "Ley 22439 TEXTO ORIGINAL (Ley General de Migraciones...)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 25871 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Decreto 70/2017 BO",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    },
+    {
+     "title": "Ley 26364 normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/normas-modifican"
+    }
+   ],
+   "starting_answer_concern": "Starting answer holds. One nuance: the 2020 citation notes Ley 22.439 was superseded by Ley 25.871 (Jan 2004); it does not signal that Decreto 70/2017 and the pre-2004 regime were similarly in force on 1 Jan 2020 — a minor housekeeping problem with the cited predecessor (cited as 'Ley 25871, Arts. 107 and ff.'), resolved here by reading the correct predecessor. No protection exists either way, so the answer is unchanged.",
+   "confidence": "medium",
+   "notes": "Implementation 'Does Not Apply' on all dates (protection answer is the low option). The MRD's citation is cited verbatim and kept."
+  },
+  "q11": {
+   "question_id": 11,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) in force; no express prohibition of lethal force at entry. Constitution arts. 18 and 25 unchanged. No practice evidence documented for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 in force (Jan 2004, not yet regulated); arts. 107 ff. silent on lethal force at entry. Constitution arts. 18 and 25 unchanged. No practice evidence documented for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 in force; on 1 Jan 2010 Decreto 616/2010 not yet in force. Nothing expressly prohibits lethal force at entry. No practice evidence documented for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 616/2010 Art. 35 in force (BO 6 May 2010); 'rechazo en frontera' aims at shortest-time reconduction and refugee obligations, and nothing prohibits lethal force. Ley 25.871 unchanged. No practice evidence documented for this period."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (1994 reform)",
+     "article": "Arts. 18, 25",
+     "role": "cited",
+     "in_force": "1994-08-17 → today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Arts. 107 ff.",
+     "role": "cited",
+     "in_force": "2004-01-21 → today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 35",
+     "role": "cited",
+     "in_force": "2010-05-06 → today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439",
+     "article": "(framework, Art. 108)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 → 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Geral (repeals Ley 22.439 via art. 124)",
+     "kind": "enacted",
+     "what_changed": "Ley 22.439 repealed; no express prohibition of lethal force at entry added by the new act.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+     "passage": "g) requerir directamente el concurso de la fuerza pública cuando sea necesario para el cumplimiento de sus funciones"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 35",
+     "kind": "enacted",
+     "what_changed": "Border rejection only; no lethal-force prohibition.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "ARTICULO 35.- a) Rechazo en frontera: Cuando se dispusiere el rechazo en frontera de un extranjero..."
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017",
+     "article": "Ley 25.871 (modificatoria)",
+     "kind": "amended",
+     "what_changed": "Amends the migratory regime (expulsion, detention, summary procedure). Repealed by Decreto 138/2021 after 1 Jan 2020; silent on lethal force during its 2017-2021 life.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130",
+     "passage": "ARTÍCULO 7° — Incorpórase como artículo 62 bis de la Ley N° 25.871..."
+    }
+   ],
+   "repealed_search": "Same search as q9: pre-2004 Ley 22.439 and its regulations — no prohibition of lethal force to prevent entry existed then. Nothing repealed.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 22.439 original text read (actualizado version not available). Ley 25.871 and Decreto 616/2010 read as in force. No rulings found.",
+   "sources_opened": [
+    {
+     "title": "Ley 22439 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    },
+    {
+     "title": "Ley 25871 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Decreto 70/2017 BO",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/158336/20170130"
+    }
+   ],
+   "starting_answer_concern": "Starting answer holds; same housekeeping nuance as q9 (cited predecessor of Ley 25.871, and Decree 70/2017 in force on 1 Jan 2020). No protection exists either way.",
+   "confidence": "medium",
+   "notes": "Implementation 'Does Not Apply' on all dates (protection answer is the low option)."
+  },
+  "q13": {
+   "question_id": 13,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "No anti-trafficking law in force on 1 Jan 2000. Ley 26.364 (2008) did not exist; no victim-exemption provision. Ley 22.439 (in force until Jan 2004) is migration law, criminal smuggling/trafficking is addressed only under the Criminal Code and general rules. No practice evidence documented."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 (Jan 2004) governs migration; no anti-trafficking victim-exemption exists. Ley 26.364 entered into force only in 2008. No practice evidence documented."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 26.364 entered into force in 2008 (Art. 5: victims of trafficking not punishable for offenses resulting from trafficking and for migration-law sanctions). Smuggled migrants remain unprotected. The answer stays at the low option because the exemption covers only trafficked victims."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 26.364 (with Art. 5 unchanged) in force; Ley 26.842 (Dec 2012) amended Ley 26.364 but did not touch Art. 5. Victims of trafficking are exempted; smuggled migrants are not. Practice: PROTEX/línea 145 recorded hundreds of complaints and dozens of convictions in 2010-2015, but documented implementation evidence specifically for the Art. 5 exemption is thin."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 26.364",
+     "article": "Art. 5",
+     "role": "cited",
+     "in_force": "2008-04-30 → today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley 26.842",
+     "article": "(amends Ley 26.364, arts. 2-6, 18, 19)",
+     "role": "other_in_force",
+     "in_force": "2012-12-27 → today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 and Criminal Code",
+     "article": "—",
+     "role": "predecessor",
+     "in_force": "1981-03-27 → 2004-01-21 (Ley 22.439)",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2008-04-30",
+     "instrument": "Ley 26.364 (PREVENCION Y SANCION DE LA TRATA DE PERSONAS Y ASISTENCIA A SUS VICTIMAS)",
+     "article": "Art. 5",
+     "kind": "enacted",
+     "what_changed": "Establishes, for the first time in Argentina, that trafficked victims are not punishable for offenses resulting from trafficking and for migration-law sanctions arising from the trafficking act. Predates the MRD's citation.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto",
+     "passage": "ARTICULO 5º — No punibilidad. Las víctimas de la trata de personas no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata."
+    },
+    {
+     "date": "2012-12-27",
+     "instrument": "Ley 26.842",
+     "article": "Ley 26.364 (arts. 2, 3→4→5, 9, 18, 19, Titulo IV)",
+     "kind": "amended",
+     "what_changed": "Amends Ley 26.364 (redefines trafficking, derogates arts. 3 and 4, replaces arts. 6, 9, 18, 19). Does NOT modify Art. 5, so the victim non-punishability is unchanged from 1 Jan 2013 onward.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26842-206554/texto",
+     "passage": "ARTICULO 2° — Deróganse los artículos 3° y 4° de la ley 26.364."
+    }
+   ],
+   "repealed_search": "Searched for a protection that existed between 2000 and 2020 and was repealed before 2020: the only victim-exemption provision before 1 Jan 2020 is Art. 5 of Ley 26.364, which has been in force since 2008 and was never repealed. No pre-2008 statutory victim-exemption was found (the 1981 Ley 22.439 and the Criminal Code do not provide one). Nothing repealed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "PROTEX — 'Desde 2008 se dictaron 410 sentencias condenatorias por trata' (Fiscales.gob.ar)",
+     "url": "https://www.fiscales.gob.ar/trata/desde-2008-se-dictaron-410-sentencias-condenatorias-por-trata-de-personas-con-fines-de-explotacion-sexual-en-todo-el-pais/",
+     "year": 2021,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "PROTEX — Informe condenas e investigaciones de delitos de trata en la última década (Fiscales.gob.ar)",
+     "url": "https://www.fiscales.gob.ar/trata/protex-presento-un-informe-sobre-condenas-e-investigaciones-de-delitos-de-trata-en-la-ultima-decada/",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 5 of Ley 26.364 was read in its original (2008) text and the 2012 Ley 26.842 amendments were read in full; the current consolidación confirms Art. 5 stands unchanged. No consolidated-law version of Art. 5 was required. No smuggling-law victim-exemption was found for any date.",
+   "sources_opened": [
+    {
+     "title": "Ley 26364 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto"
+    },
+    {
+     "title": "Ley 26842 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26842-206554/texto"
+    },
+    {
+     "title": "Ley 26364 normas que modifican",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/normas-modifican"
+    },
+    {
+     "title": "Ley 25871 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 22439 TEXTO ORIGINAL",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "Starting answer holds for 2020. A nuance: the MRD's citation for the exemption (Art. 5 of Ley 26.364, promulgated 2008) applies from 2008; it does not apply to 2000/2005, where the answer is also the low option for a different reason (absence of any prohibition-exemption). Not a correction to the starting answer.",
+   "confidence": "medium",
+   "notes": "Implementation stays 'Does Not Apply' on all dates (low option). The 2010/2015 dates keep the MRD's 2020 framing even though a partial protection (Art. 5) exists since 2008 — the MRD did the same (it 'exempts trafficked migrants ... but there are no provisions for ... smuggled migrants'). Practice evidence is about the prosecution of trafficking generally, not specifically the Art. 5 exemption, so no 'Usually/Sometimes' rating is defended."
+  }
+ },
+ "meta": {
+  "turns": 20,
+  "calls": 23,
+  "searches": 9,
+  "reads": 14,
+  "out_tokens": 12188,
+  "peak_context": 32047,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 420
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/norma.htm",
+   "find": "Articulo 5 | Non-punishability | No punishable"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26842-206554/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/normas-modifican",
+   "find": "Ley 26842"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26842-206554/texto",
+   "find": "Articulo 5 | punible | inocencia"
+  },
+  {
+   "url": "https://www.mpf.gob.ar/protex/files/2021/07/LEY_26364-.pdf",
+   "find": "penalidad | no punible | eximido | Articulo 5"
+  },
+  {
+   "url": "https://www.mpba.gov.ar/files/documents/Ley_26842.pdf",
+   "find": "punible | Articulo 5"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto",
+   "find": "punible"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "Artículo 107"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/normas-modifican",
+   "find": "70 / 2017 | 138 / 2021 | 26233 | 26296 | 2021"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 35"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/actualizacion",
+   "find": "rechazo | fuerza | reconducir"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/texto",
+   "find": "rechazo | fuerza"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 texto actualizado normas que modifican",
+  "Ley 26.364 texto actualizado afectaciones",
+  "Ley 26.842 Argentina modificación trata de personas 2012",
+  "Argentina trata de personas antes de la Ley 26.364 2008 legislación",
+  "Decreto 616/2010 artículo 35 rechazos border rejection Argentina",
+  "\"Ley 25.871\" modificada decreto 2012 OR 2013 OR 2014 OR 2015 OR 2016 OR 2018 OR 2019",
+  "Ley 22.439 Argentina 1981 Migraciones artículos fuerzas policiales",
+  "Argentina trata de personas 2010 2015 cifras denuncias ley 26.364 cumplimiento",
+  "Argentina víctimas de trata no penalizadas artículo 5 ley 26.364 detención carcelaria"
+ ]
+}

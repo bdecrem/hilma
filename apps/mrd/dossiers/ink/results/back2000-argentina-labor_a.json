@@ -1,0 +1,735 @@
+{
+ "name": "back2000-argentina-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "2000: Law in force = Ley 22.439 (1981) arts. 26-27 (permanent/temporary residents work and 'gozarán de la protección de las leyes que rijan la materia'), Constitución 1994 art. 14bis (equal pay, 'igual remuneración por igual tarea') and Ley 20.744 art. 81 (equal treatment, unchanged since 1976). No specific equal-pay-for-migrants statute; equal protection derives from general equality/labor norms. Thin documented practice for this period; OIT data on unregistered work only come from ~2009."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 in force (BO 21/1/2004) arts. 5-6, 16, 56; Constitution art. 14bis; Ley 20.744 art. 81 (unchanged); Ley 22.439 repealed 21/1/2004. CEPAL 2005 (Migración internacional, derechos humanos y desarrollo) documents insecure/precarious labor insertion of migrants in Argentina."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 in force; Decreto 616/2010 not yet published (BO 06/05/2010). No equal-pay specific rule beyond Constitution 14bis + Ley 25.871 arts. 5-6, 56 + LCT art. 81 (equal treatment). OIT data for ~2009 show rebound in unregistered employment, indicating fragmented implementation."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 + Decreto 616/2010 (in force 06/05/2010) arts. 5-6, 16, 56; Constitution art. 14bis; LCT art. 81. Labor-migration reports show migrants in precaria inserción laboral; equal pay protected but gaps documented."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (Argentina), Art. 14bis",
+     "article": "Art. 14bis",
+     "role": "cited",
+     "in_force": "1994-01-01/2000-01-01 a today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871 (2004)",
+     "article": "Arts. 5, 6, 16, 56",
+     "role": "cited",
+     "in_force": "2004-01-21 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley N° 22.439 (1981), Tit. III",
+     "article": "Arts. 26-27",
+     "role": "predecessor",
+     "in_force": "1981-03-27 a 2004-01-21",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley de Contrato de Trabajo N° 20.744 (1976), art. 81 (Ley 21.297)",
+     "article": "Art. 81",
+     "role": "cited",
+     "in_force": "1976-05-08 a today",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Decreto N° 616/2010",
+     "article": "Arts. 5-6",
+     "role": "cited",
+     "in_force": "2010-05-06 a today",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley N° 25.871 (2004)",
+     "article": "Arts. 5, 6, 16, 56; art. 124",
+     "kind": "enacted",
+     "what_changed": "Replaced Ley 22.439 (1981) (repealed by art. 124); newly codifies equality (arts. 5-6), non-discrimination and labor-protection equalization (arts. 16, 56) for migrants; arts. 5-6, 16, 56 unchanged 2004-2020.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "ARTICULO 6. — El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales..."
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley N° 25.871, art. 124",
+     "article": "Art. 124",
+     "kind": "repealed",
+     "what_changed": "Ley 22.439 and its decree-regulator Decreto 1023/94 repealed.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "ARTICULO 124. — Derógase la ley 22.439, su decreto reglamentario 1023/94 y toda otra norma contraria a la presente ley, que no obstante retendrán su validez y vigencia hasta tanto se produzca la entrada en vigor de esta última y su reglamentación."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto N° 616/2010",
+     "article": "Art. 6",
+     "kind": "enacted",
+     "what_changed": "Regulated Ley 25.871; art. 6 extends equal access to services to the Ministry of Interior with Policía Migratoria Auxiliar.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "ARTICULO 6º.- El MINISTERIO DEL INTERIOR, a través de la DIRECCION NACIONAL MIGRACIONES... garantizar su acceso a los servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social, en igualdad de condiciones con los nacionales."
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migración internacional, derechos humanos y desarrollo (CEPAL, 2005)",
+     "url": "https://repositorio.cepal.org/bitstreams/35453cd8-282b-44f6-857e-c06399c40b4c/download",
+     "year": 2005,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    },
+    {
+     "title": "La inmigración laboral de sudamericanos en Argentina (OIT, 2009-2010 data)",
+     "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_protect/@protrav/@migrant/documents/publication/wcms_232745.pdf",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 25.871 text in force read (actualizado/original). Real history for the 2000 period rests on Ley 22.439 as read, plus general constitutional norms (not read this session). Practice evidence for 2000-2005 is thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 citation rests on Ley 25.871 arts. 5-6/16/56 which did not change between 2004-2020; the equal-pay-for-migrants rule is not a migrant-specific statute — it derives from Constitution art. 14bis + art. 81 LCT + the general equality of Ley 25.871. Note also the MRD cites Convention Art. 25.1 via 'Act N° 26.602' but Argentina ratified the Migrant Workers Convention by Ley N° 26.202 (BO 17/01/2007), which is the correct instrument and was in force by 2007.",
+   "confidence": "medium",
+   "notes": "Constitutional art. 14bis not re-read this session; 2000 basis rests on Ley 22.439 + LCT art. 81 as read."
+  },
+  "q97": {
+   "question_id": 97,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Migrant workers have completely free choice of employment",
+     "implementation": "Usually",
+     "basis": "Law in force = Ley 22.439 arts. 26-27: permanent/temporary residents may carry out any remunerated/lucrative activity 'por cuenta propia o en relación de dependencia', under protection of labor laws. No employer-tying rule; employer change unrestricted. Ley 25.164 art. 4 (1999) excludes foreigners from public employment (nationality requirement for public jobs)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 19, 23(a), 23(l) and Art. 22 (residentes temporarios, max 3 years) in force since 21/1/2004; Ley 26.202 (CMW ratified BO 17/01/2007) does not impose employer-tying. Public employment still excluded via Ley 25.164 art. 4. Decree 616/2010 not yet in force."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Same law; Decreto 616/2010 not yet in force (BO 06/05/2010), art. 23(a) regime applies only from 06/05/2010. Same answer as 2005/2015."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 19, 23(a), 23(l) + Decreto 616/2010 arts. 20-23 (BO 06/05/2010): temporal residence max 3 years, Mercosur/'nacionalidad' residency fully open. Change of employer within permit implies re-application; Art. 23(l) (Mercosur) free. Practice thin."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "provisions": [
+    {
+     "instrument": "Ley N° 22.439 (1981), arts. 26-27",
+     "article": "Arts. 26-27",
+     "role": "predecessor",
+     "in_force": "1981-03-27 a 2004-01-21",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley N° 25.871 (2004), arts. 19, 23(a), 23(l)",
+     "article": "Arts. 19, 23(a), 23(l)",
+     "role": "cited",
+     "in_force": "2004-01-21 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto N° 616/2010, art. 23(a)",
+     "article": "Art. 23(a)",
+     "role": "cited",
+     "in_force": "2010-05-06 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley N° 25.164, art. 4",
+     "article": "Art. 4",
+     "role": "other_in_force",
+     "in_force": "1999-10-08 a today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley N° 26.202 (2007)",
+     "article": "CMW Art. 52.1",
+     "role": "other_in_force",
+     "in_force": "2007-01-10 a today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley N° 25.871",
+     "article": "Arts. 19, 23(a), 23(l)",
+     "kind": "enacted",
+     "what_changed": "Replaced Ley 22.439; introduces subcategorías for temporal residence (max 3 years) vs. permanent residence; restricts public employment (Ley 25.164 art. 4, unchanged).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "a) Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada, con autorización para permanecer en el país por un máximo de tres (3) años, prorrogables, con entradas y salidas múltiples, con permiso para trabajar bajo relación de dependencia;"
+    },
+    {
+     "date": "2007-01-10",
+     "instrument": "Ley N° 26.202",
+     "article": "CMW art. 52.1",
+     "kind": "enacted",
+     "what_changed": "Argentina ratifies the International Convention on the Protection of All Migrant Workers and Their Families (1990, adopted 18 Dec 1990).",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm",
+     "passage": "ARTICULO 1º — Apruébase la CONVENCION INTERNACIONAL SOBRE LA PROTECCION DE TODOS LOS TRABAJADORES MIGRATORIOS Y DE SUS FAMILIARES, adoptada por la Organización de las Naciones Unidas, el 18 de diciembre de 1990..."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto N° 616/2010",
+     "article": "Art. 23(a)",
+     "kind": "enacted",
+     "what_changed": "Regulated Ley 25.871; art. 23(a) defines the 'Trabajador migrante' subcategoría following the CMW.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "a) Trabajador migrante: A los fines de esta subcategoría se tendrán en cuenta las definiciones y condiciones establecidas por la CONVENCION INTERNACIONAL SOBRE LA PROTECCION DE TODOS LOS TRABAJADORES MIGRATORIOS Y DE SUS FAMILIARES, aprobada por Ley Nº 26.202."
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "La inmigración laboral de sudamericanos en Argentina (OIT, 2009-2010 data)",
+     "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_protect/@protrav/@migrant/documents/publication/wcms_232745.pdf",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 25.871 and Decreto 616/2010 read; Ley 22.439 arts. 26-27 read. CMW in force since 2007. Practice for 2000/2005 thin.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "Ley 26.202",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 answer cites 'Act N° 26.602' but the Migrant Workers Convention was ratified by Ley N° 26.202 (BO 17/01/2007). Also the answer depends on the 3-year/renewable temporal-residency regime; after 3 years the migrant may apply for permanent residency (free choice) but the employer-tying rule is not in the cited text — it appears to derive from Ley 25.871 art. 23(a) plus the lack of any change-of-employer provision and the 3-year renewable limit. Public-employment exclusion (Ley 25.164 art. 4) is an additional constraint.",
+   "confidence": "medium",
+   "notes": "No change 2005-2015-2020 in the cited articles; the only real change is at 2000."
+  },
+  "q99": {
+   "question_id": 99,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 arts. 22-27 (permanent/temporary residents) carry no recognition of spouse/partner as a resident; no automatic right to work for spouses. Constitution 14bis is general (no spouse-specific provision). No family reunification regime in force."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 art. 10 (reunificación familiar) and art. 23(l) (Mercosur/nationals) in force since 21/1/2004. No work restrictions for spouse/partner; Decreto 616/2010 not yet in force. Constitution 14bis."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 arts. 9, 10, 22, 23(l) in force; Decreto 616/2010 not yet in force (BO 06/05/2010). Spouse of a resident has reunificación familiar right; no work restriction."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 arts. 9, 10, 23; Decreto 616/2010 arts. 22-23 (BO 06/05/2010) recognition of unión convivencial (Disposición 4880/2015, vigencia 1/10/2015). No restriction on spouse/partner right to work."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley N° 22.439 (1981), arts. 22-27",
+     "article": "Arts. 22-27",
+     "role": "predecessor",
+     "in_force": "1981-03-27 a 2004-01-21",
+     "history_read": "amending_acts"
+    },
+    {
+     "instrument": "Ley N° 25.871 (2004), arts. 9, 10, 22, 23(l)",
+     "article": "Arts. 9, 10, 22, 23(l)",
+     "role": "cited",
+     "in_force": "2004-01-21 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto N° 616/2010, art. 22",
+     "article": "Art. 22",
+     "role": "cited",
+     "in_force": "2010-05-06 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Disposición 4880/2015",
+     "article": "art. 1 (all cited arts)",
+     "role": "other_in_force",
+     "in_force": "2015-10-01 a today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley N° 25.871",
+     "article": "Art. 10",
+     "kind": "enacted",
+     "what_changed": "Establishes reunificación familiar (spouse, child, parent of resident); spouse has right to permanent residence with no work restrictions.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "ARTICULO 10. — El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto N° 616/2010",
+     "article": "Art. 22",
+     "kind": "enacted",
+     "what_changed": "Reconocimiento of spouse/family reunification in permanent residence; spouse/partner need not apply for a specific work permit.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "ARTICULO 22.- El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción... b) Ser cónyuge, progenitor, hijo soltero menor... de un residente permanente..."
+    },
+    {
+     "date": "2015-10-01",
+     "instrument": "Disposición 4880/2015 (Dirección Nacional de Migraciones)",
+     "article": "art. 1",
+     "kind": "practice",
+     "what_changed": "Recognizes unión convivencial (convivencia) admissible as análogo to matrimonio for admisión, family reunification, and exclusion/exception arts. 22, 23, 29, 62, 10.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "...se reconoce, con análogos efectos jurídicos al matrimonio, a los fines de su admisión, en los términos de los artículos 22 de la Ley N° 25.871, 22 incisos a) y b) y 23, última parte del Decreto N° 616/10..."
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migración internacional, derechos humanos y desarrollo (CEPAL, 2005)",
+     "url": "https://repositorio.cepal.org/bitstreams/35453cd8-282b-44f6-857e-c06399c40b4c/download",
+     "year": 2005,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 25.871 arts. 10 and 23 and Decreto 616/2010 arts. 22-23 read. Disposición 4880/2015 referenced in actualizado text note (not re-read on its own page). No practice evidence specific to spouses that I read; rating inferred from law + general reports.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "The MRD's 2020 answer relies on 'Art. 23.A' and 'Decree 616/2010 art. 23.A' citations not found in the actual text (Art. 23 is a general subcategoría list; no 23(A) subsection). The real basis is art. 10 (reunificación familiar) + art. 23(l) + Decreto 616/2010 art. 22. Family reunification is a right, not a work right; the work right derives from the lack of any spouse-specific work restriction.",
+   "confidence": "medium",
+   "notes": "Change 2000→2020 is genuine: no automatic spouse right under Ley 22.439."
+  },
+  "q103": {
+   "question_id": 103,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 22.439 arts. 26-27 + Constitution art. 14bis arts. 6/56 (equal); no equal-conditions-by-migrant-specific statute. Same labor protections by general equality. Implementation thin in practice."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 arts. 5-6, 16, 56 in force; Constitution art. 14bis, 75(22); LCT arts. 81 (equal treatment). General protection."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Same; Decreto 616/2010 not yet in force (BO 06/05/2010)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 arts. 5-6, 16, 56; Decreto 616/2010 arts. 6, 19-20; Constitution 14bis + 75(22); LCT art. 81. Multiple labor rights (hours, overtime, rest, dismissal, safety) under general labor regime."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (Argentina), art. 14bis",
+     "article": "art. 14bis",
+     "role": "cited",
+     "in_force": "1994-01-01 a today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley N° 25.871 (2004), arts. 5-6, 56",
+     "article": "Arts. 5-6, 56",
+     "role": "cited",
+     "in_force": "2004-01-21 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto N° 616/2010, arts. 5-6",
+     "article": "Arts. 6",
+     "role": "cited",
+     "in_force": "2010-05-06 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley N° 22.439 (1981), arts. 26-27",
+     "article": "Arts. 26-27",
+     "role": "predecessor",
+     "in_force": "1981-03-27 a 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley N° 25.871",
+     "article": "Arts. 5-6, 56",
+     "kind": "enacted",
+     "what_changed": "Codifies equal protection of foreigners for social/labor rights, replacing Ley 22.439.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "ARTICULO 6. — El Estado en todas sus jurisdicciones asegurará el acceso igualitario de los inmigrantes a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria..."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto N° 616/2010",
+     "article": "Art. 6",
+     "kind": "enacted",
+     "what_changed": "Regulated Ley 25.871; equal access to services and labor included.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "ARTICULO 6º... garantizar su acceso a los servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social, en igualdad de condiciones con los nacionales."
+    }
+   ],
+   "repealed_search": "Not applicable",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migración internacional, derechos humanos y desarrollo (CEPAL, 2005)",
+     "url": "https://repositorio.cepal.org/bitstreams/35453cd8-282b-44f6-857e-c06399c40b4c/download",
+     "year": 2005,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    },
+    {
+     "title": "La inmigración laboral de sudamericanos en Argentina (OIT, 2009-2010)",
+     "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_protect/@protrav/@migrant/documents/publication/wcms_232745.pdf",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 25.871 arts. 5-6/56 and Decreto 616/2010 art. 6 read; constitutional norms not re-read.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "Same general concern as q95: the 'equal conditions' rule rests mostly on general constitutional equality + general labor law; no migrant-specific equal-conditions statute; material implementation gaps.",
+   "confidence": "medium",
+   "notes": "Implementation rating kept close to starting answer; only changes are documented practice shifts."
+  },
+  "q135": {
+   "question_id": 135,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Constitution art. 14 ('todos los habitantes son iguales ante la ley') and art. 16, plus art. 75(22) incorporating international anti-discrimination treaties; Ley 22.439 has no discrimination provision. Racial/ethnic discrimination not specifically named in national law; protection derives from general equality."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 13 (discrimination prohibited) in force since 21/1/2004; Constitution art. 75(22)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Same; Decreto 616/2010 not yet in force (BO 06/05/2010)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 art. 13; Constitution art. 75(22); Decreto 616/2010 (BO 06/05/2010)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional (Argentina), art. 14 / 75(22)",
+     "article": "Arts. 14, 75(22)",
+     "role": "cited",
+     "in_force": "1994-01-01 a today",
+     "history_read": "not_found"
+    },
+    {
+     "instrument": "Ley N° 25.871 (2004), art. 13",
+     "article": "Art. 13",
+     "role": "cited",
+     "in_force": "2004-01-21 a today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley N° 22.439 (1981)",
+     "article": "none",
+     "role": "predecessor",
+     "in_force": "1981-03-27 a 2004-01-21",
+     "history_read": "amending_acts"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley N° 25.871",
+     "article": "Art. 13",
+     "kind": "enacted",
+     "what_changed": "Establishes explicit discrimination ban (ethnicity, religion, nationality, political/union opinion, sex, gender, economic position, physical characteristics).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+     "passage": "ARTICULO 13. — A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad..."
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto N° 616/2010",
+     "article": "art. 4-5",
+     "kind": "enacted",
+     "what_changed": "Regulated Ley 25.871 incl. equal treatment rights.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "passage": "ARTICULO 5º.- Sin reglamentar."
+    }
+   ],
+   "repealed_search": "None found: Ley 22.439 had no discrimination provision (checked Tit. I-III). No earlier anti-discrimination statute predating Ley 25.871 that was repealed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Migración internacional, derechos humanos y desarrollo (CEPAL, 2005)",
+     "url": "https://repositorio.cepal.org/bitstreams/35453cd8-282b-44f6-857e-c06399c40b4c/download",
+     "year": 2005,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "Ley 25.871 art. 13 read. For the 2000 answer, the basis is general constitutional equality (not re-read). Disposición 4880/2015 not re-read.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    }
+   ],
+   "starting_answer_concern": "For 2000 the protection rests on general equality norms, not a migrant-specific discrimination ban (Ley 22.439 had none) — the 2020 answer's stronger basis (Ley 25.871 art. 13) arose in 2004; also the constitutional basis is quoted in the MRD citation but not re-checked here.",
+   "confidence": "medium",
+   "notes": "Implementation thin for 2000-2005."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 26,
+  "searches": 9,
+  "reads": 17,
+  "out_tokens": 22130,
+  "peak_context": 53126,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 482
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 5 | ARTICULO 6 | ARTICULO 13 | ARTICULO 16 | ARTICULO 19 | ARTICULO 23 | ARTICULO 56"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 23 l | ARTICULO 56 | ARTICULO 54 | ARTICULO 55 | repeal | derogación"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 5 | Artículo 6 | Artículo 13 | Artículo 16 | Artículo 19 | Artículo 23"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "Artículo 56 | Artículo 16 | Artículo 13 | Artículo 19 sustituido | Artículo 23 sustituido | Artículo 23 modificado"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion",
+   "find": "ARTICULO 8 | ARTICULO 9 | ARTICULO 10 | ARTICULO 23 l | ARTICULO 23 inc"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 23 | ARTICULO 22 | ARTICULO 19 | ARTICULO 56"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "MERCOSUR | l) | m) | n)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-22439-16176/actualizacion",
+   "find": "trabajo | empleo | ARTICULO 10 | ARTICULO 11 | igualdad | ARTICULO 14"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "trabajo | empleo | igualdad | ARTICULO"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 22 | ARTICULO 23 | ARTICULO 24 | ARTICULO 20"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "cambio | empleo | 3 años | 2 años | ARTICULO 25"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "empleador | cambiar | modificar"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_protect/@protrav/@migrant/documents/publication/wcms_232745.pdf",
+   "find": "2009 | 2008 | 2010 | tasa | inmigrante"
+  },
+  {
+   "url": "https://revista.estadisticaciudad.gob.ar/ojs/index.php/poblacionba/article/view/86/125",
+   "find": "migrante | informalidad | 2015 | datos"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto",
+   "find": "ARTICULO 120 | ARTICULO 121 | ARTICULO 122 | ARTICULO 123 | ARTICULO 124 | DEROGA"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "cónyuge | mujer | FAMILIA | familiar"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/124232/norma.htm",
+   "find": "ARTICULO 1 | Sanción | promulgación | Boletín Oficial"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina migraciones texto actualizado infoleg arts. 5 6 13 16 19 23 56",
+  "Ley 22.439 Argentina migraciones 1981 texto original",
+  "Decreto 616/2010 Argentina migraciones reglamentario texto actualizado art. 22",
+  "Ley 26.602 Argentina convención trabajadores migratorios 2009",
+  "Ley 25.164 empleo público art. 4 extranjeros Argentina",
+  "Ley de Contrato de Trabajo Argentina art. 81 igual remuneración",
+  "Argentina migración trabajo trabajadores migrantes vulnerabilidad informe CEPAL 2005",
+  "Argentina trabajadores migrantes informalidad derechos laborales 2009 OIT CEPAL",
+  "Ley 21.297 Argentina 1986 contrato de trabajo art 81"
+ ]
+}

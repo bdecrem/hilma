@@ -1,0 +1,230 @@
+{
+ "name": "back2000-chile-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto Ley 1.094 (1975) governed entry, expulsion and refugees (Párrafo V, arts. 34-40 bis, refugee definition in art. 34 bis added by Ley 19.476). None of the text shown requires anyone to be told that asylum may be available before expulsion or refusal of entry. The DL 1.094 refugee articles were not shown in full for this date, so this rests partly on their absence from what was read. No practice evidence is needed because the answer is No."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "The regime is the same as in 2000. The only amendment in between was Ley 19.806 (D.O. 31.05.2002), which touched art. 68 (penal treatment of false documents) and has nothing to do with informing people about asylum."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 was still unchanged on this point. Ley 20.430 was published and took effect on 15 April 2010, after this date."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 (from 15.04.2010), art. 26, says the border migration authority 'le proporcionará la información necesaria sobre el procedimiento' (will give the necessary information on the procedure). That applies only once a foreigner chooses to apply at a border crossing. There is no duty to tell people facing expulsion or refusal of entry that asylum may be available. Ley 20.507 (2011, art. 33 bis, protecting trafficking victims) does not touch this. The answer is the same as in 2020."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430 (Establece disposiciones sobre protección de refugiados)",
+     "article": "Arts. 3-5, 26, 49",
+     "kind": "new_instrument",
+     "what_changed": "Replaced the refugee provisions of DL 1.094 (art. 49 repeals them) with a new regime: non-refoulement including at the border (arts. 3-4), and information on the procedure given only to people who apply at a border post (art. 26). It creates no duty to tell people facing expulsion or refusal of entry that asylum is available, so the indicator stays at No.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P10",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer of No stands for every date. The closest provision is Ley 20.430 art. 26, 'quien le proporcionará la información necesaria sobre el procedimiento'. It gives procedural information to someone who has already chosen to apply for asylum at a border post. It is not a duty to tell people facing expulsion or refusal of entry that asylum may be available. Neither the DL 1.094 or DS 597 text shown nor the Ley 20.507 amendment contains such a duty, and no such protection was found to have been repealed between 2000 and 2020.",
+   "packet": "thin",
+   "missing": "The full text of DL 1.094 arts. 34 bis-40 bis and of DS 597's refugee articles as in force in 2000-2010 (LeyChile idVersion=1975-07-19 / 2002-05-31), and of Decreto 837/2010 (the Ley 20.430 regulation), to confirm there was no duty to inform people about asylum.",
+   "confidence": "medium"
+  },
+  "q57": {
+   "question_id": 57,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under DL 1.094, Párrafo V (refugees and political asylees), nothing in the text shown bans expulsion to a third country from which the person would be sent on to persecution. The pre-2010 refugee articles were not shown in full."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change from 2000. Ley 19.806 (2002) amended only art. 68."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "DL 1.094 was still in force for refugees. Ley 20.430 took effect on 15.04.2010, after this date."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.430 art. 4 bans expulsion or 'cualquier medida que tenga por efecto la devolución' (any measure that has the effect of return) of an asylum seeker or refugee to the country where their life or freedom is in danger. It also covers return toward the borders of a country where there is a risk of torture. It does not name third countries or onward expulsion. Following the 2020 coding, this does not amount to a ban on chain refoulement. Ley 20.507 (2011, art. 33 bis) bars repatriation of trafficking victims to their country of origin only."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Arts. 3-5",
+     "kind": "new_instrument",
+     "what_changed": "Brought in a statutory non-refoulement rule for asylum seekers and refugees, covering 'any measure that has the effect of return' to the country of danger and return toward borders where there is a risk of torture. It does not expressly ban expulsion to a third country that would send the person on, so the coding stays at No in line with the 2020 answer.",
+     "relied_on": [
+      "E1",
+      "P7",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer of No is kept. The decisive words are in Ley 20.430 art. 4: 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución ... al país donde su vida o libertad personal peligren' (no expulsion or any measure that has the effect of return to the country where their life or personal freedom is in danger). The protection is tied to the dangerous country, and nothing addresses third countries or onward expulsion. Before 2010, DL 1.094 contained nothing broader in the text shown. A concern about the starting answer: 'cualquier medida que tenga por efecto la devolución' could be read to reach indirect refoulement through a third country for asylum seekers and refugees. If that reading were adopted, the change would date from 15.04.2010 and not before.",
+   "packet": "thin",
+   "missing": "The full pre-2010 text of DL 1.094 arts. 34 bis-40 bis. Also any Corte Suprema ruling reading Ley 20.430 art. 4 to cover indirect (chain) refoulement, which would decide whether art. 4 reaches third countries.",
+   "confidence": "medium"
+  },
+  "q59": {
+   "question_id": 59,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "DL 1.094 art. 84 (as worded by Ley 18.252, 1983): expulsion 'será dispuesta por decreto supremo fundado, suscrito por el Ministro del Interior' (shall be ordered by a reasoned supreme decree signed by the Interior Minister). Grounds are fixed by law (e.g. arts. 15, 63-69 and 71), and DS 597 art. 141 requires a 'resolución fundada' (reasoned resolution) for revocations. Limit: holders of tourist permits or overstayers are expelled 'sin más trámite' (without further formality) by resolution of the Intendente. There is no practice evidence for this period in the material, so the rating carries over the 2020 level at low confidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Art. 84 is unchanged. Its only annotations are Ley 18.252 and the 1983 rectification. Ley 19.806 (31.05.2002) amended art. 68 (no conditional remission of the sentence for document offences), which does not affect the requirement of a reasoned, lawful decision. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same DL 1.094 art. 84 and DS 597 regime. Ley 20.430 had not yet taken effect. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "DL 1.094 art. 84 still applies. Ley 20.430 art. 5 (from 15.04.2010) adds that asylum seekers and refugees may be expelled only exceptionally, for national security or public order, and 'conforme a los procedimientos legales vigentes' (in accordance with the legal procedures in force). No practice evidence in the material."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2002-05-31",
+     "instrument": "Ley 19.806",
+     "article": "DL 1.094 art. 68",
+     "kind": "amended",
+     "what_changed": "Added that conditional remission of the sentence does not apply to entry or exit offences committed with false documents. It does not touch the requirement that expulsion follow a reasoned decree, so the indicator is unaffected.",
+     "relied_on": [
+      "E1",
+      "P9",
+      "P5"
+     ]
+    },
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 5",
+     "kind": "new_instrument",
+     "what_changed": "Expulsion of asylum seekers and refugees is allowed only exceptionally, for security or public order, and in accordance with the legal procedures. This narrows the grounds for that group. The answer stays Yes.",
+     "relied_on": [
+      "E2",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in DL 1.094 art. 84: 'La medida de expulsión ... será dispuesta por decreto supremo fundado ... en el que se reservarán al afectado los recursos administrativos y judiciales legalmente procedentes' (expulsion shall be ordered by a reasoned supreme decree that reserves to the person the administrative and judicial remedies provided by law). The article carries only the 1983 Ley 18.252 annotations in the consolidated text, so it was in force unchanged from 2000 to 2020. The DL 1.094 version list shows amendments only by Ley 19.806 (2002), Ley 20.430 (2010), Ley 20.507 (2011) and Ley 21.325 (2021), and none of them altered art. 84. The answer is Yes on every date. Implementation for the past dates has no practice evidence and simply carries over the 2020 level.",
+   "packet": "thin",
+   "missing": "Practice evidence for 2000-2015: INDH annual reports, Corte Suprema amparo rulings annulling expulsion decrees for lack of reasons (e.g. 2013-2019), UN CMW concluding observations on Chile (2011), and UPR reports. Also the DL 1.094 version texts for 2002-2011, to confirm art. 84 directly rather than from its annotations.",
+   "confidence": "low"
+  },
+  "q61": {
+   "question_id": 61,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "DL 1.094 art. 84 requires the expulsion decree to reserve 'los recursos administrativos y judiciales legalmente procedentes' (the administrative and judicial remedies provided by law). DS 597 art. 141, and the provision before art. 143 (annotated D.O. 26.11.1997), allow a 'recurso de reconsideración' (request for reconsideration) against rejection or revocation of residence within three days. Lodging it 'suspende los efectos de la resolución impugnada' (suspends the effects of the contested decision), and an expulsion decree is issued only after those time limits expire. Tourists and overstayers can be expelled 'sin más trámite' (without further formality). There is no practice evidence for this period, so the rating carries over the 2020 level."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Unchanged. Ley 19.806 (2002) touched only art. 68. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same regime. Ley 20.430 took effect on 15.04.2010, after this date. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The DL 1.094 and DS 597 remedies continue. Ley 20.430 art. 5 adds for asylum seekers and refugees that 'tendrá derecho a presentar todo tipo de pruebas exculpatorias y recurrir a la medida por vía administrativa y judicial' (they may present all kinds of exculpatory evidence and challenge the measure administratively and in court), plus a 30-day period to seek admission elsewhere. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2010-04-15",
+     "instrument": "Ley 20.430",
+     "article": "Art. 5",
+     "kind": "new_instrument",
+     "what_changed": "Gives asylum seekers and refugees an express right to present exculpatory evidence and to challenge expulsion administratively and in court. This adds to the existing DL 1.094 and DS 597 remedies, and the answer stays Yes.",
+     "relied_on": [
+      "E1",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "The 2020 answer of Yes rests on the predecessor regime. DL 1.094 art. 84 reserves 'los recursos administrativos y judiciales legalmente procedentes' in every reasoned expulsion decree. The DS 597 reconsideration remedy against rejection or revocation, which has suspensive effect, must run its course before 'se dictará el correspondiente decreto fundado de expulsión' (the reasoned expulsion decree is issued). Ley 20.430 art. 5 adds an express right to present exculpatory evidence for asylum seekers and refugees from 2010. No amendment between 2000 and 2020 removed these remedies. The 'sin más trámite' expulsions of tourists and overstayers are a gap in coverage.",
+   "packet": "thin",
+   "missing": "The text of DL 1.094 art. 89 (judicial claim against expulsion, cut off in the material) and its version history. The DS 597 version history for the reconsideration article before art. 143. Practice evidence for 2000-2015, such as INDH reports, Corte Suprema amparo rulings on expulsions without a hearing, and UN CMW 2011 concluding observations.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 62,
+  "out_tokens": 7461,
+  "tokens": {
+   "input": 1248,
+   "output": 7461,
+   "cache_read": 53850,
+   "cache_write": 61101
+  },
+  "cost_usd": 0.6444
+ },
+ "opened": [],
+ "searches": []
+}

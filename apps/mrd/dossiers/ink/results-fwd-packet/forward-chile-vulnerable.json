@@ -1,0 +1,96 @@
+{
+ "name": "forward-chile-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (D.O. 20-FEB-2024)",
+     "article": "Art. 2 (amending art. 131, second paragraph, of Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Extends reconducción (immediate return) to people who have already entered up to 10 km from the land border or into territorial waters, and extends the entry ban from 'seis meses' to 'un año'. It does not amend arts. 4, 28, 41 or 70 of Ley 21.325 or Decreto 177, so the child protections are unchanged.",
+     "relied_on": [
+      "E1",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The current LeyChile text of Ley 21.325 (2026 version) still has art. 4: 'El Estado adoptará todas las medidas … necesarias para asegurar el pleno ejercicio y goce de los derechos de los niños, niñas y adolescentes … cualquiera sea la situación migratoria de sus padres', and says child migrants who commit a migration infraction 'no estarán sujetos a las sanciones previstas en esta ley'. Art. 41 still requires referral of unaccompanied children to the child-protection authority and provides that a parent's irregular status 'no obstará la entrega del permiso de residencia' to the child. Art. 28 still refers to the 'interés superior del niño', and Decreto 177 art. 10(h) still includes '§ 5.- Situación de niños, niñas y adolescentes'. All of these predate 2023. The only amending act shown in the window (Ley 21.655) touches art. 131 only, and the 2025–2026 reform of Decreto 177 was withdrawn before Contraloría completed review (P7), so it is not in force. The answer is Yes on both dates. No practice evidence covering migrant children was readable (the SJM 2024 report could not be opened), so the starting rating 'Usually' is carried forward unchanged.",
+   "packet": "thin",
+   "missing": "The Ley 21.325 version history: the 2024 intermediate version ran only to 31-MAR-2025, so the amending act in force from April 2025 needs to be identified and checked against arts. 4, 28, 41 and 70. Also the version in force on 1 Jan 2023, the text of art. 22 No. 2 and Decreto 177 art. 45, and practice sources on migrant children for 2022–2025 (SJM 2024 report, INDH and Defensoría de la Niñez reports, UNICEF).",
+   "confidence": "low"
+  },
+  "q5": {
+   "question_id": 5,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (D.O. 20-FEB-2024)",
+     "article": "Art. 2 (amending art. 131 of Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Amends reconducción in art. 131 only. Art. 13, art. 70 No. 8 and Decreto 177's humanitarian subclasses for women are untouched, so the indicator is unaffected.",
+     "relied_on": [
+      "E1",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The current text of Ley 21.325 art. 70 still requires the subcategories decree to cover '8. Extranjeros cuya residencia en Chile se justifique por razones humanitarias'. The current Decreto 177 art. 10(h) still subclassifies that permit into '§ 2.- Permiso para víctimas de violencia intrafamiliar o de género' and '§ 4.- Permiso especial para mujeres extranjeras en situación de embarazo'. Both were in force before 2023 and nothing shown amended them in the window. The 2026 draft amendment to Decreto 177 (which would add a role for SernamEG) was withdrawn on 27 Mar 2026 (P7), so it is not in force. The answer is Yes on both dates. No practice evidence about migrant women was readable, so the starting rating 'Usually' is carried forward.",
+   "packet": "thin",
+   "missing": "The text of Ley 21.325 art. 13 and art. 22 No. 2 (not shown), the amending act behind the April 2025 version of Ley 21.325, the Decreto 177 arts. 38–44 version history, and practice evidence on humanitarian permits for women victims of violence and pregnant women in 2022–2025 (SERMIG statistics, INDH, SJM).",
+   "confidence": "low"
+  },
+  "q7": {
+   "question_id": 7,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (D.O. 20-FEB-2024)",
+     "article": "Art. 2 (amending art. 131 of Ley 21.325)",
+     "kind": "amended",
+     "what_changed": "Amends reconducción only. Art. 42 (persons with disabilities) is not touched, so the indicator is unaffected.",
+     "relied_on": [
+      "E1",
+      "P10"
+     ]
+    }
+   ],
+   "reason": "The current text of Ley 21.325 still has art. 42: 'Personas con discapacidad. El Estado propenderá a crear todas las condiciones necesarias para que las personas con discapacidad a las que se refiere la ley Nº 20.422 … soliciten sus permisos de residencia'. It allows the application to be made 'a través de su cuidador, guardador o representante legal … o de un mandatario', and in cases of abandonment the State 'procurará una ayuda prioritaria'. This dates from the 2021 enactment, and no amending act shown touches it, so the answer is Yes on both dates. The starting citation's 'article 1 number 13' could not be verified. No practice evidence on migrants with disabilities was found for either period, so the starting rating 'Usually' is carried forward without support.",
+   "packet": "thin",
+   "missing": "The amending act behind the April 2025 version of Ley 21.325 (to confirm art. 42 is unchanged), the 1 Jan 2023 version, art. 1 and art. 22 No. 2, and any practice evidence on migrants with disabilities applying for residence permits (SERMIG, SENADIS, INDH, CRPD Committee concluding observations).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 33,
+  "out_tokens": 3426,
+  "tokens": {
+   "input": 1220,
+   "output": 3426,
+   "cache_read": 42336,
+   "cache_write": 45759
+  },
+  "cost_usd": 0.4426
+ },
+ "opened": [],
+ "searches": []
+}

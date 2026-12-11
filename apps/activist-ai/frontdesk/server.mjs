@@ -33,6 +33,8 @@ import { minLength } from './passwords.mjs'
 import { makeWorkspaces } from './workspaces.mjs'
 import { kindOf, makeViews } from './views.mjs'
 import { appDomainConfig, makeAppDomain, slugOfHost } from './appdomain.mjs'
+import { isAiPath, makePageAi, pageAiLimits, pagesToken } from './pageai.mjs'
+import { isSearchPath, makePageSearch, pageSearchLimits } from './pagesearch.mjs'
 import { NAMES_CLAUDE, claudeConfig, makeClaude } from './claude.mjs'
 import { CONTAINER, HOME as WS_HOME } from '../workspace/ws.mjs'
 import { makeWeb } from './web.mjs'
@@ -59,7 +61,7 @@ import { tooLargeMessage, validName } from '../web/server/files.mjs'
 import { closeAfter, lingering, readUpTo } from '../web/server/linger.mjs'
 import { derivedThings, isSourceFile, isThingFile, markSiteCopies, otherCount, otherFiles } from '../web/server/project.mjs'
 import { skillsHash } from '../skills/version.mjs'
-import { createWorkspace, deleteProject, makeVm, renameProject, slugFor, validProjectName, listProjects } from './projects.mjs'
+import { createWorkspace, deleteProject, makeVm, nameByFirstRequest, renameProject, slugFor, validProjectName, listProjects, UNNAMED } from './projects.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 
@@ -125,6 +127,11 @@ export function config(env = process.env) {
     // Web search and downloads: the grants file the gateway reads (GATEWAY_WEB_FILE there), and
     // the provider's name for the line under the approval ("The words of the search go to …").
     webFile: env.OLA_FD_WEB_FILE ?? path.join(WS_HOME, 'gateway-web'),
+    // AI in pages Ola builds (pageai.mjs): the gateway's tokens file, where the app server keeps its
+    // caller `pages` (ws.mjs keeps the entry).
+    pagesTokensFile: env.OLA_FD_PAGES_TOKENS_FILE ?? path.join(WS_HOME, 'gateway-tokens'),
+    pageAiLimits: pageAiLimits(env),
+    pageSearchLimits: pageSearchLimits(env),
     searchProvider: env.OLA_FD_SEARCH_PROVIDER ?? 'Brave Search',
     searchProviderFixed: env.OLA_FD_SEARCH_PROVIDER !== undefined,
     // Fallback to a hosted open model (hosted.mjs): the gateway's hosted grants file, the ceiling.
@@ -250,7 +257,7 @@ export function makeFrontDesk(cfg = config()) {
   // the same one-time grant for exactly that search as the person's "Allow once", then "once".
   const onGoWeb = async (slug, workspaceId, sessionID, requestID, personId) => {
     const ask = (m, pathname, b) => workspaces.ocCall(slug, m, pathname, b)
-    const decision = await web.onReply({ slug, id: workspaceId }, personId, sessionID, requestID, 'once', ask)
+    const decision = await web.onReply({ slug, id: workspaceId }, personId, sessionID, requestID, 'once', ask, { auto: true })
     await ask('POST', `/api/session/${sessionID}/permission/${requestID}/reply`, { decision })
   }
   // Which engine made a file (madeby.mjs, OLA-224): each Ola prompt is noted as Ola's turn in the
@@ -260,6 +267,13 @@ export function makeFrontDesk(cfg = config()) {
   let faults = null
   let examples = null
   const onPrompt = async (slug, sessionID, text) => {
+    // A project made with "+" has no name yet: its first request names it (projects.mjs nameByFirstRequest).
+    try {
+      const named = nameByFirstRequest(db, { slug, text })
+      if (named) log(`${slug}: named by its first request`)
+    } catch (e) {
+      log(`${slug}: the project could not be named by its first request (${e?.message ?? e})`)
+    }
     // A request that names Claude gets the fact of whether Claude can take it here (claude.mjs claudeNote, OLA-232).
     const wsRow = NAMES_CLAUDE.test(text ?? '') ? db.prepare('SELECT id, slug FROM workspaces WHERE slug = ?').get(slug) : null
     const claudeFact = wsRow && claude ? await claude.noteFor({ ...wsRow, role: null }, text) : ''
@@ -296,9 +310,23 @@ export function makeFrontDesk(cfg = config()) {
   // A publish ask that would not publish (OLA-267) is answered for the person, with the reason for
   // Ola: a command in a form the front desk does not act on, or a folder whose check refuses it
   // (an old copy of the page, a key in it). So the yes card only ever shows a list that would go.
-  const onPublishAsk = async (slug, workspaceId, sessionID, requestID, action, resources) => {
+  //
+  // Under Lots of permissions (`goBy`: the person whose request is running) a publish, or a take-down,
+  // goes ahead with no question (Bart, Dec 9: "i have Lots of permissions toggled on but each time i
+  // say publish it, i'm asked to give permission again - fix that (on all 3 apps)"): the same work as
+  // the person's yes (chatpublish.mjs, the owner only, the fresh check, the audit row), and the
+  // command prints the address or why nothing went public.
+  const onPublishAsk = async (slug, workspaceId, sessionID, requestID, action, resources, goBy = null) => {
     const parsed = publishAskOf(action, resources)
-    if (!parsed || parsed.status || parsed.unpublish) return
+    if (!parsed || parsed.status) return
+    if (goBy && !parsed.bad) {
+      const ws = membership(goBy, slug)
+      if (ws && ws.status === 'active' && ws.id === workspaceId) {
+        const pub = await chatPublish.goAhead(ws, { personId: goBy }, sessionID, requestID, (m, pathname, b) => workspaces.ocCall(slug, m, pathname, b))
+        if (pub) return log(`${slug}: a ${parsed.unpublish ? 'take-down' : 'publish'} under Lots of permissions went ahead without a question`)
+      }
+    }
+    if (parsed.unpublish) return
     let why = parsed.bad ?? null
     if (!why) {
       const look = await sites.preview(siteCtx({ slug, id: workspaceId }), parsed.sel, { fresh: true })
@@ -314,8 +342,9 @@ export function makeFrontDesk(cfg = config()) {
   // What was asked of a project while its computer was off, said once when it starts: the way to
   // see what turned a project on (a page that only looks must not).
   const offAsks = new Map()
+  // The kept view stays when the computer starts: the next stop writes a new one, and a stop that
+  // wrote none (a restart, a crash, a save that ran out of time) still leaves the last one to show.
   const started = (slug) => {
-    look?.drop(slug)
     const asks = (offAsks.get(slug) ?? []).filter((a) => Date.now() - a.at < 60_000).map((a) => a.what)
     offAsks.delete(slug)
     log(`${slug}: its computer is on${asks.length ? `; asked while it was off: ${[...new Set(asks)].join(', ')}` : ''}`)
@@ -338,8 +367,8 @@ export function makeFrontDesk(cfg = config()) {
   // project's own state folder (mode 600, removed with the project), dropped when the computer next
   // starts, so it is never older than the last stop. The web page marks the reads it makes just to
   // show the project (x-ola-look); those are answered from the file while the computer is off.
-  // Sending a request, opening a file, or POST /api/project/wake turns it on, as before. Other
-  // clients send no mark and wake the project by reading, as before.
+  // Sending a request, opening a file, or POST /api/project/wake turns it on, as before. The Mac
+  // and iPhone apps mark their reads the same way (Dec 8, OlaKit Client.swift `look`).
   const lookPath = (slug) => path.join(workspaces.stateDir(slug), 'look.json')
   look = {
     async save(slug) {
@@ -381,10 +410,14 @@ export function makeFrontDesk(cfg = config()) {
       try {
         return JSON.parse(fs.readFileSync(lookPath(slug), 'utf8'))
       } catch {
-        return null
+        // Nothing kept (a project stopped before Dec 4, or never started): an empty view, and the
+        // computer stays off. Looking never turns it on (Bart, Dec 7: clicking from one project to
+        // the next lit the dot); a request, opening a file or "Turn on" does.
+        return EMPTY_LOOK
       }
     },
   }
+  const EMPTY_LOOK = { at: 0, project: { things: [], files: [], otherTotal: 0, filesUploaded: 0 }, files: { files: [] }, oc: { '/api/session': { data: [], cursor: {} } }, claude: {} }
   const OFF = { error: 'off', message: 'This project’s computer is off.' }
   // Until image 2.3.2-62 one person's kept requests were copied to <ws HOME>/examples and shown in every
   // project. Examples now stay inside their own project, so that copy is removed (the kept turns stay).
@@ -472,9 +505,18 @@ export function makeFrontDesk(cfg = config()) {
 
   // A grant answers only the addresses it knows (OLA-96): the one that opened it, and one that
   // brings the opener's own session cookie.
+  // AI in pages Ola builds: one address beside every page (README "AI in pages Ola builds").
+  const pageAi = makePageAi({ db, gateway: cfg.claude.gateway, tokensFile: cfg.pagesTokensFile, hashKey: keys.names, limits: cfg.pageAiLimits, log })
+  // Web search in pages Ola builds (pagesearch.mjs): the same caller, the gateway's /web/search, its own caps.
+  const pageSearch = makePageSearch({ db, gateway: cfg.claude.gateway, tokensFile: cfg.pagesTokensFile, hashKey: keys.names, limits: cfg.pageSearchLimits, log })
+  try {
+    pagesToken(cfg.pagesTokensFile)
+  } catch (e) {
+    log(`page ai: the gateway's tokens file could not be written (${e?.code ?? 'error'})`)
+  }
   const views = makeViews({ cfg, db, keys, auth, membership, workspaces, clientOf, sessionIdOf: (req) => auth.session(req)?.id ?? null })
   // Apps with their own address (OLA-576): with the apps' domain set, Open on a page goes there.
-  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log }) : null
+  const appdomain = cfg.app ? makeAppDomain({ app: cfg.app, origin: cfg.origin, key: keys.app, db, keys, auth, devices, membership, workspaces, clientOf, log, pageAi, pageSearch }) : null
   const claude = makeClaude({ db, cc: cfg.claude, container: CONTAINER, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const hosted = makeHosted({ db, hc: cfg.hosted, cc: cfg.claude, workspaces, runCeilingMs: cfg.runCeilingMs, log, madeBy })
   const second = makeSecond({ db, sc: cfg.second, cc: cfg.claude, runner: hosted.runner, log })
@@ -624,6 +666,93 @@ export function makeFrontDesk(cfg = config()) {
   const creating = new Set() // admins with a new project being made (one at a time each)
   const deleting = new Set() // projects being deleted now (OLA-597), by slug
 
+  // The projects' column: "+", Turn off, Rename and Delete. One copy of the rules for the website (a
+  // cookie) and the Mac and iPhone apps (a device pass, deviceCloud), so the two can never differ.
+  // Each takes the signed-in person ({ personId, handle, name, isAdmin }) and the request's body, and
+  // gives { status, body, headers? } for the route to send.
+  const said = (status, body, headers) => ({ status, body, headers })
+  const send = (res, r) => json(res, r.status, r.body, r.headers)
+  // "New project": admins only (anyone else hears 404), the same code as `admin.mjs create-workspace`.
+  // The project goes in the admin's own team, the one their newest project is in (a team named after
+  // them when they have none), with them as owner.
+  async function newProject(sess, body) {
+    if (!sess.isAdmin) return said(404, NOT_FOUND)
+    // No name is the usual case since Dec 7: "+" makes the project at once and its first request names it.
+    body = body ?? {}
+    if (body.name == null || body.name === '') body.name = UNNAMED
+    if (!validProjectName(body.name)) return said(400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
+    if (creating.has(sess.personId)) return said(429, { error: 'busy', message: 'Your last new project is still being made. Wait for it.' }, { 'retry-after': '5' })
+    const own = db.prepare("SELECT t.slug, t.name FROM memberships m JOIN teams t ON t.id = m.team_id LEFT JOIN workspaces w ON w.team_id = t.id WHERE m.person_id = ? AND m.role = 'owner' ORDER BY w.created_at DESC LIMIT 1").get(sess.personId)
+    const team = own ?? { slug: slugFor(sess.handle, 'team').slice(0, 32), name: sess.name }
+    creating.add(sess.personId)
+    try {
+      const made = await createWorkspace(db, { slug: slugFor(body.name === UNNAMED ? 'project' : body.name, randomUUID().slice(0, 6)), name: body.name, team, ownerId: sess.personId, actor: { actor: sess.personId }, vm: (slug, limits) => makeVm(slug, limits, { stdio: 'ignore' }) })
+      return said(200, { slug: made.slug, name: body.name.trim() })
+    } catch (e) {
+      return said(500, { error: 'not_made', message: 'The project could not be made. Nothing was added.', detail: String(e.message ?? e).slice(0, 300) })
+    } finally {
+      creating.delete(sess.personId)
+    }
+  }
+  // OLA-589, "Turn off": the person's own project (owner or member), never another person's.
+  async function turnOffProject(sess, body) {
+    const w = membership(sess.personId, body?.slug)
+    if (!w || w.status !== 'active') return said(404, NOT_FOUND)
+    if (w.role !== 'owner' && w.role !== 'member') return said(403, { error: 'read_only', message: 'You can read this project, but not turn its computer off. Ask its owner.' })
+    try {
+      return said(200, { ok: true, was: (await workspaces.turnOff(w.slug)) ? 'on' : 'off' })
+    } catch {
+      return said(502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
+    }
+  }
+  // The dot by a project's name in the apps (Bart, Dec 9: "the user can tap or click on that to flip
+  // that state (throw a modal to avoid fat-finger mistakes)"): its computer turned on after that yes,
+  // as the website's POST /api/project/wake does. Owners and members; a reader may not. Looking still
+  // never turns it on (Dec 8); this explicit yes does. A start that takes longer than wakeWaitMs is
+  // "waking", 503 with retry-after, and the app asks again.
+  async function turnOnProject(sess, body) {
+    const w = membership(sess.personId, body?.slug)
+    if (!w || w.status !== 'active') return said(404, NOT_FOUND)
+    if (w.role !== 'owner' && w.role !== 'member') return said(403, { error: 'read_only', message: 'You can read this project, but not turn its computer on. Ask its owner.' })
+    const waking = workspaces.ensureRunning(w.slug)
+    waking.catch(() => {})
+    const done = await Promise.race([waking.then(() => true, (e) => e), new Promise((r) => setTimeout(() => r(false), cfg.wakeWaitMs))])
+    if (done === false) return said(503, { error: 'waking', message: 'Waking your project…' }, { 'retry-after': '1' })
+    if (done !== true) return { refused: done }
+    return said(200, { ok: true })
+  }
+  // OLA-597, Rename and Delete: a new name, or the project deleted for good. Its owner only.
+  async function changeProject(sess, what, body) {
+    const w = membership(sess.personId, body?.slug)
+    if (!w || w.status !== 'active') return said(404, NOT_FOUND)
+    if (w.role !== 'owner') return said(403, { error: 'owner_only', message: `Only this project’s owner can ${what} it.` })
+    if (what === 'rename') {
+      if (!validProjectName(body.name)) return said(400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
+      return said(200, { ok: true, name: renameProject(db, { id: w.id, name: body.name, actor: { actor: sess.personId } }) })
+    }
+    if (deleting.has(w.slug)) return said(429, { error: 'busy', message: 'This project is being deleted. Wait for it.' }, { 'retry-after': '5' })
+    deleting.add(w.slug)
+    try {
+      await deleteProject(db, {
+        id: w.id,
+        slug: w.slug,
+        actor: { actor: sess.personId },
+        before: async () => {
+          await workspaces.turnOff(w.slug, `its owner ${sess.handle}, who deleted the project`).catch(() => {})
+          await sites.unpublish(w.slug).catch(() => {})
+        },
+      })
+      claude.writeGrants()
+      hosted.writeGrants()
+      log(`${w.slug}: deleted by its owner ${sess.handle}`)
+      return said(200, { ok: true })
+    } catch (e) {
+      return said(500, { error: 'not_deleted', message: 'The project could not be deleted. It is still here.', detail: String(e.message ?? e).slice(0, 300) })
+    } finally {
+      deleting.delete(w.slug)
+    }
+  }
+
   async function workspaceRoute(req, res, sess, url, p) {
     const slug = req.headers['x-ola-workspace'] ?? (req.method === 'GET' ? url.searchParams.get('w') : null)
     const ws = membership(sess.personId, slug)
@@ -659,6 +788,9 @@ export function makeFrontDesk(cfg = config()) {
       if (need === 'run' && !canRun) return json(res, 403, readOnly)
       // An open tab's event stream does not wake a workspace stopped for idleness; opening the
       // project (or any other request) does.
+      // "What is running?" never turns a computer on: nothing runs in one that is off (Bart, Dec 7:
+      // a project he turned off came back on by itself; the page asks this every few seconds).
+      if (req.method === 'GET' && p === '/oc/api/session/active' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
       const kept = look.of(req, ws.slug)
       if (kept) {
         if (p === '/oc/api/event') return json(res, 503, { error: 'asleep', message: 'Your workspace is resting. Open the project to wake it.' }, { 'retry-after': '30' })
@@ -999,6 +1131,8 @@ export function makeFrontDesk(cfg = config()) {
     // the project's disk, and uploads in pieces. Each holds one transfer slot while it runs.
     // A card's small picture is not a reason to turn the computer on.
     if (p === '/api/thumb' && url.searchParams.get('look') === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
+    // Nor is the room a project takes, read by the apps' Settings (a look): "Not known just now."
+    if (p === '/api/disk' && req.method === 'GET' && req.headers['x-ola-look'] === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
     if (p === '/api/view/table' || p === '/api/thumb' || p === '/api/disk' || p.startsWith('/api/uploads')) {
       if (p.startsWith('/api/uploads') && !canRun) return json(res, 403, readOnly)
       const piece = p.startsWith('/api/uploads/') && req.method === 'PUT'
@@ -1059,6 +1193,11 @@ export function makeFrontDesk(cfg = config()) {
       const kept = look.of(req, ws.slug)
       if (kept?.files) return json(res, 200, kept.files)
     }
+    // A picture shown in a conversation (the apps mark it as a look) is not a reason to turn the
+    // computer on; a file the person opens is asked for without the mark, and is.
+    if (req.method === 'GET' && p.startsWith('/api/files/') && req.headers['x-ola-look'] === '1' && workspaces.isOff(ws.slug)) return json(res, 503, OFF)
+    // A reader's delete is refused before anything turns the computer on.
+    if (req.method === 'DELETE' && p.startsWith('/api/files/') && !canRun) return json(res, 403, readOnly)
     // Every other route runs at least one `container exec`: one transfer slot each.
     const upload = p === '/api/files' && req.method === 'POST'
     let slot = null
@@ -1462,6 +1601,10 @@ export function makeFrontDesk(cfg = config()) {
   // reach the same projects, conversations and files as that person's browser, through the same
   // membership checks (workspaceRoute), and nothing else:
   //   GET /api/device/projects                     the person's projects, as /api/me lists them
+  //   GET /api/device/projects/on                  which of them have their computer on, as /api/projects/on
+  //   POST /api/device/projects                    a new project, as POST /api/projects (admins)
+  //   POST /api/device/projects/off|rename|delete  as /api/projects/off|rename|delete
+  //   POST /api/device/projects/wake               its computer on, as /api/project/wake (the dot's yes)
   //   ANY /api/device/w/<project>/oc/<opencode>    the web's one list of opencode routes (proxy.mjs)
   //   GET /api/device/w/<project>/oc/api/info      answered here: the pass and the membership work
   //   GET /api/device/w/<project>/api/files[/<f>]  the file list and a download
@@ -1469,6 +1612,16 @@ export function makeFrontDesk(cfg = config()) {
   //   POST /api/device/w/<project>/api/hosted/run  one request on the hosted model or a picked choice
   //   GET /api/device/w/<project>/api/site/preview  the files a publish yes would put online (owner only)
   //   GET /api/device/w/<project>/api/build-plan?id=  a big build's plan, for its yes card (OLA-575)
+  //   POST /api/device/w/<project>/api/page-ai      a page's ola/ai/ call from the apps' page view (pageai.mjs)
+  //   POST /api/device/w/<project>/api/page-search  a page's ola/search/ call from the apps' page view (pagesearch.mjs)
+  //   POST /api/device/w/<project>/api/files?name=  one file added, as the website's Upload
+  //   POST|GET|PUT|DELETE /api/device/w/<project>/api/uploads[/<id>[/finish]]  a big file in pieces
+  //   DELETE /api/device/w/<project>/api/files/<f>  a file deleted
+  //   GET|POST|DELETE /api/device/w/<project>/api/wrong  "This was wrong" (OLA-235)
+  //   GET /api/device/w/<project>/api/project       what Ola made, its sources, the links elsewhere
+  //   GET /api/device/w/<project>/api/site          what is published; POST .../api/site/publish|unpublish (owner only)
+  //   GET /api/device/w/<project>/api/settings, /api/disk; POST .../api/settings/web,
+  //     /api/fallback/settings, /api/hosted/settings, /api/claude/settings  the project's Settings
   // Under /api/device/ the TLS front lets a pass through (ops/tls.mjs) and nowhere else. A write
   // needs no Origin or CSRF token: the pass is never sent by a browser on its own.
   // The person's projects, the one changed last first (projects.mjs, OLA-593): one list for the
@@ -1477,7 +1630,21 @@ export function makeFrontDesk(cfg = config()) {
   async function deviceCloud(req, res, url, p) {
     const dev = devices.deviceFor(req)
     if (!dev) return json(res, 401, { error: 'signed_out' })
+    // Which of the person's projects have their computer on: the apps' orange dot (Bart, Dec 8: "just
+    // like in the web app"), asked every few seconds, so it is not counted as the person working.
+    if (p === '/api/device/projects/on') return req.method === 'GET' ? json(res, 200, { on: workspaces.onNow(projectsOf(dev.personId).map((x) => x.slug)) }) : json(res, 405, { error: 'method' })
     seen(dev.personId)
+    // The projects' column in the apps, under the website's own rules (newProject and the rest above):
+    // Turn off on a project's "…" (Bart, Dec 8: "like we have on the web app"), "+", Rename, Delete.
+    const person = { personId: dev.personId, handle: dev.person.handle, name: dev.person.name, isAdmin: dev.person.admin }
+    const column = { '/api/device/projects/off': turnOffProject, '/api/device/projects/rename': (s, b) => changeProject(s, 'rename', b), '/api/device/projects/delete': (s, b) => changeProject(s, 'delete', b) }
+    if (column[p]) return req.method === 'POST' ? send(res, await column[p](person, await readJson(req, 16 * 1024))) : json(res, 405, { error: 'method' })
+    if (p === '/api/device/projects/wake') {
+      if (req.method !== 'POST') return json(res, 405, { error: 'method' })
+      const r = await turnOnProject(person, await readJson(req, 16 * 1024))
+      return r.refused ? startRefused(res, r.refused) : send(res, r)
+    }
+    if (p === '/api/device/projects' && req.method === 'POST') return send(res, await newProject(person, await readJson(req, 16 * 1024)))
     if (p === '/api/device/projects') return req.method === 'GET' ? json(res, 200, { projects: projectsOf(dev.personId) }) : json(res, 405, { error: 'method' })
     const m = /^\/api\/device\/w\/([^/]{1,40})(\/.*)$/.exec(p)
     const rest = m?.[2] ?? ''
@@ -1490,6 +1657,19 @@ export function makeFrontDesk(cfg = config()) {
     const sitePreview = req.method === 'GET' && rest === '/api/site/preview'
     // A big build's plan for the apps' yes card (OLA-575), as the website reads it.
     const buildPlan = req.method === 'GET' && rest === '/api/build-plan'
+    // Add files and Delete in the apps (Dec 8: "as the website does"): the website's own routes, with
+    // their limits, their sentences and their rule (owners and members), in one piece or in pieces.
+    const fileChange = (req.method === 'POST' && rest === '/api/files') || (req.method === 'DELETE' && rest.startsWith('/api/files/')) || (req.method === 'POST' && rest === '/api/uploads') || /^\/api\/uploads\/[0-9a-f]{32}(\/finish)?$/.test(rest)
+    // "This was wrong" under an answer of Ola's, and taking it back: the website's route and rules.
+    const wrongMark = rest === '/api/wrong' && ['GET', 'POST', 'DELETE'].includes(req.method)
+    // Made by Ola, its sources and the links elsewhere, as the website's panel reads them (a look:
+    // with the computer off, what was kept at the stop).
+    const made = req.method === 'GET' && rest === '/api/project'
+    // Publish and Unpublish from that list (Dec 8): the website's routes and rule (the owner only).
+    const publishing = (req.method === 'GET' && rest === '/api/site') || (req.method === 'POST' && (rest === '/api/site/publish' || rest === '/api/site/unpublish'))
+    // A cloud project's Settings, as the website's page: the fallbacks and "When a request looks like
+    // a stretch" (the owner), web search and downloads (owners and members), the room it takes.
+    const projectSettings = (req.method === 'GET' && (rest === '/api/settings' || rest === '/api/disk')) || (req.method === 'POST' && ['/api/settings/web', '/api/fallback/settings', '/api/hosted/settings', '/api/claude/settings'].includes(rest))
     // A page's own address for a signed-in device to open in the browser (OLA-576): {url}, the same
     // short-lived link the website's Open sends a person to.
     if (m && req.method === 'GET' && rest === '/api/open-link') {
@@ -1499,7 +1679,17 @@ export function makeFrontDesk(cfg = config()) {
       if (ws.status !== 'active') return json(res, 423, CLOSED)
       return json(res, 200, { url: appdomain.link(req, { personId: dev.personId, device: dev }, ws, rel) })
     }
-    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan)) return json(res, 404, NOT_FOUND)
+    // AI in a page Ola built, opened in the Mac or iPhone app's own page view (Bart, Dec 9: a feature
+    // goes on all three apps): the page's POST to ola/ai/, passed on by the app as the signed-in
+    // device for a project the person is in. The same call, caps and queue as the preview's (pageai.mjs):
+    // counted for the project, the visitor's address is the device's.
+    if (m && (rest === '/api/page-ai' || rest === '/api/page-search')) {
+      const ws = membership(dev.personId, m[1])
+      if (!ws) return json(res, 404, NOT_FOUND)
+      if (ws.status !== 'active') return json(res, 423, CLOSED)
+      return (rest === '/api/page-ai' ? pageAi : pageSearch).handle(req, res, { key: ws.slug, address: clientOf(req) })
+    }
+    if (!m || (!rest.startsWith('/oc/') && !files && !fallback && !sitePreview && !buildPlan && !fileChange && !wrongMark && !made && !publishing && !projectSettings)) return json(res, 404, NOT_FOUND)
     // The project is named by the path; whatever the device sent as X-Ola-Workspace is replaced.
     req.headers['x-ola-workspace'] = m[1]
     if (rest === '/oc/api/info' && req.method === 'GET') {
@@ -1590,13 +1780,29 @@ export function makeFrontDesk(cfg = config()) {
     if (req.headers.host !== originHost) return json(res, 421, { error: 'wrong_host' })
     const url = new URL(req.url ?? '/', cfg.origin)
     const p = url.pathname
+    // A page's AI address (pageai.mjs), before the origin rule below: the page's origin is opaque (the
+    // preview) or another site (sites.ola.cx, passed on by its host), and the call is not a sign-in.
+    // Its search address (pagesearch.mjs) the same way, ola/search/ beside the page.
+    if ((isAiPath(p) || isSearchPath(p)) && p.startsWith('/v/')) {
+      const slug = views.aiSlug(req, p)
+      if (!slug) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
+      return (isAiPath(p) ? pageAi : pageSearch).handle(req, res, { key: slug, address: clientOf(req) })
+    }
+    const aiSite = /^\/ola\/(ai|search)\/site\/([a-z0-9][a-z0-9-]{0,62})\/?$/.exec(p)
+    if (aiSite) {
+      if (!sites.status(aiSite[2])) return json(res, 404, NOT_FOUND, { 'access-control-allow-origin': '*' })
+      // The visitor's address as the site's host passed it on (its first X-Forwarded-For); the per-page
+      // day cap holds whatever a caller writes there.
+      const fwd = String(req.headers['x-forwarded-for'] ?? '').split(',')[0].trim()
+      return (aiSite[1] === 'ai' ? pageAi : pageSearch).handle(req, res, { key: aiSite[2], address: fwd ? addressKey(fwd) : clientOf(req) })
+    }
     const api = p.startsWith('/api/') || p.startsWith('/oc/')
     const site = req.headers['sec-fetch-site']
     if (api && site && site !== 'same-origin' && site !== 'none') return json(res, 403, { error: 'cross_site' })
     // What this release serves (only past the door with a device's pass): the Mac app compares skills.
     if (p === '/api/device/version' && req.method === 'GET') return json(res, 200, release)
     // A signed-in device (the Mac app, the command line): its pass, no cookie, no Origin (devices.mjs).
-    if (devices.enabled && (p === '/api/device/projects' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
+    if (devices.enabled && (p === '/api/device/projects' || p === '/api/device/projects/on' || p === '/api/device/projects/off' || p === '/api/device/projects/wake' || p === '/api/device/projects/rename' || p === '/api/device/projects/delete' || p.startsWith('/api/device/w/'))) return deviceCloud(req, res, url, p)
     if (devices.enabled && (p === '/api/device/sites' || p.startsWith('/api/device/sites/'))) return deviceSites(req, res, p)
     if (devices.isDeviceRoute(p)) return devices.handle(req, res, p)
     const writes = req.method !== 'GET' && req.method !== 'HEAD'
@@ -1664,23 +1870,7 @@ export function makeFrontDesk(cfg = config()) {
       // "New project" on the projects page: admins only (anyone else hears 404), the same code as
       // `admin.mjs create-workspace`. The project goes in the admin's own team, the one their
       // newest project is in (a team named after them when they have none), with them as owner.
-      if (p === '/api/projects' && req.method === 'POST') {
-        if (!sess.isAdmin) return json(res, 404, NOT_FOUND)
-        const body = await readJson(req)
-        if (!body || !validProjectName(body.name)) return json(res, 400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
-        if (creating.has(sess.personId)) return json(res, 429, { error: 'busy', message: 'Your last new project is still being made. Wait for it.' }, { 'retry-after': '5' })
-        const own = db.prepare("SELECT t.slug, t.name FROM memberships m JOIN teams t ON t.id = m.team_id LEFT JOIN workspaces w ON w.team_id = t.id WHERE m.person_id = ? AND m.role = 'owner' ORDER BY w.created_at DESC LIMIT 1").get(sess.personId)
-        const team = own ?? { slug: slugFor(sess.handle, 'team').slice(0, 32), name: sess.name }
-        creating.add(sess.personId)
-        try {
-          const made = await createWorkspace(db, { slug: slugFor(body.name, randomUUID().slice(0, 6)), name: body.name, team, ownerId: sess.personId, actor: { actor: sess.personId }, vm: (slug, limits) => makeVm(slug, limits, { stdio: 'ignore' }) })
-          return json(res, 200, { slug: made.slug, name: body.name.trim() })
-        } catch (e) {
-          return json(res, 500, { error: 'not_made', message: 'The project could not be made. Nothing was added.', detail: String(e.message ?? e).slice(0, 300) })
-        } finally {
-          creating.delete(sess.personId)
-        }
-      }
+      if (p === '/api/projects' && req.method === 'POST') return send(res, await newProject(sess, await readJson(req)))
       // OLA-591, the admin's panel: everything happening on this machine now (now.mjs), and turning
       // off any project's computer. Anyone else hears 404, as for the other admin routes.
       if (p === '/api/admin/now' && req.method === 'GET') {
@@ -1705,49 +1895,9 @@ export function makeFrontDesk(cfg = config()) {
         const mine = db.prepare("SELECT w.slug FROM memberships m JOIN workspaces w ON w.team_id = m.team_id WHERE m.person_id = ? AND w.status = 'active'").all(sess.personId).map((r) => r.slug)
         return json(res, 200, { on: workspaces.onNow(mine), capacity: cfg.capacity })
       }
-      if (p === '/api/projects/off' && req.method === 'POST') {
-        const body = await readJson(req)
-        const w = membership(sess.personId, body?.slug)
-        if (!w || w.status !== 'active') return json(res, 404, NOT_FOUND)
-        if (w.role !== 'owner' && w.role !== 'member') return json(res, 403, { error: 'read_only', message: 'You can read this project, but not turn its computer off. Ask its owner.' })
-        try {
-          return json(res, 200, { ok: true, was: (await workspaces.turnOff(w.slug)) ? 'on' : 'off' })
-        } catch {
-          return json(res, 502, { error: 'not_off', message: 'Ola’s computer could not turn this project off just now. Try again in a moment.' })
-        }
-      }
+      if (p === '/api/projects/off' && req.method === 'POST') return send(res, await turnOffProject(sess, await readJson(req)))
       // OLA-597, the "…" on Your projects: a new name, or the project deleted for good. Its owner only.
-      if ((p === '/api/projects/rename' || p === '/api/projects/delete') && req.method === 'POST') {
-        const body = await readJson(req)
-        const w = membership(sess.personId, body?.slug)
-        if (!w || w.status !== 'active') return json(res, 404, NOT_FOUND)
-        if (w.role !== 'owner') return json(res, 403, { error: 'owner_only', message: `Only this project’s owner can ${p.endsWith('rename') ? 'rename' : 'delete'} it.` })
-        if (p === '/api/projects/rename') {
-          if (!validProjectName(body.name)) return json(res, 400, { error: 'bad_name', message: 'A project needs a name of one line, up to 80 characters.' })
-          return json(res, 200, { ok: true, name: renameProject(db, { id: w.id, name: body.name, actor: { actor: sess.personId } }) })
-        }
-        if (deleting.has(w.slug)) return json(res, 429, { error: 'busy', message: 'This project is being deleted. Wait for it.' }, { 'retry-after': '5' })
-        deleting.add(w.slug)
-        try {
-          await deleteProject(db, {
-            id: w.id,
-            slug: w.slug,
-            actor: { actor: sess.personId },
-            before: async () => {
-              await workspaces.turnOff(w.slug, `its owner ${sess.handle}, who deleted the project`).catch(() => {})
-              await sites.unpublish(w.slug).catch(() => {})
-            },
-          })
-          claude.writeGrants()
-          hosted.writeGrants()
-          log(`${w.slug}: deleted by its owner ${sess.handle}`)
-          return json(res, 200, { ok: true })
-        } catch (e) {
-          return json(res, 500, { error: 'not_deleted', message: 'The project could not be deleted. It is still here.', detail: String(e.message ?? e).slice(0, 300) })
-        } finally {
-          deleting.delete(w.slug)
-        }
-      }
+      if ((p === '/api/projects/rename' || p === '/api/projects/delete') && req.method === 'POST') return send(res, await changeProject(sess, p.endsWith('rename') ? 'rename' : 'delete', await readJson(req)))
       if (p === '/api/signout' && req.method === 'POST') {
         auth.signOut(sess)
         return json(res, 200, { ok: true }, { 'set-cookie': auth.clearCookie })

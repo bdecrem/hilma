@@ -1,0 +1,317 @@
+{
+ "name": "back2000-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981), as read (P4), contains no family-reunification provision: 'familia' appears only in the immigrant-settlement, territorial-asylum and carrier-transport ('integren un grupo familiar', art. 60) rules. Its regulation, Decreto 1023/1994, could not be opened (InfoLEG, SAIJ and ACNUR copies all failed), so any family-based admission criteria it held are unverified. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 (published BO 21-01-2004) was in force. Art. 3(d) sets the objective 'Garantizar el ejercicio del derecho a la reunificación familiar', and art. 10 provides 'El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes'. The law was not yet regulated (Decreto 616/2010 came later). No practice evidence was found for this period, so the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same text of Ley 25.871 arts. 3(d) and 10, with no amendment. Decreto 616/2010 (BO 06-05-2010) was not yet in force, so the specific permanent-residence route of art. 22(b) postdates this date. No dated practice evidence was located; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 arts. 3(d) and 10 were in force. Decreto 616/2010 art. 10 directs the DNM to secure reunification 'con los alcances previstos en los artículos 10 de la Ley Nº 25.871 y 44 de la CONVENCION… aprobada por la Ley Nº 26.202'. Art. 22(b) grants permanent residence to the 'cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente'. This matches the starting answer. No dated practice evidence was read; the rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "Arts. 3(d), 10",
+     "kind": "new_instrument",
+     "what_changed": "Creates, for the first time in statute, a guaranteed right of family reunification with parents, spouses, unmarried minor children and adult children with disabilities. Ley 22.439 had no such provision.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P1",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010 (Reglamentación Ley 25.871)",
+     "article": "Arts. 10, 22(b)",
+     "kind": "new_instrument",
+     "what_changed": "Regulates the right and sets out the permanent-residence route for the immediate family of permanent residents. It narrows nothing.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "DNU 70/2017",
+     "article": "Amends arts. 29, 62 Ley 25.871",
+     "kind": "amended",
+     "what_changed": "Changes expulsion and impediment rules and keeps reunification as a ground for dispensation. It does not touch art. 10 (the consolidated texts P1/P2 show art. 10 unamended).",
+     "relied_on": [
+      "E4",
+      "P5",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words are art. 10 of Ley 25.871: 'El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores…'. They have been in force unchanged since the law took effect in January 2004. The predecessor Ley 22.439 contains no reunification right. The 2000 'No' rests on the statute alone, because its regulation Decreto 1023/1994 could not be read.",
+   "packet": "thin",
+   "missing": "Text of Decreto 1023/1994 (Reglamento de Migración under Ley 22.439), in particular its permanent-residence admission criteria for spouses, parents and children of permanent residents. All three attempts to open it failed (InfoLEG, SAIJ, ACNUR PDF 403). If it provided such admission, the 2000 answer may be 'Yes' or 'Conditional'. Practice reports, e.g. CELS/FIDH 2012 and MPF Cuadernillo 11 (2019), were not opened.",
+   "confidence": "low"
+  },
+  "q75": {
+   "question_id": 75,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under Ley 22.439, a denial of admission or permanence could be challenged only by administrative reconsideration (art. 73(a)) and an appeal to the Ministerio del Interior (art. 76). Art. 80 states 'La decisión del Ministerio del Interior causará ejecutoria, no existiendo ulterior recurso'. Judicial appeal existed only for fines (art. 54). No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 art. 74 (in force since January 2004) provides 'procederá la revisión en sede administrativa y judicial, cuando: a) Se deniegue la admisión o la permanencia de un extranjero'. No dated practice evidence was located; the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Art. 74 of Ley 25.871 was unchanged. No dated practice evidence was located; low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Art. 74 of Ley 25.871 was unchanged. DNU 70/2017 (shortened appeal deadlines) came later. No dated practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones (replacing Ley 22.439)",
+     "article": "Art. 74 (replacing Ley 22.439 arts. 73-80)",
+     "kind": "replaced",
+     "what_changed": "The old purely administrative route ended at the Ministry, with 'no existiendo ulterior recurso' (Ley 22.439 art. 80). It was replaced by review 'en sede administrativa y judicial' of decisions denying admission or permanence.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "DNU 70/2017",
+     "article": "Capítulo I bis; recursos",
+     "kind": "amended",
+     "what_changed": "Shortened appeal routes in the summary expulsion procedure. It does not remove judicial review of denials of admission or residence under art. 74.",
+     "relied_on": [
+      "E2",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "The decisive contrast is between Ley 22.439 art. 80 ('La decisión del Ministerio del Interior causará ejecutoria, no existiendo ulterior recurso'), which gave no statutory judicial remedy, and Ley 25.871 art. 74 ('procederá la revisión en sede administrativa y judicial, cuando: a) Se deniegue la admisión o la permanencia'). General constitutional amparo is not counted as a specific remedy.",
+   "packet": "thin",
+   "missing": "Dated practice evidence on judicial challenges to residence or reunification denials, 2004-2015 (e.g. CELS/FIDH 2012 report, CAF case law). Also the Ley 25.871 repeal clause of Ley 22.439 (art. 124).",
+   "confidence": "medium"
+  },
+  "q77": {
+   "question_id": 77,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "There was no migrant family-reunification framework under Ley 22.439 (P4), and same-sex marriage did not exist in national law. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 art. 10 covered 'cónyuges', but the Código Civil then allowed marriage only between persons of different sex. Ley 26.618 had not yet been passed (sanctioned 15 July 2010), so same-sex spouses fell outside the framework."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same position: Ley 26.618 was sanctioned 15 July 2010 and promulgated 21 July 2010, after this date. Isolated court-authorised same-sex marriages in late 2009 were confined to the parties and at most count as practice, not a general rule."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 26.618 art. 42 provides that 'Todas las referencias a la institución del matrimonio que contiene nuestro ordenamiento jurídico se entenderán aplicables tanto al matrimonio constituido por DOS (2) personas del mismo sexo…'. 'Cónyuges' in Ley 25.871 art. 10 and Decreto 616/2010 art. 22 therefore includes same-sex spouses. Disposición DNM 4880/2015 on civil unions was published in October 2015 and is not counted here. No practice evidence was located; low confidence on implementation."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Art. 10",
+     "kind": "new_instrument",
+     "what_changed": "Creates the reunification framework covering 'cónyuges'. At that time this meant different-sex spouses only.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2010-07-21",
+     "instrument": "Ley 26.618 (Matrimonio Civil), sanctioned 15-07-2010, promulgated 21-07-2010",
+     "article": "Arts. 2 (C. Civil art. 172), 42",
+     "kind": "enacted",
+     "what_changed": "Marriage 'tendrá los mismos requisitos y efectos, con independencia de que los contrayentes sean del mismo o de diferente sexo'. All legal references to marriage now apply to same-sex marriage, which brings same-sex spouses into Ley 25.871 art. 10.",
+     "relied_on": [
+      "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/169608/norma.htm"
+     ]
+    },
+    {
+     "date": "2015-10-13",
+     "instrument": "Disposición DNM 4880/2015",
+     "article": "Art. 1",
+     "kind": "new_instrument",
+     "what_changed": "Treats registered civil unions 'con análogos efectos jurídicos al matrimonio' for admission and reunification. It is after the 2015 date and does not change the marriage-based answer.",
+     "relied_on": [
+      "E4",
+      "P1",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The decisive words are Ley 26.618 art. 42, which applies every reference to marriage in the legal order to same-sex marriage. Combined with 'cónyuges' in Ley 25.871 art. 10, this yields 'Yes' from July 2010. Before that date the framework (from 2004) or the absence of any framework (in 2000) excluded same-sex spouses.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q79": {
+   "question_id": 79,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 contains no family-reunification right at all, so there was none 'regardless of resource conditions'. Decreto 1023/1994, which may have set admission requirements, could not be read. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 art. 10 guarantees reunification with parents, spouses and minor or disabled children and attaches no income, insurance or other resource condition. It was not yet regulated, and DNM requirements in the interim are unknown. No practice evidence; low confidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 10 was unchanged. No dated practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 art. 10 and Decreto 616/2010 art. 22(b) require only proof of the family tie to a permanent resident ('Ser cónyuge, progenitor, hijo soltero…'), with no resource requirement. No dated practice evidence was read; the rating is inferred."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 3(d), 10",
+     "kind": "new_instrument",
+     "what_changed": "Introduces a reunification right with no resource condition. Ley 22.439 had no reunification right.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22(b)",
+     "kind": "new_instrument",
+     "what_changed": "Sets the family-tie criterion for permanent residence without any income or insurance requirement.",
+     "relied_on": [
+      "E2",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Ley 25.871 art. 10 and Decreto 616/2010 art. 22(b) condition reunification only on the family relationship and the sponsor's residence, not on income or insurance. Before 2004 no reunification right existed in Ley 22.439.",
+   "packet": "thin",
+   "missing": "Decreto 1023/1994 text (the admission requirements in force in 2000 and applied in the interim until 2010) and the DNM procedural requirements for family-based residence. Also practice reports (CELS/FIDH 2012).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 10,
+  "calls": 8,
+  "searches": 1,
+  "reads": 7,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 213,
+  "out_tokens": 10363,
+  "tokens": {
+   "input": 1263,
+   "output": 10363,
+   "cache_read": 489826,
+   "cache_write": 72259
+  },
+  "cost_usd": 0.8829
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "ARTICULO 76 | ARTICULO 77 | ARTICULO 78 | ARTICULO 79 | ARTICULO 80 | ARTICULO 81"
+  },
+  {
+   "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2001/0046.pdf",
+   "find": "cónyuge | hijos solteros | residentes permanentes | sostén | solvencia | medios de vida"
+  },
+  {
+   "url": "https://www.saij.gob.ar/legislacion/decreto-nacional-1023-1994-reglamento_migraciones.htm",
+   "find": "cónyuge | hijos solteros | sostén | solvencia | medios de vida | ARTICULO 15"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-12325/texto",
+   "find": "cónyuge | hijos solteros | sostén | solvencia | medios de vida | ARTICULO 15"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/10000-14999/12325/texact.htm",
+   "find": "cónyuge | hijos solteros | sostén | solvencia | medios de vida | ARTICULO 15"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/10000-14999/12325/norma.htm",
+   "find": "cónyuge | hijos solteros | sostén | solvencia | medios de vida | ARTICULO 15"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/169608/norma.htm",
+   "find": "Sancionada | mismo o de diferente sexo | ARTICULO 42 | Boletín Oficial"
+  }
+ ],
+ "searches": [
+  "Decreto 1023/94 reglamento de migración residentes permanentes cónyuge padres hijos de residente permanente infoleg"
+ ]
+}

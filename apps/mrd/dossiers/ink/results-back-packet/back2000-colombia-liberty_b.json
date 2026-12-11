@@ -1,0 +1,272 @@
+{
+ "name": "back2000-colombia-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The 1991 Constitution was in force. Art. 30 gives habeas corpus to anyone 'privado de su libertad' who believes the deprivation is illegal, to be decided within 36 hours; this covers legality and length. Art. 86 (tutela, generally available against any authority) and art. 29 (due process in administrative proceedings) cover conditions and the procedure. The migration decree of the time (Decreto 2371 de 1996) was not read. There is no practice evidence on migrants for this period, so the rating is carried from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitutional remedies unchanged (arts. 29, 30, 86). Retention of foreigners in deportation or expulsion proceedings rested on Decreto 2107 de 2001 art. 147 ('podrá ser retenido preventivamente o sometido a vigilancia', with no time limit), or on Decreto 4000 de 2004 art. 109 (36 h) if that article was already in force; the entry-into-force article was not read. Neither restricts the habeas corpus or tutela remedies. There is no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Constitutional remedies unchanged. Decreto 4000 de 2004 art. 109 capped preventive retention at 36 hours, and deportation was ordered by reasoned resolution open to administrative appeals (art. 101). There is no migrant-specific practice evidence for this period (detention by the DAS, before the 2013 holding facilities)."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Same constitutional remedies. Decreto 834 de 2013 art. 76 repealed most of Decreto 4000 but not arts. 99-113, so the 36-hour retention rule of art. 109 stayed in force; it was later compiled as Decreto 1067 de 2015 art. 2.2.1.13.3.2. Practice: the Global Detention Project (Dec. 2020 profile) reports holding facilities (salas transitorias) from 2013, detention used 'frequently' and no official data. It says nothing on how often legality or conditions are challenged."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 147 (and art. 148)",
+     "kind": "new_instrument",
+     "what_changed": "New migration decree, replacing the 1996 regime. Art. 147: a foreigner in deportation or expulsion proceedings 'podrá ser retenido preventivamente o sometido a vigilancia', with no time limit. Art. 148: arrest of up to 30 days for not leaving after deportation, 'de conformidad con el procedimiento establecido por el Código Nacional de Policía'. These set the detention whose legality can be challenged; the appeal remedies (Constitution arts. 30 and 86) are untouched.",
+     "relied_on": [
+      "P9",
+      "own read of funcionpublica i=76607"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101, 109",
+     "kind": "replaced",
+     "what_changed": "Replaced Decreto 2107. Art. 109 limits preventive retention to 'hasta por treinta y seis (36) horas'. Under art. 101, deportation is ordered by reasoned resolution open to administrative appeals. The date shown is publication: entry into force was reportedly two months later and was not verified. The appeal remedies are not changed.",
+     "relied_on": [
+      "E2",
+      "own read of funcionpublica i=51460",
+      "P3"
+     ]
+    },
+    {
+     "date": "2013-06-24",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "what_changed": "Repeals Decreto 4000 arts. 1-98 and 114-125 but keeps arts. 99-113, including the art. 109 retention rule. In force 60 days after its issue on 24 Apr 2013. No change for the indicator.",
+     "relied_on": [
+      "E3",
+      "P7"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Arts. 2.2.1.13.1.1, 2.2.1.13.3.2",
+     "kind": "renumbered",
+     "what_changed": "Compiles Decreto 4000 art. 101 (deportation; 'proceden los recursos del procedimiento administrativo') and art. 109 (36 h retention) without substantive change.",
+     "relied_on": [
+      "E4",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Constitution art. 30: 'Quien estuviere privado de su libertad, y creyere estarlo ilegalmente, tiene derecho a invocar ante cualquier autoridad judicial, en todo tiempo... el Habeas Corpus', which covers legality and length. Art. 86 (tutela) and art. 29 (due process in 'toda clase de actuaciones judiciales y administrativas') reach conditions and procedure. All three have been in force unchanged since 1991. The migration decrees changed only the detention power: art. 147 of 2001 had no time limit, and art. 109 of 2004 / 2.2.1.13.3.2 of 2015 set 36 hours. They did not change the remedies, so the starting 'Yes' holds on every date.",
+   "packet": "thin",
+   "missing": "Decreto 2371 de 1996 (the migration regime in force on 1 Jan 2000; the cancilleria PDF was not readable); Decreto 4000 de 2004 art. 125 (entry into force); Ley 1095 de 2006 (statutory habeas corpus law) and the habeas corpus articles of Ley 600 de 2000; any practice source on migrants' use of habeas corpus or tutela against DAS or Migración Colombia retention before 2019.",
+   "confidence": "medium"
+  },
+  "q23": {
+   "question_id": 23,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 28: no one may be 'detenido... sino en virtud de mandamiento escrito de autoridad judicial competente, con las formalidades legales y por motivo previamente definido en la ley'. It requires a case-specific, written, reasoned basis for any detention. The 1996 migration decree was not read. There is no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 28 unchanged. Retention was tied to the individual's own proceeding: Decreto 2107 de 2001 art. 147 covered a foreigner 'que sea objeto de un trámite de deportación o expulsión', or Decreto 4000 art. 109 did if already in force. There is no practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 art. 109 allows taking a foreigner to the DAS only when needed to verify 'su identidad y/o situación de permanencia' or for a proceeding 'en su contra'. Retention is limited to a foreigner in a deportation or expulsion proceeding, for up to 36 h, and deportation requires a 'Resolución motivada' (art. 101). There is no migrant-specific practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "The same rule survived Decreto 834 de 2013 art. 76. Practice: the Global Detention Project reports group detentions of Cuban migrants in 2015-2016, with the director announcing they would be held 36 h in holding facilities, and says detention is used 'frequently'. This suggests the individual assessment is often formal."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 147",
+     "kind": "new_instrument",
+     "what_changed": "Retention allowed only for the foreigner 'que sea objeto de un trámite de deportación o expulsión', i.e. linked to an individual proceeding. This keeps the individualised basis.",
+     "relied_on": [
+      "P9",
+      "own read of funcionpublica i=76607"
+     ]
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 101, 109",
+     "kind": "replaced",
+     "what_changed": "Grounds for taking a foreigner in are specified (identity or status verification, or an individual proceeding), with a 36-hour cap; deportation is by reasoned resolution. The date is publication; entry into force (reportedly two months later) was not verified. Individualisation is kept.",
+     "relied_on": [
+      "E2",
+      "own read of funcionpublica i=51460"
+     ]
+    },
+    {
+     "date": "2013-06-24",
+     "instrument": "Decreto 834 de 2013",
+     "article": "Art. 76",
+     "kind": "amended",
+     "what_changed": "Leaves Decreto 4000 arts. 99-113 (incl. art. 109) in force. No change.",
+     "relied_on": [
+      "P7"
+     ]
+    },
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2",
+     "kind": "renumbered",
+     "what_changed": "Art. 109 compiled with the authority's name updated to Migración Colombia. No substantive change.",
+     "relied_on": [
+      "E4",
+      "P3"
+     ]
+    },
+    {
+     "date": "2017-01-29",
+     "instrument": "Ley 1801 de 2016 (Código Nacional de Seguridad y Convivencia Ciudadana)",
+     "article": "Art. 168",
+     "kind": "new_instrument",
+     "what_changed": "Police apprehension for judicial purposes only of a person 'señalada de haber cometido infracción penal o sorprendida en flagrante delito', who must be taken 'de inmediato' before a judicial authority. This is an individualised ground. It came after 2015 and does not affect the earlier dates.",
+     "relied_on": [
+      "E5",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 28 ('mandamiento escrito... por motivo previamente definido en la ley') has applied since 1991. The migration decrees tie any retention to the person's own situation: 'cuando se haga necesario verificar su identidad y/o situación de permanencia' or 'objeto de un trámite de deportación o expulsión' (2001 art. 147; 2004 art. 109; 2015 art. 2.2.1.13.3.2). Deportation requires a 'Resolución motivada'. No event in the window removed the individualised basis, so 'Yes' holds throughout.",
+   "packet": "thin",
+   "missing": "Decreto 2371 de 1996 (text in force on 1 Jan 2000); the pre-2017 police code (Decreto 1355 de 1970) on apprehension; Decreto 4000 art. 125 (entry into force); practice sources on DAS detentions of migrants 2000-2012. 'Ley 437 de 2011' cited by the MRD could not be identified.",
+   "confidence": "low"
+  },
+  "q25": {
+   "question_id": 25,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 12 (1991, unchanged): 'Nadie será sometido a desaparición forzada, a torturas ni a tratos o penas crueles, inhumanos o degradantes'. It applies to everyone, including foreigners, and art. 13 bars discrimination by 'origen nacional'. There is no migrant-specific practice evidence; the rating is carried from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 12 unchanged. There is no migrant-specific practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 12 unchanged. There is no migrant-specific practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 12 unchanged. Practice evidence is thin: the Global Detention Project reports holding facilities from 2013 and frequent detention, with no data on treatment. SU-397/2021 (ill-treatment in expulsions of migrants during the Nov. 2019 protests) and Defensoría Comunicado 205/2021 (police holding cells; not migrant-specific) describe the period around 2019-2021, not 2015."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2015-05-26",
+     "instrument": "Decreto 1067 de 2015",
+     "article": "Art. 2.2.1.13.3.2",
+     "kind": "renumbered",
+     "what_changed": "Compiles the 36-hour retention rule for foreigners. It sets the context in which ill-treatment of detained migrants could arise, but does not change the constitutional prohibition.",
+     "relied_on": [
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 12, read on the Senate's consolidated text, says 'Nadie será sometido... a torturas ni a tratos o penas crueles, inhumanos o degradantes'. It covers both torture and CIDT for every person regardless of nationality and has not been amended since 1991. No event in 2000-2020 narrowed it, so 'Yes' holds on all dates. The rulings the MRD cites (T-530/2019, SU-397/2021) come later or concern practice; the answer does not depend on them.",
+   "packet": "thin",
+   "missing": "Practice evidence on treatment of migrants in DAS or Migración Colombia custody for 2000-2015 (e.g. CAT or CMW concluding observations, Defensoría reports); Ley 589 de 2000 and Ley 599 de 2000 art. 178 (criminalisation of torture), which were not read; constitution art. 100 (not reached in the page read).",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 11,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 138,
+  "out_tokens": 9880,
+  "tokens": {
+   "input": 1256,
+   "output": 9880,
+   "cache_read": 497787,
+   "cache_write": 96586
+  },
+  "cost_usd": 1.0631
+ },
+ "opened": [
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html",
+   "find": "ARTICULO 12 | ARTICULO 28 | ARTICULO 30 | ARTICULO 100"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "retenido | custodia | vigilancia | ARTÍCULO  1"
+  },
+  {
+   "url": "https://www.icbf.gov.co/cargues/avance/docs/decreto_4000_2004.htm",
+   "find": "ARTÍCULO 101 | ARTÍCULO 109 | ARTÍCULO 125 | retenido preventivamente"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/colombia",
+   "find": "habeas corpus | 36 | conditions | Ombudsman | Defensoría | torture"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=51460",
+   "find": "ARTÍCULO 101 | ARTÍCULO 109 | ARTÍCULO 125 | treinta y seis (36) horas"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/colombia",
+   "find": "appeal | judicial | legal aid | Constitutional Court | Committee | 2.3 | 2.4"
+  }
+ ],
+ "searches": [
+  "Decreto 4000 de 2004 artículo 109 \"retenido preventivamente hasta por treinta y seis (36) horas\" texto",
+  "\"Decreto 2371 de 1996\" extranjero \"deportación o expulsión\" \"retenido preventivamente\""
+ ]
+}

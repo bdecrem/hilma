@@ -37,6 +37,15 @@ final class WhereOlaWorks {
     self.peer = peer ?? OlaStore(config: nil)
     self.account = account
     for s in [self.store, self.peer] { s.onForeignModels = { [weak self] in self?.foreignModels() } }
+    // Which projects are on, asked every few seconds while the app is in front (the website's dot).
+    // Kept here, not in a view's task: a view's task held the nil this object was before sign-in
+    // finished, and asked nothing (build 45 showed no dot).
+    Task { [weak self] in
+      while let self {
+        if NSApp.isActive { await self.refreshOn() }
+        try? await Task.sleep(nanoseconds: 4_000_000_000)
+      }
+    }
   }
 
   /// The runtime on screen.
@@ -60,6 +69,101 @@ final class WhereOlaWorks {
   private(set) var cloudProjects: [CloudProject] = []
   /// Why the cloud has nothing to show (no project yet), or nil.
   private(set) var cloudProblem: String?
+  /// The projects whose computer is on now (the orange dot by a project's name, as on the website).
+  private(set) var cloudOn: [String: Bool] = [:]
+
+  /// Asks which projects are on (every few seconds while the app is in front). Changes nothing else.
+  func refreshOn() async {
+    guard account?.signedIn == true, let s = AccountKeeper.session else { if !cloudOn.isEmpty { cloudOn = [:] }; return }
+    let on = await OlaCloud.on(s)
+    if on != cloudOn { cloudOn = on }
+  }
+
+  /// The dot by the open project's name was clicked: which project, and which way (the projects'
+  /// dialogs ask "Turn on/off this project's computer?" while this is set).
+  var powerAsk: PowerAsk?
+  /// A yes to the dot is on its way: the project's address.
+  private(set) var powerBusy: String?
+
+  /// The dot's yes (Bart, Dec 9): the computer turned on or off, then the dots read again. A refusal
+  /// is shown in the app server's words.
+  func flipPower(_ ask: PowerAsk) async {
+    guard account?.signedIn == true, let s = AccountKeeper.session else { return }
+    powerBusy = ask.slug
+    defer { powerBusy = nil }
+    if ask.turnOn {
+      if case .failure(let e) = await OlaCloud.turnOn(s, project: ask.slug) { projectProblem = e.text }
+      await refreshOn()
+    } else {
+      if await OlaCloud.turnOff(s, project: ask.slug) { cloudOn[ask.slug] = nil } else { projectProblem = "Ola\u{2019}s computer could not turn this project off just now. Try again in a moment." }
+      await refreshOn()
+    }
+  }
+
+  /// "Turn off" on a project: its computer stops, and the dot goes out.
+  func turnOff(_ slug: String) async {
+    guard account?.signedIn == true, let s = AccountKeeper.session else { return }
+    if await OlaCloud.turnOff(s, project: slug) { cloudOn[slug] = nil }
+    await refreshOn()
+  }
+
+  // The projects' column, as on the website (web/src/components/Rail.tsx): "+" for an admin, and
+  // Rename and Delete for a project's owner. The app server applies the same rules to both.
+
+  /// The person may make projects (an admin, as the website's "+" shows only to them).
+  private(set) var mayMakeProjects = false
+  /// "+" is making a project (it takes up to a minute).
+  private(set) var makingProject = false
+  /// What went wrong with the last change to a project, in the app server's words.
+  var projectProblem: String?
+  /// The project whose Rename or Delete dialog is up (the sidebar's row and the toolbar's "…" share them).
+  var renamingProject: CloudProject?
+  var deletingProject: CloudProject?
+
+  /// "+": a project made at once, with no name asked; it opens on its conversation, and its first
+  /// request names it (Bart, Dec 7).
+  func newProject() async {
+    guard !makingProject, let s = AccountKeeper.session else { return }
+    makingProject = true
+    projectProblem = nil
+    defer { makingProject = false }
+    switch await OlaCloud.newProject(s) {
+    case .success(let p):
+      cloudProjects.insert(p, at: 0)
+      OlaCloud.names[p.slug] = p.name
+      OlaCloud.roles[p.slug] = p.role
+      openProject(p.slug)
+      await refreshCloud()
+    case .failure(let e): projectProblem = e.text
+    }
+  }
+
+  func renameProject(_ slug: String, to name: String) async {
+    let name = name.trimmingCharacters(in: .whitespacesAndNewlines)
+    guard !name.isEmpty, let s = AccountKeeper.session else { return }
+    switch await OlaCloud.rename(s, project: slug, to: name) {
+    case .success(let kept):
+      if let i = cloudProjects.firstIndex(where: { $0.slug == slug }) { cloudProjects[i].name = kept }
+      OlaCloud.names[slug] = kept
+      // The open project's title follows at once.
+      for st in [store, peer] { st.projectNames[slug] = kept }
+    case .failure(let e): projectProblem = e.text
+    }
+  }
+
+  func deleteProject(_ slug: String) async {
+    guard let s = AccountKeeper.session else { return }
+    switch await OlaCloud.delete(s, project: slug) {
+    case .success:
+      cloudProjects.removeAll { $0.slug == slug }
+      cloudOn[slug] = nil
+      // The open one goes: the cloud shows the next project (OlaCloud.pick), or none.
+      if OlaCloud.chosen == slug { OlaCloud.chosen = nil }
+      await refreshCloud()
+    case .failure(let e): projectProblem = e.text
+    }
+  }
+
   /// A self-test's stand-in for the cloud (never set by the app).
   nonisolated(unsafe) static var cloudOverride: ServerConfig?
 
@@ -71,6 +175,7 @@ final class WhereOlaWorks {
       cloudProjects = []
       return
     }
+    mayMakeProjects = s.person.admin
     do {
       let (c, list) = try await OlaCloud.resolve(s)
       cloudProjects = list
@@ -85,7 +190,17 @@ final class WhereOlaWorks {
   /// Screenshots only: a made-up project list, the first one open (OLA-596's sidebar shot).
   func previewProjects(_ list: [CloudProject]) {
     cloudProjects = list
+    // The first two are on, so the shot shows the dot in the sidebar and by the title; Ola works in
+    // the second (its dot pulses). An admin's "+" by the Cloud's heading.
+    cloudOn = Dictionary(uniqueKeysWithValues: list.prefix(2).enumerated().map { ($1.slug, $0 == 1) })
+    mayMakeProjects = true
     if let p = list.first { accountCloud = OlaCloud.config(token: "made-up", project: p.slug) }
+  }
+
+  /// Screenshots only: which projects' computers are on, and the dot's question up.
+  func previewPower(on: [String: Bool], ask: PowerAsk? = nil) {
+    cloudOn = on
+    powerAsk = ask
   }
 
   /// Settings' project picker: the cloud shows that project's sessions from now on.
@@ -157,8 +272,16 @@ final class WhereOlaWorks {
   }
 
   /// New Session's choice: the runtime remembered as the next default, then a new session there.
+  /// In the cloud a new session is a new project, made at once with no name asked, as the sidebar's
+  /// "+" does (Bart, Dec 9: "when i click on New Session in the macOS app, then Cloud, then Start, it
+  /// should start a New Project, Right? but instead it just sends me to the most recent project").
+  /// Someone who may not make projects sees the app server's sentence.
   func startSession(in r: Runtime) {
     RuntimeChoice.remember(r, LocalSettings.defaults)
+    if r == .cloud {
+      Task { await newProject() }
+      return
+    }
     show(r)
   }
 

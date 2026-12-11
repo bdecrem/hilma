@@ -127,8 +127,7 @@
 }
 .account-said {
   color: var(--ink);
-  border-left: 2px solid var(--leaf);
-  padding: var(--s2) var(--s4);
+  padding: var(--s2) 0;
   max-width: 60ch;
 }
 .account-cards {

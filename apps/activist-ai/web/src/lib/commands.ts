@@ -16,8 +16,39 @@ export const COMMANDS: { name: CommandName; summary: string }[] = [
   { name: 'help', summary: 'List the commands' },
 ]
 
-/** What was typed: no command, a command and the request after it, or an unknown command. */
-export type Parsed = { kind: 'none' } | { kind: 'command'; name: CommandName; rest: string } | { kind: 'unknown'; word: string }
+/**
+ * Ola's skills, each a "/" word too: "/design make a page" sends "Use Ola's designer skill. make a page"
+ * (skillRequest), the sentence the workspace plugin ola-skillcue recognizes for designer, app-designer
+ * and sound. In the "+" menu under the composer and in the "/" list, after the commands.
+ */
+// No "/search" or "/ai" (Bart, Dec 9: "if we don't need the / commands for that, sure, then remove them"):
+// Ola searches when asked in plain words, and builds pages that search or ask AI from AGENTS.md and the ai skill.
+export const SKILLS: { word: string; skill: string; label: string }[] = [
+  { word: 'design', skill: 'designer', label: 'Design a page' },
+  { word: 'app', skill: 'app-designer', label: 'Design app screens' },
+  { word: 'sound', skill: 'sound', label: 'Sound' },
+  { word: 'chart', skill: 'chart', label: 'Chart' },
+  { word: 'excel', skill: 'workbook', label: 'Excel file' },
+  { word: 'report', skill: 'report', label: 'Report' },
+  { word: 'quotes', skill: 'batch-quotes', label: 'Quotes from many documents' },
+  { word: 'publish', skill: 'publish', label: 'Publish' },
+]
+
+/** The request a skill word sends: the skill named in the sentence the workspace recognizes, then the person's words. */
+export const skillRequest = (skill: string, rest: string) => `Use Ola's ${skill} skill. ${rest}`
+
+/** The request a "/" word sends (Apple: SkillCommand.request). */
+export const requestFor = (word: string, rest: string): string => {
+  const k = SKILLS.find((x) => x.word === word)!
+  return skillRequest(k.skill, rest)
+}
+
+/** What was typed: no command, a command and the request after it, a skill and its request, or an unknown command. */
+export type Parsed =
+  | { kind: 'none' }
+  | { kind: 'command'; name: CommandName; rest: string }
+  | { kind: 'skill'; word: string; skill: string; rest: string }
+  | { kind: 'unknown'; word: string }
 
 /** A command only at the very start: "/" and a word, then a space, a line break or the end. */
 export function parseCommand(text: string): Parsed {
@@ -26,7 +57,9 @@ export function parseCommand(text: string): Parsed {
   if (!word) return { kind: 'unknown', word: '' }
   const rest = text.slice(1 + word.length).trim()
   const c = COMMANDS.find((x) => x.name === word.toLowerCase())
-  return c ? { kind: 'command', name: c.name, rest } : { kind: 'unknown', word }
+  if (c) return { kind: 'command', name: c.name, rest }
+  const k = SKILLS.find((x) => x.word === word.toLowerCase())
+  return k ? { kind: 'skill', word: k.word, skill: k.skill, rest } : { kind: 'unknown', word }
 }
 
 /** The commands the menu shows for what is typed so far ("/" alone shows them all). */
@@ -34,6 +67,22 @@ export function commandMatches(text: string): CommandName[] {
   if (!text.startsWith('/') || /\s/.test(text)) return []
   const typed = text.slice(1).toLowerCase()
   return COMMANDS.filter((c) => c.name.startsWith(typed)).map((c) => c.name)
+}
+
+/** The "/" list: the commands that match, then the skills that match, each with its line. */
+export function slashMatches(text: string): { word: string; label: string; skill: boolean }[] {
+  if (!text.startsWith('/') || /\s/.test(text)) return []
+  const typed = text.slice(1).toLowerCase()
+  return [
+    ...COMMANDS.filter((c) => c.name.startsWith(typed)).map((c) => ({ word: c.name, label: c.summary, skill: false })),
+    ...SKILLS.filter((k) => k.word.startsWith(typed)).map((k) => ({ word: k.word, label: k.label, skill: true })),
+  ]
+}
+
+/** The draft with a skill word put at its start: an existing "/word" is replaced, the rest kept. */
+export function withSkillWord(draft: string, word: string): string {
+  const rest = (draft.startsWith('/') ? draft.replace(/^\/\S*/, '') : draft).replace(/^\s+/, '')
+  return `/${word} ${rest}`
 }
 
 // ---------------------------------------------------------------- reactions

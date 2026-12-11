@@ -16,7 +16,9 @@ import data from './data.json';
 // Colors are the app's tokens, as in road.css: keep the two in step.
 
 type Vibe = 'blues' | 'electronic';
-type Track = { title: string; style: string; key: string; tempo: number; beats: number; audio: string; notes: number[][] };
+// `times` is a record's own clock: the second of every beat from the clip's first bar line (beats + 1
+// of them). A 1920s record keeps its own time, so its keys follow those instead of the tempo.
+type Track = { title: string; style: string; key: string; tempo: number; beats: number; audio: string; notes: number[][]; times?: number[] };
 type Photo = { src: string; credit: string; source: string; note: string | null };
 type Stop = { level: number; episode: number; opens: boolean; track: string; name?: string; town?: string; era?: string; tag?: string; photo?: Photo };
 type World = { title: string; episodes: { title: string; kicker: string; years: string }[]; stops: Stop[] };
@@ -33,12 +35,12 @@ const LOOK: Record<Vibe, Look> = {
 };
 
 const LINE: Record<Vibe, string> = {
-  blues: 'Learn piano with the band already playing.',
-  electronic: 'Learn piano with the kick already running.',
+  blues: 'Keyboard and piano lessons for adults. Blues and underground electronic.',
+  electronic: 'Keyboard and piano lessons for adults. Blues and underground electronic.',
 };
 const HINT: Record<Vibe, string> = {
-  blues: 'or scroll: 26 stops down the blues road',
-  electronic: 'or scroll: 26 rooms, from UFO to Berghain',
+  blues: 'or scroll down: the map, 26 levels',
+  electronic: 'or scroll down: the map, 26 levels',
 };
 const BETA = 'https://testflight.apple.com/join/sF4rp7DS';
 
@@ -46,18 +48,18 @@ const BETA = 'https://testflight.apple.com/join/sF4rp7DS';
 type Step = { at: number; words: string[]; photo?: string; small?: string };
 const TRAILER: Record<Vibe, Step[]> = {
   blues: [
-    { at: 0, words: ['Learn', 'piano'] },
-    { at: 4, words: ['with the', 'band'] },
-    { at: 8, words: ['already', 'playing'] },
+    { at: 0, words: ['Piano', 'lessons'] },
+    { at: 4, words: ['for', 'adults'] },
+    { at: 8, words: ['in the', 'blues'] },
     { at: 12, words: ['Dockery Farms'], small: 'Mississippi · 1895', photo: '/takt/venues/blues-dockery.jpg' },
     { at: 14, words: ["Po' Monkey's"], small: 'Merigold · 1963', photo: '/takt/venues/blues-pomonkey.jpg' },
     { at: 16, words: ['Sun Studio'], small: 'Memphis · 1951', photo: '/takt/venues/blues-sun.jpg' },
     { at: 18, words: ['The blues', 'road'] },
   ],
   electronic: [
-    { at: 0, words: ['Learn', 'piano'] },
-    { at: 4, words: ['with the', 'kick'] },
-    { at: 8, words: ['already', 'running'] },
+    { at: 0, words: ['Piano', 'lessons'] },
+    { at: 4, words: ['for', 'adults'] },
+    { at: 8, words: ['underground', 'electronic'] },
     { at: 12, words: ['UFO'], small: 'Kreuzberg · 1988', photo: '/takt/venues/electronic-ufo.jpg' },
     { at: 14, words: ['Tresor'], small: 'Leipziger Straße · 1991', photo: '/takt/venues/electronic-tresor.jpg' },
     { at: 16, words: ['Berghain'], small: 'Friedrichshain · 2004', photo: '/takt/venues/electronic-berghain.jpg' },
@@ -91,7 +93,29 @@ const smooth = (a: number, b: number, x: number) => {
 };
 const mod = (x: number, m: number) => ((x % m) + m) % m;
 const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
-const trackSeconds = (t: Track) => (t.beats * 60) / t.tempo;
+const trackSeconds = (t: Track) => (t.times ? t.times[t.beats] : (t.beats * 60) / t.tempo);
+// the second a beat falls on in the loop, and the beat at a second (past the end: the next time round)
+const secAt = (t: Track, beat: number) => {
+  if (!t.times) return (beat * 60) / t.tempo;
+  const w = Math.floor(beat / t.beats);
+  const b = beat - w * t.beats;
+  const i = Math.min(Math.floor(b), t.beats - 1);
+  return w * t.times[t.beats] + lerp(t.times[i], t.times[i + 1], b - i);
+};
+const beatAt = (t: Track, sec: number) => {
+  if (!t.times) return (sec * t.tempo) / 60;
+  const len = t.times[t.beats];
+  const w = Math.floor(sec / len);
+  const x = sec - w * len;
+  let lo = 0;
+  let hi = t.beats;
+  while (hi - lo > 1) {
+    const m = (lo + hi) >> 1;
+    if (t.times[m] <= x) lo = m;
+    else hi = m;
+  }
+  return w * t.beats + lo + (x - t.times[lo]) / (t.times[lo + 1] - t.times[lo]);
+};
 
 // ---- the road's geometry, from the app's (Menu/MapScreen.swift RoadLayout): x scales with
 // the width, y doesn't. A card here carries its tag line too, so the stops sit further apart.
@@ -129,8 +153,7 @@ function drawKeys(ctx: CanvasRenderingContext2D, W: number, H: number, dpr: numb
   const elec = vibe === 'electronic';
   const hitY = H - v.kbH;
   const kw = W / WHITES;
-  const spb = 60 / tr.tempo;
-  const loop = tr.beats * spb;
+  const loop = trackSeconds(tr);
   const span = hitY / v.pps;
   const fade = (x: number, y: number) => (x < v.keepRight ? smooth(v.keepBottom + 8, v.keepBottom + 64, y) : smooth(H * 0.02, H * 0.26, y));
 
@@ -148,8 +171,8 @@ function drawKeys(ctx: CanvasRenderingContext2D, W: number, H: number, dpr: numb
     const x = black ? whitesBelow(key) * kw : (whitesBelow(key) + 0.5) * kw;
     const nw = Math.max(4, kw * (black ? 0.4 : 0.56) * (n[3] === 0 ? 1 : 0.7));
     for (let w = -1; w <= 1; w++) {
-      const on = n[0] * spb + w * loop;
-      const off = on + Math.max(n[2] * spb - 0.03, 0.06);
+      const on = secAt(tr, n[0]) + w * loop;
+      const off = on + Math.max(secAt(tr, n[0] + n[2]) - secAt(tr, n[0]) - 0.03, 0.06);
       if (on > tl + span || off < tl - 0.6) continue;
       if (on <= tl && tl < off) lit[key - LO] = Math.max(lit[key - LO], a);
       const age = tl - on;
@@ -211,10 +234,10 @@ function drawKeys(ctx: CanvasRenderingContext2D, W: number, H: number, dpr: numb
       for (let i = 1; i < WHITES; i++) ctx.fillRect(Math.round(i * kw), 0, 1, hitY);
     }
     // the grid rides down with the notes: bar lines on paper, every beat on the machine
-    for (let k = Math.ceil(tl / spb); k * spb < tl + span; k++) {
+    for (let k = Math.ceil(beatAt(tr, tl)); secAt(tr, k) < tl + span; k++) {
       const bar = k % 4 === 0;
       if (!elec && !bar) continue;
-      const y = hitY - (k * spb - tl) * v.pps;
+      const y = hitY - (secAt(tr, k) - tl) * v.pps;
       ctx.globalAlpha = bar ? 0.9 : 0.5;
       ctx.fillStyle = L.line;
       const x0 = y < v.keepBottom + 8 ? v.keepRight : 0; // not through the words
@@ -275,7 +298,7 @@ function drawKeys(ctx: CanvasRenderingContext2D, W: number, H: number, dpr: numb
   }
 
   // the hit line. On the machine the kick thickens it on every beat.
-  const kick = elec ? Math.exp((-((tl / spb) % 1) * spb) / 0.09) : 0;
+  const kick = elec ? Math.exp(-(tl - secAt(tr, Math.floor(beatAt(tr, tl)))) / 0.09) : 0;
   const lh = 2 + 6 * kick;
   ctx.globalAlpha = 1;
   ctx.fillStyle = L.signal;
@@ -658,7 +681,7 @@ export default function Road() {
       const tr = trailerRef.current;
       if (tr) {
         const tk = TRACKS[e.track];
-        let beat = phase() / tr.spb;
+        let beat = beatAt(tk, phase());
         if (beat > tk.beats - 1) beat -= tk.beats; // a sound starting from the top is a moment early
         const steps = TRAILER[vibeRef.current];
         let k = 0;
@@ -683,7 +706,7 @@ export default function Road() {
       } else if (window.scrollY < window.innerHeight) {
         // the opening screen: a venue a bar behind the name
         const tk = TRACKS[e.track];
-        const bar = Math.floor((phase() * tk.tempo) / 240);
+        const bar = Math.floor(beatAt(tk, phase()) / 4);
         if (bar !== barRef.current) {
           barRef.current = bar;
           setWall(++wallRef.current);
@@ -703,7 +726,7 @@ export default function Road() {
 
       // the stop you're on beats with the track
       if (pulseRef.current) {
-        const b = mod((tl * t.tempo) / 60, 1);
+        const b = mod(beatAt(t, tl), 1);
         const k = reduced && !e.on ? 0 : Math.exp(-b * 3.2);
         pulseRef.current.style.transform = `scale(${1 + 0.42 * (1 - k)})`;
         pulseRef.current.style.opacity = String(0.85 * k);
@@ -828,6 +851,7 @@ export default function Road() {
         <div className="copy" ref={copyRef}>
           <h1>Takt</h1>
           <p className="line">{LINE[vibe]}</p>
+          <p className="sub">Play-along to songs, a game map, the music fundamentals, but in a grown-up setting.</p>
           <div className="go">
             <button type="button" className="play" onClick={play} disabled={sound === 'loading'}>
               <svg viewBox="0 0 12 14" aria-hidden="true">
@@ -965,14 +989,14 @@ export default function Road() {
 
       <section className="end">
         <h2>Every stop is a level.</h2>
-        <p className="line">Clear it at the keyboard and the next room opens.</p>
+        <p className="line">Play it clean and the next one opens.</p>
         <div className="go">
           <a href={BETA} rel="noopener">
             Join the beta
           </a>
           <span>Mac and iPhone</span>
         </div>
-        <p className="made">Every track on this page is from the app.</p>
+        <p className="made">Every track on this page is from the app. Two are real records, now in the public domain: Texas Moaner Blues, 1924, and Dipper Mouth Blues, 1923.</p>
         <details>
           <summary>Photo credits</summary>
           <ul>

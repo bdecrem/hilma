@@ -1,0 +1,156 @@
+{
+ "name": "forward-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 5 (replaces Ley 25.871 art. 22)",
+     "kind": "amended",
+     "what_changed": "Before, Ley 25.871 art. 22 had no means requirement; the DNU's own recitals call the requirement new ('también es necesario establecer'). Now anyone applying for permanent residence, including relatives of permanent residents under Decreto 616/2010 art. 22(b), must 'acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales'. This narrows the permanent-residence route to reunification.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 6 (adds Ley 25.871 art. 23 inc. ñ)",
+     "kind": "amended",
+     "what_changed": "Adds 'Reunificación familiar' as a temporary-residence subcategory in the statute itself. It covers the 'cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario', for up to 3 years and renewable, read with art. 10. The same immediate-family circle now has a statutory reunification route.",
+     "relied_on": [
+      "E2",
+      "P3",
+      "P4",
+      "P9"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 8 (replaces Ley 25.871 art. 29)",
+     "kind": "amended",
+     "what_changed": "Under the waiver of entry impediments on family-reunification grounds, the applicant must now prove 'en forma fehaciente la convivencia, interés afectivo y económico del grupo familiar'. The waiver must be read restrictively. This touches reunification only for migrants who fall under an impediment.",
+     "relied_on": [
+      "E3",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Ley 25.871 art. 10 and Decreto 616/2010 arts. 10 and 22(b) were not amended. They still give permanent residents an avenue to bring a 'cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años… o mayor con capacidad diferente' (P7). DNU 366/2025, in force well before 1 January 2026, added a statutory temporary reunification category in art. 23(ñ). It also made permanent residence conditional on proof of economic means (art. 22) and tightened the family waiver in art. 29. The avenue therefore exists on both dates, and the starting 'Yes' is kept, but its terms differ. There is no practice evidence of its own for either period; P9 is a procedure page, not practice, so the implementation rating carries over the MRD's.",
+   "packet": "thin",
+   "missing": "The DNU 366/2025 article on entry into force (it must fall before 1 January 2026 either way: published 29 May 2025, with the 8-day default). Any Congressional rejection of the DNU under Ley 26.122. The pre-2025 text of Ley 25.871 art. 22 from InfoLEG. Data on reunification grants or denials by the DNM for 2022–2025, or CAREF/CELS reports (P8 could not be read).",
+   "confidence": "medium"
+  },
+  "q75": {
+   "question_id": 75,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 21 (replaces Ley 25.871 art. 74)",
+     "kind": "replaced",
+     "what_changed": "The new art. 74 keeps 'revisión en sede administrativa y judicial' where 'a) Se deniegue la admisión o la permanencia de un extranjero', so a reunification refusal can still be challenged in court. It excludes administrative review of acts of the Director Nacional.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 29 (replaces Ley 25.871 art. 89)",
+     "kind": "amended",
+     "what_changed": "The judicial remedy under arts. 76–77 and the court's decision 'se limitarán al control de legalidad, debido proceso y de razonabilidad del acto motivo de impugnación'. This sets the scope of judicial review of refusals.",
+     "relied_on": [
+      "E2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "In both 2023 (per the MRD citation) and 2026, art. 74 gives administrative and judicial review when the DNM 'deniegue la admisión o la permanencia de un extranjero'. That covers refusals of residence on family-reunification grounds, so the answer stays 'Yes'. DNU 366/2025 replaced art. 74, limiting administrative review, and rewrote art. 89 to confine judicial control to legality, due process and reasonableness. The remedy is therefore not the same. No practice evidence from either period was shown, so the MRD's implementation rating is carried over.",
+   "packet": "thin",
+   "missing": "The pre-DNU texts of Ley 25.871 arts. 74 and 89 (InfoLEG texto actualizado as of 2023), to confirm how far the 2025 text narrows review. The DNU's entry-into-force article and whether Congress rejected it. Case law or CAREF/CELS/Defensoría reports on judicial challenges to family-reunification refusals, 2021–2025.",
+   "confidence": "medium"
+  },
+  "q77": {
+   "question_id": 77,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The reunification provisions still use 'cónyuge': Decreto 616/2010 art. 22(a)-(b) (P7) and the new Ley 25.871 art. 23(ñ) added by DNU 366/2025 (P3). Under Ley 26.618 marriage, and so the term 'spouse', is not limited by the sex of the parties. P7 also shows Disposición DNM 4880/2015 still annotated as in force: it treats registered 'unión convivencial' with Argentine or resident partners as equivalent to marriage for arts. 22, 29, 62 and 10. Nothing shown amends these on the same-sex point. No practice evidence specific to same-sex couples was found for either period, so the MRD's 'Usually' is kept.",
+   "packet": "thin",
+   "missing": "The InfoLEG version history of Ley 26.618 and Disposición 4880/2015. Practice evidence such as DNM data, FALGBT or Defensoría reports on same-sex spouses' residence applications, 2021–2025.",
+   "confidence": "medium"
+  },
+  "q79": {
+   "question_id": 79,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 5 (replaces Ley 25.871 art. 22)",
+     "kind": "amended",
+     "what_changed": "A permanent-residence applicant 'deberá acreditar que cuenta con los medios económicos suficientes para subsistir en el país'. The recitals present this as new. Family members of permanent residents seeking permanent residence (Decreto 616/2010 art. 22(b)) now face a resource condition.",
+     "relied_on": [
+      "E1",
+      "P3",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29-05-2025)",
+     "article": "Art. 6 (adds Ley 25.871 art. 23 inc. ñ)",
+     "kind": "amended",
+     "what_changed": "Adds a temporary 'Reunificación familiar' residence for immediate relatives of permanent or temporary residents, with no means requirement in the text. The DNM's procedure page lists identity, criminal-record certificates, domicile, regular entry and proof of the family tie, but no income or insurance.",
+     "relied_on": [
+      "E2",
+      "P3",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The starting 'Yes' rests on Ley 25.871 arts. 3(e) and 10 and Decreto 616/2010 arts. 22(b)/23, which imposed no resource conditions; these were not amended. Since DNU 366/2025, the permanent-residence route requires proof of 'medios económicos suficientes'. The new art. 23(ñ) temporary reunification route, though, carries no income or insurance requirement in the statute or in the DNM requirements list (P9). Reunification therefore remains available regardless of resources, through the temporary category, while the permanent route is now resource-conditioned: same answer, different protection. The art. 34 health-insurance declaration applies only 'una vez reglamentada' (art. 123 bis), and no regulation was shown. There is no practice evidence for either period, so implementation is carried over.",
+   "packet": "thin",
+   "missing": "Whether the regulation of the new art. 22 (means requirement) or of the art. 34 insurance declaration was issued before 1 January 2026, and whether it reaches art. 23(ñ) applicants. The DNU's entry-into-force clause and any Congressional rejection. Practice evidence from DNM, CAREF or CELS (P8 could not be read) on means-based refusals of family applicants.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 3,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 79,
+  "out_tokens": 9990,
+  "tokens": {
+   "input": 1226,
+   "output": 9990,
+   "cache_read": 97881,
+   "cache_write": 55603
+  },
+  "cost_usd": 0.6593
+ },
+ "opened": [],
+ "searches": []
+}

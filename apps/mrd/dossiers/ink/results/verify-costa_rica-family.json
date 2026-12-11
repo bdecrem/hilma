@@ -1,0 +1,164 @@
+{
+ "name": "verify-costa_rica-family",
+ "output": {
+  "reviews": [
+   {
+    "evidence_covers_same_people": true,
+    "evidence_is_practice": true,
+    "implementation_answer": "Usually",
+    "implementation_reason": "Practice evidence is thin but consistent with routine practice: Sala Constitucional amparo rulings in Nov. 2024 against the DGME for delays (4-5 months) in resolving children's temporary-residence-as-dependant applications, plus one 2009 amparo annulment of a spouse-visa refusal (Voto 01024-2009). The DGME then rejected the applications on documentary grounds, showing delays and rigid documentary requirements rather than a systematic denial of family residence. Evidence covers the same settled-migrant/depen­dant group as the protection answer. Only a handful of reported cases; no full-population statistics.",
+    "implementation_verdict": "confirmed",
+    "protection_answer": "Conditional",
+    "protection_reason": "Confirmed. Ley 8764 art. 78(1): permanent residence for the foreign person, spouse and first-degree blood relatives who held temporary residence for three consecutive years; art. 79(8): temporary residence for whoever lives with spouse and minor or disabled children of covered temporary-resident categories; art. 73 + art. 73 bis (spouse/de facto union with a Costa Rican). Reglamento art. 137(b) (special category by link with permanent resident: spouse or judge-declared de facto union, parents, minor children, adult children up to 25 in economic dependence) and art. 137(c) (link with temporary resident: economically dependent parents and adult children up to 25); art. 138 (1-year, renewable; no permanent residence rights); art. 203 (economic-dependence-linked adult children may not work). Arts. 78/79 and 137 are requirements-based, so reunification is conditional on residence status, dependency and judicial declaration for de facto partners; non-dependent relatives (e.g. adult children >25) cannot join except via permanent residence/parents. Refugees and Costa Rican-citizens' relatives use separate routes.",
+    "protection_verdict": "confirmed",
+    "question_id": 73,
+    "read": [
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764, arts. 73, 78, 79, 94 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Extranjería Decreto 37112-G, arts. 31, 137, 138, 203 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     },
+     {
+      "title": "Semanario Universidad (Dec. 2024) report on amparo against DGME",
+      "url": "https://semanariouniversidad.com/pais/migracion-nego-estatus-de-residentes-a-ninos-que-le-ganaron-recurso-de-amparo/"
+     }
+    ]
+   },
+   {
+    "evidence_covers_same_people": true,
+    "evidence_is_practice": true,
+    "implementation_answer": "Usually",
+    "implementation_reason": "Same practice evidence as q73: Sala Constitucional 2009 annulment of a spouse-visa refusal on family-reunification grounds (Amparo 01024-2009) and the Nov. 2024 amparo ruling on delayed dependant-residence applications (Semanario Universidad). This is about practice, and covers the same group of settled migrants and dependants. No systematic failure documented; proceedings available but slow (delays, then rejection on documentary grounds in one reported case).",
+    "implementation_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Confirmed. Const. art. 48 (every person has habeas corpus and amparo before the Sala Constitucional for constitutional rights and human rights in applicable instruments); art. 49 (contentious-administrative jurisdiction as an attribution of the Judicial Power, protecting at least subjective rights and legitimate interests); art. 41 (prompt, complete justice without denial). Ley 8764 art. 25 (the Tribunal Administrativo Migratorio's decisions exhaust the administrative route), art. 29 (it hears appeals against final DGME decisions), art. 225 (appeals within three working days). Sala Constitucional amparo Voto 01024-2009 (Amparo 2009-01024) annulled a refusal of an entry visa for a foreign resident's spouse on family-reunification grounds, finding that nationals and foreigners have reactive instruments to challenge authorities' weakening of family protection (Const. arts. 19, 51). A judicial remedy is therefore available to any foreigner affected by a family-reunification refusal.",
+    "protection_verdict": "confirmed",
+    "question_id": 75,
+    "read": [
+     {
+      "title": "Constitución Política, arts. 41, 48, 49 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Ley General de Migración y Extranjería N.º 8764, arts. 25, 29, 225 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Sala Constitucional, Resolución 01024-2009 (via RIDCF repository)",
+      "url": "https://www.sitios.scjn.gob.mx/derecho-familiar/sites/default/files/jurisprudencias/2021-04/Resolucio%E2%95%A0%C3%BCn%20N%E2%94%AC%E2%95%91%2001024-2009.pdf"
+     },
+     {
+      "title": "Semanario Universidad (Dec. 2024)",
+      "url": "https://semanariouniversidad.com/pais/migracion-nego-estatus-de-residentes-a-ninos-que-le-ganaron-recurso-de-amparo/"
+     }
+    ]
+   },
+   {
+    "evidence_covers_same_people": true,
+    "evidence_is_practice": true,
+    "implementation_answer": "Usually",
+    "implementation_reason": "Evidence thin and dated: the reported practice is a 2019 recognition of the first binational same-sex marriage and 2019-2020 reports of DGME use of the decree and guides, plus post-2020 marriage-equality practice. No recent (last-five-year) independent practice evidence of refusals was found. Given the positive but thin record and absence of documented systematic refusal, Usually is fair but low/medium confidence; do not over-read it as Effectively Always.",
+    "implementation_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Confirmed. Decreto Ejecutivo 41329-MGP (Reglamento para el Reconocimiento de Derechos Migratorios a Parejas del Mismo Sexo, La Gaceta 18 Jan. 2019) regulates DGME recognition of migration rights derived from unions of same-sex couples, by marriage bond or judge-recognised de facto union. Reglamento art. 137(b) is gender-neutral ('spouse or de facto union'), as are Ley 8764 art. 73 (marriage to a Costa Rican) and art. 73 bis (judge-declared de facto union), and art. 79(1). Same-sex marriage has been legal since 26 May 2020. Recognition is therefore constitutionally and legally available for same-sex couples in the family-reunification framework, with the same conditions as opposite-sex couples.",
+    "protection_verdict": "confirmed",
+    "question_id": 77,
+    "read": [
+     {
+      "title": "Decreto 41329-MGP (via migracion.go.cr / CELIG)",
+      "url": "https://migracion.go.cr/wp-content/uploads/2025/02/Reglamentos-Reconocimiento-Derechos-Migratorios-a-Parejas-del-Mismo-Sexo-y-DIMEX.pdf"
+     },
+     {
+      "title": "Reglamento de Extranjería, art. 137(b) (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, art. 73 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "El Mundo CR (2019) on first binational same-sex marriage",
+      "url": "https://elmundo.cr/costa-rica/margarita-salas-e-iliana-espitia-primer-matrimonio-binacional-del-mismo-sexo-reconocido-en-costa-rica/"
+     }
+    ]
+   },
+   {
+    "evidence_covers_same_people": true,
+    "evidence_is_practice": true,
+    "implementation_answer": "Does Not Apply",
+    "implementation_reason": "Protection answer is the lowest option (No), so implementation does not apply. Practical note: the El Mundo CR (2019) report notes CCSS registration is an essential requirement to obtain the cédula, consistent with the insurance requirement; no systematic failure beyond the statutory condition documented.",
+    "implementation_verdict": "not_applicable",
+    "protection_answer": "No",
+    "protection_reason": "Confirmed. Reglamento de Extranjería art. 31 requires CCSS (insurance) at grant of and uninterruptedly until renewal of temporary/special (family-link) and permanent-residence categories; art. 2 defines the dependant as a relative who depends economically on the holder; art. 137(b)-(c) and art. 203 require economic dependence for parents (temporary links) and adult children ≤25; art. 100(k)-(l) requires a life pension of at least US$1000/month for pensioners and dependants; Ley 8764 art. 78 requires CCSS insurance for renewal of permanent residence. No route lets a settled migrant bring any family member without these insurance/financial/dependency conditions, so there is no right to reunification regardless of resource conditions.",
+    "protection_verdict": "confirmed",
+    "question_id": 79,
+    "read": [
+     {
+      "title": "Reglamento de Extranjería Decreto 37112-G, arts. 2, 31, 100, 137, 203 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764, art. 78 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "El Mundo CR (2019) report on CCSS registration",
+      "url": "https://elmundo.cr/costa-rica/margarita-salas-e-iliana-espitia-primer-matrimonio-binacional-del-mismo-sexo-reconocido-en-costa-rica/"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 9,
+  "calls": 10,
+  "searches": 3,
+  "reads": 7,
+  "out_tokens": 5389,
+  "peak_context": 39124,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 81
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 78|Artículo 79|Artículo 73|Artículo 25|Artículo 29|Artículo 225"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 137|Artículo 138|Artículo 203|Artículo 31|Artículo 2\\.|Artículo 100"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "ARTÍCULO 79|ARTÍCULO 94"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 137|Artículo 138|Artículo 203"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 137.-|Artículo 203.-|Artículo 203"
+  },
+  {
+   "url": "https://semanariouniversidad.com/pais/migracion-nego-estatus-de-residentes-a-ninos-que-le-ganaron-recurso-de-amparo/",
+   "find": null
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 41|Artículo 48|Artículo 49|Artículo 51"
+  }
+ ],
+ "searches": [
+  "Reglamento Extranjería Costa Rica artículo 137 letra c \"vínculo con residente temporal\" padres madres hijos",
+  "Decreto Ejecutivo 41329-MGP parejas del mismo sexo Costa Rica 2019",
+  "Sala Constitucional Costa Rica 2009-01024 amparo cónyuge visado migración"
+ ]
+}

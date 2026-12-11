@@ -1,0 +1,156 @@
+{
+ "name": "forward-argentina-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (B.O. 29/5/2025), art. 1, replacing art. 6 of Ley de Migraciones N° 25.871",
+     "article": "Ley 25.871 art. 6",
+     "kind": "amended",
+     "what_changed": "Art. 6 was replaced. Equal access to the 'mismas condiciones de protección, amparo y derechos de los que gozan los nacionales ... trabajo, empleo' now holds only 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. The consolidated text notes it was in force from publication. The guarantee is narrowed by category, but this does not remove equal pay for migrants who are allowed to work. Equal pay still rests on Const. art. 14bis and on Ley 25.871 art. 56, which is unchanged.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P4"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 12, replacing art. 53 of Ley 25.871",
+     "article": "Ley 25.871 art. 53",
+     "kind": "amended",
+     "what_changed": "The new art. 53 bars irregular residents, and regular residents 'no ... habilitado por la autoridad migratoria', from paid work. Art. 56 is unchanged and still keeps employers' labour-law obligations and acquired rights 'cualquiera sea su condición migratoria'. Pay protection for work actually done therefore stands.",
+     "relied_on": [
+      "E2",
+      "P2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "In the consolidated text (P4), art. 56 still says the law 'no eximirá al empleador ... del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria'. Const. art. 14bis ('igual remuneración por igual tarea') was not changed in the window. The DNU 366/2025 changes to arts. 6 and 53 came into force on 29 May 2025. They limit equality by migratory category and bar unauthorised work, but they do not remove equal pay for migrants working lawfully. So the answer is Yes on both dates. The practice material in the packet says nothing specific about wage parity for migrants, so I keep the starting rating 'Sometimes; Usually' for both dates.",
+   "packet": "thin",
+   "missing": "The consolidated text of Ley 20.744 art. 81 and Const. art. 14bis. The pre-2025 text of Ley 25.871 art. 53 (to compare with the new wording). Practice evidence on migrant wage parity for 2021–2023 and 2024–2025, e.g. the ILO 2025 study (P6, which could not be read), Ministry of Labour inspection data, and UN treaty body findings.",
+   "confidence": "medium"
+  },
+  "q97": {
+   "question_id": 97,
+   "answer_2026": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 5, replacing art. 22 of Ley 25.871",
+     "article": "Ley 25.871 art. 22",
+     "kind": "amended",
+     "what_changed": "Applicants for permanent residence must now show 'medios económicos suficientes para subsistir en el país' and no disqualifying criminal record. This makes the route from a temporary worker permit to permanent residence (and with it free choice of employment) harder. It does not change the employer-linked 'trabajador migrante' category (art. 23 a) or the Mercosur nationality category (art. 23 l), which are unchanged.",
+     "relied_on": [
+      "P2",
+      "P7"
+     ]
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 12, replacing art. 53 of Ley 25.871",
+     "article": "Ley 25.871 art. 53",
+     "kind": "amended",
+     "what_changed": "Irregular residents, and regular residents not authorised by the migration authority, may not work. Under art. 53(d), a person who 'desempeñare actividades para las cuales no estuviera habilitado de acuerdo con su categoría migratoria' counts as irregular. This confirms that work is tied to the permit category. The structure of the indicator answer is unchanged.",
+     "relied_on": [
+      "E3",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "Art. 23(a) still defines the 'trabajador migrante' as authorised 'con permiso para trabajar bajo relación de dependencia' for up to three extendable years. Art. 23(l) (Mercosur nationality) and art. 19 (limited categories of employment) appear unchanged in P4, and Decree 616/2010 art. 23(a) and (l) are as before. The starting answer (employer-linked, change requires a new application) therefore holds on both dates. The DNU 366/2025 changes to arts. 22 and 53 tighten the conditions around that answer but do not move it to another option.",
+   "packet": "thin",
+   "missing": "The pre-2025 text of Ley 25.871 arts. 22, 51 and 53. A consolidated version history of Decreto 616/2010 and Ley 25.164 art. 4. Practice evidence on employer changes and on Mercosur residence processing in 2022–2025: DNM statistics, and the CELS/ombudsman reports on post-DNU residence denials (P7 covers only the 2025–2026 residence conditions).",
+   "confidence": "low"
+  },
+  "q99": {
+   "question_id": 99,
+   "answer_2026": "Yes, unrestricted right to work",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 6, adding art. 23(ñ) to Ley 25.871",
+     "article": "Ley 25.871 art. 23 inc. ñ",
+     "kind": "amended",
+     "what_changed": "This adds a temporary-residence subcategory, 'Reunificación familiar', for the 'cónyuge ... de un residente permanente o temporario', valid up to three years or the principal's authorised period. In force from publication. The text sets no restriction on work. Spouses keep the residence-based work rights of temporary residents, so the indicator answer does not change.",
+     "relied_on": [
+      "E1",
+      "P4",
+      "P2"
+     ]
+    }
+   ],
+   "reason": "The new art. 23(ñ) gives spouses of residents their own temporary-residence route. Nothing in its text, or in the other provisions shown, limits their right to work. Before the change, spouses were admitted through arts. 22/23 and Decree 616/2010 (art. 23, last part), equally without a separate work permit. So 'Yes, unrestricted right to work' holds on both dates. The new art. 53 wording ('resida regularmente pero no se encuentre habilitado por la autoridad migratoria') could in principle bite, but nothing shown applies it to family-reunification residents.",
+   "packet": "thin",
+   "missing": "Ley 25.871 art. 51 (work rights by residence category), pre- and post-2025. Decree 616/2010 arts. 22–23 on family members. Any DNM disposition implementing art. 23(ñ). Practice evidence on spouses' work authorisation. P7 concerns permanent-residence means tests and does not cover spouses.",
+   "confidence": "low"
+  },
+  "q103": {
+   "question_id": 103,
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025, art. 1, replacing art. 6 of Ley 25.871",
+     "article": "Ley 25.871 art. 6",
+     "kind": "amended",
+     "what_changed": "Equal access to labour and employment protections is now 'de acuerdo con los derechos y obligaciones correspondientes a cada categoría migratoria'. This indicator covers only migrants with a valid work permit, whose category includes the right to work. For them the qualifier does not reduce employment protections. Art. 5 and art. 56 are unchanged.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "The indicator is limited to migrants with a valid work permit. For them, Const. art. 14bis and Ley 25.871 arts. 5 and 56 ('no eximirá al empleador ... de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria') still give the same labour protections as nationals. The category qualifier that DNU 366/2025 added to art. 6 does not affect people authorised to work. The answer is the same on both dates. No period-specific practice evidence shows a shift, so 'Sometimes' stays.",
+   "packet": "thin",
+   "missing": "The text of Const. art. 14bis and of Ley 20.744 (LCT) arts. 17 and 81. Practice evidence on labour conditions of documented migrant workers in 2021–2025: the ILO 2025 report (P6, unreadable), Ministry of Labour inspection data, CESCR/CMW concluding observations.",
+   "confidence": "medium"
+  },
+  "q135": {
+   "question_id": 135,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "In the consolidated text (P4), art. 13 of Ley 25.871 still defines as discriminatory acts 'determinados por motivos tales como etnia, religión, nacionalidad ... o caracteres físicos' that impair equal exercise of rights. P4 shows no amendment note on art. 13, and DNU 366/2025 does not touch it. The protection is the same on both dates. The practice material is either a general workplace survey not specific to migrants (P9, 2025: 11% cite skin colour) or about residence conditions (P7). Neither shows a shift, so 'Sometimes' stays with low confidence.",
+   "packet": "thin",
+   "missing": "Ley 23.592 (anti-discrimination act) and its history. INADI's dissolution in 2024 (Decreto 696/2024), which may bear on implementation. Practice evidence on racial and ethnic discrimination against migrants in 2021–2025: INADI reports, CERD concluding observations, CELS reports.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 3,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 206,
+  "out_tokens": 10612,
+  "tokens": {
+   "input": 1229,
+   "output": 10612,
+   "cache_read": 109865,
+   "cache_write": 62087
+  },
+  "cost_usd": 0.7262
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,188 @@
+{
+ "name": "forward-argentina-education",
+ "output": {
+  "q125": {
+   "answer_2023": "Yes (including irregular migrants)",
+   "answer_2026": "Yes (including irregular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "confidence": "medium",
+   "events": [
+    {
+     "article": "Ley 25.871, art. 7 (reemplazado por art. 2 del DNU 366/2025)",
+     "date": "2025-05-29",
+     "instrument": "Decreto 366/2025 (DNU-2025-366-APN-PTE), art. 2 (Boletín Oficial 29/5/2025)",
+     "kind": "amended",
+     "passage": "“ARTÍCULO 7°.- Los extranjeros tendrán derecho, aun cuando su condición migratoria fuera irregular, a ser admitidos como alumnos en un establecimiento educativo inicial, primario o secundario, ya sea público o privado; nacional, provincial o municipal, para lo cual su situación migratoria no podrá ser causa de discriminación alguna. Las autoridades de los establecimientos educativos deberán brindar orientación y asesoramiento respecto de los trámites correspondientes a los efectos de subsanar la irregularidad migratoria.” (vigente desde el 29/5/2025)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "what_changed": "In 2023, Ley 25.871 art. 7 guaranteed that irregular migrants could be admitted as students in initial, primary, secondary, tertiary and university establishments ('En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo ... primario, secundario, terciario o universitario' – preamble of the decree). The 2025 decree substituted the text, which now guarantees access only to primary/initial and secondary levels ('inicial, primario o secundario'). Primary education remains fully guaranteed to irregular migrants, so the protection behind the indicator is unchanged."
+    },
+    {
+     "article": "Ley 26.206, art. 143 (reemplazado por art. 36 del DNU 366/2025)",
+     "date": "2025-05-29",
+     "instrument": "Decreto 366/2025, art. 36 (Boletín Oficial 29/5/2025)",
+     "kind": "amended",
+     "passage": "“ARTÍCULO 143.- El ESTADO NACIONAL, las Provincias y la CIUDAD AUTÓNOMA DE BUENOS AIRES deberán garantizar a las personas migrantes sin Documento Nacional de Identidad (D.N.I.), el acceso y las condiciones para la permanencia en los niveles inicial, primario y secundario del sistema educativo, mediante la presentación de documentos emanados de su país de origen, conforme lo establecido por el artículo 7° de la Ley de Migraciones N° 25.871 y sus modificaciones”.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Article 143 of the National Education Act was reworded so that migrants without a DNI are guaranteed access and conditions for permanence in initial/primary/secondary levels ('mediante la presentación de documentos emanados de su país de origen'), dropping the prior 'egreso' (school completion) language. Primary/secondary access and free, non-discriminatory provision for migrant children is preserved."
+    }
+   ],
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "2023: universal and free primary education applies to migrant children; documented practice is positive but not flawless - a 2024 CAREF report on access for migrant children (La niñez migrante en Argentina, Informe Nº 3) records barriers such as documentation (DNI, birth certificates) and administrative steps, with legal access broad but unevenly applied. The starting MRD coding rated 'Usually; Effectively Always'. 2026: the 2025 decree preserves primary/secondary access (initial, primario, secundario) and leaves art. 4 of Ley 26.206 (equal, gratuitous, equitable education for all inhabitants) unchanged and art. 7 (initial/primary/secondary) intact. No documented regression in practice for primary education; the new charges relate to university/tertiary education and health, not primary. Rating kept at Usually for both dates; evidence base is thinner for the 2026 side (the caref report is 2024), so confidence is medium.",
+   "notes": "The MRD starting answer ('Yes (including irregular migrants)'; Usually; Effectively Always) is not itself wrong for primary education: art. 7 continues to guarantee admission of irregular migrants to (initial) primary and secondary schools on 1 Jan 2026. Note that the starting citation's quote of Art. 7 (full equal access incl. tertiary and university) is out of date since 29 May 2025: tertiary/university access was removed and now only initial/primary/secondary levels are guaranteed. Art. 4 of Ley 26.206 ('El Estado nacional, las provincias y la Ciudad Autónoma de Buenos Aires ... de proveer una educación integral, permanente y de calidad para todos los habitantes de la Nación, garantizando la igualdad, la gratuidad y la equidad ...'), art. 14 of the Constitución Nacional and art. 13 of the ICERD were not changed in the window. Practice evidence documented: CAREF 2024 (law-plus-barriers, covers migrant children incl. irregular). No practice source for 2026 was read; implementation for 2026 is inferred from the unchanged law, not from fresh practice evidence.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "period": "before_2023",
+     "shows": "practice",
+     "title": "El acceso a la educación de niños, niñas y adolescentes migrantes (Informe Nº 3, CAREF, 2024) – La niñez migrante en Argentina",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf",
+     "year": 2024,
+     "groups": [
+      "all_migrants",
+      "irregular_migrants"
+     ]
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Ley 25.871, art. 6 (acceso igualitario de los inmigrantes en todas las jurisdicciones)",
+     "enacted": "2004",
+     "history_read": "version_history",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Ley 25.871, art. 7 (derecho a la educación para extranjeros, incl. irregulares)",
+     "enacted": "2004",
+     "history_read": "version_history",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Ley 26.206, art. 4 (educación integral, gratuita y equitativa para todos los habitantes)",
+     "enacted": "2006",
+     "history_read": "version_history",
+     "instrument": "Ley de Educación Nacional N° 26.206",
+     "status": "unchanged"
+    },
+    {
+     "article": "Constitución Nacional, art. 14 (enseñanza y aprendizaje)",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "instrument": "Constitución de la Nación Argentina",
+     "status": "unchanged"
+    },
+    {
+     "article": "ICERD, art. 13 (derecho a la educación)",
+     "enacted": "1976",
+     "history_read": "current_text_only",
+     "instrument": "International Covenant on Economic, Social and Cultural Rights",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 125,
+   "sources_opened": [
+    {
+     "title": "Texto actualizado Ley 25.871 (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Annexo de Ley 25.871 (InfoLeg)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    },
+    {
+     "title": "Decreto 366/2025 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Decreto 366/2025, art. 36 contra art. 143 de Ley 26.206 (ABC-Penal)",
+     "url": "https://www.abcpenal.com/inicio/judiciales/decreto-366-2025-migraciones"
+    },
+    {
+     "title": "Normas que modifican Ley 26.206 (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26206-123542/normas-modifican"
+    },
+    {
+     "title": "Decreto 366/2025 art. 2 y 36 (Diario Normativo, búsqueda)",
+     "url": "https://www.cta.org.ar/IMG/pdf/decreto_366-2025.pdf"
+    },
+    {
+     "title": "CAREF, El acceso a la educación de niños, niñas y adolescentes migrantes (2024)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf"
+    }
+   ],
+   "sourcing_note": "The 2023 version of art. 6/7 of Ley 25.871 was reconstructed from the decree's preamble (which quotes the old art. 7 verbatim and describes what was substituted) plus the current consolidated text with its substitution notes; the decree and the consolidated entries were read directly. The preamble's quote of the pre-2025 text is the source for what the 2023 wording was; the current text is verified. The CAREF 2024 PDF could not be parsed (pdftotext unavailable); its existence and title come from search results, so its content is second-hand only. Constitución art. 14 and ICERD art. 13 were not re-read in full.",
+   "starting_answer_concern": "The starting answer's quote of Art. 7 of Ley 25.871 ('full equal access to all educational institutions ... primary, secondary, tertiary, and university', i.e., including tertiary levels) is out of date: since 29 May 2025 the article guarantees access only at the initial/primary/secondary levels (with a note requiring schools to assist irregular migrants with regularization). For primary education the starting answer is unchanged and still holds."
+  }
+ },
+ "meta": {
+  "turns": 19,
+  "calls": 21,
+  "searches": 11,
+  "reads": 10,
+  "out_tokens": 7518,
+  "peak_context": 31185,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 225
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=123542",
+   "find": "Artículo 4 | afectaciones | modificaciones"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "Artículo 7 | Artículo 6 | afectaciones"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 6 | ARTICULO 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTICULO 6 | ARTICULO 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTICULO 1 | ARTICULO 2"
+  },
+  {
+   "url": "https://www.refworld.org/sites/default/files/2025-06/15143.pdf",
+   "find": "ARTÍCULO 4 | ARTICULO 4 | 26.206"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 36 | ARTÍCULO 35 | ARTÍCULO 34 | ARTÍCULO 33 | ARTÍCULO 30"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 36"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26206-123542/normas-modifican",
+   "find": "Decreto 366"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2024/08/01-El-acceso-a-la-educacion-de-ninos-ninas-y-adolescentes-migrantes_24jun-1.pdf",
+   "find": "acceso | escolarización | obstáculos | gratuit"
+  }
+ ],
+ "searches": [
+  "Ley 26.206 Educación Nacional artículo 4 texto actualizado InfoLEG",
+  "Ley 25.871 artículo 7 educación texto actualizado",
+  "Ley 25.871 artículo 7 \"educativo\" original 2004 texto",
+  "Decreto 366/2025 \"Artículo 1\" \"Artículo 7\" Ley 25.871 educación extranjeros",
+  "Decreto 366/2025 \"26.206\" modificación ley educación nacional",
+  "Decreto 366/2025 \"artículo 143\" \"26.206\" sustituye",
+  "\"artículo 143\" \"26.206\" migrantes D.N.I. garantizaba",
+  "Ley 26.206 modificada 2024 2025 artículo 4",
+  "Argentina migrant children enrollment primary school 2024 2025 UNESCO",
+  "Decreto 366/2025 educación migrantes hijos escolarización",
+  "Argentina migrante niños escuela gratuito reporte 2024 UNHCR 2023"
+ ]
+}

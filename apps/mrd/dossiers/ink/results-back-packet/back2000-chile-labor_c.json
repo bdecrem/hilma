@@ -1,0 +1,152 @@
+{
+ "name": "back2000-chile-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always",
+     "basis": "The migration regime in force was Decreto Ley 1.094 (1975). It sets out the work-contract visa in arts. 22-26 and says nothing about social security. Migrants holding work permits came under the general social security laws, which apply to everyone; I did not read those laws for this date. No event read in the packet makes this date differ from the 2020 starting answer. I have no practice evidence for this period, so the implementation rating carries over from the starting answer."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always",
+     "basis": "The framework was the same as in 2000: DL 1.094 in the version in force from 31 May 2002 to 14 April 2010, with the general social security laws. No amendment touching migrants' social security appears in DL 1.094's version table. I have no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always",
+     "basis": "DL 1.094 was unchanged on this point. Ley 20.430 amended it on 15 April 2010 (refugee provisions) and Ley 20.507 on 8 April 2011, and the page text links neither to social security. I have no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Equal access to all types of social security protections after some period of time",
+     "implementation": "Effectively Always",
+     "basis": "The DL 1.094 version in force from 8 April 2011 to 11 February 2022 has no social security rule for migrants. The 24-month residence condition in Ley 21.325 art. 16 came into force only on 12 February 2022. The researcher names studies from about 2015-2018 (Minsal 2018, Superintendencia de Pensiones 2017) but did not read them, so I rely on no practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2022-02-12",
+     "instrument": "Ley 21.325 de Migración y Extranjería (published 20 April 2021)",
+     "article": "Art. 16",
+     "kind": "new_instrument",
+     "what_changed": "Art. 16 gives foreigners social security 'en igualdad de condiciones que los nacionales'. It limits non-contributory, fully state-funded cash benefits to Residents who have 'permanecido en Chile... por un período mínimo de veinticuatro meses'. It came after 1 January 2020, so it changes none of the dates coded here and cannot be the basis of the 2020 answer.",
+     "relied_on": [
+      "E4",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2011-04-08",
+     "instrument": "Decreto Ley 1.094 (as amended by Ley 20.507)",
+     "article": "Arts. 22-26 (residente sujeto a contrato)",
+     "kind": "amended",
+     "what_changed": "The version table lists amendments by Ley 20.430 (2010) and Ley 20.507 (2011). The work-visa articles I read (arts. 23-25, 2011-2022 version) still contain no social security rule, so these amendments do not touch the indicator.",
+     "relied_on": [
+      "E3",
+      "P7",
+      "P9"
+     ]
+    }
+   ],
+   "reason": "The MRD's 2020 answer quotes Ley 21.325 art. 16, which took effect only in February 2022. On 1 January 2020 the answer must therefore rest on DL 1.094, which is silent on social security, and on the general social security laws, which apply to everyone. Whatever waiting period supports 'after some period of time' would have to come from residence requirements in particular benefit laws (for example the solidarity pillar), and none of that is in the packet. I am keeping the starting answer as it stands; whether it is correct for 2020 is a separate question I cannot settle from the packet. Between 2000 and 2020 no amendment I read changed the treatment of migrant workers, so all dates are unchanged.",
+   "packet": "thin",
+   "missing": "I would need the texts in force in 2000-2020 of: DL 3.500 (1980) art. 1 and following; Ley 20.255 (2008) and its predecessor DL 869 (1975) on residence requirements for non-contributory pensions; and Ley 18.156 (exemption for foreign technicians). I would also need the Superintendencia de Pensiones 2017 and Minsal 2018 practice reports, plus any INDH or UN treaty-body findings on migrants' access to pensions in 2000-2015.",
+   "confidence": "low"
+  },
+  "q111": {
+   "question_id": 111,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always",
+     "basis": "Ley 19.728 (Seguro de Cesantía) did not exist yet; it was published on 14 May 2001. Unemployment protection then consisted of the state unemployment subsidy (subsidio de cesantía, DFL 150 of 1981) and the Código del Trabajo's severance pay. Neither, as far as I know, distinguishes by nationality, but I did not read either text in the packet. I have no practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always",
+     "basis": "Ley 19.728's original text was in force from 14 May 2001 to 2 September 2008. Art. 1 sets up the insurance 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', and Art. 2 makes membership automatic for dependent workers, with no nationality or residence condition. I have no practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always",
+     "basis": "Ley 20.288 (2008), Ley 20.328 (30 January 2009) and Ley 20.351 (2009) amended Ley 19.728. The text shown covers contribution ceilings and procedure; none of it adds a nationality condition. I have no practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, immediate equal access to all types of unemployment benefits",
+     "implementation": "Effectively Always",
+     "basis": "Ley 19.728 was further amended by Leyes 20.530, 20.552, 20.595 and 20.720, and by Ley 20.829 in April 2015. None of the text shown restricts the protected persons by nationality. I have no practice evidence for this period."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2001-05-14",
+     "instrument": "Ley 19.728, Establece un Seguro de Desempleo",
+     "article": "Arts. 1-2",
+     "kind": "new_instrument",
+     "what_changed": "It created a compulsory unemployment insurance 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', with automatic membership on starting work. It has no nationality condition, so it replaced or added to the earlier unemployment benefits without changing migrants' equal access.",
+     "relied_on": [
+      "E1",
+      "P8"
+     ]
+    },
+    {
+     "date": "2009-01-30",
+     "instrument": "Ley 20.328",
+     "article": "Ley 19.728 arts. 2, 5, 6",
+     "kind": "amended",
+     "what_changed": "It adjusted coverage exclusions and the contribution ceiling (90 UF, indexed). This is a parameter change and does not touch nationality. The later amendments to 2016 (Leyes 20.351, 20.530, 20.552, 20.595, 20.720, 20.829, 20.956) appear only in the version table and have no shown content bearing on migrants.",
+     "relied_on": [
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9",
+      "E10",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "The decisive words are in Ley 19.728 art. 1, 'en favor de los trabajadores dependientes regidos por el Código del Trabajo', together with art. 2's automatic membership. Any dependent worker, foreign or Chilean, is covered on the same terms. Ley 21.325 arts. 13-14, which the MRD cites, took effect only in 2022; for 2000-2020, equality rests on Ley 19.728 and on the Código del Trabajo applying regardless of nationality. One possible concern with the starting answer: DL 1.094 art. 25 makes the end of the work contract a ground for the lapse ('caducidad') of the work-contract visa, which may undercut unemployed migrants' access in practice. Before May 2001 the answer depends on the subsidio de cesantía (DFL 150/1981), which I did not read.",
+   "packet": "thin",
+   "missing": "I would need the text of DFL 150 (1981) on the subsidio de cesantía as in force in 2000, and the original Ley 19.728 transitory articles giving when the insurance began operating. I would also need practice evidence on migrants' affiliation to and payouts from the AFC (Superintendencia de Pensiones, Dirección del Trabajo, INDH) for 2002-2015.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 53,
+  "out_tokens": 5942,
+  "tokens": {
+   "input": 1242,
+   "output": 5942,
+   "cache_read": 59280,
+   "cache_write": 64919
+  },
+  "cost_usd": 0.6438
+ },
+ "opened": [],
+ "searches": []
+}

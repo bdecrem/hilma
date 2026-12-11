@@ -1,0 +1,557 @@
+{
+ "name": "forward-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2023": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325 (Migración y Extranjería), Art. 88",
+     "article": "88",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325, Art. 89",
+     "article": "89",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 21.325, Art. 90",
+     "article": "90",
+     "enacted": "2021-04-20",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-10-19",
+     "instrument": "Servicio Nacional de Migraciones (SERMIG) (practice; no instrument)",
+     "article": "88, 89, 90",
+     "kind": "practice",
+     "passage": "¿Qué se sabe de las seis personas detenidas el 18 de octubre? Según la información difundida por SERMIG y recogida por distintos medios, cinco de las seis personas detenidas contaban con residencia definitiva: tres ciudadanos peruanos y dos ciudadanos haitianos.",
+     "url": "https://www.infomigra.org/sermig-expulsion-extranjeros-manifestaciones-conmemoracion-18-octubre/",
+     "what_changed": "Documented practice (not a law change): in October 2026 SERMIG publicly initiated revocation of residence for six people detained during commemorations of 18-O/October events, citing criminal-case-related causes, showing that arts. 88-90 are actually applied. No amendment to arts. 88-90 occurred between 1 Jan 2023 and 1 Jan 2026."
+    }
+   ],
+   "implementation_then_now": "As of 1 Jan 2023 there is no documented practice applying arts. 88-90 in the stated bases; the MRD's own starting rating is 'Does Not Apply'. As of 1 Jan 2026, SERMIG is actively recounting/revocating residences on the statutory bases (e.g., the 18-O revocations announced in October 2026, citing art. 89 and facultative revocation of art. 90). No evidence specific to migrants convicted of criminal offenses was found; rating stays 'Does Not Apply' with low confidence.",
+   "practice_sources": [
+    {
+     "title": "SERMIG y expulsión de extranjeros detenidos durante conmemoración del 18-O: ¿qué dice la ley? (Infomigra, 2026)",
+     "url": "https://www.infomigra.org/sermig-expulsion-extranjeros-manifestaciones-conmemoracion-18-octubre/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Arts. 88-90 were verified in the consolidated text (Ley 21.325, unchanged in the window). Ley 21.816 (02-JUN-2026) added a numeral 6 to art. 88 but is after the window. Art. 90 text (current) shows numeral 4 as 'No paguen las multas por infracciones graves impuestas por el Servicio'; a pre-2024 reading of arts. 88-90 was not directly read. No convictions-specific implementation evidence was found.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (LeyChile), Arts. 31-33 and 86-90",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&amp=&idParte=10221322"
+    },
+    {
+     "title": "SERMIG y expulsión de extranjeros detenidos durante conmemoración del 18-O (Infomigra)",
+     "url": "https://www.infomigra.org/sermig-expulsion-extranjeros-manifestaciones-conmemoracion-18-octubre/"
+    }
+   ],
+   "starting_answer_concern": "The cited answer overstates: arts. 88-90 cover Chilean criminal convictions (crimen o simple delito, pena not prescribed) for rejection/revocation (arts. 88-89, al. 1, via art. 32 N° 6) and facultative revocation for art. 33 prohibitions (recent convictions abroad, INTERPOL records) and for not paying grave administrative fines (art. 90 numeral 4) — minor administrative offenses do not trigger loss of status. Keeping the starting answer as instructed. Also, the starting implementation rating 'Does Not Apply' is improbable: arts. 89-90 assert an actual mechanism, and 2026 practice shows it being used.",
+   "confidence": "medium",
+   "notes": "Ley 21.816 (02-JUN-2026) amended art. 88 (numeral 6, Registro de Pasajeros Infractores) — after 1 Jan 2026, so not counted."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Ley 20.430, Art. 4 (No Devolución)",
+     "article": "4",
+     "enacted": "2010-04-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655 (20-FEB-2024), art. 1 N° 1",
+     "article": "art. 2 Ley 20.430 (inserción final)",
+     "kind": "amended",
+     "passage": "Solo tendrán derecho a que se les reconozca la calidad de refugiado de conformidad con los numerales 1 y 2 quienes lleguen directamente desde el territorio en que su vida o libertad esté amenazada.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "To limit recognition, Ley 21.655 narrowed the refugee definition: only those arriving 'directly' (third-country stay ≤ 60 days, extendable by the Subsecretary of the Interior) qualify under numerals 1 and 2 of art. 2. Art. 4 (No Devolución) is untouched."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 3(a)-(b)",
+     "article": "art. 6 Ley 20.430",
+     "kind": "amended",
+     "passage": "En el artículo 6º: a) Reemplázase, en el inciso primero, su denominación \"No Sanción por Ingreso Clandestino y Residencia Irregular.\", por la siguiente: \"Refugio y Residencia Irregular.\". b) Suprímese el inciso segundo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "The 'non-sanction for clandestine entry and irregular residence' clause was repealed (inciso 2 suppressed), so solicitantes are now reachable by the sanction regime for irregular status. Art. 4 (No Devolución) still applies to solicítantes."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 4-5",
+     "article": "art. 26 and new art. 28 bis Ley 20.430",
+     "kind": "amended",
+     "passage": "La solicitud de reconocimiento deberá ser presentada en el plazo de siete días hábiles, contado desde el ingreso del solicitante al territorio nacional.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "A seven-day deadline for filing requests and a new initial admissibility stage (max 90 working days) that screens out 'manifestly unfounded' claims; unresolved/inadmissible claims trigger expulsion procedures. Art. 4 (no devolución) still applies during the stage."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 2 (modificación de art. 131 de Ley 21.325)",
+     "article": "art. 131 Ley 21.325",
+     "kind": "amended",
+     "passage": "A) Reemplázase la expresión \"intentando ingresar\" por \"intentando ingresar o habiendo ingresado\"... d) Reemplázase la expresión \"seis meses\" por \"un año\".",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Immediate reconducción was widened (those who have entered anywhere up to 10 km from the land border or in the territorial sea), intensifying border return; the refugee-protection carve-out in art. 4 Ley 20.430 still applies to solicítantes and refugiados."
+    },
+    {
+     "date": "2024-08-21",
+     "instrument": "Resolución exenta N° 14.440 (SERMIG / Interior), protocolo reconducción",
+     "article": "arts. 131-136 Ley 21.325; art. 5 Resolución",
+     "kind": "practice",
+     "passage": "El extranjero que se encuentre en la frontera en situación de ser reconducido o reembarcado tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida, a ser informado del procedimiento... y a ser asistido por un intérprete.",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21",
+     "what_changed": "New operational protocol: every person to be reconducted is heard before execution, informed of resources, and victims of trafficking/kidnapping or potential dangers are not returned; text derogated 21-AGO-2026 (after the window)."
+    },
+    {
+     "date": "2026-06-20",
+     "instrument": "Datos abiertos SERMIG (infomigra, 20 Jun 2026)",
+     "article": "art. 26, 28 bis Ley 20.430",
+     "kind": "practice",
+     "passage": "el año 2025 sólo el 9.7% de las solicitudes de refugio presentadas lograron ser admitidas a procedimiento para ser formalizadas, es decir, 556 de un total de 5.707 solicitudes",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+     "what_changed": "Documented decline in admissibility: only 9.7% of requests admitted to procedure in 2025 (556/5,707; 163 recognitions, 7.7% inadmissible-in-fundado, 82.5% desisted); contrast with 2024 (12,844 solicitudes). Implementation of refoulement-adjacent protections weakened."
+    }
+   ],
+   "implementation_then_now": "Starting rating (MRD coding): Does Not Apply. On 1 Jan 2023 there was no documented evidence of a torture-risk refoulement breach; arts. 3 and 4 Ley 20.430 (No Devolución) provide a ban covering both solicítantes and refugiados. On 1 Jan 2026 practice has not documented any systematic refoulement of torture-risk asylum seekers in the sampled sources, though the 2024+ admissibility stage narrows access (2025: 9.7% admitted, 1.9% accepted) and reconducción numbers rose sharply (5,057 in 2025 vs 4,235 in 2024). Confidence is low both years: the evidence base is law + reports rather than case law on torture risk.",
+   "practice_sources": [
+    {
+     "title": "Reconducción de personas extranjeras en Chile: Análisis de su aplicación (SciELO, 2025)",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "2025: el año con menos solicitudes de refugio admitidas a procedimiento (Infomigra, 20 Jun 2026)",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Arts. 3-4 Ley 20.430: current text read; Ley 21.655 (20-FEB-2024) amended arts. 2,3,6,26,28-bis,32,33 only (not art. 4). Pre-2024 text reconstructed from the amending act. Art. 4 unchanged in the window — UNHCR-style torture prong unchanged.",
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 (LeyChile) arts. 2-6",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Resolución exenta 14.440 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21"
+    },
+    {
+     "title": "SciELO - Reconducción en Chile: Análisis",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es"
+    },
+    {
+     "title": "Infomigra - 2025, menos solicitudes admitidas",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer 'No' is not supported by art. 4 Ley 20.430 as it stands in 2023 and 2026: it bars expulsion/return (including border rejection) for solicítantes and refugiados to any country 'donde su vida o libertad personal peligren', including where 'existieren razones fundadas para creer que podría ser sometida a tortura'. A torture-risk refoulement ban clearly exists; the answer should arguably be Yes. Kept per instructions.",
+   "confidence": "medium",
+   "notes": "Art. 4 text unchanged between 1 Jan 2023 and 1 Jan 2026; the 2024/2026 amendments and protocol target recognition/admissibility and the border, not the torture prong of art. 4."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "Yes",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley 20.430, Art. 2",
+     "article": "2",
+     "enacted": "2010-04-15",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 20.430, Art. 4 (No Devolución)",
+     "article": "4",
+     "enacted": "2010-04-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 1",
+     "article": "art. 2 Ley 20.430",
+     "kind": "amended",
+     "passage": "Solo tendrán derecho a que se les reconozca la calidad de refugiado de conformidad con los numerales 1 y 2 quienes lleguen directamente desde el territorio en que su vida o libertad esté amenazada.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Recognition narrowed to those 'arriving directly' (third-country stay ≤ 60 days, extendable) under numerals 1 and 2. The No Devolución principle in art. 4 still protects solicítantes regardless of recognition."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 4-5",
+     "article": "art. 26 and new art. 28 bis Ley 20.430",
+     "kind": "amended",
+     "passage": "La solicitud de reconocimiento deberá ser presentada en el plazo de siete días hábiles, contado desde el ingreso del solicitante al territorio nacional.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Deadline for filing (7 working days); new 90-working-day initial admissibility stage, inadmissibility for 'manifestly unfounded' claims, and 5-year ban on re-filing."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 2 (art. 131 Ley 21.325)",
+     "article": "art. 131 Ley 21.325",
+     "kind": "amended",
+     "passage": "A) Reemplázase la expresión \"intentando ingresar\" por \"intentando ingresar o habiendo ingresado\"...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Immediate reconducción extended to those who already entered (up to 10 km from border / in territorial sea); the refugee carve-out in art. 4 still applies."
+    },
+    {
+     "date": "2024-08-21",
+     "instrument": "Resolución exenta 14.440, protocolo reconducción",
+     "article": "protocolo de reconducción",
+     "kind": "practice",
+     "passage": "El extranjero que se encuentre en la frontera ... tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida, a ser informado del procedimiento... y a ser asistido por un intérprete.",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21",
+     "what_changed": "New operational hearing duty and safeguards (trafficking victims not returned; informed of resources). Text derogated 21-AGO-2026 (after window)."
+    },
+    {
+     "date": "2026-06-20",
+     "instrument": "Datos abiertos SERMIG (infomigra, 20 Jun 2026)",
+     "article": "arts. 26, 28 bis Ley 20.430",
+     "kind": "practice",
+     "passage": "el año 2025 sólo el 9.7% de las solicitudes de refugio presentadas lograron ser admitidas a procedimiento... 163 refugios reconocidos... 987 rechazadas.",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+     "what_changed": "Documented implementation shift: 2025 saw only 9.7% admissibility (556/5,707) and 163 recognitions (1.9%); contrast with 2024 (~12,844 requests)."
+    }
+   ],
+   "implementation_then_now": "2023: recognized refugees and (mostly) solicítantes were generally protected; MRD codified 'Usually; Rarely' (Usually for recognized refugees, Rarely for applicants) — I code it as Sometimes; Usually. 2026: the admissibility stage and deadlines implemented in 2024 cut access sharply; SERMIG data show only 9.7% of requests admitted in 2025 and 163 recognitions, forcing more applicants into irregular status — implementation falls to Rarely; Sometimes. Same ban, materially weaker implementation. Confidence medium.",
+   "practice_sources": [
+    {
+     "title": "Datos abiertos / Infomigra (20 Jun 2026): 2025, menos solicitudes de refugio admitidas a procedimiento",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "SciELO (2025): Reconducción en Chile - Análisis",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 4 Ley 20.430 text read in the consolidated version; no Ley 21.655 marker, and Ley 21.655 lists arts. 2,3,6,26,28bis,32,33 as amended — art. 4 untouched. Pre-2024 text (esp. art. 2) reconstructed from the amending act.",
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 (LeyChile) arts. 2-6",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Resolución 14.440 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21"
+    },
+    {
+     "title": "Infomigra - 2025 solicitudes admitidas",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/"
+    },
+    {
+     "title": "SciELO (2025) Reconducción analysis",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es"
+    }
+   ],
+   "starting_answer_concern": "Starting answer 'Yes' is consistent with art. 2(1) and art. 4 Ley 20.430. Starting implementation rating 'Usually; Rarely' is not a valid MRD option — treated as Usually (recognized refugees) vs Rarely (applicants). Note that the 2024 admissibility stage makes the 'Rarely' part of the MRD rating the dominant pole in 2026.",
+   "confidence": "medium",
+   "notes": "Art. 2 narrowing (direct-arrival) does not reduce the refoulement ban in art. 4, which applies to solicítantes. Resolution 14.440 derogated 21-AGO-2026 (after window)."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2023": "No",
+   "implementation_2023": "Does Not Apply",
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "provisions": [
+    {
+     "instrument": "Ley 20.430, Art. 2",
+     "article": "2",
+     "enacted": "2010-04-15",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley 20.430, Art. 4 (No Devolución)",
+     "article": "4",
+     "enacted": "2010-04-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 1",
+     "article": "art. 2 Ley 20.430",
+     "kind": "amended",
+     "passage": "Solo tendrán derecho a que se les reconozca la calidad de refugiado de conformidad con los numerales 1 y 2 quienes lleguen directamente desde el territorio en que su vida o libertad esté amenazada.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Recognition narrowed to those arriving 'directly' under numerals 1 and 2 — i.e., the 'violence, threats to life/security/freedom' prong (numeral 2) now applies only to directly-arriving claimants. Art. 4 is untouched."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 3(a)-(b)",
+     "article": "art. 6 Ley 20.430",
+     "kind": "amended",
+     "passage": "En el artículo 6º: a) Reemplázase ... \"No Sanción por Ingreso Clandestino y Residencia Irregular.\", por la siguiente: \"Refugio y Residencia Irregular.\". b) Suprímese el inciso segundo.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "The non-sanction clause for irregular entry is repealed; this is not a change to any life/fundamental-rights refoulement prong."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 1 N° 4-5",
+     "article": "art. 26 and new art. 28 bis Ley 20.430",
+     "kind": "amended",
+     "passage": "La solicitud de reconocimiento deberá ser presentada en el plazo de siete días hábiles, contado desde el ingreso del solicitante al territorio nacional.",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "7-day deadline; admissibility stage. Declined/unfounded claims proceed to expulsion once firm — the fundamental-rights protection of art. 4 still applies during the stage."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655, art. 2 (art. 131 Ley 21.325)",
+     "article": "art. 131 Ley 21.325",
+     "kind": "amended",
+     "passage": "A) Reemplázase la expresión \"intentando ingresar\" por \"intentando ingresar o habiendo ingresado\"...",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Immediate reconducción widened; no fundamental-rights carve-out in art. 131 (art. 4 Ley 20.430 still applies to solicítantes)."
+    },
+    {
+     "date": "2024-08-21",
+     "instrument": "Resolución exenta 14.440, protocolo reconducción",
+     "article": "protocolo",
+     "kind": "practice",
+     "passage": "El extranjero que se encuentre en la frontera en situación de ser reconducido o reembarcado tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida...",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21",
+     "what_changed": "Hearing duty and safeguards on reconducción; text derogated 21-AGO-2026 (after window)."
+    },
+    {
+     "date": "2026-06-20",
+     "instrument": "Datos abiertos SERMIG (infomigra, 20 Jun 2026)",
+     "article": "art. 28 bis Ley 20.430",
+     "kind": "practice",
+     "passage": "el año 2025 sólo el 9.7% de las solicitudes de refugio presentadas lograron ser admitidas a procedimiento para ser formalizadas...",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+     "what_changed": "Documented implementation shift: 9.7% admitted in 2025 — fewer applicants reach a decision on the merits."
+    }
+   ],
+   "implementation_then_now": "Starting rating: Does Not Apply. 2023: no documented breach referencing life/fundamental-rights risk in the sources read; arts. 2(2) and 4 Ley 20.430 exist as written. 2026: the admissibility stage and widened reconducción (Ley 21.655) narrow access and the 2025 data show only 9.7% admitted and 1.9% accepted, but no documented return to risk of a serious deprivation was found for solicítantes. Confidence low.",
+   "practice_sources": [
+    {
+     "title": "SciELO (2025): Reconducción en Chile - Análisis",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Infomigra (20 Jun 2026): 2025 solicitudes admitidas",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Arts. 2-4 Ley 20.430: current text read; Ley 21.655 (20-FEB-2024) lists arts. 2,3,6,26,28bis,32,33 as amended — art. 4 untouched. Art. 2's pre-2024 text reconstructed from the amending act.",
+   "sources_opened": [
+    {
+     "title": "Ley 20.430 (LeyChile) arts. 2-6",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435"
+    },
+    {
+     "title": "Ley 21.655 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0"
+    },
+    {
+     "title": "Resolución 14.440 (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21"
+    },
+    {
+     "title": "Infomigra - 2025 solicitudes admitidas",
+     "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/"
+    },
+    {
+     "title": "SciELO (2025) Reconducción analysis",
+     "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es"
+    }
+   ],
+   "starting_answer_concern": "Starting answer 'No' is not supported by the text: art. 4 Ley 20.430 bars return/entry proscription to any country where 'su vida o libertad personal peligren' (and where there are 'razones fundadas para creer' torture/cruel, inhumane or degrading treatment), and art. 2(2) covers persons who fled violence where life, security or freedom are threatened. A fundamental-rights refoulement ban exists for solicítantes and refugiados. Kept per instructions — arguably should be Yes.",
+   "confidence": "medium",
+   "notes": "Art. 2 now limits recognition for numeral 2 (violence/threats) to directly-arriving claimants, narrowing recognition but not the art. 4 ban, which still covers all solicítantes."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 33,
+  "searches": 14,
+  "reads": 19,
+  "out_tokens": 31474,
+  "peak_context": 57308,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 490
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "Artículo 2 | Artículo 4"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idProyLeg=0",
+   "find": "no devolución | Artículo 2"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "Artículo 4 | Artículo 2°"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "Aquellos solicitantes de la condición de refugiado que no hubieran | Artículo 3°"
+  },
+  {
+   "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 88.- | Artículo 89.- | Artículo 90.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&amp=&idParte=10221322",
+   "find": "Artículo 88 | Artículo 89 | Artículo 90"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&amp=&idParte=10221322",
+   "find": "Artículo 32.- | Artículo 33.-"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=Diferido",
+   "find": "Versiones | afectaciones"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+   "find": "no sanción por ingreso"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 1 | Artículo 2"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo 2º.- Introdúcense | 131"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+   "find": "reconducción | no devolución | refugiados | art. 4"
+  },
+  {
+   "url": "https://www.infomigra.org/sermig-expulsion-extranjeros-manifestaciones-conmemoracion-18-octubre/",
+   "find": "artículo 88 | artículo 90 | artículo 89 | condena"
+  },
+  {
+   "url": "https://www.infomigra.org/2025-el-ano-con-menos-solicitudes-de-refugio-admitidas-a-procedimiento-en-los-ultimos-6-anos-en-chile/",
+   "find": "2025 | 9.7% | inadmisibilidad | rechazo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1206019&idVersion=2024-08-21",
+   "find": "ser oído | reconducción"
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile art. 88 89 90 sanciones residencia condena extranjeros",
+  "Ley 20.430 Chile refugiados artículo 4 no devolución refoulement",
+  "Ley 21.325 Chile \"Artículo 90\" revocación permiso residencia condena",
+  "Ley 21.325 artículo 88 artículo 89 artículo 90 modificación 2024 2025",
+  "Ley 21.732 antiterrorista modifica Ley 21.325 expulsión",
+  "Ley 20.430 artículo 4 pre 2024 \"no se sancionará\" solicitante ingreso ilegal",
+  "Ley 21.655 art. 1 modifica artículo 2 artículo 3 artículo 4 Ley 20.430",
+  "Chile reconducción migrantes 2024 2025 refoulement refugiados práctica",
+  "Chile SERMIG revocación residencia extranjeros condenados 2024",
+  "Chile ley 21.655 etapa inadmisibilidad refugio 2024 2025 práctica refugiados expulsados",
+  "SERMIG revocación residencia condena extranjeros expulsión aplicar art. 89",
+  "\"artículo 88\" OR \"artículo 89\" OR \"artículo 90\" \"21.325\" 2024 OR 2025",
+  "Chile solicitantes refugio 2025 cifras reconocimiento inadmisibilidad SERMIG",
+  "Chile 2023 solicitudes refugio SERMIG estadísticas reconocimiento"
+ ]
+}

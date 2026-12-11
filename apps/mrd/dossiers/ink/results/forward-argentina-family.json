@@ -1,0 +1,438 @@
+{
+ "name": "forward-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 3(E)",
+     "enacted": "2004-07-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 10",
+     "enacted": "2004-07-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22(B)",
+     "enacted": "2010-05-03",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 23(N)",
+     "enacted": "2010-05-03",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 26.202",
+     "article": "Art. 44",
+     "enacted": "2006-10-12",
+     "history_read": "not_found",
+     "status": "could_not_establish"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 23 (inciso ñ) added by DNU 366/2025)",
+     "enacted": "2025-05-29",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 22",
+     "kind": "amended",
+     "what_changed": "Permanent residency now requires proof of sufficient economic means to subsist and no criminal antecedents that could justify rejection (before: only that the migrant sought settlement). Family reunification for permanent residence (art. 22(b) Decreto 616/2010) is therefore filtered through the same economic-means requirement.",
+     "passage": "ARTÍCULO 22.- Se considerará ‘residente permanente’ a todo extranjero que, con el propósito de establecerse definitivamente en el país, obtenga de la DIRECCIÓN NACIONAL DE MIGRACIONES una admisión en tal carácter. Al tramitar el pedido de residencia, el interesado deberá acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales…",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 23 (inciso ñ))",
+     "kind": "amended",
+     "what_changed": "Adds a new temporary residency category 'Reunificación familiar': spouse, parent or child of an Argentine nativo/naturalized/option, or spouse/parent/unmarried minor child under 18 or older with capacities different from/dependent, of a permanent or temporary resident — max 3 years.",
+     "passage": "ñ) Reunificación familiar: ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; o ser cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario, con autorización para permanecer en el país por un máximo de TRES (3) años…",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 29",
+     "kind": "amended",
+     "what_changed": "The family reunification exception (to the impediments to entry/stay) now requires proof 'en forma fehaciente' of convivencia, interés afectivo y económico of the family group; mere perturbation of family relations from lawful admission/expulsion is insufficient.",
+     "passage": "Cuando en los términos del párrafo precedente se invoque el derecho a la reunificación familiar, deberá acreditarse en forma fehaciente la convivencia, interés afectivo y económico del grupo familiar. La mera perturbación de las relaciones familiares… no resultará suficiente…",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    }
+   ],
+   "implementation_then_now": "In 2023 the MRD coded the avenues as Usually implemented; no contradictory practice evidence was found in the window (no documented pattern of failure). In 2026 the avenues persist (Art. 10 Ley 25.871 unchanged; Decreto 616/2010 Art. 22(B)/23(N) unchanged) but access is tighter: permanent-residency-based reunification now requires economic means (Law 25.871 art. 22, as amended by DNU 366/2025), and the new Art. 23 inciso ñ) creates a 3-year temporary 'Reunificación familiar' category. The official service page (2026) lists it as a verifiable procedure. No evidence of a categorical shift in outcomes; I keep Usually but flag the tighter conditions as a likely downward pressure, and note that the reporting gap on actual grant rates is unaddressed.",
+   "practice_sources": [
+    {
+     "title": "Obtener una residencia temporaria por reunificación familiar (Dirección Nacional de Migraciones)",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2023 text of Ley 25.871 art. 10 and Decreto 616/2010 Art. 22(B)/23(N) is unchanged over the window (DNU 366/2025 cites them as the baseline and does not amend them); the 2023 text of art. 74 was not read directly (only its 2026 replacement). Practice in the window relies on the official service description, not on published grant statistics.",
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "title": "DNU 366/2025 Boletín Oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Decreto 616/2010 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Decreto 616/2010 normas que modifican (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/normas-modifican"
+    },
+    {
+     "title": "Obtener una residencia temporaria por reunificación familiar (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar"
+    }
+   ],
+   "starting_answer_concern": "The starting answer ('Yes', Usually) is consistent with the law; its 2023 citation of Decreto 616/2010 arts. 22(B)/23(N) as the source of family reunification is largely right, but the operative 2026 avenue added by DNU 366/2025 (art. 23 inciso ñ)) was added in the window and is not reflected in the citation. The citation also omits that permanent-residency reunification is now filtered through the economic-means requirement (Law 25.871 art. 22), which is the substantive 2026 caveat.",
+   "confidence": "medium",
+   "notes": "Law 26.202 art. 44 was not read; treated as unchanged/not checked."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Sometimes; Usually",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 74",
+     "enacted": "2004-07-24",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 74",
+     "kind": "amended",
+     "what_changed": "Art. 74 (administrative and judicial review) was replaced with a version covering denial of admission/permanence, cancellation of residence, confiscation to abandon the country or expulsion, and fines/caucions; it preserves administrative review for some actos and judicial review after the administrative exhaust, but the judicial remedy is now limited to control of legality, due process of law and reasonableness (Art. 89 as amended).",
+     "passage": "ARTÍCULO 74.- Contra las decisiones de la DIRECCIÓN NACIONAL DE MIGRACIONES que revistan carácter de definitivas… procederá la revisión en sede administrativa y judicial, cuando: a) Se deniegue la admisión o la permanencia de un extranjero; b) Se cancele la autorización de residencia… c) Se conmine a un extranjero a hacer abandono del país o se decrete su expulsión; d) Se resuelva la aplicación de multas y cauciones o su ejecución.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 89",
+     "kind": "amended",
+     "what_changed": "The judicial remedy (Art. 76/77) is now limited to control of legality, due process and reasonableness of the challenged act — 'se limitarán al control de legalidad, debido proceso y de razonabilidad del acto motivo de impugnación'.",
+     "passage": "ARTÍCULO 89.- El recurso judicial previsto por los artículos 76 y 77 de la presente, como la consecuente intervención y decisión del órgano judicial competente para entender respecto de aquellos, se limitarán al control de legalidad, debido proceso y de razonabilidad del acto motivo de impugnación",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    }
+   ],
+   "implementation_then_now": "Implementation was rated 'Sometimes; Usually' in 2023 (MRD rating) and remains the same in 2026. No documented shift in the window; court practice is not systematically published for this remedy. No evidence contradicts the starting rating in 2023 or 2026.",
+   "practice_sources": [
+    {
+     "title": "DNU 366/2025 (Ley 25.871 art. 74 and 89)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2023 text of Art. 74 (and the 2023 text of Art. 89) was not read directly; the 2026 replacement is read from the official Boletín Oficial. Implementation carries the MRD's own 2023 rating without independent 2023/2026 practice evidence.",
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "title": "DNU 366/2025 Boletín Oficial",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    }
+   ],
+   "starting_answer_concern": "The starting answer overstates the scope of the remedy: as amended in the window, the judicial remedy reaches only administrative-legality control (Art. 89), not full review; the starting citation does not capture this and, more importantly, the 2023 text of art. 74 was not verified.",
+   "confidence": "medium",
+   "notes": "The 2023 text of art. 74 was not directly read — the protection is presumed continuous from the MRD coding ('Yes') on the strength that the protected category (refusal of entry/residence) is the same in the 2026 replacement."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 3(E)",
+     "enacted": "2004-07-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 10",
+     "enacted": "2004-07-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22(B)",
+     "enacted": "2010-05-03",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 26.618",
+     "article": "Whole act",
+     "enacted": "2010-07-15",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Disposición 4880/2015",
+     "article": "Art. 1",
+     "enacted": "2015-10-01",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "implementation_then_now": "In 2023 the MRD coded same-sex recognition as Usually implemented. Nothing in the window altered Ley 26.618 (same-sex marriage), Ley 25.871 arts. 3(E)/10, Decreto 616/2010 arts. 22(B)/23(N), or Disposición 4880/2015 (which recognizes uniones convivenciales with análogos efectos jurídicos for admisión to permanent residence, per its original note in the 616/2010 text). The 2026 reunification framework (DNU 366/2025 art. 23 inciso ñ)) uses the neutral term 'cónyuge', which still encompasses same-sex marriages under Ley 26.618. Implementation remains Usually, with no documented shift.",
+   "practice_sources": [
+    {
+     "title": "Decreto 616/2010 texto — note on Disposición 4880/2015 (unión convivencial)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "not_available",
+   "sourcing_note": "No practice evidence specific to same-sex recognition in reunification was found in the window; the rating is the MRD's 2023 coding retained, with the legal text confirming no change.",
+   "sources_opened": [
+    {
+     "title": "Decreto 616/2010 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "DNU 366/2025 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    }
+   ],
+   "starting_answer_concern": "The starting answer does not mention Disposición 4880/2015 (recognition of uniones convivenciales, análogos efectos jurídicos al matrimonio, in permanent-residency reunification and in the exceptions of arts. 29/62/10 of Ley 25.871), which is the provision that extends the same-sex framework beyond marriage to registered unions. It is not itself in the 2023-2026 change window.",
+   "confidence": "high",
+   "notes": "Ley 26.618 itself was not re-read in full in this session (pre-window enactment, no amendment found in its text)."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer_2023": "Yes",
+   "answer_2026": "No",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There was right protection (as of January 1, 2023), but there is no such protection now (as of January 1, 2026)",
+   "provisions": [
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Art. 3(E), Art. 10",
+     "enacted": "2004-07-24",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22(B), Art. 23(N)",
+     "enacted": "2010-05-03",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 22",
+     "enacted": "2025-05-29",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 22",
+     "kind": "amended",
+     "what_changed": "Permanent residence now requires the applicant to prove 'medios económicos suficientes para subsistir en el país' (sufficient economic means to subsist) and no criminal antecedents. This is the first resource condition applied to permanent residence, and family reunification with permanent residents (art. 22(b) Decreto 616/2010) is filtered through it.",
+     "passage": "ARTÍCULO 22.- Se considerará ‘residente permanente’… Al tramitar el pedido de residencia, el interesado deberá acreditar que cuenta con los medios económicos suficientes para subsistir en el país y que no cuenta con antecedentes penales que pudieren motivar el rechazo de la solicitud, todo ello de acuerdo con las condiciones que establezca la reglamentación.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025 (Boletín Oficial 29-may-2025)",
+     "article": "Ley 25.871, Art. 23 (inciso ñ))",
+     "kind": "amended",
+     "what_changed": "A new temporary residency category (reunificación familiar) is added for immediate family members; it is not a permanent-residency right and its 3-year limit plus the 3-year max/renewable structure does not guarantee reunification without resource conditions for the permanent category.",
+     "passage": "ñ) Reunificación familiar: ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; o ser cónyuge, progenitor o hijo soltero menor a DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de un residente permanente o temporario, con autorización para permanecer en el país por un máximo de TRES (3) años o por el período de tiempo autorizado a su familiar radicado temporario, prorrogable…",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    }
+   ],
+   "implementation_then_now": "2023: reunification via permanent residence was not conditioned on resource means (MRD rating Usually; Effectively Always). In 2026 the only path to permanent-residence reunification is conditioned on proof of sufficient economic means; the new inciso ñ) is a 3-year temporary category and does not guarantee a right to reunification without resource conditions. Implementation of the resource-free version does not apply (Does Not Apply); authorities now apply the economic-means / antecedents test to permanent residency — including family reunification. No published data on grant rates for the reunification categories were found.",
+   "practice_sources": [
+    {
+     "title": "Obtener una residencia temporaria por reunificación familiar (Dirección Nacional de Migraciones)",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "La regularización migratoria a un año del DNU 366/2025 (CAREF En Foco N°2, 2026)",
+     "url": "https://caref.org.ar/wp-content/uploads/2026/09/En-Foco-N%C2%B02-residencias.pdf",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 2023 Art. 22 of Ley 25.871 was not read directly (it was replaced in the window, and the MRD's 2023 citation does not reference it); the 2023 answer 'Yes' is the MRD's own starting coding, and the 2026 answer 'No' rests on the 2025 amendment of art. 22 read in the Boletín Oficial and Argentina.gob.ar. No quantitative practice data for the reunification categories was found.",
+   "sources_opened": [
+    {
+     "title": "DNU 366/2025 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto"
+    },
+    {
+     "title": "Decreto 616/2010 texto (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Obtener una residencia temporaria por reunificación familiar (Argentina.gob.ar)",
+     "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar"
+    }
+   ],
+   "starting_answer_concern": "The starting answer's citation (Ley 25.871 arts. 3(E)/10 + Decreto 616/2010 arts. 22(B)/23(N), 'Yes') omits that permanent-residency-based reunification was never resource-free once Art. 22 of Ley 25.871 was amended in the window; the starting citation is also incomplete as to the 2026 avenue added by DNU 366/2025 (art. 23 inciso ñ)).",
+   "confidence": "medium",
+   "notes": "The answer for 2026 rests, in the first instance, on the text of the 2025 amendment to Art. 22 (economic means requirement), which is conditioned explicitly on permanent-residency applicants; the family reunification framework of 2023 (Decreto 616/2010) is unchanged. Whether the administration actually applies the economic-means test to family reunification is not evidenced in the window."
+  }
+ },
+ "meta": {
+  "turns": 21,
+  "calls": 23,
+  "searches": 10,
+  "reads": 13,
+  "out_tokens": 14553,
+  "peak_context": 37191,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 319
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=167004",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-1994-170084/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-413297/texto",
+   "find": "artículo 10 | artículo 74 | reunificación | sustituyese"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "régimen general | vigencia | entrada en vigencia | validez"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "ARTÍCULO 30 | ARTÍCULO 31 | vigencia | entrada en vigor"
+  },
+  {
+   "url": "https://www.cronista.com/economia-politica/marcha-atras-del-gobierno-se-definio-la-fecha-en-que-entrara-en-vigencia-el-dnu/",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "reunificación familiar"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+   "find": "acreditarse en forma fehaciente"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "Articulo 22 | Articulo 23"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "Reunificación familiar"
+  },
+  {
+   "url": "https://caref.org.ar/wp-content/uploads/2026/09/En-Foco-N%C2%B02-residencias.pdf",
+   "find": "reunificación | reunión familiar | residencia"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-temporaria-por-reunificacion-familiar",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina DNU 366/2025 modificaciones",
+  "Decreto 616/2010 Argentina modificado 2023 2025",
+  "Ley 25.871 2023 2024 modificada texto actualizado artículo 10 family reunification Argentina",
+  "DNU 366/2025 artículo 10 Ley de Migraciones reunificación familiar",
+  "DNU 366/2025 vigencia \"entrará en vigencia\" OR \"entera en vigor\"",
+  "Decreto 616/2010 modificado 2024 OR 2025 artrículo 22 23 reunificación familiar",
+  "Ley 25.871 artículo 10 texto reunificación familiar contenido",
+  "\"Decreto 616/2010\" modificado 2023 OR 2024 OR 2025 -texto",
+  "reunificación familiar Argentina 2024 2025 migrantes informe Dirección Nacional de Migraciones recursos",
+  "CAREF DNU 366/2025 residencias temporarias reunificación familiar informe 2026"
+ ]
+}

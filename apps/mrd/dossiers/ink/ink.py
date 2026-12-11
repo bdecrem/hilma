@@ -4,7 +4,11 @@
     python3 ink/ink.py code chile [--only labor_c,family] [--effort medium] [--redo]
     python3 ink/ink.py code argentina
     python3 ink/ink.py sources costa_rica [--only labor_c]
+    python3 ink/ink.py forward argentina [--only labor_a]     # history.py's forward job (2023 to 2026) on Inkmini
+    python3 ink/ink.py back2000 chile                         # history.py's back2000 job (2020 back to 2000)
+    python3 ink/ink.py verify costa_rica                      # audit.py's second reader on Inkmini
     python3 ink/grade.py                       # the numbers, from ink/results/
+    python3 ink/grade_hist.py forward          # forward / back2000 against Opus's answers of Nov 20 (cost/results/)
 
 `code`: Inkmini codes one of the MRD's own countries from scratch, as if it were new: a law map, then
 the 18 chunks, with the brief Opus got for the six dossiers (compile.py's texts), a web search and
@@ -18,7 +22,7 @@ through an ssh tunnel); searches go through the Studio's own Brave key (~/mrd-se
 are read on this machine with compile.py's reader and cache. The MRD's own site and our library are
 blocked in search and read: they hold the answers.
 """
-import argparse, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
+import functools, hashlib, argparse, json, os, re, socket, subprocess, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = os.path.dirname(HERE)
@@ -364,6 +368,391 @@ def sources(slug, only, effort, redo):
         run_agent(name, system, job["user"].replace("answer with the JSON", "submit the result"), job["schema"], validate_sources(job), effort, budget=2 * n + 10, web=False, read_chars=6000, max_turns=3 * n + 30)
 
 
+# ---------- verify: audit.py's second reader over a finished dossier, on Inkmini ----------
+def validate_verify(job):
+    item, qids = job["schema"]["properties"]["reviews"]["items"], job["qids"]
+
+    def v(inp):
+        revs = inp.get("reviews") if isinstance(inp, dict) else None
+        if isinstance(revs, str):
+            try: revs = json.loads(revs)
+            except Exception: revs = None
+        if not isinstance(revs, list):
+            return None, "Not accepted: `reviews` must be a list with one entry per indicator."
+        probs, out = [], {}
+        for r in revs:
+            if not isinstance(r, dict):
+                continue
+            qid = r.get("question_id")
+            if isinstance(qid, str) and qid.strip().lstrip("q").isdigit(): qid = r["question_id"] = int(qid.strip().lstrip("q"))
+            if qid not in qids:
+                probs.append(f"question_id {qid!r} is not in this chunk ({qids})"); continue
+            r = _check(item, r, f"q{qid}", probs)
+            opts = [o["answer"] for o in Q[str(qid)]["options"]]
+            if isinstance(r.get("protection_answer"), str) and r["protection_answer"] not in opts:
+                probs.append(f"q{qid}.protection_answer: not one of this indicator's options {opts}")
+            out[qid] = r
+        probs += [f"q{q} is missing" for q in qids if q not in out]
+        if probs:
+            return None, "Not accepted:\n- " + "\n- ".join(probs[:25]) + "\nCall submit again with every indicator."
+        return {"reviews": [out[q] for q in qids]}, None
+    return v
+
+
+def verify(slug, only, effort, redo):
+    path = os.path.join(RESULTS, f"verify-{slug}-jobs.json")
+    if redo or not os.path.exists(path):
+        subprocess.run([sys.executable, os.path.join(D, "audit.py"), slug, "--emit", "verify", path, "--readonly"], check=True, cwd=D)
+    for job in json.load(open(path, encoding="utf-8"))["jobs"]:
+        if only and job["key"] not in only:
+            continue
+        name = f"verify-{slug}-{job['key']}"
+        if have(name, redo):
+            continue
+        budget = 6 * len(job["qids"]) + 8
+        system = job["system"].replace("Tools: WebSearch (in", "Tools: `web_search` (in").replace(
+            "answer with the JSON (the schema is enforced).", f"call `submit` with the result. Budget: at most {budget} search/read calls for the whole chunk.")
+        assert "`web_search`" in system and "call `submit` with the result" in system, "audit.py's tools line changed"
+        run_agent(name, system, job["user"].replace("answer with the JSON", "submit the result"), job["schema"], validate_verify(job), effort, budget, max_turns=budget + 40)
+
+
+# ---------- forward and back2000: history.py's jobs (PLAN.md Parts 3 and 4) on Inkmini ----------
+# The job is the one Opus got on Nov 20 (history.py --emit): same brief, same starting answers, same schema. Inkmini gets our
+# web_search and reader in place of Claude's WebSearch, a budget of calls, and `submit` in place of structured output.
+HIST_BUDGET = {"forward": 40, "back2000": 50}
+
+
+def hist_emit(slug, step, key):
+    import tempfile
+    path = os.path.join(tempfile.mkdtemp(prefix="ink-hist-"), "job.json")
+    r = subprocess.run([sys.executable, os.path.join(D, "history.py"), slug, "--emit", step, path, "--chunk", key], cwd=D, capture_output=True, text=True)
+    if r.returncode != 0 or not os.path.exists(path):
+        raise RuntimeError(f"history.py --emit {step} {key} failed: {(r.stderr or r.stdout)[-400:]}")
+    return json.load(open(path, encoding="utf-8"))["jobs"][0]
+
+
+def _loose(s):
+    return re.sub(r"[^a-z0-9]+", " ", C.fold(str(s)).lower()).strip()
+
+
+def _check(sch, v, path, probs):
+    """A small JSON-schema check that also repairs what can be repaired (a near-miss enum, a missing nullable field). Returns the value."""
+    t = sch.get("type"); types = t if isinstance(t, list) else [t]
+    if v is None:
+        if "null" not in types:
+            probs.append(f"{path}: missing")
+        return v
+    if "object" in types:
+        if not isinstance(v, dict):
+            probs.append(f"{path}: must be an object"); return v
+        for k, sub in sch.get("properties", {}).items():
+            if k not in v:
+                st = sub.get("type"); st = st if isinstance(st, list) else [st]
+                if "null" in st: v[k] = None
+                elif "array" in st and k not in ("answers_by_date",): v[k] = []
+                elif k in sch.get("required", []): probs.append(f"{path}.{k}: missing")
+            else:
+                v[k] = _check(sub, v[k], f"{path}.{k}", probs)
+        return v
+    if "array" in types:
+        if isinstance(v, str):
+            try: v = json.loads(v)
+            except Exception: pass
+        if not isinstance(v, list):
+            probs.append(f"{path}: must be a list"); return v
+        return [_check(sch.get("items") or {}, x, f"{path}[{i}]", probs) for i, x in enumerate(v)]
+    if "integer" in types:
+        if isinstance(v, str) and v.strip().lstrip("q").isdigit(): v = int(v.strip().lstrip("q"))
+        if not isinstance(v, int): probs.append(f"{path}: must be a whole number")
+        return v
+    if "boolean" in types:
+        if isinstance(v, str) and v.lower() in ("true", "false", "yes", "no"): v = v.lower() in ("true", "yes")
+        if not isinstance(v, bool): probs.append(f"{path}: must be true or false")
+        return v
+    if "string" in types:
+        if not isinstance(v, str):
+            v = json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else str(v)
+        if "enum" in sch and v not in sch["enum"]:
+            near = [e for e in sch["enum"] if _loose(e) == _loose(v)]
+            if near: v = near[0]
+            else: probs.append(f"{path}: {v[:80]!r} is not one of {sch['enum']}")
+    return v
+
+
+def validate_hist(schema, qids, answer_fields):
+    """answer_fields(a) -> [(label, value)]: the protection answers in an entry, each checked against its own indicator's options."""
+    item = schema["properties"]["answers"]["items"]
+
+    def v(inp):
+        ans = inp.get("answers") if isinstance(inp, dict) else None
+        if isinstance(ans, str):
+            try: ans = json.loads(ans)
+            except Exception: ans = None
+        if not isinstance(ans, list):
+            return None, "Not accepted: `answers` must be a list with one entry per indicator."
+        probs, out = [], {}
+        for a in ans:
+            if not isinstance(a, dict):
+                probs.append("an entry of `answers` is not an object"); continue
+            qid = a.get("question_id")
+            if isinstance(qid, str) and qid.strip().lstrip("q").isdigit(): qid = a["question_id"] = int(qid.strip().lstrip("q"))
+            if qid not in qids:
+                probs.append(f"question_id {qid!r} is not in this chunk ({qids})"); continue
+            a = _check(item, a, f"q{qid}", probs)
+            opts = [o["answer"] for o in Q[str(qid)]["options"]]
+            for label, val in answer_fields(a):
+                if isinstance(val, str) and val not in opts:
+                    probs.append(f"q{qid}.{label}: {val[:80]!r} is not one of this indicator's options {opts}")
+            out[f"q{qid}"] = a
+        probs += [f"q{q} is missing" for q in qids if f"q{q}" not in out]
+        if probs:
+            return None, "Not accepted:\n- " + "\n- ".join(probs[:25]) + "\nCall submit again with every indicator, the options copied verbatim."
+        return out, None
+    return v
+
+
+def _fields(step):
+    if step == "forward":
+        return lambda a: [("answer_2023", a.get("answer_2023")), ("answer_2026", a.get("answer_2026"))]
+    def back(a):
+        rows = a.get("answers_by_date") if isinstance(a.get("answers_by_date"), list) else []
+        return [(f"answers_by_date[{i}].answer", r.get("answer")) for i, r in enumerate(rows) if isinstance(r, dict)]
+    return back
+
+
+def validate_back_dates(v0):
+    want = {"2000-01-01", "2005-01-01", "2010-01-01", "2015-01-01"}
+    def v(inp):
+        ok, err = v0(inp)
+        if err:
+            return None, err
+        probs = []
+        for k, a in ok.items():
+            got = {str(r.get("date")) for r in a.get("answers_by_date") or [] if isinstance(r, dict)}
+            if got != want:
+                probs.append(f"{k}: answers_by_date must have exactly one entry for each of {sorted(want)} (got {sorted(got)})")
+        return (None, "Not accepted:\n- " + "\n- ".join(probs)) if probs else (ok, None)
+    return v
+
+
+def hist_job(slug, step, key):
+    j = hist_emit(slug, step, key)
+    budget = HIST_BUDGET[step]
+    system = j["system"].replace("Tools: WebSearch (in", "Tools: `web_search` (in").replace(
+        "give your final answer as JSON (the schema is enforced), one entry per indicator, options copied verbatim",
+        f"call `submit` once with the final answer, one entry per indicator, options copied verbatim. Budget: at most {budget} search/read calls for the whole chunk, so plan them: the same act's version history, read once with several `find` terms, covers several indicators")
+    assert "`web_search`" in system and "call `submit` once" in system, "history.py's tools line changed"
+    if LEADS:
+        b = system.find("\n\nThe starting answers"); assert b > 0
+        system = system[:b] + acts_text(slug, step, key) + system[b:]
+    user = j["user"].replace("Answer with the JSON.", "Submit the result.")
+    val = validate_hist(j["schema"], j["qids"], _fields(step))
+    return system, user, j["schema"], (validate_back_dates(val) if step == "back2000" else val), budget
+
+
+def history(slug, step, only, effort, redo):
+    for ch in C.CODEBOOK["chunks"]:
+        if only and ch["key"] not in only:
+            continue
+        name = f"{step}-{slug}-{ch['key']}"
+        if have(name, redo):
+            continue
+        try:
+            system, user, schema, val, budget = hist_job(slug, step, ch["key"])
+        except Exception as e:
+            say(f"{name}: no job ({e})"); continue
+        run_agent(name, system, user, schema, val, effort, budget, max_turns=budget + 40)
+
+
+# The packet for forward / back2000: what Inkmini found, for Opus to decide from with no web. Inkmini's answers for the task's
+# dates are withheld; each event's quoted passage is cut from the page by a script; the pages it read are shown as it saw them.
+def hist_packet(slug, step, key):
+    name = f"{step}-{slug}-{key}"
+    d = json.load(open(os.path.join(INK, name + ".json"), encoding="utf-8"))
+    if d["output"] is None:
+        raise SystemExit(f"Inkmini has no result for {name}")
+    reads = _reads(slug, key, step)
+    num = {u: i + 1 for i, u in enumerate(reads)}
+    pg = lambda u: f" [page P{num[u.strip()]} below]" if u and u.strip() in num else (" [not among the pages it read]" if u else "")
+    L = ["What the researcher found\n(Its answers for the task's dates are withheld. Its descriptions and dates are its own words, unchecked. Text between <<< and >>> is the page's own text.)"]
+    stats = {"events": 0, "found": 0}
+    for k, a in d["output"].items():
+        L.append(f"\n### {k}: the researcher's report")
+        L.append("Provisions it says it checked:")
+        for p in a.get("provisions") or []:
+            L.append("- " + " · ".join(f"{f}: {p.get(f)}" for f in ("instrument", "article", "role", "enacted", "in_force", "history_read", "status") if p.get(f)))
+        if not a.get("provisions"):
+            L.append("(none)")
+        L.append("Dated events it recorded:" + ("" if a.get("events") else " none"))
+        for n, e in enumerate(a.get("events") or [], 1):
+            stats["events"] += 1
+            L.append(f"E{n}. {e.get('date')} · {e.get('kind')} · {e.get('instrument')}, {e.get('article')} · {e.get('url') or 'no URL'}{pg(e.get('url'))}\n  Its description (unchecked): {e.get('what_changed')}")
+            psg = None
+            if e.get("passage"):
+                for u in [e.get("url")] + list(reads):
+                    if not u:
+                        continue
+                    psg = passage(e["passage"], _page_text(u), 700, 1500)
+                    if psg:
+                        break
+                L.append(f"  It quotes: \"{e['passage']}\"")
+            if psg:
+                stats["found"] += 1
+                L.append("  The page around those words (cut by a script):\n  <<<\n" + psg + "\n  >>>")
+            else:
+                L.append("  A SCRIPT DID NOT FIND THESE WORDS ON ANY PAGE THE RESEARCHER READ. Treat this event as unverified." if e.get("passage") else "  No passage given: unverified.")
+        for r in a.get("rulings") or []:
+            L.append(f"Ruling it names: {r.get('court')}, {r.get('reference')}, {r.get('date')} · read in full: {r.get('read_in_full')} · general rule: {r.get('general_rule')} · later: {r.get('later')} · {r.get('url') or 'no URL'}{pg(r.get('url'))}")
+        if a.get("repealed_search"):
+            L.append(f"Its search for a repealed protection (its words): {a['repealed_search']}")
+        L.append("Practice sources it names:" + ("" if a.get("practice_sources") else " none"))
+        for s in a.get("practice_sources") or []:
+            L.append(f"- {s.get('title')} ({s.get('year')}) · shows {s.get('shows')} · period {s.get('period')} · {s.get('url')}{pg(s.get('url'))}")
+        L.append(f"Past versions: {a.get('past_versions')}. Its sourcing note: {a.get('sourcing_note')}")
+        opened = [f"P{num[s['url'].strip()]}" for s in a.get("sources_opened") or [] if isinstance(s, dict) and (s.get("url") or "").strip() in num]
+        L.append("Pages it says it opened for this indicator: " + (", ".join(dict.fromkeys(opened)) or "none of the pages below"))
+    total = sum(min(3, len(v)) for v in reads.values()) or 1
+    cap = max(1500, min(6000, 170000 // total))
+    L.append("\n### The pages the researcher read, as they were shown to it (a `read` returns the start of a page, or the passages around the terms it asked for)")
+    for u, shown in reads.items():
+        L.append(f"[P{num[u]}] {u}\n<<<\n" + "\n[... another read of the same page ...]\n".join(x[:cap] for x in shown[:3]) + "\n>>>")
+    if not reads:
+        L.append("(it read no page)")
+    return "\n".join(L), stats
+
+
+DECIDER = """You are the coder who decides. A researcher has already searched and read for this chunk; what it found is at the end, under "What the researcher found". You have no web access: decide from that material.
+- Text between <<< and >>> is the page's own text (cut by a script or shown by the reader) and can be trusted as that page's text. The researcher's descriptions, its dates and its choice of what to look at cannot: check each against the page text.
+- An event counts only where page text shown to you supports it; date it by entry into force from that text where it says so.
+- The starting answer stands on its own date. Another date's answer differs from it only where an event the page text supports changes what the law provides for the indicator.
+- Where the material does not settle it (no version history or amending act is shown for a cited provision, a quote was not found, the page is about something else), still give your best answer, set `packet` to "thin" and say in `missing` exactly what you would have to read. Otherwise `packet` is "enough".
+- Do not guess what the researcher answered; decide from the text.
+Call `submit` once with every indicator, the options copied verbatim. In `events` list only the events your answers rest on or that touch the indicator; `relied_on` names the researcher's events and pages you used, e.g. ["E1", "P4"]."""
+
+
+# --fill N (Dec 7): the decider may make N search/read calls of its own, for the text it would otherwise only name in `missing`.
+# Argentina back2000: 8 of 10 differing date-answers rested on a text of the old regime that was not in the packet, and Opus named
+# it each time; Chile forward q11: the decree was read by Inkmini but the two articles that decide it were not in what it was shown.
+FILL = 0
+FILLER = """- You have {n} calls of `read` and `web_search` in all, for one purpose: a text an answer depends on that you have not been shown. Typical cases: other articles of a law whose page is listed below (`read` the same URL with `find`), an act named in the material or on the country's list whose text is not shown, the regulation or administrative rule in force on a date. Text you read yourself counts as page text. Do not redo the researcher's work: where the material settles an indicator, decide without a call. Where a call fails, say so in `missing`."""
+
+
+def hist_packet_schema(step, schema):
+    it = schema["properties"]["answers"]["items"]["properties"]
+    ev = {"type": "array", "description": "the dated events that bear on the indicator, each supported by page text shown to you; empty if none",
+          "items": {"type": "object", "additionalProperties": False, "required": ["date", "instrument", "article", "kind", "what_changed", "relied_on"],
+                    "properties": {"date": {"type": "string"}, "instrument": {"type": "string"}, "article": {"type": "string"}, "kind": it["events"]["items"]["properties"]["kind"],
+                                   "what_changed": {"type": "string", "description": "one or two sentences: before and after, and whether it touches the indicator"},
+                                   "relied_on": {"type": "array", "items": {"type": "string"}}}}}
+    tail = {"events": ev, "reason": {"type": "string", "description": "two to four sentences: which words decide it"},
+            "packet": {"type": "string", "enum": ["enough", "thin"]}, "missing": {"type": ["string", "null"], "description": "when thin: what you would have to read"},
+            "confidence": {"type": "string", "enum": ["high", "medium", "low"]}}
+    if step == "forward":
+        props = {"question_id": {"type": "integer"}, "answer_2026": it["answer_2026"], "implementation_2026": it["implementation_2026"], "change_2023_2026": it["change_2023_2026"], **tail}
+    else:
+        props = {"question_id": {"type": "integer"}, "answers_by_date": it["answers_by_date"], "change_2000_2020": it["change_2000_2020"], **tail}
+    return {"type": "object", "additionalProperties": False, "required": ["answers"], "properties": {"answers": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False, "required": list(props), "properties": props}}}}
+
+
+def hist_packet_job(slug, step, key):
+    j = hist_emit(slug, step, key)
+    a, b = j["system"].find("\nTools: WebSearch"), j["system"].find("\n\nThe starting answers")
+    assert 0 < a < b, "history.py's tools line changed"
+    text, _ = hist_packet(slug, step, key)
+    leads = acts_text(slug, step, key).replace("read an act's text before you rely on it, and record it", "rely on an act only where its text is among the pages shown to you (name in `missing` an act that looks relevant and is not), and record it")
+    decider = DECIDER
+    if FILL:
+        decider = DECIDER.replace("You have no web access: decide from that material.", "Decide from that material; you may fetch a missing text yourself (below).") + "\n" + FILLER.format(n=FILL)
+        assert decider.count("fetch a missing text") == 1
+        leads = leads.replace("among the pages shown to you (name", "among the pages shown to you or read by you (name")
+    system = j["system"][:a] + "\n" + decider + leads + j["system"][b:] + "\n\n" + text
+    schema = hist_packet_schema(step, j["schema"])
+    fields = (lambda x: [("answer_2026", x.get("answer_2026"))]) if step == "forward" else _fields(step)
+    val = validate_hist(schema, j["qids"], fields)
+    user = j["user"].replace("Answer with the JSON.", "Decide from the researcher's material and submit the result.")
+    return system, user, schema, (validate_back_dates(val) if step == "back2000" else val)
+
+
+# ---------- the acts list: one job for the whole country, shared by every chunk as leads (Dec 7) ----------
+# Chile, forward: each chunk job knows only its own searches, so a new law one job found was unknown to the other 17 (Ley 21.589
+# on 3 questions against Opus's 14) and the decree behind the one changed answer was opened by none. The list is made once
+# (cc/ink-opus.mjs <slug> --mode scratch --step forward --tag acts --only acts) and given to every chunk job with --leads acts.
+WINDOW = {"forward": ("1 January 2023", "1 January 2026"), "back2000": ("1 January 2000", "1 January 2020")}
+ACTS_BUDGET = 45
+LEADS = None                                  # --leads <tag>: the acts list in ink/results-<tag>/ goes into every history job
+CHUNK_KEYS = [c["key"] for c in C.CODEBOOK["chunks"]]
+ACTS_SCHEMA = {"type": "object", "required": ["acts", "searched", "gaps"], "properties": {
+    "acts": {"type": "array", "items": {"type": "object", "required": ["instrument", "kind", "date", "amends", "what_changes", "groups", "url", "opened"], "properties": {
+        "instrument": {"type": "string", "description": "type, number and official title, e.g. 'Ley 21.655, modifica la ley N° 20.430 ...'"},
+        "kind": {"type": "string", "enum": ["constitutional reform", "law", "decree with force of law", "decree or regulation", "resolution or administrative act", "court ruling", "other"]},
+        "date": {"type": "string", "description": "publication date, YYYY-MM-DD"},
+        "in_force": {"type": ["string", "null"], "description": "entry into force where it differs, YYYY-MM-DD"},
+        "amends": {"type": "string", "description": "the acts and articles it amends, replaces, regulates or repeals"},
+        "what_changes": {"type": "string", "description": "one or two sentences: what it changes for migrants or for rules that apply to them"},
+        "groups": {"type": "array", "items": {"type": "string"}, "description": "keys of the indicator groups it could bear on"},
+        "url": {"type": "string"}, "opened": {"type": "boolean", "description": "true when you read the act's text or its official record"}}}},
+    "searched": {"type": "string", "description": "which version histories and lists you opened, and the searches that found nothing"},
+    "gaps": {"type": "string", "description": "what you could not check"}}}
+
+
+# back2000 on Argentina (Dec 7): 8 of the 10 answers that differed from Opus alone were on the first date, and each rested on a text of
+# the old regime that no job opened (the 1994 regulation of the 1981 law, a 1998 disposition, one article of the old law).
+OLD_REGIME = """- Also every text already in force on {d0}, however old, that the answer for that day rests on: the migration, nationality and foreign-labour laws of that day, and above all their regulations and the administrative dispositions under them (admission categories, change of category, family admission, grounds of expulsion, duties to report migrants, access to health, schooling and work). The regulation often holds the rule the law leaves to the executive. Give each its own date, and say in `what_changes` what it provided and when it was replaced."""
+
+
+def acts_job(slug, step):
+    c, (d0, d1) = H.MRD_COUNTRIES[slug], WINDOW[step]          # history.py's own entry: its portals name the key instruments, as its jobs do
+    groups = "\n".join(f"- {ch['key']} ({ch['label']}): " + " ".join(Q[str(q)]["text"] for q in ch["questions"]) for ch in C.CODEBOOK["chunks"])
+    system = f"""You are preparing the shared research aid for a team updating the Migrant Rights Database (MRD) for {c['name']}. Eighteen researchers will each work on one group of indicators and establish what changed in the law between {d0} and {d1}. Each works alone and sees only their own searches. Your list is the one thing they share: every act published or entering into force between those dates that could bear on any indicator. An act that is not on your list will probably be missed by all of them. You do not code any indicator.
+
+What belongs on the list
+- Laws, constitutional reforms, decrees with force of law, regulations, ministerial resolutions and administrative acts, and court rulings of general effect, published or entering into force from {d0} to {d1}, that amend, replace, regulate, suspend or repeal a rule on any of the indicator groups below.
+- Not only migration law. Include general acts that change rules applying to migrants: criminal law and procedure, detention, the use of force by police or armed forces (also at the border), expulsion, labour, social security, health, education, housing, nationality, voting, trafficking and smuggling, discrimination, courts and legal aid.
+- Be generous. A researcher can discard a lead in a minute; they cannot find an act nobody told them about.
+{OLD_REGIME.format(d0=d0) if step == 'back2000' else ''}
+
+The indicator groups (use these keys in `groups`)
+{groups}
+
+Where to look
+{c['name']}. Legal language: {c['lang']}. {c['portals']}
+{('Background: ' + c['history']) if step == 'back2000' and c.get('history') else ''}
+
+How
+- Start with the version history of each key instrument on the official portal: it lists every amending act with its date. Then search by topic for acts in the window that amend other laws, and for the official lists of laws published each year.
+- Open the act's text or its official record to confirm its number, its dates and what it amends before you list it; where you could not, list it anyway with `opened` false.
+- Tools: `web_search` and `read` (pass `find` on long pages). Budget: at most {ACTS_BUDGET} search/read calls, so plan them. Then call `submit` once."""
+    return system, f"Make the list of acts for {c['name']}, {d0} to {d1}, and submit it."
+
+
+def validate_acts(inp):
+    probs = []
+    v = _check(ACTS_SCHEMA, inp if isinstance(inp, dict) else None, "list", probs)
+    if not probs and not v["acts"]:
+        probs.append("`acts` is empty")
+    if probs:
+        return None, "Not accepted:\n- " + "\n- ".join(probs[:25]) + "\nCall submit again."
+    for a in v["acts"]:
+        a["groups"] = [g for g in a.get("groups") or [] if g in CHUNK_KEYS]
+    return v, None
+
+
+def acts_text(slug, step, key):
+    """The acts list as a section of a history job's system prompt, or "" when no list is asked for."""
+    if not LEADS:
+        return ""
+    d = json.load(open(os.path.join(HERE, f"results-{LEADS}", f"acts-{step}-{slug}.json"), encoding="utf-8"))["output"]
+    acts = sorted(d["acts"], key=lambda a: (key not in a["groups"], a.get("date") or ""))
+    L = [f"\n\nActs between {WINDOW[step][0]} and {WINDOW[step][1]}, listed once for the whole country (leads, not findings: descriptions are unchecked and the list may be incomplete). "
+         "For each of your indicators, check whether any of these acts changes the provision, the answer or its application; read an act's text before you rely on it, and record it as an event on every indicator it touches. "
+         "Acts marked * were thought relevant to this group; the others may be too."]
+    for a in acts:
+        L.append(f"- {'* ' if key in a['groups'] else ''}{a['instrument']} · {a['kind']} · published {a['date']}" + (f", in force {a['in_force']}" if a.get("in_force") else "")
+                 + f" · amends: {a['amends']} · {a['what_changes']} · {a['url']}")
+    return "\n".join(L)
+
+
 # ---------- the two Opus runs beside it (cc/ink-opus.mjs drives them; the job texts and tools are these) ----------
 # scratch: Opus does what Inkmini did, with the same brief, the same search and the same reader.
 # packet:  Opus decides from what Inkmini found, no web: for each legal source the passage a script cut from the page
@@ -371,6 +760,21 @@ def sources(slug, only, effort, redo):
 INK = os.path.join(HERE, "results")           # Inkmini's own run, the packets' source
 
 
+_PAGES = {}
+
+
+def _page_text(url):
+    """A page's text for the packet builder, from the reader's cache only; "" when the page is not there. No network: a page the
+    researcher named but never got would be fetched here, and one that hangs held Chile's due_process packet for 3.5 minutes, past
+    the runner's patience, so Opus never got that chunk (Dec 7)."""
+    if url not in _PAGES:
+        f = os.path.join(C.CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
+        try: _PAGES[url] = json.load(open(f, encoding="utf-8"))["text"]
+        except Exception: _PAGES[url] = ""
+    return _PAGES[url]
+
+
+@functools.lru_cache(maxsize=64)
 def _index(text):
     """The text as grade.py compares it (folded, punctuation to spaces, single spaces), with each character's place in the original."""
     out, pos, space = [], [], True
@@ -403,9 +807,9 @@ def passage(quote, text, before=900, after=1600):
     return text[max(0, i - before): i + len(quote) + after].strip()
 
 
-def _reads(slug, key):
+def _reads(slug, key, prefix="code"):
     """What Inkmini was shown for each page it read in that job: url -> the tool results, in order."""
-    f = os.path.join(INK, f"code-{slug}-{key}.transcript.json")
+    f = os.path.join(INK, f"{prefix}-{slug}-{key}.transcript.json")
     by_id, out = {}, {}
     for m in json.load(open(f, encoding="utf-8")):
         for tc in m.get("tool_calls") or []:
@@ -499,8 +903,14 @@ def validate_packet(slug, ch):
     return v
 
 
-def job(slug, key, mode):
+def job(slug, key, mode, step="code"):
     """One job for cc/ink-opus.mjs, as JSON: name, system, user, schema, web, budget."""
+    if key == "acts":                            # the country's list of acts in the window, with search and the reader
+        system, user = acts_job(slug, step)
+        return dict(name=f"acts-{step}-{slug}", system=system, user=user, schema=ACTS_SCHEMA, web=True, budget=ACTS_BUDGET)
+    if step in HIST_BUDGET:                      # Opus deciding a forward / back2000 chunk from Inkmini's packet
+        system, user, schema, _ = hist_packet_job(slug, step, key)
+        return dict(name=f"{step}-{slug}-{key}", system=system, user=user, schema=schema, web=bool(FILL), budget=FILL)
     c = country(slug); c["slug"] = slug
     if key == "map":
         system, user = map_job(c)
@@ -514,7 +924,11 @@ def job(slug, key, mode):
     return dict(name=f"code-{slug}-{key}", system=system, user=user, schema=chunk_schema(ch["questions"]), web=True, budget=30)
 
 
-def accept(slug, key, mode, inp):
+def accept(slug, key, mode, inp, step="code"):
+    if key == "acts":
+        return validate_acts(inp)
+    if step in HIST_BUDGET:
+        return hist_packet_job(slug, step, key)[3](inp)
     if key == "map":
         return validate_map(inp)
     ch = next(x for x in C.CODEBOOK["chunks"] if x["key"] == key)
@@ -524,9 +938,9 @@ def accept(slug, key, mode, inp):
 def cli(a):
     """job <slug> <key> | tool <search|read> <name> | accept <slug> <key>   (JSON on stdin for tool and accept, the answer on stdout)"""
     if a.what == "job":
-        print(json.dumps(job(a.slug, a.key, a.mode), ensure_ascii=False))
+        print(json.dumps(job(a.slug, a.key, a.mode, a.step), ensure_ascii=False))
     elif a.what == "accept":
-        ok, err = accept(a.slug, a.key, a.mode, json.load(sys.stdin))
+        ok, err = accept(a.slug, a.key, a.mode, json.load(sys.stdin), a.step)
         print(json.dumps({"ok": ok, "error": err}, ensure_ascii=False))
     else:
         inp = json.load(sys.stdin)
@@ -538,11 +952,19 @@ def cli(a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("what", choices=["code", "sources", "job", "tool", "accept"]); ap.add_argument("slug"); ap.add_argument("key", nargs="?")
+    ap.add_argument("what", choices=["code", "sources", "forward", "back2000", "verify", "acts", "job", "tool", "accept"]); ap.add_argument("slug"); ap.add_argument("key", nargs="?")
     ap.add_argument("--mode", default="scratch", choices=["scratch", "packet"])
+    ap.add_argument("--step", default="code", choices=["code", "forward", "back2000"], help="job/accept: which job the packet is for")
     ap.add_argument("--only"); ap.add_argument("--effort", default="medium"); ap.add_argument("--redo", action="store_true")
     ap.add_argument("--tag", help="a variant run: its results go to ink/results-<tag>")
+    ap.add_argument("--leads", help="give every history job the acts list in ink/results-<leads>/ (made with key `acts`)")
+    ap.add_argument("--fill", type=int, default=0, help="packet jobs of forward / back2000: the decider may make this many search/read calls for a missing text")
+    ap.add_argument("--from", dest="src", help="packets are built from Inkmini's run in ink/results-<from> (default ink/results)")
     a = ap.parse_args()
+    global LEADS, INK, FILL
+    LEADS = a.leads; FILL = a.fill
+    if a.src:
+        INK = os.path.join(HERE, f"results-{a.src}")
     if a.tag:
         global RESULTS
         RESULTS = os.path.join(HERE, f"results-{a.tag}"); os.makedirs(RESULTS, exist_ok=True)
@@ -551,7 +973,17 @@ def main():
         if a.what in ("job", "tool", "accept"):
             cli(a)
         else:
-            (code if a.what == "code" else sources)(a.slug, only, a.effort, a.redo)
+            if a.what in HIST_BUDGET:
+                history(a.slug, a.what, only, a.effort, a.redo)
+            elif a.what == "verify":
+                verify(a.slug, only, a.effort, a.redo)
+            elif a.what == "acts":               # Inkmini makes the country's acts list itself: ink.py acts chile --step forward --tag acts-ink
+                name = f"acts-{a.step}-{a.slug}"
+                if not have(name, a.redo):
+                    system, user = acts_job(a.slug, a.step)
+                    run_agent(name, system, user, ACTS_SCHEMA, validate_acts, a.effort, ACTS_BUDGET, max_turns=ACTS_BUDGET + 40)
+            else:
+                (code if a.what == "code" else sources)(a.slug, only, a.effort, a.redo)
     finally:
         try: C.browser.stop()
         except Exception: pass

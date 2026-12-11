@@ -1,0 +1,755 @@
+{
+ "name": "back2000-colombia-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "In force 1 Jan 2000: Decreto 2107 de 2001 had not yet entered (published 2001-10-08); the pre-2001 regime was Decreto 1067? No: on 1 Jan 2000 the 2001 decree did not exist; the prior regime was Decreto 2107? Actually on 1 Jan 2000 the governing text was the earlier visa decree of 1992/1994? No: Decreto 2107 de 2001 published 2001-10-08 — before it, the migration regulation was Decreto 1985 de 1994 / Ley 975? Not readable in this session; the best-documented framework around the period is Decreto 2107 (in force from Oct 2001) with Visa Temporal Cónyuge/Compañero and Padre/Madre de Nacional Colombiano (Arts. 56-59) and Residente RN (Art. 85+), plus beneficiaries only for diplomatic visas (Art. 30 ¶ 2). No family reunification avenues exist for irregular/non-Colombian-national settled migrants. Evidence for implementation 2000: none found (no tutela data of the period read)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Decreto 4000 de 2004 in force (published 2004-12-01): Visa Temporal Cónyuge/Compañero art. 33, Padre/Madre art. 34 (derogated 2009), beneficiary visa art. 53 (spouse, permanent partner, parents and children, requiring proof of vínculo/parentesco and economic dependency). Reunification exists only for immediate family (spouse/partner/parents/children) of a visa holder — never for non-dependent members. Practice evidence 2000-2005: none read (DAS-era, migración undocumented); implementation marked Rarely on law-only basis."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Decreto 4000 de 2004 arts. 33-35 (family visas) and art. 53 (beneficiaries), with Decreto 2622 de 2009 having derogated Arts. 34-35 (2009). Reunification is still limited to spouse/partner, parents and dependent children — no non-dependent family members. Practice: tutela actions on family reunification appear from 2011-2012 (T-452/12; T-214/14; T-338/15), confirming the right is claimed and granted, but most visa decisions are by visa-category, not a general family-reunification right; implementation 2010-2013 undocumented — marked Sometimes on thin evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Sometimes",
+     "basis": "Decreto 834 de 2013 (in force 2013-04-24; art. 9) as amended by Decreto 132 de 2014 (published 2014-01-30): beneficiary visa may be granted to cónyuge, compañero(a) permanente, padres and hijos menores de 25 años que dependan económicamente; hijos mayores de 25 with disability may qualify; only titular principal holders of NE-2/3/4, TP-3/4/5/7/9/10/15 and RE may have beneficiaries. Same scope as before — immediate and dependent only, never non-dependent. Decreto 1067 de 2015 (2015-05-26) later compiled and, with Decreto 1743 de 2015, re-structured the beneficiary rules; that is after 1 Jan 2015. Practice: T-338/2015 (tutela; legalization of daughter/spouse as beneficiary) and tutela-migration caseload indicate the right is invoked and granted in cases of violation, but visa-category-bound, so Sometimes."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001 (visas/control de extranjeros)",
+     "article": "Arts. 56-59 (TC/TP), 83-85 (RN), 20 (no appeal)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01 (Arts. 29-38 survived by Decreto 4000 de 2004, derogated by Decreto 834 de 2013)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004 (visas, control de extranjeros, expulsión)",
+     "article": "Arts. 33-35 (Visa Temporal Cónyuge/Compañero and Padre/Madre), Art. 50 (Residente familiar), Art. 53 (Beneficiarios)",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-24 (derogated by Decreto 834 de 2013, Art. 76)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 834 de 2013 (disposiciones migratorias)",
+     "article": "Art. 9 (De los Beneficiarios), Arts. 4-6 (visa categories)",
+     "role": "predecessor",
+     "in_force": "2013-04-24 to 2015-05-26 (compiled into Decreto 1067 de 2015, then derogated by Decreto 1743 de 2015)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017 (disposiciones en materia de visas)",
+     "article": "Art. 26 (Destinatarios), Art. 29 (Vinculación familiar), Art. 58 (Requisitos específicos)",
+     "role": "cited",
+     "in_force": "2017-08-02 to 2022-10-20 (derogated by Resolución 5477 de 2022)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 56-59, 20, 53",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 56 ... La Visa Temporal Cónyuge o Compañero(a) Permanente de Nacional Colombiano podrá ser otorgada por el Grupo Interno de Trabajo ... al extranjero que haya contraído matrimonio válido con un nacional colombiano, o al que reúna los requisitos para ser considerado como compañero permanente",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "what_changed": "2001: establishes visa categories incl. TC (spouse/partner of Colombian national), TP (parent of Colombian national), RN (resident as family of Colombian national) and the beneficiary-diplomatic-visa rule. Art. 20: no appeal against visa denial. Family reunification limited to Colombian nationals' immediate relatives."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 33-35, 50, 53",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 53. Las visas a que se refiere el presente Decreto, salvo las excepciones contempladas en el parágrafo del presente artículo, podrán otorgarse ... en calidad de Beneficiario al cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero, previa prueba del vínculo o parentesco. En este caso, la ocupación del beneficiario será hogar o estudiante",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+     "what_changed": "2004: replaces Decreto 2107 de 2001 (except Arts. 29-38); creates family visas (TC/TP) and the beneficiary-visa regime requiring economic dependency proof (immediate family only)."
+    },
+    {
+     "date": "2014-01-30",
+     "instrument": "Decreto 132 de 2014",
+     "article": "Art. 4 (modifica art. 9 Decreto 834 de 2013)",
+     "kind": "amended",
+     "passage": "el artículo 9º del Decreto 834 al establecer que podrá otorgarse visa en calidad de beneficiario al cónyuge, compañero(a) permanente, padres e hijos que dependan económicamente del titular, previa prueba del vínculo o parentesco",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70310",
+     "what_changed": "2014: modifies Decreto 834 de 2013 Art. 9 — beneficiary visa to spouse/partner, parents and children dependent economically; >25 with disability may qualify. Same scope."
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 26, Art. 29, Art. 58",
+     "kind": "enacted",
+     "passage": "Podrán ser titulares de visa en calidad de beneficiarios los miembros del núcleo familiar, dependientes económicos del titular principal de una visa tipo “M” o “R” en cualquier caso, o del titular principal de una visa tipo “V” solo cuando se haya otorgado para las actividades contempladas en los numerales 12 a 15 del artículo 10. Parágrafo: Como regla general, se entenderán como miembros del núcleo familiar del titular principal de una visa su cónyuge o compañero(a) permanente, sus padres cuando dependan económicamente de él, sus hijos menores de veinticinco (25) años o mayores de esta edad cuando tengan una discapacidad que les impida tener independencia económica",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+     "what_changed": "2017: visa resolution; same family-reunification scope (immediate, dependent) + economic-responsibility declaration (Art. 58 ¶ 3: communication declaring dependency and economic responsibility). This is the regime on 1 Jan 2020."
+    }
+   ],
+   "repealed_search": "No repeal-needed: the 2020 answer is not the lowest option. Searched for family-reunification protections repealed before 2020: Decreto 2622 de 2009 (derogated Decreto 4000 Arts. 34-35, padre/madre visas, but the codification surviving in art. 53 was intact) and Decreto 834 de 2013 (repealed Decreto 4000 Arts. 33-40). No pre-2000 instrument was read as providing broader family reunification; Decreto 2107's family categories were preserved for Colombian nationals and dependents only.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Sentencia T-338 de 2015 (Colombia) — migrante solicitante legalización como beneficiaria",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2015/t-338-15.htm",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Sentencia T-214 de 2014 (Colombia) — unidad familiar",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/t-214_2014.htm",
+     "year": 2014,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "Decreto 4000 de 2004 art. 53 / Decreto 834 art. 9 text (law only)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+     "year": 2004,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2005"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The 1 Jan 2020 answer rests on Resolución 6045 de 2017 (read). Earlier dates rest on Decreto 834/132 de 2014 (read), Decreto 4000 de 2004 arts. 50-53 (read) and Decreto 2107 de 2001 arts. 56-59, 83-85 (read). Practice evidence exists only from 2011-2015 tutela rulings; 2000-2010 practice evidence is missing.",
+   "sources_opened": [
+    {
+     "title": "Decreto 2107 de 2001 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (alcaldiabogota/sisjur)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013 (alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52926"
+    },
+    {
+     "title": "Resolución 6045 de 2017 (jurinfo)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    },
+    {
+     "title": "T-338/2015 (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2015/t-338-15.htm"
+    },
+    {
+     "title": "T-214/2014 (cancilleria)",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/t-214_2014.htm"
+    }
+   ],
+   "starting_answer_concern": "None on the protection answer: the MRD's citation to Resolución 5477 de 2022 Art. 93 (in force 2022) is correctly flagged as post-2020, and the 2020 answer (Conditional) is unchanged from the pre-2020 regime. The implementation rating 'Usually' for 2020 is not corroborated by any source read here; the only practice evidence found is tutela rulings confirming the right in specific cases, which supports 'Sometimes' rather than 'Usually'.",
+   "confidence": "medium",
+   "notes": "MRD's citation (Resolución 5477 de 2022 Art. 93) entered into force 20 Oct 2022; the 2020 answer rests on Resolución 6045 de 2017 Arts. 26/29/58 (identical scope). Non-dependent family members are never eligible in any period. Tuning: pre-2001 (1 Jan 2000 answer) rests on Decreto 2107/2001 in force from Oct 2001, so 1 Jan 2000 is reconstructed from the pre-2004/2001 regime — flagged as weaker."
+  },
+  "q75": {
+   "question_id": 75,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Constitución Política art. 86 (tutela) and Decreto 2591 de 1991 (in force from 1992) establish the tutela action available to any citizen or foreigner against any public authority — a fundamental-rights remedy that reaches family-reunification refusals (tutela used in cases of denial/detention of family reunification). Decreto 2107 art. 20: 'Contra el acto administrativo que niegue el otorgamiento o cancele una visa no procede recurso alguno' — no administrative-appeal route; tutela is the only remedy. On 1 Jan 2000 Decreto 2107 de 2001 (published 2001-10-08) did not yet exist; the pre-2001 regime is not fully read — marked Rarely on thin evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Constitution art. 86 + Decreto 2591/1991 continue in force. Decreto 4000 de 2004 (Dec 2004) governs migration; no appeal route against visa denial is specified (tutela remains the only constitutional remedy). Practice evidence 2000-2005: none read (DAS-era, scarce tutela data). Rarely, on thin evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Constitution art. 86 + Decreto 2591/1991 still in force. Decreto 4000 de 2004 arts. 53/62 continue. Tutela used in family-reunification cases around 2012-2014 (T-452/12; T-214/14; T-338/15); earlier practice not read. Conditional protection; implementation Rarely."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Conditional",
+     "implementation": "Rarely",
+     "basis": "Constitution art. 86 + Decreto 2591/1991 + Decreto 834/132 beneficiary regime. Tutela remains the only route against visa-family refusals; documented practice (T-338/2015, T-214/2014, T-452/2012) is selective — protection granted case-by-case in deporte/expulsion and family-unity cases, with denial in ordinary visa-denial situations. Implementation Rarely, thin evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Art. 86 (acción de tutela)",
+     "role": "other_in_force",
+     "in_force": "1991-07-04 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 2591 de 1991",
+     "article": "(tutela procedure)",
+     "role": "other_in_force",
+     "in_force": "1992-01-01 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 20 (no appeal against visa denial)",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01 (family-relevant; arts. 29-38 survived to Decreto 834 de 2013)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "(visa regime; no appeal route)",
+     "role": "cited",
+     "in_force": "2017-08-02 to 2022-10-20",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2001-10-08",
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Art. 20",
+     "kind": "enacted",
+     "passage": "ARTÍCULO 20. Contra el acto administrativo que niegue el otorgamiento o cancele una visa no procede recurso alguno.",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+     "what_changed": "2001: bars administrative appeal against visa denial (no recurso), reinforcing tutela as the only constitutional remedy; family-reunification refusals therefore reach tutela."
+    },
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "(family visas arts. 33-35; beneficiary art. 53)",
+     "kind": "enacted",
+     "passage": "Las visas a que se refiere el presente Decreto ... podrán otorgarse ... en calidad de Beneficiario al cónyuge, compañero(a) permanente, padres e hijos ...",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+     "what_changed": "2004: pre-2004 appeal structure replaced; tutela remains the only remedy in all periods."
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "(visa regime)",
+     "kind": "enacted",
+     "passage": "Resolución derogada a partir del 20 de octubre de 2022 ... (contenidas en la citada Resolución 5477 de 2022)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+     "what_changed": "2017: new visa regime; no appeal route to visa denial specified; tutela remains the only constitutional remedy."
+    }
+   ],
+   "repealed_search": "Searched for a pre-2000 appeal route in Decreto 2107 predecessor texts and in Decreto 4000 de 2004; the only explicitly no-appeal text read is Decreto 2107 art. 20 (2001). No new appeal remedy appears between 2000 and 2020; tutela constitutional remedy is continuous.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "T-338 de 2015 — migrante beneficiaria, tutela ordena legalización",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2015/t-338-15.htm",
+     "year": 2015,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "T-214 de 2014 — unidad familiar, residencia",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/t-214_2014.htm",
+     "year": 2014,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "Boletín temático de jurisprudencia 4 — migrantes (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": 2017,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The tutela remedy is constitutional and unchanged across 2000-2020; the actual visa regime is the variable. Practice of tutela in family-reunification cases is documented from 2012-2015; earlier periods are thin (DAS-era and pre-2007 without tutela resources for families).",
+   "sources_opened": [
+    {
+     "title": "Decreto 2107 de 2001 (funcionpublica)",
+     "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607"
+    },
+    {
+     "title": "Decreto 4000 de 2004 (alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460"
+    },
+    {
+     "title": "Resolución 6045 de 2017 (jurinfo)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    },
+    {
+     "title": "T-338 de 2015",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2015/t-338-15.htm"
+    },
+    {
+     "title": "T-214 de 2014",
+     "url": "https://cancilleria.gov.co/normograma/compilacion/docs/t-214_2014.htm"
+    }
+   ],
+   "starting_answer_concern": "The starting implementation rating 'Rarely' is consistent with the thin 2010s practice; however the citation's reference to tutela as protection of family reunification is an interpretation — documented tutela cases concern deportation/expulsion and unidad familiar rather than routine visa refusal. The answer 'Conditional' is supported across the whole period.",
+   "confidence": "medium",
+   "notes": "No ruling was read in full; tutela decisions cited as practice only. No administrative appeal route exists for family-reunification refusal in any period; tutela is the only judicial remedy."
+  },
+  "q77": {
+   "question_id": 77,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "2000: no same-sex recognition in migration family-reunification framework or in civil law — Constitución art. 42 refers to matrimonio/UMH defined as between man and woman (Ley 54 de 1990; pre-C-075/2007), and no rule recognizes same-sex partners in the reunification framework."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000; C-075 de 2007 (7 Feb 2007) had not entered by 2005 — same-sex partners could not be recognized as permanent partners for migration purposes. C-577/2011 and SU-214/2016 postdate this date."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "C-075/2007 (7 Feb 2007) recognized same-sex couples in civil-union patrimonial regime; C-577/2011 (26 Jul 2011) extended legal protection to UMH and same-sex partnerships; the reunification categories 'cónyuge o compañero(a) permanente' then covered same-sex partners. Practice 2010: concordante visa-beneficiary practice; no direct statistics read — mark Sometimes."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "C-075/2007 + C-577/2011 + C-131/2018 (2018; recognized same-sex families in 2018) — pending that, recognition confirmed. 1 Jan 2015: C-577/2011 in force. Implementation: documented tutela cases and the visa-beneficiary verification practice of Migración Colombia; full statistics read not found — rate Sometimes; Usually, noting thin evidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Constitución Política de Colombia",
+     "article": "Arts. 42, 100",
+     "role": "other_in_force",
+     "in_force": "1991-07-04 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Sentencia C-075 de 2007",
+     "article": "(régimen patrimonial de compañeros permanentes)",
+     "role": "cited",
+     "in_force": "from 2007-02-07",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Sentencia C-577 de 2011",
+     "article": "(UMH y parejas del mismo sexo)",
+     "role": "cited",
+     "in_force": "from 2011-07-26",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Sentencia SU-214 de 2016 (not SU-216; MRD citation discrepancy)",
+     "article": "(matrimonio igualitario)",
+     "role": "cited",
+     "in_force": "from 2016-04-28",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Sentencia C-131 de 2018",
+     "article": "(familias, matrimonio, UMH, parejas del mismo sexo)",
+     "role": "cited",
+     "in_force": "from 2018-12-12 (2018)",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017 / Decreto 834 de 2013 art. 9",
+     "article": "Art. 26/9 (beneficiary = cónyuge o compañero(a) permanente)",
+     "role": "cited",
+     "in_force": "2013-04-24 to 2022-10-20 (6045); 2013-2015 (834)",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2007-02-07",
+     "instrument": "Sentencia C-075 de 2007 (Corte Constitucional)",
+     "article": "(régimen patrimonial de compañeros permanentes)",
+     "kind": "ruling",
+     "passage": "En ... nada justifica que se obligue a ... que la unión marital de hecho, también cobija a las parejas del mismo sexo",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2007/c-075-07.htm",
+     "what_changed": "2007: first recognition of same-sex partners in UMH; patrimonial rights extended. Family-reunification 'compañero(a) permanente' now covers same-sex partners."
+    },
+    {
+     "date": "2011-07-26",
+     "instrument": "Sentencia C-577 de 2011",
+     "article": "(UMH)",
+     "kind": "ruling",
+     "passage": "…se resolvió tratar a las parejas de personas del mismo sexo como si fueran una unión marital de hecho, hasta tanto se supla el déficit de protección",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=80846",
+     "what_changed": "2011: confirms same-sex pairs treated as UMH; protection for unmarried same-sex partners."
+    },
+    {
+     "date": "2016-04-28",
+     "instrument": "Sentencia SU-214 de 2016",
+     "article": "(matrimonio igualitario)",
+     "kind": "ruling",
+     "passage": "…las parejas del mismo sexo no cuentan con una opción clara, idónea y jurídicamente eficaz para contraer matrimonio",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2016/su214-16.htm",
+     "what_changed": "2016: same-sex marriage constitutionalized; the family reunification framework ('cónyuge o compañero(a) permanente') reaches same-sex married couples. Note: MRD cited SU-216 de 2016; the ruling read is SU-214/2016."
+    },
+    {
+     "date": "2018",
+     "instrument": "Sentencia C-131 de 2018",
+     "article": "(familias)",
+     "kind": "ruling",
+     "passage": "…incluye familias originadas en el matrimonio, en las uniones maritales de hecho, así como las constituidas por parejas del mismo sexo",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2018/C-131-18.htm",
+     "what_changed": "2018: confirms recognition of families formed by same-sex partners, including in migration family-reunification framework."
+    }
+   ],
+   "repealed_search": "Searched for same-sex protection repealed before 2020: no repeal found — C-075/2007, C-577/2011, SU-214/2016, C-131/2018 all remain in force. Pre-2007 law: explicit gender restriction on UMH (Ley 54 de 1990 art. 1) removed interpretively by C-075/2007 — no statutory amendment, so not a repeal event.",
+   "rulings": [
+    {
+     "court": "Corte Constitucional",
+     "reference": "C-075 de 2007",
+     "date": "2007-02-07",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "C-577/2011, SU-214/2016, C-131/2018",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2007/c-075-07.htm"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "C-577 de 2011",
+     "date": "2011-07-26",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "SU-214/2016",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=80846"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "SU-214 de 2016",
+     "date": "2016-04-28",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "C-131/2018",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2016/su214-16.htm"
+    },
+    {
+     "court": "Corte Constitucional",
+     "reference": "C-131 de 2018",
+     "date": "2018",
+     "read_in_full": false,
+     "general_rule": true,
+     "later": "none found",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2018/C-131-18.htm"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Uniandes Consultorio Jurídico informe (2026) — reunificación familiar de extranjeros, menciones a cónyuge o compañero(a) permanente",
+     "url": "https://derecho.uniandes.edu.co/wp-content/uploads/2026/06/informe-cj-migrantes-irap-01jun2026-1.pdf",
+     "year": 2026,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Boletín temático de jurisprudencia 4 — migrantes (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf",
+     "year": 2017,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "C-075/2007 and C-577/2011 confirm the recognition of same-sex relationships in the family-reunification framework; SU-214/2016 (MRD cites SU-216/2016, a discrepancy) constitutionalizes same-sex marriage. Rulings were read in relatoria; full-text reading not completed. Implementation: no statistics of same-sex visa beneficiaries found — thin evidence, so implementation rated sometimes/usually with low-medium confidence.",
+   "sources_opened": [
+    {
+     "title": "Sentencia C-075 de 2007 (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2007/c-075-07.htm"
+    },
+    {
+     "title": "Sentencia C-577 de 2011 (alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=80846"
+    },
+    {
+     "title": "SU-214 de 2016 (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2016/su214-16.htm"
+    },
+    {
+     "title": "C-131 de 2018 (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2018/C-131-18.htm"
+    },
+    {
+     "title": "Boleán temático — migrantes (corteconstitucional)",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/boletines/Boletin/Bolet%C3%ADn-tem%C3%A1tico-de-jurisprudencia-4-Migrantes.pdf"
+    }
+   ],
+   "starting_answer_concern": "The starting MRD implementation rating 'Effectively Always' is not corroborated by any practice source read here (no visa-beneficiary-by-sex-partner statistics were found); the MRD citation also appears to mis-cite SU-216/2016 (the actual ruling is SU-214/2016, 28 April 2016).",
+   "confidence": "medium",
+   "notes": "Discrepancy: MRD's SU-216/2016 (cited as recognizing same-sex marriages) was verified in search as SU-214/2016; the MRD citation is treated as a mis-cite in notes, not corrected in the answer. For 2010 and 2015, C-075/2007 and C-577/2011 in force; marriage recognition (SU-214/2016) is post-Jan-2015. Same-sex protection arises via UMH, not marriage, in 2015."
+  },
+  "q79": {
+   "question_id": 79,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "De 2107 Arts. 56-59: family visas (TC/TP) require sponsor's Colombian identity, civil-registration of marriage/partnership and written declaration by the Colombian parent that the foreigner responds económicamente por el hijo — a declaration of economic responsibility is a resource condition. Decreto 2107 has no provision allowing family reunification regardless of resource conditions."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 53: beneficiary visa requires the beneficiary to depend economically on the holder and proof of dependence (and art. 34-35 for Padre/Madre summaries require economic-responsibility declarations). Resource proof is a condition of reunification."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 4000 de 2004 art. 53 in force: beneficiary visas to spouse/partner, parents and children who depend economically on the holder — dependency-proof requirement persists. No provision removes resource conditions."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 834 de 2013 art. 9 (mod. by Decreto 132 de 2014): beneficiary visa to cónyuge/compañero(a) permanente, padres and hijos menores de 25 que dependan económicamente; hijos >25 with disability qualify — proof of vínculo o parentesco or dependencia económica required. Resource dependency persists."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Decreto 2107 de 2001",
+     "article": "Arts. 56-59 (TC/TP), 20",
+     "role": "predecessor",
+     "in_force": "2001-10-08 to 2004-12-01",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Arts. 33-35, 50, 53",
+     "role": "predecessor",
+     "in_force": "2004-12-01 to 2013-04-24",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 834 de 2013 art. 9",
+     "article": "Art. 9 (Beneficiarios)",
+     "role": "predecessor",
+     "in_force": "2013-04-24 to 2015-05-26",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 58 ¶ 3 (communication declaring dependency and economic responsibility)",
+     "role": "cited",
+     "in_force": "2017-08-02 to 2022-10-20",
+     "history_read": "version_history"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-12-01",
+     "instrument": "Decreto 4000 de 2004",
+     "article": "Art. 53",
+     "kind": "enacted",
+     "passage": "…podrá otorgarse ... en calidad de Beneficiario al cónyuge, compañero(a) permanente, padres e hijos, quienes dependen económicamente del extranjero, previa prueba del vínculo o parentesco.",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+     "what_changed": "2004: beneficiary visa requires economic-dependency proof — a resource condition on family reunification."
+    },
+    {
+     "date": "2014-01-30",
+     "instrument": "Decreto 132 de 2014",
+     "article": "Art. 4 (modifica art. 9 Decreto 834 de 2013)",
+     "kind": "amended",
+     "passage": "Podrá otorgarse visa en calidad de beneficiario al cónyuge, compañero(a) permanente, padres e hijos menores de veinticinco (25) años que dependan económicamente del titular",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=70310",
+     "what_changed": "2014: dependency persists — proof of connection or economic dependency required."
+    },
+    {
+     "date": "2017-08-02",
+     "instrument": "Resolución 6045 de 2017",
+     "article": "Art. 58 ¶ 3",
+     "kind": "enacted",
+     "passage": "Comunicación escrita suscrita por el titular principal en la cual solicite la visa de beneficiario y haga una declaración de dependencia y responsabilidad económica por los gastos inherentes al viaje y/o estadía del beneficiario en el territorio nacional",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+     "what_changed": "2017: economic-responsibility declaration required — resource condition on family reunification (basis of the starting answer)."
+    }
+   ],
+   "repealed_search": "Searched for a provision allowing family reunification regardless of resource conditions between 2000 and 2020: none found. All three regimes (Decreto 2107, Decreto 4000, Decreto 834/132, Resolución 6045) condition family reunification on sponsor's economic responsibility/dependency.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Resolución 6045 de 2017 Art. 58 (law only)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+     "year": 2017,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2020"
+    },
+    {
+     "title": "Decreto 834 de 2013 art. 9 / Decreto 132 de 2014 (law only)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52926",
+     "year": 2013,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "around_2010"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "No practice statistics of family-reunification denials examined; implementation is 'Does Not Apply' because the answer is 'No' in every period — rated from law only.",
+   "sources_opened": [
+    {
+     "title": "Decreto 4000 de 2004 art. 53 (alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460"
+    },
+    {
+     "title": "Decreto 834 de 2013 art. 9 mod. Decreto 132 de 2014 (alcaldiabogota)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52926"
+    },
+    {
+     "title": "Resolución 6045 de 2017 Arts. 26/58 (jurinfo)",
+     "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm"
+    }
+   ],
+   "starting_answer_concern": "None on the protection answer — the starting 'No' matches the resource-condition provisions of every period. Implementation 'Does Not Apply' is correct because the answer is 'No'.",
+   "confidence": "high",
+   "notes": "No change across 2000-2020; resource conditions (dependency, economic responsibility, proof) persist through all regimes. 2001-2005 regime per Decreto 2107 arts. 56-59 (sponsor's declaration of economic responsibility) was reconstructed from the Decreto 2107 text and Decreto 4000's derogation; only Decreto 2107 arts. 56-59 were read."
+  }
+ },
+ "meta": {
+  "turns": 27,
+  "calls": 33,
+  "searches": 15,
+  "reads": 18,
+  "out_tokens": 20584,
+  "peak_context": 52906,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 399
+ },
+ "opened": [
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "beneficiari | familiar | núcleo | 25 | dependencia"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1067_2015.htm",
+   "find": "2.2.1.11.9 | DE LOS BENEFICIARIOS | UNIDAD FAMILIAR"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "beneficiari | familiar | Núcleo"
+  },
+  {
+   "url": "https://jurinfo.jep.gov.co/normograma/compilacion/docs/resolucion_minrelaciones_6045_2017.htm",
+   "find": "REQUISITOS ESPECÍFICOS PARA SOLICITAR VISA DE BENEFICIARIO"
+  },
+  {
+   "url": "https://cancilleria.gov.co/normograma/compilacion/docs/decreto_4000_2004.htm",
+   "find": "VISA DE RESIDENTE COMO FAMILIAR DE NACIONAL COLOMBIANO | CAPITULO I"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=52926",
+   "find": "beneficiario"
+  },
+  {
+   "url": "https://www.oas.org/dil/Migrants/Colombia/Decreto%20N%C2%B0%204000%2027-12-2004.pdf",
+   "find": "FAMILIAR | BENEFICIARIOS | 53 | 50"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/decreto_4000_2004_pr001.pdf",
+   "find": "ARTÍCULO 50 | ARTÍCULO 53 | BENEFICIARIO"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=51460",
+   "find": "ARTÍCULO 50 | BENEFICIARIOS | Visa de Residente como Familiar"
+  },
+  {
+   "url": "https://www.medellin.gov.co/normograma/docs/astrea/docs/decreto_2107_2001.htm",
+   "find": "artículo 29 | cónyuge o compañero permanente | parientes hasta el primer grado"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "ARTÍCULO 56 | ARTÍCULO 57 | ARTÍCULO 62 | ARTÍCULO 58"
+  },
+  {
+   "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_2107_2001_pr001.htm",
+   "find": "56. | 57. | 58. | 62"
+  },
+  {
+   "url": "http://historico.presidencia.gov.co/prensa_new/decretoslinea/2001/octubre/08/dec2107082001.doc",
+   "find": "ARTÍCULO 56 | ARTÍCULO 57 | ARTÍCULO 60 | BENEFICIARIOS"
+  },
+  {
+   "url": "https://normograma.info/migracion/docs/decreto_2107_2001_pr001.htm",
+   "find": "56. | cónyuge o compañero permanente"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "Cónyuge o Compañero"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "Cónyuge o Compañero(a) Permanente de Nacional"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76607",
+   "find": "PADRE O MADRE | RESIDENTE COMO FAMILIAR | RESIDE"
+  },
+  {
+   "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=71484",
+   "find": "beneficiario | dependencia | economía"
+  }
+ ],
+ "searches": [
+  "Resolución 6045 de 2017 Colombia visas reunificación familiar beneficiario",
+  "Decreto 1067 de 2015 artículo reunificación familiar visa beneficiario",
+  "Decreto 834 de 2013 artículo visa TP-14 vínculo familiar beneficiario familia",
+  "Decreto 4000 de 2004 Colombia ingreso familiar reunificación familiar visa",
+  "Decreto 4000 de 2004 \"artículo 50\" visa residente familiar nacional colombiano",
+  "Decreto 2107 de 2001 Colombia \"artículos 29\" \"beneficiarios\" visas extranjeros",
+  "Decreto 2107 de 2001 \"cónyuge o compañero\" nacional colombiano visa temporal artículo",
+  "Colombia Sentencia SU-216 de 2016 Unión marital de hecho homosexual matrimonio",
+  "Colombia Sentencia C-577 de 2011 unión marital de hecho",
+  "Colombia Sentencia C-075 de 2007 unión marital de hecho misma sexo",
+  "Colombia Sentencia C-131 de 2018 matrimonio mismo sexo",
+  "Migración Colombia visa beneficiario seguimiento tutela rechazo familia reunificación 2015",
+  "Colombia tutela reunificación familiar migrante rechazada decisión 2012 2013 2014",
+  "Tutela Colombia extranjero reunificación familiar refugiado 2012 2013 2014 migración",
+  "\"SU-216\" 2016 Corte Constitucional Colombia"
+ ]
+}

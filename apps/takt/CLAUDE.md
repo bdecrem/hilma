@@ -1,5 +1,8 @@
 # Takt (iOS + Mac Catalyst)
 
+**Free blues we can ship** (public-domain 1920s records, songs free as compositions, what was
+ruled out, links and measured tempo; researched 2026-12-10): [`FREE-BLUES.md`](FREE-BLUES.md).
+
 A piano course for grown-ups: the conservatory and the club. Level 1 is the blues. **The spec is
 [`BRIEF.md`](BRIEF.md)** (product principles, design tokens, layouts, the Lesson 1 step table, the
 modules, milestones M0–M4); read it before any change. Started 2026-10-24.
@@ -2381,6 +2384,206 @@ cover stealing anchors, a hand of 30 moves on a Level 2 song, a Beginner on one 
   the playhead, an Adaptive run at "Level 4.5", the card's Jam, and Restlicht's jam screen.
   DEBUG: `-Jam <song>`.
 
+- **A lesson that stands by itself, "Blues Chord Progressions: Slow Burn": 0.1 (138), 2026-12-08.**
+  Bart: "make me a Lesson that stands by itself ... (a) an illustration / explanation ... that
+  explains the structure of blues (b) and then the specific chords in this song (c) and then it
+  shows me the fingering for that chord progression and has me practice that at various speeds
+  ... (d) THEN it has me play the song and master it ... with MINIMAL changes to software
+  modules". Slow Burn already is the standard 12 bars in G (G G G G, C C G G, D C G D), so the
+  song stayed. What was added:
+  - **The chart**: `slow_burn.py --triads` → `song-slow-burn-triads.json` ("Slow Burn Chords"),
+    the record with its chords part replaced by the triad of the bar in root position (G B D,
+    C E G, D F♯ A; 5 3 1) on every beat, every note weight 1, the bars named G, C, D. It carries
+    Slow Burn's ladder patch: Beginner 0.38/s (the root, once a bar), Easy 0.74 (two notes on 1
+    and 3), Medium and up 1.48 (the whole chart). Medium is over BLUES.md's band (0.9–1.2) on
+    purpose: every quarter note at 90 is what he asked for. **Not in `Song.catalog`**, so it is
+    not on the Stage's set list; the module opens it.
+  - **The module** `Content/lesson-B1.json` (entry `LessonEntry.slowBurn`, first on Learn), on
+    the lesson band transposed to G (`transpose: -5`): lesson 1 two cards and the chord on the
+    1 at 60; lesson 2 the chord on every beat at 60; lesson 3 a ramp 60 → 90 by 10 (horns in at
+    80) and two clean at 90; then the song.
+  - **A card with a picture** (`Lesson.Step.figure`, `Lesson/CardFigure.swift`): `form` draws
+    the twelve bars as three labeled lines of four, the bar being played filled; `chords` draws
+    each chord of the form on a small keyboard with the card's own `pattern` as keys and
+    fingers, the sounding one lit. Both move with the band behind the card. A card with a
+    picture may open a lesson (and a module); a plain card still may not.
+  - **A module that ends on a song** (`Lesson.SongGoal`, the module file's `song`): a row
+    after the lessons ("The song"), locked until they are done, done at the grade (an A on
+    chords, Medium); it counts as one more lesson on the module's bar and its Learn card.
+    Lessons complete offers "Play Slow Burn"; leaving the Stage lands on the module
+    (`AppModel.startModuleSong`, `fromModuleSong`). The engine knows nothing of it.
+  - Checks: `-LessonCheck` 910 of 910 (two new "slow burn" cases). Looked at on the Mac build
+    headlessly: Learn, the module, both cards, the intro, Lessons complete, the song on the
+    Stage (`-Module B1 -Route lesson [-Step n] [-StepComplete 1]`, `-Module B1 -ModuleSong 1`).
+    **Not looked at on a phone** (this iMac may not boot a simulator), and not played by hand.
+
+- **0.1 (139), 2026-12-09: "Blues Chord Progressions: Roosevelt Road", the same lesson in A minor,
+  on a new track.** Bart: "This is great but now make the exact same lesson approach but for a
+  track in Aminor. Make a new blues track if needed. Make it awesome in the type of blues we
+  like". **The record** (`scripts/songs/roosevelt_road.py` → `song-roosevelt-road.json`, on the
+  Stage under All tracks, glyph `road`): a West Side Chicago minor blues at 90, straight
+  eighths, four choruses (2:08), built the way McLemore was (the electric guitar and the bass
+  on one riff in unison, the piano on its accents); the plain minor form Am Am Am Am, Dm Dm Am
+  Am, Em Dm Am Em; the riff pushes on the "and" of 2 and the kick plays the push. Charts by
+  McLemore's patch: melody 0.33 · 0.45 · 0.71 · 1.15 · 1.70 a second (Beginner, Easy, Easy+,
+  Medium, Hard), no hand move below Medium (8 moves in 5 moments there), chords 0.36 · 0.68 ·
+  0.84 · 0.84 · 1.15 (Medium 0.06 under BLUES.md's 0.9 band: Easy+ and Medium differ by chord
+  size only). Render −22.7 dBFS mean, peak −1.3. Not heard by Bart yet. **The lesson**
+  (`lesson-B2.json`, second on Learn): B1's steps with no code change, over `band-minor-A`,
+  numerals i iv v, `minorThird` in the patterns, the keys A C E, D F A, E G B; it ends on
+  `song-roosevelt-road-triads` (`--triads`: the triad on every beat, 567 notes, not on the set
+  list). `-LessonCheck` 936 passed; the Learn list, module, first card and the song's chart
+  looked at on the Mac build.
+
+- **0.1 (140), 2026-12-09: the A minor suite, "A Minor Blues: Roosevelt Road" (lesson-B2 grown).**
+  Bart: after the full song "add another more advanced chord progression mode that's more
+  musical ... then add the scales component: now practice the A minor scale, and then a
+  companion melody line, in that scale ... and then a scale improv ... that should be the full
+  suite". **A module can hold songs between its lessons**: `Lesson.songs` (each `SongGoal` with
+  `after`, the lesson it follows, and an `invite` line), `songGoals` in row order (`song` still
+  works: B1). A song opens when its lesson is done and never blocks the lessons after it; the
+  module's button and card point at the first open item in row order (`AppModel.nextSong`,
+  `songDone`, `startModuleSong(code, index:)`; DEBUG `-ModuleSong n`, 1-based); a completed
+  lesson offers its song first, the next lesson as the quiet button. **B2's rows:** lessons 1–3
+  (as before), song 1 (`-triads`, every beat), lesson 4 The groove (step `groove`: the triad on
+  the 1 and the 3 at 90), song 2 `song-roosevelt-road-comp` (`roosevelt_road.py --comp`: the
+  same triads in the record's rhythm; Medium 0.84 a second = the 1 and the 3, the 4 in the
+  answer bars; the pushes are Hard), lesson 5 The A minor scale (`scale-up`, `scale-updown`:
+  S1m's runs an octave up, A4–A5, each step with its own all-Am form), lesson 6 Five notes
+  (`penta`, A C D E G), song 3 the record's melody at Easy+ (0.71 a second, no hand move), and
+  the jam Your solo (`improv-road`, free, over `song-roosevelt-road`'s band, the teacher as
+  everywhere). 9 counted rows. Checks 936 passed; module, scale intro, improv intro and the
+  melody song looked at on the Mac build. Not played by hand.
+
+- **0.1 (141), 2026-12-09: the same suite in G, "G Blues: Slow Burn" (lesson-B1 grown).** Bart:
+  "complete the suite for the early track in G with all these same additions". Same nine rows
+  as B2: the three chord lessons, the song on every beat, The groove (step `groove`, the triad
+  on the 1 and the 3 at 90), `song-slow-burn-comp` (`slow_burn.py --comp`: the lesson's triads
+  in the record's rhythm, Medium 1.11 a second = the 1, the 3 and the 4), The G minor scale
+  (`scale-up`, `scale-updown`, G4–G5, spelled with flats), Five notes (G B♭ C D F), the record's
+  melody at **Easy** (0.43 a second; the sax line moves over two octaves, 14 hand moves, where
+  Roosevelt Road's has none: Easy+ is 0.87 and 18 moves), and the jam Your solo (`improv-burn`
+  over `song-slow-burn`'s band). The scale is minor over major chords on purpose and the
+  lesson says so. Slow Burn itself regenerates unchanged. Checks 936 passed.
+
+- **0.1 (142), 2026-12-09: a wrong key shows, and the wrong octave stops the step.** Bart played
+  Roosevelt Road's chords with a fourth key in most chords (B with the A minor: 84 strays on a 567
+  combo, a B) and the screen said nothing: "no real-time feedback AT ALL ... was my streak
+  broken?"; then the A minor scale an octave too high for seventeen rounds: "had no idea ... the
+  exercise should have stopped after a few notes with a big indicator". Both fixed for every song
+  and every lesson, not these two:
+  - **A wrong key is red** on the on-screen keyboard, while held and 0.6 s after (`KeyboardStrip`
+    `wrong`, `Key.Role.wrong`; `Player.wrongAt`). Both engines' `played` now return whether the key
+    was wrong: on a song, a key the part has nowhere within a beat; in a lesson, a key that takes
+    no expected note (a free step: a key outside the scale).
+  - **A wrong key breaks the streak** on a song (`GameEngine`: `combo = 0`), and the ring flashes
+    red (`ComboMeter`, which lost its 6 pt "COMBO" label).
+  - **The same wrong key three times inside eight bars** says so where the bar number was:
+    "Extra key: B" (`GameState.stray`, `Player.stray(at:)`). The "Bar 6 · Head" label is gone (the
+    rail and the line under the title say it); the count-in still shows there.
+  - **The wrong octave**: four keys in a row that are the step's notes moved by the same number of
+    octaves stop the step and the band (`LessonEngine.watchOctave`, `Output.octave`, gated engines
+    only). `OctavePanel` (StepPanel.swift) takes the pads' place: "One octave lower", a keyboard
+    wide enough for both places (red where the hand was, outlined where the notes are, the step's
+    first key lit) and an arrow. Playing or touching the lit key starts the step from the top.
+  - The "You played" box under the hand shows only for a key in the wrong octave ("+1 oct"); a key
+    in place is on the keyboard already.
+  - Looked at with `-TestKeys "83,84,86,88" -TestKeysAt 9 -TestBegin 1` (new hook: keys half a
+    second apart) on `-Route lesson -Module B2 -Step 8`, and `-TestKeys 59,59,59,59` over
+    `-Route game ... -Autoplay perfect`. LessonCheck 936 passed, 0 failed. How to read a run's real
+    key presses: `/usr/bin/log show --info --last 30m --predicate 'subsystem == "takt" AND
+    eventMessage BEGINSWITH "midi on"'` (zsh's own `log` builtin shadows the command).
+- **0.1 (144), 2026-12-09: the E suite, "E Blues: Lake Street" (lesson-B3, a new track).** Bart: "make
+  a learning module like we did for a and g, but this one is for e. And I want it to be by far our
+  most musical one: 1- the song needs to have awesome composition in one of the blues genres we
+  liked 2- the instrumentation needs to be carefully chosen and tuned etc 3- and it must have swing
+  and grit 4- and we want the same lessons approach and overall difficulty but we want to add in
+  more musical chords with swing and rhythmic patterns that just have great taste at each
+  difficulty and of course especially at the end of chords and for the melody tracks - I want to
+  be able to send this to a music teacher friend who loves blues and they should feel like we
+  respect the music and the music learning process".
+  - **The track: Lake Street**, a Chicago shuffle in E at 96, five choruses, 2:30
+    (`scripts/songs/lake_street.py`, through `takt-blues`; BLUES.md §5). The band of McLemore and
+    Halsted (the guitar through the amp, piano, bass, drums). One riff with a push; a verse sung
+    AAB with the piano answering; four bars of stop time; a solo over the piano's lump; the
+    half-step ending. Levels from stems; the mix −23.0 dB mean, peak −1.3. On the Stage under All
+    tracks, cover glyph `el` (the L on its trestle).
+  - **The module** (`Takt/Content/lesson-B3.json`, `LessonEntry.lakeStreet`, after B2 on the path):
+    seven lessons, four songs, a solo. 1 The twelve bars, 2 On every beat, 3 Up to speed (60 to 96
+    by 12), then the song with triads on every beat (`--triads`); **4 The boogie** (the root with
+    the fifth, sixth, seventh, sixth, a beat each, 72 then 96), then the song with the boogie
+    (`--boogie`; Hard doubles each beat on its late eighth); **5 Sevenths** (a card, then E7 A7 B7
+    as the third and the seventh alone, index finger and thumb: G♯ D, G C♯, A D♯, one key down to
+    the IV and two up to the V; then **the push**, the 1 and the late eighth of 2), then the song
+    in the record's rhythm (`--comp`); 6 Five notes (E G A B D under five fingers, on the beat
+    and then swung); **7 The blue note** (up through B♭, down without it), then the melody at
+    Easy+ and the solo jam (the scale with the B♭).
+  - The lesson format needed nothing new: the per-chord voicings, the swung tick and the negative
+    semitones were there already (the Chord Shapes module). The band is `band-blues-C` up four.
+  - **Two things the first look at the screens showed, fixed for every module:** the chords card
+    spelled E7 as "A♭ D" and B as "B E♭ F♯" from one fixed table; a chord's notes are now spelled
+    from the chord's own root (`LessonEngine.spell(_:in:)`: G♯ D, B D♯ F♯, and C7 keeps its B♭),
+    and a wrong key in a sharp major key is named with a sharp (`noteName(_:in:)`). And a step's
+    intro showed chords of more than four notes a bar as a row of finger badges ("2 1 2 1 2 1 …");
+    chords now always get the hand's legend, a row for each tone a finger plays, with when
+    ("Thumb (1) · sixth · on the 2 and the 4", "third of E7 · on the 1 and just before the 3").
+    A run (one note at a time) keeps its badges. `StepInfo.Finger` gained `before` and `when`.
+  - Measured (`measure.ts`, BLUES.md §2–3 notes): record chords 0.39 · 0.57 · 0.93 · 0.93 · 1.09,
+    melody 0.38 · 0.48 · 0.80 · 1.21 · 1.89 with 0 hand moves below Medium; no silence over 5 s.
+    LessonCheck: seven new cases (the keys of every new step against the songs' Medium charts,
+    the spelling, the legend). Not played by Bart yet; nobody has heard it but the meters.
+
+- **0.1 (145), 2026-12-10: Flex, the switch by the tempo knob.** Bart: "let's add a toggle in the
+  UI next to the BPM and call it something short but it means 'adaptive' and what it does is it
+  slows down automatically below the 100% speed if i make a bunch of mistakes, and starts speeding
+  up again if i do better. but only for practices, not for 'you must get x% at 100% of speed on
+  this track to advance' types of things ... or better yet, it's OFF by default, and if it's ON
+  and it gets triggered, then that run will not count to pass the next treshold ... think like a
+  ui designer."
+  - **The name is Flex** ("Adaptive" is already the Stage's level that moves between charts). It
+    belongs to the knob, so it is wherever the knob is, lessons and songs: `FlexSwitch` in
+    `TempoKnob.swift`, a capsule the height of the − / + with a lamp (hollow off, filled and
+    `signal` on) beside them on the Mac, and on the phone (no room beside the knob in either row) a small
+    plate in the ring's open bottom. Off by default, remembered (`flexTempo` in UserDefaults,
+    `Player.flex`, `toggleFlex()`); hover on the Mac says what it does. The knob itself is the
+    display: the number drops, the arc goes muted under the tick where it counts.
+  - **The rule is one struct, `Lesson/FlexTempo.swift`**, for both: the third mistake in the last
+    eight notes takes a tenth of full speed off, never under 60% (or the knob's bottom); eight
+    right in a row, or two bars of nothing but right notes on a sparser part, give a twentieth
+    back, never over full speed. A mistake is a note that went by unplayed or a wrong key (early
+    and late are not); a chord is one note, a mistake when any key of it was. One step a bar
+    (a turn lands on the next downbeat). Full speed is the step's tempo in a lesson (a ramp:
+    its target) and the song's on the Stage.
+  - **Nothing counts while it is slowed.** Lessons (`LessonEngine.flexNote`, fed from the live
+    marks; action `.flex(bpm)`): a chorus the band spent any of under the step's tempo does not
+    count (`flexLow`; the ramp too, which otherwise judges by the tempo a chorus ends at), and
+    the first whole chorus back at the step's tempo does. The coach says each turn ("Down to 86.
+    Play it right and the band comes back." / "Good. Up to 91." / "Back at 96. It counts
+    again."). Not on an improv (its pattern is only an idea), not during Show me. Songs
+    (`GameEngine.onOutcome` → `Player.gameFlexNote`): the first time it slows a run the run is
+    practice for good (`gameFlexed`; the subtitle reads "· 80% speed", then "· practice run" once
+    back at full; the result card "Flex slowed the band · practice, not on the board"), nothing
+    recorded, no goal cleared, like a run the knob slowed. That closed a hole the knob already
+    had: a run is practice when the band was under full speed at any point of it, its start
+    included (`gameWasSlow`), not only when it ends there (a run started at 70% and turned up on
+    the way used to go on the board; by hand it now reads "Slowed on the way · practice, not on
+    the board"). A note that goes by with no key played
+    in the last two bars is not a mistake there (the band does not crawl for a listener). In
+    practice inside a song it just follows.
+  - **With the knob:** a turn by hand is where the band is; Flex goes on from there and never
+    above full speed. Restart keeps the speed (as the knob always did). Turning Flex off while
+    it has the band slowed sends the band back to full speed, so what comes next counts.
+  - Also: the lesson bar's title no longer gives way to the staff lines (`layoutPriority`); DEBUG
+    `-SnapshotPhone 1` renders `-SnapshotAt` pictures in the phone's layout (393 × 852), so the
+    compact screens can be looked at on this Mac without a simulator; `-flexTempo YES` turns
+    Flex on for a headless run.
+  - Checked: LessonCheck's ten "flex:" cases (the rule; a gate at 90 with every other note dropped
+    goes 81, 72 and comes back to 90, and only the chorus played wholly at 90 counts; off, nothing
+    turns); headless on this Mac, sloppy autoplay: lesson B3 "On every beat" 60 → 54 → 50 → 53
+    with the coach's line, Slow Burn Short 90 → 54 and "C … at 60% speed, flex · not recorded".
+    Not played by Bart yet: the thresholds (three in eight, a tenth down, a twentieth up) are a
+    first guess to tune by his hands.
+
 ## The one transport (2026-11-08)
 
 Every screen that plays music draws the same controls in the same order and they always work:
@@ -2433,6 +2636,99 @@ a mode-specific control without putting it in the same place on the other screen
   hand's figures (`figures`: moves, moments, positions, span) and the leveling budgets
   (`Budget.of(level:solo:)`), the sheet being `LEVELING.md`. `Game/GameScreen.swift`:
   `TransportRow` (the scrubber and the quiet row, a run or practice alike), `RestartButton`.
+
+- **0.1 (146), 2026-12-10: a goal song has two modes, Practice and For the A; Flex's steps
+  doubled.** Bart, on Roosevelt Road's melody in B2 (an A to pass): "THAT TYPE of level should go
+  like this: (1) Practice it, in flex mode (2) and then when you're ready, it goes, 'now do the
+  'test''", with Flex "on by default for these types of cases", steps "twice as big" and "twice
+  as sticky: don't jump down or up as fast - take twice as long", and of the UI: "either (a) the
+  practice is a different step ... or (b) there are two buttons in the UI: Practice and Do It
+  ... THINK LIKE A DESIGNER AND PICK THE BEST ONE".
+  - **The choice: two buttons, as one switch.** Not two steps: a step here is something you
+    pass and practice has nothing to pass (give it a rule and it is a second test in front of
+    the test), and the way between the two goes both ways (miss the A, practice, try again).
+  - **`GoalRun`** (`Game/GameScreen.swift`: grade, floor, mode `practice` | `real`, `outcome`).
+    A song opened for a goal has one: a module's song (`AppModel.startModuleSong`) and a level's
+    song on the map (`start(goal:level:)`), through `goalSession(grade:done:)`: Practice until
+    the goal is done, for the grade after. `Player.goalRun`, passed through `startGame(goal:)`
+    and kept by every restart; nil for a song from the Stage, which is unchanged.
+  - **Practice:** Flex is on unless turned off there (its own remembered switch, `flexPractice`;
+    `Player.loadFlex()` picks by place, `toggleFlex` writes the place's key). The run plays to
+    its result and nothing is recorded at any speed (`runGame`: `goalRun?.mode == .practice`).
+    **For the A** (the goal's grade names it, "For the B"): full speed, no Flex (the switch is
+    not shown), the only run that goes on the board and clears the goal. Held with the scrubber
+    (Practice this part, four bars back, a drag on the rail) it is Practice from there.
+  - **The screen:** `GoalSwitch`, `PRACTICE | FOR THE A`, the lit side the mode, the other side
+    the song from the top in it (`Player.setGoalMode`): on the Mac at the left of the row under
+    the rail, on the phone under the title in the subtitle's place (the row has no room; the
+    title's column has `layoutPriority` there). The HUD's number on a goal song is the
+    **accuracy**, lit while it is at the grade, labeled "Accuracy · A at 90%" (a goal is passed
+    on accuracy, not points). The transport row sits over the highway (`zIndex`), so the
+    phone's Flex plate is not covered by a falling note.
+  - **The result card** on a goal song (`goalLine`, `goalButtons`, by `GoalRun.Outcome`):
+    Practice at full speed all the way at the grade: "You're ready: 96% at full speed · an A
+    is 90%", **Go for the A** in front, Practice again beside it. Any other Practice run: what
+    the band did ("Flex slowed the band to 72 · full speed is 90"), Practice again in front.
+    For the A, passed: "Passed: 93% at full speed", Continue (the way back) in front. Missed
+    by five points or less: Try again in front; by more: Practice in front. The way back reads
+    "Module" from a module's song (it said "Set list").
+  - **Flex, everywhere it runs** (`FlexTempo`): a fifth of full speed off on the sixth mistake
+    in the last sixteen notes, a tenth back after sixteen right in a row or four clean bars
+    (`cleanBars`); 90 goes 72, 54 and back 63, 72, 81, 90. One feel under one name, lessons
+    included (he asked for it on these songs; say so if lessons should keep the small steps).
+  - DEBUG `-GoalMode real|practice` opens a goal song on that side; `-Module B2 -ModuleSong 3`
+    is Roosevelt Road's melody as its row opens it. A result card is `-SnapshotAt "result:0"`
+    (the name must be `result`; any other name at 0 is the first frame).
+  - Checks 977/977: LessonCheck's ten "flex:" cases with the new figures (the gate at 90: 72,
+    then back to 90, and only a chorus played wholly at 90 counts). Seen headless on the Mac
+    build: the song opens "goal, practice", a sloppy player's band goes 90, 72, 54; a perfect
+    Practice run logs "not recorded" and shows the You're ready card; `-GoalMode real` opens
+    "goal, for the A" with no Flex switch. Not played by him yet.
+- **0.1 (147), 2026-12-10: keys above C5 are right while you play.** Bart, on Roosevelt Road:
+  "when i sent my improv to the agent, it returned a cool loop, but when i play it back it never
+  registers my notes as correct". His log (`lesson-log.txt`) showed the verdicts reading his runs
+  right (8/8 at 90), and Flex taking the band from 90 to 72 to 54 inside two runs, where nothing
+  counts. Cause: `LessonEngine.markPress`, the live mark behind the needle, the red keys and
+  Flex, took a key as right only inside `ScoringRules` 36...72 (C2 to C5), while the verdict
+  (`Scorer.judge`) widens that range to the step's own notes. The loop was D5 C5 D5 E5 | A4 C5
+  D5 E5: five of its eight notes above C5, so every run was five "mistakes" to Flex. The live
+  mark now uses the verdict's range (`liveRange`). The same fault sat under every step written
+  above C5 (the two-octave runs to A5). One new check replays his loop twice with Flex on.
+
+
+- **0.1 (148), 2026-12-10: two real records on the Stage, Texas Moaner Blues (1924) and Dipper
+  Mouth Blues (1923).** Bart: "add the easiest two, Texas Moaner and Dipper Mouth to the game,
+  like so: the actual recording, do not 'reinterpret it' but DO add it to the Game section of
+  our app, so it must have a chart for me to play. YOUR CALL: whether just chords and/or a
+  melody line, but definitely on various difficulty levels." Both are public domain in the US
+  (`FREE-BLUES.md`, `Takt/Licenses/README.md`).
+  **A record song** is a band whose top-level `record` is `{file, beats, cents, gainDb}`: the
+  audio (`Sounds/rec-*.caf`, mono 24 kHz ALAC, untouched), the second every beat falls on
+  (`beats[0]` = bar 1 beat 1; at least bars-with-tail × 4 + 1 of them, increasing), the tuning
+  your keys take (the record is never re-pitched), and its level. The record is the clock:
+  `Audio/Record.swift` plays it at full speed and `BandRenderer` re-anchors the transport on
+  every beat, so there is no tempo knob, no Flex, no fills, no Jam and no Agent mode on these
+  songs (`Song.isRecording`); pause, seek, count-in and practice work. It rides the drums
+  fader; the room reverb is off, so your keys are dry over it. Measured offline
+  (`scripts/takt/record-synctest.sh`, about 30 s): a scheduled piano note lands within 0.034 ms
+  of the record's beat over 72 beats, through a pause and a seek; other songs render
+  bit-identical.
+  **The charts** (my call: chords only; you are the band's pianist). `scripts/records/map.py`
+  tracks a record's beats and reads its bars; `scripts/songs/records.py` writes both songs from
+  the maps beside it; `scripts/records/fit.py <song.json> <audio> 48 <start>` checks a chart
+  against its record chorus by chorus. Texas Moaner: E♭, 5 cents sharp, 78, five choruses and
+  an ending, 62 bars; **one bar is a beat short** (chorus 3 bar 7, about 1:32: its four beats
+  are spread over the record's three and the chart plays only its 1); ladder 0.32 · 0.63 ·
+  0.94 · 1.24 · 1.24 (`charting.json` names Easy 2, Easy+ 3). Dipper Mouth: charted in C, the
+  transfer sounds 79 cents low so the keys are tuned down; 200, a 4-bar intro, nine choruses
+  (two in stop time, a break), a tag, 114 bars; ladder 0.40 · 0.80 · 1.11 · 1.72. Where a bar
+  reads differently from chorus to chorus the voicing holds only the notes every reading
+  shares. **Nobody has listened: beats, keys and chords are measurements; his ear decides.**
+  Both at −23.1 dBFS mean (peak −8.9 / −7.3). Pinned on the blues stage after the six
+  (`StageScreen.recordPins`, `joinedLater`); glyphs `gramophone` and `cornet`.
+  Not done: a melody part (the horns could not be taken down by measurement); the mod
+  server (`songfile.ts`) does not know `record`; a record as an improv backing would not loop.
+
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

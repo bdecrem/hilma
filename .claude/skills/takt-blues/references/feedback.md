@@ -106,6 +106,34 @@ here.
   Its Beginner melody is one note a bar (0.36, a hair over the band); its chords ladder has the
   rhythm step between Easy and Medium.
 
+- Roosevelt Road (2026-12-09): asked for as "a new blues track if needed ... awesome in the type
+  of blues we like", in A minor, for the second chord-progression lesson. Read as: McLemore's
+  build (the one he called great) in a minor key, West Side Chicago. Not heard by him yet.
+
+- Lake Street (2026-12-09, 0.1 (144)): "make a learning module like we did for a and g, but this
+  one is for e. And I want it to be by far our most musical one: 1- the song needs to have
+  awesome composition in one of the blues genres we liked 2- the instrumentation needs to be
+  carefully chosen and tuned etc 3- and it must have swing and grit ... I want to be able to
+  send this to a music teacher friend who loves blues and they should feel like we respect the
+  music and the music learning process". Read as (mine): the band of the two tracks he praised
+  (McLemore, Halsted: guitar through the amp, piano, bass, drums) on a shuffle, a Chicago shuffle
+  in E at 96; swing written as pushes (a note on the late eighth held across the beat) so it
+  survives at Medium; things a teacher would recognize (a verse sung AAB, four bars of stop
+  time, the half-step ending). Levels set from stems, not guessed: drums −29.6, bass −28.6,
+  keys −28.7, horns −27.1 on the first render, so keys −1.3, horns −1.4, bass −0.4; the mix
+  −23.0 mean, peak −1.3. Not heard by him yet, and I cannot hear it either.
+
+- 2026-12-10, real records on the Stage. Bart, after the list of free 1920s blues
+  (`apps/takt/FREE-BLUES.md`): "add the easiest two, Texas Moaner and Dipper Mouth to the game,
+  like so: the actual recording, do not 'reinterpret it' but DO add it to the Game section of
+  our app, so it must have a chart for me to play. YOUR CALL: whether just chords and/or a
+  melody line, but definitely on various difficulty levels." Read as (mine): the record plays
+  untouched and is the clock (the app follows its beats; no tempo knob, no Flex, no fills), and
+  the player is the band's pianist. Chords only, my call: the changes can be read from a 1920s
+  record by measurement, the horn lines cannot. Built in 0.1 (148): `scripts/records/map.py`,
+  `scripts/songs/records.py`, the `record` block in a song file. Not heard by him yet, and I
+  cannot hear it either: the bar lines, keys and doubtful bars wait for his ear.
+
 ## How to add a line
 
 Date, his words in quotes, what it meant for the music, what changed (the build number). If it

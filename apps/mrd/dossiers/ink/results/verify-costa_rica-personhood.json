@@ -1,0 +1,160 @@
+{
+ "name": "verify-costa_rica-personhood",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 27,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 art. 18 (see quotes): 'En el momento de ejercer el control migratorio, la Policía Profesional de Migración y Extranjería podrá retener el pasaporte o documento de viaje de la persona extranjera con el fin de verificar su condición migratoria' — only the migration police may retain passports/travel documents during control. Art. 211(4): the Dirección General may order 'Decomiso temporal de documentos' as a precautionary measure in an administrative proceeding, subject to appeal under art. 194. Art. 33(2) obliges foreigners to carry/keep/present identity and migration documents. Penal Code art. 369 punishes whoever 'suprimiere, ocultare o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio', with the penalties of the preceding articles (art. 366: 1-6 years; 2-8 for public officials). Ley 9095 art. 6 lists suppression/concealment/destruction of documents as connected trafficking activities. No statute expressly criminalises an employer withholding a document, but the officials-only retention powers, the criminal offence of concealment, and the trafficking framework cover the right; it applies to all migrants. Note art. 211(4)'s 'temporary seizure' is for administrative proceedings only, not a general right for all documents in all circumstances.",
+    "implementation_verdict": "wrong",
+    "implementation_answer": "Sometimes",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Evidence: the 2026 Tico Times report on 2025 trafficking victims (83 victims, highest since 2010) and the 2025 Tico Times piece on minor and migrant exploitation show CONATT/DGME prosecuting document-linked trafficking. Neither source documents actual confiscation of documents by employers, nor prosecutions under art. 369. The official Ministry of Labour/Judiciary brochure is guidance, not practice. Retention by migration police is lawful and documented. No documented breach pattern; rating 'Sometimes' reflects the thin, indirect evidence (low-to-medium confidence).",
+    "read": [
+     {
+      "title": "Ley 8764 (art. 18)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Ley 8764 (art. 211(4))",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Penal Code (art. 369, 366, 228)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC"
+     },
+     {
+      "title": "Ley 9095 (art. 6)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 29,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 3504 (Organic Law of TSE and Civil Registry), art. 48 ('Todo nacimiento que ocurre en el territorio costarricense debe inscribirse en el Departamento Civil'), art. 49 (obligation of both parents, or the carer, to declare the birth) and art. 50 (one-month declaration deadline). No distinction by nationality or migration status. Código de la Niñez y la Adolescencia (Ley 7739) art. 3 applies to every minor 'sin distinción alguna, independientemente de la etnia... la nacionalidad o cualquier otra condición propia, de su padre, madre...' and art. 23 gives every child the right to a name, a nationality and an identity document issued by the Civil Registry at State expense. Registration therefore covers children of regular and irregular migrants alike. Limit: registry practice for late home births asks a foreign mother to prove entry/stay, but the legal duty itself is non-discriminatory.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "Births are registered at public hospitals (TSE procedure requires only the declarant's valid identity document); the Chiriticos binational project with Panama ran civil-registration outreach for Ngäbe-Buglé migrant families (19,600+ procedures by 2017). Gaps documented: late-registration requirements for home births and statelessness risk for undocumented Nicaraguan families. Practice covers migrant children, mostly regular or settled; irregular-migrant children rely on the same statutory duty. Usually with known gaps.",
+    "read": [
+     {
+      "title": "Ley 3504 (arts. 48-50)",
+      "url": "https://pdba.georgetown.edu/Electoral/Costa/ley3504.html"
+     },
+     {
+      "title": "Ley 7739 (arts. 3, 23)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 31,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Ley 8764 art. 138 (DGME exclusive power to issue, inter alia, 'Documentos de identidad y de viaje para personas extranjeras' and 'Documentos individuales o colectivos de identificación de trabajadores extranjeros'); art. 33(2) obliging foreigners to carry/present identity and migration-status documents. Reglamento de Extranjería (37112-G) art. 174 (permanent residents: payment of document fees and emisión of 'documento de permanencia', i.e., the DIMEX card); the residence-document scheme covers temporary residents too. Reglamento de Personas Refugiadas (36831-G, as amended by 44501-MGP) art. 54 (asylum seekers: provisional document valid up to two years granting regularized status and the possibility of paid work) and art. 55 (document issued to minors; identifies holder). Documents record identity, migration category and work rights by class; irregular migrants are not issued documents until regularisation.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "DGME issues DIMEX and refugee/asylum-seeker documents as a matter of course, but with documented backlogs: Semanario Universidad reported 20,363 pending DIMEX requests (first issue, renewal, duplicates) as of 17 Feb. 2026 due to overload, with active remediation (resolution DJUR-0045-02-2026, BCR centres taking charge). Ombudsman also flagged crisis in document issuance. Asylum-seeker processing backlog (~178,000 pending claims) affects renewals. Known gaps but law honoured in the main: Usually.",
+    "read": [
+     {
+      "title": "Ley 8764 (art. 138)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Extranjería (art. 174)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC"
+     },
+     {
+      "title": "Reglamento de Personas Refugiadas (art. 54)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 33,
+    "protection_verdict": "confirmed",
+    "protection_answer": "Yes",
+    "protection_reason": "Read Código Penal art. 369 ('Será reprimido con las penas señaladas en los artículos anteriores, en los casos respectivos, el que suprimiere, ocultare o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio') read with art. 366 (1-6 years; 2-8 years for public officials in duty) and art. 228 (destruction of another's thing: 15 days-1 year or 10-100 days-fine). DIMEX residence cards, refugee/asylum-seeker documents, work permits and DGME-issued passports are public documents, so their destruction falls under these offences. Ley 9095 art. 6 also lists 'la supresión, la ocultación y la destrucción de documentos' among connected trafficking activities. Offences apply to private and public actors alike; applies to all document holders regardless of status.",
+    "implementation_verdict": "confirmed",
+    "implementation_answer": "Usually",
+    "evidence_is_practice": true,
+    "evidence_covers_same_people": true,
+    "implementation_reason": "No source documents destruction of migrant documents or art. 369/366 prosecutions specifically; evidence consists of trafficking-victim counts in 2025/2026 (83 victims in 2025, highest since 2010; minors and migrant victims rising) showing CONATT/DGME and courts pursuing document-linked crimes. Inferred functioning of criminal justice; Usually with low confidence, gaps noted.",
+    "read": [
+     {
+      "title": "Penal Code (art. 369, 366, 228)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC"
+     },
+     {
+      "title": "Ley 9095 (art. 6)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 12,
+  "searches": 3,
+  "reads": 9,
+  "out_tokens": 5491,
+  "peak_context": 38942,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 87
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 18 | Artículo 211 | Artículo 33 | Artículo 138"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=5027&strTipM=TC",
+   "find": "Artículo 369 | Artículo 366 | Artículo 228"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=66139&strTipM=TC",
+   "find": "Artículo 211"
+  },
+  {
+   "url": "https://www.tse.go.cr/pdf/normativa/leyorganicaTSE.pdf",
+   "find": "Artículo 48"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=43077&strTipM=TC",
+   "find": "Artículo 3 | Artículo 23"
+  },
+  {
+   "url": "https://pdba.georgetown.edu/Electoral/Costa/ley3504.html",
+   "find": "Artículo 48"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=72489&strTipM=TC",
+   "find": "Artículo 174"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=71376&strTipM=TC",
+   "find": "Artículo 54"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=74132&strTipM=TC",
+   "find": "Artículo 6"
+  }
+ ],
+ "searches": [
+  "Ley 3504 artículo 48 registro civil nacimiento Costa Rica",
+  "Migración atraso 20.363 DIMEX entregas Semanario Universidad",
+  "Tico Times Costa Rica human trafficking victims 2025 83"
+ ]
+}

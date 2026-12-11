@@ -1,0 +1,223 @@
+{
+ "name": "forward-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer_2023": "Yes, for all visa types (including irregular migrants)",
+   "answer_2026": "Yes, for all visa types (including irregular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Usually; Effectively Always",
+   "implementation_then_now": "On 1 January 2023 the rule was in force exactly as today (read from the LeyChile portal as of 2023-01-01), and the documented practice was largely the same: a large share of foreigners is affiliated with the public health system (CASEN 2022: ~75% of foreigners on Fonasa vs 78% of locals; El País, 24 Dec 2024, reporting Centro de Políticas Migratorias/Espacio Público: 96% of resident foreigners affiliated to Fonasa). The INDH Informe Anual 2025 (18/12/2025) documents that Fonasa and JUNJI have created alternative access mechanisms because irregular migrants and those without RUN are excluded from the Registro Social de Hogares (from March 2022), so access to health persists, but registry exclusion and irregularity still create barriers — it is not a zero-friction right. Practice therefore remained 'usually/effectively always' with documented gaps, for all visa types, in both 2023 and 2026.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 15",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Constitución Política",
+     "article": "Art. 19",
+     "enacted": "1980-09-11",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley 20.584",
+     "article": "Art. 2",
+     "enacted": "2012-08-17",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "practice_sources": [
+    {
+     "title": "INDH, Informe Anual 2025 — Migración y acceso a derechos económicos y sociales",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants",
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "El País (Chile), 24-12-2024",
+     "url": "https://elpais.com/chile/2024-12-24/migracion-y-el-futuro-de-la-salud-publica-y-los-cuidados-en-chile.html",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "CASEN Y SALUD III (SJMC Chile, 2024)",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/01/CASEN-Y-SALUD-III-_compressed.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Article 15 was read as of 2023-01-01 via the LeyChile navigation portal (idVersion=2023-01-01) and as of today; texts identical. Ley 21.610 (22-SEP-2023) and Ley 21.655 (2024) modified other provisions, not Art. 15. Practice evidence for early 2023 is thin; inferred from CASEN 2022 and the 2024/2025 reports.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Article 15 as of 2023-01-01",
+     "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2023-01-01"
+    },
+    {
+     "title": "Ley 21.325, current text",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293"
+    },
+    {
+     "title": "INDH 2025 Informe Anual — Migración",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    }
+   ],
+   "starting_answer_concern": "The protection should not change; the starting answer holds. Caveat only on implementation: the MRD's 'Usually; Effectively Always' presentation is broad, and practice evidence (registry exclusions, irregular migrants) does not support 'Effectively Always' for every group.",
+   "notes": "Art. 15, Ley 21.325: 'Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales.' Verified identical on 2023-01-01 and today; Ley 21.816 (June 2026) post-dates the window.",
+   "confidence": "medium"
+  },
+  "q123": {
+   "question_id": 123,
+   "answer_2023": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "answer_2026": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Sometimes",
+   "implementation_2026": "Sometimes",
+   "implementation_then_now": "Article 18 was verified identical as of 2023-01-01 and as of 2025-06-01 (text: 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales.'); no instrument in the window amended it. INDH Informe Anual 2025 (18/12/2025) confirms the practical split: housing purchase subsidies require residencia definitiva and rental subsidies require residencia temporal; between 2020 and 2024 only 6.7% of beneficiaries were foreigners and 14% of 2024 rental-subsidy recipients were foreigners. Permanent residents are entitled and in practice receive housing subsidies; irregular or non-resident migrants are effectively excluded. Because the protection covers only the permanent-resident slice and the available ratings cannot express the 'always for permanent residents; never for others' split, the single rating 'Sometimes' is used, consistently for both dates.",
+   "provisions": [
+    {
+     "instrument": "Ley 21.325",
+     "article": "Art. 18",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [],
+   "practice_sources": [
+    {
+     "title": "INDH, Informe Anual 2025 — Capítulo 6 (Migración): vivienda — purchase subsidy requires residencia definitiva, rental subsidy requires residencia temporal; 6.7% foreigners 2020-2024; 14% in 2024 rental",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants",
+      "irregular_migrants"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "BCN, Asesoría Técnica Parlamentaria (Agosto 2025), Derechos de los extranjeros",
+     "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio/10221/37545/1/BCN_Beneficios_Sociales_Extranjeros_ag2025_def.pdf",
+     "year": 2025,
+     "shows": "law_only",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Article 18 read as of 2023-01-01 and 2025-06-01 via LeyChile (idVersion); identical texts. Practice evidence for early 2023 is not available; extrapolated from 2020-2024 INDH/Minvu figures. No version of Art. 18 could not be read.",
+   "sources_opened": [
+    {
+     "title": "Ley 21.325, Article 18 as of 2023-01-01",
+     "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2023-01-01"
+    },
+    {
+     "title": "Ley 21.325, Article 18 as of 2025-06-01",
+     "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2025-06-01"
+    },
+    {
+     "title": "INDH 2025 — Migración (housing)",
+     "url": "https://www.indh.cl/migracion-informe-anual-2025/"
+    }
+   ],
+   "starting_answer_concern": "The starting answer is consistent with the legal text (only permanent residents are protected), but its two-part rating 'Effectively Always; Effectively Never' is not a valid MRD option; 'Sometimes' is the closest valid single level, used consistently. Art. 18 covers only the permanent-resident slice of the option's 'certain visa types' category.",
+   "notes": "Art. 18, Ley 21.325 (unchanged 2023-2026): permanent-resident foreigners get housing-own rights. No instrument (Ley 21.610/21.655/others) amended it in the window.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 18,
+  "calls": 19,
+  "searches": 8,
+  "reads": 11,
+  "out_tokens": 9505,
+  "peak_context": 28873,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 289
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 15"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221293",
+   "find": "Derecho al acceso a la salud"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2024-02-20",
+   "find": "vivienda"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2023-01-01",
+   "find": "acceso a la salud"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2025-12-31",
+   "find": "residencia definitiva"
+  },
+  {
+   "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1158549&idParte=10221293&idVersion=2025-06-01",
+   "find": "vivienda propia"
+  },
+  {
+   "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/3cf924f4-db9c-4c65-bc42-c6cb8a596d4a/content",
+   "find": "salud | vivienda | adversidad | derechos económicos"
+  },
+  {
+   "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio/10221/37545/1/BCN_Beneficios_Sociales_Extranjeros_ag2025_def.pdf",
+   "find": "salud | vivienda | artículo 15 | artículo 18"
+  },
+  {
+   "url": "https://www.indh.cl/migracion-informe-anual-2025/",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 21.325 Chile artículo 15 salud versión actual migración",
+  "Ley 21.325 Chile artículo 18 viviendas versión actual",
+  "Ley 21.325 artículo 15 versión nota Ley 21.610 modificación salud",
+  "Ley 21.325 artículo 18 vivienda ley de vivienda propio extranjeros cambio",
+  "Chile 2025 extranjeros acceso salud af-universal informe derechos migrantes",
+  "Chile vivienda extranjeros residencia definitiva 2024 2025 informe",
+  "INDH informe anual 2022 migrantes salud vivienda acceso Chile",
+  "Chile migrantes salud 2023 acceso informe obstáculos FONASA"
+ ]
+}

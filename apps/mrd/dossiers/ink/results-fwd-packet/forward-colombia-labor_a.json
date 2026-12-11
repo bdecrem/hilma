@@ -1,0 +1,152 @@
+{
+ "name": "forward-colombia-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer_2026": "Yes",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025 (reforma laboral para el trabajo decente y digno)",
+     "article": "Art. 37 (Trabajadores Migrantes); Art. 70 (vigencia)",
+     "kind": "new_instrument",
+     "what_changed": "Before: equal pay rested on CST art. 143 (no wage differences 'por razones de ... nacionalidad, raza'), which the starting coding applied to regular, formally hired migrants. After: a statute expressly provides that foreign workers 'sin consideración de su situación migratoria' enjoy the same labour guarantees as nationals and that migration status is no bar to claiming them. This extends the express guarantee to irregular migrants. In force on promulgation (art. 70; Gestor Normativo gives 25 June 2025 as the date of entry into force).",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "CST art. 143, as amended by Ley 1496 de 2011, still reads: 'No pueden establecerse diferencias en el salario por razones de edad, género, sexo nacionalidad, raza...'. I found no amendment to it in the window, so the answer is 'Yes' on both dates. Ley 2466 de 2025 art. 37 (in force 25 June 2025) adds that foreign workers 'sin consideración de su situación migratoria ... gozarán de las mismas garantías laborales concedidas a las nacionales'. The 2023 citation limited the protection to regular, formally hired migrants; the 2026 protection is broader. Implementation is kept at the starting rating because I could not read any practice source for either period.",
+   "packet": "thin",
+   "missing": "Readable practice evidence for both periods: the ILO 2024 'Barreras' report on Colombia, the IOM/R4V 2024 labour-market bulletin and the Servicio de Empleo 2025 bulletin. Two of these could not be fetched (no PDF tool; HTTP 403). Search snippets mention high informality and a wage gap for Venezuelan migrants, which suggests the starting 'Effectively Always' is too high. Starting-answer concern: the starting citation names CST art. 138, but the quoted text is CST art. 143.",
+   "confidence": "medium"
+  },
+  "q97": {
+   "question_id": 97,
+   "answer_2026": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "new_instrument",
+     "what_changed": "Provides that once a work contract is signed 'se facilitará la regulación migratoria de la persona trabajadora' and directs the Foreign Ministry to regulate this within 6 months. It does not change the visa rules that tie closed-permit visas to the sponsoring employer, so it does not change the answer.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Res. 5477 de 2022 art. 109, as shown on the consolidated JEP normograma, still ends a visa early 'cuando cambien las circunstancias por las cuales fue otorgada'. The amending resolutions of 2023-2024 (10434, 9316, 12509) touched other articles. A worker on a closed, employer-sponsored permit therefore still needs a new visa to change employer. Ley 2466 art. 37 only announces that regularisation will be facilitated; I was shown no implementing regulation. Answer and implementation are unchanged.",
+   "packet": "thin",
+   "missing": "Art. 111 of Res. 5477 (the 30-day window) and the notes of vigencia for arts. 109/111 were not fully shown. I would also need any Foreign Ministry regulation issued under Ley 2466 art. 37 by 1 January 2026, and practice evidence on employer changes.",
+   "confidence": "medium"
+  },
+  "q99": {
+   "question_id": 99,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "Res. 5477 de 2022 art. 93, paragraph 2, as shown in the current consolidated text, states: 'La visa en calidad de beneficiario no permite trabajar.' No amendment to art. 93 appears; the 2023-2024 resolutions modified arts. 22, 80, 90, 106, 118 and 123 and added categories. Ley 2466 art. 37 concerns workers' guarantees and does not give beneficiary-visa holders work authorisation. The answer is 'No' on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  },
+  "q103": {
+   "question_id": 103,
+   "answer_2026": "Yes, migrants have a right to the same employment conditions and protections",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 37",
+     "kind": "new_instrument",
+     "what_changed": "Expressly restates that foreign workers 'gozarán de las mismas garantías laborales concedidas a las nacionales' and guarantees them access to labour justice. Workers with a valid permit already had equal treatment under CST arts. 10/13, so this reinforces their position rather than changing it.",
+     "relied_on": [
+      "E1",
+      "P3"
+     ]
+    }
+   ],
+   "reason": "The cited bases (Constitution arts. 13, 25, 100; CST arts. 10 and 13) show no amendment in the window. For workers with a valid work permit, which is the group this indicator covers, Ley 2466 art. 37 restates equal guarantees, 'salvo las limitaciones que establezcan la Constitución o la Ley'. The reform's general changes to hours and pay apply equally to nationals and foreigners. Answer and implementation are unchanged.",
+   "packet": "thin",
+   "missing": "The current text and notes of vigencia for CST arts. 10 and 13 (not opened), and readable practice evidence on labour conditions for regular migrant workers in 2022-2025 (the ILO and IOM/R4V reports could not be fetched).",
+   "confidence": "medium"
+  },
+  "q135": {
+   "question_id": 135,
+   "answer_2026": "Yes",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2025-06-25",
+     "instrument": "Ley 2466 de 2025",
+     "article": "Art. 16 (modifies CST art. 23 lit. b)",
+     "kind": "amended",
+     "what_changed": "Adds that the employer's power of subordination cannot become 'un factor de discriminación basado en ... la raza, el color, etnia, el origen nacional', to be sanctioned by the Ministry of Labour. This adds a labour-specific prohibition; the general prohibition already existed, so the Yes is unaffected.",
+     "relied_on": [
+      "P3"
+     ]
+    }
+   ],
+   "reason": "Ley 2136 de 2021 art. 4 no. 19 (read on Gestor Normativo) states: 'Las disposiciones de esta Ley, se aplicarán sin discriminación por motivo de raza, color, ... nacionalidad'. Constitution art. 13 bars discrimination 'por razones de ... raza, origen nacional'. Neither was amended in the window. Ley 2466 de 2025 art. 16 adds an employment-specific prohibition that includes race, ethnicity and national origin, which reinforces a protection that already existed. Implementation is kept at the starting rating because I found no readable practice source for either period.",
+   "packet": "thin",
+   "missing": "Readable practice evidence on racial or ethnic discrimination against migrants, for example Defensoría del Pueblo reports and UN CERD concluding observations on Colombia. The starting rating 'Usually; Effectively Always' may be high given xenophobia documented against Venezuelans.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 8,
+  "calls": 6,
+  "searches": 1,
+  "reads": 5,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 105,
+  "out_tokens": 7469,
+  "tokens": {
+   "input": 1235,
+   "output": 7469,
+   "cache_read": 271107,
+   "cache_write": 60336
+  },
+  "cost_usd": 0.6798
+ },
+ "opened": [
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=260676",
+   "find": "artículo 143 | artículo 10 del Código | artículo 13 del Código | discriminación | Vigencia y derogatorias"
+  },
+  {
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/codigo_sustantivo_trabajo_pr004.html",
+   "find": "ARTICULO 143 | A TRABAJO DE IGUAL VALOR | nacionalidad"
+  },
+  {
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=168067",
+   "find": "Artículo 4 | No discriminación | raza"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2024-08/Informe_Barreras_Colombia.pdf",
+   "find": "brecha salarial | discriminación | horas | jornada | salario mínimo"
+  },
+  {
+   "url": "https://www.r4v.info/sites/g/files/tmzbdl2426/files/2025-02/vf_Bolet%C3%ADn%20de%20Mercado%20Laboral%20de%20la%20Poblaci%C3%B3n%20Extranjera%20Venezolana%20en%20Colombia%202024__0.pdf",
+   "find": "ingreso | salario mínimo | informalidad | horas | discriminación"
+  }
+ ],
+ "searches": [
+  "migrantes venezolanos Colombia brecha salarial informalidad explotación laboral informe 2024"
+ ]
+}

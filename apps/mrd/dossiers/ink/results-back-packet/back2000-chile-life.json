@@ -1,0 +1,145 @@
+{
+ "name": "back2000-chile-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Border control was governed by Decreto Ley 1.094 (1975) and its reglamento DS 597/1984. The researcher reports that neither contains a rule barring officers from using force to stop migrants entering. No amendment or new instrument between 2000 and 2020 is recorded that would differ from the 2020 'No'. No practice evidence; the rating is Does Not Apply because there is no protection."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime (DL 1.094 / DS 597). No provision prohibiting force to prevent entry was found and no change is recorded. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime. Ley 20.430 on refugees (2010) is not shown to address use of force at the border, and the researcher found no prohibition. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime under DL 1.094. Ley 20.507 (2011) concerns trafficking and smuggling offences, not officers' use of force at the border. No prohibition is recorded. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [],
+   "reason": "The 2020 answer is 'No': no Chilean statute in force from 2000 to 2020 says that officers may not use force to prevent migrants from entering. DL 1.094 (1975) regulated entry and refusal of entry without such a rule. Ley 21.325 art. 21 (due process) only came into force in 2022. No repealed or narrowed protection between 2000 and 2020 was found, so the answer stays 'No' on every date.",
+   "packet": "thin",
+   "missing": "Two kinds of text were not opened. (1) The consolidated text and version history of DL 1.094 and DS 597/1984 on LeyChile, especially the provisions on entry control and refusal of entry. (2) Any rules on police use of force in force 2000-2020, such as the Carabineros and PDI organic laws (DL 2.460) and the 2019 Carabineros use-of-force protocols. These would confirm that none prohibited force against migrants at the border.",
+   "confidence": "medium"
+  },
+  "q11": {
+   "question_id": 11,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Under DL 1.094 (1975) and DS 597/1984, the researcher found no rule barring lethal force to prevent entry, and no event between 2000 and 2020 changes that. No practice evidence; Does Not Apply because there is no protection."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime; no prohibition and no recorded change. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime; no prohibition and no recorded change. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same regime; no prohibition and no recorded change. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [],
+   "reason": "The 2020 answer is 'No'. No statute in force from 2000 to 2020 prohibits officers from using lethal force to stop migrants entering. DL 1.094 is silent on force at the border, and Ley 21.325 art. 21 came later and does not address it. No earlier protection was found that was repealed, so the answer is 'No' on every date.",
+   "packet": "thin",
+   "missing": "The same texts as for q9 were not opened. (1) The consolidated text and versions of DL 1.094 and DS 597/1984. (2) The police and PDI rules on firearms in force 2000-2020: DL 2.460, the Carabineros organic law and any use-of-force protocols. Only these would show whether any of them specifically restricted lethal force at the border.",
+   "confidence": "medium"
+  },
+  "q13": {
+   "question_id": 13,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.507, on which the 2020 'Yes' rests, did not yet exist. The only related rule was Código Penal art. 367 bis (promoting entry or exit for prostitution), which punished the promoter and gave victims no exemption or protection. Neither DL 1.094 nor the criminal procedure law contained a non-punishment or protection clause for trafficked or smuggled migrants. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2000. Chile's ratification of the Palermo Convention and Protocols (Decreto 42/2005, per the MRD citation) is not shown in any page text. No statute incorporated a non-punishment rule. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 20.507 was published on 8 April 2011, so it was not in force on 1 January 2010. Art. 367 bis was still the only related offence. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, the national law provides exemption",
+     "implementation": "Usually",
+     "basis": "Ley 20.507 (in force 8 April 2011) is the framework the 2020 answer rests on, and it is unchanged up to 2020 (single LeyChile version). It made smuggling (CP art. 411 bis) and trafficking (art. 411 quáter) crimes of the smuggler or trafficker. It added CPP art. 78 bis, protecting smuggled persons and trafficking victims during the criminal process. The implementation rating carries over the MRD's 2020 'Usually'. The 2011-2017 statistics and the 2014 guide were not read, so no practice evidence was seen for this date."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2011-04-08",
+     "instrument": "Ley 20.507 que tipifica los delitos de tráfico ilícito de migrantes y trata de personas",
+     "article": "Art. 1 (CP arts. 411 bis-411 octies; repeal of art. 367 bis); Art. 2 (CPP art. 78 bis)",
+     "kind": "new_instrument",
+     "what_changed": "Before, the Código Penal punished only promoting entry or exit for prostitution (art. 367 bis), with no protection for the persons moved. Ley 20.507 repealed art. 367 bis. It created the offences of migrant smuggling (art. 411 bis: 'El que con ánimo de lucro facilite o promueva la entrada ilegal al país de una persona que no sea nacional o residente') and trafficking (art. 411 quáter), both aimed at the facilitator. It also added CPP art. 78 bis: 'Protección de la integridad física y psicológica de las personas objeto del tráfico ilícito de migrantes y víctimas de trata de personas. El Ministerio Público adoptará las medidas necesarias... tendientes a asegurar la protección de las víctimas'. This is the framework the 2020 'Yes' rests on.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The 2020 'Yes' rests on Ley 20.507. P1 shows it was published on 8 April 2011, with a single version to date. It treats smuggled and trafficked persons as objects or victims of the offences ('personas objeto del tráfico ilícito de migrantes y víctimas de trata') and gives them protection in the criminal process (CPP art. 78 bis). Before April 2011 there was no such law, only art. 367 bis, which it repealed. So the answer is 'No' for 2000, 2005 and 2010 and 'Yes' for 2015. Concern about the starting answer: the P1 text contains no express non-punishment clause (the reader did not find 'no será sancionada' or 'no se perseguirá'). Also, DL 1.094 made clandestine entry a crime (art. 69, not read here), so smuggled migrants may have remained exposed to prosecution in 2020. The 2020 'Yes' is kept as given.",
+   "packet": "thin",
+   "missing": "Pages not read: (1) Ley 20.507 Art. 3 (DL 1.094 art. 33 bis) and its remaining articles. (2) DL 1.094's consolidated versions, especially art. 69 on clandestine entry and whether it was applied to smuggled persons, and any exemption for them. (3) The Código Penal version history for art. 367 bis (1995-2011). (4) The text of Decreto 342/2004 / Decreto 42/2005 promulgating the Palermo Protocols. (5) Practice sources for around 2015: the Mesa Intersectorial 2011-2017 statistics, the US TIP reports and INDH reports on whether victims were prosecuted or expelled.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 39,
+  "out_tokens": 4610,
+  "tokens": {
+   "input": 1245,
+   "output": 4610,
+   "cache_read": 21411,
+   "cache_write": 25803
+  },
+  "cost_usd": 0.2983
+ },
+ "opened": [],
+ "searches": []
+}

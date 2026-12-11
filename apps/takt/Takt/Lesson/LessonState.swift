@@ -43,6 +43,15 @@ struct LessonState {
     var stepTitle: String = ""
     /// A card step's text: the card takes the pads' place until Continue.
     var card: String? = nil
+    /// The card's picture (`Lesson.Step.figure`), and for "chords" each chord of the form once,
+    /// in the order the form meets them, with its keys and fingers.
+    var cardFigure: String? = nil
+    var cardChords: [CardChord] = []
+    /// The song the module ends on (`Lesson.SongGoal`): Module complete offers it.
+    var moduleSong: String? = nil
+    /// Its index in the module's songs, and the line that offers it.
+    var moduleSongIndex: Int? = nil
+    var moduleSongInvite: String? = nil
     var tempo: Int
     /// A tempo change waiting for the next downbeat.
     var pendingTempo: Int? = nil
@@ -83,6 +92,10 @@ struct LessonState {
     var nextNotes: Set<Int> = []
     /// Keys held right now, from any input.
     var pressedNotes: Set<Int> = []
+    /// Keys just judged wrong: red on the keyboard.
+    var wrongNotes: Set<Int> = []
+    /// The step stopped itself: the right notes in the wrong octave.
+    var octave: LessonEngine.OctaveOff? = nil
     /// A scale lesson: the run takes the pads' place.
     var run: Run? = nil
     /// Play mode: a jam under `lesson`, no gate.
@@ -93,6 +106,8 @@ struct LessonState {
     var rightHand = false
     /// The tempo the step counts at: the knob's tick.
     var stepTempo: Int? = nil
+    /// Flex is on (the switch by the knob).
+    var flex = false
     /// Show me: the step is being played for you (the intro steps aside); and whether it can be.
     var demo = false
     var canDemo = false
@@ -103,6 +118,13 @@ struct LessonState {
     var highway = false
     /// A jam on a Stage song (`Lesson.isStageJam`): the header says "Jam", not a lesson number.
     var stageJam = false
+
+    struct CardChord: Equatable {
+        let name: String
+        let numeral: String
+        /// Key (MIDI) → finger.
+        let keys: [Int: Int]
+    }
 
     struct Improv: Equatable {
         let notes: Int

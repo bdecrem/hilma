@@ -7,8 +7,9 @@ import SwiftUI
 ///   renders the band offline (no device, faster than realtime) and exits. Script items are
 ///   `<seconds>:<command>`: play, pause, stop, tempo=N, mute=<channel>, unmute=<channel>,
 ///   on=<note>@<velocity>, off=<note>, fill=<note>@<velocity>@<tick>@<length>, muffle=0|1,
-///   band=<band>, song=<song>/<part> (the song with your keys on
-///   the part's instrument, as the Stage loads it). Channels: drums, bass, keys, horns.
+///   seek=<tick>, countin=<beats>, band=<band>, song=<song>/<part> (the song with your keys on
+///   the part's instrument, as the Stage loads it; a record song renders its record, which rides
+///   the drums channel, so mute=drums leaves your keys alone). Channels: drums, bass, keys, horns.
 ///
 /// `-RecordTo <wav> [-RecordSeconds 10]` records the live render (use with `-Silent 1`) and exits.
 ///
@@ -29,6 +30,9 @@ import SwiftUI
 ///   `-paper.png`, 1100×768 pt at 2x. ImageRenderer needs no window, so it works with the screen
 ///   locked, when a window capture fails.
 enum DebugHooks {
+    /// The way back's title in an offscreen picture of a song (the live screen gets it from
+    /// the app): "Module" once `-ModuleSong` opened the song.
+    static var leaveTitle = "Set list"
     private static var snapshots: [(name: String, tick: Double)] = {
         guard let list = UserDefaults.standard.string(forKey: "SnapshotAt") else { return [] }
         return list.split(separator: ",").map { item in
@@ -53,8 +57,11 @@ enum DebugHooks {
         snapshot(player, name: next.name, dir: dir)
     }
 
-    /// The screen now, both themes, to `<dir>/<name>-<theme>.png` (the Mac layout, offscreen).
+    /// The screen now, both themes, to `<dir>/<name>-<theme>.png` (the Mac layout, offscreen;
+    /// `-SnapshotPhone 1`: the phone's, 393 × 852, so the compact layout can be looked at
+    /// without a simulator).
     static func snapshot(_ player: Player, name: String, dir: String) {
+        let phone = UserDefaults.standard.bool(forKey: "SnapshotPhone")
         MainActor.assumeIsolated {
             for theme in [Theme.dark, .paper] {
                 // A song under way renders the game screen instead of the lesson's.
@@ -65,15 +72,47 @@ enum DebugHooks {
                         LessonScreen(state: player.lessonState())
                     }
                 }
-                    .environment(\.horizontalSizeClass, .regular)
+                    .environment(\.horizontalSizeClass, phone ? .compact : .regular)
                     .environment(\.colorScheme, theme.colorScheme)
                     .environment(\.offscreen, true)
-                    .frame(width: 1100, height: 768)
+                    .environment(\.gameControls, GameControls(leaveTitle: leaveTitle))
+                    .frame(width: phone ? 393 : 1100, height: phone ? 852 : 768)
                 let renderer = ImageRenderer(content: screen)
                 renderer.scale = 2
                 guard let png = renderer.uiImage?.pngData() else { fatalError("snapshot \(name) did not render") }
                 try? png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name)-\(theme.rawValue).png"))
             }
+        }
+    }
+
+    /// `-CardShots <dir> [-CardSongs a,b,c] [-DiscRise n]`: those songs' Stage cards stacked as on
+    /// the set list, offscreen, both themes, the Mac's width and the phone's:
+    /// `<dir>/cards-<wide|phone>-<theme>.png`. Then the app quits.
+    @MainActor static func cardShotsIfRequested(_ app: AppModel) {
+        guard let dir = UserDefaults.standard.string(forKey: "CardShots") else { return }
+        let names = (UserDefaults.standard.string(forKey: "CardSongs") ?? "song-friars-point,song-texas-moaner,song-dipper-mouth,song-halsted").split(separator: ",").map(String.init)
+        let songs = names.compactMap { n in app.songs.first { $0.name == n } }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+            for theme in [Theme.dark, .paper] {
+                for compact in [false, true] {
+                    let cards = VStack(alignment: .leading, spacing: 12) {
+                        ForEach(songs, id: \.name) { song in
+                            SongCard(app: app, song: song, compact: compact, onPin: { _ in }) {}
+                        }
+                    }
+                        .padding(compact ? 16 : 40)
+                        .frame(width: compact ? 393 : 1100)
+                        .background(Palette.ground)
+                        .environment(\.horizontalSizeClass, compact ? .compact : .regular)
+                        .environment(\.colorScheme, theme.colorScheme)
+                        .environment(\.offscreen, true)
+                    let renderer = ImageRenderer(content: cards)
+                    renderer.scale = 2
+                    guard let png = renderer.uiImage?.pngData() else { fatalError("card shots did not render") }
+                    try? png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("cards-\(compact ? "phone" : "wide")-\(theme.rawValue).png"))
+                }
+            }
+            exit(0)
         }
     }
 
@@ -177,6 +216,20 @@ enum DebugHooks {
         let note = UserDefaults.standard.integer(forKey: "TestPress")
         guard note > 0 else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 1) { player.press(note) }
+    }
+
+    /// `-TestKeys "83,84,86,88" [-TestKeysAt 8] [-TestBegin 1]`: plays those keys half a second
+    /// apart, each held 0.3 s, starting that many seconds after launch (`-TestBegin`: presses
+    /// the intro's Start three seconds in, so the keys land in a scored step).
+    static func keysIfRequested(_ player: Player) {
+        let d = UserDefaults.standard
+        guard let list = d.string(forKey: "TestKeys") else { return }
+        if d.bool(forKey: "TestBegin") { DispatchQueue.main.asyncAfter(deadline: .now() + 3) { player.beginStep() } }
+        let at = d.double(forKey: "TestKeysAt") > 0 ? d.double(forKey: "TestKeysAt") : 8
+        for (i, n) in list.split(separator: ",").compactMap({ Int($0) }).enumerated() {
+            DispatchQueue.main.asyncAfter(deadline: .now() + at + 0.5 * Double(i)) { player.press(n) }
+            DispatchQueue.main.asyncAfter(deadline: .now() + at + 0.5 * Double(i) + 0.3) { player.release(n) }
+        }
     }
 
     /// `-ReplayLog <lesson-log.txt> -ReplayModule S1 -ReplayStep 14 -ReplayTempo 50 [-ReplayEpoch 4]
@@ -283,6 +336,10 @@ enum DebugHooks {
                 let f = v.split(separator: "@").map { Double($0)! }
                 command = .schedule(note: Int(f[0]), velocity: Float(f[1]), tick: f[2], lengthTicks: f[3], fill: true)
             case ("muffle", let v?): command = .muffleFills(v == "1")
+            // `seek=<tick>` holds the transport there (practice's scrub); `countin=<beats>` clicks
+            // in before the next play (a record plays its own lead-in under them).
+            case ("seek", let v?): command = .seek(tick: Double(v)!)
+            case ("countin", let v?): command = .countIn(beats: Int(v)!)
             case ("transpose", let v?): command = .transpose(Int(v)!)
             case ("organ", let v?): command = .monitor(v == "1" ? SampledInstrument.shared("organ") : nil)
             case ("keys", let v?): command = .monitor(v == "0" ? nil : SampledInstrument.shared(v))  // your keys' instrument by name

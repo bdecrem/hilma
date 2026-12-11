@@ -80,6 +80,9 @@ struct MacRoot: View {
   @Bindable private var chooser = NewSessionChooser.shared
   @Environment(\.openWindow) private var openWindow
   @Environment(\.treatment) private var treatment
+  @AppStorage(PermissionSettings.cloudKey) private var cloudLots = PermissionMode.lots.rawValue
+  /// "Add files" chosen: the system's file picker.
+  @State private var importing = false
 
   var body: some View {
     NavigationSplitView {
@@ -91,6 +94,13 @@ struct MacRoot: View {
         ConnectionBar(store: store)
         ConversationPane(store: store, draft: $draft)
           .conversationPaper(treatment, filesShown: filesShown)
+          // Files dropped on the conversation are added to the project, as "Add files" does.
+          .dropDestination(for: URL.self) { urls, _ in
+            let files = urls.filter(\.isFileURL)
+            guard store.mayChangeFiles, !files.isEmpty else { return false }
+            add(files)
+            return true
+          }
       }
       .background(treatment == .plain ? Ola.paper : Ola.room)
       // Each column's smallest and largest size are fixed here, never read from what is in it
@@ -108,6 +118,17 @@ struct MacRoot: View {
     .navigationTitle(title)
     .navigationSubtitle(subtitle)
     .toolbar {
+      // Left of the project's name: the orange dot while its computer is on, a hollow ring while it
+      // is off; a click asks, then turns it the other way (Bart, Dec 9). Rename and Delete are on the
+      // project's row in the sidebar.
+      if let w = whereOla, let slug = store.config?.cloudProject, let p = w.cloudProjects.first(where: { $0.slug == slug }) {
+        ToolbarItem(placement: .navigation) {
+          PowerDot(on: w.cloudOn[slug] != nil, working: w.cloudOn[slug] == true, mayChange: p.role != "viewer", busy: w.powerBusy == slug) {
+            w.powerAsk = PowerAsk(slug: slug, turnOn: w.cloudOn[slug] == nil)
+          }
+        }
+        .plainToolbarItem()
+      }
       // The system's toolbar with plain symbols (OLA-207: no chunky backgrounds behind them).
       if store.gatewayModels.count > 1 {
         ToolbarItem {
@@ -125,6 +146,15 @@ struct MacRoot: View {
       .plainToolbarItem()
     }
     .focusedSceneValue(\.olaDraft, $draft)
+    // "Lots of permissions" under a cloud conversation's box: Settings' own switch (Permissions).
+    .environment(\.cloudLots, Binding(get: { cloudLots == PermissionMode.lots.rawValue }, set: { cloudLots = ($0 ? PermissionMode.lots : .ask).rawValue }))
+    .projectDialogs(whereOla)
+    // "Add files", in the box's "+" and in the Files panel.
+    .environment(\.addFiles, store.mayChangeFiles ? AddFiles(files: { importing = true }) : nil)
+    .fileImporter(isPresented: $importing, allowedContentTypes: [.item], allowsMultipleSelection: true) { r in
+      if case .success(let urls) = r, !urls.isEmpty { add(urls) }
+    }
+    .replaceFileAlert(store)
     .quickLookPreview($viewed)
     .sheet(isPresented: Binding(get: { chooser.shown && whereOla != nil }, set: { chooser.shown = $0 })) {
       if let whereOla { NewSessionSheet(whereOla: whereOla) { chooser.shown = false } }
@@ -139,6 +169,12 @@ struct MacRoot: View {
       store.onView = { item in MacViewer.open(item, store: store, openWindow: openWindow) { viewed = $0 } }
     }
     .onChange(of: store.selectedID) { _, id in savedSelection = id }
+  }
+
+  /// The files go to the project, and the Files panel shows them arriving.
+  func add(_ urls: [URL]) {
+    filesShown = true
+    Task { await store.upload(urls) }
   }
 
   var subtitle: String { Self.subtitle(store) }
@@ -272,8 +308,13 @@ struct Sidebar: View {
             // under it, however many sessions it holds.
             ForEach(w.cloudProjects) { p in
               let isOpen = p.slug == openProject
-              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) })
+              ProjectRow(project: p, running: isOpen && !st.running.isEmpty, needsYou: isOpen && st.sessions.contains { st.needsYou($0.id) }, on: w.cloudOn[p.slug])
                 .tag("project/\(p.slug)")
+                .contextMenu { ProjectMenu(whereOla: w, project: p) }
+            }
+            if w.makingProject {
+              Label { Text("Making a new project. This takes up to a minute.").foregroundStyle(.secondary) } icon: { ProgressView().controlSize(.small) }
+                .selectionDisabled()
             }
           } else if r == .cloud {
             // No list of projects (yet): the project on screen, as its one row (OLA-598).
@@ -294,8 +335,16 @@ struct Sidebar: View {
             }
           }
         } header: {
-          Text(r.label)
-            .help(hidden(r) ? "Show the \(r.name.lowercased()) sessions" : "Hide the \(r.name.lowercased()) sessions")
+          HStack {
+            Text(r.label)
+              .help(hidden(r) ? "Show the \(r.name.lowercased()) sessions" : "Hide the \(r.name.lowercased()) sessions")
+            // "+" by the Cloud's heading, for an admin, as on the website's column.
+            if r == .cloud, let w = whereOla, w.mayMakeProjects {
+              Spacer()
+              Button { Task { await w.newProject() } } label: { Image(systemName: "plus") }
+                .buttonStyle(.borderless).disabled(w.makingProject).accessibilityLabel("New Project")
+            }
+          }
         }
       }
     }
@@ -321,15 +370,72 @@ struct Sidebar: View {
 
 }
 
+/// A project's commands, as on the website's "…" (Rail.tsx): Turn Off while its computer is on and the
+/// person is not a reader; Rename and Delete for its owner only. The row's context menu.
+struct ProjectMenu: View {
+  var whereOla: WhereOlaWorks
+  var project: CloudProject
+  var body: some View {
+    if whereOla.cloudOn[project.slug] != nil, project.role != "viewer" {
+      Button("Turn Off") { Task { await whereOla.turnOff(project.slug) } }
+    }
+    if project.role == "owner" {
+      Button("Rename\u{2026}") { whereOla.renamingProject = project }
+      Button("Delete Project\u{2026}", role: .destructive) { whereOla.deletingProject = project }
+    }
+  }
+}
+
+extension View {
+  /// The Rename and Delete dialogs of the projects (ProjectMenu), and a refusal in the app server's words.
+  func projectDialogs(_ w: WhereOlaWorks?) -> some View { modifier(ProjectDialogs(whereOla: w)) }
+}
+
+private struct ProjectDialogs: ViewModifier {
+  var whereOla: WhereOlaWorks?
+  @State private var newName = ""
+  func body(content: Content) -> some View {
+    content
+      .alert("Rename", isPresented: Binding(get: { whereOla?.renamingProject != nil }, set: { if !$0 { whereOla?.renamingProject = nil } })) {
+        TextField("The project\u{2019}s name", text: $newName)
+        Button("Rename") {
+          if let w = whereOla, let p = w.renamingProject { let n = newName; Task { await w.renameProject(p.slug, to: n) } }
+        }
+        .disabled(newName.trimmingCharacters(in: .whitespaces).isEmpty)
+        Button("Cancel", role: .cancel) {}
+      }
+      .onChange(of: whereOla?.renamingProject) { _, p in if let p { newName = p.name } }
+      .confirmationDialog("Delete \u{201C}\(whereOla?.deletingProject?.name ?? "")\u{201D}?", isPresented: Binding(get: { whereOla?.deletingProject != nil }, set: { if !$0 { whereOla?.deletingProject = nil } }), titleVisibility: .visible) {
+        Button("Delete it for good", role: .destructive) {
+          if let w = whereOla, let p = w.deletingProject { Task { await w.deleteProject(p.slug) } }
+        }
+        Button("Keep it", role: .cancel) {}
+      } message: {
+        Text("Its files, its conversation and any pages it published are removed, for everyone in the project. This cannot be undone.")
+      }
+      .alert(PowerWords.title(turningOn: whereOla?.powerAsk?.turnOn ?? false), isPresented: Binding(get: { whereOla?.powerAsk != nil }, set: { if !$0 { whereOla?.powerAsk = nil } })) {
+        Button(PowerWords.yes(turningOn: whereOla?.powerAsk?.turnOn ?? false)) {
+          if let w = whereOla, let a = w.powerAsk { Task { await w.flipPower(a) } }
+        }
+        Button("Cancel", role: .cancel) {}
+      }
+      .alert(whereOla?.projectProblem ?? "", isPresented: Binding(get: { whereOla?.projectProblem != nil }, set: { if !$0 { whereOla?.projectProblem = nil } })) {
+        Button("OK", role: .cancel) {}
+      }
+  }
+}
+
 /// A project in the sidebar's Cloud list (OLA-596): its name and when it last changed, drawn as a
 /// session's row is, so the cloud and this Mac read as two lists of the same kind.
 struct ProjectRow: View {
   var project: CloudProject
   var running: Bool = false
   var needsYou: Bool = false
+  /// Its computer is on: false, or true while Ola is working there; nil while it is off.
+  var on: Bool? = nil
   var body: some View {
     SessionRow(session: SessionInfo(id: project.slug, title: project.name, created: project.changedAt ?? .distantPast, updated: project.changedAt ?? .distantPast),
-               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil)
+               running: running, unseen: false, needsYou: needsYou, showsTime: project.changedAt != nil, on: on != nil, working: on == true)
   }
 }
 
@@ -350,9 +456,20 @@ struct SessionRow: View {
   var waiting: String? = nil
   /// false for a project whose server sent no date.
   var showsTime = true
+  /// A cloud project: whether its computer is on (the orange dot left of its name, as on the
+  /// website). nil for a session, which has no such dot and no room kept for one.
+  var on: Bool? = nil
+  /// Ola is working in that project: the dot pulses, as on the website.
+  var working = false
 
   var body: some View {
     HStack(alignment: .firstTextBaseline, spacing: 6) {
+      if let on {
+        Group {
+          if on { OnDot(working: working) } else { Color.clear.frame(width: 7, height: 7).accessibilityHidden(true) }
+        }
+        .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 3.5 }
+      }
       VStack(alignment: .leading, spacing: 1) {
         Text(session.title).foregroundStyle(Ola.onRoom).lineLimit(1).truncationMode(.tail)
         if needsYou { Text(waiting ?? "Needs your yes").font(.system(size: Metrics.meta, weight: .medium)).foregroundStyle(Ola.vermilionText) }
@@ -432,46 +549,96 @@ struct DeskMark: View {
 
 struct FilesPanel: View {
   var store: OlaStore
+  /// A cloud project's panel has two views, as the website's: its files, and what Ola made.
+  enum Tab: String { case files, made }
+  @State private var tab: Tab
   @State private var preview: URL?
   @State private var loading: String?
   @State private var problem: String?
+  /// The file whose Delete waits for the person's yes.
+  @State private var deleting: FileEntry?
+  /// The page whose publish sheet is open.
+  @State private var publishing: String?
   @Environment(\.openWindow) private var openWindow
+  @Environment(\.addFiles) private var addFiles
+
+  init(store: OlaStore, tab: Tab = .files) {
+    self.store = store
+    _tab = State(initialValue: tab)
+  }
 
   var folder: String { store.projectFolder.replacingOccurrences(of: "/Users/admin", with: "~") }
+  var cloud: Bool { store.config?.account == true }
+  var showsMade: Bool { cloud && tab == .made }
 
   var body: some View {
     VStack(alignment: .leading, spacing: 0) {
       HStack(alignment: .center, spacing: Space.s) {
-        VStack(alignment: .leading, spacing: 1) {
-          Text("Files").font(OlaFont.sans(Metrics.ui, .semibold)).foregroundStyle(Ola.ink)
-          Text(folder).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle).help(folder)
+        if cloud {
+          Picker("", selection: $tab) {
+            Text("Files").tag(Tab.files)
+            Text(MadeWords.tab).tag(Tab.made)
+          }
+          .pickerStyle(.segmented).labelsHidden().fixedSize()
+        } else {
+          VStack(alignment: .leading, spacing: 1) {
+            Text("Files").font(OlaFont.sans(Metrics.ui, .semibold)).foregroundStyle(Ola.ink)
+            Text(folder).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(1).truncationMode(.middle).help(folder)
+          }
         }
         Spacer()
-        Button { Task { await reload() } } label: {
+        if let addFiles, store.mayChangeFiles, !showsMade {
+          Button("Add files", action: addFiles.files).buttonStyle(LinkButton(weight: .semibold)).disabled(store.uploading != nil)
+        }
+        Button { Task { if showsMade { await store.loadMade() } else { await reload() } } } label: {
           Image(systemName: "arrow.clockwise").font(.system(size: Metrics.ui - 1, weight: .medium)).frame(width: 24, height: 22).contentShape(Rectangle())
             .hoverFill(Ola.paperHover)
         }
-        .buttonStyle(.plain).foregroundStyle(Ola.ink2).help("Reload the files")
+        .buttonStyle(.plain).foregroundStyle(Ola.ink2).help(showsMade ? "Reload what Ola made" : "Reload the files")
       }
       .padding(.leading, Space.l).padding(.trailing, Space.s).padding(.vertical, Space.s + 2)
       Rectangle().fill(Ola.rule).frame(height: 1)
+      if FilesActivity.shown(store), !showsMade {
+        FilesActivity(store: store).padding(.horizontal, Space.l).padding(.vertical, Space.s)
+        Rectangle().fill(Ola.rule).frame(height: 1)
+      }
       ScrollView {
-        VStack(alignment: .leading, spacing: 0) {
-          FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading)
-          if store.files[""]?.isEmpty == true {
-            Text("Nothing here yet. What Ola makes appears here.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s)
+        if showsMade {
+          MadeRows(store: store, open: { open(FileEntry(path: $0, isDirectory: false)) }, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, publish: { publishing = $0 }, loading: loading)
+            .padding(.horizontal, Space.s).padding(.vertical, 6)
+        } else {
+          VStack(alignment: .leading, spacing: 0) {
+            FolderRows(store: store, path: "", depth: 0, open: open, page: { path in MacViewer.page(path, store: store, openWindow: openWindow) }, loading: loading,
+                       delete: store.mayChangeFiles ? { deleting = $0 } : nil)
+            if store.files[""]?.isEmpty == true {
+              Text("Nothing here yet. What Ola makes appears here.").font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s)
+            }
           }
+          .padding(.horizontal, Space.s).padding(.vertical, 6)
         }
-        .padding(.horizontal, Space.s).padding(.vertical, 6)
       }
       if let problem {
         Label(problem, systemImage: "exclamationmark.circle").font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.vermilionText).padding(Space.m)
       }
     }
     .background(Ola.margin)
+    // Delete, with the website's words: the path, what it means, and Keep it.
+    .confirmationDialog(CloudFiles.deleteTitle(deleting?.path ?? ""), isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
+      if let f = deleting {
+        Button(CloudFiles.deleteButton(f.path), role: .destructive) { Task { await store.deleteFile(f.path) } }
+        Button(CloudFiles.keep, role: .cancel) {}
+      }
+    } message: {
+      Text(CloudFiles.deleteNotice)
+    }
     .quickLookPreview($preview)
+    .sheet(item: Binding(get: { publishing.map { PagePath(path: $0) } }, set: { publishing = $0?.path })) { p in
+      PublishSheet(store: store, page: p.path) { publishing = nil }
+    }
     .task { if store.files[""] == nil { await reload() } }
-    .onChange(of: store.running.count) { _, _ in Task { await reload() } }
+    // What Ola made is read when it is shown (a look: it never turns the computer on).
+    .task(id: showsMade) { if showsMade { await store.loadMade() } }
+    .onChange(of: store.running.count) { _, _ in Task { await reload(); if showsMade { await store.loadMade() } } }
   }
 
   func reload() async {
@@ -498,6 +665,98 @@ struct FilesPanel: View {
   }
 }
 
+/// What Ola made, by kind, then what it downloaded and the links elsewhere (the website's panel).
+/// A thing opens as a file does here; the owner's Publish is on a page, in its row and its menu.
+struct MadeRows: View {
+  var store: OlaStore
+  var open: (String) -> Void
+  var page: (String) -> Void
+  var publish: (String) -> Void
+  var loading: String?
+  @Environment(\.openURL) private var openURL
+
+  var body: some View {
+    VStack(alignment: .leading, spacing: 0) {
+      if let m = store.made {
+        ForEach(m.groups) { g in
+          heading(g.title, count: g.things.count)
+          ForEach(g.things) { t in row(t) }
+        }
+        if m.things.isEmpty { Text(MadeWords.nothing).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink3).padding(Space.s) }
+        if !m.sources.isEmpty {
+          heading(MadeWords.sources, count: m.sources.count)
+          ForEach(m.sources) { t in row(t) }
+        }
+        if !m.links.isEmpty {
+          heading(MadeWords.elsewhere, count: m.links.count)
+          ForEach(m.links) { l in link(l) }
+        }
+      } else if let p = store.madeProblem {
+        Text(p).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.vermilionText).padding(Space.s).fixedSize(horizontal: false, vertical: true)
+      } else {
+        ProgressView().controlSize(.small).padding(Space.s)
+      }
+    }
+  }
+
+  func heading(_ title: String, count: Int) -> some View {
+    (Text(title).font(OlaFont.sans(Metrics.meta, .semibold)).foregroundColor(Ola.ink2) + Text("  \(count)").font(OlaFont.sans(Metrics.meta)).foregroundColor(Ola.ink3))
+      .padding(.horizontal, 4).padding(.top, Space.m).padding(.bottom, 4)
+  }
+
+
+  var mayPublish: Bool { store.site?.offersPublish == true }
+
+  func row(_ t: MadeThing) -> some View {
+    let address = store.site?.address(of: t.file, copies: t.copies)
+    return HStack(alignment: .firstTextBaseline, spacing: 6) {
+      Image(systemName: MadeIcons.of(t.kind)).font(.system(size: Metrics.ui - 2)).foregroundStyle(Ola.ink3).frame(width: 16)
+      VStack(alignment: .leading, spacing: 1) {
+        Text(t.title).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink).lineLimit(2)
+        Text(madeLine(t, site: store.site)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).lineLimit(2).truncationMode(.tail)
+      }
+      Spacer(minLength: Space.xs)
+      if loading == t.file { ProgressView().controlSize(.mini) }
+      if mayPublish, t.publishable, let f = t.file {
+        Button(address == nil ? MadeWords.publish : MadeWords.published) { publish(f) }.buttonStyle(LinkButton(weight: .semibold))
+      }
+    }
+    .padding(.horizontal, 4).padding(.vertical, 4)
+    .contentShape(Rectangle())
+    .hoverFill(Ola.paperHover, radius: 4)
+    .onTapGesture { openThing(t) }
+    .contextMenu {
+      if t.file != nil { Button(MadeWords.open) { openThing(t) } }
+      if mayPublish, t.publishable, let f = t.file { Button(address == nil ? "\(MadeWords.publish)\u{2026}" : "\(MadeWords.published)\u{2026}") { publish(f) } }
+      if let address {
+        Button(PublishWords.copy) { Pasteboard.copy(address) }
+        Button("Open \(MadeWords.short(address))") { if let u = URL(string: address) { openURL(u) } }
+      }
+    }
+  }
+
+  func openThing(_ t: MadeThing) {
+    guard let f = t.file else { return }
+    if f.lowercased().hasSuffix(".html") || f.lowercased().hasSuffix(".htm") { page(f) } else { open(f) }
+  }
+
+  func link(_ l: ProjectLink) -> some View {
+    HStack(alignment: .firstTextBaseline, spacing: 6) {
+      Image(systemName: "arrow.up.right.square").font(.system(size: Metrics.ui - 2)).foregroundStyle(Ola.ink3).frame(width: 16)
+      VStack(alignment: .leading, spacing: 1) {
+        Text(l.label).font(OlaFont.sans(Metrics.ui)).foregroundStyle(Ola.ink)
+        Text(MadeWords.shortAddress(l.url)).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3)
+        if let n = l.note { Text(n).font(OlaFont.sans(Metrics.meta)).foregroundStyle(Ola.ink3).fixedSize(horizontal: false, vertical: true) }
+      }
+      Spacer(minLength: 0)
+    }
+    .padding(.horizontal, 4).padding(.vertical, 4)
+    .contentShape(Rectangle())
+    .hoverFill(Ola.paperHover, radius: 4)
+    .onTapGesture { openURL(l.url) }
+  }
+}
+
 struct FolderRows: View {
   var store: OlaStore
   var path: String
@@ -505,6 +764,8 @@ struct FolderRows: View {
   var open: (FileEntry) -> Void
   var page: (String) -> Void
   var loading: String?
+  /// Delete in a file's context menu (a cloud project the person may change).
+  var delete: ((FileEntry) -> Void)? = nil
   @State private var expanded: Set<String> = []
 
   var body: some View {
@@ -540,8 +801,11 @@ struct FolderRows: View {
         } else { open(f) }
       }
       .help(f.isDirectory ? f.path : "Quick Look \(f.name)")
+      .contextMenu {
+        if let delete, !f.isDirectory { Button("Delete\u{2026}") { delete(f) } }
+      }
       if f.isDirectory, expanded.contains(f.path) {
-        FolderRows(store: store, path: f.path, depth: depth + 1, open: open, page: page, loading: loading)
+        FolderRows(store: store, path: f.path, depth: depth + 1, open: open, page: page, loading: loading, delete: delete)
       }
     }
   }

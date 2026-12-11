@@ -10,6 +10,7 @@
 // is going on. Words typed in the box answer the whole card: every question on it gets them
 // (answerFromWords), and the card says so. The first fix left a two-question card on Stop.
 import type { Connection, Question } from './types.ts'
+import { parseCommand } from './commands.ts'
 import { answerFromWords as wordsAnswer } from '../../server/cards.mjs'
 
 export interface ComposerInput {
@@ -49,11 +50,16 @@ export function answerFromWords(q: Pick<Question, 'fields'>, words: string): Rec
 
 export function composerState(i: ComposerInput): ComposerState {
   const text = i.draft.trim()
-  const command = text.startsWith('/')
+  const slash = text.startsWith('/')
+  // A skill word ("/design make a page") is a request, not a command: it waits while a run works and
+  // goes nowhere with nothing after it (the text stays, Send stays off).
+  const parsed = parseCommand(text)
+  const skill = parsed.kind === 'skill'
+  const command = slash && !skill
   // A question Ola waits on, whatever its shape: the typed words are the answer. Never
   // blocked by the run (it waits for exactly this) or by a lost event stream (the answer is its own
   // request; if it does not get through, the page says so and the text stays).
-  if (i.question && !command) {
+  if (i.question && !slash) {
     return { button: 'answer', enabled: !!text && !i.answering, submits: !!text && !i.answering, blocked: null, placeholder: 'answer' }
   }
   if (i.working) {
@@ -65,6 +71,6 @@ export function composerState(i: ComposerInput): ComposerState {
   // banner says, and which comes back by itself (lib/ola.ts listen). A full machine (held) is not
   // lost: the request goes and waits in its turn for a place (OLA-489).
   const lost = i.connection === 'lost' && !i.held
-  const can = !!text && (command || !lost)
-  return { button: 'send', enabled: can, submits: can, blocked: text && !can ? 'The connection to Ola’s computer is lost. Send this again when it is back.' : null, placeholder: 'request' }
+  const can = !!text && (command || (!lost && !(skill && !parsed.rest)))
+  return { button: 'send', enabled: can, submits: can, blocked: text && !can && lost ? 'The connection to Ola’s computer is lost. Send this again when it is back.' : null, placeholder: 'request' }
 }

@@ -1,0 +1,155 @@
+{
+ "name": "back2000-colombia-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Under Constitution art. 100, political rights are reserved to nationals. The article only allows a future law to grant resident foreigners a vote in municipal or district elections ('la ley podrá conceder'), and no such law existed in 2000. No practice evidence is needed or available."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "The position was the same as in 2000: art. 100 had not changed and no implementing law existed. Ley 1070 de 2006 came into force only on 31 July 2006."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 1070 de 2006 had been in force since 31 July 2006. It lets foreigners vote in municipal and district elections only if they hold a resident visa, have 5 continuous years of residence, hold a resident cédula de extranjería and are registered. The MRD's own convention, as in its 2020 coding and its Chile example, treats this conditional right for resident foreigners as 'No'. That is the same law the starting answer rests on, so the answer stays the same. The Registraduría's 2011 registration process for foreign voters is the only practice lead; I did not read it."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 1070 de 2006 stood unamended, so the legal position was identical to 2010 and 2020 and the answer follows the 2020 starting answer. The Registraduría registers resident foreigners for local elections: its 2018 notice for the 2019 elections, page P8, describes the 5-year residence check carried out by Migración Colombia."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de Colombia de 1991",
+     "article": "Art. 100",
+     "kind": "enacted",
+     "what_changed": "Baseline in force throughout 2000-2020: 'Los derechos políticos se reservan a los nacionales, pero la ley podrá conceder a los extranjeros residentes en Colombia el derecho al voto en las elecciones y consultas populares de carácter municipal o distrital.' It only empowers the legislature and gives no right itself.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    },
+    {
+     "date": "2006-03-29",
+     "instrument": "Corte Constitucional, Sentencia C-238 de 2006 (prior review of the bill that became Ley 1070)",
+     "article": "Proyecto art. 4 parágrafo 2",
+     "kind": "ruling",
+     "what_changed": "According to the vigencia note on secretariasenado, the bill's art. 4 parágrafo 2 was declared 'INEXEQUIBLE' before enactment. The core rule on resident foreigners voting in municipal and district elections survived, so the ruling does not change the indicator. I did not read the ruling itself.",
+     "relied_on": [
+      "E2",
+      "P7"
+     ]
+    },
+    {
+     "date": "2006-07-31",
+     "instrument": "Ley 1070 de 2006 (por medio de la cual se reglamenta el voto de extranjeros residentes en Colombia)",
+     "article": "Arts. 1, 2, 4, 5",
+     "kind": "enacted",
+     "what_changed": "Lets resident foreigners vote in elections for mayor, municipal and district councils and local administrative boards (JAL), and in municipal and district consultations. Conditions: a resident visa, 'cinco (5) años continuos e ininterrumpidos de residencia', a resident cédula de extranjería and registration. The law came into force on its publication date (Diario Oficial 46.346) and was not amended between 2006 and 2020. It touches the indicator, but under the MRD's convention it does not change the coded answer.",
+     "relied_on": [
+      "E3",
+      "P3",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Before Ley 1070 de 2006, the only rule was Constitution art. 100, which reserves political rights to nationals and merely permits a law ('la ley podrá conceder') to extend the local vote. From 31 July 2006, Ley 1070 grants a municipal and district vote only to resident foreigners: resident visa, 5 continuous years of residence, resident cédula de extranjería, registration. It does not reach lawfully present migrants as such. The MRD coded this 'No' in 2020 and 2023, as it did for Chile's similar 5-year permanent-residence rule. Because the law did not change between 2006 and 2020, 2010 and 2015 follow the starting answer, and 2000 and 2005 are 'No' a fortiori. Concern: a stricter reading would give 'Right to vote in local or regional elections' from 31 July 2006. If so, that would apply equally to 2010, 2015 and 2020, and it is a coding-convention question, not a change in the law.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q93": {
+   "question_id": 93,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution art. 99 makes 'la calidad de ciudadano en ejercicio' a 'condición previa e indispensable... para ser elegido'. Art. 100 reserves political rights to nationals and allows only a municipal or district vote, not candidacy, to be extended to foreigners. No practice evidence is relevant."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "The position was the same as in 2000: arts. 99-100 had not been amended. The consolidated text shows no amendment note or 'Redacción anterior' for either article."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 1070 de 2006 deals only with voting and gives no right to stand for office. Arts. 99-100 were unchanged."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "The position was unchanged: citizenship, and so nationality, is still required to be elected under arts. 99-100. No act between 2000 and 2020 gave foreigners the right to stand."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "1991-07-04",
+     "instrument": "Constitución Política de Colombia de 1991",
+     "article": "Arts. 99, 100",
+     "kind": "enacted",
+     "what_changed": "Art. 99: 'La calidad de ciudadano en ejercicio es condición previa e indispensable para ejercer el derecho de sufragio, para ser elegido...'. Art. 100 reserves political rights to nationals and allows only the local vote to be extended. Neither article was amended between 2000 and 2020, so this baseline excludes foreign candidates on every date.",
+     "relied_on": [
+      "E1",
+      "P6"
+     ]
+    },
+    {
+     "date": "2006-07-31",
+     "instrument": "Ley 1070 de 2006",
+     "article": "Arts. 1-2",
+     "kind": "enacted",
+     "what_changed": "Covers only voting by resident foreigners in municipal and district elections and says nothing on candidacy. It does not change this indicator.",
+     "relied_on": [
+      "P3",
+      "P7"
+     ]
+    }
+   ],
+   "reason": "Art. 99 makes being a 'ciudadano en ejercicio' an indispensable condition 'para ser elegido'. Art. 100 reserves political rights to nationals and allows the law to extend only 'el derecho al voto', not candidacy. Neither article was amended in 2000-2020, and Ley 1070 de 2006 covers voting only, so the answer is 'No' on every date, matching the starting answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "high"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 40,
+  "out_tokens": 3614,
+  "tokens": {
+   "input": 1243,
+   "output": 3614,
+   "cache_read": 44170,
+   "cache_write": 47594
+  },
+  "cost_usd": 0.4578
+ },
+ "opened": [],
+ "searches": []
+}

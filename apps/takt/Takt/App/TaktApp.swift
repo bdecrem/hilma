@@ -21,6 +21,7 @@ struct TaktApp: App {
         account.onReady = { [weak mods] in await mods?.refresh() }
         _app = State(initialValue: AppModel(player: Self.makePlayer(progress: progress), progress: progress, account: account, mods: mods, chat: chat))
         #if DEBUG
+        DebugHooks.cardShotsIfRequested(_app.wrappedValue)
         if !UserDefaults.standard.bool(forKey: "Offline") {
             account.start()
         }
@@ -51,6 +52,7 @@ struct TaktApp: App {
         // `-Step`, `-Lesson` and `-StepComplete` are applied in AppModel.init, after `-Module`.
         DebugHooks.recordIfRequested(audio)
         DebugHooks.pressIfRequested(player)
+        DebugHooks.keysIfRequested(player)
         DebugHooks.calibrateIfRequested(player)
         DebugHooks.autoplayIfRequested(player)
         DebugHooks.launchSoundCheckIfRequested(audio)
@@ -245,6 +247,7 @@ struct LiveLessonScreen: View {
                 restart: player.restart,
                 scrub: { player.seekLesson(bar: $0) },
                 nudgeTempo: player.nudgeTempo,
+                toggleFlex: player.toggleFlex,
                 toggleMute: { i in player.toggleMute(player.channels[i]) },
                 press: { player.press($0) },
                 release: player.release,
@@ -256,6 +259,7 @@ struct LiveLessonScreen: View {
                 back: { app.leaveLesson() },
                 backTitle: player.content.isStageJam ? "Back to the stage" : app.fromLevel == nil ? "Back to the module" : "Back to the map",
                 showMe: player.toggleDemo,
+                playSong: { app.startModuleSong(app.currentModule, index: player.lessonState().moduleSongIndex) },
                 sendTake: app.sendTake,
                 highway: { player.versionHighway(keys: $0) }
             ))
@@ -291,11 +295,13 @@ struct LiveGameScreen: View {
                 togglePlay: player.togglePlay,
                 restart: player.restartGame,
                 leave: app.leaveGame,
-                leaveTitle: player.reading != nil ? "Reading" : app.fromLevel == nil ? "Set list" : "Map",
+                leaveTitle: player.reading != nil ? "Reading" : app.fromModuleSong ? "Module" : app.fromLevel == nil ? "Set list" : "Map",
                 practice: player.practiceFromHere,
                 scrub: { player.scrub(bar: $0) },
                 back: { player.practiceBack() },
                 tempo: player.nudgeGameTempo,
+                flex: player.toggleFlex,
+                mode: player.setGoalMode,
                 agent: { app.openAgent(fromGame: player) },
                 call: player.toggleCall,
                 muffle: { player.muffleFills.toggle() }

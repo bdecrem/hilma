@@ -1,0 +1,355 @@
+{
+ "name": "forward-chile-personhood",
+ "output": {
+  "q27": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "No direct practice source could be located for retention/confiscation of migrant identity documents in either period. The starting rating (Usually) is kept for both dates, but confidence is low: the cited provisions do not, by their text, confer any right against confiscation, so the protection rests on constitutional guarantees and jurisprudence rather than a dedicated statute. Nothing documents a shift between 2023 and 2026.",
+   "notes": "The cited provisions (Law 21.325 art. 21 'Debido proceso'; Decreto 296 art. 177 'Medidas de Control Administrativo') do not by their text provide a dedicated right against identity-document confiscation; the starting answer 'Yes (right implied by existing laws)' is therefore partly an inference. Flagged in starting_answer_concern.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [],
+   "provisions": [
+    {
+     "article": "Art. 21",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 177",
+     "enacted": "2021-11-30",
+     "history_read": "version_history",
+     "instrument": "Decreto 296 de 2022",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 27,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 (Ley de Migración y Extranjería), BCN version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    },
+    {
+     "title": "Decreto 296 de 2022 (Reglamento de la Ley 21.325), BCN",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idParte=0&idVersion=2022-02-12"
+    },
+    {
+     "title": "Ley 21.325 (2024-2026 version), BCN",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2026-06-02"
+    }
+   ],
+   "sourcing_note": "Ley 21.325 and Decreto 296 both read; both BCN pages show unchanged text except for 2024/2025/2026 global versions (Ley 21.585/21.590/21.655/21.816 era) that touch other articles. No practice source found.",
+   "starting_answer_concern": "The starting citation does not match the right: art. 21 is 'Debido proceso' (due process) and Decree 296 art. 177 is about administrative control measures on infringers ('Tomar la declaración', 'Fijación de domicilio', 'Presentación periódica'), neither of which protects a person from having identity documents confiscated. The right, if it exists, rests on constitutional rights and general criminal provisions, not on these articles.",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo 134",
+     "kind": "amended",
+     "passage": "MODIFICA LA LEY N°21.325, PARA AMPLIAR EL PLAZO DE PRIVACIÓN DE LIBERTAD PARA LA MATERIALIZACIÓN DE LAS EXPULSIONES ADMINISTRATIVAS",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "Extended the detention (privation of liberty) period for materialising administrative expulsions in Law 21.325; does not touch arts. 21 or the confiscation right."
+    },
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 (medidas de reconducción) / Ley 20.430",
+     "kind": "amended",
+     "passage": "MODIFICA LA LEY Nº 20.430 ... Y LA LEY Nº 21.325, EN RELACIÓN CON LA MEDIDA DE RECONDUCCIÓN O DEVOLUCIÓN INMEDIATA DE PERSONAS EXTRANJERAS QUE INGRESEN DE FORMA IRREGULAR AL TERRITORIO NACIONAL",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Introduces an initial stage to the refuge determination procedure in Law 20.430 and amends Law 21.325 on immediate redirection/return of irregularly-entering foreigners; does not touch arts. 21, 43-45 or 177."
+    }
+   ]
+  },
+  "q29": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_2023": "Usually",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Both instruments are unchanged since before 2023 (Ley 19.477 untouched since Ley 21.334, 2021-05-14; Ley 4.808 untouched since 2004, refunded by DFL 1/2000). The starting rating (Usually) is kept for both dates. No court finding or ombudsman/Registro Civil practice report could be located in the available sources; the 2026 Circular N°014/2026 (Registro Civil) standardises the criterion for transeúnte-child nationality but does not change the birth-registration obligation. Confidence low on implementation.",
+   "notes": "Articles cited were not re-read article-by-article; Ley 4.808 art. 29 (birth registration within 60 days) and Ley 19.477 (Servicio de Registro Civil e Identificación) were read only as far as their BCN version histories; neither was amended in the window.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "law_only",
+     "title": "Ley 19.477 (Ley Orgánica del Servicio de Registro Civil e Identificación), BCN version history",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844",
+     "year": 1996
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Art. 29",
+     "enacted": "1930-02-10",
+     "history_read": "version_history",
+     "instrument": "Ley 4.808 (Registro Civil)",
+     "status": "unchanged"
+    },
+    {
+     "article": "(órgano)",
+     "enacted": "1996-10-19",
+     "history_read": "version_history",
+     "instrument": "Ley 19.477",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 29,
+   "sources_opened": [
+    {
+     "title": "Ley 4.808, BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928"
+    },
+    {
+     "title": "Ley 19.477, BCN",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844"
+    },
+    {
+     "title": "ImmiChile, Circular N°14/2026 del Registro Civil",
+     "url": "https://immichile.cl/circular-n-14-2026-del-registro-civil-el-nuevo-escenario-para-los-hijos-de-extranjeros-transeuntes/"
+    }
+   ],
+   "sourcing_note": "Version histories read on BCN; no amending acts read in full. No practice source found; implementation kept at the starting rating with low confidence.",
+   "starting_answer_concern": "The question's scope is broader than the citation implies: Ley 4.808 art. 29 deals with inscripción de nacimiento (birth registration) but the starting answer's framing conflates birth registration with nationality status; the Ley 4.808 provision by its terms is neutral between nationals and migrants.",
+   "confidence": "medium",
+   "events": []
+  },
+  "q31": {
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but the implementation level of these protections has changed",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Usually",
+   "implementation_then_now": "Ley 21.325 arts. 43-45 and Decree 296 are unchanged in the window; the issuing mandate is intact. Implementation friction is documented for 2025-2026: Corte de Santiago (rol 14.628-2026, Nov-2026) and other 2025 rulings ordered re-issuance/emission of cédulas de identidad for foreigners whose permits were treated as invalid or incomplete by the Administración, showing that the mandate is generally honoured but not flawless. The starting rating 'Effectively Always' is overstated; Usually better fits the documented practice. No documented shift 2023→2026 of the mandate itself.",
+   "notes": "Implementation changed largely because the starting 'Effectively Always' rating does not match the 2025-2026 judicial record; the legal mandate is unchanged. Ratings are judged from documented practice, not the law.",
+   "past_versions": "read_the_version_in_force",
+   "practice_sources": [
+    {
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Corte de Santiago ordena emitir cédula de identidad de ciudadano extranjero (rol 14.628-2026)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/150420",
+     "year": 2026
+    },
+    {
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026",
+     "shows": "practice",
+     "title": "Negativa a reimprimir cédula de identidad de extranjero es ilegal",
+     "url": "https://www.diarioconstitucional.cl/2025/02/22/negativa-a-reimprimir-cedula-de-identidad-de-extranjero-es-ilegal-ya-que-mientras-se-tramita-su-solicitud-migratoria-la-cedula-debe-mantenerse-vigente/",
+     "year": 2025
+    }
+   ],
+   "provisions": [
+    {
+     "article": "Arts. 43-45",
+     "enacted": "2021-04-20",
+     "history_read": "version_history",
+     "instrument": "Ley 21.325",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 43",
+     "enacted": "2022-02-12",
+     "history_read": "version_history",
+     "instrument": "Decreto 296 de 2022",
+     "status": "unchanged"
+    }
+   ],
+   "question_id": 31,
+   "sources_opened": [
+    {
+     "title": "Ley 21.325 arts. 43-45 (current version), BCN",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2026-06-02"
+    },
+    {
+     "title": "Ley 21.325 version 2024-02-20, BCN",
+     "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2024-02-20"
+    },
+    {
+     "title": "Corte de Santiago 2026 press release",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/150420"
+    },
+    {
+     "title": "Negativa a reimprimir cédula de identidad de extranjero es ilegal",
+     "url": "https://www.diarioconstitucional.cl/2025/02/22/negativa-a-reimprimir-cedula-de-identidad-de-extranjero-es-ilegal-ya-que-mientras-se-tramita-su-solicitud-migratoria-la-cedula-debe-mantenerse-vigente/"
+    }
+   ],
+   "sourcing_note": "Version histories read on BCN; art. 43 text confirmed current. Corte rulings and news read; no ombudsman or SERMIG statistics located. For 2023 specifically, practice rests on the unchanged mandate and the same Corte rulings; confidence medium.",
+   "starting_answer_concern": "The starting implementation rating 'Effectively Always' is overstated: 2025-2026 court rulings show documented administrative resistance (refusals to re-issue/emit cédulas de identidad) that had to be overturned to make the mandate effective. Rating usually better reflects practice, while the legal mandate is intact.",
+   "confidence": "medium",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley 21.655",
+     "article": "Ley 21.325 (medida de reconducción)",
+     "kind": "amended",
+     "passage": "EN RELACIÓN CON LA MEDIDA DE RECONDUCCIÓN O DEVOLUCIÓN INMEDIATA DE PERSONAS EXTRANJERAS QUE INGRESEN DE FORMA IRREGULAR AL TERRITORIO NACIONAL",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+     "what_changed": "Amends Law 21.325 on reconducción/immediate return and Law 20.430 (refugees); does not touch arts. 43-45 or the document-issuance mandate."
+    },
+    {
+     "date": "2023-08-07",
+     "instrument": "Ley 21.590",
+     "article": "Artículo 134",
+     "kind": "amended",
+     "passage": "MODIFICA LA LEY N°21.325, PARA AMPLIAR EL PLAZO DE PRIVACIÓN DE LIBERTAD PARA LA MATERIALIZACIÓN DE LAS EXPULSIONES ADMINISTRATIVAS",
+     "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+     "what_changed": "Extends the detention period for expulsion; does not touch arts. 43-45 or the document-issuance mandate."
+    }
+   ]
+  },
+  "q33": {
+   "answer_2023": "No",
+   "answer_2026": "No",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "implementation_2023": "Does Not Apply",
+   "implementation_2026": "Does Not Apply",
+   "implementation_then_now": "No protection of this right is recognised for migrant identity/residency documents in Chile's cited provisions (Ley 21.325 arts. 43-45 only mandate issuance; Decree 296 art. 177 covers administrative control on infringers). The starting answer (No; Does Not Apply) is kept for both dates. No new instrument in the window makes destruction of such documents illegal for anyone. Note: Chile's Código Penal punishes destruction of official documents/records in limited contexts (e.g., art. 193 núm. 8 — ocultación de documento oficial; art. 242 — destrucción of official documents by functionaries; art. 470 núm. 5 — destruction in a fraud), so the 'No' is not fully accurate in the absolute sense; confidence medium.",
+   "notes": "No provision was amended in the window. New Código Penal (Ley 21.7xx) entered force 2026 (after the 1 Jan 2026 date); on 1 Jan 2026 the 1874 code stood. No specific provision on destruction of residency/identity documents was located.",
+   "past_versions": "not_available",
+   "practice_sources": [],
+   "provisions": [],
+   "question_id": 33,
+   "sources_opened": [
+    {
+     "title": "Ley Chile Código Penal nav page (version history)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984"
+    },
+    {
+     "title": "Scielo, El documento como objeto material de las falsedades documentales (Chile)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-33992019000100419"
+    }
+   ],
+   "sourcing_note": "No provisions were cited by the MRD, so there is no provision to track version-history. General criminal provisions were checked only via secondary sources. Low confidence on the No being fully correct.",
+   "starting_answer_concern": "Chile's Código Penal does not contain a general offence of destruction of any private document, but it punishes hiding of official documents (art. 193 núm. 8) and (for functionaries) destruction of official documents (art. 242), so a blanket 'No protection' is likely too broad for identity/residency documents: a cédula de identidad register/registry record is an official document, and an official ocasión would be covered. This is a disagreement with the starting coder, not a change in 2023 vs 2026.",
+   "confidence": "low",
+   "events": []
+  }
+ },
+ "meta": {
+  "turns": 35,
+  "calls": 36,
+  "searches": 17,
+  "reads": 19,
+  "out_tokens": 19323,
+  "peak_context": 53206,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 360
+ },
+ "opened": [
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+   "find": "Artículo 21 | Artículo 43 | Artículo 44 | Artículo 45 | Articulo 177"
+  },
+  {
+   "url": "https://www.bcn.cl/historiadelaley/nc/historia-de-la-ley/7856/",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&ambito=versiones",
+   "find": null
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1172573&idParte=0&idVersion=2022-02-12",
+   "find": "Artículo 177"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2024-02-20",
+   "find": "Artículo 21"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1172573",
+   "find": "Versión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Consulta/vinculaciones/reglamento?idNorma=1158549&fechaVigencia=2026-01-01&npagina=1&itemsporpagina=20&sentidoVinculacion=modifica_por&clase_vinculacion=modificacion",
+   "find": "Ley"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2025-03-31",
+   "find": "Artículo 43"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1158549&idParte=0&idVersion=2026-06-02",
+   "find": "Artículo 43"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=30844",
+   "find": "Versión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+   "find": "Versión"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984&idParte=0&idVersion=2026-01-01",
+   "find": "Artículo 430|Artículo 431|Artículo 429|Artículo 428|Artículo 427"
+  },
+  {
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-33992019000100419",
+   "find": "artículo 242 | destrucción | artículo 454B"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/Navegar?idNorma=1194911",
+   "find": "Ley"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "Artículo"
+  },
+  {
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1201169&tipoVersion=0",
+   "find": "ley Nº 21.325"
+  },
+  {
+   "url": "https://immichile.cl/circular-n-14-2026-del-registro-civil-el-nuevo-escenario-para-los-hijos-de-extranjeros-transeuntes/",
+   "find": "Circular"
+  },
+  {
+   "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/150420",
+   "find": "cédula|extranjero|identidad"
+  }
+ ],
+ "searches": [
+  "LeyChile Ley 21.325 versiones historia modificaciones",
+  "Decreto 296 de 2022 versiones LeyChile",
+  "LeyChile Ley 21.325 \"Artículo 21\" retención documentos extranjeros",
+  "Ley 21.325 artículo 43 44 45 cédula de identidad extranjera",
+  "Ley 21.655 2024 modificación Ley 21.325 artículos 43 44 45",
+  "Ley 21.590 Chile modificación Ley 21.325 fecha vigencia",
+  "Ley 21.325 \"31-MAR-2025\" OR \"31-03-2025\" modificación",
+  "Chile Ley 21.325 artículo \"documento de identidad\" o \"documentos de identidad\" retención",
+  "Decreto 296 2022 LeyChile versiones",
+  "Ley 21.325 versión \"2025\" artículo 43 cédula de identidad 2025",
+  "\"Ley 21.325\" \"31 de marzo de 2025\" OR \"31-03-2025\"",
+  "Ley 4.808 Registro Civil Chile artículo 29",
+  "Ley 19.477 Chile Registro Civil e Identificación provisión nacimiento extranjeros",
+  "Chile Código Penal destructión documento artículo punición 430",
+  "\"Artículo 430\" Código Penal Chile \"documento\" destrucción supresión ocultamiento",
+  "Chile Código Penal \"suprime\" o \"destruye\" o \"oculta\" un documento artículo",
+  "Chile nuevo Código Penal 2025 \"documento\" destrucción supresión ocultamiento"
+ ]
+}

@@ -49,6 +49,10 @@
   .feat-detail { border:1px solid var(--hair); padding:16px; margin:14px 0; background:#fffdf7; }
   .ex { font-family:Georgia, serif; white-space:pre-wrap; background:#efe9db; padding:10px 12px; margin:8px 0; }
   .ex mark { background:var(--accent); color:#fff; padding:0 2px; }
+  .pair-note { color:#4a4641; font-size:15px; margin:14px 0 0; }
+  .pair { margin-bottom:18px; }
+  .pair .ex { margin:6px 0 0; }
+  .pair .ex .diff { background:#f6cdbd; }
   .answers { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
   @media (max-width:720px) {
     .cols { flex-direction:column; }
@@ -108,11 +112,43 @@ ideas.forEach((idea, i) => {
   const div = document.createElement("div");
   div.className = "idea-item";
   div.innerHTML = `<span class="dot ${idea.works ? 'on' : ''}"></span><span>${escapeHtml(idea.name || idea.id)}</span>`;
-  div.addEventListener("click", () => { activeIdea = i; activeStop = 0; renderIdeas(); });
+  // The nudge level stays where it is, so two ideas can be compared at the same level.
+  div.addEventListener("click", () => { activeIdea = i; renderIdeas(); });
   ideasList.appendChild(div);
 });
 
 function escapeHtml(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+// The two passages of a pair, with the words that differ marked (longest common run of words).
+function diffWords(a, b) {
+  const A = a.split(/\s+/), B = b.split(/\s+/), n = A.length, m = B.length;
+  const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const keepA = new Array(n).fill(false), keepB = new Array(m).fill(false);
+  for (let i = 0, j = 0; i < n && j < m;) {
+    if (A[i] === B[j]) { keepA[i++] = true; keepB[j++] = true; }
+    else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+  }
+  const draw = (W, keep) => {
+    let out = "";
+    for (let i = 0; i < W.length; i++) {
+      if (keep[i]) { out += (i ? " " : "") + escapeHtml(W[i]); continue; }
+      let k = i; while (k + 1 < W.length && !keep[k + 1]) k++;
+      out += (i ? " " : "") + `<span class="diff">${escapeHtml(W.slice(i, k + 1).join(" "))}</span>`;
+      i = k;
+    }
+    return out;
+  };
+  return [draw(A, keepA), draw(B, keepB)];
+}
+function pairHtml(idea) {
+  const ex = idea.example;
+  if (!ex || !ex.with || !ex.without) return "";
+  const [w, wo] = diffWords(ex.with, ex.without);
+  return `<p class="pair-note">One of the 60 pairs of passages Inkmini wrote for this idea. The words that differ are marked.</p>
+    <div class="answers pair"><div><strong>With the idea</strong><div class="ex">${w}</div></div><div><strong>Without it</strong><div class="ex">${wo}</div></div></div>`;
+}
 
 function ideaRender() {
   if (!ideas.length) { ideaDetail.innerHTML = "<p>No ideas yet.</p>"; return; }
@@ -140,6 +176,7 @@ function ideaRender() {
   ideaDetail.innerHTML = `
     <h3>${escapeHtml(idea.name || idea.id)}</h3>
     <p>${escapeHtml(idea.has || "")}</p>
+    ${pairHtml(idea)}
     ${bars}
     <input type="range" id="stopRange" min="0" max="3" step="1" value="${activeStop}">
     <div class="stops">${STOP_VALUES.map((v, i) => `<span class="${i === activeStop ? 'active' : ''}">${v === 0 ? 'Off' : v}</span>`).join("")}</div>

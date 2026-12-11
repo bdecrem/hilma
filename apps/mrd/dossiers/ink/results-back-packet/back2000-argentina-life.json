@@ -1,0 +1,204 @@
+{
+ "name": "back2000-argentina-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "In force: Ley 22.439 (1981), with the Constitution. Its art. 107(g) let the migration authority 'requerir directamente el concurso de la fuerza pública cuando sea necesario para el cumplimiento de sus funciones', and art. 107(f) let it summon people 'bajo apercibimiento del concurso de la fuerza pública'. Nothing in the text shown forbids force to stop entry. No practice evidence is needed because the answer is No."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 replaced Ley 22.439 from 21 January 2004 (art. 124). Arts. 107-108 make the Dirección Nacional de Migraciones the authority that controls entry and exit and exercises the 'poder de policía de extranjeros'. They let it delegate to the Policía Migratoria Auxiliar but say nothing about force used to stop entry. The new law changed the regime but not the answer."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2005. Ley 25.871 had no implementing regulation yet: Decreto 616/2010 came later in 2010. No provision prohibits force to stop entry."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 and Decreto 616/2010 art. 35 were in force. Art. 35 governs refusal at the border: the authority 'arbitrará los medios necesarios para que su reconducción fuera del territorio argentino se realice en el menor tiempo posible', subject to arts. 39-40 of Ley 26.165. It also refers to someone being 'perseguida por la fuerza pública' when defining flagrancy. It contains no ban on force. DNU 70/2017 (2017) did not add one."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Migraciones), replacing Ley 22.439",
+     "article": "Art. 124 (repeal of Ley 22.439); arts. 107-108",
+     "kind": "replaced",
+     "what_changed": "The Ley Videla regime was repealed ('Ley derogada por art. 124 de la Ley N° 25.871 B.O. 21/1/2004. Vigencia: a partir de su publicación'). Its art. 107 had allowed calling in the fuerza pública. The new arts. 107-108 give the migration authority policing power but are silent on force at entry, so the indicator does not change.",
+     "relied_on": [
+      "P11",
+      "P8",
+      "E1"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010 (implementing regulation of Ley 25.871)",
+     "article": "Art. 35(a)",
+     "kind": "new_instrument",
+     "what_changed": "Created the border-refusal and turn-back procedure, including for illegal entry caught in flagrante. It contains no prohibition on force, so the answer stays No. The date is the researcher's: the page excerpt does not show it.",
+     "relied_on": [
+      "P9",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "Neither Ley 22.439 (in force until 21 January 2004) nor Ley 25.871 (arts. 107-108) nor Decreto 616/2010 art. 35 contains words that prohibit officers from using force to stop migrants entering. Ley 22.439 art. 107(g) expressly allowed recourse to the 'fuerza pública'. Decreto 616/2010 art. 35 speaks only of 'reconducción' 'en el menor tiempo posible' and refers to people being 'perseguida por la fuerza pública'. I searched the predecessor law for a protection that was later repealed and found none, so the answer is No on every date.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q11": {
+   "question_id": 11,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) was in force. Art. 107(g) allowed 'requerir directamente el concurso de la fuerza pública', and no provision in the text read limits lethal force at entry. No practice evidence is needed because the answer is No."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 had replaced Ley 22.439 from 21 January 2004. Arts. 107-108 cover entry control and the Policía Migratoria Auxiliar but say nothing about lethal force."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2005. No implementing regulation was yet in force, and no provision prohibits lethal force to stop entry."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Decreto 616/2010 art. 35 (border refusal and turn-back) was in force and does not address lethal force. DNU 70/2017 (2017-2021) did not add a prohibition."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (Migraciones), replacing Ley 22.439",
+     "article": "Art. 124 (repeal of Ley 22.439); arts. 107-108",
+     "kind": "replaced",
+     "what_changed": "The migration regime changed, but neither the old law nor the new one prohibits lethal force to stop entry. The indicator does not change.",
+     "relied_on": [
+      "P11",
+      "P8",
+      "E1"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 35(a)",
+     "kind": "new_instrument",
+     "what_changed": "Regulated border refusal and turn-back, including at the moment of illegal entry. It contains no lethal-force rule, so the answer stays No. The date is the researcher's.",
+     "relied_on": [
+      "P9",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "No provision of Ley 22.439, Ley 25.871 or Decreto 616/2010 shown in the material prohibits lethal force against migrants trying to enter. The only references to force are enabling ones: Ley 22.439 art. 107(f)-(g) and the mention of 'fuerza pública' in Decreto 616/2010 art. 35. Police and border-force use-of-force rules were not read, but the starting answer rests on the migration framework and nothing dated changes it.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q13": {
+   "question_id": 13,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 was in force. Ley 26.364 (2008) did not yet exist, and no victim exemption from prosecution is shown in any instrument then in force. No practice evidence is needed because the answer is the lowest option."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 was in force from January 2004. There was still no trafficking statute and no exemption from prosecution for trafficked or smuggled migrants in the material."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 26.364 art. 5 (published 30 April 2008) now made trafficking victims 'no son punibles' for offences that are the direct result of having been trafficked, and exempt from migration sanctions. Smuggled migrants received no exemption, so, as in the starting answer, the protection does not cover both groups."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No, government may punish trafficked or smuggled migrants",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 26.842 (published 27 December 2012) amended Ley 26.364: it replaced art. 2, repealed arts. 3-4 and replaced arts. 6, 9 and 18. Art. 5 was left intact, and the exemption still covers trafficking victims only. Smuggled migrants remain unprotected, which matches the 2020 answer."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2008-04-30",
+     "instrument": "Ley 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas",
+     "article": "Art. 5",
+     "kind": "enacted",
+     "what_changed": "First statutory non-punishment rule: 'Las víctimas de la trata de personas no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata. Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria...'. It covers trafficking victims only, not smuggled migrants, so the indicator's answer does not change. The date is publication in the Boletín Oficial; entry into force under the general rule would follow shortly after, in any case before 2010.",
+     "relied_on": [
+      "P7",
+      "P1",
+      "E1"
+     ]
+    },
+    {
+     "date": "2012-12-27",
+     "instrument": "Ley 26.842 (amending Ley 26.364)",
+     "article": "Arts. 1-7 (replacing arts. 2, 6, 9 and 18 of Ley 26.364 and repealing arts. 3-4)",
+     "kind": "amended",
+     "what_changed": "Redefined trafficking and widened victims' rights, but did not amend art. 5. 'ARTICULO 2° — Deróganse los artículos 3° y 4° de la ley 26.364'. The only 'Articulo 5' in the text replaces art. 9 of Ley 26.364, and 'punible' does not occur. The exemption still covers trafficking victims only.",
+     "relied_on": [
+      "P4",
+      "E2"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of Ley 26.364 art. 5, in force since 2008 and not touched by Ley 26.842: 'Las víctimas de la trata de personas no son punibles…'. They reach trafficked persons only, and no text in the material exempts smuggled migrants, so the MRD's 2020 answer ('No' because both groups are not covered) holds for 2010 and 2015. Before 2008 there was no exemption at all, so 2000 and 2005 are also No. One caution on the starting answer: Ley 25.871 may not criminalise irregular entry itself, which on the Brazil example's reasoning could support an exemption for smuggled migrants. I did not see the relevant articles, so I keep the starting answer.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 47,
+  "out_tokens": 5190,
+  "tokens": {
+   "input": 1246,
+   "output": 5190,
+   "cache_read": 39855,
+   "cache_write": 45045
+  },
+  "cost_usd": 0.4718
+ },
+ "opened": [],
+ "searches": []
+}

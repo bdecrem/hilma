@@ -1,0 +1,542 @@
+{
+ "name": "back2000-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "In force on 1 Jan 2000: Ley 22.439 (1981, Ley General de Migraciones) — no special child-migration protection; child-interest protections come only from Constitución Nacional art. 75 incs. 22-23 (1994 reform, self-executing treaty ranking under art. 75 inc. 22) and Ley 23.849 (ratifying the Convention on the Rights of the Child, 27 Sep 1990). No migration-specific protection for migrant children existed (child reunification absent until Ley 25.871). No practice evidence for that period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Since 20 Jan 2004: Ley 25.871 in force (sancionada 17 Dec 2003), guaranteeing family reunification (art. 10: 'El Estado garantizará el derecho de reunificación familiar... hijos solteros menores o hijos mayores con capacidades diferentes') and suspending expulsion where it would harm minors (art. 29 exception and art. 10). Ley 26.061 not yet in force (Oct 2005). Decreto 616/2010 not yet in force. Implementation: thin 2005 evidence; Ley 26.061 just enacted — no systematic child-migration practice documented."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 (2004) + Decreto 616/2010 (May 2010, in force by 1 Jan 2010? NO — Decreto 616/2010 was published 6 May 2010, so on 1 Jan 2010 Ley 25.871 still without regulation; Ley 26.061 in force since Oct 2005, Decreto 415/2006). Manual/protocol approach to migrant children undocumented until 2012. Evidence thin; UN CRC 2018 dialogue later confirms a child-residency protocol in place since 2012."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 25.871 + Decreto 616/2010 (in force) + Ley 26.061 (in force); on 1 Oct 2015 Disposición 4880/2015 was in force (not on 1 Jan 2015), and the 2012 child-residency protocol for migrant children was in place (UN CRC 2018 dialogue). Implementation remains weak: systematic detention of migrant children still reported in 2018 (OHCHR)."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75 incs. 22-23",
+     "role": "cited",
+     "in_force": "1994-12-20 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 23.849",
+     "article": "Art. 3 (Convención sobre los Derechos del Niño)",
+     "role": "cited",
+     "in_force": "1990-10-22 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Arts. 3, 10, 29 (Art. 23 h for minors)",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.061",
+     "article": "Art. 1 (objeto: protección integral de niñas, niños y adolescentes)",
+     "role": "cited",
+     "in_force": "2005-10-26 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (1981)",
+     "article": "(no child-specific provisions)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Art. 124 deroga Ley 22.439",
+     "kind": "enacted",
+     "what_changed": "Ley 25.871 (sancionada 17 Dec 2003, promulgada de hecho 20 Jan 2004, B.O. 21 Jan 2004) entered into force and, via art. 124, repealed the Ley 22.439 (1981), its regulatory 1023/94 and all conflicting dispositions. Art. 10 garantes family reunification with minors; art. 29 lists expulsion-related controls.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "passage": "Derógase la ley 22.439, su decreto reglamentario 1023/94 y toda otra disposición que se oponga a la presente ley."
+    },
+    {
+     "date": "2005-10-26",
+     "instrument": "Ley 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes",
+     "article": "Art. 1 (y régimen de protección integral)",
+     "kind": "enacted",
+     "what_changed": "Ley 26.061 (sancionada 28 Sep 2005, promulgada de hecho 21 Oct 2005, B.O. 26 Oct 2005) created integral protection of children's rights; repealed Ley 10.903 (Ley Nacional de Menores).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26061-110778/texto",
+     "passage": "Esta ley tiene por objeto la protección integral de los derechos de las niñas, niños y adolescentes que se encuentren en el territorio de la República Argentina"
+    },
+    {
+     "date": "2006-04-17",
+     "instrument": "Decreto 415/2006",
+     "article": "(reglamentación Ley 26.061)",
+     "kind": "enacted",
+     "what_changed": "Decreto 415/2006 (B.O. 24 Apr 2006) regulates Ley 26.061.",
+     "url": "https://www.scba.gov.ar/SERVICIOS/Ley%2026061%20y%20Decreto%20Nac%20415-2006%20(1).pdf",
+     "passage": "Decreto Nº 415/2006 · REGLAMENTACIÓN DE LA LEY Nº 26061 · Bs. As., 17/4/2006"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Reglamentación de la Ley 25.871",
+     "kind": "enacted",
+     "what_changed": "Decreto 616/2010 (3 May 2010, B.O. 6 May 2010) first regulation of Ley 25.871; minor residency formalities set in art. 9 (residence filing by one parent or tutor).",
+     "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_616_2010.pdf",
+     "passage": "Cuando se solicite la residencia de personas menores de edad, bastará la presentación y autorización de uno de los progenitores o del tutor legalmente instituido"
+    },
+    {
+     "date": "2015-10-01",
+     "instrument": "Disposición 4880/2015 DNM",
+     "article": "Art. 1 (unificación 'unión convivencial')",
+     "kind": "practice",
+     "what_changed": "Recognized convivencia unions with the same legal effects as marriage for admissions (arts. 22, 23 last part, art. 10 exceptions), with application from 1 Oct 2015 (B.O. 13 Oct 2015).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "passage": "se reconoce, con análogos efectos jurídicos al matrimonio, a los fines de su admisión, en los términos de los artículos 22... y de su inclusión en los supuestos de excepción previstos por los artículos 29, 62 y 10"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto 70/2017 (DNU)",
+     "article": "Art. 4 (art. 29 Ley 25.871 sustituido)",
+     "kind": "amended",
+     "what_changed": "Decreto 70/2017 (B.O. 30 Jan 2017) replaced art. 29 of Ley 25.871 with a new exclusion-of-entry list with new 5-year re-entry bar (a) and new procedural exceptions for reunificación familiar; Art. 30 in force next day.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+     "passage": "ARTÍCULO 4° — Sustitúyese el artículo 29 de la Ley N° 25.871 y su modificatoria por el siguiente: “ARTÍCULO 29.- Serán causas impedientes del ingreso y permanencia"
+    },
+    {
+     "date": "2017-11-14",
+     "instrument": "Disposición 6206/2017 DNM",
+     "article": "Art. 1",
+     "kind": "amended",
+     "what_changed": "Amendment to Disposición 4880/2015 details convivencia-union recognition (B.O. 14 Nov 2017).",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+     "passage": "texto según art. 1° de la Disposición N° 6206/2017 de la Dirección Nacional de Migraciones B.O. 14/11/2017"
+    }
+   ],
+   "repealed_search": "Ley 22.439 (1981) had no special child-protection provision for migrants (no child-migration or reunification-with-minors rule); it was replaced entirely by Ley 25.871 in Jan 2004. No protection was repealed between 2000 and 2020 for minors; art. 10 of Ley 25.871 remained in force (with only technical amendments).",
+   "rulings": [
+    {
+     "court": "Corte Suprema de Justicia de la Nación",
+     "reference": "C.D., A. v. Dirección Nacional de Migraciones",
+     "date": "2022-09-06",
+     "read_in_full": false,
+     "general_rule": false,
+     "later": "none found",
+     "url": null
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Committee on the Rights of the Child considers report of Argentina (2018)",
+     "url": "https://www.ohchr.org/en/press-releases/2018/05/committee-rights-child-considers-report-argentina",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants",
+      "refugees_asylum_seekers"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "UNICEF/CAREF migrant children evidence (2023-24, beyond scope)",
+     "url": "https://caref.org.ar/wp-content/uploads/2024/08/02.-Ninas-ninos-y-adolescentes-migrantes-en-Argentina.pdf",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "irregular_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 25.871 original text read; amendments (Disposición 4880/2015, Disposición 6206/2017, Decreto 70/2017) read from the consolidated version notes; Decreto 616/2010 and Ley 26.061 read. For 2000 the 1981 Ley 22.439 original text was read. No 2000-2005 migration-specific child-protection regulation exists; practice evidence is thin before 2018.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 70/2017 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Ley 22.439 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "Decreto 616/2010 (reglamentación)",
+     "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_616_2010.pdf"
+    },
+    {
+     "title": "OHCHR 2018 CRC report",
+     "url": "https://www.ohchr.org/en/press-releases/2018/05/committee-rights-child-considers-report-argentina"
+    }
+   ],
+   "starting_answer_concern": "The 2020 citation implies Art. 29 suspends a confirmed expulsion for parents of minors; art. 29 itself (original or replaced by Decreto 70/2017) lists expulsion/exclusion grounds and a reunificación-familiar/humanitarian exemption, but does not itself contain a 'suspend the expulsion of the parent of a minor' rule. The actual minor clause is art. 10 (family reunification with minors) plus expulsion-delay practice. Commitments also unrate-limit: no specific 'best interest' clause in Ley 25.871 — the MRD correctly notes best interests derive from the CRC/Ley 26.061.",
+   "confidence": "medium",
+   "notes": "C.D./A. v. Dirección Nacional de Migraciones (CSJN, 6 Sep 2022) is post-2020 and is not relied on for the 2000-2020 dates (recorded for completeness, not read in full). Ley 25.871 art. 10 amended by Disposición 4880/2015 (B.O. 13 Oct 2015, effective 1 Oct 2015) and Disposición 6206/2017; both not on 1 Jan 2015. Implementation relies largely on the 2018 UN CRC document; 2000/2005/2010 evidence is missing — ratings for those dates are restrained and confidence is medium rather than high."
+  },
+  "q5": {
+   "question_id": 5,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Constitution art. 75 incs. 22-23 (1994 reform: positive action for women) and CEDAW (Ley 23.179/1985, B.O. 1985, constitutional rank via art. 75 inc. 22), in force since 1985 and 1994 respectively. Ley 25.871 (art. 13, gender discrimination) and Ley 26.485 not yet in force. No migration-specific gender-protection regulation in 2000. No practice evidence for this period."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 in force since 20 Jan 2004: art. 13 treats gender-based acts as discriminatory; art. 3 mandates compliance with international human-rights commitments. CEDAW + Constitution still in force. Ley 26.485 not yet in force (2009). No systematic practice record before 2010."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 26.485 in force (sancionada 11 Mar 2009, promulgada de hecho 1 Apr 2009, B.O. Apr 2009): art. 3 guarantees women's rights vis-a-vis violence across interpersonal-relation contexts. 2010 national survey (CEDAW-ONU 2010) documented violence against women including non-nationals; UN Special Rapporteur mission (2016) found migrant women often face procedural and prejudice barriers."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 26.485 + Ley 25.871 (art. 13) + Constitution art. 75 incs. 22-23 + CEDAW. AMUMRA/IOM data (2015): treated migrant women rose from 19.4% (2006) to 25.5% (2013); discrimination and barriers persist. 2017-2018 reporting (UN Special Rapporteur) confirmed gaps."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75 incs. 22-23",
+     "role": "cited",
+     "in_force": "1994-12-20 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 23.179",
+     "article": "CEDAW",
+     "role": "cited",
+     "in_force": "1985-05-08 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 13",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 26.485",
+     "article": "Art. 3",
+     "role": "cited",
+     "in_force": "2009-04-01 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "1985-05-08",
+     "instrument": "Ley 23.179",
+     "article": "CEDAW",
+     "kind": "enacted",
+     "what_changed": "Argentina ratified CEDAW (B.O. 1985); constitutional rank via Art. 75 inc. 22.",
+     "url": "https://www.justiciasantafe.gov.ar/wp-content/uploads/2026/06/Ley-aprobacion-Convencion-Cedaw.pdf",
+     "passage": "Convención sobre la Eliminación de todas las Formas de Discriminación Contra la Mujer"
+    },
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 13",
+     "kind": "enacted",
+     "what_changed": "Ley 25.871 in force: art. 13 defines gender/gender-based discrimination as prohibited.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "passage": "ARTICULO 13. — A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género..."
+    },
+    {
+     "date": "2009-03-11",
+     "instrument": "Ley 26.485",
+     "article": "Art. 3",
+     "kind": "enacted",
+     "what_changed": "Ley 26.485 (sancionada 11 Mar 2009, promulgada de hecho 1 Apr 2009) guarantees women's rights across interpersonal-relation contexts (life without violence, health, safety, dignity, integrity). Not amended between 2000 and 2020.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26485-152155/texto",
+     "passage": "ARTICULO 3º — Derechos Protegidos. Esta ley garantiza todos los derechos reconocidos por la Convención para la Eliminación..."
+    }
+   ],
+   "repealed_search": "Ley 22.439 (1981) contained no woman-specific protection and was replaced entirely by Ley 25.871 in Jan 2004; no gender-specific provision was repealed between 2000 and 2020.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Encuesta Nacional sobre Violencias contra las Mujeres CEDAW-ONU (2010)",
+     "url": "https://www.argentina.gob.ar/sites/default/files/encuesta_de_violencias_contra_las_mujeres_-_final_26-10.pdf",
+     "year": 2010,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2010"
+    },
+    {
+     "title": "IOM Manual report on women migrants and gender violence (2018)",
+     "url": "https://www.iom.int/sites/g/files/tmzbdl486/files/2018-07/Manual_OIM-digital.pdf",
+     "year": 2018,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    },
+    {
+     "title": "Informe especial violencia género mujeres inmigrantes Infobae (2017)",
+     "url": "https://www.infobae.com/sociedad/2017/03/08/informe-especial-asi-es-la-violencia-de-genero-que-sufren-las-mujeres-inmigrantes-en-la-argentina/",
+     "year": 2017,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "around_2015"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 26.485 texto read via texto original; Ley 25.871 art. 13 read in texto original; CEDAW ratification date read. No amendment of Ley 26.485 or art. 13 between 2000 and 2020. 2000/2005 evidence is almost entirely law; no direct practice source before 2010.",
+   "sources_opened": [
+    {
+     "title": "Ley 26.485 texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26485-152155/texto"
+    },
+    {
+     "title": "Ley 25.871 texto original (art. 13)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "CEDAW Ley 23.179",
+     "url": "https://www.justiciasantafe.gov.ar/wp-content/uploads/2026/06/Ley-aprobacion-Convencion-Cedaw.pdf"
+    },
+    {
+     "title": "IOM 2018 Manual",
+     "url": "https://www.iom.int/sites/g/files/tmzbdl486/files/2018-07/Manual_OIM-digital.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "No ruling relied on; the MRD cites none. Ley 26.485 is general (applies to all women, migrant or not) and is not migration-specific; the migration-specific hardware is art. 13 of Ley 25.871 (gender-based discrimination) and Constitution art. 75. Ratification of CEDAW predates the period; the indicator's answer 'Yes' in 2000 rests on the Constitution + CEDAW, not on migration-specific law."
+  },
+  "q7": {
+   "question_id": 7,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution art. 75 incs. 22-23 (1994 reform) and Ley 22.431 (Sistema de Protección Integral de las Personas Discapacitadas, enacted 16 Mar 1981, in force in 2000) protect disability generally, but neither establishes a disability-specific protection in the migration context; Ley 22.439 (1981) contained no disability-specific rule (only generic prohibition of discriminatory acts)."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 in force since 20 Jan 2004: art. 23(h) grants temporary residence to people with health treatment in hospitals and, for minors, disabled or sick people, extends it to companions (family, legal representative, tutor) — the only disability/health-related migration provision, and it does not otherwise require disability-sensitive treatment. Art. 23(h) did not require that the disabled person receive a specific regime; MRD 2020 answer: No."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 + Decreto 616/2010 (Reglamentación, 2010) + Constitution art. 75.23 + Ley 22.431 unchanged. Art. 23(h) unamended. No disability-specific migration rule."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Same as 2010; Decreto 70/2017 not yet in force (Jan 2017); Disposición 4880/2015 (Oct 2015) does not change the disability provisions."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "provisions": [
+    {
+     "instrument": "Constitución de la Nación Argentina",
+     "article": "Art. 75 inc. 23",
+     "role": "cited",
+     "in_force": "1994-12-20 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 23(h)",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.431",
+     "article": "(general disability protection, 1981)",
+     "role": "other_in_force",
+     "in_force": "1981-03-16 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439",
+     "article": "(1981, no disability provision)",
+     "role": "predecessor",
+     "in_force": "1981-03-27 to 2004-01-21",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 23(h)",
+     "kind": "enacted",
+     "what_changed": "Art. 23(h) entered into force: temporary residence for health-treatment patients; extends to companions of minors, disabled or sick persons.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "passage": "h) Pacientes bajo tratamientos médicos: para atender problemas de salud en establecimientos sanitarios públicos o privados, con autorización para permanecer en el país por un año, prorrogable, con entradas y salidas múltiples. En caso de personas menores de edad, discapacitados o enfermos que por la importancia de su patología debieran permanecer con acompañantes, esta autorización se hará extensiva a los familiares directos, representante legal o curador"
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Reglamentación Ley 25.871",
+     "kind": "enacted",
+     "what_changed": "Decreto 616/2010 entered into force (May 2010); Art. 23(h) unchanged.",
+     "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_616_2010.pdf",
+     "passage": "Reglamentación de la Ley de Migraciones Nº 25.871"
+    }
+   ],
+   "repealed_search": "Ley 22.439 (1981) did not contain a disability-specific migration provision; no protection was repealed between 2000 and 2020. Disability protection in Argentina generally remains Ley 22.431 (system of integral protection of persons with disabilities), unchanged.",
+   "rulings": [],
+   "practice_sources": [],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 23(h) read in texto original; Ley 22.431 read via search summaries only. No practice evidence found for disability+migration from 2000-2020; implementation marked Does Not Apply per MRD convention (protection answer is the lowest option).",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 texto original (Art. 23 h)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "title": "Ley 25.871 texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.migraciones.gob.ar/pdf_varios/residencias/Decreto_616_2010.pdf"
+    },
+    {
+     "title": "Ley 22.431 (search summary)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-20620/actualizacion"
+    }
+   ],
+   "starting_answer_concern": "The 2020 citation's last clause is accurate; the MRD's 2020 implementation 'Does Not Apply' follows from the 'No' answer (no disability-specific migration protection). The general disability framework (Ley 22.431, Constitution art. 75) is relevant as background but not migration-specific. No disability-related practice source was found for any date.",
+   "confidence": "medium",
+   "notes": "Implementation is Does Not Apply per MRD's own convention for a 'No' protection answer, and no disability-migration practice evidence was found — confidence limited by lack of sources."
+  }
+ },
+ "meta": {
+  "turns": 26,
+  "calls": 30,
+  "searches": 17,
+  "reads": 13,
+  "out_tokens": 17674,
+  "peak_context": 48820,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 335
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "Artículo 3 | Artículo 10 | Artículo 13 | Artículo 23 | Artículo 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "h) Tratamiento médico | i) Menor | j)"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 3 | ARTICULO 10 | ARTICULO 13 | ARTICULO 23"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "Pacientes bajo tratamientos médicos"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "ARTICULO 29 | SUSTITUYESE EL ARTICULO 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "familiar | familia | menores | niño"
+  },
+  {
+   "url": "https://www.ohchr.org/en/press-releases/2018/05/committee-rights-child-considers-report-argentina",
+   "find": "migrant"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "menores | minoría | hijo menor | hijo de"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "minor | menor | progenitor | hijos"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/actualizacion",
+   "find": "menores de edad | expulsión | suspend"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "reunificación familiar | menores | progenit"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "menores | minori | niño"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+   "find": "ARTICULO 62"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 Argentina texto original artículo 29 10 3 migraciones",
+  "Ley 22.439 Argentina Ley General de Migraciones texto",
+  "Ley 25.871 modificada Decreto 70/2017 Decreto 138/2021 versiones antecedentes",
+  "Ley 26.061 2005 texto artículo 12 best interest child migration",
+  "Ley 26.485 2012 articulo 3 violencia mujeres texto",
+  "Ley 25.871 deroga Ley 22.439 artículo 63 o disposiciones derogatorias",
+  "Decreto 70/2017 Ley 25.871 modificación artículos 29 expulsión artículo 3",
+  "Ley 23.849 1990 Convención de los Derechos del Niño sancionada fecha",
+  "Argentina niños migrantes unaccompanied migrant children implementation report migration",
+  "Argentina Ley 26.061 infancia implementación 2005 2010 report",
+  "Argentina mujeres migrantes violencia protección discriminación 2010 2015 report",
+  "Argentina mujeres migrantes Ley 26.485 entrada irregulares refugio 2015",
+  "Ley 22.431 1981 Argentina personas con discapacidad Ley General",
+  "Ley 22.431 texto artículo dependencia acompañante",
+  "Decreto 616/2010 reglamentario Ley 25.871 boletín oficial fecha",
+  "Ley 26.061 modificada normas que modifican",
+  "Argentina Ley 23.179 ratificación CEDAW año"
+ ]
+}

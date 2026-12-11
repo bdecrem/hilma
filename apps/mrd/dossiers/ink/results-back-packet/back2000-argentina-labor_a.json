@@ -1,0 +1,334 @@
+{
+ "name": "back2000-argentina-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Constitution art. 14 bis (1957 text, kept in the 1994 reform) guaranteed every worker 'igual remuneración por igual tarea'. Ley 22.439 arts. 26-27 allowed permanent and temporary residents to work 'gozando de la protección de las leyes que rijan la materia'. Art. 14 bis and the Labour Contract Law (LCT) art. 81 were not shown in the packet. Irregular migrants were barred from work (arts. 30-31), with no saving clause for their labour rights. No practice evidence for this period was shown; the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 took effect on publication (B.O. 21/1/2004) and repealed Ley 22.439. Art. 6 adds equal access to 'trabajo, empleo'. Arts. 16 and 56 keep employers' labour-law obligations 'cualquiera sea su condición migratoria'. No practice evidence for around 2005 was read (the ILO report could not be opened)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The Ley 25.871 provisions were unchanged. Decreto 616/2010 (B.O. 6/5/2010) came after this date. No practice source was read: the ILO 2009-2010 study the researcher named (P6) failed to open. The rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 arts. 6, 16 and 56 and Decreto 616/2010 art. 6 ('en igualdad de condiciones con los nacionales') were in force. No practice evidence for this period was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 6, 16, 56; art. 124",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Ley 22.439 (repealed by art. 124). Added equal access to work and employment, and kept labour-law obligations 'cualquiera sea su condición migratoria'. This widened the equal-pay protection to migrants with irregular status.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P2",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 6",
+     "kind": "new_instrument",
+     "what_changed": "Regulated Ley 25.871. Art. 6 tasks the authorities with guaranteeing access to work and employment 'en igualdad de condiciones con los nacionales'. This reinforces the protection without changing the answer.",
+     "relied_on": [
+      "E3",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 14 bis ('igual remuneración por igual tarea') was in force on every date, and Ley 22.439 arts. 26-27 gave authorised migrant workers 'la protección de las leyes que rijan la materia'. So the answer is Yes throughout. Ley 25.871 arts. 6, 16 and 56 (2004) extended labour protection to all migrants regardless of status, so the protection in 2020 is broader than in 2000.",
+   "packet": "thin",
+   "missing": "The texts of Constitution art. 14 bis and LCT art. 81 (and art. 17 of the LCT, which bans discrimination by nationality) with their amendment history; the original 2004 text of Ley 25.871 art. 6; and practice sources for 2000-2015 (the ILO 2009-2010 study, CELS reports).",
+   "confidence": "low"
+  },
+  "q97": {
+   "question_id": 97,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Ley 22.439 art. 26 let permanent residents do any paid work. Art. 27 let temporary residents work 'solamente durante el período de su permanencia autorizada'. The subcategories (including contract workers) were set by the executive under art. 12 through Decreto 1023/94, which was not read. The starting answer is kept because no shown event shows a different level. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (in force 21/1/2004) art. 23(a): the 'trabajador migrante' has a residence of up to 3 years 'con permiso para trabajar bajo relación de dependencia'. Art. 19(c) lets the state set conditions before such a worker may work on own account. Art. 23(l) gives Mercosur, Chilean and Bolivian nationals a residence without employer ties. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Same Ley 25.871 text. The Migrant Workers Convention was approved by Ley 26.202 (promulgated 10/1/2007). Decreto 616/2010 came after this date. No practice source was read: the ILO study failed to open."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Employment is tied to specific employer; change of employer possible, but requires new work permit application",
+     "implementation": "Usually",
+     "basis": "Decreto 616/2010 art. 23(a) applies the Convention's definitions to the migrant-worker subcategory. Art. 20(a) allows a change of category or subcategory on application to the migration authority (DNM). No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 19, 23(a), 23(l); art. 124",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Ley 22.439 arts. 26-27 with a regime of temporary residence subcategories. The migrant-worker subcategory works 'bajo relación de dependencia'. A new nationality criterion lets Mercosur and associated-state nationals reside and work without an employer tie. The protection changed in content but not in coded level.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P4"
+     ]
+    },
+    {
+     "date": "2007-01-10",
+     "instrument": "Ley 26.202 (approval of the Migrant Workers Convention)",
+     "article": "Art. 1; Convention art. 52",
+     "kind": "new_instrument",
+     "what_changed": "Approved the Convention, including art. 52 on free choice of employment after limited periods. The answer level is unchanged.",
+     "relied_on": [
+      "E2",
+      "P8"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Arts. 20(a), 23(a)",
+     "kind": "new_instrument",
+     "what_changed": "Regulated the migrant-worker subcategory by reference to the Convention, and set out how to apply for a change of category or subcategory. The answer level is unchanged.",
+     "relied_on": [
+      "E3",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "In 2020 the migrant-worker subcategory is tied to dependent employment (art. 23(a): 'permiso para trabajar bajo relación de dependencia'), and changing status requires an application (Decreto 616/2010 art. 20(a)). No shown text puts any earlier date at a different level. Ley 22.439 art. 27 let temporary residents work for themselves or for an employer, but it left the subcategories to the executive's Decreto 1023/94, which was not read. The starting answer is therefore kept for all dates. The regime that replaced it in 2004 (with the Mercosur nationality criterion) changed the content of the protection.",
+   "packet": "thin",
+   "missing": "Decreto 1023/94 (regulation of Ley 22.439), its rules on contract workers and change of employer, and its amendments; any DNM dispositions between 2004 and 2010 on the migrant-worker subcategory; and practice sources on changing employers.",
+   "confidence": "low"
+  },
+  "q99": {
+   "question_id": 99,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually",
+     "basis": "Under Ley 22.439, permanent residents could do 'toda tarea o actividad remunerada' (art. 26) and temporary residents could work for themselves or for an employer during their stay (art. 27). How spouses were admitted was set in Decreto 1023/94, which was not read. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually",
+     "basis": "Ley 25.871 (in force 21/1/2004) art. 10 guarantees family reunification with 'cónyuges'. Art. 22 gives spouses of Argentine citizens permanent residence. No restriction on the spouse's work appears in the text. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually",
+     "basis": "Same Ley 25.871 text. Decreto 616/2010 art. 22(a)-(b) (spouses of citizens and of permanent residents) came after this date. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, unrestricted right to work",
+     "implementation": "Usually",
+     "basis": "Decreto 616/2010 art. 22(a)-(b) was in force. Registered cohabiting partners were recognised only from 1/10/2015 (Disposición 4880/2015), after this date, so unmarried partners were not yet expressly covered. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 10, 22",
+     "kind": "new_instrument",
+     "what_changed": "Created a statutory right to family reunification with spouses, and permanent residence for spouses of citizens. This replaced the regime of Ley 22.439. The spouse's unrestricted right to work continues.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 22(a)-(b)",
+     "kind": "new_instrument",
+     "what_changed": "Gave permanent residence to spouses of citizens and of permanent residents, on family-reunification principles.",
+     "relied_on": [
+      "E2",
+      "P5"
+     ]
+    },
+    {
+     "date": "2015-10-01",
+     "instrument": "Disposición DNM 4880/2015 (text per Disposición 6206/2017)",
+     "article": "Art. 1",
+     "kind": "amended",
+     "what_changed": "Treats a registered 'unión convivencial' 'con análogos efectos jurídicos al matrimonio' for admission under Ley 25.871 art. 22 and Decreto 616/2010 arts. 22-23. This extends the spouse rules to partners from 1/10/2015.",
+     "relied_on": [
+      "E3",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "On every date the spouse of a citizen or resident obtained a residence carrying full work rights: under Ley 22.439 arts. 26-27, and from 2004 under Ley 25.871 arts. 10 and 22 and Decreto 616/2010 art. 22. No shown text limits the spouse's work by sector. Registered cohabiting partners were added only on 1/10/2015, so the protection in 2020 covers more people than in 2000.",
+   "packet": "thin",
+   "missing": "Decreto 1023/94 on the admission and work rights of family members of temporary residents; the work conditions attached to family-member residences of temporary residents under Ley 25.871 and DNM practice; and any practice evidence on spouses.",
+   "confidence": "low"
+  },
+  "q103": {
+   "question_id": 103,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Ley 22.439 art. 26 (permanent residents) and art. 27 (temporary residents) let authorised migrants work 'gozando de la protección de las leyes que rijan la materia'. Constitution art. 14 bis (not shown in the packet) guaranteed limited working hours, paid rest and protection against arbitrary dismissal to every worker. No practice evidence for the period was shown; the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 (in force 21/1/2004) arts. 5, 6 and 56 provide equal treatment and equal access to 'trabajo, empleo', and keep employers' labour-law obligations. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 unchanged. No practice source was read: the ILO 2009-2010 study (P6) failed to open."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes, migrants have a right to the same employment conditions and protections",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 and Decreto 616/2010 art. 6 ('en igualdad de condiciones con los nacionales') were in force. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 5, 6, 56; art. 124",
+     "kind": "new_instrument",
+     "what_changed": "Replaced Ley 22.439 arts. 26-27, which already gave authorised migrant workers 'la protección de las leyes que rijan la materia', with general equal-treatment clauses. For migrants with a valid permit, the coded level is the same.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P4"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 6",
+     "kind": "new_instrument",
+     "what_changed": "Regulation reinforcing equal access to work and employment; the answer is unchanged.",
+     "relied_on": [
+      "E2",
+      "P5"
+     ]
+    }
+   ],
+   "reason": "For migrants with a valid work permit, Ley 22.439 arts. 26-27 already applied the full protection of labour law ('gozando de la protección de las leyes que rijan la materia'). Ley 25.871 arts. 5, 6 and 56 continued this from 2004. The answer is Yes on every date. The implementation rating is held at the starting level for lack of dated practice evidence.",
+   "packet": "thin",
+   "missing": "The text of Constitution art. 14 bis and the LCT (arts. 17 and 81) as in force in 2000; the original 2004 text of Ley 25.871 art. 6; and practice sources for 2000-2015 on migrant workers' conditions (ILO, CELS, labour inspection data).",
+   "confidence": "low"
+  },
+  "q135": {
+   "question_id": 135,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 22.439 had no anti-discrimination clause. The basis for Yes is Constitution art. 75(22) (1994), which gives the Convention on the Elimination of Racial Discrimination (CERD) constitutional rank, as the starting citation also relies on. The 1988 Anti-Discrimination Law (Ley 23.592) is a further likely basis. Neither was read in this packet. No practice evidence."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 13 (in force 21/1/2004) treats acts based on 'etnia ... nacionalidad ... caracteres físicos' that arbitrarily impair equal rights as discriminatory. No practice evidence was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 13 unchanged. Decreto 616/2010 left art. 13 unregulated, and it came after this date. No practice evidence was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Art. 13 unchanged; no amendment shown before 2020. No practice evidence was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Art. 13",
+     "kind": "new_instrument",
+     "what_changed": "Added a migration-specific definition of discrimination covering ethnicity and physical characteristics, where Ley 22.439 had none. Before this, protection rested on constitutional and treaty norms.",
+     "relied_on": [
+      "E1",
+      "P2",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "Ley 25.871 art. 13 ('se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia ... caracteres físicos') was in force from 21/1/2004. Before that, the CERD, with constitutional rank under art. 75(22) since 1994, prohibited racial discrimination against everyone, including non-citizens. So the answer is Yes on every date, but the 2004 statute added a specific basis in migration law.",
+   "packet": "thin",
+   "missing": "The text of Constitution art. 75(22) and the CERD; Ley 23.592 and its amendment history; and practice sources for 2000-2015 (INADI reports, CERD concluding observations of 2004 and 2010).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 91,
+  "out_tokens": 10238,
+  "tokens": {
+   "input": 1252,
+   "output": 10238,
+   "cache_read": 62906,
+   "cache_write": 72263
+  },
+  "cost_usd": 0.795
+ },
+ "opened": [],
+ "searches": []
+}

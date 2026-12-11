@@ -55,8 +55,8 @@ through its Mac). `OlaKit/Runtime.swift` has the words every screen uses.
 - **Checks:** `swift test` (`SessionYesTests`), `node ../bart/permissions-check.mjs` (the machine),
   `tools/permissions-selftest.sh` (the Mac, real requests; `OLA_MODEL_URL` reaches the model
   through an ssh tunnel on a Mac without Tailscale), `Ola -OlaSnapshot <dir> -OlaOnly runtimes`
-  (the chooser and the two-section list), and on the phone `-OlaFixture main -OlaBoth` with
-  `-OlaNewSession` or `-OlaTab settings`.
+  (the chooser and the two-section list), and on the phone `-OlaFixture main -OlaBoth -OlaProjects`
+  with `-OlaTab settings`.
 
 ## Build
 
@@ -412,6 +412,20 @@ website's projects. Now:
   Backups beside the originals: `~/.ola-bart/data/opencode/opencode.db.before-ola150`,
   `/work/.ola/data/opencode/opencode.db.before-ola150` inside `hello`, and
   `~/.ola-frontdesk/platform.db.before-ola150`.
+
+- **The phone with no Mac (Dec 8).** Bart: "I want to be able to use the iPhone app when its companion
+  Mac app is not reachable." An Ola account is all the phone needs: the first screen offers Sign in to
+  Ola first; a sign-in lists the projects at once (before, only the next launch did, so a fresh sign-in
+  showed "No sessions yet"). A paired Mac that does not answer says so in its own section only, one
+  quiet row with Try Again (and Sign In to Ola when the phone is not signed in); New Session ticks
+  the cloud while the Mac is away; pull to refresh never waits on the Mac; push registration and
+  "which session is on screen" go to the Mac's store whichever runtime is in front. Notifications for
+  the cloud would need push from the app server, which has none. Simulator hooks (debug builds):
+  `SIMCTL_CHILD_OLA_DEAD_MAC=<host:port>` (a pairing that never answers, the Mac in front),
+  `-OlaOpenProject <name>`, `-OlaFiles <s> files|made`, with `OLA_SIGNIN_*` and `-OlaAsk`. Walked on
+  app.ola.cx as a made-up admin, both ways (no Mac, Mac away): sign in, list, open, "What is 2 plus 3?"
+  answered, Files, Made by Ola, Settings. XCUITest runners hang at launch on the iMac's beta Xcode;
+  the drive (`tools/drive.sh`) on the mini is unaffected.
 
 **The check, all three paths** (a made-up account only): on the mini, from a copy of the branch,
 `ssh -t -L 4796:127.0.0.1:4796 admin@100.95.51.98 'cd <copy>/apps/activist-ai && node frontdesk/test/cloud-stage.mjs'`
@@ -785,6 +799,19 @@ disabled ("Not yet on the Ola machine"), and the phone shows Claude turns but ca
 surfaces)" (`OlaKit/Commands.swift`). The reaction rules reach opencode as an `instructions` file in
 both configs (machine and this Mac) and Claude Code through its system prompt.
 
+**The + in the box (Mac and iPhone, 2026-12-07).** A "+" at the left of the composer (as in Messages) is a
+native menu: Ola's skills, then the commands the "/" list shows. Skills are `SkillCommand` in
+`OlaKit/Commands.swift`: /design (designer), /app (app-designer), /sound, /chart, /excel (workbook),
+/report, /quotes (batch-quotes), /publish. Picking one puts "/design " at the start of the draft (a "/word" already there is
+replaced, the rest kept) and sends nothing; a command row does what picking it in the "/" list does.
+Typing "/" lists the commands, then the skills. "/design make a page" sends "Use Ola's designer
+skill. make a page" as an ordinary request on the chosen engine (the sentence
+`workspace/plugins/ola-skillcue` recognizes; the web app sends the same); "/design" alone is not
+sent. Each row's "/word" is the menu item's second line (a Button label of two Texts, the native
+subtitle on macOS 14.4 and later). The Mac app has no way to add files, so the menu has no Add Files
+row. Checks: `SkillCommandsTests` (it also prints the menu's rows); a headless snapshot cannot open a
+menu.
+
 Proved: `swift test` 10 of 10 (commands, the marker on the first line only, unknown names,
 reaction-only replies, 👀 then ✅; Stop with a stand-in for Claude Code leaves nothing running);
 `OLA_CLAUDE=1 swift run olakit-selftest` against the real Claude Code, four tiny requests (a streamed
@@ -952,14 +979,31 @@ commands and skills install from Resources, a page renders at 390 and 1280 px, 2
 app, a request to another address is reported, a page outside the project is refused, the designer
 skill's `look.py` runs through it).
 
-## The phone app's shape (2026-11-17)
+## The phone app's shape (build 54, 2026-12-08)
 
-`iOS/PhoneShell.swift`: a tab bar with **Sessions** (large title, search, swipe to rename or delete,
-pull to refresh, New in the top bar; each row shows the title, a line of the last reply, the time, and
-"Needs your OK" or "Working"), **Kit** (only when signed in as an admin) and **Settings** (My Mac,
-Notifications, Working animation with a live preview, Appearance, Fallback to Claude as the Mac
-reports it, Admin, About). The tab bar hides inside a conversation. A gear on Sessions instead of a tab
-bar is kept as `-OlaLayout gear` (both were drawn: `apple-shots/phone-app/`).
+Bart: "the iPhone ola app feels ugly and non-designed. I do want to keep the voice feature for admin
+user Bart but make the rest of the app feel elegant and beautiful and modern." One screen, no tab bar
+(`iOS/PhoneShell.swift`, `iOS/PhoneDesign.swift`):
+
+- **Home** (`SessionsHome`): large title "Ola", search, pull to refresh. Rows are projects and Mac
+  sessions: the name, one line of the last answer when there is one, the time at the right; an orange
+  dot in the margin only while Ola works there or waits on the person. Sections "Projects" and "On
+  your Mac" when both are set up, otherwise Today / Yesterday / Earlier. Rename, Delete and Turn Off
+  are on the row's swipe and long press.
+- **The box at the bottom** starts things: its "+" has Start in (New project for an admin, Ola
+  account, Your Mac); the words typed there open the conversation and are sent there
+  (`PhoneSend`). The top bar has Settings (a sheet) and, for an admin, Voice Chat (the waveform,
+  `KitRootView` full screen).
+- **Conversation**: the person's words in a tinted bubble at the right, Ola's answer full width,
+  a day and time line when an hour or more passed. Try Again With, Copy Answer and This was wrong
+  are under each answer's "…" and on a long press. The box is one rounded field with "+" (Files,
+  Photos, Skills, Commands, Model, Lots of permissions) and Send. The top bar: the folder (the
+  Files sheet, with Files | Made by Ola) and the project's "…".
+- Colors: `Palette.native` on iOS is white or near black (#0e0e10) with one navy accent; the Mac
+  keeps its own (`Shared/Theme.swift`, `#if os(iOS)`). Hairlines round boxes are the Mac's only
+  (`boxEdge`).
+- Debug hooks for the simulator: `-OlaFixture <name>`, `-OlaBoth`, `-OlaProjects`, `-OlaOpen`,
+  `-OlaFiles <s> files|made`, `-OlaTab settings|kit`, `-OlaAdminFixture`, `-OlaWhere none|machine|mac`.
 
 **Admin sign-in**: Settings, Admin, Sign In, with the name and password of the app.kochitolabs.com
 account. The site's `/api/kochito/app-token` checks them with the same accounts and wrong-try limits
@@ -1080,6 +1124,14 @@ opencode for this mode: the app fetches it itself the first time (see "Sign in w
 account"); `tools/install-local-opencode.sh` (npm, the same pinned 2.4.2, into
 `~/Library/Application Support/Ola/opencode`) still works and is found too. Proved with
 `OLA_LOCAL_FOLDER=<scratch> OLA_MODEL_TOKEN_FILE=<file> swift run olakit-selftest` (14 of 14).
+
+## iPhone apps (experimental, 2026-12-09)
+
+On this Mac only: "make an iPhone app that ..." loads Ola's `iphone-app` skill, which writes a SwiftUI
+app in the project, builds it for the iPhone simulator, runs it and saves a screenshot that shows under
+the answer (Pictures Ola made, inline). Nothing in the app changed for it but the standing instructions
+(`AgentNotes.skills`, `Abilities.swift`). The whole story is in `../README.md`, "iPhone apps, made on the
+person's Mac (experimental)".
 
 ## Permissions: "Lots of permissions" (2026-11-17; everywhere since OLA-139)
 

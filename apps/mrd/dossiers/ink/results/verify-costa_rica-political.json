@@ -1,0 +1,72 @@
+{
+ "name": "verify-costa_rica-political",
+ "output": {
+  "reviews": [
+   {
+    "question_id": 91,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No right to vote in any election",
+    "protection_reason": "Read the consolidated Constitution (SCIJ, nrm 871). Art. 19: foreigners have the same individual and social rights as Costa Ricans 'con las excepciones y limitaciones que esta Constitución y las leyes establecen' and 'No pueden intervenir en los asuntos políticos del país'. Art. 90: citizenship is 'el conjunto de derechos y deberes políticos que corresponden a los costarricenses mayores de dieciocho años'. Art. 93: suffrage is exercised 'por los ciudadanos inscritos en el Registro Civil'. Art. 94 further delays naturalised citizens' suffrage for twelve months. No provision distinguishes residents by status or length of stay, and no municipal-level exception exists; the TSE's own journal articles treat the vote as exclusive to citizens. Closest international norms (ICCPR art. 25; American Convention art. 23) also confine suffrage to citizens. The answer 'No right to vote in any election' is correct.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "Protection answer is the lowest option, so implementation does not apply. The cited TSE article is a proposal for reform, not practice evidence, and the protection answer itself is No.",
+    "read": [
+     {
+      "title": "Constitución Política de la República de Costa Rica (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     }
+    ]
+   },
+   {
+    "question_id": 93,
+    "protection_verdict": "confirmed",
+    "protection_answer": "No right to run for public office in any election",
+    "protection_reason": "Read the consolidated Constitution (SCIJ nrm 871) and the Municipal Code (Ley 7794, 1998, SCIJ nrm 40197). Art. 19 bars foreigners from intervening in political affairs. Art. 108: deputies must be 'ciudadano en ejercicio' and 'costarricense por nacimiento, o por naturalización con diez años de residencia'. Art. 131: President/Vice-President must be 'costarricense por nacimiento'. Municipal Code Art. 15(a): mayor must be 'costarricense y ciudadano en ejercicio'; Art. 22(a): regidor must be 'ciudadano en ejercicio y costarricense'; Art. 56 applies similar requirements to district council members. Article 90 confines citizenship to Costa Ricans. No category of lawfully present migrant can stand for any elective post. The answer is correct.",
+    "implementation_verdict": "not_applicable",
+    "implementation_answer": "Does Not Apply",
+    "evidence_is_practice": false,
+    "evidence_covers_same_people": false,
+    "implementation_reason": "Protection answer is the lowest option, so implementation does not apply. The cited TSE Municipal Code PDF confirms the requirements; no practice evidence exists because the right does not exist.",
+    "read": [
+     {
+      "title": "Constitución Política de la República de Costa Rica (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC"
+     },
+     {
+      "title": "Código Municipal, Ley 7794 (SCIJ)",
+      "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=40197&nValor3=98846&strTipM=TC"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "turns": 4,
+  "calls": 3,
+  "searches": 1,
+  "reads": 2,
+  "out_tokens": 1402,
+  "peak_context": 18599,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 22
+ },
+ "opened": [
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "Artículo 19 | Artículo 90 | Artículo 93 | Artículo 108 | Artículo 131 | Artículo 14"
+  },
+  {
+   "url": "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1=NRTC&nValor1=1&nValor2=871&strTipM=TC",
+   "find": "ARTÍCULO 93 | ARTÍCULO 108 | ARTÍCULO 131 | ARTÍCULO 94"
+  }
+ ],
+ "searches": [
+  "Código Municipal Costa Rica artículo 15 alcalde \"costarricense\" regidor artículo 22"
+ ]
+}

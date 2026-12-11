@@ -117,7 +117,8 @@ final class PhoneDrive: XCTestCase {
     sleep(2)
     step("the app opened", shot: "open")
 
-    let newSession = app.buttons["New session"]
+    // The home screen is up when its gear is (build 54: no New session button, no tab bar).
+    let newSession = app.buttons["Settings"]
     // Through the Mac: the first screen's Pair with your Mac, the code typed, Pair.
     if let f = s.pairCodeFile {
       let end = Date().addingTimeInterval(300)
@@ -169,12 +170,11 @@ final class PhoneDrive: XCTestCase {
       sleep(2)
       step("signed in", shot: "signed-in")
     }
-    // The sessions list, with the section of the place this run works in.
-    // The app's labels (Runtime.label): "Cloud (ola.cx)", "Local (your Mac)"; "Cloud", "Local" before Nov 26.
-    let (name, label) = s.where == "local" ? ("Local", "Local (your Mac)") : ("Cloud", "Cloud (ola.cx)")
-    let cloudHeader = app.descendants(matching: .any).matching(NSPredicate(format: "label == %@ OR label BEGINSWITH %@", "\(label) sessions", "\(name) sessions")).firstMatch
-    _ = cloudHeader.waitForExistence(timeout: 20)
-    step("the sessions list", shot: "sessions")
+    // The home list (build 54: rows under "Projects" and "On your Mac", or by day).
+    // The place's word in the box's "+" menu, under Start in: "Ola account", "Your Mac".
+    let (name, label) = s.where == "local" ? ("Local", "Your Mac") : ("Cloud", "Ola account")
+    sleep(2)
+    step("the home list", shot: "sessions")
     // The app's own "Get a notification when Ola is done…?" card (after pairing): Not now, as a person
     // who wants nothing on the lock screen taps it.
     let notNow = app.buttons["Not now"]
@@ -183,14 +183,13 @@ final class PhoneDrive: XCTestCase {
       step("answered the notification question: Not now", shot: "notifications-not-now")
     }
 
-    // New session, then the runtime in the sheet.
-    try tap(newSession, "New session")
+    // A new session (build 54): the home box's "+", Start in the place; the first sentence typed in
+    // the home box opens the conversation with it.
+    try tap(app.buttons["Add"], "the box's +")
     let place = name
-    // The sheet's row: "Cloud (ola.cx), Works with your Mac off. …" ("Cloud: …" before); not the list's header behind it.
-    let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@ OR label BEGINSWITH %@", place + ":", label + ",")).firstMatch
-    guard row.waitForExistence(timeout: 10) else { throw Failed(why: "New session showed no \(place) choice") }
-    step("New Session", shot: "new-session")
-    if (row.label as NSString).contains("Not set up yet") { throw Failed(why: "\(place) is not set up on the phone: \(row.label)") }
+    let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", label)).firstMatch
+    guard row.waitForExistence(timeout: 10) else { throw Failed(why: "the + menu showed no \(label) under Start in") }
+    step("Start in", shot: "new-session")
     try tap(row, place)
 
     for (i, sentence) in s.says.enumerated() {
@@ -218,7 +217,7 @@ final class PhoneDrive: XCTestCase {
         try tap(b, "the box, to wipe it")
         b.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: sentence.count + 4))
         let left = boxText(sentence).text
-        if !(norm(left).isEmpty || left.hasPrefix("Ask, or tell it")) || app.buttons["Send"].isEnabled {
+        if !(norm(left).isEmpty || left.hasPrefix("Ask") || left.hasPrefix("Start a new project")) || app.buttons["Send"].isEnabled {
           throw Failed(why: "the box still holds \(one(left)) after deleting sentence \(n)")
         }
         said.status = "in the box"
@@ -414,13 +413,14 @@ final class PhoneDrive: XCTestCase {
     app.buttons.matching(NSPredicate(format: "label == 'Yes, this once' OR label == 'Publish this file' OR label BEGINSWITH 'Publish these ' OR label BEGINSWITH 'Publish this file ' OR label == 'Publish the folder' OR label == 'Yes, take it down'")).firstMatch
   }
 
-  /// The conversation's box: the field whose placeholder is "Ask, or tell it what to do next".
+  /// The box: the field whose placeholder is "Ask Ola" (home: "Ask in …", "Ask Ola on your Mac",
+  /// "Start a new project"; build 54; "Ask, or tell it what to do next" before).
   /// Found by its placeholder while it holds one line. Holding two or more it is a text view that
   /// shows no placeholder (the tree: `TextField ... {308.0, 41.0}, value: make a page that s...,
   /// Keyboard Focused`, no placeholderValue), so it is then the text box with the keyboard, or the
   /// text box on the row of Send / Stop (OLA-402).
   func composer() -> XCUIElement {
-    let p = NSPredicate(format: "placeholderValue BEGINSWITH 'Ask, or tell it' OR label BEGINSWITH 'Ask, or tell it'")
+    let p = NSPredicate(format: "placeholderValue BEGINSWITH 'Ask' OR label BEGINSWITH 'Ask' OR placeholderValue == 'Start a new project' OR label == 'Start a new project'")
     let tv = app.textViews.matching(p).firstMatch
     if tv.exists { return tv }
     let tf = app.textFields.matching(p).firstMatch

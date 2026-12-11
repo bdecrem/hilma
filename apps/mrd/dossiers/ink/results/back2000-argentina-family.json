@@ -1,0 +1,598 @@
+{
+ "name": "back2000-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981), in force until Ley 25.871 took effect on 21 January 2004, contains no reunification-family provision: its only mentions of family are transport (grupo familiar in arts. 59/60) and the asilo-territorial-family linkage (art. 25). The task's predecessor regime left reunification unregulated. No family-reunification practice can be reported."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 was in force from 21 January 2004 and art. 10 guaranteeing reunification with parents, spouses, minor unmarried children or older children with different abilities had no regulation (Decreto 616/2010 only published 6 May 2010). No dated reports of family-reunification grants were located for 2004-2005; rate from law + general reporting, thin evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 10 in force; Decreto 616/2010 (arts. 22.b and 23) not yet in force (published 6 May 2010). No dated practice evidence located for this period; rate from law with low confidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 616/2010 (arts. 22.b, 23 reunification subcategory) in force since May 2010 and Ley 25.871 art. 10; no prohibition-of-reunification-by-resource-conditions and no dated practice reports located for 2014-2015; the Ley 26.165 refugees framework covers reunification for refugees too. Disposición 4880/2015 (recognizing unión convivencial) did NOT yet enter force by 1 January 2015 (in force from 1 October 2015)."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 de Migraciones (2003)",
+     "article": "Art. 3.E; Art. 10",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010 (Reglamentación)",
+     "article": "Arts. 10, 22.b, 23 (última parte)",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981) - Ley General de Migraciones y de Fomento de la Inmigración (predecessor)",
+     "article": "No reunification provision; arts. 59/60 (grupo familiar, transport) and arts. 73-81 (recurso régimen)",
+     "role": "predecessor",
+     "in_force": "1981-03-23 to 2004-01-20",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios y de sus Familiares, aprobada por Ley 26.202",
+     "article": "Art. 44",
+     "role": "other_in_force",
+     "in_force": "in force from 2003 (Ley 26.202, 2003, ratification) to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871 de Migraciones (BO 21-01-2004, Nº 30322)",
+     "article": "Art. 3.d; Art. 10",
+     "kind": "enacted",
+     "what_changed": "Establishes 'Garantizar el ejercicio del derecho a la reunificación familiar' (art. 3.d) and art. 10: reunification of immigrants with parents, spouses, minor unmarried children or older children with different abilities. Entered force 21 January 2004.",
+     "passage": "ARTICULO 10. — El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010 (Reglamentación de la Ley 25.871), BO 06-05-2010, Nº 31.898",
+     "article": "Arts. 10, 22.b, 23 (última parte)",
+     "kind": "new_instrument",
+     "what_changed": "Regulates Ley 25.871, establishing the reunification-family subcategoría and the permanent-residence reunification route (art. 22.b) for spouse/parent/minor unmarried child or adult child with different abilities, with no economic-resource condition.",
+     "passage": "ARTICULO 22.- ... b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente, teniendo en cuenta principios de unidad, sostén y con el alcance del derecho de reunificación familiar...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "date": "2015-10-13",
+     "instrument": "Disposición 4880/2015 de la Dirección Nacional de Migraciones, BO 13-10-2015",
+     "article": "Art. 1",
+     "kind": "practice",
+     "what_changed": "Recognizes, with the same legal effects as marriage, unión convivencial (civil union) for admisión and reunification purposes (arts. 22 Ley 25.871, 22.a/b and 23 Decreto 616/2010). In force 1 October 2015.",
+     "passage": "se reconoce, con análogos efectos jurídicos al matrimonio, a los fines de su admisión... a los extranjeros que acrediten unión convivencial, con nacional argentino o con ciudadano extranjero radicado permanente o temporario en el país, inscripta en el registro que corresponda a la jurisdicción local.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017, BO 30-01-2017",
+     "article": "Arts. 29, 62 (modifica Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Amends Ley 25.871 (expulsion, summary procedure, Capítulo I bis). Does not amend art. 10 or art. 74; reunification retained ('reunificación familiar' recognized in arts. 29/62 exceptions).",
+     "passage": "Excepcionalmente, la DIRECCIÓN NACIONAL DE MIGRACIONES podrá admitir en el país, únicamente por razones humanitarias, de reunificación familiar o de auxilio eficaz a la justicia...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "date": "2017-11-14",
+     "instrument": "Disposición 6206/2017 de la Dirección Nacional de Migraciones, BO 14-11-2017",
+     "article": "Art. 1",
+     "kind": "practice",
+     "what_changed": "Confirms the recognition of unión convivencial in the Ley 25.871/Decreto 616/2010 framework (texto según art. 1 de la Disposición N° 6206/2017).",
+     "passage": "se reconoce, con análogos efectos jurídicos al matrimonio, a los fines de su admisión... a los extranjeros que acrediten unión convivencial...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    }
+   ],
+   "repealed_search": "Searched: Ley 22.439 (predecessor) for any reunification-family provision — none found (only transport grupo familiar, asilo-territorial linkage); Ley 25.871 history — arts. 3.E and 10 untouched by any 2000-2020 amendment (only the 2015 Disposición 4880/2015 textual note and the 2025 Decreto 366/2025, outside the period). No protection existed in 2000 to be repealed.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CELS/FIDH, Informe sobre la Argentina - Derechos de las personas migrantes (2010-2012)",
+     "url": "https://www.cels.org.ar/common/documentos/CELS.FIDH.Migrantes.pdf",
+     "year": 2012,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "Ministerio Público Fiscal, Dirección General de Derechos Humanos, Cuadernillo 11 - Derechos de las personas migrantes (2019)",
+     "url": "https://www.mpf.gob.ar/dgdh/files/2019/12/DGDH-cuadernillo-11-Derechos-de-las-personas-migrantes.pdf",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 25.871 (2003) and Decreto 616/2010 texts read in the consolidated portal and the original texto; Ley 22.439 original text read. No dated practice reports specific to family reunification were located for 2000-2015; implementation ratings for those dates are inferred from law + general reporting and marked low confidence. Disposición 4880/2015 not yet in force on 1 January 2015.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 - Nota informativa / texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion"
+    },
+    {
+     "title": "Ley 25.871 - texto original (NORMA)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Decreto 616/2010 - texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 - texto original (predecessor)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "DNU 70/2017 - texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "Cels/FIDH informe",
+     "url": "https://www.cels.org.ar/common/documentos/CELS.FIDH.Migrantes.pdf"
+    },
+    {
+     "title": "MPF Cuadernillo 11",
+     "url": "https://www.mpf.gob.ar/dgdh/files/2019/12/DGDH-cuadernillo-11-Derechos-de-las-personas-migrantes.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer (Yes) is consistent with the law from 2004; the citation is for immediate family only. Disposición 4880/2015 (in force 1 October 2015) extends the reunification framework to unión convivencial, falling under q77."
+  },
+  "q75": {
+   "question_id": 75,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) provides an administrative regime of recursos (arts. 73-81) but the appeal route ends at the Ministerio del Interior (art. 80: no ulterior recurso); the only judicial appeal (art. 54) is for fines (art. 48 violations), not for denials of reunification, which did not exist. No family-reunification right to appeal and no union-specific remedy."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely",
+     "basis": "Ley 25.871 art. 74 in force from 21 January 2004: 'revisión en sede administrativa y judicial' for denials of admisión/permanencia and re-admission of family-related residence cases. No dated practice reports located for 2004-2005; thin evidence, rated from law."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 74 in force (same text); no amendment to art. 74 until Decreto 366/2025 (outside period). No dated practice reports located; thin evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Ley 25.871 art. 74 in force (no 2010-2015 amendment); Decreto 616/2010 in force; Disposición 4880/2015 not yet in force (1 October 2015). Evidence of actual recours is not dated; rated from law + general reporting."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 de Migraciones (2003)",
+     "article": "Art. 74",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Ley 22.439 (1981) - predecessor",
+     "article": "Arts. 73-81 (recurso régimen); arts. 54, 70-72 (judicial)",
+     "role": "predecessor",
+     "in_force": "1981-03-23 to 2004-01-20",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871 de Migraciones (BO 21-01-2004)",
+     "article": "Art. 74",
+     "kind": "enacted",
+     "what_changed": "Created review in sede administrativa y judicial for decisions that deny admission/permanencia (and other migrant-related decisions), replacing Ley 22.439's administrative-only régimen and its art. 54 fines appeal.",
+     "passage": "ARTICULO 74. — Contra las decisiones de la Dirección Nacional de Migraciones ... procederá la revisión en sede administrativa y judicial, cuando: a) Se deniegue la admisión o la permanencia de un extranjero;...",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "date": "2017-01-30",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Arts. 29, 62 + Capítulo I bis (Ley 25.871)",
+     "kind": "amended",
+     "what_changed": "Amends Ley 25.871 (expulsion/summary procedure). Does not amend art. 74.",
+     "passage": "Que la Ley N° 25.871 estableció que el control judicial de la orden de expulsión fuera ejercido por parte del fuero Contencioso Administrativo Federal...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 arts. 73-81 for any judicial remedy of family reunification denial — none (administrative route ending at Ministerio del Interior; art. 54 fines appeal only). No other repealable protection located.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CELS/FIDH, Informe sobre la Argentina (2012)",
+     "url": "https://www.cels.org.ar/common/documentos/CELS.FIDH.Migrantes.pdf",
+     "year": 2012,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    },
+    {
+     "title": "MPF Cuadernillo 11 - Derechos de las personas migrantes (2019)",
+     "url": "https://www.mpf.gob.ar/dgdh/files/2019/12/DGDH-cuadernillo-11-Derechos-de-las-personas-migrantes.pdf",
+     "year": 2019,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Ley 25.871 art. 74 text read in two versions; Ley 22.439 text and art. 54/73-81 read from the original. No dated appeal-statistics located; implementation ratings for 2004-2015 marked low confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 - texto original",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Ley 22.439 - text original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    },
+    {
+     "title": "DNU 70/2017 - texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto"
+    },
+    {
+     "title": "CELS/FIDH informe",
+     "url": "https://www.cels.org.ar/common/documentos/CELS.FIDH.Migrantes.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer (Yes, 'Sometimes; Usually' implementation) consistent with law; the MRD's 2023 citation is for art. 74, unchanged in the 2000-2020 period (art. 74 was replaced only by Decreto 366/2025, outside this period)."
+  },
+  "q77": {
+   "question_id": 77,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) had no reunification framework and no same-sex marriage recognition; nothing to recognize."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 art. 10 in force from 21 January 2004 recognizes reunification with 'cónyuges' but only under heterosexual marriage (same-sex marriage not recognized until Ley 26.618, July 2010)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 art. 10 in force; Ley 26.618 (same-sex marriage) sanctioned 15 July 2010 and published 22 July 2010 — not in force by 1 January 2010."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Ley 26.618 in force since 22 July 2010: 'las uniones convivenciales... con análogos efectos jurídicos al matrimonio' conceptually; Art. 10 of Ley 25.871 and Decreto 616/2010 (arts. 22.b, 23) provide reunification with 'cónyuges', and Disposición 4880/2015 (in force 1 October 2015) extends this to unión convivencial. No dated practice report found; rated from law + general reporting, thin evidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 de Migraciones (2003)",
+     "article": "Art. 3.E; Art. 10",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Arts. 10, 22.b, 23",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 26.618 - Matrimonio Igualitario (2010)",
+     "article": "Art. 1 (modifies Código Civil art. 172 as 'matrimonio civil')",
+     "role": "other_in_force",
+     "in_force": "2010-07-22 to today",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871 (BO 21-01-2004)",
+     "article": "Art. 10",
+     "kind": "enacted",
+     "what_changed": "Reunification of immigrants with 'cónyuges' (heterosexual marriage only, at the time).",
+     "passage": "ARTICULO 10. — El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "date": "2010-07-15",
+     "instrument": "Ley 26.618 - Matrimonio Igualitario (BO 22-07-2010, Nº 31949)",
+     "article": "Art. 1 (C. Civil art. 172)",
+     "kind": "enacted",
+     "what_changed": "Recognizes same-sex marriage: 'las uniones convivenciales...' — 'La varón... nudo y soltero y/o... ' — sanctioned 15 July 2010, published 22 July 2010. Reunification-family framework now applies to same-sex spouses.",
+     "passage": "MATRIMONIO CIVIL - Ley 26.618 - Código Civil. Sancionada: Julio 15 de 2010 Promulgada: Julio 21 de 2010",
+     "url": "https://www.extensioncbc.com.ar/wp-content/uploads/7.-Ley-26.618-_-Ley-de-Matrimonio-Igualitario-2010.pdf"
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010 (BO 06-05-2010)",
+     "article": "Arts. 10, 22.b, 23",
+     "kind": "new_instrument",
+     "what_changed": "Regulates reunification (arts. 10, 22.b, 23) — 'cónyuges' now incl. same-sex spouses.",
+     "passage": "ARTICULO 10.- El MINISTERIO DEL INTERIOR... adoptará las medidas necesarias para asegurar el ejercicio del derecho de reunificación familiar con los alcances previstos en los artículos 10 de la Ley Nº 25.871 y 44 de la CONVENCION INTERNACIONAL SOBRE LA PROTECCION DE TODOS LOS TRABAJADORES MIGRATORIOS Y DE SUS FAMILIARES...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "date": "2015-10-13",
+     "instrument": "Disposición 4880/2015, BO 13-10-2015",
+     "article": "Art. 1",
+     "kind": "practice",
+     "what_changed": "Recognition of unión convivencial (civil union) with same legal effects as marriage for admisión/reunification purposes. In force 1 October 2015.",
+     "passage": "se reconoce, con análogos efectos jurídicos al matrimonio... a los extranjeros que acrediten unión convivencial, con nacional argentino o con ciudadano extranjero radicado permanente o temporario en el país...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    }
+   ],
+   "repealed_search": "Searched: no protection to be repealed in this period; pre-2010 law (Ley 22.439, Ley 25.871 2004) had no same-sex recognition at all, so the 'No' pre-2010 reflects absence, not repeal.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "Registro Civil y Disposición 4880/2015 practice",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+     "year": 2015,
+     "shows": "law_only",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Adhesion of Ley 26.618 and Decreto 616/2010 read from originals; Ley 25.871 art. 10/74 read from consolidated text. No same-sex migrant-reunification statistics located; implementation for 2015 marked low confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 - texto original",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Decreto 616/2010 - texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 26.618 - extensioncbc PDF",
+     "url": "https://www.extensioncbc.com.ar/wp-content/uploads/7.-Ley-26.618-_-Ley-de-Matrimonio-Igualitario-2010.pdf"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "The MRD starting answer (Yes) applies from July 2010 (Ley 26.618); on 1 January 2010 it was not yet the law."
+  },
+  "q79": {
+   "question_id": 79,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 (1981) contains no reunification-family right, so no reunification without resource conditions exists."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 10 in force from 21 January 2004: reunification without resource conditions (no income/insurance requirement in the act). No regulation yet; thin evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 10; Decreto 616/2010 (May 2010) not yet in force; no resource-condition requirement in art. 10 itself. No dated practice evidence located."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "Decreto 616/2010 in force since May 2010: reunification (spouse, parent, minor unmarried child or adult child with different abilities) without proof of sufficient income — only 'órgano de solicitud' documentation, no income threshold. Disposición 4880/2015 (in force 1 October 2015) extended this category. No dated practice report located; thin evidence."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "provisions": [
+    {
+     "instrument": "Ley 25.871 de Migraciones (2003)",
+     "article": "Art. 3.d; Art. 10",
+     "role": "cited",
+     "in_force": "2004-01-21 to today",
+     "history_read": "version_history"
+    },
+    {
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 10; Art. 22.b; Art. 23 (última parte)",
+     "role": "cited",
+     "in_force": "2010-05-06 to today",
+     "history_read": "current_text_only"
+    },
+    {
+     "instrument": "Ley 22.439 (1981) - predecessor",
+     "article": "No reunification provision",
+     "role": "predecessor",
+     "in_force": "1981-03-23 to 2004-01-20",
+     "history_read": "current_text_only"
+    }
+   ],
+   "events": [
+    {
+     "date": "2003-12-17",
+     "instrument": "Ley 25.871 (BO 21-01-2004)",
+     "article": "Arts. 3.d, 10",
+     "kind": "enacted",
+     "what_changed": "Reunification right without resource conditions, 'sin condiciones' mentioned in the article at all.",
+     "passage": "ARTICULO 10. — El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "date": "2010-05-03",
+     "instrument": "Decreto 616/2010 (BO 06-05-2010)",
+     "article": "Arts. 10, 22.b, 23",
+     "kind": "new_instrument",
+     "what_changed": "Regulates reunification; art. 22.b requires only proof of the family tie, no income condition.",
+     "passage": "ARTICULO 22.- ... b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "date": "2015-10-13",
+     "instrument": "Disposición 4880/2015, BO 13-10-2015",
+     "article": "Art. 1",
+     "kind": "practice",
+     "what_changed": "Extends reunification framework (incl. no-resource-condition nature) to unión convivencial. In force 1 October 2015.",
+     "passage": "se reconoce, con análogos efectos jurídicos al matrimonio... a los extranjeros que acrediten unión convivencial...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto"
+    }
+   ],
+   "repealed_search": "Searched Ley 22.439 (predecessor) and Ley 25.871 (original): no reunification provision existed in 2000 to be repealed; the 2010-2020 regime never imposed resource conditions on immediate family reunification.",
+   "rulings": [],
+   "practice_sources": [
+    {
+     "title": "CELS/FIDH, Informe sobre la Argentina (2012)",
+     "url": "https://www.cels.org.ar/common/documentos/CELS.FIDH.Migrantes.pdf",
+     "year": 2012,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "several"
+    }
+   ],
+   "past_versions": "read_the_version_in_force",
+   "sourcing_note": "Laws read from originals; no dated reunification-grant statistics located for 2005-2015; implementation ratings for 2000-2015 marked low confidence.",
+   "sources_opened": [
+    {
+     "title": "Ley 25.871 - texto original",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "title": "Decreto 616/2010 - texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Ley 22.439 - texto",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto"
+    }
+   ],
+   "starting_answer_concern": null,
+   "confidence": "medium",
+   "notes": "Starting answer (Yes) consistent; resource conditions never existed for immediate-family reunification, but note Decreto 616/2010 art. 23 does impose documentation requirements for other subcategorías (e.g., rentista) — not for family reunification."
+  }
+ },
+ "meta": {
+  "turns": 16,
+  "calls": 21,
+  "searches": 9,
+  "reads": 12,
+  "out_tokens": 17808,
+  "peak_context": 44877,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 325
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/92016/actualizacion",
+   "find": "Artículo 3 | Artículo 10 | Artículo 74 | familia"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "Artículo 3 | Artículo 10 | Artículo 74 | familia"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "Artículo 10 | Artículo 74 | versiones | modificada"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "reunificación | familiar | familia | familia"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-271245/texto",
+   "find": "Artículo 10 | artículo 74 | reunificación | familias"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "Artículo 22 | Artículo 23 | reunificación | cónyuge"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "Reunificación familiar"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ultima parte | última parte | reunificación"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "ARTICULO 23."
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "reuni"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-167004/texto",
+   "find": "reuni"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-16176/texto",
+   "find": "recurso | apelación | impugnar | revisión judicial"
+  }
+ ],
+ "searches": [
+  "Ley 25.871 de Migraciones texto actualizado InfoLEG artículos 3 10 74",
+  "Decreto 616/2010 migraciones arts 22 23 texto",
+  "Ley 25.871 2003 sancionada publicada boletín oficial vigencia enero 2004",
+  "Ley 25.871 modificatorias DNU 70/2017 Decreto 138/2021 art 10 74",
+  "Ley 22.439 de Migraciones 1981 reunificación familiar artículo",
+  "Decreto 616/2010 \"23\" \"reunificación familiar\" subcategoría última parte",
+  "Ley 26.618 matrimonio igualitario sancionada 2010 boletín oficial",
+  "Argentina reunificación familiar migrantes Decreto 616/2010 implementación estadística informe 2010 2015",
+  "Argentina \"reunificación familiar\" migrantes informe 2010 OR 2012 OR 2014 opinión crítica"
+ ]
+}

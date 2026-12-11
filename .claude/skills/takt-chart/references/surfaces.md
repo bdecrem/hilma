@@ -97,6 +97,11 @@ song regenerates byte-identical from the same script.
   "form"|"alone"|"tempo"|"blue"|"bars:13"|"hand", "title", "line"}}`; a `jams[]` row: `{"after":
   <lesson number>, "title", "skill", "goal", "step", "theme"}`. New lessons are appended after
   the module's last, so no one's record of lessons done moves.
+- A `card` step may carry a `figure` ("form": the twelve bars, the one being played lit;
+  "chords": each chord on a small keyboard from the card's own `pattern`), with a `tempo`,
+  `band` and `transpose` for the band behind it; only a card with a figure may open a lesson.
+  A module file may end on a `song` (`{"name", "part", "difficulty", "grade", "title", "skill",
+  "goal"}`): a Stage song as the row after the last lesson. `lesson-B1.json` is the example.
 - The rules (CURRICULUM.md): one new thing a lesson (a scale or a key or a hand or a rhythm);
   one note a beat at 60 before eighths at 72; the written fingering is the taught one and the
   `about` says it ("thumb under after the middle finger"); the level screen prints the fingering
@@ -131,3 +136,5 @@ against the app's `-DumpCharts`), `fingering.ts` is `Fingering.swift` (the same 
 every song, checked in `solo-check.ts` and `-LessonCheck`), `leveling.ts`'s budgets are
 `Fingering.Budget`. Change one, change the other, run both checks. A number moves in
 LEVELING.md first.
+
+- A module's songs (2026-12-09): `songs: [{name, part, difficulty, grade, title, skill, goal, after, invite}]` in a `lesson-*.json` puts Stage songs between the lessons (`after` = the lesson each follows; they never block the next lesson). `song` (one, at the end) still works. Example: `lesson-B2.json`. The fullest example is `lesson-B3.json` (E, Lake Street): a pattern with a voicing per chord (`chord`, a tone below the root as negative `semitones`) for the two-note sevenths, a swung hit (`beat` 2, `tick` 8), and one song variant per chord lesson written by the track's generator (`lake_street.py --triads / --boogie / --comp`).

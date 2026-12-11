@@ -1,0 +1,122 @@
+{
+ "name": "back2000-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution Art. 14, first paragraph, in its original 1980 text (read on Justia, P4, in a version from before 2009, because Art. 15 still says voting is compulsory): 'Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley.' The vote depends on five years' residence and is not a right that comes from lawful presence as such. The starting coding treats it as 'No', and no event before 2020 changed this. No practice evidence for this period was found or needed, because the answer is the lowest option."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same Art. 14 text, with the five-year residence condition. Ley 20.050 (D.O. 26.08.2005) touched Art. 14 later that year (LeyChile annotation, P7), but it was not in force on this date. A 2020 report (P14) still quotes the five-year rule, so the 2005 reform did not change the foreigner-voting condition. No practice evidence for this period."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Art. 14 after Ley 20.050 (2005) still let foreigners vote only after more than five years' residence ('avecindados ... por más de cinco años'), as P14 confirms for 2020. Ley 20.337 (2009) changed Art. 15 on compulsory voting, not foreigners' eligibility. No practice evidence for this period."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to vote in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same constitutional five-year condition. Ley 20.568 (D.O. 31.01.2012) created the permanent Electoral Register, which includes 'extranjeros mayores de 17 años, que cumplan con los requisitos para sufragar establecidos en los artículos 13 y 14', and automatic registration of eligible foreigners (P1/P5). This changed how registration works, not who holds the right. P14 reports that 267,116 foreigners were registered in 2017, which is practice but the answer is the lowest option."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2005-08-26",
+     "instrument": "Ley N° 20.050 (constitutional reform)",
+     "article": "Constitution Art. 14",
+     "kind": "amended",
+     "what_changed": "LeyChile's consolidated text annotates Art. 14 with 'LEY N° 20.050 Art. 1° N° 7 D.O. 26.08.2005'. The 2020 report quoting the five-year rule shows that this amendment did not change the five-year residence condition for foreigners to vote. It does not change the indicator.",
+     "relied_on": []
+    },
+    {
+     "date": "2012-01-31",
+     "instrument": "Ley N° 20.568",
+     "article": "Art. 1 (new Arts. 3 and 6 of Ley 18.556)",
+     "kind": "amended",
+     "what_changed": "Created the permanent Electoral Register, which includes foreigners meeting the requirements of Constitution Arts. 13–14, and provided for their automatic or on-request registration once their residence ('avecindamiento') is proven. This changed the registration procedure, not the eligibility condition.",
+     "relied_on": []
+    },
+    {
+     "date": "2025-10-07",
+     "instrument": "Ley N° 21.773",
+     "article": "Constitution Art. 14",
+     "kind": "amended",
+     "what_changed": "After the study period, this law raised the requirement to more than ten uninterrupted years counted from definitive residence, with no absences of more than 90 days in any 12 months. Shown here only to place the 'diez años' text in time: it did not apply between 2000 and 2020.",
+     "relied_on": []
+    }
+   ],
+   "reason": "Under Constitution Art. 14, foreigners 'avecindados en Chile por más de cinco años' may vote 'en los casos y formas que determine la ley'. From 2000 to 2020 that was a conditional, residence-based right, and the MRD's starting answer codes it as 'No' (following its Colombia/Peru examples for conditional rights). The text was the same five-year rule on every date (P4 pre-2009 version; P14 2020), so no answer differs from the starting answer. I disagree with the starting answer itself: the five-year rule covered all elections, including national ones, and arguably supports 'Right to vote in national elections' for long-resident regular migrants. That is a disagreement with the first coder, not a change in the law. The researcher's claim that Ley 20.050 (2005) introduced the ten-year rule is contradicted by the page text: the 'diez años' wording carries the Ley 21.773 (2025) annotation, and P14 quotes the five-year rule in 2020.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q93": {
+   "question_id": 93,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Constitution Art. 13: only citizens (chilenos aged 18+) have 'los derechos de sufragio, de optar a cargos de elección popular'. Art. 14 gives foreigners only the vote, and gives the right to stand only to 'nacionalizados' five years after naturalisation. No practice evidence was needed."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Arts. 13 and 14 unchanged. Foreigners cannot stand for office unless naturalised. No practice evidence."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "After Ley 20.050 (2005), Art. 13 still gives the right to stand ('optar a cargos de elección popular') only to citizens, and Art. 14 inciso 2 still applies only to the naturalised. No practice evidence."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No right to run for public office in any election",
+     "implementation": "Does Not Apply",
+     "basis": "Same constitutional text (P7 consolidated version). No provision lets foreigners stand. No practice evidence."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [],
+   "reason": "Art. 13 makes the right to 'optar a cargos de elección popular' a right of citizenship ('Son ciudadanos los chilenos...'). Art. 14 gives foreigners only the vote and opens public elected office only to 'nacionalizados ... después de cinco años'. This wording appears both in the pre-2009 text (P4) and in the current consolidated text (P7), and no 2000–2020 amendment shown gives foreigners the right to stand. The answer is the same as the starting answer on every date.",
+   "packet": "thin",
+   "missing": "The specific eligibility provisions for each office from 2000 to 2020, to confirm that none opened candidacy to non-citizens: the Constitution's eligibility articles for deputies, senators and president (e.g. Arts. 25, 44/46 before 2005, 48/50 after), the regional and municipal provisions (Art. 113 before 2005 → Art. 124), Ley 18.695 Orgánica Constitucional de Municipalidades on the eligibility of mayors and councillors, and Ley 19.175 on regional councillors, with their LeyChile version histories.",
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 43,
+  "out_tokens": 4785,
+  "tokens": {
+   "input": 1242,
+   "output": 4785,
+   "cache_read": 42439,
+   "cache_write": 47041
+  },
+  "cost_usd": 0.4766
+ },
+ "opened": [],
+ "searches": []
+}

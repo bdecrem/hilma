@@ -1,0 +1,71 @@
+{
+ "name": "forward-chile-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer_2026": "Loss of employment does not affect immigration status",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The decree that sets out the work-permit rules, Decreto 177, is listed on LeyChile as \"Versión: Única - 14-MAY-2022\" (P6, P8). Its Art. 21 is the same in the 2022 text and the 2024 text. It requires only that a worker renewing the permit has \"una relación laboral vigente al momento de la postulación\" (a current job when applying) and worked for at least 60% of the permit period. Art. 72 of Ley 21.325 (P4, version in force 20-FEB-2024 to 31-MAR-2025) sets how long the permit lasts and how it is extended; it says nothing about losing a job. The migration service's own guidance, updated 18 Dec 2025 (P7), says losing the job that was the basis for the permit \"will not, by itself, be grounds for its revocation\", except for the 90-day job-offer permit. No page shown records an amendment to these provisions between 2023 and 2026, so the starting answer stands for both dates. The MRD's 2023 rating, \"Effectively Always; Sometimes\", is not one of the allowed options. I record it as its midpoint, \"Usually\", for both dates. That reflects the job-offer exception and the employment condition for renewal; it is not a shift in practice.",
+   "packet": "thin",
+   "missing": "The full version list ('Versiones') of Ley 21.325 and the text of Art. 72 in force on 1 Jan 2023 and on 1 Jan 2026. Only the interim 2024-02-20 version was shown. Also the Ley 21.590 and 21.610 amendments, to confirm they did not touch this article. Also practice evidence on revocations or non-renewals after job loss, e.g. the INDH Informe Anual 2025, which the researcher named but did not read. The SERMIG page is official guidance, not documented practice.",
+   "confidence": "medium"
+  },
+  "q113": {
+   "question_id": 113,
+   "answer_2026": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation_2026": "Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "Art. 75 of Ley 21.325 (P4, version in force 20-FEB-2024 to 31-MAR-2025) says temporary residents \"podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite\" (may apply for permanent residence only if their permit subcategory allows it). Permanent residence can be granted while the temporary permit is still valid, once the qualifying period has passed. So an avenue to permanent status exists on conditions. The only amendments visible in the pages shown are Ley 21.655 (20-FEB-2024, on reconducción and refugees), Ley 21.730 (D.O. 05.02.2025, the definition of 'Ministerio' in Art. 1 N°12) and Ley 21.816 (June 2026, after the window). None touches this provision, so the answer is unchanged for 2023 and 2026. Art. 55, which the starting answer cites, deals with border-zone documents and is not relevant. Arts. 78-79 did not appear in the extracts shown.",
+   "packet": "thin",
+   "missing": "The text of Arts. 78-79 of Ley 21.325 and the full 'Versiones' list showing the text in force on 1 Jan 2023 and on 1 Jan 2026. Also practice evidence on how permanent-residence applications from temporary workers are handled (SERMIG statistics, INDH 2025, SJM Anuario); none was read.",
+   "confidence": "low"
+  },
+  "q115": {
+   "question_id": 115,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [],
+   "reason": "Art. 75 of Ley 21.325 (P4) allows a temporary resident to apply for permanent residence \"sólo si la subcategoría migratoria de la cual son titulares lo admite\" (only if their permit subcategory allows it). Art. 76 leaves changes between subcategories to the supreme decree under Art. 70. The route to permanent status therefore depends on the type of permit, in 2023 and in 2026 alike. No amendment to Arts. 75-76 appears in the material.",
+   "packet": "thin",
+   "missing": "The full version history of Ley 21.325, Arts. 75-76 and 70, as in force on 1 Jan 2023 and 1 Jan 2026. Also the list in the supreme decree of which subcategories allow an application for permanent residence.",
+   "confidence": "medium"
+  },
+  "q117": {
+   "question_id": 117,
+   "answer_2026": "Yes, same as citizens",
+   "implementation_2026": "Usually; Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The starting answer rests on Arts. 13-14 of Ley 21.325 (equal rights for foreigners) and Art. 1 of the Código del Trabajo (Labour Code), which applies to all workers whatever their nationality. None of the pages shown records an amendment to these provisions between 1 Jan 2023 and 1 Jan 2026. The changes to Ley 21.325 visible in the material concern reconducción, refugees and the definition of 'Ministerio'. So the 2023 answer carries forward unchanged. However, the text of these articles itself did not appear in the extracts.",
+   "packet": "thin",
+   "missing": "The text of Arts. 13-14 of Ley 21.325 and Art. 1 of the Código del Trabajo, with their LeyChile version histories for 2023-2026. Also practice evidence on how labour inspectors and courts handle claims by migrant workers, e.g. the Dirección del Trabajo guidance and the INDH Informe Anual 2025; the researcher named these but did not read them.",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 37,
+  "out_tokens": 3741,
+  "tokens": {
+   "input": 1223,
+   "output": 3741,
+   "cache_read": 39186,
+   "cache_write": 42921
+  },
+  "cost_usd": 0.4255
+ },
+ "opened": [],
+ "searches": []
+}

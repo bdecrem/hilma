@@ -33,6 +33,8 @@ import Foundation
 final class LessonEngine {
     enum Action: Equatable {
         case tempo(Int)
+        /// Flex turned the band to this tempo (`FlexTempo`).
+        case flex(Int)
         /// Unmute a lesson channel (index into `lesson.channels`).
         case unlock(Int)
         /// The band sits out between these absolute ticks.
@@ -64,14 +66,30 @@ final class LessonEngine {
         let goal: String
         let about: String?
         let kind: Lesson.Kind
-        /// (finger, tone), in the order the pattern plays them.
+        /// (finger, tone), in the order the pattern plays them: a row for each tone a finger plays
+        /// (the boogie's thumb has two, the sixth and the seventh).
         let fingers: [Finger]
-        /// A run (more than four notes): the fingers in playing order, instead of the legend.
+        /// A run (more than four notes, one at a time): the fingers in playing order, instead of
+        /// the legend. Chords keep the legend however many hits a bar they have.
         let fingering: [Int]
         let rightHand: Bool
         /// Play mode: `number` is the lesson it sits under.
         var jam = false
-        struct Finger: Equatable { let finger: Int; let tone: String; let beats: [Int] }
+        struct Finger: Equatable {
+            let finger: Int
+            let tone: String
+            /// The beats it plays on.
+            let beats: [Int]
+            /// The beats it plays just before (a hit on the late eighth of 2 is before the 3).
+            var before: [Int] = []
+
+            /// "on the 1 and the 3", "on every beat", "on the 1 and just before the 3".
+            var when: String {
+                let on = beats == [1, 2, 3, 4] ? "on every beat" : beats.isEmpty ? "" : "on the " + beats.map(String.init).joined(separator: " and the ")
+                let pre = before.isEmpty ? "" : "just before the " + before.map(String.init).joined(separator: " and the ")
+                return [on, pre].filter { !$0.isEmpty }.joined(separator: " and ")
+            }
+        }
     }
 
     /// A lesson just passed: its number and title, a card that closes it, and the next lesson
@@ -81,6 +99,14 @@ final class LessonEngine {
         let done: String
         let card: String?
         let next: StepInfo?
+    }
+
+    /// Where the hand was and where the step is: octaves off (positive: too high), the keys
+    /// just played, and the step's first key.
+    struct OctaveOff: Equatable {
+        let octaves: Int
+        let played: [Int]
+        let start: Int
     }
 
     struct Output: Equatable {
@@ -116,6 +142,8 @@ final class LessonEngine {
         var lastNote: NoteMark?
         /// A play step waiting for Start (gated engines): its intro takes the pads' place.
         var intro: StepInfo?
+        /// The step stopped itself: the right notes, the wrong octave.
+        var octave: OctaveOff?
         /// A step just passed (gated engines): Lesson complete, and the next step.
         var complete: Complete?
         /// Keys of the current bar's notes → the finger for each (a run: every key of the run).
@@ -233,6 +261,23 @@ final class LessonEngine {
     /// judged at the tempo it ends at, so the hand-over to a faster step doesn't waste a chorus.
     private var tempoChangeChorus: Int?
 
+    /// Flex (the switch by the knob, `FlexTempo`): the band gives when the notes go wrong and
+    /// comes back when they go right, never over the tempo the step counts at. A chorus the
+    /// band spent any of under that tempo because of it doesn't count.
+    var flex = false {
+        didSet { if !flex { flexTempo.reset() } }
+    }
+    private var flexTempo = FlexTempo()
+    /// Flex has the band under the step's tempo (from its ask until the band is back).
+    private var flexHolding = false
+    /// Choruses the band was held under the step's tempo in.
+    private var flexLow: Set<Int> = []
+    /// The tempo Flex asked for, and the one heard then: set until the band's tempo moves
+    /// (the turn landed on its downbeat, or the knob overrode it).
+    private var flexAsked: (bpm: Int, from: Int)?
+    /// A tempo change waiting for the downbeat (the knob's or ours), as the host reports it.
+    private var heardPending: Int?
+
     var step: Lesson.Step { lesson.steps[stepIndex] }
     private var ticksPerBar: Int { 4 * ticksPerBeat }
     private var bars: Int { lesson.form.count }
@@ -256,7 +301,9 @@ final class LessonEngine {
         self.ticksPerBeat = ticksPerBeat
         chorusTicks = lesson.form.count * 4 * ticksPerBeat
         loopTicks = chorusTicks
-        guard lesson.steps.first?.kind == .play else { fatalError("lesson \(lesson.code): step 1 must be a play step") }
+        guard let first = lesson.steps.first, first.kind == .play || (first.kind == .card && first.figure != nil) else {
+            fatalError("lesson \(lesson.code): step 1 must be a play step, or a card with a picture")
+        }
         startStep(0)
     }
 
@@ -279,6 +326,8 @@ final class LessonEngine {
     func begin() {
         guard awaiting else { return }
         awaiting = false
+        octave = nil
+        offOctave = []
         firstChorus = Int(((heardTick - lead) / Double(loopTicks)).rounded(.up))
         stepStartBar = bar(at: heardTick)
         update()
@@ -328,12 +377,25 @@ final class LessonEngine {
         let l = lesson.lessonIndex(ofStep: i)
         let spec = lesson.lessons[l]
         let pattern = (s.pattern ?? []).sorted { ($0.bar ?? 0, $0.beat, $0.tick ?? 0) < ($1.bar ?? 0, $1.beat, $1.tick ?? 0) }
-        var seen: Set<Int> = []
-        let fingers = pattern.compactMap { p -> StepInfo.Finger? in
-            guard let f = p.finger, seen.insert(f).inserted else { return nil }
-            return .init(finger: f, tone: p.tone ?? "", beats: pattern.filter { $0.finger == f }.map(\.beat))
+        // A pattern with a voicing per chord is shown on the first chord it names (the I); its
+        // tones are that chord's ("third of E7"), since the same finger has another tone on the IV.
+        let home = (s.pattern ?? []).first { $0.chord != nil }?.chord
+        let shown = pattern.filter { $0.chord == nil || $0.chord == home }
+        // Chords: two notes of the bar at one moment. A run is one note at a time.
+        let chordal = Set(shown.map { [$0.bar ?? 0, $0.beat, $0.tick ?? 0] }).count < shown.count
+        var seen: Set<String> = []
+        let fingers = shown.compactMap { p -> StepInfo.Finger? in
+            guard let f = p.finger, seen.insert("\(f) \(p.tone ?? "")").inserted else { return nil }
+            let mine = shown.filter { $0.finger == f && $0.tone == p.tone }
+            var beats: [Int] = [], before: [Int] = []
+            for m in mine {
+                if (m.tick ?? 0) == 0 { if !beats.contains(m.beat) { beats.append(m.beat) } }
+                else if !before.contains(m.beat % 4 + 1) { before.append(m.beat % 4 + 1) }
+            }
+            let tone = p.tone.map { p.chord != nil ? "\($0) of \(p.chord!)" : $0 } ?? ""
+            return .init(finger: f, tone: tone, beats: beats, before: before)
         }
-        let run = pattern.count > 4 ? pattern.compactMap(\.finger) : []
+        let run = pattern.count > 4 && !chordal ? pattern.compactMap(\.finger) : []
         if let j = lesson.jam(ofStep: i) {
             return StepInfo(number: j.after, count: lesson.lessons.count, title: j.title, skill: j.skill, goal: j.goal,
                             about: s.about, kind: s.kind, fingers: fingers, fingering: run, rightHand: s.hand == "right", jam: true)
@@ -374,6 +436,10 @@ final class LessonEngine {
         attempts = 0
         passed = false
         holding = false
+        octave = nil
+        offOctave = []
+        flexTempo.reset()
+        flexLow = []
         completed = nil
         awaiting = gated && step.kind != .card
         verdict = nil
@@ -423,8 +489,35 @@ final class LessonEngine {
 
     private func chorus(ofPress tick: Double) -> Int { Int(((tick + lead) / Double(loopTicks)).rounded(.down)) }
 
-    /// The transport position being heard now (absolute tick), every display frame.
-    func heard(tick: Double, tempo: Double, rolling: Bool, epoch: Int) {
+    /// The tempo the step counts at, where Flex takes the band back to; nil where there is
+    /// nothing to play to a tempo (a card).
+    private var flexTop: Int? { step.kind == .ramp ? rampTarget : step.kind == .card ? nil : step.tempo }
+
+    /// A note of the step went by, played right or not: Flex turns the band when it tips.
+    private func flexNote(ok: Bool, chorus c: Int, index i: Int) {
+        // An improv's pattern is only a starting idea: nothing there is a mistake.
+        // One step a bar: while a turn of ours waits for its downbeat, nothing is weighed.
+        guard flex, step.kind != .free, let top = flexTop, heardTempo > 0, flexAsked == nil else { return }
+        let heard = Int(heardTempo.rounded())
+        let now = heardPending ?? heard
+        guard let t = flexTempo.note(ok: ok, onset: c * loopTicks + expected[i].tick, tempo: now, top: top,
+                                     bottom: Player.tempoRange.lowerBound, bar: ticksPerBar) else { return }
+        flexAsked = (t, heard)
+        let here = Int((heardTick / Double(loopTicks)).rounded(.down))
+        if t < top {
+            flexHolding = true
+            flexLow.insert(here)
+            // Judged by its slowest bar, like any chorus the player slowed.
+            if tempoChangeChorus == here { tempoChangeChorus = nil }
+        }
+        onAction?(.flex(t))
+        banner = (t < now ? "Down to \(t). Play it right and the band comes back."
+                  : t >= top ? "Back at \(t). It counts again." : "Good. Up to \(t).", bar(at: heardTick) + 2)
+    }
+
+    /// The transport position being heard now (absolute tick), every display frame. `pending`:
+    /// a tempo change waiting for the downbeat.
+    func heard(tick: Double, tempo: Double, rolling: Bool, epoch: Int, pending: Int? = nil) {
         if epoch != self.epoch {
             // First call, or the transport was stopped: it starts again from the top.
             let first = self.epoch == nil
@@ -433,6 +526,8 @@ final class LessonEngine {
             attempted.removeAll()
             minTempo.removeAll()
             endTempo.removeAll()
+            flexLow.removeAll()
+            flexTempo.reset()
             verdict = nil
             liveMatched.removeAll()
             liveWrong.removeAll()
@@ -447,10 +542,17 @@ final class LessonEngine {
         }
         heardTick = tick
         heardTempo = tempo
+        heardPending = pending
+        if let a = flexAsked, Int(tempo.rounded()) != a.from { flexAsked = nil }
         if rolling {
             let c = Int((tick / Double(loopTicks)).rounded(.down))
             minTempo[c] = min(minTempo[c] ?? .infinity, tempo)
             endTempo[c] = tempo
+            if flexHolding {
+                // Back at the step's tempo (ours, the knob's or a new step's): it counts again
+                // from the next chorus that starts there.
+                if flexAsked == nil, pending == nil, tempo >= Double(flexTop ?? 0) - 0.5 { flexHolding = false } else { flexLow.insert(c) }
+            }
         }
         markMisses(through: tick)
         while tick >= Double((nextChorus + 1) * loopTicks) {
@@ -465,6 +567,14 @@ final class LessonEngine {
     /// Half a beat: how far from an expected note a press still belongs to it.
     private var reach: Double { Double(ticksPerBeat) / 2 }
 
+    /// The keys a press can be right on while playing: the verdict's own range (`Scorer.judge`),
+    /// which always covers the step's notes. (Bart, 2026-12-10, the teacher's version on
+    /// Roosevelt Road, a loop with D5 and E5: "it never registers my notes as correct". The
+    /// rules' range ends at C5, so those keys lit wrong, and Flex took the band down for them.)
+    private var liveRange: ClosedRange<Int> {
+        min(rules.low, expected.map(\.display).min() ?? rules.low)...max(rules.high, expected.map(\.display).max() ?? rules.high)
+    }
+
     private func mark(_ kind: NoteMark.Kind, _ offsetMs: Double?, msPerTick: Double, window: Double? = nil) {
         markSeq += 1
         let tempo = 60000 / (msPerTick * Double(ticksPerBeat))
@@ -474,14 +584,15 @@ final class LessonEngine {
     /// The press against the nearest expected note within half a beat: the right pitch class is
     /// a hit, rushed or dragged by the window; another note there is wrong; a second press of a
     /// matched note, or one nowhere near a note, leaves the needle where it was.
-    private func markPress(note: Int, tick: Double, msPerTick: Double, chorus c: Int) {
+    @discardableResult
+    private func markPress(note: Int, tick: Double, msPerTick: Double, chorus c: Int) -> Bool {
         let base = Double(c * loopTicks)
         var right: (i: Int, d: Double)?
         var near: (i: Int, d: Double)?
         for (i, e) in expected.enumerated() {
             let d = tick - (base + Double(e.tick))
             guard abs(d) <= reach else { continue }
-            if (rules.low...rules.high).contains(note) && note % 12 == e.pitchClass && !liveMatched.contains(c * expected.count + i) {
+            if liveRange.contains(note) && note % 12 == e.pitchClass && !liveMatched.contains(c * expected.count + i) {
                 if right == nil || abs(d) < abs(right!.d) { right = (i, d) }
             } else if near == nil || abs(d) < abs(near!.d) {
                 near = (i, d)
@@ -493,10 +604,13 @@ final class LessonEngine {
             let tempo = 60000 / (msPerTick * Double(ticksPerBeat))
             let w = rules.windowMs(tempo: tempo, chord: expected[r.i].chord)
             mark(abs(ms) <= w ? .hit : ms < 0 ? .early : .late, ms, msPerTick: msPerTick, window: w)
+            flexNote(ok: true, chorus: c, index: r.i)
         } else if let n = near, !liveMatched.contains(c * expected.count + n.i) {
             liveWrong.insert(c * expected.count + n.i)
             mark(.wrong, n.d * msPerTick, msPerTick: msPerTick)
+            flexNote(ok: false, chorus: c, index: n.i)
         }
+        return right != nil
     }
 
     /// An expected note whose half beat has passed with nothing played at it is a miss, while
@@ -515,21 +629,51 @@ final class LessonEngine {
                 let id = c * expected.count + i
                 guard deadline > liveChecked, deadline <= tick, !liveMatched.contains(id), !liveWrong.contains(id) else { continue }
                 mark(.missed, nil, msPerTick: 60000 / (heardTempo * Double(ticksPerBeat)))
+                flexNote(ok: false, chorus: c, index: i)
             }
         }
     }
 
     /// A key press, placed on the transport (see TransportClock). Presses while the transport
     /// holds, on a card, and after a step passed or finished, are not scored.
-    func played(note: Int, tick: Double, msPerTick: Double, epoch: Int, velocity: Float = 0.8) {
+    /// True when the key was a wrong one (the screens light it red).
+    @discardableResult
+    func played(note: Int, tick: Double, msPerTick: Double, epoch: Int, velocity: Float = 0.8) -> Bool {
         let c = chorus(ofPress: tick)
-        guard epoch == self.epoch, msPerTick.isFinite, scoring, c >= nextChorus, c >= firstChorus else { return }
+        guard epoch == self.epoch, msPerTick.isFinite, scoring, c >= nextChorus, c >= firstChorus else { return false }
         presses.append(PlayedNote(note: note, tick: tick, msPerTick: msPerTick, velocity: velocity))
         lastPressTick = tick
-        markPress(note: note, tick: tick, msPerTick: msPerTick, chorus: c)
-        // The press knows its tempo too: display frames stop while the window is hidden.
-        minTempo[c] = min(minTempo[c] ?? .infinity, 60000 / (msPerTick * Double(ticksPerBeat)))
+        let right = markPress(note: note, tick: tick, msPerTick: msPerTick, chorus: c)
+        defer { minTempo[c] = min(minTempo[c] ?? .infinity, 60000 / (msPerTick * Double(ticksPerBeat))) }
+        if step.kind == .free {
+            return !lesson.scale(of: step).contains(((note % 12) + 12) % 12)
+        }
+        guard !expected.isEmpty else { return false }
+        if !right, gated { watchOctave(note) } else { offOctave = [] }
+        return !right
     }
+
+    /// The right notes in the wrong octave (Bart, 2026-12-09: the A minor scale an octave up,
+    /// seventeen rounds, "had no idea"): four keys in a row that are the step's notes moved by
+    /// the same number of octaves stop the step, and `Output.octave` shows where the hand goes.
+    private func watchOctave(_ note: Int) {
+        let displays = Set(expected.map(\.display))
+        let same = displays.filter { ($0 - note) % 12 == 0 }
+        guard !displays.contains(note), let target = same.min(by: { abs($0 - note) < abs($1 - note) }) else {
+            offOctave = []
+            return
+        }
+        let octaves = (note - target) / 12
+        if let last = offOctave.last, (last.note - last.target) / 12 != octaves { offOctave = [] }
+        offOctave.append((note, target))
+        guard offOctave.count >= 4 else { return }
+        octave = OctaveOff(octaves: octaves, played: offOctave.map(\.note), start: expected.min(by: { $0.tick < $1.tick })!.display)
+        offOctave = []
+        awaiting = true
+        update()
+    }
+    private var offOctave: [(note: Int, target: Int)] = []
+    private var octave: OctaveOff?
 
     /// A key let go: the length of its press, for the exported loop.
     func released(note: Int, tick: Double, epoch: Int) {
@@ -549,6 +693,9 @@ final class LessonEngine {
         attempted.insert(c)
         let coach = step.coach
         let tempo = (c == tempoChangeChorus ? endTempo[c] : minTempo[c]) ?? 0
+        // Flex had the band under the step's tempo for some of it: practice, however clean.
+        let full = !flexLow.contains(c)
+        flexLow = flexLow.filter { $0 > c }
         let result = Scorer.judge(chorus: c, expected: expected, played: mine, loopTicks: loopTicks,
                                   ticksPerBeat: ticksPerBeat, rules: rules)
 
@@ -589,12 +736,12 @@ final class LessonEngine {
             let allowed = lesson.scale(of: step)
             let outside = mine.filter { !allowed.contains((($0.note % 12) + 12) % 12) }.map(\.note)
             let free = FreeResult(notes: mine.count, outside: outside, enough: mine.count >= (step.minNotes ?? 8))
-            counted = free.inScale && free.enough && tempo >= Double(step.tempo!) - 0.5
+            counted = free.inScale && free.enough && full && tempo >= Double(step.tempo!) - 0.5
             if counted {
                 clean += 1
                 line = coach.clean!
             } else if let n = outside.first {
-                line = coach.again!.filled(["problem": "\(Self.noteName(n)) isn't in the scale."])
+                line = coach.again!.filled(["problem": "\(Self.noteName(n, in: lesson.form(of: step).first)) isn't in the scale."])
             } else if !free.enough {
                 line = coach.again!.filled(["problem": "Play more: \(step.minNotes ?? 8) notes a chorus at least."])
             } else {
@@ -609,7 +756,7 @@ final class LessonEngine {
         }
         if step.kind == .ramp {
             let r = step.ramp!
-            counted = result.clean && (endTempo[c] ?? tempo) >= Double(rampTarget) - 0.5
+            counted = result.clean && full && (endTempo[c] ?? tempo) >= Double(rampTarget) - 0.5
             if counted {
                 rampTarget = min(r.to, rampTarget + r.by)
                 clean += 1
@@ -629,7 +776,7 @@ final class LessonEngine {
         } else if step.kind == .jam {
             // Play mode: a clean chorus at the tempo counts (and marks the jam done); nothing
             // passes, the band plays on.
-            counted = result.clean && tempo >= Double(step.tempo!) - 0.5
+            counted = result.clean && full && tempo >= Double(step.tempo!) - 0.5
             if counted {
                 clean += 1
                 line = coach.clean!
@@ -641,7 +788,7 @@ final class LessonEngine {
         } else {
             let gate = step.gate!
             let gateTempo = step.tempo!
-            counted = result.clean && tempo >= Double(gateTempo) - 0.5
+            counted = result.clean && full && tempo >= Double(gateTempo) - 0.5
             if counted { clean += 1 }
             if clean >= gate { passed = true }
             if passed {
@@ -680,9 +827,36 @@ final class LessonEngine {
                            jam: step.kind.isJam ? step.id : nil, stepId: step.id))
     }
 
-    /// "B♭" for a MIDI note (flats: the blues keys spell that way).
-    static func noteName(_ note: Int) -> String {
-        ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"][((note % 12) + 12) % 12]
+    /// "B♭" for a MIDI note (flats: the blues keys spell that way). In a major key on the sharp
+    /// side (a blues in D, A, E or B: `home` is its I chord, "E7") the black keys are sharps:
+    /// F♯ and G♯, never G♭ and A♭.
+    static func noteName(_ note: Int, in home: String? = nil) -> String {
+        let pc = ((note % 12) + 12) % 12
+        if let home, let root = home.first, "DAEB".contains(root), !home.dropFirst().hasPrefix("♭"), !home.dropFirst().hasPrefix("m") {
+            return ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"][pc]
+        }
+        return ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"][pc]
+    }
+
+    /// A chord's note spelled from the chord's own root, the way it is written: the third of E
+    /// is G♯ (never A♭), the seventh of C is B♭, the third of B is D♯. `chord` is its name ("E7",
+    /// "B♭", "F♯m"); anything else falls back to the usual names.
+    static func spell(_ note: Int, in chord: String) -> String {
+        let letters = Array("CDEFGAB"), naturals = [0, 2, 4, 5, 7, 9, 11]
+        let pc = ((note % 12) + 12) % 12
+        let usual = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"][pc]
+        guard let first = chord.first, let li = letters.firstIndex(of: first) else { return usual }
+        let rest = chord.dropFirst()
+        let root = (naturals[li] + (rest.hasPrefix("♯") || rest.hasPrefix("#") ? 1 : rest.hasPrefix("♭") ? -1 : 0) + 12) % 12
+        // Letters above the root for each interval in semitones (6 is the flat fifth).
+        let steps = [0, 1, 1, 2, 2, 3, 4, 4, 5, 5, 6, 6][(pc - root + 12) % 12]
+        let letter = (li + steps) % 7
+        switch (pc - naturals[letter] + 12) % 12 {
+        case 0: return String(letters[letter])
+        case 1: return "\(letters[letter])♯"
+        case 11: return "\(letters[letter])♭"
+        default: return usual
+        }
     }
 
     private func update() {
@@ -701,6 +875,7 @@ final class LessonEngine {
         o.rampTarget = step.kind == .ramp ? rampTarget : nil
         o.finished = finish != nil
         o.intro = awaiting ? info(step: stepIndex) : nil
+        o.octave = awaiting ? octave : nil
         o.complete = completed.map { c in
             Complete(number: c.lesson + 1, done: lesson.lessons[c.lesson].title, card: completedCard,
                      next: c.start < lesson.lessonStepCount ? info(step: c.start) : nil)

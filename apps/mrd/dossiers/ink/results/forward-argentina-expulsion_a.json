@@ -1,0 +1,655 @@
+{
+ "name": "forward-argentina-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2023": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "implementation_2023": "Sometimes; Usually",
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2026": "Rarely; Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "provisions": [
+    {
+     "article": "Art. 29",
+     "enacted": "2003",
+     "history_read": "amending_acts",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 62",
+     "enacted": "2003",
+     "history_read": "amending_acts",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 29",
+     "kind": "amended",
+     "passage": "ARTÍCULO 8°.- Sustitúyese el artículo 29 de la Ley de Migraciones N° 25.871... c) haber sido condenado o tener antecedentes, en la REPÚBLICA ARGENTINA o en el exterior, por delitos que para la legislación argentina merezcan pena privativa de la libertad igual o mayor a TRES (3) años, cualquiera fuese la modalidad de cumplimiento; d) haber sido condenado, en la REPÚBLICA ARGENTINA o en el exterior, por delitos que para la legislación argentina merezcan pena privativa de la libertad menor a TRES (3) años, cualquiera fuese la modalidad de cumplimiento...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Old Art. 29 barred entry/permanence only for traffic/money-laundering offenses and crimes with prison sentences >=3 years (plus trafficking). The new text bars entry/permanence for any criminal conviction or antecedente, including crimes with <3 years, flagrancia, terrorism etc.; humanitarian/reunification exception retained but narrowed."
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 62",
+     "kind": "amended",
+     "passage": "ARTÍCULO 62.- La DIRECCIÓN NACIONAL DE MIGRACIONES... cancelará la residencia que hubiese otorgado, cualquiera fuese su antigüedad, categoría o causa de la admisión, y dispondrá la posterior expulsión, cuando el residente: ... b) hubiese sido condenado, en la REPÚBLICA ARGENTINA o en el exterior, por delito doloso que merezca pena privativa de libertad, cualquiera fuese la modalidad de cumplimiento...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+     "what_changed": "Old Art. 62 canceled residence only for crimes >5 years or reiterant conduct; new text cancels residence for ANY doloso crime carrying prison sentence, plus extra reasons (extradition, family reunification dispensa now also child-protection, and an extra ban that no dispensa can be applied for serious doloso crimes)."
+    },
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Arts. 81, 84, 110",
+     "kind": "repealed",
+     "passage": "ARTÍCULO 34.- Deróganse los artículos 81, 84 y 110 de la Ley de Migraciones N° 25.871 y sus modificaciones.",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529",
+     "what_changed": "Three articles of Ley 25.871 repealed (not directly cited by the MRD)."
+    },
+    {
+     "date": "2024-2026",
+     "instrument": "Dirección Nacional de Migraciones / Chequeado",
+     "article": "Art. 29 & 62",
+     "kind": "practice",
+     "passage": "Durante 2024 se expulsaron un promedio de 1,7 personas extranjeras por día, y en los primeros 3 meses de 2025 esa cifra se mantuvo en ascenso y podría ser récord.",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "what_changed": "Expulsions rose (2023: ~1.21/day; 2024: ~1.69/day, 620 total; 2025 Q1: 1.74/day, 157 in three months) as the new framework took hold; expulsion of convicted migrants is now an everyday administrative practice."
+    }
+   ],
+   "implementation_then_now": "2023: expulsions of convicted migrants averaged ~1.2/day (2023: 1.16 in 2020, 1.42 in 2021, 1.1 in 2022, 1.21 in 2023) and 2023 marked an absolute level still far below 2024, with humanitarian/reunification-family dispensa under arts. 29 and 62 in fine filtering out some cases — the starting MRD rating 'Sometimes; Usually' holds. By 2026 the practice shifted markedly: 2024 averaged 1.69/day (620 cases), Q1-2025 reached 1.74/day (157 in three months), with Bullrich boasting of the first expulsions under DNU 366/2025, under an administrative regime that now treats even <3-year convictions as cancelling residence, with humanitarian/family dispensa still formally available but only on narrow, restrictive grounds (and forbidden for serious crimes). Protection is therefore thinner than in 2023; 'Rarely; Sometimes' reflects this.",
+   "practice_sources": [
+    {
+     "title": "Reforma migratoria de Javier Milei: qué muestran los datos sobre expulsiones de extranjeros que delinquen - Chequeado",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Arts. 29 and 62 of the law read as of 1 January 2023 were reconstructed from DNU 366/2025's own recitals (quoted in full) and from the cited MRD citation; the current text of those articles (post-366/2025) was read from the consolidated InfoLeg text. Entry into force of DNU 366/2025: 29-05-2025 (BO), so it counts for the 1 January 2026 answer but not for 1 January 2023.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 25.871 - Texto actualizado (normAS-modifican/68*)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA"
+    },
+    {
+     "title": "Decreto DNU 366/2025 (Boletín Oficial)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/326096/20250529"
+    },
+    {
+     "title": "Chequeado - expulsiones 2024/2025",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    }
+   ],
+   "starting_answer_concern": "The starting MRD answer ('only major convictions') was right for 1 January 2023 but is outdated for 1 January 2026: DNU 366/2025 (29-05-2025) drops the 5-year/reiterant thresholds in Art. 62 and the >=3-year impediment in Art. 29, and so every criminal conviction now triggers loss of residence. Note that the answer is coded as 'any conviction' even though no administrative (fine-based) offense triggers cancellation in the text; that nuance is unavoidable given the indicator's options.",
+   "confidence": "high",
+   "notes": "The MRD's starting implementation rating 'Sometimes; Usually' refers to 1 January 2023; kept verbatim for 2023. In the 2026 text the humanitarian/reunification-family dispensa remains available under art. 29 and art. 62 but is (i) explicitly restricted to serious children's-rights situations as an additional ground, (ii) refused for serious doloso crimes, and (iii) should be 'debidamente motivada'."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Art. 29",
+     "enacted": "2003",
+     "history_read": "amending_acts",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 23.m.1, Art. 23.m.2",
+     "enacted": "2010-05-06",
+     "history_read": "version_history",
+     "instrument": "Decreto 616/2010",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 75 (inc. 22)",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Nacional",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 2, 7, 39",
+     "enacted": "2006-11-08",
+     "history_read": "version_history",
+     "instrument": "Ley 26.165",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 29",
+     "kind": "amended",
+     "passage": "Excepcionalmente, por motivos acreditados y fundados en razones humanitarias, de reunificación familiar o cuando se vieran afectados gravemente derechos de menores de edad, la DIRECCIÓN NACIONAL DE MIGRACIONES podrá admitir en el país a los extranjeros comprendidos en los impedimentos previstos en el presente artículo. La autoridad migratoria no podrá, en ningún caso, admitir en el país a un extranjero que hubiese sido condenado o tenga antecedentes por la comisión de un delito doloso contra la vida, la integridad sexual o los poderes públicos y el orden constitucional.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA",
+     "what_changed": "Art. 29 humanitarian exception retained but narrowed: child-rights ground added, and admission forbidden for notorious serious crimes."
+    },
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto DNU 942/2024",
+     "article": "Arts. 9, 11, 12, 50 (Ley 26.165)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1°.- Sustitúyese el artículo 9° de la Ley Nº 26.165 por el siguiente: 'ARTÍCULO 9°.- No será reconocida la condición de refugiado a las personas extranjeras que se encuentren en alguna de las siguientes situaciones: 1. Relacionadas con Delitos Internacionales...'",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+     "what_changed": "Replaced arts. 9, 11, 12 and 50 of Ley 26.165 (expulsion/cessation grounds and procedures); the cited arts. 2, 7, 39 were left intact."
+    },
+    {
+     "date": "2024-09-12",
+     "instrument": "Decreto 819/2024",
+     "article": "Art. 18",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1°.- Sustitúyese el artículo 18 de la Ley Nº 26.165... 'ARTÍCULO 18.- Créase...la COMISIÓN NACIONAL PARA LOS REFUGIADOS (CONARE)... INTEGRADA POR... UN (1) representante del MINISTERIO DE SEGURIDAD'",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313778/20240912",
+     "what_changed": "CONARE composition changed (Ministerio DElinee Seguridad added); not a refoulement provision."
+    },
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto 646/2025",
+     "article": "Ley 26.165 (Reglamentación; derogating Decretos 251/1990, 942/1995, 102/2007)",
+     "kind": "new_instrument",
+     "passage": "ARTÍCULO 7°.- A los fines de la aplicación del principio de no devolución se tomarán en consideración las siguientes pautas: 1.- Interpretación y aplicación de conformidad con las normas de derecho internacional pertinentes. ...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto",
+     "what_changed": "New reglamentación for Ley 26.165, derogating three older regulations; introduces express 'rechazo in limine' and three-track procedures (ordinario/sumario/extradición); keeps no-devolución principle."
+    }
+   ],
+   "implementation_then_now": "2023: Ley 25.871 and Decree 616/2010 require humanitarian reasons (non-refoulement) to be considered when evaluating expulsion; Ley 26.165 arts. 2, 7, 39 protect the refoulement ban for refugees and asylum seekers, and art. 7 expressly bars expulsion/return to a state where life/freedom/torture would be endangered. Documented practice: expulsion rates were stable (2023: ~1.21/day), DNU 942/2024 itself admits 4-year administrative and 7-year judicial delays in refugee proceedings — no confirmed systematic refoulement, but procedures are partial and slow. 2026: same legal protection in force, but more restrictive administrative regime (DNU 942/2024 tightening arts. 9, 11, 12, 50; Decreto 646/2025 new reglamentación with 'rechazo in limine' and express refusals), fast resolution of cases and expulsion of convicted migrants rising; no documentary or court evidence of systematic refoulement, and the humanitarian exception is retained (now explicitly for serious child-rights situations). Rate remains 'Sometimes'.",
+   "practice_sources": [
+    {
+     "title": "El Gobierno reglamentó la Ley de Refugiados... Chequeado",
+     "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "EN medio del pedido de Brasil por los exiliados bolsonaristas, el Gobierno cambió la condición de refugiado - Infobae",
+     "url": "https://www.infobae.com/politica/2024/10/22/en-medio-del-pedido-de-brasil-por-los-exiliados-bolsonaristas-el-gobierno-cambio-la-condicion-de-refugiado/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Reforma migratoria de Javier Milei... Chequeado",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 29 as of 2023 was reconstructed from DNU 366/2025's recitals and the pre-2025 MRD citation; current text from the consolidated InfoLeg text. Ley 26.165 arts. 2, 7, 39 unchanged 2006-2026 (no amendment found in version history). Decree 616/2010 arts. 23.m.1/23.m.2 unchanged.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025 (texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 26.165 - Texto actualizado",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "title": "Decreto 942/2024 (Boletín Oficial)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022"
+    },
+    {
+     "title": "Decreto 819/2024 (Boletín Oficial)",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313778/20240912"
+    },
+    {
+     "title": "Decreto 646/2025 (Texto original)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto"
+    },
+    {
+     "title": "Decreto 616/2010 - texto original",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Chequeado - reglamentación Ley de Refugiados",
+     "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/"
+    },
+    {
+     "title": "Infobae - bolsonaristas/refugiados",
+     "url": "https://www.infobae.com/politica/2024/10/22/en-medio-del-pedido-de-brasil-por-los-exiliados-bolsonaristas-el-gobierno-cambio-la-condicion-de-refugiado/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer correctly reflects 1 January 2023; its citation is one-sided — it over-relies on Art. 29 of Ley 25.871 (where 'humanitarian assistance' is not strictly an anti-refoulement formula) and under-mentions Ley 26.165 art. 7 (express ban for refugees/asylum seekers). The protection is substantively the same in both years, but in 2026 Art. 29's exception was narrowed.",
+   "confidence": "high",
+   "notes": "DNU 646/2025 (11-09-2025) replaced the 1990/1995/2007 regulations and introduced 'rechazo in limine' and 10-day resolution procedures, but keeps the no-devolución principle (art. 7, Reglamentación; art. 57 Ley 26.165). No violation of refoulement is documented in the sources; critics (CAREF, CELS) warn against 'rechazo in limine' but that is advocacy, not evidence of actual refoulement."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Art. 75 (inc. 22)",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "instrument": "Constitución Nacional",
+     "status": "unchanged"
+    },
+    {
+     "article": "Art. 29",
+     "enacted": "2003",
+     "history_read": "amending_acts",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 23.m.1, Art. 23.m.2",
+     "enacted": "2010-05-06",
+     "history_read": "version_history",
+     "instrument": "Decreto 616/2010",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 2, 7, 39",
+     "enacted": "2006-11-08",
+     "history_read": "version_history",
+     "instrument": "Ley 26.165",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 29",
+     "kind": "amended",
+     "passage": "Excepcionalmente, por motivos acreditados y fundados en razones humanitarias, de reunificación familiar o cuando se vieran afectados gravemente derechos de menores de edad, la DIRECCIÓN NACIONAL DE MIGRACIONES podrá admitir en el país a los extranjeros comprendidos en los impedimentos previstos en el presente artículo.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA",
+     "what_changed": "Art. 29 exception retained but narrowed (child-rights ground added, serious-crimes carve-out added)."
+    },
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto DNU 942/2024",
+     "article": "Arts. 9, 11, 12, 50 (Ley 26.165)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 2°.- Sustitúyese el artículo 11 de la Ley Nº 26.165 por el siguiente: 'ARTÍCULO 11.- La condición de refugiado cesará en los siguientes supuestos...'",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+     "what_changed": "Ley 26.165 arts. 9, 11, 12, 50 replaced (cessation and procedure of expulsion of refugees); arts. 2, 7, 39 intact."
+    },
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto 646/2025",
+     "article": "Ley 26.165 (Reglamentación)",
+     "kind": "new_instrument",
+     "passage": "CAPÍTULO III De la prohibición de devolución y la expulsión ARTÍCULO 7°.- A los fines de la aplicación del principio de no devolución se tomarán en consideración las siguientes pautas:",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto",
+     "what_changed": "New reglamentación for Ley 26.165, derogating three older regulations; keeps no-devolución principle."
+    }
+   ],
+   "implementation_then_now": "2023: ACHR art. 22.8 (constitutional) and Ley 26.165 art. 7 forbid return to persecution; Ley 25.871 art. 29 and Decree 616/2010 arts. 23.m.1/m.2 require humanitarian reasons (incl. non-refoulement) to be considered in expulsion; CONARE process was slow (4-year admin/7-year judicial per DNU 942/2024 recitals) but no documented refoulement. 2026: same provisions in force, plus Decreto 646/2025 and DNU 942/2024 adjustments; practice is more restrictive (express refusals, administrative accelerations), expulsion of convicted migrants rising, but no reported refoulement to a country where persecution would resume. Rate stays 'Sometimes'.",
+   "practice_sources": [
+    {
+     "title": "El Gobierno reglamentó la Ley de Refugiados... Chequeado",
+     "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Infobae - bolsonaristas/refugiados",
+     "url": "https://www.infobae.com/politica/2024/10/22/en-medio-del-pedido-de-brasil-por-los-exiliados-bolsonaristas-el-gobierno-cambio-la-condicion-de-refugiado/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Chequeado - expulsiones 2024/2025",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 29 pre-2025 reconstructed from DNU 366/2025's recitals; current text read from consolidated InfoLeg (post-366/2025). ACHR art. 22.8 and Ley 26.165 arts. 2, 7, 39 unchanged 2006-2026.",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 26.165 (texto actualizado)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "title": "Decreto 942/2024",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022"
+    },
+    {
+     "title": "Decreto 646/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Chequeado - reglamentación Ley de Refugiados",
+     "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/"
+    },
+    {
+     "title": "Chequeado - expulsiones",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer correctly reflects 1 January 2023; the anti-refoulement protection is the same in both years, so no change is recorded. Its citation over-relies on Art. 29 and Decree 616/2010 arts. 23.m.1/m.2 (humanitarian/non-refoulement reasons) and under-mentions Ley 26.165 art. 7 and ACHR art. 22.8, both intact.",
+   "confidence": "high",
+   "notes": "No documentary evidence of refoulement in either year. Ley 26.165 arts. 2, 7, 39 unchanged through the period."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2023": "Yes",
+   "implementation_2023": "Sometimes",
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "provisions": [
+    {
+     "article": "Art. 29",
+     "enacted": "2003",
+     "history_read": "amending_acts",
+     "instrument": "Ley de Migraciones N° 25.871",
+     "status": "amended"
+    },
+    {
+     "article": "Art. 23.m.1, Art. 23.m.2",
+     "enacted": "2010-05-06",
+     "history_read": "version_history",
+     "instrument": "Decreto 616/2010",
+     "status": "unchanged"
+    },
+    {
+     "article": "Arts. 2-3, 7, 29",
+     "enacted": "2006-11-08",
+     "history_read": "version_history",
+     "instrument": "Ley 26.165",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto DNU 366/2025",
+     "article": "Art. 29",
+     "kind": "amended",
+     "passage": "Excepcionalmente, por motivos acreditados y fundados en razones humanitarias, de reunificación familiar o cuando se vieran afectados gravemente derechos de menores de edad, la DIRECCIÓN NACIONAL DE MIGRACIONES podrá admitir en el país a los extranjeros comprendidos en los impedimentos previstos en el presente artículo.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA",
+     "what_changed": "Art. 29 humanitarian exception retained but narrowed."
+    },
+    {
+     "date": "2024-10-22",
+     "instrument": "Decreto DNU 942/2024",
+     "article": "Arts. 9, 11, 12, 50 (Ley 26.165)",
+     "kind": "amended",
+     "passage": "ARTÍCULO 1°.- Sustitúyese el artículo 9° de la Ley Nº 26.165 por el siguiente: ...",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+     "what_changed": "Replaced arts. 9, 11, 12 and 50 of Ley 26.165 (cessation and procedure); arts. 2, 3, 7, 29 left intact."
+    },
+    {
+     "date": "2025-09-11",
+     "instrument": "Decreto 646/2025",
+     "article": "Ley 26.165 (Reglamentación)",
+     "kind": "new_instrument",
+     "passage": "CAPÍTULO III De la prohibición de devolución y la expulsión ARTÍCULO 7°.- A los fines de la aplicación del principio de no devolución se tomarán en consideración las siguientes pautas:",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto",
+     "what_changed": "New réglementación, derogating Decretos 251/1990, 942/1995, 102/2007; keeps no-devolución principle."
+    }
+   ],
+   "implementation_then_now": "2023: arts. 2, 3, 7, 29, 39 and 57 of Ley 26.165, Ley 25.871 art. 29 and Decree 616/2010 arts. 23.m.1/m.2 combine to ban return to serious deprivation of fundamental rights; no documented refoulement in either year. DNU 942/2024 and the 2025 Reglamentación removed administrative silence but did not expand protection. Rare refoulement documented; rates of expulsion rising, but systematic use of refoulement is not documented. Rate stays 'Sometimes' in both years.",
+   "practice_sources": [
+    {
+     "title": "El Gobierno reglamentó la Ley de Refugiados... Chequeado",
+     "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Infobae - bolsonaristas/refugiados",
+     "url": "https://www.infobae.com/politica/2024/10/22/en-medio-del-pedido-de-brasil-por-los-exiliados-bolsonaristas-el-gobierno-cambio-la-condicion-de-refugiado/",
+     "year": 2024,
+     "shows": "practice",
+     "groups": [
+      "refugees_asylum_seekers"
+     ],
+     "period": "2023_2026"
+    },
+    {
+     "title": "Chequeado - expulsiones",
+     "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+     "year": 2025,
+     "shows": "practice",
+     "groups": [
+      "all_migrants"
+     ],
+     "period": "both"
+    }
+   ],
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Art. 29 pre-2025 reconstructed from DNU 366/2025's recitals; current text read from consolidated InfoLeg. Ley 26.165 arts. 2, 3, 7, 29 unchanged 2006-2026 (Arts. 9, 11, 12, 18, 50 were changed but are not the cited provisions).",
+   "sources_opened": [
+    {
+     "title": "Decreto DNU 366/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 26.165 (texto actualizado)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion"
+    },
+    {
+     "title": "Decreto 942/2024",
+     "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022"
+    },
+    {
+     "title": "Decreto 646/2025",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto"
+    },
+    {
+     "title": "Decreto 616/2010",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "title": "Chequeado - reglamentación Ley de Refugiados",
+     "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/"
+    },
+    {
+     "title": "Infobae - bolsonaristas/refugiados",
+     "url": "https://www.infobae.com/politica/2024/10/22/en-medio-del-pedido-de-brasil-por-los-exiliados-bolsonaristas-el-gobierno-cambio-la-condicion-de-refugiado/"
+    }
+   ],
+   "starting_answer_concern": "Starting answer correctly reflects 1 January 2023. No dated change affects the protection; only anecdotal practice evidence.",
+   "confidence": "high",
+   "notes": "No violation of refoulement documented in either year; 2026 expulsions of convicted migrants are administrative practice covered under q47, not refoulement."
+  }
+ },
+ "meta": {
+  "turns": 38,
+  "calls": 39,
+  "searches": 11,
+  "reads": 28,
+  "out_tokens": 25151,
+  "peak_context": 81520,
+  "nudges": 0,
+  "rejected": 0,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 400
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "Artículo 29 | Sustitúyese el artículo 29 | 62"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "haber sido condenado o tener antecedentes"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "g) haber incurrido o participado en actividades terroristas"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "asistencia humanitaria | humanitario | reunific"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 62 | artículo 62 | 62."
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "c) hubiese sido condenado, en la REPÚBLICA ARGE"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "evacue | familiares argentinos | reunificación familiar"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "f) el régimen de cancelación | La cancelación | salvaguarda"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA",
+   "find": "Artículo 29"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA",
+   "find": "j) haber desnaturalizado"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/actualizacion&gsessionid=8LkgKxD486CxmmNVH3QsPJIxFUvIm29xRXh03qXIICYrwyi1pWiSkA",
+   "find": "excepcionalmente | excepcionalmente | dispensa"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/normas-modifican",
+   "find": "2025 | 2025 | 2026"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+   "find": "ARTÍCULO 1 | ARTÍCULO 4 | ARTÍCULO 3 | ARTÍCULO 5"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/315871/20241022",
+   "find": "ARTÍCULO 2 | cesación"
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/313778/20240912",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-417374/texto",
+   "find": "ARTICULO 1 | expulsión | refoulment | no devolución"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 2 | ARTICULO 3 | ARTICULO 7"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-122609/actualizacion",
+   "find": "ARTICULO 39 | ARTICULO 57"
+  },
+  {
+   "url": "https://sherloc.unodc.org/cld/en/legislation/arg/ley_25.871_-_ley_de_migraciones/titulo_ii_-_capitulo_ii/articulo_29/articulo_29.html",
+   "find": null
+  },
+  {
+   "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf",
+   "find": "81 | 84 | 110"
+  },
+  {
+   "url": "https://chequeado.com/el-explicador/reforma-migratoria-de-javier-milei-que-muestran-los-datos-sobre-expulsiones-de-extranjeros-que-delinquen/",
+   "find": null
+  },
+  {
+   "url": "https://chequeado.com/el-explicador/el-gobierno-reglamento-la-ley-de-refugiados-en-que-consisten-los-cambios-y-que-muestran-los-datos-sobre-las-solicitudes-de-2024/",
+   "find": null
+  },
+  {
+   "url": "https://www.infobae.com/politica/2024/10/22/en-medio-del-pedido-de-brasil-por-los-exiliados-bolsonaristas-el-gobierno-cambio-la-condicion-de-refugiado/",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+   "find": "artículo 23|m. 1|m. 2"
+  }
+ ],
+ "searches": [
+  "DNU 366/2025 Argentina Ley 25.871 migraciones",
+  "Argentina Ley 25.871 modificada 2025 DNU",
+  "Ley 25.871 artículo 29 \"humanitaria\" texto",
+  "Decreto 616/2010 modificado 2025 artículo 23",
+  "Ley 26.165 refugiado modificada 2024 OR 2025",
+  "Ley 26.165 artículo 57 no devolución refugiado",
+  "Ley 25.871 artículo 81 84 110 derogados DNU 366/2025",
+  "expulsiones Argentina 2025 Dirección Nacional de Migraciones DNU 366/2025 estadísticas",
+  "Argentina refugio asilo no devolución práctica 2024 2025 CONARE rechazos",
+  "Argentina CONARE no devolución 2023 expulsión solicitante refugiado caso",
+  "\"artículo 81\" \"Ley 25.871\" infancia OR menores OR expulsión"
+ ]
+}

@@ -507,3 +507,23 @@ body {
     mask-image: linear-gradient(#000 70%, transparent);
   }
 }
+
+/* The side panel closed (its default, Bart, Dec 7): the conversation takes the width it left. */
+.app.docked:not(.panel-open) {
+  --panel-w: 0px;
+}
+.panel-toggle {
+  margin-left: auto;
+  flex: none;
+  gap: 6px;
+  color: var(--ink-2);
+}
+.panel-toggle[aria-expanded='true'] {
+  color: var(--ink);
+}
+.panel-toggle .tab-count {
+  font-size: 14px;
+}
+.panel-toggle + .topbar-right {
+  margin-left: 0;
+}

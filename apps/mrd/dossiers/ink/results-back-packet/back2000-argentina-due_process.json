@@ -1,0 +1,368 @@
+{
+ "name": "back2000-argentina-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes; Usually",
+     "basis": "The Yes rests on the 1994 Constitution: art. 18 (defence in court), art. 20 (foreigners enjoy the civil rights of citizens) and art. 75 inc. 22 (treaties with constitutional rank). These provisions are cited by the MRD, but no constitutional text is in the packet. Ley 22.439 (P5) had no equality clause and let the migration authority order expulsion (arts. 37-39) and detention (art. 40) by itself. No practice source for this period was read, so the rating is inferred."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Same constitutional basis, plus Ley 25.871 (B.O. 21/1/2004, in force on publication under art. 122). Its art. 6 promises migrants equal access 'a las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales ... justicia', and art. 5 promises equal treatment. Ley 25.871 art. 124 repealed Ley 22.439. No practice source for this period was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No change to the cited provisions. Decreto 616/2010 came later (May 2010). No practice source for this period was read; the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No change to Constitution arts. 18/20/75.22 or Ley 25.871 arts. 5, 6 and 12. DNU 70/2017 came later and did not touch arts. 5-6. The practice sources the researcher named (Amnesty 2017, CELS 2017) were not read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 de Migraciones",
+     "article": "Arts. 5, 6, 12; art. 124",
+     "kind": "new_instrument",
+     "what_changed": "The new migration law adds a statutory guarantee of equal access to justice for immigrants (art. 6) and repeals Ley 22.439 (art. 124). This adds a statutory layer to the constitutional protection.",
+     "relied_on": [
+      "E1",
+      "E2",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The 2020 Yes rests on the constitutional guarantees (arts. 18, 20, 75.22), which were already in force in 2000, and on Ley 25.871 art. 6 ('acceso igualitario ... justicia'), which took effect in January 2004. The answer is Yes on every date. The protection is not the same in 2000 and 2020 because the statutory guarantee was added in 2004.",
+   "packet": "thin",
+   "missing": "The text of Constitución Nacional arts. 18, 20 and 75 inc. 22 (InfoLEG). Practice evidence for 2000-2015 on migrants' access to courts (CELS annual reports, Defensoría del Pueblo).",
+   "confidence": "low"
+  },
+  "q37": {
+   "question_id": 37,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 governed. The parts read (P5) give no free legal assistance: the migration authority could expel 'ante la sola constatación del hecho' (art. 39) and order detention (art. 40). Constitution art. 18 guarantees defence in court but does not provide state-funded counsel in migration proceedings."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Rarely; Sometimes",
+     "basis": "Ley 25.871 art. 86 (in force 21/1/2004) gives foreigners without means free legal assistance in administrative and judicial proceedings that may lead to their expulsion. That this article existed before 2017 is shown by DNU 70/2017 art. 24 replacing it and by Decreto 138/2021 restoring it. The article had no implementing regulation yet. No practice source was read; the rating is inferred."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 25.871 art. 86 still lacked an implementing regulation; Decreto 616/2010 art. 86 came in May 2010. No practice source was read; the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "Art. 86 was now regulated by Decreto 616/2010 art. 86: the DNM 'dará inmediata intervención al MINISTERIO PUBLICO DE LA DEFENSA, disponiendo la suspensión de cualquier trámite y de los plazos'. The narrowing by DNU 70/2017 came later. The MPD and CELS practice sources the researcher named were not read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 86 (and art. 124 repealing Ley 22.439)",
+     "kind": "enacted",
+     "what_changed": "Creates a right to free legal assistance for foreigners without means in proceedings that may lead to their expulsion, plus an interpreter. Before this, Ley 22.439 had no such right.",
+     "relied_on": [
+      "E1",
+      "P1",
+      "P5"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 86",
+     "kind": "enacted",
+     "what_changed": "Regulates art. 86: on the foreigner's request, the DNM must involve the Ministerio Público de la Defensa and suspend proceedings and time limits until counsel intervenes.",
+     "relied_on": [
+      "E2",
+      "P4",
+      "P8"
+     ]
+    },
+    {
+     "date": "2017-01-31",
+     "instrument": "Decreto de Necesidad y Urgencia 70/2017",
+     "article": "Art. 24 (replacing art. 86 of Ley 25.871); art. 28 (entry into force the day after publication of 30/01/2017)",
+     "kind": "amended",
+     "what_changed": "Keeps free legal assistance in proceedings that may lead to denial of residence or expulsion, but makes it conditional on a request and proof of lack of means; otherwise 'se continuará con las actuaciones administrativas sin más trámite'. The right is narrowed but still exists on 1/1/2020.",
+     "relied_on": [
+      "E3",
+      "P3",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The decisive words are those of Ley 25.871 art. 86 (2004): 'tendrán derecho a asistencia jurídica gratuita' in expulsion proceedings. Nothing equivalent appears in the parts of Ley 22.439 that were read, so 2000 is No and 2005 onward is Yes. DNU 70/2017 narrowed the right before 2020 without removing it.",
+   "packet": "thin",
+   "missing": "The 2004 original text of art. 86 (InfoLEG 'texto original' of Ley 25.871). A full search of Ley 22.439 and Decreto 1023/94 for any defence provision. Practice reports from MPD and CELS for 2004-2015.",
+   "confidence": "low"
+  },
+  "q39": {
+   "question_id": 39,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The MRD cites Código Procesal Penal de la Nación (Ley 23.984, 1991) art. 268: the judge appoints an interpreter where statements must be made in a language other than the national one. The code was in force well before 2000. ICCPR art. 14.3.f and ACHR art. 8.2.a have constitutional rank under art. 75 inc. 22. Neither text was read in this packet, and no practice source was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No change to CPPN art. 268. Ley 25.871 art. 86 (2004) added interpreter assistance in migration proceedings, which are not criminal proceedings. No practice source was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No change shown to the criminal-procedure provisions. No practice source was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "No change shown. Ley 27.149 (June 2015) is not verified and came after this date. No practice source was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [],
+   "reason": "The criminal-proceedings right rests on CPPN art. 268 (the judge 'nombrará un intérprete'), which was in force throughout 2000-2020, and on treaty guarantees with constitutional rank since 1994. No amendment between 2000 and 2020 appears in the material. Ley 25.871 art. 86 concerns migration proceedings only.",
+   "packet": "thin",
+   "missing": "The CPPN (Ley 23.984) art. 268 text and its modification list on InfoLEG. Constitution art. 75 inc. 22 with ACHR art. 8.2.a. Practice evidence on interpreters in federal criminal courts, 2000-2015.",
+   "confidence": "low"
+  },
+  "q41": {
+   "question_id": 41,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 sanctioned unlawful entry with expulsion (art. 37; art. 39, immediate expulsion of those entering 'por lugar no habilitado'). It also made re-entry after expulsion a crime (art. 46: 'Será reprimido con prisión de Tres (3) meses a Un (1) año'; 6 months to 2 years if by an unauthorised crossing). There was no exemption."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 repealed Ley 22.439 (art. 124, January 2004), and with it the art. 46 crime of re-entry. On the MRD's reading, irregular entry remains sanctioned administratively (expulsion or fines), and the law contains no express exemption, so the answer stays No."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change in the material. Decreto 616/2010 (May 2010) came later and shows no relevant change."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "No change. DNU 70/2017 came later."
+    }
+   ],
+   "change_2000_2020": "There have been no right protections neither in 2000 nor in 2020",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871 (repealing Ley 22.439)",
+     "article": "Art. 124; Ley 22.439 arts. 39, 46",
+     "kind": "repealed",
+     "what_changed": "The criminal offence of re-entry after expulsion (Ley 22.439 art. 46) and the immediate-expulsion rule (art. 39) are repealed. This moves the law toward non-criminalisation but does not change the MRD's No, which rests on the administrative sanctions.",
+     "relied_on": [
+      "E2",
+      "P5",
+      "P1"
+     ]
+    }
+   ],
+   "reason": "The 2000 answer is No for certain: Ley 22.439 art. 46 punished re-entry after expulsion with prison. The starting answer No for 2020 rests on irregular entry being sanctioned administratively (expulsion), and no event between 2004 and 2020 creates an express exemption, so No holds on every date. Concern about the starting answer: from 2004 the migrant's own unauthorised entry appears not to be a crime, so the 2020 No may misread a question about criminal sanctions. The researcher's claim that Ley 25.871 arts. 117-119 punish only facilitators was not found in the page text, so this cannot be confirmed here.",
+   "packet": "thin",
+   "missing": "The full text of Ley 25.871 Title X (arts. 116-121) and arts. 29, 61, to confirm that the migrant's own irregular entry is not criminalised. The Supreme Court (CSJN) ruling the MRD citation refers to.",
+   "confidence": "medium"
+  },
+  "q43": {
+   "question_id": 43,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "Yes",
+     "implementation": "Usually",
+     "basis": "The Yes rests on Constitution art. 20 (foreigners enjoy the civil rights of citizens) and, in the federal criminal code of procedure, the general rules on victims and complainants (querellantes), which draw no line by nationality. Neither text was read in this packet. Under Ley 22.439 there was no statutory equality clause. No practice source was read."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "Ley 25.871 arts. 5-6 (2004) add equal treatment and equal access to 'justicia'. No practice source was read."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change to the cited provisions. Ley 26.364 (2008) art. 6 adds participation rights for trafficking victims ('Ser oídas en todas las etapas del proceso', P7). No practice source was read."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Usually; Effectively Always",
+     "basis": "No change to the cited provisions. Ley 27.372 (2017, the victims' rights law) came later and its text was not read. No practice source was read."
+    }
+   ],
+   "change_2000_2020": "There have been right protections both in 2000 and 2020 but they are not the same",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Arts. 5, 6",
+     "kind": "new_instrument",
+     "what_changed": "Adds a statutory guarantee of equal treatment and equal access to justice for immigrants, on top of Constitution art. 20.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2012-12-27",
+     "instrument": "Ley 26.842 amending Ley 26.364",
+     "article": "Art. 6 (rights apply 'con prescindencia de su condición de denunciante o querellante'; j) informed of the proceedings; k) heard at all stages)",
+     "kind": "amended",
+     "what_changed": "Strengthens participation rights for trafficking victims in criminal proceedings. This is a partial extension and does not change the answer.",
+     "relied_on": [
+      "P6"
+     ]
+    }
+   ],
+   "reason": "Constitution art. 20 (foreigners have the civil rights of citizens) already gave migrant victims the same access to criminal proceedings in 2000. Ley 25.871 art. 6 in 2004 and, outside this packet, Ley 27.372 in 2017 added to it. The answer is Yes on every date, but the protection is broader in 2020.",
+   "packet": "thin",
+   "missing": "Constitution art. 20 and CPPN arts. 79-82 (victims and complainants). The text of Ley 27.372 with its date of entry into force. Practice evidence on migrant victims filing complaints, 2000-2015.",
+   "confidence": "low"
+  },
+  "q45": {
+   "question_id": 45,
+   "answers_by_date": [
+    {
+     "date": "2000-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 22.439 provided only for expulsion of irregular migrants (arts. 37-39). According to the researcher's search, no route to status for crime victims existed. No trafficking law existed yet."
+    },
+    {
+     "date": "2005-01-01",
+     "answer": "No",
+     "implementation": "Does Not Apply",
+     "basis": "Ley 25.871 art. 23.m (2004) allowed temporary residence for 'razones humanitarias' at the discretion of the Dirección Nacional de Migraciones (DNM), without mentioning crime victims. The specific route for victims came only in 2008 (Ley 26.364) and 2010 (Decreto 616/2010 art. 23.m.3)."
+    },
+    {
+     "date": "2010-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 26.364 (2008) applies. Art. 5: migration sanctions 'no serán aplicables' to trafficking victims where the breach results from the crime. Art. 6.j gives victims the right to 'Permanecer en el país ... y a recibir la documentación'. No practice source was read; the rating is inferred."
+    },
+    {
+     "date": "2015-01-01",
+     "answer": "Yes",
+     "implementation": "Sometimes",
+     "basis": "Ley 26.364 art. 6.g as rewritten by Ley 26.842 (B.O. 27/12/2012): 'Permanecer en el país, si así lo decidiere, recibiendo la documentación necesaria'. Decreto 616/2010 art. 23.m.3 names trafficking and smuggling victims as a humanitarian-residence category. No practice source was read."
+    }
+   ],
+   "change_2000_2020": "There was no right protection (as of January 1, 2000), but there is now (as of January 1, 2020)",
+   "events": [
+    {
+     "date": "2004-01-21",
+     "instrument": "Ley 25.871",
+     "article": "Art. 23.m",
+     "kind": "enacted",
+     "what_changed": "Creates a generic, discretionary humanitarian residence category that does not mention crime victims. On its own it does not decide the answer.",
+     "relied_on": [
+      "E1",
+      "P1"
+     ]
+    },
+    {
+     "date": "2008-04-30",
+     "instrument": "Ley 26.364 (trafficking)",
+     "article": "Arts. 5, 6.j",
+     "kind": "new_instrument",
+     "what_changed": "Trafficking victims are exempt from migration sanctions and have a right to remain in the country with documentation. This is the first avenue to status or relief tied to being a victim. The date is the researcher's publication date and is not shown in the page text.",
+     "relied_on": [
+      "E2",
+      "P7"
+     ]
+    },
+    {
+     "date": "2010-05-06",
+     "instrument": "Decreto 616/2010",
+     "article": "Art. 23.m.3",
+     "kind": "enacted",
+     "what_changed": "Victims of trafficking, slavery-like exploitation or migrant smuggling are named as a humanitarian temporary-residence category.",
+     "relied_on": [
+      "E3",
+      "P4",
+      "P8"
+     ]
+    },
+    {
+     "date": "2012-12-27",
+     "instrument": "Ley 26.842",
+     "article": "Art. 4 (replacing art. 6 of Ley 26.364; right to remain now art. 6.g)",
+     "kind": "amended",
+     "what_changed": "The right to remain becomes 'si así lo decidiere', with documentation and information about applying for refugee status. The protection is kept and strengthened.",
+     "relied_on": [
+      "E4",
+      "P6"
+     ]
+    }
+   ],
+   "reason": "The decisive words are Ley 26.364 art. 5 (migration sanctions 'no serán aplicables') and art. 6.j ('Permanecer en el país ... recibir la documentación'), from 2008. Decreto 616/2010 art. 23.m.3 later named trafficking and smuggling victims as a residence category. Before 2008 only the generic discretionary 'razones humanitarias' clause of 2004 existed, and nothing in Ley 22.439, so 2000 and 2005 are No.",
+   "packet": "thin",
+   "missing": "The date of entry into force of Ley 26.364 (InfoLEG summary). The original 2004 text of Ley 25.871 art. 23.m. Practice data on humanitarian residence granted to trafficking victims (DNM, Programa Nacional de Rescate, PROTEX/UFASE reports, 2008-2015).",
+   "confidence": "low"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 105,
+  "out_tokens": 12231,
+  "tokens": {
+   "input": 1255,
+   "output": 12231,
+   "cache_read": 69114,
+   "cache_write": 77449
+  },
+  "cost_usd": 0.8777
+ },
+ "opened": [],
+ "searches": []
+}

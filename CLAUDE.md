@@ -137,6 +137,26 @@ Do not publish pages, previews, or any work product for Bart as claude.ai Artifa
 
 This rule came from the SILT track (2026-09-02): the page was posted as an artifact and Bart said "Don't ever post artifacts you make for me on Claude.ai. We have our own hosting." No exceptions.
 
+## No AI slop design: every screen, every project (2026-12-07)
+
+Bart's standing design instruction (source: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb ).
+The full text is `docs/no-ai-slop-design.md`: read it before building or changing anything a person looks at
+(a page, a screen, an app, a share image, a deck), in every project, Ola included, and put its path in
+the brief of any agent that does such work. Before showing the result, run its checklist (section 4).
+
+The rule: every visual choice and every word must help the person understand what this is, where they
+are, or what to do next. If it only shows that the maker knew how to make it, delete it.
+
+- No small uppercase monospace labels above headings, no `//`, no numbered section tags.
+- No copy about how it is built or what the server is doing; words are about the person's task.
+- No status badges or pulsing dots for a normal, permanent state. A badge is for an exception.
+- No purple or indigo defaults, no gradients or blurred glows where a flat color works.
+- No cards inside cards, no grids of identical bordered cards; spacing and type size do the structure.
+- No emoji in headings or controls; icons only from one set, and only where they add meaning.
+- No marketing verbs (elevate, unlock, supercharge, seamless), no slogans, no hint that repeats its button.
+- Not the "tasteful AI" look by default either (cream paper, editorial serif with a mono font,
+  terracotta or sage): the look comes from the subject.
+
 ## Flag when Extra High effort may help
 
 At the start of a non-trivial feature or debugging request — and again after I've scoped it and read the relevant code — flag to Bart (one line, with the reason) when it may be worth switching the effort level to Extra High via `/effort`. I can't flip the switch myself; I only flag and Bart decides.
@@ -151,6 +171,14 @@ opencode agent in each project's computer) is called the **app server** in every
 written from now on: replies to Bart, commit messages, tickets, new docs and comments. The folder
 `frontdesk/`, the launchd job `cx.ola.frontdesk` and other identifiers keep their names (not
 renamed); older docs that still say "front desk" mean the app server.
+
+## Ola: a feature goes on all three apps (2026-12-09)
+
+Bart: "from now on, when i ask for a feature it should always go on all 3 apps if that's logical, unless
+i request otherwise". A feature asked for in Ola is built on the website, the Mac app and the iPhone app
+in the same piece of work, and is done only when all three have it: the website live, the Mac app installed
+on this iMac (`apple/tools/build.sh mac`, then `install-mac`, only when Ola is not open), the iPhone build
+on TestFlight. Skip an app only when the feature makes no sense there, and say which one in the report.
 
 ## What is this
 
@@ -237,6 +265,7 @@ Hilma hosts several apps. Some are standalone in `apps/`, some are Next.js route
 | **Ola for Bart (Mac + iPhone)** | `apps/activist-ai/apple/` + `apps/activist-ai/bart/` | Mac: `apple/tools/build.sh mac` then `install-mac` (ad-hoc, `/Applications/Ola.app`); iPhone: `build.sh device` + `devicectl` (bundles `cx.ola.mac`, `cx.ola.phone`); server: `bart/ola-bart.sh install` on the mini (launchd `cx.ola.bart`, Tailscale only, :4310 opencode, :4311 model forwarder) | Bart's own front end to Ola's opencode, 2026-11-16: SwiftUI apps (XcodeGen) on one shared `OlaKit` package, both clients of one `opencode serve` in `~/ola-bart` on the machine, so the phone follows the Mac's sessions live. Steps and approvals in plain words ported from the web app (`web/src/lib`), approvals pinned and unmissable, files with Quick Look, built pages through a scheme that reads only from the project. Mac setting "Where Ola works" can run opencode on the Mac in a chosen folder instead. Checks: `swift test` and `swift run olakit-selftest` in `apple/OlaKit`, `Ola -OlaSnapshot <dir>` for headless Mac screenshots, `apple/tools/sim-shots.sh` for the simulator. Read `apple/README.md` and `bart/README.md` |
 | **The Seminar** | `src/app/seminar/` + `public/seminar/` | Vercel (`bartin16.xyz/seminar`) | Bart's hands-on seminar for the CASBS fellows on Wed Dec 2, 2026: a landing page (what to do before you come, the Stanford Claude sign-in steps) and three sheets the fellows follow with Claude Code on the free Stanford account: `/seminar/website` (your own work website), `/seminar/library` (your own paper library, and why build one next to Consensus, Scite and Zotero), `/seminar/fact-checker` (John Markoff's fact-checking skill, downloadable). Every line Bart typed to Claude is a "Say" bubble with a Copy button, steps tick off in the browser, all words in each sheet's JSON, the look is the homepage's. Not indexed. **Read `src/app/seminar/CLAUDE.md` first**: what he ran himself and what nobody has, how the text must be written, and how to check a change without taking his machine. |
 | **smallgpt** | `apps/smallgpt/` | Mac mini or this iMac (PyTorch on `mps`), nothing deployed | Bart's learning project, started 2026-10-12: build a complete GPT at toy scale and touch every mechanism, from micrograd to RLVR. **`PLAN.md` lists the steps with a status each; a step is built only after Bart signs it off — never build ahead.** Site ola.cx/smallgpt, models in the browser at /smallgpt/chat. Details (exports, the 92M run on Together H100s, checkpoint cleanup): `apps/smallgpt/CLAUDE.md` |
+| **Hannelore (was Sorge)** | `apps/sorge/` | Mac mini (launchd `sh.sorge.server` :3930 + tunnel `sh.tunn3l.sorge`); **https://ola.cx/hannelore** (a forwarding rule in `next.config.ts` to https://sorge.tunn3l.sh/hannelore/; every old ola.cx/sorge address redirects there, in `next.config.ts` and in the server), installed 2026-12-08; accounts Bart and Jim in `~/.sorge.env` on the mini | A CASBS project with Jim Goldgeier (a fellow this year), started 2026-12-08, first named after Sorge, a village in the Harz on the old inner-German border, renamed Hannelore the same day after Hannelore Kohl (a page about her, sourced in `apps/sorge/sources/hannelore-kohl.md`, at the foot of the conversation list); internal names (folder, launchd jobs, `~/sorge/`, `SORGE_*`, the tunnel) stay Sorge. Jim is writing a book; Bart works with him on its chapter on German reunification. The app (2026-12-08) is a research agent for the two of them, built on the Almanac's architecture: a chat with Claude Code (Agent SDK on Bart's Max login, Opus 5.5, read-only tools `sql`, `search`, `read_document` only) over its own library of primary sources, `~/sorge/library.db`: documents we hold (metadata and page text, PDFs in `~/sorge/docs/`), materials not online (boxes and folders to see in person: Zelikow-Rice boxes 1-3 at Hoover, Bush Library folders, the Baker papers) and the repositories they come from. Since the sixth batch (2026-12-09, the Leads Bart approved) 1,425 documents (43,557 pages), German and Russian texts kept as they are: the Bush Library's memcons and telcons with Kohl, Gorbachev, Thatcher, Mitterrand and others, Nov 1989-Oct 1990, 355 online FOIA folders (the NSC European directorate's whole chronological file Sep 1989-Dec 1990 and Blackwill's of 1989, about 7% of it on Germany; Rice's subject files; the November 1990 trip book, CFE, CSCE Paris; German unification, Malta, the European Strategy Steering Group, the Gorbachev channel, the Washington summit), US documents and 38 Soviet, British and West German records (in English) from National Security Archive books, the CIA's "At Cold War's End" estimates, 22 Miller Center and ADST oral histories, and two sets Bart handed over: 109 State Department FOIA cables and memos and 36 CIA reading-room documents (mostly National Intelligence Dailies, June-July 1990); and from the sixth batch 416 West German Foreign Office records from the IfZ editions (AAPD 1989/90, Die Einheit, Diplomatie für die deutsche Einheit), Chernyaev's diaries 1989-90 and Politburo notes on Germany, 78 Bush Public Papers items, all 38 Volkskammer sessions of 1990, 61 Chronik der Mauer records, 25 Stasi reports, 31 GHDI texts, 18 NATO texts (with the London summit verbatim), 41 Hansard items and two British witness seminars; plus 34 materials not online (boxes, folders, papers, and twelve cited documents still withheld). The Leads page (`public/leads.json`) lists what is still outside: the Thatcher Foundation's No. 10 records, Baker's Berlin speech, the withheld documents. They come in through `apps/sorge/ingest/` (committed manifests, `ingest.mjs` on the mini, PDF text with OCR where needed); every item records who brought it (`collected`: agent, jim, bart). No artifacts or coding runs. Two accounts, Bart and Jim, in `SORGE_USERS` in `~/.sorge.env` on the mini. Look: Air Force One navy and Caslon, documents set as typed. Deploy: push, then `ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/sorge/update.sh'`. See `apps/sorge/README.md` |
 
 ### Making a video — the code-drawn edit method (2026-09-23)
 

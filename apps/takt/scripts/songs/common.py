@@ -64,6 +64,12 @@ class Song:
         self.bass = []
         self.keys = []
         self.horns = []
+        # A real recording under the chart (`BandData.Record`): the file, where every beat falls
+        # in it, its tuning, its level. Set by scripts/songs/records.py.
+        self.record = None
+        # The disc a record song was cut on (`Song.Pressing`): label, catalog number, year, and
+        # the color the card's label is drawn in.
+        self.pressing = None
         self.sections = []
         self.parts = {}
         self.bars = 0
@@ -181,6 +187,7 @@ class Song:
             **({"acidRack": self.acid_rack} if self.acid_rack else {}),
             **({"electroRack": self.electro_rack} if self.electro_rack else {}),
             **({"moogRack": self.moog_rack} if self.moog_rack else {}),
+            **({"record": self.record} if self.record else {}),
             "channels": {"drums": self.drums, "bass": self.bass, "keys": self.keys, "horns": self.horns},
             "song": {
                 "title": self.title,
@@ -189,6 +196,7 @@ class Song:
                 "tempo": self.tempo,
                 "art": self.art,
                 "line": self.line,
+                **({"pressing": self.pressing} if self.pressing else {}),
                 "sections": self.sections,
                 "parts": self.parts,
             },

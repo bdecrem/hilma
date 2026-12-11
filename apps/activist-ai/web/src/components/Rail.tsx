@@ -1,8 +1,8 @@
 // The projects, and you (Dec 4). One column that is pinned on a laptop and slides in everywhere
 // else; it took over everything the "Your projects" page did, so that page is gone: which projects
 // have their computer on (an orange dot that breathes), "…" on a row for Turn off, Rename and
-// Delete, and "+" for a new project (admins). The same column sits beside every signed-in page.
-// Also here: the "On" pill a project page shows by its name, which turns that project off.
+// Delete, and "+" for a new project (admins; made at once, named by its first request). The same column sits beside every signed-in page.
+// Also here: the dot a project page shows left of its name, which turns its computer off or on.
 import { createEffect, createSignal, For, onCleanup, Show } from 'solid-js'
 import { desk, DeskError, projectsApi } from '../lib/api.ts'
 import type { Me, Problem } from '../lib/types.ts'
@@ -17,6 +17,8 @@ export type RailProps = {
   onSignOut: () => void
   /** A project was renamed or deleted here. */
   onChanged: (what: 'renamed' | 'deleted', slug: string) => void
+  /** The open project may have just been named by its first request: read the names again, in place. */
+  onNamed?: () => void
   /** Turns a project off; throws a DeskError when Ola's computer could not. */
   onTurnOff: (slug: string) => Promise<void>
 }
@@ -36,7 +38,22 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
   const [newName, setNewName] = createSignal('')
   const [sure, setSure] = createSignal(false)
   const [busy, setBusy] = createSignal<'rename' | 'delete' | 'off' | null>(null)
+  // "+" makes a project at once, with no name asked (Bart, Dec 7): it opens on its conversation and the
+  // first request names it (the app server; UNNAMED in lib/api.ts). "Rename" on its row works as always.
   const [adding, setAdding] = createSignal(false)
+  const [addProblem, setAddProblem] = createSignal<Problem | null>(null)
+  const makeProject = async () => {
+    if (adding()) return
+    setAdding(true)
+    setAddProblem(null)
+    try {
+      const r = await desk.newProject()
+      location.assign(`/?w=${encodeURIComponent(r.slug)}#/`)
+    } catch (err) {
+      setAddProblem(problemOf(err, 'The project could not be made. Nothing was added.'))
+      setAdding(false)
+    }
+  }
   let nav: HTMLElement | undefined
   let opener: Element | null = null
 
@@ -120,13 +137,18 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
         <div class="rail-head">
           <p class="rail-section">Projects</p>
           <Show when={props.me.person.admin}>
-            <button type="button" class="rail-add" aria-label="New project" title="New project" aria-expanded={adding()} onClick={() => setAdding(!adding())}>
+            <button type="button" class="rail-add" aria-label="New project" title="New project" disabled={adding()} onClick={makeProject}>
               <Icon name="plus" size={16} />
             </button>
           </Show>
         </div>
-        <Show when={adding()}>
-          <NewProject />
+        <Show when={adding() || addProblem()}>
+          <div class="rail-new">
+            <Show when={adding()}>
+              <p class="rail-words" role="status">Making a new project. This takes up to a minute.</p>
+            </Show>
+            <Show when={addProblem()}>{(p) => <p class="rail-words rail-problem" role="alert">{p().text}</p>}</Show>
+          </div>
         </Show>
         <ul class="rail-list">
           <For each={props.me.workspaces}>
@@ -144,20 +166,10 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
                 </div>
                 <Show when={more() === w.slug}>
                   <div class="rail-panel">
-                    <Show when={onOf(w.slug)} fallback={<p class="rail-words">This project is off. It turns on when you open it.</p>}>
-                      {(o) => (
-                        <>
-                          <p class="rail-words">
-                            <strong>{o().working ? 'On, and Ola is working.' : 'On.'}</strong> {o().working ? 'Turning it off stops that work. ' : ''}
-                            Your files stay, and it turns on again when you open it.
-                          </p>
-                          <Show when={w.role !== 'viewer'} fallback={<p class="rail-words">You can read this project, so only its owner can turn it off.</p>}>
-                            <button type="button" class="ghost-button small" disabled={!!busy()} onClick={() => void turnOff(w.slug)}>
-                              {busy() === 'off' ? 'Turning off…' : 'Turn off'}
-                            </button>
-                          </Show>
-                        </>
-                      )}
+                    <Show when={onOf(w.slug) && w.role !== 'viewer'}>
+                      <button type="button" class="ghost-button small" disabled={!!busy()} onClick={() => void turnOff(w.slug)}>
+                        {busy() === 'off' ? 'Turning off…' : 'Turn off'}
+                      </button>
                     </Show>
                     <Show when={w.role === 'owner'}>
                       <form class="rail-rename" onSubmit={(e) => void rename(e, w.slug)}>
@@ -198,11 +210,6 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
         <Show when={!props.me.workspaces.length}>
           <p class="rail-words rail-none">No project yet.</p>
         </Show>
-        <Show when={props.on()?.on.length}>
-          <p class="rail-words rail-count">
-            {props.on()!.on.length === 1 ? '1 of yours is on' : `${props.on()!.on.length} of yours are on`}. Ola runs up to {props.on()!.capacity} projects at a time, for everyone together.
-          </p>
-        </Show>
         <div class="rail-foot">
           <Show when={props.inProject}>
             <a class="rail-item" href="#/settings" aria-current={props.route === 'settings' ? 'page' : undefined} onClick={closeRail}>
@@ -237,125 +244,68 @@ export function Rail(props: RailProps & { pinned?: boolean; current?: string | n
   )
 }
 
-/** "+" by Projects (admins only; the app server answers anyone else 404): a name, then it opens. */
-function NewProject() {
-  const [name, setName] = createSignal('')
+/**
+ * Left of the project's name: a filled orange dot while its computer is on, a hollow one while it is
+ * off (Bart, Dec 9: "just show either an ORANGE dot (virtual machine is up) or a light stroke hollow
+ * dot (virtual machine is off), and the user can tap or click on that to flip that state (throw a
+ * modal to avoid fat-finger mistakes)"). A reader sees the dot and it does nothing. Rename and Delete
+ * stay on the project's row in the column.
+ */
+export function PowerDot(props: { on: boolean; working: boolean; mayChange: boolean; onTurnOff: () => Promise<void>; onTurnOn: () => Promise<void> }) {
+  const [asking, setAsking] = createSignal(false)
   const [busy, setBusy] = createSignal(false)
   const [problem, setProblem] = createSignal<Problem | null>(null)
-  const make = async (e: Event) => {
-    e.preventDefault()
-    if (!name().trim() || busy()) return
+  // What the dialog asks is fixed when it opens, so it does not change under the person's finger.
+  const [turning, setTurning] = createSignal<'on' | 'off'>('off')
+  let dialog: HTMLDialogElement | undefined
+  createEffect(() => {
+    if (!dialog) return
+    if (asking() && !dialog.open) dialog.showModal()
+    else if (!asking() && dialog.open) dialog.close()
+  })
+  const ask = () => {
+    setTurning(props.on ? 'off' : 'on')
+    setProblem(null)
+    setAsking(true)
+  }
+  const yes = async () => {
+    if (busy()) return
     setBusy(true)
     setProblem(null)
     try {
-      const r = await desk.newProject(name().trim())
-      location.assign(`/?w=${encodeURIComponent(r.slug)}#/`)
-    } catch (err) {
-      setProblem(problemOf(err, 'The project could not be made. Nothing was added.'))
-      setBusy(false)
-    }
-  }
-  return (
-    <form class="rail-new" onSubmit={make} aria-label="New project">
-      <label class="sr-only" for="new-project-name">
-        The project's name
-      </label>
-      <input id="new-project-name" ref={(el) => queueMicrotask(() => el.focus())} type="text" maxlength={80} autocomplete="off" placeholder="The project's name" value={name()} disabled={busy()} onInput={(e) => setName(e.currentTarget.value)} />
-      <button type="submit" class="primary-button small" disabled={busy() || !name().trim()}>
-        {busy() ? 'Making it…' : 'Make the project'}
-      </button>
-      <p class="rail-words" role={busy() ? 'status' : undefined}>
-        {busy() ? 'Making the project. This takes up to a minute.' : 'It starts empty, with its own files and its own sealed computer. You are its owner.'}
-      </p>
-      <Show when={problem()}>{(p) => <p class="rail-words rail-problem" role="alert">{p().text}</p>}</Show>
-    </form>
-  )
-}
-
-/**
- * By the project's name: its computer, "On" with a dot that breathes or "Off" in gray. Pressed, it says
- * what that means and turns it off or on. Off is the usual state of a project just opened: it turns on
- * by itself with the first request (Bart, Dec 4).
- */
-export function PowerPill(props: { on?: OnEntry; off: boolean; waking: boolean; canTurnOff: boolean; onTurnOff: () => Promise<void>; onTurnOn: () => Promise<void> }) {
-  const [open, setOpen] = createSignal(false)
-  const [busy, setBusy] = createSignal(false)
-  const [problem, setProblem] = createSignal<string | null>(null)
-  let root: HTMLDivElement | undefined
-  const outside = (e: MouseEvent) => open() && root && !root.contains(e.target as Node) && setOpen(false)
-  const onKey = (e: KeyboardEvent) => {
-    if (e.key !== 'Escape' || !open()) return
-    e.stopImmediatePropagation()
-    setOpen(false)
-    root?.querySelector<HTMLElement>('.power-pill')?.focus()
-  }
-  document.addEventListener('click', outside)
-  window.addEventListener('keydown', onKey, true)
-  onCleanup(() => (document.removeEventListener('click', outside), window.removeEventListener('keydown', onKey, true)))
-  const act = async (f: () => Promise<void>) => {
-    setBusy(true)
-    setProblem(null)
-    try {
-      await f()
-      setOpen(false)
+      await (turning() === 'off' ? props.onTurnOff() : props.onTurnOn())
+      setAsking(false)
     } catch (e) {
-      setProblem(problemOf(e, 'Ola’s computer did not answer. Try again in a moment.').text)
+      setProblem(problemOf(e, turning() === 'off' ? 'Ola’s computer could not turn this project off just now. Try again in a moment.' : 'Ola’s computer could not start your project just now. Nothing was changed. Try again in a minute.'))
     } finally {
       setBusy(false)
     }
   }
-  const isOff = () => props.off || props.waking
-  const working = () => !isOff() && !!props.on?.working
+  const label = () => (props.on ? 'Computer on' : 'Computer off')
+  const dot = () => <span class="power-dot" classList={{ on: props.on, working: props.on && props.working }} aria-hidden="true" />
   return (
-    <Show when={props.on || isOff()}>
-      <div class="power" ref={root}>
-        <button
-          type="button"
-          class="power-pill"
-          classList={{ off: isOff() }}
-          aria-haspopup="dialog"
-          aria-expanded={open()}
-          aria-label={props.waking ? 'This project’s computer is turning on' : isOff() ? 'This project’s computer is off' : working() ? 'This project is on, Ola is working' : 'This project is on'}
-          onClick={() => setOpen(!open())}
-        >
-          <span class="on-dot" classList={{ working: working(), off: props.off && !props.waking }} aria-hidden="true" />
-          <span class="power-word">{props.waking ? 'Turning on' : props.off ? 'Off' : 'On'}</span>
+    <>
+      <Show when={props.mayChange} fallback={<span class="power-button still" role="img" aria-label={label()}>{dot()}</span>}>
+        <button type="button" class="power-button" aria-label={label()} aria-haspopup="dialog" onClick={ask}>
+          {dot()}
         </button>
-        <Show when={open()}>
-          <div class="power-pop" role="dialog" aria-label="This project’s computer">
-            <Show
-              when={!isOff()}
-              fallback={
-                <>
-                  <p class="power-title">{props.waking ? 'This project’s computer is turning on' : 'This project’s computer is off'}</p>
-                  <p class="power-words">Your files and the conversation are here to read. It turns on by itself when you send a request or open a file.</p>
-                  <Show when={!props.waking}>
-                    <button type="button" class="ghost-button small" disabled={busy()} onClick={() => void act(props.onTurnOn)}>
-                      {busy() ? 'Turning on…' : 'Turn on now'}
-                    </button>
-                  </Show>
-                </>
-              }
-            >
-              <p class="power-title">This project’s computer is on</p>
-              <p class="power-words">
-                {working() ? 'Ola is working in it now. Turning it off stops that work. ' : ''}
-                Off, it frees a place for someone else. Your files and the conversation stay, and it turns on again with your next request.
-              </p>
-              <Show when={props.canTurnOff} fallback={<p class="power-words">You can read this project, so only its owner can turn it off.</p>}>
-                <button type="button" class="ghost-button small" disabled={busy()} onClick={() => void act(props.onTurnOff)}>
-                  {busy() ? 'Turning off…' : 'Turn off'}
-                </button>
-              </Show>
-            </Show>
-            <Show when={problem()}>
-              <p class="power-words rail-problem" role="alert">
-                {problem()}
-              </p>
-            </Show>
+      </Show>
+      <dialog ref={dialog} class="sheet confirm power-sheet" aria-labelledby="power-title" onClose={() => !busy() && setAsking(false)} onCancel={(e) => busy() && e.preventDefault()}>
+        <div class="sheet-inner">
+          <h2 id="power-title" class="sheet-title">
+            {turning() === 'off' ? 'Turn off this project’s computer?' : 'Turn on this project’s computer?'}
+          </h2>
+          <Show when={problem()}>{(p) => <p class="sheet-lede" role="alert">{p().text}</p>}</Show>
+          <div class="sheet-actions">
+            <button type="button" class="primary-button" disabled={busy()} onClick={() => void yes()}>
+              {busy() ? (turning() === 'off' ? 'Turning off…' : 'Turning on…') : turning() === 'off' ? 'Turn Off' : 'Turn On'}
+            </button>
+            <button type="button" class="ghost-button on-paper" disabled={busy()} onClick={() => setAsking(false)}>
+              Cancel
+            </button>
           </div>
-        </Show>
-      </div>
-    </Show>
+        </div>
+      </dialog>
+    </>
   )
 }

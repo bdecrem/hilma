@@ -1,0 +1,354 @@
+{
+ "name": "forward-argentina-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer_2023": "Convictions do not affect citizenship status",
+   "answer_2026": "Convictions do not affect citizenship status",
+   "implementation_2023": "Effectively Always",
+   "implementation_2026": "Effectively Always",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "implementation_then_now": "No practice evidence was opened. The MRD's starting implementation rating (Effectively Always) is preserved on both dates; this is unverified.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 346 version history read on the argentina.gob.ar consolidated portal (art. 2 replaced by art. 37 of Decreto 366/2025). The pre-2025 text of art. 2 was reconstructed from the amending acts and news coverage (DNU 70/2017, DNU 138/2021, DNU 366/2025); the pre-2025 full text could not be read in its own consolidated source. No practice sources were opened for this question.",
+   "sources_opened": [
+    {
+     "title": "Ley 346, TEXTO ACTUALIZADO, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025, TEXTO ORIGINAL, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Palabras del Derecho, inconstitucionalidad DNU 366/2025 (Mondragón Herrera), 28-08-2025",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/6196/La-justicia-declaro-la-inconstitucionalidad-del-DNU-366/2025-que-modifica-la-normativa-migratoria"
+    },
+    {
+     "title": "Palabras del Derecho, DNU 366/2025, Juzgado Federal de Esquel, 26-08-2026",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/6940/Declaran-inconstitucional-el-DNU-que-modifico-los-requisitos-para-obtener-la-ciudadania-argentina%EF%BF%BD"
+    }
+   ],
+   "confidence": "low",
+   "notes": "The starting answer holds. Neither Ley 346 (1869, as amended by DNU 366/2025 in 2025-05-29) nor Ley 25.871 (as amended in 2025-05-29) provides for loss of citizenship on grounds of conviction; the 2025 decree only touched the naturalization procedure and residency-cancellation regime. One court ruling (Juzgado Federal n°1 de Paraná, CNE 9345/2025 'Mondragón Herrera', ~2025-08-28) invalidated Título III (citizenship changes) of DNU 366/2025 for that case only, restricted effects. Post-cutoff rulings (Esquel 2026; Cámara Civil y Comercial Federal Sala III, CNE 17.978/2025/CA1, 18-06-2026) are not reflected in the 2026-01-01 answer. The starting MRD implementation rating (Effectively Always) is carried over unverified.",
+   "provisions": [
+    {
+     "instrument": "Ley de Ciudadanía N° 346",
+     "article": "Whole act (arts. 3, 4, 5, 11 repealed; art. 2 and 6 replaced)",
+     "enacted": "1869-10-01",
+     "history_read": "version_history",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley de Migraciones N° 25.871",
+     "article": "Arts. 6-8, 20, 22, 25, 29, 34, 35, 37, 53, 81, 84, 110 (substituted/repealed by DNU 366/2025)",
+     "enacted": "2003",
+     "history_read": "current_text_only",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "arts. 43 (Ley 346 arts. 3, 4, 5, 11 repealed); art. 2 of Ley 346 replaced (Art. 37); art. 6 of Ley 346 replaced; arts. 6 bis, 6 ter, 6 quáter of Ley 346 added",
+     "kind": "amended",
+     "what_changed": "DNU 366/2025 replaced Ley 346 (art. 2 naturalization; art. 6 granting by DNM; arts. 3, 4, 5, 11 repealed; arts. 6 bis-quáter added for a citizenship-by-investment agency) and amended Ley 25.871. No provision repeals/amends on loss of citizenship for convictions.",
+     "passage": "ARTÍCULO 43.- Deróganse los artículos 3°, 4°, 5° y 11 de la Ley de Ciudadanía N° 346 y sus modificaciones.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "date": "2025-08-28",
+     "instrument": "Juzgado Federal n°1 de Paraná (fallo CNE 9345/2025, 'Mondragón Herrera')",
+     "article": "Título III of DNU 366/2025 (citizenship changes)",
+     "kind": "ruling",
+     "what_changed": "Court invalidated Título III of DNU 366/2025 (citizenship changes) with effects restricted to the individual case; the law remains in force generally.",
+     "passage": "La resolución dispuso la invalidez integral del Título III del mencionado decreto, con efectos restringidos al caso particular sometido a decisión.",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/6196/La-justicia-declaro-la-inconstitucionalidad-del-DNU-366/2025-que-modifica-la-normativa-migratoria"
+    }
+   ],
+   "practice_sources": [],
+   "starting_answer_concern": "The starting implementation rating (Effectively Always) is unverified by any practice evidence; kept as the carry-over rating, not an independent judgment."
+  },
+  "q65": {
+   "question_id": 65,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "implementation_then_now": "2023 and 2026: no practice evidence was opened. 2023: MRD rating (Usually; Effectively Always) preserved. 2026: dropped somewhat for the rollout difficulties and court challenges noted in the CNE ruling of 2026; carried at 'Sometimes; Usually' with low confidence.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "Ley 346 art. 2 (2023) reconstructed from the amending acts (DNU 70/2017, DNU 138/2021, DNU 366/2025); the pre-2025 version could not be read directly (the consolidated portal shows only today's text). The post-2025 text (art. 2) was read directly. No practice sources were opened for the rating.",
+   "sources_opened": [
+    {
+     "title": "Ley 346, TEXTO ACTUALIZADO, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025, TEXTO ORIGINAL, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Decreto 524/2025, TEXTO ORIGINAL, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-524-2025-415710/texto"
+    },
+    {
+     "title": "Palabras del Derecho - Cámara Civil y Comercial Federal Sala III ruling (18-06-2026)",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/6830/Declararon-la-inconstitucionalidad-de-los-articulos-del-DNU-que-trasladaron-a-Migraciones-el-tramite-de-ciudadania-"
+    }
+   ],
+   "confidence": "low",
+   "notes": "Answer unchanged in substance (Yes) but the instrument is marked 'not the same': 2026 law is a 2-year LEGAL residence + investment-based naturalization (Ley 346 arts. 2, 2 bis, 6) replacing the 2023 judicial-petition model for 2-year residence. DNU 366/2025 (2025-05-29) repealed arts. 3, 4, 5, 11 of Ley 346; art. 2 requires 2 years continuous legal residence with no exits (inciso 1) or a 'relevante' investment (inciso 2, via Decreto 524/2025). A court (Juzgado Federal n°1 de Paraná, ~2025-08-28, restricted effects) invalidated Título III of the decree for that case.",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 20",
+     "article": "Art. 20",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Ciudadanía N° 346",
+     "article": "Art. 2 (inciso 1 and 2)",
+     "enacted": "1869-10-01",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Art. 2 of Ley 346 (sustituido), Art. 2 bis of Ley 346 (incorporado), Arts. 3-4-5-11 of Ley 346 (derogados)",
+     "kind": "amended",
+     "what_changed": "Art. 2 of Ley 346 replaced: 2-year continuous LEGAL residence (no exits) OR 'relevante' investment (any period of residence). Art. 2 bis added (ME determines investment). Arts. 3, 4, 5, 11 repealed.",
+     "passage": "ARTÍCULO 37.- Sustitúyese el artículo 2° de la Ley de Ciudadanía N° 346 y sus modificaciones por el siguiente: «ARTÍCULO 2°.- Son ciudadanos por naturalización: 1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud y manifiesten su voluntad de serlo ante la DIRECCIÓN NACIONAL DE MIGRACIONES...»",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "date": "2025-07-31",
+     "instrument": "Decreto 524/2025",
+     "article": "Arts. 1-7",
+     "kind": "new_instrument",
+     "what_changed": "New citizenship-by-investment procedure: Agencia assesses requests; Informe to DNM; DNM resolves in 30 business days.",
+     "passage": "ARTÍCULO 3°.- En caso de que la AGENCIA ... estime que la inversión cumple con los requisitos ... solicitará al MINISTERIO DE SEGURIDAD NACIONAL, a la UNIDAD DE INFORMACIÓN FINANCIERA...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-524-2025-415710/texto"
+    }
+   ],
+   "practice_sources": [
+    {
+     "title": "Palabras del Derecho - Cámara Civil y Comercial Federal Sala III ruling on the DNU 366/2025 citizenship changes (18-06-2026)",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/6830/Declararon-la-inconstitucionalidad-de-los-articulos-del-DNU-que-trasladaron-a-Migraciones-el-tramite-de-ciudadania-",
+     "year": 2026,
+     "shows": "practice",
+     "groups": [
+      "regular_migrants"
+     ],
+     "period": "2023_2026"
+    }
+   ],
+   "starting_answer_concern": "The starting implementation rating is carried over without independent practice evidence for either date; the post-2025 citizenship-by-investment pathway (new in 2025) is not reflected in the starting answer, which cites only constitutional art. 20 and Ley 346 art. 2 as the pathway."
+  },
+  "q67": {
+   "question_id": 67,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "implementation_then_now": "2023: MRD rating preserved, unverified. 2026: narrower track (legal residency only) and slow DNM rollout; rating dropped, low confidence.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "As for q65. No source directly addresses humanitarian migrants (refugees/asylum seekers or Ley 26.165 applicants) obtaining citizenship; the 2-year regime applies to all migrants, not a humanitarian-specific track.",
+   "sources_opened": [
+    {
+     "title": "Ley 346, TEXTO ACTUALIZADO, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025, TEXTO ORIGINAL, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Palabras del Derecho - Juzgado Federal de Esquel ruling (2026)",
+     "url": "https://www.palabrasdelderecho.com.ar/articulo/6940/Declaran-inconstitucional-el-DNU-que-modifico-los-requisitos-para-obtener-la-ciudadania-argentina%EF%BF%BD"
+    }
+   ],
+   "confidence": "low",
+   "notes": "Answer stays 'Yes' but the instrument changed: 2026 requires continuous legal residency with no exits (Ley 346 art. 2, inciso 1) and naturalizes via DNM, replacing the 2023 judicial model. Humanitarian-migrant-specific pathway (Ley 26.165) is not itself an instrument; the starting answer relied on constitutional art. 20 and Ley 346 art. 2, which remains the hook. Precarious-residency periods no longer count, affecting humanitarian/asylum-period applicants.",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 20",
+     "article": "Art. 20",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Ciudadanía N° 346",
+     "article": "Art. 2",
+     "enacted": "1869-10-01",
+     "history_read": "version_history",
+     "status": "amended"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Art. 2 of Ley 346 (sustituido)",
+     "kind": "amended",
+     "what_changed": "2-year residence must be continuous, legal, without exits; administered by DNM instead of federal courts; investment-based alternative added (inciso 2).",
+     "passage": "1°. Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud...",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    }
+   ],
+   "practice_sources": [],
+   "starting_answer_concern": "The starting answer treats the 2023 automatic 2-year pathway as available to humanitarian migrants; the 2026 text narrows this (legal, no-exit residence) and the MRD starting answer pre-dates the change. No humanitarian-migrant-specific source was opened; rating is unverified."
+  },
+  "q69": {
+   "question_id": 69,
+   "answer_2023": "Yes",
+   "answer_2026": "Yes",
+   "implementation_2023": "Usually; Effectively Always",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 but they are not the same",
+   "implementation_then_now": "2023: MRD rating preserved (no practice evidence opened). 2026: spouse track eliminated; children automatic unchanged; DNM rollout slow/contested; rating dropped to 'Sometimes; Usually' with low confidence.",
+   "past_versions": "reconstructed_from_amending_acts",
+   "sourcing_note": "The pre-2025 art. 2 (spouse shorter period, sub-point 7) could not be read directly; it was reconstructed from the MRD's starting citation and DNU 70/2017 / DNU 138/2021 history. Art. 12 (children) was read directly and unchanged. No practice sources opened.",
+   "sources_opened": [
+    {
+     "title": "Ley 346, TEXTO ACTUALIZADO, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "title": "Decreto DNU 366/2025, TEXTO ORIGINAL, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    },
+    {
+     "title": "Ley 346 normas-modifican, Argentina.gob.ar",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican"
+    }
+   ],
+   "confidence": "low",
+   "notes": "Children automatic citizenship pathway (art. 12) unchanged in 2025. The spouse pathway (shorter period) was repealed/replaced by DNU 366/2025; post-2025 spouses rely on the 2-year legal-residence track. 2026 answer: still 'Yes' because the right exists (children automatic; 2-year track; spouse via general track) but the instrument is not the same.",
+   "provisions": [
+    {
+     "instrument": "Constitución Nacional, Art. 20",
+     "article": "Art. 20",
+     "enacted": "1994",
+     "history_read": "current_text_only",
+     "status": "unchanged"
+    },
+    {
+     "instrument": "Ley de Ciudadanía N° 346",
+     "article": "Art. 2 (inciso 2, sub-point 7 pre-2025)",
+     "enacted": "1869-10-01",
+     "history_read": "amending_acts",
+     "status": "amended"
+    },
+    {
+     "instrument": "Ley de Ciudadanía N° 346",
+     "article": "Art. 12 (children of Argentine natives)",
+     "enacted": "1869-10-01",
+     "history_read": "version_history",
+     "status": "unchanged"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-29",
+     "instrument": "Decreto de Necesidad y Urgencia N° 366/2025",
+     "article": "Art. 2 of Ley 346 (sustituido); Arts. 3, 4, 5, 11 of Ley 346 (derogados)",
+     "kind": "amended",
+     "what_changed": "Art. 2 of Ley 346 replaced: 2-year legal residence only (no exits) for all applicants, plus an investment-based track for any period of residence; the pre-2025 shorter-period track for spouses (and other special cases) was removed. Art. 12 (children automatic) unchanged.",
+     "passage": "ARTÍCULO 37.- Sustitúyese el artículo 2° de la Ley de Ciudadanía N° 346 ... 2°. Los extranjeros que acrediten ante la DIRECCIÓN NACIONAL DE MIGRACIONES, cualquiera sea el tiempo de su residencia, haber realizado una inversión relevante en el país.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto"
+    }
+   ],
+   "practice_sources": [],
+   "starting_answer_concern": "The starting answer cited only the constitutional art. 20 and the (now-repealed) shorter-period spouse track of art. 2; the post-2025 framework is materially different (2-year legal residence only, no exits, plus investment-based pathway, plus DNM as granting authority). The children (art. 12) pathway remains the only unqualified family-migrant-specific benefit."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 24,
+  "searches": 11,
+  "reads": 13,
+  "out_tokens": 21507,
+  "peak_context": 47514,
+  "nudges": 0,
+  "rejected": 1,
+  "trims": 0,
+  "error": null,
+  "effort": "medium",
+  "seconds": 379
+ },
+ "opened": [
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "Ley de Ciudadanía|Ciudadanía N° 346|ARTÍCULO 3|ARTÍCULO 4|ARTÍCULO 5|ARTÍCULO 6|ARTÍCULO 7|ARTÍCULO 8|ARTÍCULO 9|ARTÍCULO 10|ARTÍCULO 11|ARTÍCULO 42|ARTÍCULO 43|ARTÍCULO 44"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 39 | ARTÍCULO 40 | ARTÍCULO 41 | ARTÍCULO 42 | ARTÍCULO 43 | ARTÍCULO 44 | ARTÍCULO 45"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 33 | ARTÍCULO 34 | ARTÍCULO 35 | ARTÍCULO 36 | ARTÍCULO 37"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-366-2025-413297/texto",
+   "find": "ARTÍCULO 34.- | ARTÍCULO 35.- | ARTÍCULO 36.- | ARTÍCULO 37.-"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion",
+   "find": "Artículo 2 | Artículo 3 | Artículo 11 | Artículo 12 | Artículo 13"
+  },
+  {
+   "url": "https://landwise-production.s3.amazonaws.com/2022/03/Argentina_Citizenship-Law-346_2004_SPANISH-1.pdf",
+   "find": "Artículo 2 | Artículo 3 | Artículo 4 | Artículo 5 | Artículo 11"
+  },
+  {
+   "url": "https://www.electoral.gob.ar/nuevo_legislacion/pdf/Ley%20346%20v2.pdf",
+   "find": "Artículo 2 | Artículo 3 | Artículo 4 | Artículo 5 | Artículo 11"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/normas-modifican",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-524-2025-413011/actualizacion",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-524-2025-415710/texto",
+   "find": null
+  },
+  {
+   "url": "https://www.palabrasdelderecho.com.ar/articulo/6830/Declararon-la-inconstitucionalidad-de-los-articulos-del-DNU-que-trasladaron-a-Migraciones-el-tramite-de-ciudadania-",
+   "find": null
+  },
+  {
+   "url": "https://www.palabrasdelderecho.com.ar/articulo/6940/Declaran-inconstitucional-el-DNU-que-modifico-los-requisitos-para-obtener-la-ciudadania-argentina%EF%BF%BD",
+   "find": null
+  },
+  {
+   "url": "https://www.palabrasdelderecho.com.ar/articulo/6196/La-justicia-declaro-la-inconstitucionalidad-del-DNU-366/2025-que-modifica-la-normativa-migratoria",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 346 nacionalidad argentina texto actualizado infoleg",
+  "DNU 366/2025 Argentina Ley 25.871 modificaciones migraciones",
+  "DNU 366/2025 modificaciones Ley 346 ciudadanía argentina artículo",
+  "\"Ley 346\" \"artículo 11\" naturalización ciudadanos españoles prueba de nacionalidad Argentina",
+  "\"Ley 346\" \"inciso 2\" naturalización \"mayor de\" extranjeros \"tiempo\" residencia 2023 Argentina Carta de Ciudadanía",
+  "Decreto 138/2021 Ley 346 artículo 2 ciudadanía Argentina",
+  "Decreto 524/2025 Argentina ciudadanía inversión relevante",
+  "\"Ley 346\" \"inciso 2\" \"cualquiera sea el tiempo\" naturalización \"cónyuge\" requisitos",
+  "Argentina naturalización carta de ciudadanía 2024 2025 Ministerio de Migraciones estadísticas",
+  "DNU 366/2025 Argentina derogación Congreso decisión judicial ciudadanía inversión",
+  "Otranto inconstitucionalidad DNU 366/2025 ciudadanía Juzgado Federal Esquel 2025 entrada en vigencia apelación"
+ ]
+}

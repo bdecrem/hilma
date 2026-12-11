@@ -1,0 +1,122 @@
+{
+ "name": "forward-chile-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer_2026": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2026-06-02",
+     "instrument": "Ley N° 21.816 (D.O. 02.06.2026), amending Ley N° 21.325 de Migración y Extranjería",
+     "article": "Art. 88, new numeral 6",
+     "kind": "amended",
+     "what_changed": "Adds a mandatory ground for rejecting residence applications: being listed in the Registro de Pasajeros Infractores under Ley 18.287. It entered into force after 1 January 2026, so it does not count for either date. It moves the law further towards the 'any offence' option, not away from it.",
+     "relied_on": [
+      "E1",
+      "P4"
+     ]
+    }
+   ],
+   "reason": "P7, the version in force from 01-APR-2025 to 01-JUN-2026, shows Arts. 88-90 of Ley 21.325 with no amendment notes. Art. 89 reads: 'Se revocarán las residencias o permanencias de quienes: 1. Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32...' Art. 90 reads: 'Podrán revocarse... 1. ... artículo 33 ... 4. No paguen las multas por infracciones graves impuestas por el Servicio.' In the current text (P4), the only annotated change to these articles is Ley 21.816's numeral 6 of Art. 88, dated 02.06.2026. The version table in P4 lists amending laws 21.590, 21.589, 21.610 and 21.655 (2023-2024) and a further change on 01-APR-2025, but none of them is noted inside Arts. 88-90. So the starting answer stands for both dates. A possible concern, separate from the change: Art. 32 targets serious offences, so 'only major convictions' could be argued. Art. 33 was not read, so I keep the starting answer.",
+   "packet": "enough",
+   "missing": "The 1 January 2023 text (Texto Original 12-FEB-2022) was not opened directly; the absence of amendment notes in the 2025 and current texts stands in for it. Arts. 32-33 (the convictions grounds incorporated by reference) were not read in full, nor were their amendment notes.",
+   "confidence": "medium"
+  },
+  "q49": {
+   "question_id": 49,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655 (D.O. 20.02.2024), amending Ley N° 20.430 and Ley N° 21.325",
+     "article": "Ley 20.430 Arts. 2 (new final paragraph), 3 (new final paragraph), 6, 26, new 28 bis",
+     "kind": "amended",
+     "what_changed": "Adds an initial admissibility stage, a 7-business-day filing deadline, a 'direct arrival' (60-day transit) condition for recognition, and a rule that a refugee is someone the authority has recognised. Art. 4 (No Devolución), including its torture/CIDT paragraph, carries no amendment note in the 2024 version. The ban stays limited to applicants and refugees, so the answer is unchanged.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "P8 shows Art. 4 of Ley 20.430 in the version in force from 20-FEB-2024, with no amendment note: protection 'comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde ... existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes'. It applies only to 'un solicitante de la condición de refugiado o refugiado'. No general immigration-law ban for other migrants was shown, so the starting 'No' carries to 2026. A possible concern, separate from the change: Art. 4 also covers asylum seekers, not only recognised refugees as the MRD citation says, so a 'Yes' could be argued. A disagreement with the first coder is not a change, though.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  },
+  "q51": {
+   "question_id": 51,
+   "answer_2026": "Yes",
+   "implementation_2026": "Sometimes; Usually",
+   "change_2023_2026": "There have been right protections both in 2023 and 2026 and neither the right protection nor the implementation level of these protections has changed",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655 (D.O. 20.02.2024)",
+     "article": "Ley 20.430 Arts. 2 (final paragraph), 3 (final paragraph), 26 (filing deadline, duty to leave on rejection), 28 bis",
+     "kind": "amended",
+     "what_changed": "Before: Art. 4 non-refoulement for applicants and refugees, with no filing deadline or admissibility stage. After: Art. 4 unchanged, and Art. 3 still lists 'no devolución, incluida la prohibición de rechazo en frontera'. But recognition under Art. 2 nos. 1-2 now requires direct arrival, applications must be filed within 7 business days, and rejected applicants 'deberá hacer abandono voluntario'. This narrows who reaches the protection but leaves the ban itself in place.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "Art. 4 of Ley 20.430 (P8, version from 2024-02-20, no amendment note) still says: 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren'. Art. 2(1) keeps the Convention grounds. Ley 21.655 narrows who is recognised and who can apply (direct arrival, 7-day deadline, admissibility) but does not amend the ban, so 'Yes' holds on both dates. On implementation, the starting rating 'Usually; Rarely' is not two neighbouring levels and cannot be carried into the scale. P11 (Cociña-Cholaky et al. 2025) shows more than 10,000 reconducciones of irregular border entrants from 2022 to January 2024. It is about irregular entrants, not asylum screening, and shows no documented shift within the window. I therefore record no change in implementation and rate 2026 'Sometimes; Usually' with low confidence.",
+   "packet": "thin",
+   "missing": "The full text of the new Art. 28 bis (admissibility stage) and the 2024 amendment to reconducción in Ley 21.325 (Art. 131). Practice evidence on asylum seekers at the border for 2022-2025: UNHCR, the INDH, the UN CAT/CMW concluding observations, and the SJM monitoring report (P9, which could not be read).",
+   "confidence": "low"
+  },
+  "q53": {
+   "question_id": 53,
+   "answer_2026": "No",
+   "implementation_2026": "Does Not Apply",
+   "change_2023_2026": "There have been no right protections neither in 2023 nor in 2026",
+   "events": [
+    {
+     "date": "2024-02-20",
+     "instrument": "Ley N° 21.655 (D.O. 20.02.2024)",
+     "article": "Ley 20.430 Art. 2 (new final paragraph)",
+     "kind": "amended",
+     "what_changed": "Recognition under Art. 2 nos. 1 and 2 (including the Cartagena-type criterion of massive human-rights violations) is now limited to people who 'lleguen directamente', meaning a third-country stay of at most 60 days. Art. 4 is untouched, and protection outside the refugee framework remains absent, so the answer stays 'No'.",
+     "relied_on": [
+      "E1",
+      "P6",
+      "P8"
+     ]
+    }
+   ],
+   "reason": "Art. 4 of Ley 20.430 (P8, no amendment note) extends non-refoulement to danger to 'la seguridad de la persona', taking into account 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos'. It does so only for 'un solicitante de la condición de refugiado o refugiado'. Ley 21.655 restricted recognition under Art. 2 but added no broader ban, so the starting 'No' (no protection for migrants generally) holds on both dates.",
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium"
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 55,
+  "out_tokens": 6041,
+  "tokens": {
+   "input": 1223,
+   "output": 6041,
+   "cache_read": 45588,
+   "cache_write": 51413
+  },
+  "cost_usd": 0.5367
+ },
+ "opened": [],
+ "searches": []
+}
