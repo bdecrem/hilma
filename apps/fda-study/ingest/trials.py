@@ -15,6 +15,13 @@ again = '--again' in args
 db = connect()
 
 
+# the salt or the form at the end of an ingredient's name ("defibrotide sodium", "lifitegrast ophthalmic solution"):
+# trials name the drug without it
+SALT = re.compile(r'(\s+(sodium|disodium|trisodium|potassium|calcium|magnesium|hydrochloride|dihydrochloride|hydrobromide|mesylate|'
+                  r'tosylate|maleate|fumarate|hemifumarate|succinate|tartrate|acetate|phosphate|sulfate|citrate|besylate|'
+                  r'dimeglumine|meglumine|monohydrate|ophthalmic solution|injection|tablets?|capsules?))+$', re.I)
+
+
 def term(d):
     """The search for a drug: (ingredient) OR "Brand". A combination's parts are joined with AND; a biologic's
     four-letter suffix (-xvfs) is dropped, since trials were registered before it existed."""
@@ -22,8 +29,8 @@ def term(d):
     ing = (d['active_ingredient'] or '').strip()
     if ing:
         ing = re.sub(r'-[a-z]{4}\b', '', ing)
-        ing = re.sub(r'[()\[\],;:/]', ' ', ing)
-        pieces = [p.strip() for p in re.split(r'\s+and\s+|\s*\+\s*', ing) if p.strip()]
+        ing = re.sub(r'[()\[\];:/]', ' ', ing)
+        pieces = [SALT.sub('', p.strip()).strip() or p.strip() for p in re.split(r',\s*and\s+|,|\s+and\s+|\s*\+\s*', ing) if p.strip()]
         parts.append('(' + ' AND '.join(f'"{p}"' for p in pieces) + ')')
     name = re.sub(r'[()\[\],;:/]', ' ', d['name']).strip()
     parts.append(f'"{name}"')
