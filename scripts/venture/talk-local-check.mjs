@@ -5,15 +5,17 @@
 // question (macOS `say`, written to a file, nothing played aloud). Checks that the question is
 // transcribed, Claude's reply arrives and is spoken, and prints the delay from the end of the
 // question to the first sound of the reply. The session is marked "test".
-//   VENTURE_KEY=<key> node scripts/venture/talk-local-check.mjs <outDir> [base]   (default https://ola.cx)
+//   node scripts/venture/talk-local-check.mjs <outDir> [base]   (default https://ola.cx; the key from
+//   VENTURE_KEY, or apps/venture/private/KEY)
 import { execFileSync } from 'node:child_process'
-import { mkdirSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { chromium } from 'playwright'
 
 const out = path.resolve(process.argv[2] || 'talk-local-check')
 const base = process.argv[3] || 'https://ola.cx'
-const key = process.env.VENTURE_KEY
+const keyFile = new URL('../../apps/venture/private/KEY', import.meta.url)
+const key = process.env.VENTURE_KEY || (existsSync(keyFile) ? readFileSync(keyFile, 'utf8').trim() : '')
 if (!key) throw new Error('VENTURE_KEY is not set')
 mkdirSync(out, { recursive: true })
 
