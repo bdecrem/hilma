@@ -29,7 +29,7 @@ const mono = localFont({
   display: 'swap',
 });
 
-const DESCRIPTION = 'Learn piano with the band already playing. Blues or electronic, on Mac and iPhone.';
+const DESCRIPTION = 'Keyboard and piano lessons for adults, in blues and underground electronic. Mac and iPhone.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://takt.pizza'),
