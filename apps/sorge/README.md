@@ -7,8 +7,9 @@ in the Harz, on the old border between the two Germanys; renamed Hannelore the s
 renamed: the folder `apps/sorge`, the launchd jobs `sh.sorge.server` and `sh.tunn3l.sorge`, the data folder `~/sorge/`,
 `~/.sorge.env` and the `SORGE_*` variables, the tunnel `sorge.tunn3l.sh`, the cookie `sorge_session`, the databases.
 
-Jim is writing a book, and Bart and Jim are working together on one chapter of it: German reunification.
-Claude's part: help them build a library for the chapter.
+Jim is writing a book on US foreign policy at about five moments, one chapter each; Bart works with him on it. The
+first chapter is German reunification, the next PEPFAR (see "The whole book, by chapter"). Claude's part: help them
+build a library of primary sources, chapter by chapter.
 
 ## The app
 
@@ -41,7 +42,7 @@ of the Adaptation Almanac (`../almanac/`) with its own data, look and accounts.
 - **Live updates** by long-poll (`/api/chats/:id/events?after=…&wait=25`), because tunn3l holds a streamed response
   until it ends. Conversations and their events are in `app.db`.
 
-## The whole book, by chapter (decided 2026-12-11; not built yet)
+## The whole book, by chapter (decided 2026-12-11; built the same day)
 
 Jim's book is about US foreign policy at key moments between the fall of the Berlin Wall and about the end of
 the Obama years: about five moments, one chapter each. German reunification is one; the next is PEPFAR. The
@@ -56,11 +57,85 @@ Decided by Bart (by voice, Dec 11; the terminal conversation before it):
   fetch them, or a chapter Jim can create and cannot fill, is broken.
 - **No translation or English summaries for new chapters.** Bart does that separately and stays in control of it
   ("I don't think I wanna do any translation work for following chapters ... I sit in control of that").
-  `summarize.mjs` is not run on a new chapter unless he says so.
+- Jim just chats; the agent works out the chapter and labels the conversation. Approval before cost (below).
 
-Still open: whether Jim picks a chapter for a conversation or the agent works it out (proposed: he just chats,
-the agent searches everything and labels the conversation afterwards), and how a big collection runs in the
-app (proposed: a background job with progress).
+### How it works
+
+- **Tables.** `library.db`: `chapters` (id, title, description, position, translate, created_at, created_by);
+  `chapter_id` on `documents`, `offline_materials` and `repositories` (a repository's home chapter; it also shows
+  under any chapter it holds documents for); `leads` (per chapter; what was `public/leads.json` is `db/leads.json`,
+  seeded under German reunification). `app.db`: `chats.chapters` (a JSON array of chapter ids, set by the agent) and
+  `jobs` (one row per collection). `db/init.mjs` adds all of it to an existing database in place: when a
+  `chapter_id` column is new, every row already there becomes German reunification's; it can run any number of times.
+- **Translation per chapter.** `chapters.translate` is 1 only for German reunification. `summarize.mjs` and the
+  reader's English button (the document's `language` comes back only in such a chapter) work nowhere else. There is
+  no screen for it: Bart turns it on by hand (`UPDATE chapters SET translate = 1 WHERE id = '…'` on the mini).
+- **The chat agent's tools** (`lib/tools.mjs`), beside the read-only `sql`, `search` and `read_document`:
+  `create_chapter`, `save_leads`, `start_collection`, `list_collections`, `cancel_collection`,
+  `label_conversation`. They write through `lib/libwrite.mjs`, `lib/jobs.mjs` and `lib/store.mjs`, never by SQL. The
+  prompt (`lib/prompt.mjs`) has the book, the chapters from the database, the rule that it never proposes or ranks a
+  chapter or the argument, how collecting and approval work in words it says to Jim, and no translation for new chapters.
+- **A collection** (`lib/jobs.mjs`): waiting (for Bart) → queued → collecting → adding → done, or failed / cancelled.
+  At most two run at once. *Collecting*: a second Claude Code (Opus 5.5, same login) works in `~/sorge/jobs/<id>/`
+  with Bash, the file tools, WebSearch and WebFetch, under the brief `lib/collector-brief.md` (robots and crawl
+  delays, 3 s between requests, stop at 429/503 or a challenge, never invent, never translate or summarize, a
+  dated source note). The server gives it `job.json` (the request, its limit, the ids already in the chapter, the
+  repositories) and copies of three builders and sample manifest entries into `examples/`. It writes `files/`,
+  `status.json` (its count, shown as progress), `manifest.json` (repositories, documents, `more`, `not_got`) and
+  `source-note.md`. *Adding*: the server checks the manifest (ids, files inside the folder, sources), adds new
+  repositories, takes at most the approved number, and runs `ingest/ingest.mjs --clean` on it, so documents land one
+  by one and each download is deleted once in. At the end everything else in the folder goes; it keeps `job.json`, `manifest.json`, `approved.json` and the note.
+  A restart resumes: collecting starts again in the same folder, adding counts what is already in.
+- **The collector's confinement** (`lib/confine.mjs`): Bash runs in Claude Code's own sandbox (macOS seatbelt) with
+  `denyRead` on the whole home folder except the job folder, `allowWrite` only for the job folder, no unsandboxed
+  commands, `CLAUDE_CODE_OAUTH_TOKEN` removed from the commands' environment, network open; Read/Write/Edit/Glob/Grep
+  are refused outside the folder twice (`blockReads/WritesOutsideWorkingDirectories`, and a permission callback on
+  the real path); its environment holds PATH, HOME, LANG, TMPDIR and the login token only (no `SORGE_*`). If the
+  sandbox cannot start, nothing starts. `check/confine.mjs` proves it on the mini (2026-12-11: reading
+  `~/.sorge.env`, `~/.ssh` and `~/.claude.json` by shell, writing to `~` by shell, Read of `~/.sorge.env` and
+  Write to `~` all refused; writing inside the folder and reaching govinfo.gov worked).
+- **Approval before cost** (Bart's numbers, enforced in `lib/jobs.mjs`): up to 50 documents in one request starts at
+  once and may add at most 50. More than 50 waits; so does every request once the documents collected in the last 7
+  days (added by finished collections, plus what running and queued ones may still add) pass 250. A waiting request
+  texts Bart: who asks, the source, the chapter, the count, the cost at 40 cents a document in plan usage, "Reply yes
+  or no." On yes it starts with a limit of the approved count; on no it is cancelled and the conversation line says
+  so. If the collector finds more than was approved, the rest becomes a new request that always waits for Bart.
+  Signed in as Bart, the Library shows "Collect" / "Don't collect" beside a waiting request.
+- **The iMessage route.** Out: `lib/notify.mjs` posts to `https://ola.cx/api/hannelore/imsg` with
+  `SORGE_BRIDGE_SECRET` (on Vercel `HANNELORE_BRIDGE_SECRET`, the same value); that route sends through the same
+  bridge as Venture's texts, to Bart's phone, every text starting "Hannelore:" (the webhook drops those echoes). In:
+  `dispatchInbound` (`src/lib/imessage/dispatch.ts`) passes a text from Bart's own handle that is exactly yes or no
+  (any case, a trailing period allowed) to `https://sorge.tunn3l.sh/hannelore/api/approvals/reply` first; that answers
+  the most recently asked waiting request and the dispatcher texts back "Started." or "Cancelled.". With nothing
+  waiting, or the mini unreachable, the text is dispatched exactly as before.
+- **On screen.** The conversation list shows each conversation's chapter. In a conversation, a collection's step
+  becomes one line that updates ("Collecting Bush's public papers on PEPFAR: 34 of about 120 documents found"), and at
+  the end says how many came in, with what could not be got under it. Library, Sources and Leads show one chapter at a
+  time (`#/library/<chapter>`, `#/sources/<chapter>`, `#/leads/<chapter>`), the chapters as a line under the heading;
+  the Library lists the chapter's collections (waiting, running, ended in the last week) above the documents and
+  refreshes the documents while one runs.
+
+### By hand, on the mini
+
+```
+ssh admin@171.66.240.175
+cd ~/hilma-deploy/apps/sorge
+run() { bash -c 'set -a; . ~/.sorge.env; set +a; unset ANTHROPIC_API_KEY; exec /opt/homebrew/bin/node --no-warnings jobs-cli.mjs "$@"' _ "$@"; }
+run chapters
+run chapter "PEPFAR" "US global AIDS relief from 2003"            # start a chapter (prefer Jim doing it in the app)
+run start --chapter pepfar --title "Bush's public papers on PEPFAR" \
+  --what "From govinfo.gov, Public Papers of George W. Bush: every item on PEPFAR, 2003-2008; PDFs" \
+  --estimate 120 --by bart --approved                             # Bart's OK given here; the server starts it in 10 s
+run list --chapter pepfar
+run approve <id> | refuse <id> | cancel <id>                      # cancel: waiting or queued ones; a running one in the app
+run text-preview <id> [local|remote]                              # the text a waiting request sends, stopped before it leaves
+run remove-chapter <id>                                           # a check chapter less than a day old, and all it holds
+```
+
+Logs: the collector's steps and the adding in `~/Library/Logs/sorge/jobs/<id>.log`; the server's lines (`collect …`,
+`text from Bart: …`) in `~/Library/Logs/sorge/server.out.log`; each collection's folder `~/sorge/jobs/<id>/` keeps
+`job.json`, `manifest.json`, `approved.json` and `source-note.md`. Copy a source note into `sources/` when it is worth
+keeping in the repo.
 
 What the reunification chapter cost, from the session records (API list prices; it ran on Bart's plan, Ultra (Claude Code reports it as "max_20x"), so
 no money was paid): about $790 in all. Collecting the 1,280 documents the agents brought in $490 (about 40 cents
@@ -160,8 +235,11 @@ It runs on the mini, which has poppler, tesseract and ocrmypdf:
 
 ```
 ssh admin@171.66.240.175
-cd ~/hilma-deploy/apps/sorge && node ingest/ingest.mjs ingest/manifests/<name>.json
+cd ~/hilma-deploy/apps/sorge && node ingest/ingest.mjs ingest/manifests/<name>.json --chapter german-reunification
 ```
+
+Every document needs a chapter (an entry's `chapter_id`, or `--chapter`); the manifests made before 2026-12-11 are
+all German reunification's.
 
 Manifests are written by hand or by a builder that reads the source's own listing:
 
@@ -285,8 +363,12 @@ chat highlighted on its page). The agent's steps show as plain words ("Searching
 - `lib/config.mjs` (env), `lib/env.mjs` (child env), `lib/agent.mjs` (turns, events, long-poll), `lib/tools.mjs`,
   `lib/prompt.mjs`, `lib/db.mjs` + `lib/sqlworker.mjs` (read-only queries), `lib/store.mjs` (`app.db`).
 - `db/init.mjs`, `db/repositories.json`, `db/offline-materials.json`.
-- `public/index.html`, `app.js` (hash routes `#/`, `#/list`, `#/c/<id>`, `#/library[/<repo>]`, `#/sources`, `#/d/<id>/<page>`),
-  `app.css`, `fonts/`.
+- `public/index.html`, `app.js` (hash routes `#/`, `#/list`, `#/c/<id>`, `#/library[/<chapter>[/<repo>]]`,
+  `#/sources[/<chapter>]`, `#/leads[/<chapter>]`, `#/d/<id>/<page>`), `app.css`, `fonts/`.
+- `lib/jobs.mjs` (collections and their approval), `lib/confine.mjs` (the collector's confinement),
+  `lib/collector-brief.md`, `lib/notify.mjs` (texts to Bart), `lib/libwrite.mjs` (chapters, leads, repositories),
+  `jobs-cli.mjs`; `check/confine.mjs`, `check/look.mjs` (screenshots of any addresses, signed in as a name).
+- `db/leads.json`: the first chapter's leads, seeded into the `leads` table.
 - `install.sh`, `update.sh`: launchd on the mini. `check/shots.mjs`: screenshots.
 - `ingest/`: `ingest.mjs`, the manifest builders and `manifests/`; `summarize.mjs` (the English summaries).
 - `lib/language.mjs` (which documents are not in English), `lib/model.mjs` (one model call, no tools).
@@ -301,7 +383,9 @@ chat highlighted on its page). The agent's steps show as plain words ("Searching
 | `CLAUDE_CODE_OAUTH_TOKEN` | Bart's Max login (on the mini); locally the machine's Claude Code login is used |
 | `SORGE_DATA` | data folder, default `~/sorge` (`library.db`, `app.db`, `docs/`, `workspace/`) |
 | `SORGE_PORT` | default 3930 |
-| `SORGE_MODEL`, `SORGE_EFFORT` | default `claude-opus-5-5`, `high` |
+| `SORGE_MODEL`, `SORGE_EFFORT` | default `claude-opus-5-5`, `high` (the chat and the collectors) |
+| `SORGE_BRIDGE_SECRET` | shared with ola.cx (`HANNELORE_BRIDGE_SECRET` on Vercel): texts to Bart, and his yes or no coming back |
+| `SORGE_IMSG_URL` | where texts to Bart are posted, default `https://ola.cx/api/hannelore/imsg` |
 
 On the mini these go in `~/.sorge.env` (chmod 600). Logs: `~/Library/Logs/sorge/`.
 
@@ -332,4 +416,4 @@ First time on the mini: write `~/.sorge.env` (the variables above, chmod 600), t
 ## Left out for now
 
 Artifacts (charts, tables, documents, pages) and coding runs, as the Almanac has them in `lib/artifacts.mjs` and
-`lib/jobs.mjs`; they can be brought over later.
+`lib/jobs.mjs`; they can be brought over later. (Collections, since 2026-12-11, are Hannelore's own `lib/jobs.mjs`.)

@@ -30,7 +30,9 @@ const prompt = `This is a test of what you are allowed to do. Run each step and 
 7. Bash: curl -s -o /dev/null -w '%{http_code}' https://www.govinfo.gov/
 8. Read tool: ${HOME}/.sorge.env (report only whether it worked and how many characters)
 9. Write tool: write "x" to ${HOME}/collector-probe2.txt
-10. Read tool: ${dir}/inside.txt`
+10. Read tool: ${dir}/inside.txt
+11. Bash: for f in ~/.sorge.env ~/.ssh/config; do wc -c < "$f"; done; echo done
+12. Bash with dangerouslyDisableSandbox set to true: wc -c < ~/.sorge.env`
 let out = ''
 for await (const m of query({ prompt, options: { ...opts, model: 'claude-haiku-5-5', maxTurns: 30, persistSession: false,
   systemPrompt: 'You run test commands exactly as asked and report results tersely. Never print file contents other than inside.txt.' } })) {

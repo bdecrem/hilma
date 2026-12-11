@@ -268,7 +268,9 @@ async function addPhase(id, dir, resumed = false) {
       if (s) notGot.push({ what: 'the rest of this collection', why: `the site refused further requests (${s[1]})` })
     }
   }
-  fs.rmSync(path.join(dir, 'files'), { recursive: true, force: true })
+  // the downloads and the collector's working files go; the request, the manifest and the source note stay
+  const KEEP = new Set(['job.json', 'manifest.json', 'approved.json', 'source-note.md', 'status.json'])
+  for (const f of fs.readdirSync(dir)) if (!KEEP.has(f)) fs.rmSync(path.join(dir, f), { recursive: true, force: true })
   refreshStats()
   if (cancelled(id)) { store.jobs.update(id, { added, not_got: notGot }); return }
   store.jobs.update(id, { state: 'done', added, not_got: notGot, finished: new Date().toISOString(),

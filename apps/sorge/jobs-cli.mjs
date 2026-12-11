@@ -32,7 +32,7 @@ if (cmd === 'chapters') {
   const r = await jobs.request({ chapter: opt('chapter'), by: opt('by') || 'bart', title: opt('title'), what: opt('what'),
     note: opt('note') || opt('what'), estimate: Number(opt('estimate')), approvedBy: has('approved') ? 'bart (command line)' : null, startNow: false })
   show(r.job)
-  if (r.textError) console.log(`the text to Bart did not go out: ${r.textError}`)
+  if (r.textError) console.log(r.textError)
   console.log(r.reason ? `waits for Bart: ${r.reason}` : 'queued: the server starts it within ten seconds')
 } else if (cmd === 'list') {
   for (const j of store.jobs.list(opt('chapter') ? { chapter: opt('chapter') } : {})) show(jobs.view(j))

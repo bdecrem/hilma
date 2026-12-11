@@ -40,7 +40,10 @@ export function canUseToolIn(dir) {
       }
       return { behavior: 'allow', updatedInput: input }
     }
-    // Bash reaches here only when it would run outside the sandbox: never
+    // Bash reaches here when Claude Code would rather ask about a command (a loop, a compound line, a path outside the
+    // folder). With allowUnsandboxedCommands false every command runs in the sandbox regardless, so it may run; a
+    // request to leave the sandbox is refused outright.
+    if (name === 'Bash' && !input.dangerouslyDisableSandbox) return { behavior: 'allow', updatedInput: input }
     return { behavior: 'deny', message: `${name} is not available here.` }
   }
 }
