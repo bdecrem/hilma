@@ -18,7 +18,7 @@ const FLOW = `<main class="three-main">
 // message form behind “talk to you” (posts to /api/contact).
 export const body = FLOW
   .replace('@@LINKS@@', `<a href="/hi/about">About me</a><span class="foot-sep" aria-hidden="true">|</span> <a href="https://decremental.com/projects" target="_blank" rel="noopener">decremental.com</a>`)
-  .replace('@@BIO@@', `<div class="three-bottom"><div class="three-bio"><p>This year I’m at <a href="https://casbs.stanford.edu/" target="_blank" rel="noopener">CASBS</a>, spending my tokens on AI × human flourishing.</p><p>Fellows: here’s <a href="/seminar">my December 2 seminar</a>.</p></div></div>`)
+  .replace('@@BIO@@', `<div class="three-bottom"><div class="three-bio"><p>This year I’m at <a href="https://casbs.stanford.edu/" target="_blank" rel="noopener">CASBS</a>, spending my tokens on AI × human flourishing.</p><p>Fellows: <a href="/seminar">12/2 seminar ~handout</a>.</p></div></div>`)
 
 // decremental.com: one line, and the message form lives behind "talk to you" in a dialog.
 export const bodyWithForm = FLOW
