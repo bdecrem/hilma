@@ -17,15 +17,15 @@ const projects: Project[] = [
   {
     name: 'ola',
     url: 'https://ola.cx',
-    shortDesc: 'an ai coding and research agent for activists and academics, running on local and open-weight models. you ask in plain words and it does the work in its own little computer: cleans up a spreadsheet, reads a stack of documents, builds the tool or the page you need. the local part runs on one mac studio on a desk.',
+    shortDesc: 'an ai coding and research agent for activists and academics, running on local and open-weight models. think: claude code, your own vm.',
     fullDesc: 'web app, mac app, iphone app. invite only for now.',
     status: 'wip',
   },
   {
     name: 'takt',
     url: 'https://takt.pizza',
-    shortDesc: 'piano lessons for grown-ups: the conservatory and the club. a band is always playing, it listens to your midi keyboard, and it unmutes as you play clean. level one is the blues; flip a switch and the same lessons run through berlin\'s clubs instead. ask the agent to change a track and it makes you your own version.',
-    fullDesc: 'mac and iphone app. every lesson ends with a loop you can export as midi.',
+    shortDesc: 'keyboard and piano lessons for adults, around two specific genres: blues (mostly) and underground electronic (wip). play-along to songs, a game map, the music fundamentals, but in a grown-up setting.',
+    fullDesc: 'mac and iphone app.',
     status: 'wip',
   },
   {
@@ -512,7 +512,7 @@ export default function Projects() {
           </div>
           <div className={`mt-3 space-y-3 text-sm sm:text-base leading-relaxed sm:max-w-lg ${theme.subtitle}`}>
             <p>
-              currently: <a href="https://github.com/bdecrem/Macinclaude" target="_blank" rel="noopener noreferrer" className="underline decoration-dotted underline-offset-2">setting up my mac plus</a> just so, in preparation for a year at stanford, working on <a href="#dodo" className="underline decoration-dotted underline-offset-2">dodo</a>, and still noodling on <a href="#jambot" className="underline decoration-dotted underline-offset-2">jambot</a>.
+              currently: a year at <a href="https://casbs.stanford.edu/" target="_blank" rel="noopener noreferrer" className="underline decoration-dotted underline-offset-2">casbs</a> at stanford, spending my tokens on ai &times; human flourishing. working with other fellows to integrate ai deeper into their research, and building <a href="#ola" className="underline decoration-dotted underline-offset-2">ola</a>.
             </p>
             <p>
               may 2025&ndash;2026: a year building agentic ai systems, mostly proofs of concept. a research agent on a knowledge graph of 200,000+ ai papers. a game studio where 6 agents built 65+ arcade games. a command-line daw with 7 custom synthesizers. a creative sidekick that has made 500+ generative artworks. plus, a prototype for a responsible ai incubator.
