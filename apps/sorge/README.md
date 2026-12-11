@@ -62,7 +62,7 @@ Still open: whether Jim picks a chapter for a conversation or the agent works it
 the agent searches everything and labels the conversation afterwards), and how a big collection runs in the
 app (proposed: a background job with progress).
 
-What the reunification chapter cost, from the session records (API list prices; it ran on the Max 20x login, so
+What the reunification chapter cost, from the session records (API list prices; it ran on Bart's plan, Ultra (Claude Code reports it as "max_20x"), so
 no money was paid): about $790 in all. Collecting the 1,280 documents the agents brought in $490 (about 40 cents
 a document: first batch $73, batches two to four $148, the fifth $18, eight scouts for the Leads $104, the sixth
 $150), building the app $77, the English summaries and the English button $56 ($31 to build, about $25 for
