@@ -1,5 +1,8 @@
 # Blues tracks on the Stage: the reference sheet
 
+Other people's blues we may ship (public-domain records and songs, with links and measured
+tempo): [`FREE-BLUES.md`](FREE-BLUES.md).
+
 What a blues song on Takt's Stage should feel like to play, level by level, for the chords part
 and the melody part. Started 2026-10-31 (0.1 (59)) after two days of tuning Slow Burn by ear;
 every chart we make for a blues track is held to this sheet, and the sheet grows as Bart plays.

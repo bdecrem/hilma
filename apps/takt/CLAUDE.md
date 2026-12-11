@@ -1,5 +1,8 @@
 # Takt (iOS + Mac Catalyst)
 
+**Free blues we can ship** (public-domain 1920s records, songs free as compositions, what was
+ruled out, links and measured tempo; researched 2026-12-10): [`FREE-BLUES.md`](FREE-BLUES.md).
+
 A piano course for grown-ups: the conservatory and the club. Level 1 is the blues. **The spec is
 [`BRIEF.md`](BRIEF.md)** (product principles, design tokens, layouts, the Lesson 1 step table, the
 modules, milestones M0–M4); read it before any change. Started 2026-10-24.
