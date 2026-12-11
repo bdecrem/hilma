@@ -3,7 +3,7 @@ name: iphone-app
 description: Make a real iPhone app (a native SwiftUI app, not a web page) on the person's own Mac - "make an iPhone app that...", "an iOS app", "an app for my phone" - build it for the iPhone simulator, fix its compile errors, run it and show a screenshot; change it and show it again; open it in the simulator for the person; put it on their iPhone. Works only in the Ola Mac app with the project on this Mac.
 license: Proprietary
 metadata:
-  ola/version: "1"
+  ola/version: "2"
   ola/specialists: "none"
   ola/evals: "none"
   ola/owner: "ola"

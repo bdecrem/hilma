@@ -154,7 +154,12 @@ cmd_open() {
   mkdir -p "$STATE"
   device
   xcrun simctl launch "$UDID" "$BUNDLE" >/dev/null 2>&1 || { say "The app is not on the simulator yet. Run it first: bash ola-ios.sh run $NAME"; exit 1; }
-  open -a Simulator --args -CurrentDeviceUDID "$UDID" || stop "The Simulator app did not open."
+  # Xcode 26 and earlier show a simulator in Simulator.app; Xcode 27 shows it in Device Hub.
+  local apps viewer=""
+  apps="$(dirname "$(xcode-select -p)")/Applications"
+  for v in Simulator DeviceHub; do [ -d "$apps/$v.app" ] && { viewer="$apps/$v.app"; break; }; done
+  [ -n "$viewer" ] || stop "Xcode's simulator window was not found. Open Xcode, then Window, then Devices and Simulators, to see it."
+  open "$viewer" --args -CurrentDeviceUDID "$UDID" || stop "The simulator window did not open."
   say "The simulator is open on screen with $NAME in it: click through it as on a phone."
 }
 
@@ -176,14 +181,24 @@ cmd_phone() {
     fi
   fi
   local phone
-  phone="$(xcrun devicectl list devices 2>/dev/null | grep -i 'iphone' | grep -iE 'available|connected' | grep -oE '[0-9A-F]{8}-[0-9A-F-]{27}|[0-9a-f-]{36}' | head -1)"
-  [ -n "$phone" ] || stop "No iPhone is connected. Plug your iPhone into this Mac with a cable, unlock it and tap Trust, then ask me again."
+  phone="$(xcrun devicectl list devices 2>/dev/null | grep -i 'iphone' | grep -i 'physical' | grep -vi 'unavailable' | grep -iE 'available|connected' | grep -oE '[0-9A-F]{8}-[0-9A-F-]{27}|[0-9a-f-]{36}' | head -1)"
+  [ -n "$phone" ] || stop "This Mac cannot reach your iPhone right now. Unlock it, plug it into this Mac with a cable (tap Trust if it asks), then ask me again."
   local dd="$STATE/$KEY-phone" bundle
   bundle="$BUNDLE.$(printf '%s' "$team" | tr 'A-Z' 'a-z')"
   rm -rf "$dd"
   mkdir -p "$STATE"
+  # A Mac whose Xcode has no Apple account signed in can still sign with an installed profile that
+  # covers every app made here (app ID <team>.cx.ola.myapps.*); with none, Xcode signs by itself.
+  local sign=(-allowProvisioningUpdates) f prof=""
+  for f in "$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"/*.mobileprovision; do
+    [ -f "$f" ] || continue
+    if security cms -D -i "$f" 2>/dev/null | grep -q ">$team\.cx\.ola\.myapps\.\*<"; then
+      prof="$(security cms -D -i "$f" 2>/dev/null | plutil -extract Name raw - 2>/dev/null)"; break
+    fi
+  done
+  [ -n "$prof" ] && sign=(CODE_SIGN_STYLE=Manual "PROVISIONING_PROFILE_SPECIFIER=$prof" "CODE_SIGN_IDENTITY=Apple Development")
   if ! xcodebuild -project "$APP/App.xcodeproj" -scheme App -configuration Debug -destination 'generic/platform=iOS' \
-      -derivedDataPath "$dd" -allowProvisioningUpdates DEVELOPMENT_TEAM="$team" PRODUCT_BUNDLE_IDENTIFIER="$bundle" \
+      -derivedDataPath "$dd" "${sign[@]}" DEVELOPMENT_TEAM="$team" PRODUCT_BUNDLE_IDENTIFIER="$bundle" \
       -quiet build > "$LOG" 2>&1; then
     say "It did not build for the iPhone: $(grep -E 'error' "$LOG" | head -3 | tr '\n' ' ')"
     exit 1
