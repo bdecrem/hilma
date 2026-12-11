@@ -120,8 +120,8 @@ export default function AboutPage() {
             <a href="https://ola.cx" target="_blank" rel="noopener">
               Ola
             </a>
-            , an AI coding and research agent for activists and academics that runs on local,
-            open-weights models.
+            , an AI coding and research agent for activists and academics that runs on local and
+            open-weight models.
           </p>
           <p>
             Bart earned his JD at Stanford Law School. He is a practitioner fellow at{' '}
