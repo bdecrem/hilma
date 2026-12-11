@@ -14,6 +14,7 @@
    "steps": [
     "form",
     "chords",
+    "kind",
     "one"
    ],
    "theme": {
@@ -83,6 +84,7 @@
    "skill": "E G A B D: the minor pentatonic under one hand, straight and then swung",
    "goal": "2 clean choruses of each at 60",
    "steps": [
+    "hands",
     "penta",
     "penta-swing"
    ],
@@ -208,6 +210,63 @@
    "coach": {
     "intro": "E, A and B. The same shape, three places."
    }
+  },
+  {
+   "id": "kind",
+   "kind": "card",
+   "title": "Major chords, minor tune",
+   "figure": "keys",
+   "tempo": 96,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      52,
+      56,
+      59
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      56
+     ],
+     "sharps": true
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody, later",
+     "notes": [
+      64,
+      67,
+      69,
+      71,
+      74
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mark": [
+      67
+     ]
+    }
+   ],
+   "card": "These chords are major: the middle note of E is a G♯. The tune of a blues is minor, where that note is a G, one key lower. Major chords under a minor tune is how most blues is built. The left hand first.",
+   "coach": {
+    "intro": "Major chords under a minor tune. That rub is the blues."
+   },
+   "transpose": 4
   },
   {
    "id": "one",
@@ -946,6 +1005,63 @@
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That swings. Now with the record."
    }
+  },
+  {
+   "id": "hands",
+   "kind": "card",
+   "title": "The other hand, other notes",
+   "figure": "keys",
+   "tempo": 96,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      52,
+      56,
+      59
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      56
+     ],
+     "sharps": true
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody",
+     "notes": [
+      64,
+      67,
+      69,
+      71,
+      74
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mark": [
+      67
+     ]
+    }
+   ],
+   "card": "Now the right hand, on other notes: E, G, A, B and D, the E minor pentatonic. The left hand has a G♯, the right a G, the key beside it. Together they rub, and nobody fixes it. That rub is the blues.",
+   "coach": {
+    "intro": "Minor notes over major chords. Both are right."
+   },
+   "transpose": 4
   },
   {
    "id": "penta",

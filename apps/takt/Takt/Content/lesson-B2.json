@@ -14,6 +14,7 @@
    "steps": [
     "form",
     "chords",
+    "kind",
     "one"
    ],
    "theme": {
@@ -189,6 +190,53 @@
    "card": "Roosevelt Road is in A minor. So its i is A minor, its iv is D minor and its v is E minor. Each one is three notes under the left hand: pinky, middle finger, thumb. All of them are white keys.",
    "coach": {
     "intro": "Am, Dm and Em. The same shape, three places."
+   }
+  },
+  {
+   "id": "kind",
+   "kind": "card",
+   "title": "Minor chords, minor tune",
+   "figure": "keys",
+   "tempo": 90,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Minor",
+     "line": "This song · A minor",
+     "notes": [
+      57,
+      60,
+      64
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      60
+     ]
+    },
+    {
+     "title": "Major",
+     "line": "Most blues · A major",
+     "notes": [
+      57,
+      61,
+      64
+     ],
+     "mark": [
+      61
+     ],
+     "sharps": true
+    }
+   ],
+   "card": "Roosevelt Road is a minor blues: its chords are minor and so is its tune, so the two agree. That is the less common kind. Most blues puts major chords under the same minor tune: a C♯ where this song has a C.",
+   "coach": {
+    "intro": "A minor blues: minor chords, minor tune."
    }
   },
   {

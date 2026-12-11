@@ -2749,8 +2749,14 @@ a mode-specific control without putting it in the same place on the other screen
   the Stage and `measure.ts` use it in place of the planner, which moved the hand to keep the pinky
   off B♭. Keep such a song out of LessonCheck's planner-fault list (the box slides 4 from G♭ to G on
   purpose). The teaching rule is CURRICULUM.md principle 8. The builder of the lessons file was a
-  one-off script; the JSON is the source now. Checks 1026/1026 (three new). Not done: the same
-  cards on the G, A minor and E modules (Bart stopped that; ask), his ear on the song.
+  one-off script; the JSON is the source now. Checks 1026/1026 (three new). Not done: his ear on the song.
+- **0.1 (150), 2026-12-10: the same cards on the G, A minor and E modules.** Asked whether they should
+  get them, Bart: "You're the product owner, you decide". B1 and B3 get "Major chords, minor tune"
+  after the chords card and "The other hand, other notes" before the right hand's first step; B2
+  (Roosevelt Road) gets "Minor chords, minor tune": A C E beside A C♯ E, saying this is the less
+  common kind. A `keys` group may set `sharps` (G♯, C♯). The inserted steps move every later step's
+  index by one or two in those modules (`-Step n`, a saved `reachedStep`); lessons done are
+  unaffected. The record mark on the two 1920s tracks stays the raised disc (same answer).
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

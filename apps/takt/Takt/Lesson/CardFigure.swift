@@ -214,7 +214,7 @@ private struct KeysFigure: View {
                 .minimumScaleFactor(0.7)
             HStack(spacing: compact ? 8 : 12) {
                 ForEach(keys, id: \.self) { key in
-                    Text(Key.letter(key, flats: true))
+                    Text(Key.letter(key, flats: group.sharps != true))
                         .dataLabel(compact ? 11 : 14, weight: .semibold)
                         .foregroundStyle(mark.contains(key) ? Palette.signal : Palette.muted)
                 }
@@ -228,6 +228,6 @@ private struct KeysFigure: View {
         .background(shape.fill(Palette.ground))
         .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(group.title), \(group.line): " + keys.map { Key.letter($0, flats: true) }.joined(separator: " "))
+        .accessibilityLabel("\(group.title), \(group.line): " + keys.map { Key.letter($0, flats: group.sharps != true) }.joined(separator: " "))
     }
 }

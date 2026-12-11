@@ -29,6 +29,8 @@ struct Lesson: Decodable {
         let notes: [Int]
         var fingers: [Int]? = nil
         var mark: [Int]? = nil
+        /// Spell the black keys as sharps (E major's G♯, A major's C♯); flats without it.
+        var sharps: Bool? = nil
     }
 
     struct PatternNote: Decodable {

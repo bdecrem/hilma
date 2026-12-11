@@ -14,6 +14,7 @@
    "steps": [
     "form",
     "chords",
+    "kind",
     "one"
    ],
    "theme": {
@@ -67,6 +68,7 @@
    "skill": "Right hand, G to G with B♭ and E♭, up and back",
    "goal": "2 clean choruses of each at 60",
    "steps": [
+    "hands",
     "scale-up",
     "scale-updown"
    ],
@@ -192,6 +194,55 @@
    "coach": {
     "intro": "G, C and D. The same shape, three places."
    }
+  },
+  {
+   "id": "kind",
+   "kind": "card",
+   "title": "Major chords, minor tune",
+   "figure": "keys",
+   "tempo": 90,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      55,
+      59,
+      62
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      59
+     ]
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody, later",
+     "notes": [
+      67,
+      70,
+      72,
+      74,
+      77
+     ],
+     "mark": [
+      70
+     ]
+    }
+   ],
+   "card": "These chords are major: the middle note of G is a B. The tune of a blues is minor, where that note is a B♭, one key lower. Major chords under a minor tune is how most blues is built. The left hand first.",
+   "coach": {
+    "intro": "Major chords under a minor tune. That rub is the blues."
+   },
+   "transpose": -5
   },
   {
    "id": "one",
@@ -547,6 +598,55 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That's a groove. Now with the record."
+   },
+   "transpose": -5
+  },
+  {
+   "id": "hands",
+   "kind": "card",
+   "title": "The other hand, other notes",
+   "figure": "keys",
+   "tempo": 90,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      55,
+      59,
+      62
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      59
+     ]
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the scale",
+     "notes": [
+      67,
+      69,
+      70,
+      72,
+      74
+     ],
+     "mark": [
+      70
+     ]
+    }
+   ],
+   "card": "Now the right hand, on a minor scale. The left hand's G chord has a B. The scale has a B♭, the key beside it. Together they rub, and nobody fixes it. That rub is the blues.",
+   "coach": {
+    "intro": "A minor scale over major chords. Both are right."
    },
    "transpose": -5
   },
