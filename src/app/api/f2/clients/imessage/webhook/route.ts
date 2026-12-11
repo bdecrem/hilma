@@ -5,6 +5,7 @@ import { f2Supabase } from '@/lib/f2/supabase'
 import { isOnethingChat } from '@/lib/onething/inbound'
 import { dispatchInbound, POLLY_MARK } from '@/lib/imessage/dispatch'
 import { VENTURE_MARK } from '@/lib/venture/messages'
+import { HANNELORE_MARK } from '@/lib/hannelore/approvals'
 
 export const runtime = 'nodejs'
 // BlueBubbles fire-and-forget: if we don't ack fast it drops the message
@@ -87,6 +88,10 @@ export async function POST(req: Request) {
     // Venture's texts to Bart carry their own mark, for the same reason.
     if (text.startsWith(VENTURE_MARK)) {
       return NextResponse.json({ ok: true, skipped: 'venture-echo' })
+    }
+    // And Hannelore's (apps/sorge: a collection waiting for Bart's OK).
+    if (text.startsWith(HANNELORE_MARK)) {
+      return NextResponse.json({ ok: true, skipped: 'hannelore-echo' })
     }
     const dodoOwner = await findUserByDailyChatGuid(chatGuid)
     owner = dodoOwner ? { app: 'dodo', id: dodoOwner.id } : null

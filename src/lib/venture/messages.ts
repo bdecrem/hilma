@@ -19,7 +19,7 @@ export const VENTURE_PREFIX = /^(?:v|venture)\b[\s:,.\-]*/i
 
 const OWNER = 'bart' // the f2 account whose paired handles are Bart's
 
-async function ownerHandles(): Promise<string[]> {
+export async function ownerHandles(): Promise<string[]> {
   const { data, error } = await f2Supabase().from('f2_users').select('imessage_handles').eq('username', OWNER).maybeSingle()
   if (error) throw new Error(`venture owner lookup failed: ${error.message}`)
   return ((data as { imessage_handles: string[] | null } | null)?.imessage_handles ?? []).filter(Boolean)

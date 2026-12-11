@@ -30,6 +30,7 @@ import { sendIMessage as dodoSend, type BBAttachment } from '@/lib/f2/bluebubble
 import { handleInbound as onethingInbound } from '@/lib/onething/inbound'
 import { isVentureOwner, VENTURE_PREFIX, ventureInbound } from '@/lib/venture/messages'
 import { rememberRoute as remember, type Route } from './routes'
+import { answerBart, replyToHannelore, yesOrNo } from '@/lib/hannelore/approvals'
 
 export type { Route }
 
@@ -74,6 +75,7 @@ export async function decide(
 
 /// Route the message and run the app that owns it. Returns the route taken.
 export async function dispatchInbound(m: Inbound): Promise<Route> {
+  if (await hanneloreFirst(m)) return 'hannelore'
   // Venture before everything: "v …" or "venture …" from Bart's own handle is
   // a text to Claude about the business (src/lib/venture/messages.ts).
   if (m.text && VENTURE_PREFIX.test(m.text) && (await isVentureOwner(m.handle))) {
@@ -104,4 +106,27 @@ export async function dispatchInbound(m: Inbound): Promise<Route> {
   const result = await dodoProcess({ userId: d.dodoUser!.id, handle: m.replyLabel, text: m.text, client: 'imessage' })
   if (result.reply) await dodoSend({ chatGuid: m.chatGuid, text: result.reply })
   return d.route
+}
+
+/// Bart's "yes" / "no" to a Hannelore request waiting for his OK. True when
+/// Hannelore took it (and answered); false sends the text on as before. If
+/// the mini cannot be reached the text goes on as before too, and the failure
+/// is logged: the request stays waiting and he can answer it in the app.
+export async function hanneloreFirst(
+  m: Pick<Inbound, 'guid' | 'handle' | 'chatGuid' | 'text'>,
+  send: typeof dodoSend = dodoSend,
+): Promise<boolean> {
+  const answer = m.text ? yesOrNo(m.text) : null
+  if (!answer || !(await isVentureOwner(m.handle))) return false
+  let r: { handled: boolean; reply?: string }
+  try {
+    r = await replyToHannelore(answer)
+  } catch (e) {
+    console.error(`[imessage] ${m.guid} hannelore unreachable, dispatching as usual:`, e)
+    return false
+  }
+  if (!r.handled) return false
+  console.log(`[imessage] ${m.guid} → hannelore (${answer})`)
+  await answerBart(m.chatGuid, r.reply ?? 'Done.', send)
+  return true
 }
