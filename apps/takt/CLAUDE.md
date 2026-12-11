@@ -2633,6 +2633,54 @@ a mode-specific control without putting it in the same place on the other screen
   hand's figures (`figures`: moves, moments, positions, span) and the leveling budgets
   (`Budget.of(level:solo:)`), the sheet being `LEVELING.md`. `Game/GameScreen.swift`:
   `TransportRow` (the scrubber and the quiet row, a run or practice alike), `RestartButton`.
+
+- **0.1 (146), 2026-12-10: a goal song has two modes, Practice and For the A; Flex's steps
+  doubled.** Bart, on Roosevelt Road's melody in B2 (an A to pass): "THAT TYPE of level should go
+  like this: (1) Practice it, in flex mode (2) and then when you're ready, it goes, 'now do the
+  'test''", with Flex "on by default for these types of cases", steps "twice as big" and "twice
+  as sticky: don't jump down or up as fast - take twice as long", and of the UI: "either (a) the
+  practice is a different step ... or (b) there are two buttons in the UI: Practice and Do It
+  ... THINK LIKE A DESIGNER AND PICK THE BEST ONE".
+  - **The choice: two buttons, as one switch.** Not two steps: a step here is something you
+    pass and practice has nothing to pass (give it a rule and it is a second test in front of
+    the test), and the way between the two goes both ways (miss the A, practice, try again).
+  - **`GoalRun`** (`Game/GameScreen.swift`: grade, floor, mode `practice` | `real`, `outcome`).
+    A song opened for a goal has one: a module's song (`AppModel.startModuleSong`) and a level's
+    song on the map (`start(goal:level:)`), through `goalSession(grade:done:)`: Practice until
+    the goal is done, for the grade after. `Player.goalRun`, passed through `startGame(goal:)`
+    and kept by every restart; nil for a song from the Stage, which is unchanged.
+  - **Practice:** Flex is on unless turned off there (its own remembered switch, `flexPractice`;
+    `Player.loadFlex()` picks by place, `toggleFlex` writes the place's key). The run plays to
+    its result and nothing is recorded at any speed (`runGame`: `goalRun?.mode == .practice`).
+    **For the A** (the goal's grade names it, "For the B"): full speed, no Flex (the switch is
+    not shown), the only run that goes on the board and clears the goal. Held with the scrubber
+    (Practice this part, four bars back, a drag on the rail) it is Practice from there.
+  - **The screen:** `GoalSwitch`, `PRACTICE | FOR THE A`, the lit side the mode, the other side
+    the song from the top in it (`Player.setGoalMode`): on the Mac at the left of the row under
+    the rail, on the phone under the title in the subtitle's place (the row has no room; the
+    title's column has `layoutPriority` there). The HUD's number on a goal song is the
+    **accuracy**, lit while it is at the grade, labeled "Accuracy · A at 90%" (a goal is passed
+    on accuracy, not points). The transport row sits over the highway (`zIndex`), so the
+    phone's Flex plate is not covered by a falling note.
+  - **The result card** on a goal song (`goalLine`, `goalButtons`, by `GoalRun.Outcome`):
+    Practice at full speed all the way at the grade: "You're ready: 96% at full speed · an A
+    is 90%", **Go for the A** in front, Practice again beside it. Any other Practice run: what
+    the band did ("Flex slowed the band to 72 · full speed is 90"), Practice again in front.
+    For the A, passed: "Passed: 93% at full speed", Continue (the way back) in front. Missed
+    by five points or less: Try again in front; by more: Practice in front. The way back reads
+    "Module" from a module's song (it said "Set list").
+  - **Flex, everywhere it runs** (`FlexTempo`): a fifth of full speed off on the sixth mistake
+    in the last sixteen notes, a tenth back after sixteen right in a row or four clean bars
+    (`cleanBars`); 90 goes 72, 54 and back 63, 72, 81, 90. One feel under one name, lessons
+    included (he asked for it on these songs; say so if lessons should keep the small steps).
+  - DEBUG `-GoalMode real|practice` opens a goal song on that side; `-Module B2 -ModuleSong 3`
+    is Roosevelt Road's melody as its row opens it. A result card is `-SnapshotAt "result:0"`
+    (the name must be `result`; any other name at 0 is the first frame).
+  - Checks 977/977: LessonCheck's ten "flex:" cases with the new figures (the gate at 90: 72,
+    then back to 90, and only a chorus played wholly at 90 counts). Seen headless on the Mac
+    build: the song opens "goal, practice", a sloppy player's band goes 90, 72, 54; a perfect
+    Practice run logs "not recorded" and shows the You're ready card; `-GoalMode real` opens
+    "goal, for the A" with no Flex switch. Not played by him yet.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

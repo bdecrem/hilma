@@ -29,6 +29,9 @@ import SwiftUI
 ///   `-paper.png`, 1100×768 pt at 2x. ImageRenderer needs no window, so it works with the screen
 ///   locked, when a window capture fails.
 enum DebugHooks {
+    /// The way back's title in an offscreen picture of a song (the live screen gets it from
+    /// the app): "Module" once `-ModuleSong` opened the song.
+    static var leaveTitle = "Set list"
     private static var snapshots: [(name: String, tick: Double)] = {
         guard let list = UserDefaults.standard.string(forKey: "SnapshotAt") else { return [] }
         return list.split(separator: ",").map { item in
@@ -71,6 +74,7 @@ enum DebugHooks {
                     .environment(\.horizontalSizeClass, phone ? .compact : .regular)
                     .environment(\.colorScheme, theme.colorScheme)
                     .environment(\.offscreen, true)
+                    .environment(\.gameControls, GameControls(leaveTitle: leaveTitle))
                     .frame(width: phone ? 393 : 1100, height: phone ? 852 : 768)
                 let renderer = ImageRenderer(content: screen)
                 renderer.scale = 2

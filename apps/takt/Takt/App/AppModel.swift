@@ -76,7 +76,8 @@ final class AppModel {
             let song = Song.bundled(name)
             pick(song: song, part: part)
             pick(song: song, difficulty: difficulty)
-            player.startGame(song: song, part: part, difficulty: difficulty, practice: practice)
+            player.startGame(song: song, part: part, difficulty: difficulty, practice: practice,
+                             goal: goalSession(grade: item.grade, done: goals.done(level, item)))
             route = .game
         } else {
             guard let module = item.module, let step = item.step else { return }
@@ -578,6 +579,7 @@ final class AppModel {
         if UserDefaults.standard.object(forKey: "ModuleSong") != nil {
             // `-ModuleSong n`: the module's nth song (1-based).
             startModuleSong(currentModule, index: max(0, UserDefaults.standard.integer(forKey: "ModuleSong") - 1))
+            DebugHooks.leaveTitle = "Module"
         }
         if UserDefaults.standard.string(forKey: "Route") == "quiz" {
             startQuiz()
@@ -835,9 +837,22 @@ final class AppModel {
         currentModule = code
         pick(song: song, part: part)
         pick(song: song, difficulty: difficulty)
-        player.startGame(song: song, part: part, difficulty: difficulty, practice: practice)
+        player.startGame(song: song, part: part, difficulty: difficulty, practice: practice,
+                         goal: goalSession(grade: songs[i].goal.grade, done: songDone(songs[i].goal)))
         route = .game
         fromModuleSong = true
+    }
+
+    /// A song opened for a goal (a module's song, a level's on the map) has two modes
+    /// (`GoalRun`): it opens in Practice until the goal is done, and for the grade after.
+    func goalSession(grade: String?, done: Bool) -> GoalRun? {
+        guard let grade, let floor = GameEngine.Result.floor(of: grade) else { return nil }
+        var mode: GoalRun.Mode = done ? .real : .practice
+        #if DEBUG
+        // `-GoalMode real|practice` opens it on that side.
+        if let m = UserDefaults.standard.string(forKey: "GoalMode").flatMap(GoalRun.Mode.init(rawValue:)) { mode = m }
+        #endif
+        return GoalRun(grade: grade, floor: floor, mode: mode)
     }
 
     func jamDone(_ content: Lesson, _ j: Lesson.JamSpec) -> Bool {

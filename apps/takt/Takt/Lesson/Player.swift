@@ -123,6 +123,11 @@ final class Player {
     var flex = UserDefaults.standard.bool(forKey: "flexTempo")
     var gameFlexed = false
     var gameWasSlow = false
+    /// The goal this song is played for (a module's song, a level's song on the map) and which
+    /// of its two modes is on (`GoalRun`); nil for a song from the Stage.
+    var goalRun: GoalRun? = nil
+    /// The lowest tempo the band was at in this run (a practice run's result card says it).
+    var gameLowTempo = 0
     @ObservationIgnored var flexMoved = false
     @ObservationIgnored var gameFlex = FlexTempo()
     /// The bar of the song Flex last turned the band in (one step a bar).
@@ -653,8 +658,10 @@ final class Player {
     /// The Flex switch. Turned off while it has the band slowed, the band goes back to full
     /// speed (the step's tempo, the song's), so what comes next counts.
     func toggleFlex() {
+        // The run for the grade has no Flex (its switch is not shown).
+        guard goalRun?.mode != .real else { return }
         flex.toggle()
-        UserDefaults.standard.set(flex, forKey: "flexTempo")
+        UserDefaults.standard.set(flex, forKey: goalRun == nil ? "flexTempo" : "flexPractice")
         gameFlex.reset()
         lessonLog.info("flex \(self.flex ? "on" : "off")")
         guard !flex, flexMoved else { return }
@@ -663,6 +670,16 @@ final class Player {
             setGameTempo(game.song.meta.tempo)
         } else if let top = engine.output.stepTempo {
             audio.send(.tempo(Double(top)))
+        }
+    }
+
+    /// Flex as the place wants it: a goal song's Practice has a switch of its own, on unless
+    /// turned off there; the run for the grade has none; everywhere else the one remembered.
+    func loadFlex() {
+        switch goalRun?.mode {
+        case .practice: flex = UserDefaults.standard.object(forKey: "flexPractice") as? Bool ?? true
+        case .real: flex = false
+        case nil: flex = UserDefaults.standard.bool(forKey: "flexTempo")
         }
     }
 

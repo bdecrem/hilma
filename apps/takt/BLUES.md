@@ -33,7 +33,9 @@ there (Easy = tier 2, a chorus-long phrase, no borrowing on tier 2).
   slows down. The player's knob (0.1 (103)) can take a run under 1x to learn it; that run is
   practice, not a score. Flex (0.1 (145), the switch by the knob, off unless turned on) does
   the same by itself: the band gives when the notes go wrong and comes back when they go right,
-  and a run or a chorus it slowed is practice too. No level is ever cut by it.
+  and a run or a chorus it slowed is practice too. No level is ever cut by it. A song played
+  for a goal (0.1 (146)) opens in Practice, with Flex on, where nothing counts at any speed;
+  its other side, "For the A", is the run at 1x that passes.
 - **The band plays the rest.** Whatever a level leaves out of the part, the band's own
   instrument plays, so every level sounds like the record. The player hears the whole tune and
   plays a slice of it.

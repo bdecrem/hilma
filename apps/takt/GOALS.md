@@ -91,7 +91,12 @@ opens that step from its intro with the knob on 68 (`Player.start(stepId:tempo:)
 still counts at 72. A song goal's "Play the song" opens the song on the Stage on its part and
 level; Back, Esc and the result card's "Map" come back to the level. The Stage's knob can slow
 the song to learn it (0.1 (103)), the way the lesson's can; a run under full speed is practice
-and does not clear the goal, as a slow run of a step does not count. A cleared stop opens the
+and does not clear the goal, as a slow run of a step does not count. Since 0.1 (146) a song
+opened for a goal (from the map or from its module) has two modes on one switch, **Practice**
+and **For the A** (the goal's grade): it opens in Practice until the goal is done, Flex on, and
+nothing there counts at any speed; For the A is full speed with no Flex, the only run that
+clears the goal. The result card of a Practice run played at full speed at the grade says
+"You're ready" and puts Go for the A in front (`GoalRun` in `Game/GameScreen.swift`). A cleared stop opens the
 venue's story as before. The header reads `cleared / 26`.
 
 DEBUG: `-Route map -Venue 1` opens level 1's goals (a level past the one up next needs

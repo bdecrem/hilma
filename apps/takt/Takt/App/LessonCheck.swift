@@ -1529,22 +1529,22 @@ enum LessonCheck {
         // MARK: Flex (the switch by the knob)
 
         var fx = FlexTempo()
-        var turns = (0..<5).map { fx.note(ok: $0 % 2 == 0, onset: $0, tempo: 96, top: 96, bottom: 50, bar: 48) }
-        check("flex: two mistakes in eight notes turn nothing", turns.allSatisfy { $0 == nil }, "\(turns)")
-        check("flex: the third mistake takes a tenth off", fx.note(ok: false, onset: 5, tempo: 96, top: 96, bottom: 50, bar: 48) == 86)
-        turns = (0..<3).map { _ in fx.note(ok: false, onset: 100, tempo: 86, top: 96, bottom: 50, bar: 48) } + [fx.note(ok: false, onset: 101, tempo: 86, top: 96, bottom: 50, bar: 48)]
+        var turns = (0..<10).map { fx.note(ok: $0 % 2 == 0, onset: $0, tempo: 96, top: 96, bottom: 50, bar: 48) }
+        check("flex: five mistakes in sixteen notes turn nothing", turns.allSatisfy { $0 == nil }, "\(turns)")
+        check("flex: the sixth mistake takes a fifth off", fx.note(ok: false, onset: 10, tempo: 96, top: 96, bottom: 50, bar: 48) == 77)
+        turns = (0..<3).map { _ in fx.note(ok: false, onset: 100, tempo: 77, top: 96, bottom: 50, bar: 48) } + [fx.note(ok: false, onset: 101, tempo: 77, top: 96, bottom: 50, bar: 48)]
         check("flex: a chord's three missed keys are one mistake", turns.allSatisfy { $0 == nil }, "\(turns)")
         fx.reset()
-        turns = (0..<8).map { fx.note(ok: true, onset: 200 + $0, tempo: 86, top: 96, bottom: 50, bar: 48) }
-        check("flex: eight right in a row give a twentieth back", turns.dropLast().allSatisfy { $0 == nil } && turns.last == 91, "\(turns)")
-        turns = (0..<8).map { fx.note(ok: true, onset: 300 + $0, tempo: 94, top: 96, bottom: 50, bar: 48) }
-        check("flex: never over full speed", turns.last == 96 && (0..<8).allSatisfy { fx.note(ok: true, onset: 400 + $0, tempo: 96, top: 96, bottom: 50, bar: 48) == nil }, "\(turns)")
+        turns = (0..<16).map { fx.note(ok: true, onset: 200 + $0, tempo: 77, top: 96, bottom: 50, bar: 48) }
+        check("flex: sixteen right in a row give a tenth back", turns.dropLast().allSatisfy { $0 == nil } && turns.last == 87, "\(turns)")
+        turns = (0..<16).map { fx.note(ok: true, onset: 300 + $0, tempo: 94, top: 96, bottom: 50, bar: 48) }
+        check("flex: never over full speed", turns.last == 96 && (0..<16).allSatisfy { fx.note(ok: true, onset: 400 + $0, tempo: 96, top: 96, bottom: 50, bar: 48) == nil }, "\(turns)")
         fx.reset()
-        turns = (0..<3).map { fx.note(ok: true, onset: 1000 + 48 * $0, tempo: 86, top: 96, bottom: 50, bar: 48) }
-        check("flex: on a note a bar, two bars of right notes give it back", turns == [nil, nil, 91], "\(turns)")
+        turns = (0..<5).map { fx.note(ok: true, onset: 1000 + 48 * $0, tempo: 77, top: 96, bottom: 50, bar: 48) }
+        check("flex: on a note a bar, four bars of right notes give it back", turns == [nil, nil, nil, nil, 87], "\(turns)")
         fx.reset()
-        turns = (0..<3).map { fx.note(ok: false, onset: 500 + $0, tempo: 62, top: 96, bottom: 50, bar: 48) }
-        check("flex: never under 60% of full speed", turns.last == 58 && (0..<3).allSatisfy { fx.note(ok: false, onset: 600 + $0, tempo: 58, top: 96, bottom: 50, bar: 48) == nil }, "\(turns)")
+        turns = (0..<6).map { fx.note(ok: false, onset: 500 + $0, tempo: 62, top: 96, bottom: 50, bar: 48) }
+        check("flex: never under 60% of full speed", turns.last == 58 && (0..<6).allSatisfy { fx.note(ok: false, onset: 600 + $0, tempo: 58, top: 96, bottom: 50, bar: 48) == nil }, "\(turns)")
 
         // The gate at 90 with Flex on: every other note dropped in the first chorus, then every
         // note on the tick. The band gives, comes back, and only a chorus played wholly at 90 counts.
@@ -1552,11 +1552,11 @@ enum LessonCheck {
             let ticks = Array(Set(e.expected.map(\.tick))).sorted()
             return e.expected.filter { c > 0 || ticks.firstIndex(of: $0.tick)! % 2 == 0 }.map { (Double($0.tick), $0.display) }
         }
-        let flexed = lessonRun(from: 4, choruses: 5, bpm: 90, flex: true, play: flexPlay)
+        let flexed = lessonRun(from: 4, choruses: 6, bpm: 90, flex: true, play: flexPlay)
         let flexTurns = flexed.actions.compactMap { a -> Int? in if case .flex(let t) = a { return t }; return nil }
         let flexMarks = flexed.verdicts.map { "\($0.chorus + 1):\(Int($0.tempo.rounded()))\($0.counted ? "+" : "-")" }.joined(separator: " ")
         check("flex: a chorus of dropped notes slows the band, clean playing brings it back to the step's tempo",
-              flexTurns.first == 81 && flexTurns.last == 90 && flexTurns.min() ?? 0 >= 54, "\(flexTurns)")
+              flexTurns.first == 72 && flexTurns.last == 90 && flexTurns.min() ?? 0 >= 54, "\(flexTurns)")
         let firstCounted = flexed.verdicts.first { $0.counted }
         check("flex: nothing counts until a whole chorus is played at the step's tempo",
               firstCounted.map { Int($0.tempo.rounded()) == 90 } == true

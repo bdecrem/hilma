@@ -296,6 +296,25 @@ LEVELING.md, and this file keeps the pointer.
   thresholds are a first guess; his next word on them ("too jumpy", "too slow to come back")
   changes the numbers in `FlexTempo`, nothing else. Not played by him yet.
 
+- 2026-12-10, 0.1 (146), after he played Flex on Roosevelt Road's melody (the B2 module's song,
+  an A to pass): "THAT TYPE of level should go like this: (1) Practice it, in flex mode (2) and
+  then when you're ready, it goes, 'now do the test' ... flex mode: on by default for these
+  types of cases, (ii) jump down / up in steps that are twice as big ... (iii) jumps are twice
+  as sticky: don't jump down or up as fast - take twice as long", and of the UI: "either (a) the
+  practice is a different step ... or (b) there are two buttons in the UI: Practice and Do It
+  ... THINK LIKE A DESIGNER AND PICK THE BEST ONE". What moved: every song played for a goal (a
+  module's song, a level's song on the map) has two modes on one switch, Practice and "For the
+  A"; it opens in Practice with Flex on, nothing in Practice counts, the run for the grade is
+  full speed with no Flex; a Practice run at full speed at the grade says "You're ready" and
+  offers the other side. Two buttons, not two steps: practice has nothing to pass and the way
+  between the two goes both ways. Flex's steps are a fifth down and a tenth up now, on the sixth
+  mistake in sixteen notes and after sixteen right (or four clean bars), everywhere it runs,
+  lessons included (my call: one feel under one name; he asked for it on these songs). The
+  goal's number in the HUD is the accuracy against the grade, not points. My reading: a gate
+  that wants a grade at full speed is two activities, rehearsing and performing, and he wants
+  the app to say which one he is in and when to move. His reaction to the feel is the next
+  line here.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the
