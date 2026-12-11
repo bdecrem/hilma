@@ -218,6 +218,15 @@ test('a failed reply is heard and recorded', async () => {
   assert.ok(f.rows.some((x) => x.role === 'event' && x.text === 'reply failed: prompt is too long'))
 })
 
+test('a meeting he ended can be followed by a new one at once', async () => {
+  const f = fake()
+  const a = await read(await P.startMeeting(post({}), f.d))
+  f.rows.push({ id: f.rows.length + 1000, session: a.body.session, role: 'event', text: 'ended: you, 0 s', at: new Date(f.d.now()).toISOString(), call: P.PHONE })
+  f.tick(2)
+  assert.equal((await P.startMeeting(post({}), f.d)).status, 200, 'the next meeting starts')
+  assert.equal((await P.startMeeting(post({}), f.d)).status, 429, 'a double tap on that one is still refused')
+})
+
 test('limits: a second start within seconds and too many in an hour are refused before minting', async () => {
   const f = fake()
   assert.equal((await P.startMeeting(post({}), f.d)).status, 200)

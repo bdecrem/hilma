@@ -36,7 +36,8 @@ export const kitVoiceId = (session: string) => PREFIX + session
 export const isKitVoiceId = (id: unknown): id is string => typeof id === 'string' && id.startsWith(PREFIX)
 
 // Limits. A token that is minted and never used holds one of the workspace's ElevenLabs slots, so
-// a start that repeats (a double tap, a loop) is refused before anything is minted.
+// a start that repeats (a double tap, a loop) is refused before anything is minted. The gap holds
+// only while the meeting just started is still open.
 export const START_GAP_S = 15
 export const STARTS_AN_HOUR = 10
 export const NOTE_MAX_BYTES = 4_000_000 // Vercel takes 4.5 MB; five minutes of AAC at 64 kbps is 2.4 MB
@@ -129,12 +130,18 @@ export async function startMeeting(req: Request, d: PhoneDeps): Promise<Response
 
   const hour = await d.phoneRows(new Date(d.now() - 3600e3), 2000)
   const starts = hour.filter((t) => t.role === 'event' && (t.text === 'started' || t.text === 'resumed'))
-  const last = starts.reduce((m, t) => Math.max(m, new Date(t.at).getTime()), 0)
-  // A reconnect may follow its start closely; a new meeting may not (a double tap, a loop).
+  // A reconnect may follow its start closely; a new meeting may not while the one just started
+  // is still open (a double tap, a loop). After he ends a meeting he can start the next at once
+  // (Dec 11, 2026: he ended a call to switch voices, tried again three times within 15 s and got
+  // "Kit can't talk right now" each time); the hourly cap still stops a loop.
+  const open = bySession(hour)
+  const last = starts
+    .filter((t) => !ended(open.get(t.session) ?? []))
+    .reduce((m, t) => Math.max(m, new Date(t.at).getTime()), 0)
   if (!resumed && d.now() - last < START_GAP_S * 1000) return json({ error: 'One moment, then try again.' }, 429)
   if (starts.length >= STARTS_AN_HOUR) return json({ error: 'That is a lot of meetings this hour. Try again later, or leave a note.' }, 429)
   // A meeting the phone never closed (the app was killed) is closed now, so it reads as over.
-  for (const [id, rows] of bySession(hour)) {
+  for (const [id, rows] of open) {
     if (id !== session && !ended(rows)) {
       await d.addTurn(id, 'event', 'ended: not closed by the phone')
       d.later(() => d.minutesAfter('meeting', id))
