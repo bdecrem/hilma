@@ -15,6 +15,20 @@ interface Project {
 
 const projects: Project[] = [
   {
+    name: 'ola',
+    url: 'https://ola.cx',
+    shortDesc: 'an ai coding and research agent for activists and academics, running on local and open-weight models. you ask in plain words and it does the work in its own little computer: cleans up a spreadsheet, reads a stack of documents, builds the tool or the page you need. the local part runs on one mac studio on a desk.',
+    fullDesc: 'web app, mac app, iphone app. invite only for now.',
+    status: 'wip',
+  },
+  {
+    name: 'takt',
+    url: 'https://takt.pizza',
+    shortDesc: 'piano lessons for grown-ups: the conservatory and the club. a band is always playing, it listens to your midi keyboard, and it unmutes as you play clean. level one is the blues; flip a switch and the same lessons run through berlin\'s clubs instead. ask the agent to change a track and it makes you your own version.',
+    fullDesc: 'mac and iphone app. every lesson ends with a loop you can export as midi.',
+    status: 'wip',
+  },
+  {
     name: 'macinclaude',
     url: 'https://github.com/bdecrem/Macinclaude',
     shortDesc: 'breathing new life into my 1986 macintosh plus. first we let it onto our wifi through a 9600 baud modem. one thing led to another, and now it runs a full unix subsystem (including ssh, with handshake keys generated on-device), a claude code agent, and a 250k-parameter llm trained on 1986 usenet posts.',
