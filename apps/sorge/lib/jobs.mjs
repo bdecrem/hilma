@@ -279,16 +279,18 @@ async function addPhase(id, dir, resumed = false) {
   store.jobs.update(id, { state: 'done', added, not_got: notGot, finished: new Date().toISOString(),
     summary: `${plural(added, 'document')} added${notGot.length ? `; could not be got: ${notGot.map(x => `${x.what} (${x.why})`).join('; ')}` : ''}.` })
   log(id, 'done', added, 'added', notGot.length, 'not got')
-  // what the collector found beyond what was approved is a new request, and it waits for Bart
+  // what the collector found and did not bring in is a new request. Inside the number Bart already said yes to, it
+  // starts by itself (Dec 11: 13 Congressional Record items of an approved 60 asked him a second time); beyond it, it waits for him
   const rest = over.length + more.length
+  const within = j.approval === 'yes' && added + rest <= j.limit_docs
   if (rest) {
     const list = [...over.map(e => `${e.title}${e.doc_date ? ` (${e.doc_date})` : ''}: ${e.source_url || e.file_url || ''}`),
       ...more.map(x => `${x.title}${x.date ? ` (${x.date})` : ''}: ${x.url || ''}`)].slice(0, 300).join('\n')
     const r = await request({ chapter: j.chapter_id, chat: j.chat_id, by: j.requested_by, note: j.request_note, estimate: rest,
       title: `${j.title.replace(/ \(the rest\)$/, '')} (the rest)`,
       what: `${j.what}\n\nAn earlier collection of this source brought in ${added}; these were found and not yet collected:\n${list}`,
-      mustAsk: 'the rest of a collection, beyond what was approved', parent: id })
-    log(id, 'the rest waits for Bart:', r.job.id)
+      ...(within ? { approvedBy: j.decided_by } : { mustAsk: 'the rest of a collection, beyond what was approved' }), parent: id })
+    log(id, within ? 'the rest starts, inside what was approved:' : 'the rest waits for Bart:', r.job.id)
   }
 }
 const plainFailure = s => /HTTP 404/.test(s) ? 'the link no longer works' : /HTTP 40[13]/.test(s) ? 'the site refused it'
