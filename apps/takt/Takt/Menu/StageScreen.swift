@@ -689,401 +689,405 @@ struct SongArt: View {
 
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: 8)
-        Canvas { ctx, size in
-            let w = size.width, h = size.height
-            let ink = Palette.text, hot = Palette.signal, dim = Palette.muted
-            switch kind {
-            case "river":
-                // A slow river: five lazy lines, the middle one lit.
-                for i in 0..<5 {
-                    var p = Path()
-                    let y0 = h * (0.2 + 0.15 * CGFloat(i))
-                    p.move(to: CGPoint(x: 0, y: y0))
-                    p.addCurve(to: CGPoint(x: w, y: y0 + (i % 2 == 0 ? 6 : -6)),
-                               control1: CGPoint(x: w * 0.35, y: y0 - 14), control2: CGPoint(x: w * 0.65, y: y0 + 14))
-                    ctx.stroke(p, with: .color(i == 2 ? hot : i % 2 == 0 ? ink : dim), lineWidth: i == 2 ? 3 : 1.5)
-                }
-            case "boogie":
-                // The boogie: a staircase that climbs and jumps back, the thumb's step lit.
-                let n = 6
-                let sw = w / CGFloat(n + 1)
-                for i in 0..<n {
-                    let x = sw * 0.5 + sw * CGFloat(i)
-                    let y = h * 0.82 - CGFloat(i % 4) * h * 0.16
-                    let r = CGRect(x: x, y: y - 10, width: sw * 0.8, height: 10)
-                    ctx.fill(Path(roundedRect: r, cornerRadius: 2), with: .color(i % 4 == 1 ? hot : ink))
-                }
-            case "boots":
-                // The Texas shuffle: three rows of long-short stomps (the shuffle's two eighths),
-                // the backbeat lit. Three a row: each is 0.18 w + 4 + 8 wide, so 3 × 0.26 w = 0.78 w
-                // from x = 0.11 w ends at 0.89 w, inside the tile.
-                for row in 0..<3 {
-                    let y = h * (0.26 + 0.24 * CGFloat(row))
-                    var x = w * 0.11
-                    for i in 0..<3 {
-                        let long = w * 0.13, short = w * 0.05
-                        let r1 = CGRect(x: x, y: y - 4, width: long, height: 8)
-                        ctx.fill(Path(roundedRect: r1, cornerRadius: 2), with: .color(i == 1 && row == 1 ? hot : ink))
-                        let r2 = CGRect(x: x + long + 4, y: y - 3, width: short, height: 6)
-                        ctx.fill(Path(roundedRect: r2, cornerRadius: 2), with: .color(dim))
-                        x += long + short + 4 + w * 0.08
-                    }
-                }
-            case "lantern":
-                // The minor blues: a ring of dim dots around one warm one, low in the frame.
-                let cx = w * 0.5, cy = h * 0.56, rad = min(w, h) * 0.3
-                for i in 0..<12 {
-                    let a = Double(i) / 12 * 2 * .pi - .pi / 2
-                    let x = cx + rad * cos(a), y = cy + rad * sin(a)
-                    let rr: CGFloat = i % 3 == 0 ? 3 : 2
-                    ctx.fill(Path(ellipseIn: CGRect(x: x - rr, y: y - rr, width: 2 * rr, height: 2 * rr)),
-                             with: .color(i % 3 == 0 ? ink : dim))
-                }
-                ctx.fill(Path(ellipseIn: CGRect(x: cx - 7, y: cy - 7, width: 14, height: 14)), with: .color(hot))
-            case "crossroads":
-                // The Delta: two roads crossing, the meeting lit. The roads run corner to corner
-                // inside a 0.14 w inset, so they clear the tile's rounded corners.
-                for (a, b) in [(CGPoint(x: w * 0.14, y: h * 0.86), CGPoint(x: w * 0.86, y: h * 0.14)),
-                               (CGPoint(x: w * 0.14, y: h * 0.14), CGPoint(x: w * 0.86, y: h * 0.86))] {
-                    var p = Path()
-                    p.move(to: a)
-                    p.addLine(to: b)
-                    ctx.stroke(p, with: .color(ink), lineWidth: 2)
-                }
-                for (dx, dy) in [(-1.0, -1.0), (1.0, -1.0), (-1.0, 1.0), (1.0, 1.0)] {
-                    let x = w * 0.5 + dx * w * 0.22, y = h * 0.5 + dy * h * 0.22
-                    ctx.fill(Path(ellipseIn: CGRect(x: x - 2, y: y - 2, width: 4, height: 4)), with: .color(dim))
-                }
-                ctx.fill(Path(ellipseIn: CGRect(x: w * 0.5 - 7, y: h * 0.5 - 7, width: 14, height: 14)), with: .color(hot))
-            case "gramophone":
-                // A 78: the disc centred, radius 0.36 of the short side (so 0.14–0.86 of it),
-                // three grooves at 0.29, 0.22 and 0.15, the label (radius 0.09) lit.
-                let m = min(w, h), cx = w * 0.5, cy = h * 0.5
-                func ring(_ r: CGFloat) -> Path { Path(ellipseIn: CGRect(x: cx - r, y: cy - r, width: 2 * r, height: 2 * r)) }
-                ctx.stroke(ring(m * 0.36), with: .color(ink), lineWidth: 2)
-                for r in [0.29, 0.22, 0.15] { ctx.stroke(ring(m * r), with: .color(dim), lineWidth: 1) }
-                ctx.fill(ring(m * 0.09), with: .color(hot))
-            case "cornet":
-                // The horn from the side: the tube along 0.56 h from 0.14 w to 0.62 w, the bell a
-                // flare from there to 0.86 w opening to 0.36–0.76 h, lit; three valves standing on
-                // the tube at 0.28, 0.39 and 0.50 w, 0.34–0.56 h, a cap on each.
-                var tube = Path()
-                tube.move(to: CGPoint(x: w * 0.14, y: h * 0.56))
-                tube.addLine(to: CGPoint(x: w * 0.62, y: h * 0.56))
-                ctx.stroke(tube, with: .color(ink), style: StrokeStyle(lineWidth: 3, lineCap: .round))
-                var bell = Path()
-                bell.move(to: CGPoint(x: w * 0.62, y: h * 0.56))
-                bell.addLine(to: CGPoint(x: w * 0.86, y: h * 0.36))
-                bell.addLine(to: CGPoint(x: w * 0.86, y: h * 0.76))
-                bell.closeSubpath()
-                ctx.fill(bell, with: .color(hot))
-                for x in [0.28, 0.39, 0.50] {
-                    var v = Path()
-                    v.move(to: CGPoint(x: w * x, y: h * 0.56))
-                    v.addLine(to: CGPoint(x: w * x, y: h * 0.36))
-                    ctx.stroke(v, with: .color(ink), lineWidth: 2)
-                    ctx.fill(Path(ellipseIn: CGRect(x: w * x - 3, y: h * 0.34 - 3, width: 6, height: 6)), with: .color(dim))
-                }
-            case "triplets":
-                // The Delta boogie: the slide's triplets, three rows of three dots climbing, the
-                // landing a bar at the right, lit. Dots 0.09 w apart from 0.12 w, the bar at 0.72 w.
-                for row in 0..<3 {
-                    let y = h * (0.3 + 0.2 * CGFloat(row))
-                    for i in 0..<3 {
-                        let x = w * 0.14 + CGFloat(i) * w * 0.1 + CGFloat(row) * w * 0.07
-                        ctx.fill(Path(ellipseIn: CGRect(x: x - 3, y: y - 3, width: 6, height: 6)), with: .color(row == 2 ? ink : dim))
-                    }
-                }
-                ctx.fill(Path(roundedRect: CGRect(x: w * 0.72, y: h * 0.24, width: w * 0.12, height: h * 0.52), cornerRadius: 2), with: .color(hot))
-            case "amp":
-                // The electric Chicago boogie: an amp. The cabinet inset 0.16 w / 0.18 h, a row of
-                // five knobs at 0.28 h from 0.26 w to 0.74 w (0.12 w apart), the last one on ten,
-                // lit; the speaker centred at 0.6 h, radius 0.17 of the short side, so it spans
-                // 0.43–0.77 h, inside the cabinet's 0.84 h floor.
-                ctx.stroke(Path(roundedRect: CGRect(x: w * 0.16, y: h * 0.18, width: w * 0.68, height: h * 0.66), cornerRadius: 4),
-                           with: .color(ink), lineWidth: 2)
-                for i in 0..<5 {
-                    let x = w * (0.26 + 0.12 * CGFloat(i)), y = h * 0.28, rr: CGFloat = i == 4 ? 4 : 2.5
-                    ctx.fill(Path(ellipseIn: CGRect(x: x - rr, y: y - rr, width: 2 * rr, height: 2 * rr)), with: .color(i == 4 ? hot : dim))
-                }
-                let sr = min(w, h) * 0.17, sc = CGPoint(x: w * 0.5, y: h * 0.6)
-                ctx.stroke(Path(ellipseIn: CGRect(x: sc.x - sr, y: sc.y - sr, width: 2 * sr, height: 2 * sr)), with: .color(ink), lineWidth: 2)
-                ctx.stroke(Path(ellipseIn: CGRect(x: sc.x - sr * 0.55, y: sc.y - sr * 0.55, width: sr * 1.1, height: sr * 1.1)), with: .color(dim), lineWidth: 1)
-                ctx.fill(Path(ellipseIn: CGRect(x: sc.x - 3, y: sc.y - 3, width: 6, height: 6)), with: .color(ink))
-            case "duo":
-                // The guitar and the piano trading (McLemore). Left, three piano keys: each 0.09 w
-                // wide with 0.03 w between, so 3 × 0.09 + 2 × 0.03 = 0.33 w from 0.12 w to 0.45 w,
-                // 0.22 h to 0.78 h, the middle one struck. Right, six strings from 0.55 w to 0.88 w,
-                // 0.1 h apart from 0.25 h to 0.75 h, the sting a dot on the second. Margins 0.12 w
-                // both sides, 0.1 w between the two.
-                for i in 0..<3 {
-                    let r = CGRect(x: w * (0.12 + 0.12 * CGFloat(i)), y: h * 0.22, width: w * 0.09, height: h * 0.56)
-                    if i == 1 {
-                        ctx.fill(Path(roundedRect: r, cornerRadius: 2), with: .color(ink))
-                    } else {
-                        ctx.stroke(Path(roundedRect: r.insetBy(dx: 0.75, dy: 0.75), cornerRadius: 2), with: .color(ink), lineWidth: 1.5)
-                    }
-                }
-                for i in 0..<6 {
-                    var p = Path()
-                    let y = h * (0.25 + 0.1 * CGFloat(i))
-                    p.move(to: CGPoint(x: w * 0.55, y: y))
-                    p.addLine(to: CGPoint(x: w * 0.88, y: y))
-                    ctx.stroke(p, with: .color(i == 1 ? ink : dim), lineWidth: i == 1 ? 1.5 : 1)
-                }
-                ctx.fill(Path(ellipseIn: CGRect(x: w * 0.715 - 4.5, y: h * 0.35 - 4.5, width: 9, height: 9)), with: .color(hot))
-            case "road":
-                // Roosevelt Road: a road running to the horizon. The horizon is a line at 0.32 h
-                // from 0.14 w to 0.86 w; the road's two edges run from the vanishing point
-                // (0.5 w, 0.32 h) to (0.2 w, 0.84 h) and (0.8 w, 0.84 h). The center line is three
-                // dashes on the way down from the point to (0.5 w, 0.84 h), 0.52 h long: at
-                // 0.15–0.27, 0.42–0.60 and 0.76–1.0 of it, each wider (1.5, 2.5, 4 pt), the
-                // nearest lit.
-                var horizon = Path()
-                horizon.move(to: CGPoint(x: w * 0.14, y: h * 0.32))
-                horizon.addLine(to: CGPoint(x: w * 0.86, y: h * 0.32))
-                ctx.stroke(horizon, with: .color(dim), lineWidth: 1)
-                for x in [0.2, 0.8] {
-                    var edge = Path()
-                    edge.move(to: CGPoint(x: w * 0.5, y: h * 0.32))
-                    edge.addLine(to: CGPoint(x: w * x, y: h * 0.84))
-                    ctx.stroke(edge, with: .color(ink), lineWidth: 2)
-                }
-                for (i, d) in [(0.15, 0.27), (0.42, 0.60), (0.76, 1.0)].enumerated() {
-                    var dash = Path()
-                    dash.move(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.0)))
-                    dash.addLine(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.1)))
-                    ctx.stroke(dash, with: .color(i == 2 ? hot : dim), lineWidth: [1.5, 2.5, 4][i])
-                }
-            case "el":
-                // Lake Street: the L on its trestle. The deck is a line at 0.5 h from 0.1 w to
-                // 0.9 w with a lighter one 0.05 h under it (the girder). Three legs stand at
-                // 0.22 w, 0.5 w and 0.78 w from the girder down to 0.86 h, each braced by a
-                // diagonal to the next leg's foot (two braces). Two cars ride the deck: 0.24 w
-                // wide and 0.17 h tall with a 0.03 w gap, from 0.2 w and 0.47 w, the front one
-                // lit, each with two windows 0.05 w wide.
-                var deck = Path()
-                deck.move(to: CGPoint(x: w * 0.1, y: h * 0.5))
-                deck.addLine(to: CGPoint(x: w * 0.9, y: h * 0.5))
-                ctx.stroke(deck, with: .color(ink), lineWidth: 2)
-                var girder = Path()
-                girder.move(to: CGPoint(x: w * 0.1, y: h * 0.55))
-                girder.addLine(to: CGPoint(x: w * 0.9, y: h * 0.55))
-                ctx.stroke(girder, with: .color(dim), lineWidth: 1)
-                let legs: [CGFloat] = [0.22, 0.5, 0.78]
-                for x in legs {
-                    var leg = Path()
-                    leg.move(to: CGPoint(x: w * x, y: h * 0.55))
-                    leg.addLine(to: CGPoint(x: w * x, y: h * 0.86))
-                    ctx.stroke(leg, with: .color(ink), lineWidth: 1.5)
-                }
-                for i in 0..<2 {
-                    var brace = Path()
-                    brace.move(to: CGPoint(x: w * legs[i], y: h * 0.55))
-                    brace.addLine(to: CGPoint(x: w * legs[i + 1], y: h * 0.86))
-                    ctx.stroke(brace, with: .color(dim), lineWidth: 1)
-                }
-                for (i, x) in [0.2, 0.47].enumerated() {
-                    let car = CGRect(x: w * x, y: h * 0.5 - h * 0.17 - 1, width: w * 0.24, height: h * 0.17)
-                    ctx.stroke(Path(roundedRect: car, cornerRadius: 2), with: .color(i == 1 ? hot : ink), lineWidth: 1.5)
-                    for wx in [0.04, 0.15] {
-                        let win = CGRect(x: car.minX + w * wx, y: car.minY + car.height * 0.25, width: w * 0.05, height: car.height * 0.35)
-                        ctx.fill(Path(win), with: .color(i == 1 ? hot : dim))
-                    }
-                }
-            case "rails":
-                // Tutwiler: the track out of the depot. Two rails run from the bottom (0.2 w and
-                // 0.8 w at 0.86 h) toward one point, stopping at 0.24 h (0.46 w and 0.54 w). Five
-                // ties cross them at 0.86, 0.68, 0.54, 0.43 and 0.34 h, each a tenth wider than
-                // the gauge there on both sides; the nearest tie is lit.
-                func rail(_ y: CGFloat, left: Bool) -> CGFloat {
-                    let k = (0.86 - y) / (0.86 - 0.24)
-                    return left ? 0.2 + 0.26 * k : 0.8 - 0.26 * k
-                }
-                for left in [true, false] {
-                    var r = Path()
-                    r.move(to: CGPoint(x: w * rail(0.86, left: left), y: h * 0.86))
-                    r.addLine(to: CGPoint(x: w * rail(0.24, left: left), y: h * 0.24))
-                    ctx.stroke(r, with: .color(ink), lineWidth: 2)
-                }
-                for (i, y) in [0.86, 0.68, 0.54, 0.43, 0.34].enumerated() {
-                    let l = rail(y, left: true), r = rail(y, left: false), over = (r - l) * 0.1
-                    var tie = Path()
-                    tie.move(to: CGPoint(x: w * (l - over), y: h * y))
-                    tie.addLine(to: CGPoint(x: w * (r + over), y: h * y))
-                    ctx.stroke(tie, with: .color(i == 0 ? hot : dim), lineWidth: [3.5, 2.5, 2, 1.5, 1][i])
-                }
-            case "penumbra":
-                // Halbschatten, the half shadow: two discs of radius 0.26 of the short side, their
-                // centres 0.16 w apart on the middle line (0.42 w and 0.58 w), so the pair spans
-                // 0.16 w to 0.84 w on an 80 pt tile and 0.24 h to 0.76 h. The left one an outline,
-                // the right one the shadow, the lens where they overlap lit.
-                let rr = min(w, h) * 0.26
-                let a = Path(ellipseIn: CGRect(x: w * 0.42 - rr, y: h * 0.5 - rr, width: 2 * rr, height: 2 * rr))
-                let b = Path(ellipseIn: CGRect(x: w * 0.58 - rr, y: h * 0.5 - rr, width: 2 * rr, height: 2 * rr))
-                ctx.fill(b, with: .color(dim.opacity(0.55)))
-                var lens = ctx
-                lens.clip(to: a)
-                lens.fill(b, with: .color(hot))
-                ctx.stroke(a, with: .color(ink), lineWidth: 2)
-            case "tide":
-                // Gezeiten, the tides: the moon on the water. The horizon is a line at 0.6 h from
-                // 0.14 w to 0.86 w. The moon is a half disc sitting on it, centred at 0.5 w, radius
-                // 0.22 of the short side (on an 80 pt tile: 0.28 w to 0.72 w, its top at 0.38 h),
-                // lit. Under the horizon its reflection: three strokes 0.09 h apart (0.69, 0.78,
-                // 0.87 h), each narrower (0.36, 0.24, 0.12 w), centred, the nearest in ink and the
-                // two below fading, so the pull reads down the tile. Margins 0.14 w a side, 0.13 h
-                // under the last stroke.
-                let rr = min(w, h) * 0.22
-                var moon = Path()
-                moon.addArc(center: CGPoint(x: w * 0.5, y: h * 0.6), radius: rr, startAngle: .degrees(180), endAngle: .degrees(0), clockwise: false)
-                moon.closeSubpath()
-                ctx.fill(moon, with: .color(hot))
-                var horizon = Path()
-                horizon.move(to: CGPoint(x: w * 0.14, y: h * 0.6))
-                horizon.addLine(to: CGPoint(x: w * 0.86, y: h * 0.6))
-                ctx.stroke(horizon, with: .color(ink), lineWidth: 2)
-                for (i, width) in [0.36, 0.24, 0.12].enumerated() {
-                    var p = Path()
-                    let y = h * (0.69 + 0.09 * CGFloat(i))
-                    p.move(to: CGPoint(x: w * (0.5 - width / 2), y: y))
-                    p.addLine(to: CGPoint(x: w * (0.5 + width / 2), y: y))
-                    ctx.stroke(p, with: .color(i == 0 ? ink : dim.opacity(i == 1 ? 1 : 0.6)), style: StrokeStyle(lineWidth: 2, lineCap: .round))
-                }
-            case "backlight":
-                // Gegenlicht, against the light: a disc in silhouette with the light behind it.
-                // Centred; the halo a lit ring of radius 0.27 of the short side, the silhouette a
-                // disc of 0.21 in the panel's colour, outlined, in front of it (so 0.06 of light shows round its edge), and
-                // eight rays from 0.32 to 0.40 (on an 80 pt tile they end 8 pt from the edges).
-                let c = CGPoint(x: w * 0.5, y: h * 0.5), m = min(w, h)
-                let halo = m * 0.27, disc = m * 0.21
-                ctx.fill(Path(ellipseIn: CGRect(x: c.x - halo, y: c.y - halo, width: 2 * halo, height: 2 * halo)), with: .color(hot))
-                ctx.fill(Path(ellipseIn: CGRect(x: c.x - disc, y: c.y - disc, width: 2 * disc, height: 2 * disc)), with: .color(Palette.panel))
-                ctx.stroke(Path(ellipseIn: CGRect(x: c.x - disc, y: c.y - disc, width: 2 * disc, height: 2 * disc)), with: .color(ink), lineWidth: 1.5)
-                for i in 0..<8 {
-                    // Typed step by step: the mixed Double / CGFloat one-liners took this body
-                    // past the type-checker's time limit on Xcode 26.2.
-                    let a: Double = Double(i) * Double.pi / 4 + Double.pi / 8
-                    let dx: CGFloat = CGFloat(cos(a)), dy: CGFloat = CGFloat(sin(a))
-                    let r0: CGFloat = m * 0.32, r1: CGFloat = m * 0.40
-                    var p = Path()
-                    p.move(to: CGPoint(x: c.x + r0 * dx, y: c.y + r0 * dy))
-                    p.addLine(to: CGPoint(x: c.x + r1 * dx, y: c.y + r1 * dy))
-                    ctx.stroke(p, with: .color(i % 2 == 0 ? hot : dim), style: StrokeStyle(lineWidth: 2, lineCap: .round))
-                }
-            case "afterglow":
-                // Restlicht, the light left on: a lit doorway seen from the dark room and its
-                // light on the floor. The door is 0.20 w wide and 0.46 h tall, centred (0.40 w to
-                // 0.60 w, 0.18 h to 0.64 h); its light falls from the sill to 0.84 h and widens
-                // to 0.20 w … 0.80 w, fainter than the door; the floor is a line at the sill from
-                // 0.14 w to 0.86 w. On an 80 pt tile: 14 pt over the door, 13 pt under the
-                // light, 16 pt each side of it.
-                let door = CGRect(x: w * 0.40, y: h * 0.18, width: w * 0.20, height: h * 0.46)
-                var spill = Path()
-                spill.move(to: CGPoint(x: door.minX, y: door.maxY))
-                spill.addLine(to: CGPoint(x: door.maxX, y: door.maxY))
-                spill.addLine(to: CGPoint(x: w * 0.80, y: h * 0.84))
-                spill.addLine(to: CGPoint(x: w * 0.20, y: h * 0.84))
-                spill.closeSubpath()
-                ctx.fill(spill, with: .color(hot.opacity(0.35)))
-                var floor = Path()
-                floor.move(to: CGPoint(x: w * 0.14, y: door.maxY))
-                floor.addLine(to: CGPoint(x: w * 0.86, y: door.maxY))
-                ctx.stroke(floor, with: .color(dim), lineWidth: 1)
-                ctx.fill(Path(door), with: .color(hot))
-                ctx.stroke(Path(door), with: .color(ink), lineWidth: 1.5)
-            case "scatter":
-                // Streulicht, stray light: a beam from the left edge to a point at 0.42 w, 0.5 h,
-                // scattered from there into seven short strokes at uneven angles and lengths, the
-                // longest lit. The strokes start 0.06 of the short side out from the point and end
-                // at most 0.36 out: on an 80 pt tile 0.78 w at the farthest, 11 pt from the edge.
-                let c = CGPoint(x: w * 0.42, y: h * 0.5), m = min(w, h)
-                var beam = Path()
-                beam.move(to: CGPoint(x: w * 0.08, y: h * 0.5))
-                beam.addLine(to: c)
-                ctx.stroke(beam, with: .color(hot), style: StrokeStyle(lineWidth: 2.5, lineCap: .round))
-                let rays: [(Double, CGFloat)] = [(-1.1, 0.30), (-0.55, 0.36), (-0.1, 0.22), (0.35, 0.33), (0.8, 0.26), (1.3, 0.20), (2.2, 0.14)]
-                for (i, ray) in rays.enumerated() {
-                    let dx: CGFloat = CGFloat(cos(ray.0)), dy: CGFloat = CGFloat(sin(ray.0))
-                    let r0: CGFloat = m * 0.06, r1: CGFloat = m * ray.1
-                    var p = Path()
-                    p.move(to: CGPoint(x: c.x + r0 * dx, y: c.y + r0 * dy))
-                    p.addLine(to: CGPoint(x: c.x + r1 * dx, y: c.y + r1 * dy))
-                    ctx.stroke(p, with: .color(i == 1 ? hot : i % 2 == 0 ? ink : dim), style: StrokeStyle(lineWidth: 1.5, lineCap: .round))
-                }
-                ctx.fill(Path(ellipseIn: CGRect(x: c.x - 3, y: c.y - 3, width: 6, height: 6)), with: .color(hot))
-            case "wisp":
-                // Irrlicht, the will-o'-the-wisp: a light that is never where you last saw it.
-                // Five faint dots along a wandering line from the lower left (0.18 w, 0.78 h)
-                // to the light at 0.70 w, 0.34 h: a lit disc of 0.07 of the short side in a
-                // halo of 0.16 (on an 80 pt tile it ends 11 pt from the right edge).
-                let m = min(w, h)
-                let trail: [(CGFloat, CGFloat)] = [(0.18, 0.78), (0.30, 0.62), (0.26, 0.48), (0.42, 0.44), (0.52, 0.58)]
-                for (i, q) in trail.enumerated() {
-                    let r: CGFloat = m * (0.022 + 0.006 * CGFloat(i))
-                    ctx.fill(Path(ellipseIn: CGRect(x: w * q.0 - r, y: h * q.1 - r, width: 2 * r, height: 2 * r)),
-                             with: .color(dim.opacity(0.35 + 0.12 * Double(i))))
-                }
-                let c = CGPoint(x: w * 0.70, y: h * 0.34)
-                let halo: CGFloat = m * 0.16, disc: CGFloat = m * 0.07
-                ctx.fill(Path(ellipseIn: CGRect(x: c.x - halo, y: c.y - halo, width: 2 * halo, height: 2 * halo)), with: .color(hot.opacity(0.25)))
-                ctx.fill(Path(ellipseIn: CGRect(x: c.x - disc, y: c.y - disc, width: 2 * disc, height: 2 * disc)), with: .color(hot))
-            case "stoptime":
-                // Chicago stop time: the riff's five bars climbing, then the gap, then the hit.
-                // Five bars 0.09 w wide at 0.11 w apart from x = 0.1 w end at 0.64 w; the hit sits
-                // at 0.78 w; the gap between reads as the stop.
-                for i in 0..<5 {
-                    let x = w * 0.1 + CGFloat(i) * w * 0.11
-                    let hh = h * (0.22 + 0.1 * CGFloat(i))
-                    ctx.fill(Path(roundedRect: CGRect(x: x, y: h * 0.78 - hh, width: w * 0.09, height: hh), cornerRadius: 2),
-                             with: .color(i == 4 ? ink : dim))
-                }
-                ctx.fill(Path(roundedRect: CGRect(x: w * 0.78, y: h * 0.78 - h * 0.62, width: w * 0.12, height: h * 0.62), cornerRadius: 2),
-                         with: .color(hot))
-                var p = Path()
-                p.move(to: CGPoint(x: w * 0.08, y: h * 0.78))
-                p.addLine(to: CGPoint(x: w * 0.92, y: h * 0.78))
-                ctx.stroke(p, with: .color(dim), lineWidth: 1)
-            case "pulse":
-                // Minimal: a grid of dots, one lit, one row of rims.
-                let cols = 6, rows = 4
-                for r in 0..<rows {
-                    for c in 0..<cols {
-                        let x = w * (0.14 + 0.72 * CGFloat(c) / CGFloat(cols - 1))
-                        let y = h * (0.2 + 0.6 * CGFloat(r) / CGFloat(rows - 1))
-                        let on = (r == 1 && c == 3)
-                        let rr: CGFloat = on ? 5 : (r + c) % 3 == 0 ? 3 : 2
-                        ctx.fill(Path(ellipseIn: CGRect(x: x - rr, y: y - rr, width: 2 * rr, height: 2 * rr)),
-                                 with: .color(on ? hot : (r + c) % 3 == 0 ? ink : dim))
-                    }
-                }
-            case "nine":
-                // Deep house: nine soft stacked bars pushed off the grid, one warm.
-                for i in 0..<9 {
-                    let y = h * (0.14 + 0.09 * CGFloat(i))
-                    let push: CGFloat = i % 4 == 1 || i % 4 == 3 ? 10 : 0
-                    let r = CGRect(x: w * 0.16 + push, y: y, width: w * 0.5 + CGFloat(i % 3) * 8, height: 5)
-                    ctx.fill(Path(roundedRect: r, cornerRadius: 2.5), with: .color(i == 4 ? hot : i % 2 == 0 ? ink : dim))
-                }
-            case "abyss":
-                // Dub: one stab and its echoes, each fainter and lower.
-                for i in 0..<5 {
-                    let x = w * (0.16 + 0.17 * CGFloat(i))
-                    let hh = h * (0.5 - 0.09 * CGFloat(i))
-                    let r = CGRect(x: x, y: h * 0.72 - hh, width: w * 0.08, height: hh)
-                    ctx.fill(Path(roundedRect: r, cornerRadius: 2), with: .color(i == 0 ? hot : ink.opacity(1 - 0.18 * Double(i))))
-                }
-                var p = Path()
-                p.move(to: CGPoint(x: w * 0.1, y: h * 0.72))
-                p.addLine(to: CGPoint(x: w * 0.9, y: h * 0.72))
-                ctx.stroke(p, with: .color(dim), lineWidth: 1)
-            default:
-                ctx.fill(Path(ellipseIn: CGRect(x: w * 0.4, y: h * 0.4, width: w * 0.2, height: h * 0.2)), with: .color(hot))
-            }
-        }
+        Canvas { ctx, size in draw(&ctx, size) }
         .background(shape.fill(Palette.ground))
         .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
         .clipShape(shape)
         .accessibilityHidden(true)
+    }
+
+    /// A method, not the Canvas closure: as one closure the drawings were past the type-checker's
+    /// limit on Xcode 26.2; here each statement is checked on its own.
+    private func draw(_ ctx: inout GraphicsContext, _ size: CGSize) {
+        let w = size.width, h = size.height
+        let ink = Palette.text, hot = Palette.signal, dim = Palette.muted
+        switch kind {
+        case "river":
+            // A slow river: five lazy lines, the middle one lit.
+            for i in 0..<5 {
+                var p = Path()
+                let y0 = h * (0.2 + 0.15 * CGFloat(i))
+                p.move(to: CGPoint(x: 0, y: y0))
+                p.addCurve(to: CGPoint(x: w, y: y0 + (i % 2 == 0 ? 6 : -6)),
+                           control1: CGPoint(x: w * 0.35, y: y0 - 14), control2: CGPoint(x: w * 0.65, y: y0 + 14))
+                ctx.stroke(p, with: .color(i == 2 ? hot : i % 2 == 0 ? ink : dim), lineWidth: i == 2 ? 3 : 1.5)
+            }
+        case "boogie":
+            // The boogie: a staircase that climbs and jumps back, the thumb's step lit.
+            let n = 6
+            let sw = w / CGFloat(n + 1)
+            for i in 0..<n {
+                let x = sw * 0.5 + sw * CGFloat(i)
+                let y = h * 0.82 - CGFloat(i % 4) * h * 0.16
+                let r = CGRect(x: x, y: y - 10, width: sw * 0.8, height: 10)
+                ctx.fill(Path(roundedRect: r, cornerRadius: 2), with: .color(i % 4 == 1 ? hot : ink))
+            }
+        case "boots":
+            // The Texas shuffle: three rows of long-short stomps (the shuffle's two eighths),
+            // the backbeat lit. Three a row: each is 0.18 w + 4 + 8 wide, so 3 × 0.26 w = 0.78 w
+            // from x = 0.11 w ends at 0.89 w, inside the tile.
+            for row in 0..<3 {
+                let y = h * (0.26 + 0.24 * CGFloat(row))
+                var x = w * 0.11
+                for i in 0..<3 {
+                    let long = w * 0.13, short = w * 0.05
+                    let r1 = CGRect(x: x, y: y - 4, width: long, height: 8)
+                    ctx.fill(Path(roundedRect: r1, cornerRadius: 2), with: .color(i == 1 && row == 1 ? hot : ink))
+                    let r2 = CGRect(x: x + long + 4, y: y - 3, width: short, height: 6)
+                    ctx.fill(Path(roundedRect: r2, cornerRadius: 2), with: .color(dim))
+                    x += long + short + 4 + w * 0.08
+                }
+            }
+        case "lantern":
+            // The minor blues: a ring of dim dots around one warm one, low in the frame.
+            let cx = w * 0.5, cy = h * 0.56, rad = min(w, h) * 0.3
+            for i in 0..<12 {
+                let a = Double(i) / 12 * 2 * .pi - .pi / 2
+                let x = cx + rad * cos(a), y = cy + rad * sin(a)
+                let rr: CGFloat = i % 3 == 0 ? 3 : 2
+                ctx.fill(Path(ellipseIn: CGRect(x: x - rr, y: y - rr, width: 2 * rr, height: 2 * rr)),
+                         with: .color(i % 3 == 0 ? ink : dim))
+            }
+            ctx.fill(Path(ellipseIn: CGRect(x: cx - 7, y: cy - 7, width: 14, height: 14)), with: .color(hot))
+        case "crossroads":
+            // The Delta: two roads crossing, the meeting lit. The roads run corner to corner
+            // inside a 0.14 w inset, so they clear the tile's rounded corners.
+            for (a, b) in [(CGPoint(x: w * 0.14, y: h * 0.86), CGPoint(x: w * 0.86, y: h * 0.14)),
+                           (CGPoint(x: w * 0.14, y: h * 0.14), CGPoint(x: w * 0.86, y: h * 0.86))] {
+                var p = Path()
+                p.move(to: a)
+                p.addLine(to: b)
+                ctx.stroke(p, with: .color(ink), lineWidth: 2)
+            }
+            for (dx, dy) in [(-1.0, -1.0), (1.0, -1.0), (-1.0, 1.0), (1.0, 1.0)] {
+                let x = w * 0.5 + dx * w * 0.22, y = h * 0.5 + dy * h * 0.22
+                ctx.fill(Path(ellipseIn: CGRect(x: x - 2, y: y - 2, width: 4, height: 4)), with: .color(dim))
+            }
+            ctx.fill(Path(ellipseIn: CGRect(x: w * 0.5 - 7, y: h * 0.5 - 7, width: 14, height: 14)), with: .color(hot))
+        case "gramophone":
+            // A 78: the disc centred, radius 0.36 of the short side (so 0.14–0.86 of it),
+            // three grooves at 0.29, 0.22 and 0.15, the label (radius 0.09) lit.
+            let m = min(w, h), cx = w * 0.5, cy = h * 0.5
+            func ring(_ r: CGFloat) -> Path { Path(ellipseIn: CGRect(x: cx - r, y: cy - r, width: 2 * r, height: 2 * r)) }
+            ctx.stroke(ring(m * 0.36), with: .color(ink), lineWidth: 2)
+            for r in [0.29, 0.22, 0.15] { ctx.stroke(ring(m * r), with: .color(dim), lineWidth: 1) }
+            ctx.fill(ring(m * 0.09), with: .color(hot))
+        case "cornet":
+            // The horn from the side: the tube along 0.56 h from 0.14 w to 0.62 w, the bell a
+            // flare from there to 0.86 w opening to 0.36–0.76 h, lit; three valves standing on
+            // the tube at 0.28, 0.39 and 0.50 w, 0.34–0.56 h, a cap on each.
+            var tube = Path()
+            tube.move(to: CGPoint(x: w * 0.14, y: h * 0.56))
+            tube.addLine(to: CGPoint(x: w * 0.62, y: h * 0.56))
+            ctx.stroke(tube, with: .color(ink), style: StrokeStyle(lineWidth: 3, lineCap: .round))
+            var bell = Path()
+            bell.move(to: CGPoint(x: w * 0.62, y: h * 0.56))
+            bell.addLine(to: CGPoint(x: w * 0.86, y: h * 0.36))
+            bell.addLine(to: CGPoint(x: w * 0.86, y: h * 0.76))
+            bell.closeSubpath()
+            ctx.fill(bell, with: .color(hot))
+            for x in [0.28, 0.39, 0.50] {
+                var v = Path()
+                v.move(to: CGPoint(x: w * x, y: h * 0.56))
+                v.addLine(to: CGPoint(x: w * x, y: h * 0.36))
+                ctx.stroke(v, with: .color(ink), lineWidth: 2)
+                ctx.fill(Path(ellipseIn: CGRect(x: w * x - 3, y: h * 0.34 - 3, width: 6, height: 6)), with: .color(dim))
+            }
+        case "triplets":
+            // The Delta boogie: the slide's triplets, three rows of three dots climbing, the
+            // landing a bar at the right, lit. Dots 0.09 w apart from 0.12 w, the bar at 0.72 w.
+            for row in 0..<3 {
+                let y = h * (0.3 + 0.2 * CGFloat(row))
+                for i in 0..<3 {
+                    let x = w * 0.14 + CGFloat(i) * w * 0.1 + CGFloat(row) * w * 0.07
+                    ctx.fill(Path(ellipseIn: CGRect(x: x - 3, y: y - 3, width: 6, height: 6)), with: .color(row == 2 ? ink : dim))
+                }
+            }
+            ctx.fill(Path(roundedRect: CGRect(x: w * 0.72, y: h * 0.24, width: w * 0.12, height: h * 0.52), cornerRadius: 2), with: .color(hot))
+        case "amp":
+            // The electric Chicago boogie: an amp. The cabinet inset 0.16 w / 0.18 h, a row of
+            // five knobs at 0.28 h from 0.26 w to 0.74 w (0.12 w apart), the last one on ten,
+            // lit; the speaker centred at 0.6 h, radius 0.17 of the short side, so it spans
+            // 0.43–0.77 h, inside the cabinet's 0.84 h floor.
+            ctx.stroke(Path(roundedRect: CGRect(x: w * 0.16, y: h * 0.18, width: w * 0.68, height: h * 0.66), cornerRadius: 4),
+                       with: .color(ink), lineWidth: 2)
+            for i in 0..<5 {
+                let x = w * (0.26 + 0.12 * CGFloat(i)), y = h * 0.28, rr: CGFloat = i == 4 ? 4 : 2.5
+                ctx.fill(Path(ellipseIn: CGRect(x: x - rr, y: y - rr, width: 2 * rr, height: 2 * rr)), with: .color(i == 4 ? hot : dim))
+            }
+            let sr = min(w, h) * 0.17, sc = CGPoint(x: w * 0.5, y: h * 0.6)
+            ctx.stroke(Path(ellipseIn: CGRect(x: sc.x - sr, y: sc.y - sr, width: 2 * sr, height: 2 * sr)), with: .color(ink), lineWidth: 2)
+            ctx.stroke(Path(ellipseIn: CGRect(x: sc.x - sr * 0.55, y: sc.y - sr * 0.55, width: sr * 1.1, height: sr * 1.1)), with: .color(dim), lineWidth: 1)
+            ctx.fill(Path(ellipseIn: CGRect(x: sc.x - 3, y: sc.y - 3, width: 6, height: 6)), with: .color(ink))
+        case "duo":
+            // The guitar and the piano trading (McLemore). Left, three piano keys: each 0.09 w
+            // wide with 0.03 w between, so 3 × 0.09 + 2 × 0.03 = 0.33 w from 0.12 w to 0.45 w,
+            // 0.22 h to 0.78 h, the middle one struck. Right, six strings from 0.55 w to 0.88 w,
+            // 0.1 h apart from 0.25 h to 0.75 h, the sting a dot on the second. Margins 0.12 w
+            // both sides, 0.1 w between the two.
+            for i in 0..<3 {
+                let r = CGRect(x: w * (0.12 + 0.12 * CGFloat(i)), y: h * 0.22, width: w * 0.09, height: h * 0.56)
+                if i == 1 {
+                    ctx.fill(Path(roundedRect: r, cornerRadius: 2), with: .color(ink))
+                } else {
+                    ctx.stroke(Path(roundedRect: r.insetBy(dx: 0.75, dy: 0.75), cornerRadius: 2), with: .color(ink), lineWidth: 1.5)
+                }
+            }
+            for i in 0..<6 {
+                var p = Path()
+                let y = h * (0.25 + 0.1 * CGFloat(i))
+                p.move(to: CGPoint(x: w * 0.55, y: y))
+                p.addLine(to: CGPoint(x: w * 0.88, y: y))
+                ctx.stroke(p, with: .color(i == 1 ? ink : dim), lineWidth: i == 1 ? 1.5 : 1)
+            }
+            ctx.fill(Path(ellipseIn: CGRect(x: w * 0.715 - 4.5, y: h * 0.35 - 4.5, width: 9, height: 9)), with: .color(hot))
+        case "road":
+            // Roosevelt Road: a road running to the horizon. The horizon is a line at 0.32 h
+            // from 0.14 w to 0.86 w; the road's two edges run from the vanishing point
+            // (0.5 w, 0.32 h) to (0.2 w, 0.84 h) and (0.8 w, 0.84 h). The center line is three
+            // dashes on the way down from the point to (0.5 w, 0.84 h), 0.52 h long: at
+            // 0.15–0.27, 0.42–0.60 and 0.76–1.0 of it, each wider (1.5, 2.5, 4 pt), the
+            // nearest lit.
+            var horizon = Path()
+            horizon.move(to: CGPoint(x: w * 0.14, y: h * 0.32))
+            horizon.addLine(to: CGPoint(x: w * 0.86, y: h * 0.32))
+            ctx.stroke(horizon, with: .color(dim), lineWidth: 1)
+            for x in [0.2, 0.8] {
+                var edge = Path()
+                edge.move(to: CGPoint(x: w * 0.5, y: h * 0.32))
+                edge.addLine(to: CGPoint(x: w * x, y: h * 0.84))
+                ctx.stroke(edge, with: .color(ink), lineWidth: 2)
+            }
+            for (i, d) in [(0.15, 0.27), (0.42, 0.60), (0.76, 1.0)].enumerated() {
+                var dash = Path()
+                dash.move(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.0)))
+                dash.addLine(to: CGPoint(x: w * 0.5, y: h * (0.32 + 0.52 * d.1)))
+                ctx.stroke(dash, with: .color(i == 2 ? hot : dim), lineWidth: [1.5, 2.5, 4][i])
+            }
+        case "el":
+            // Lake Street: the L on its trestle. The deck is a line at 0.5 h from 0.1 w to
+            // 0.9 w with a lighter one 0.05 h under it (the girder). Three legs stand at
+            // 0.22 w, 0.5 w and 0.78 w from the girder down to 0.86 h, each braced by a
+            // diagonal to the next leg's foot (two braces). Two cars ride the deck: 0.24 w
+            // wide and 0.17 h tall with a 0.03 w gap, from 0.2 w and 0.47 w, the front one
+            // lit, each with two windows 0.05 w wide.
+            var deck = Path()
+            deck.move(to: CGPoint(x: w * 0.1, y: h * 0.5))
+            deck.addLine(to: CGPoint(x: w * 0.9, y: h * 0.5))
+            ctx.stroke(deck, with: .color(ink), lineWidth: 2)
+            var girder = Path()
+            girder.move(to: CGPoint(x: w * 0.1, y: h * 0.55))
+            girder.addLine(to: CGPoint(x: w * 0.9, y: h * 0.55))
+            ctx.stroke(girder, with: .color(dim), lineWidth: 1)
+            let legs: [CGFloat] = [0.22, 0.5, 0.78]
+            for x in legs {
+                var leg = Path()
+                leg.move(to: CGPoint(x: w * x, y: h * 0.55))
+                leg.addLine(to: CGPoint(x: w * x, y: h * 0.86))
+                ctx.stroke(leg, with: .color(ink), lineWidth: 1.5)
+            }
+            for i in 0..<2 {
+                var brace = Path()
+                brace.move(to: CGPoint(x: w * legs[i], y: h * 0.55))
+                brace.addLine(to: CGPoint(x: w * legs[i + 1], y: h * 0.86))
+                ctx.stroke(brace, with: .color(dim), lineWidth: 1)
+            }
+            for (i, x) in [0.2, 0.47].enumerated() {
+                let car = CGRect(x: w * x, y: h * 0.5 - h * 0.17 - 1, width: w * 0.24, height: h * 0.17)
+                ctx.stroke(Path(roundedRect: car, cornerRadius: 2), with: .color(i == 1 ? hot : ink), lineWidth: 1.5)
+                for wx in [0.04, 0.15] {
+                    let win = CGRect(x: car.minX + w * wx, y: car.minY + car.height * 0.25, width: w * 0.05, height: car.height * 0.35)
+                    ctx.fill(Path(win), with: .color(i == 1 ? hot : dim))
+                }
+            }
+        case "rails":
+            // Tutwiler: the track out of the depot. Two rails run from the bottom (0.2 w and
+            // 0.8 w at 0.86 h) toward one point, stopping at 0.24 h (0.46 w and 0.54 w). Five
+            // ties cross them at 0.86, 0.68, 0.54, 0.43 and 0.34 h, each a tenth wider than
+            // the gauge there on both sides; the nearest tie is lit.
+            func rail(_ y: CGFloat, left: Bool) -> CGFloat {
+                let k = (0.86 - y) / (0.86 - 0.24)
+                return left ? 0.2 + 0.26 * k : 0.8 - 0.26 * k
+            }
+            for left in [true, false] {
+                var r = Path()
+                r.move(to: CGPoint(x: w * rail(0.86, left: left), y: h * 0.86))
+                r.addLine(to: CGPoint(x: w * rail(0.24, left: left), y: h * 0.24))
+                ctx.stroke(r, with: .color(ink), lineWidth: 2)
+            }
+            for (i, y) in [0.86, 0.68, 0.54, 0.43, 0.34].enumerated() {
+                let l = rail(y, left: true), r = rail(y, left: false), over = (r - l) * 0.1
+                var tie = Path()
+                tie.move(to: CGPoint(x: w * (l - over), y: h * y))
+                tie.addLine(to: CGPoint(x: w * (r + over), y: h * y))
+                ctx.stroke(tie, with: .color(i == 0 ? hot : dim), lineWidth: [3.5, 2.5, 2, 1.5, 1][i])
+            }
+        case "penumbra":
+            // Halbschatten, the half shadow: two discs of radius 0.26 of the short side, their
+            // centres 0.16 w apart on the middle line (0.42 w and 0.58 w), so the pair spans
+            // 0.16 w to 0.84 w on an 80 pt tile and 0.24 h to 0.76 h. The left one an outline,
+            // the right one the shadow, the lens where they overlap lit.
+            let rr = min(w, h) * 0.26
+            let a = Path(ellipseIn: CGRect(x: w * 0.42 - rr, y: h * 0.5 - rr, width: 2 * rr, height: 2 * rr))
+            let b = Path(ellipseIn: CGRect(x: w * 0.58 - rr, y: h * 0.5 - rr, width: 2 * rr, height: 2 * rr))
+            ctx.fill(b, with: .color(dim.opacity(0.55)))
+            var lens = ctx
+            lens.clip(to: a)
+            lens.fill(b, with: .color(hot))
+            ctx.stroke(a, with: .color(ink), lineWidth: 2)
+        case "tide":
+            // Gezeiten, the tides: the moon on the water. The horizon is a line at 0.6 h from
+            // 0.14 w to 0.86 w. The moon is a half disc sitting on it, centred at 0.5 w, radius
+            // 0.22 of the short side (on an 80 pt tile: 0.28 w to 0.72 w, its top at 0.38 h),
+            // lit. Under the horizon its reflection: three strokes 0.09 h apart (0.69, 0.78,
+            // 0.87 h), each narrower (0.36, 0.24, 0.12 w), centred, the nearest in ink and the
+            // two below fading, so the pull reads down the tile. Margins 0.14 w a side, 0.13 h
+            // under the last stroke.
+            let rr = min(w, h) * 0.22
+            var moon = Path()
+            moon.addArc(center: CGPoint(x: w * 0.5, y: h * 0.6), radius: rr, startAngle: .degrees(180), endAngle: .degrees(0), clockwise: false)
+            moon.closeSubpath()
+            ctx.fill(moon, with: .color(hot))
+            var horizon = Path()
+            horizon.move(to: CGPoint(x: w * 0.14, y: h * 0.6))
+            horizon.addLine(to: CGPoint(x: w * 0.86, y: h * 0.6))
+            ctx.stroke(horizon, with: .color(ink), lineWidth: 2)
+            for (i, width) in [0.36, 0.24, 0.12].enumerated() {
+                var p = Path()
+                let y = h * (0.69 + 0.09 * CGFloat(i))
+                p.move(to: CGPoint(x: w * (0.5 - width / 2), y: y))
+                p.addLine(to: CGPoint(x: w * (0.5 + width / 2), y: y))
+                ctx.stroke(p, with: .color(i == 0 ? ink : dim.opacity(i == 1 ? 1 : 0.6)), style: StrokeStyle(lineWidth: 2, lineCap: .round))
+            }
+        case "backlight":
+            // Gegenlicht, against the light: a disc in silhouette with the light behind it.
+            // Centred; the halo a lit ring of radius 0.27 of the short side, the silhouette a
+            // disc of 0.21 in the panel's colour, outlined, in front of it (so 0.06 of light shows round its edge), and
+            // eight rays from 0.32 to 0.40 (on an 80 pt tile they end 8 pt from the edges).
+            let c = CGPoint(x: w * 0.5, y: h * 0.5), m = min(w, h)
+            let halo = m * 0.27, disc = m * 0.21
+            ctx.fill(Path(ellipseIn: CGRect(x: c.x - halo, y: c.y - halo, width: 2 * halo, height: 2 * halo)), with: .color(hot))
+            ctx.fill(Path(ellipseIn: CGRect(x: c.x - disc, y: c.y - disc, width: 2 * disc, height: 2 * disc)), with: .color(Palette.panel))
+            ctx.stroke(Path(ellipseIn: CGRect(x: c.x - disc, y: c.y - disc, width: 2 * disc, height: 2 * disc)), with: .color(ink), lineWidth: 1.5)
+            for i in 0..<8 {
+                // Typed step by step: the mixed Double / CGFloat one-liners took this body
+                // past the type-checker's time limit on Xcode 26.2.
+                let a: Double = Double(i) * Double.pi / 4 + Double.pi / 8
+                let dx: CGFloat = CGFloat(cos(a)), dy: CGFloat = CGFloat(sin(a))
+                let r0: CGFloat = m * 0.32, r1: CGFloat = m * 0.40
+                var p = Path()
+                p.move(to: CGPoint(x: c.x + r0 * dx, y: c.y + r0 * dy))
+                p.addLine(to: CGPoint(x: c.x + r1 * dx, y: c.y + r1 * dy))
+                ctx.stroke(p, with: .color(i % 2 == 0 ? hot : dim), style: StrokeStyle(lineWidth: 2, lineCap: .round))
+            }
+        case "afterglow":
+            // Restlicht, the light left on: a lit doorway seen from the dark room and its
+            // light on the floor. The door is 0.20 w wide and 0.46 h tall, centred (0.40 w to
+            // 0.60 w, 0.18 h to 0.64 h); its light falls from the sill to 0.84 h and widens
+            // to 0.20 w … 0.80 w, fainter than the door; the floor is a line at the sill from
+            // 0.14 w to 0.86 w. On an 80 pt tile: 14 pt over the door, 13 pt under the
+            // light, 16 pt each side of it.
+            let door = CGRect(x: w * 0.40, y: h * 0.18, width: w * 0.20, height: h * 0.46)
+            var spill = Path()
+            spill.move(to: CGPoint(x: door.minX, y: door.maxY))
+            spill.addLine(to: CGPoint(x: door.maxX, y: door.maxY))
+            spill.addLine(to: CGPoint(x: w * 0.80, y: h * 0.84))
+            spill.addLine(to: CGPoint(x: w * 0.20, y: h * 0.84))
+            spill.closeSubpath()
+            ctx.fill(spill, with: .color(hot.opacity(0.35)))
+            var floor = Path()
+            floor.move(to: CGPoint(x: w * 0.14, y: door.maxY))
+            floor.addLine(to: CGPoint(x: w * 0.86, y: door.maxY))
+            ctx.stroke(floor, with: .color(dim), lineWidth: 1)
+            ctx.fill(Path(door), with: .color(hot))
+            ctx.stroke(Path(door), with: .color(ink), lineWidth: 1.5)
+        case "scatter":
+            // Streulicht, stray light: a beam from the left edge to a point at 0.42 w, 0.5 h,
+            // scattered from there into seven short strokes at uneven angles and lengths, the
+            // longest lit. The strokes start 0.06 of the short side out from the point and end
+            // at most 0.36 out: on an 80 pt tile 0.78 w at the farthest, 11 pt from the edge.
+            let c = CGPoint(x: w * 0.42, y: h * 0.5), m = min(w, h)
+            var beam = Path()
+            beam.move(to: CGPoint(x: w * 0.08, y: h * 0.5))
+            beam.addLine(to: c)
+            ctx.stroke(beam, with: .color(hot), style: StrokeStyle(lineWidth: 2.5, lineCap: .round))
+            let rays: [(Double, CGFloat)] = [(-1.1, 0.30), (-0.55, 0.36), (-0.1, 0.22), (0.35, 0.33), (0.8, 0.26), (1.3, 0.20), (2.2, 0.14)]
+            for (i, ray) in rays.enumerated() {
+                let dx: CGFloat = CGFloat(cos(ray.0)), dy: CGFloat = CGFloat(sin(ray.0))
+                let r0: CGFloat = m * 0.06, r1: CGFloat = m * ray.1
+                var p = Path()
+                p.move(to: CGPoint(x: c.x + r0 * dx, y: c.y + r0 * dy))
+                p.addLine(to: CGPoint(x: c.x + r1 * dx, y: c.y + r1 * dy))
+                ctx.stroke(p, with: .color(i == 1 ? hot : i % 2 == 0 ? ink : dim), style: StrokeStyle(lineWidth: 1.5, lineCap: .round))
+            }
+            ctx.fill(Path(ellipseIn: CGRect(x: c.x - 3, y: c.y - 3, width: 6, height: 6)), with: .color(hot))
+        case "wisp":
+            // Irrlicht, the will-o'-the-wisp: a light that is never where you last saw it.
+            // Five faint dots along a wandering line from the lower left (0.18 w, 0.78 h)
+            // to the light at 0.70 w, 0.34 h: a lit disc of 0.07 of the short side in a
+            // halo of 0.16 (on an 80 pt tile it ends 11 pt from the right edge).
+            let m = min(w, h)
+            let trail: [(CGFloat, CGFloat)] = [(0.18, 0.78), (0.30, 0.62), (0.26, 0.48), (0.42, 0.44), (0.52, 0.58)]
+            for (i, q) in trail.enumerated() {
+                let r: CGFloat = m * (0.022 + 0.006 * CGFloat(i))
+                ctx.fill(Path(ellipseIn: CGRect(x: w * q.0 - r, y: h * q.1 - r, width: 2 * r, height: 2 * r)),
+                         with: .color(dim.opacity(0.35 + 0.12 * Double(i))))
+            }
+            let c = CGPoint(x: w * 0.70, y: h * 0.34)
+            let halo: CGFloat = m * 0.16, disc: CGFloat = m * 0.07
+            ctx.fill(Path(ellipseIn: CGRect(x: c.x - halo, y: c.y - halo, width: 2 * halo, height: 2 * halo)), with: .color(hot.opacity(0.25)))
+            ctx.fill(Path(ellipseIn: CGRect(x: c.x - disc, y: c.y - disc, width: 2 * disc, height: 2 * disc)), with: .color(hot))
+        case "stoptime":
+            // Chicago stop time: the riff's five bars climbing, then the gap, then the hit.
+            // Five bars 0.09 w wide at 0.11 w apart from x = 0.1 w end at 0.64 w; the hit sits
+            // at 0.78 w; the gap between reads as the stop.
+            for i in 0..<5 {
+                let x = w * 0.1 + CGFloat(i) * w * 0.11
+                let hh = h * (0.22 + 0.1 * CGFloat(i))
+                ctx.fill(Path(roundedRect: CGRect(x: x, y: h * 0.78 - hh, width: w * 0.09, height: hh), cornerRadius: 2),
+                         with: .color(i == 4 ? ink : dim))
+            }
+            ctx.fill(Path(roundedRect: CGRect(x: w * 0.78, y: h * 0.78 - h * 0.62, width: w * 0.12, height: h * 0.62), cornerRadius: 2),
+                     with: .color(hot))
+            var p = Path()
+            p.move(to: CGPoint(x: w * 0.08, y: h * 0.78))
+            p.addLine(to: CGPoint(x: w * 0.92, y: h * 0.78))
+            ctx.stroke(p, with: .color(dim), lineWidth: 1)
+        case "pulse":
+            // Minimal: a grid of dots, one lit, one row of rims.
+            let cols = 6, rows = 4
+            for r in 0..<rows {
+                for c in 0..<cols {
+                    let x = w * (0.14 + 0.72 * CGFloat(c) / CGFloat(cols - 1))
+                    let y = h * (0.2 + 0.6 * CGFloat(r) / CGFloat(rows - 1))
+                    let on = (r == 1 && c == 3)
+                    let rr: CGFloat = on ? 5 : (r + c) % 3 == 0 ? 3 : 2
+                    ctx.fill(Path(ellipseIn: CGRect(x: x - rr, y: y - rr, width: 2 * rr, height: 2 * rr)),
+                             with: .color(on ? hot : (r + c) % 3 == 0 ? ink : dim))
+                }
+            }
+        case "nine":
+            // Deep house: nine soft stacked bars pushed off the grid, one warm.
+            for i in 0..<9 {
+                let y = h * (0.14 + 0.09 * CGFloat(i))
+                let push: CGFloat = i % 4 == 1 || i % 4 == 3 ? 10 : 0
+                let r = CGRect(x: w * 0.16 + push, y: y, width: w * 0.5 + CGFloat(i % 3) * 8, height: 5)
+                ctx.fill(Path(roundedRect: r, cornerRadius: 2.5), with: .color(i == 4 ? hot : i % 2 == 0 ? ink : dim))
+            }
+        case "abyss":
+            // Dub: one stab and its echoes, each fainter and lower.
+            for i in 0..<5 {
+                let x = w * (0.16 + 0.17 * CGFloat(i))
+                let hh = h * (0.5 - 0.09 * CGFloat(i))
+                let r = CGRect(x: x, y: h * 0.72 - hh, width: w * 0.08, height: hh)
+                ctx.fill(Path(roundedRect: r, cornerRadius: 2), with: .color(i == 0 ? hot : ink.opacity(1 - 0.18 * Double(i))))
+            }
+            var p = Path()
+            p.move(to: CGPoint(x: w * 0.1, y: h * 0.72))
+            p.addLine(to: CGPoint(x: w * 0.9, y: h * 0.72))
+            ctx.stroke(p, with: .color(dim), lineWidth: 1)
+        default:
+            ctx.fill(Path(ellipseIn: CGRect(x: w * 0.4, y: h * 0.4, width: w * 0.2, height: h * 0.2)), with: .color(hot))
+        }
     }
 }
