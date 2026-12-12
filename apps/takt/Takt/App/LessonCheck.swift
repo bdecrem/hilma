@@ -524,12 +524,12 @@ enum LessonCheck {
             let lakeBeat = lakeStep("beat"), lakeBoogie = lakeStep("boogie"), lakePush = lakeStep("push")
             let lakeSong = Song.bundled("song-lake-street-triads")
             let lakeChart = lakeSong.chart(.chords, tier: Charting.bundled.chords.medium)
-            check("lake street: the module opens on two cards with a picture, in E (I IV V = E A B), seven lessons, four songs between them and a solo",
+            check("lake street: the module opens on two cards with a picture, in E (I IV V = E A B), eight lessons, four songs between them and a solo",
                   lake.steps.prefix(2).map(\.figure) == ["form", "chords"] && LessonEngine(lesson: lake, ticksPerBeat: tpb, gated: true).output.card != nil
                   && lake.formBars.map(\.numeral) == ["I", "I", "I", "I", "IV", "IV", "I", "I", "V", "IV", "I", "V"]
-                  && lake.form == Array(lakeSong.band.form.prefix(12)) && lake.lessons.count == 7 && lake.band == "band-blues-C" && (lake.jams ?? []).count == 1
+                  && lake.form == Array(lakeSong.band.form.prefix(12)) && lake.lessons.count == 8 && lake.band == "band-blues-C" && (lake.jams ?? []).count == 1
                   && lake.songGoals.map(\.goal.name) == ["song-lake-street-triads", "song-lake-street-boogie", "song-lake-street-comp", "song-lake-street"]
-                  && lake.songGoals.map(\.after) == [3, 4, 5, 7] && !Song.catalog.contains("song-lake-street-triads")
+                  && lake.songGoals.map(\.after) == [3, 5, 6, 8] && !Song.catalog.contains("song-lake-street-triads")
                   && !Song.catalog.contains("song-lake-street-boogie") && !Song.catalog.contains("song-lake-street-comp")
                   && Song.catalog.contains("song-lake-street") && lake.steps.allSatisfy { $0.backing != nil || $0.transpose == 4 },
                   "\(lake.steps.prefix(2).map(\.figure)) \(lake.form) \(lake.songGoals.map(\.after))")
@@ -571,42 +571,31 @@ enum LessonCheck {
             }
             check("blues modules: a lesson that brings a new note has a card before it that shows the note", unexplained.isEmpty,
                   unexplained.joined(separator: "; "))
-            // Bart, 2026-12-11: "say it simple like that in the app - it's super confusing the way it
-            // explains it". A level-1 player is told which keys and which fingers, never the theory
-            // names of the chord's notes.
-            var theory: [String] = []
-            let theoryWords: Set<String> = ["root", "third", "fifth", "sixth", "seventh"]
-            func theoryIn(_ text: String?) -> Bool {
-                guard let text else { return false }
-                return !theoryWords.isDisjoint(with: text.lowercased().split { !$0.isLetter }.map(String.init))
-            }
-            for code in ["B0", "B1", "B2", "B3"] {
-                let m = Lesson.bundled("lesson-\(code)")
-                for s in m.steps {
-                    let c = s.coach
-                    let texts: [String?] = [s.about, s.card, c.intro, c.change, c.hold, c.clean, c.again, c.join,
-                                            c.slow, c.passed, c.tomorrow, c.unlock, c.alone]
-                    if texts.contains(where: theoryIn) { theory.append("\(code) \(s.id)") }
-                }
-                for l in m.lessons where theoryIn(l.skill) || theoryIn(l.theme?.title) || theoryIn(l.theme?.line) {
-                    theory.append("\(code) lesson \(l.title)")
-                }
-            }
-            check("blues modules: the text names keys and fingers, never root, third, fifth, sixth or seventh",
-                  theory.isEmpty, theory.joined(separator: "; "))
+            // Bart, 2026-12-11: "a new lesson: The 7 chords ... make me play it a few times for the I IV
+            // and V. that sets me up for the boogie lesson right after."
+            let tutSevens = tut.expected(tut.steps.first { $0.id == "sevens" }!, ticksPerBeat: tpb)
+            let lakeSevens = lake.expected(lake.steps.first { $0.id == "sevens" }!, ticksPerBeat: tpb)
+            check("the 7 chords: before the boogie, four keys on the 1 with 5 3 2 1: C E G B♭, F A C E♭, G B D F; in E, E G♯ B D, A C♯ E G, B D♯ F♯ A",
+                  tut.lessons[3].steps == ["seventh", "sevens"] && tut.lessons[4].steps.first == "boogie"
+                  && tutSevens.count == 48 && tutSevens.prefix(4).map(\.display) == [48, 52, 55, 58] && tutSevens.prefix(4).map(\.finger) == [5, 3, 2, 1]
+                  && tutSevens[16...19].map(\.display) == [53, 57, 60, 63] && tutSevens[32...35].map(\.display) == [55, 59, 62, 65]
+                  && lake.lessons[3].steps == ["seventh", "sevens"]
+                  && lakeSevens.count == 48 && lakeSevens.prefix(4).map(\.display) == [52, 56, 59, 62]
+                  && lakeSevens[16...19].map(\.display) == [57, 61, 64, 67] && lakeSevens[32...35].map(\.display) == [59, 63, 66, 69],
+                  "\(tutSevens.prefix(4).map(\.display)) \(tutSevens.count) \(lakeSevens.prefix(4).map(\.display))")
             let tutSong = Song.bundled("song-tutwiler")
             let tutCards = tut.steps.filter { $0.figure == "keys" }
-            check("tutwiler: the module is first on the path, in C (I IV V = C F G), seven lessons, four songs and a solo, and three cards with keyboards say what the hands play",
+            check("tutwiler: the module is first on the path, in C (I IV V = C F G), eight lessons, four songs and a solo, and three cards with keyboards say what the hands play",
                   LessonEntry.path.first?.code == "B0" && tut.steps.prefix(3).map(\.figure) == ["form", "chords", "keys"]
                   && LessonEngine(lesson: tut, ticksPerBeat: tpb, gated: true).output.card != nil
-                  && tut.form == ["C", "C", "C", "C", "F", "F", "C", "C", "G", "F", "C", "G"] && tut.lessons.count == 7 && (tut.jams ?? []).count == 1
+                  && tut.form == ["C", "C", "C", "C", "F", "F", "C", "C", "G", "F", "C", "G"] && tut.lessons.count == 8 && (tut.jams ?? []).count == 1
                   && tut.songGoals.map(\.goal.name) == ["song-tutwiler-triads", "song-tutwiler-boogie", "song-tutwiler-comp", "song-tutwiler"]
-                  && tut.songGoals.map(\.after) == [3, 4, 5, 7] && Song.catalog.contains("song-tutwiler") && !Song.catalog.contains("song-tutwiler-triads")
+                  && tut.songGoals.map(\.after) == [3, 5, 6, 8] && Song.catalog.contains("song-tutwiler") && !Song.catalog.contains("song-tutwiler-triads")
                   && tutCards.map(\.id) == ["kind", "seventh", "hands", "bluescale"]
                   // The chord's E lit on the left, the scale's E♭ on the right; then the G♭.
                   && tutCards[0].keys?.map { $0.mark ?? [] } == [[52], [63]] && tutCards[2].keys?.map { $0.mark ?? [] } == [[52], [63]]
-                  // Before the boogie: plain major's B beside the blues chord's B♭.
-                  && tutCards[1].keys?.map { $0.mark ?? [] } == [[59], [58]]
+                  // The 7 chords, before the boogie: C7, F7, G7, the added key lit on each.
+                  && tutCards[1].keys?.map { $0.mark ?? [] } == [[58], [63], [65]]
                   && tutCards[3].keys?.last?.mark == [66] && tut.steps.allSatisfy { ($0.transpose ?? 0) == 0 },
                   "\(tut.steps.prefix(3).map(\.figure)) \(tutCards.map(\.id)) \(tut.songGoals.map(\.after))")
             check("tutwiler: the chords are C E G, F A C, G B D with 5 3 1 on every beat; the sevenths E B♭, E♭ A, F B; the scale C E♭ F G B♭ from middle C with 1 2 3 4 5, the blue note G♭ under the ring finger",

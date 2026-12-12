@@ -51,11 +51,24 @@
    }
   },
   {
+   "title": "The 7 chords",
+   "skill": "C7, F7 and G7: the major chord plus one key, all four together",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "seventh",
+    "sevens"
+   ],
+   "theme": {
+    "glyph": "hand",
+    "title": "Four keys",
+    "line": "C E G and B♭. F A C and E♭. G B D and F."
+   }
+  },
+  {
    "title": "The boogie",
    "skill": "Left hand: pinky on every beat, with one key above it that moves up and back",
    "goal": "2 clean choruses at 72, then 2 at 84",
    "steps": [
-    "seventh",
     "boogie",
     "boogie-up"
    ],
@@ -565,7 +578,7 @@
   {
    "id": "seventh",
    "kind": "card",
-   "title": "The blues note in the chord",
+   "title": "The 7 chords",
    "figure": "keys",
    "tempo": 84,
    "band": [
@@ -574,35 +587,111 @@
    ],
    "keys": [
     {
-     "title": "Plain major",
-     "line": "C E G and B · as in the C scale",
+     "title": "C7",
+     "line": "C E G and B♭",
      "notes": [
       48,
       52,
       55,
-      59
+      58
      ],
      "mark": [
-      59
+      58
+     ],
+     "fingers": [
+      5,
+      3,
+      2,
+      1
      ]
     },
     {
-     "title": "Blues",
-     "line": "C E G and B♭ · this is C7",
+     "title": "F7",
+     "line": "F A C and E♭",
      "notes": [
-      48,
-      52,
-      55,
-      58
+      53,
+      57,
+      60,
+      63
      ],
      "mark": [
-      58
+      63
+     ],
+     "fingers": [
+      5,
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "title": "G7",
+     "line": "G B D and F",
+     "notes": [
+      55,
+      59,
+      62,
+      65
+     ],
+     "mark": [
+      65
+     ],
+     "fingers": [
+      5,
+      3,
+      2,
+      1
      ]
     }
    ],
-   "card": "The blues adds one key on top of each chord. C gets B♭, one key below the B of the C major scale. F gets E♭, one below E. G gets F, one below F♯. B♭ and E♭ are not in the C scale. That is normal: it is the blues sound.",
+   "card": "The blues has one rule for chords: play the major chord and add the note a whole step below its root, on top. C E G gets B♭. F A C gets E♭. G B D gets F. Those are C7, F7 and G7, the three chords of this song.",
    "coach": {
-    "intro": "C gets B♭ on top, F gets E♭, G gets F. That's the blues."
+    "intro": "Major chord, plus the note a whole step below the root."
+   }
+  },
+  {
+   "id": "sevens",
+   "kind": "play",
+   "title": "The 7 chords",
+   "skill": "lh.seventh.blues12.C",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 2
+    },
+    {
+     "beat": 1,
+     "tone": "seventh",
+     "finger": 1
+    }
+   ],
+   "about": "Left hand, all four keys together on the 1, and hold: pinky (5) on C, middle finger (3) on E, index finger (2) on G, thumb (1) on B♭. When the chord changes, move the whole hand and keep the shape: F7 is F A C E♭, G7 is G B D F. The pads show which chord is next. Slow, at 60.",
+   "coach": {
+    "intro": "Four keys on the 1. Hold them through the bar.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Four keys on the 1, and hold.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Those are the blues chords. Next, the boogie."
    }
   },
   {
@@ -1548,7 +1637,7 @@
    "title": "Tutwiler, the boogie",
    "skill": "The boogie under the whole song: the pinky on every beat, the top key walking",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 4,
+   "after": 5,
    "invite": "That walk is what a shuffle stands on. Now the record: the boogie under Tutwiler, from the first bar to the last."
   },
   {
@@ -1559,7 +1648,7 @@
    "title": "Tutwiler, the groove",
    "skill": "The sevenths the way the piano plays them: the 1 and the push, then the 3 and the 4 where the guitar leaves room",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 5,
+   "after": 6,
    "invite": "You have the 1 and the push. Now the record: every other bar the guitar leaves room, and the piano fills it on the 3 and the 4."
   },
   {
@@ -1570,13 +1659,13 @@
    "title": "Tutwiler, the melody",
    "skill": "Right hand: the guitar's riff on your five notes, over the chords you just played",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 7,
+   "after": 8,
    "invite": "Those five notes are the guitar's line. Now play it: the melody of Tutwiler, right hand, the hand never leaving its place. Listen in the second bar: your E♭ lands on the 3, right on top of the piano's E."
   }
  ],
  "jams": [
   {
-   "after": 7,
+   "after": 8,
    "title": "Your solo",
    "skill": "Improvise on C E♭ F G B♭ and the blue note over Tutwiler's band",
    "goal": "Improvise two choruses or more. Get notes and one idea back.",

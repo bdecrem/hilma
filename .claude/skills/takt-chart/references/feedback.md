@@ -363,12 +363,22 @@ LEVELING.md, and this file keeps the pointer.
   accepted: "Keep your pinky on C and play it on every beat. With each C, play one more key above
   it: first G, then A, then B♭, then A again. Then start over." Not a density or hand call: the
   lesson's words. Rule for any step text at Level 1: which keys and which fingers, in the order the
-  hand does it; never root, third, fifth, sixth, seventh (`-LessonCheck` refuses them in B0 to B3).
+  hand does it. (A check refusing root, third, fifth, sixth, seventh was added and removed the same night:
+  Bart's own explainer, `apps/takt/BLUES-EXPLAINER.md`, uses "root" and "the 5" and reads clearly; the fault was
+  starting from theory before the keys, not the words.)
   The same evening he asked what "his scale" was, why the G chord ends on F, and whether the chords
   of a scale must all belong to it: the blues adding a key outside the scale to each chord has to
   be said once, plainly, on a card, before the step that plays it. And: "FOR ALL EXPLAINING ALWAYS
   using opus from now on": lesson cards and step text are written by an Opus agent, not by the
   session (`.claude/hooks/bart-done.py` prints the rule with every message).
+
+- **2026-12-11, 0.1 (157), a lesson that explains before it drills.** Bart: "before the current lesson
+  4 we have to explain that .md we just created. a tutorial with a test ... The 7 chords. and make me
+  play it a few times for the I IV and V. that sets me up for the boogie lesson right after." A new
+  sound on the hand (the added key) gets its own lesson, a card with the rule and a step that plays
+  only that, before the lesson that uses it in a pattern. In B0 and B3: The 7 chords (four keys on
+  the 1, held, at 60) before the boogie. The melody's rule waits: "we don't YET explain the rules
+  for the melody".
 
 ## How to add a line
 

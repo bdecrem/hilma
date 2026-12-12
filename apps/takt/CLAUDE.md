@@ -2840,6 +2840,19 @@ a mode-specific control without putting it in the same place on the other screen
   coach line) is written by an Opus agent given his words and the checked facts, never by the
   session; `.claude/hooks/bart-done.py` prints the rule with every message. Not done: the other
   modules' text (A1, the scales) still uses the theory words.
+- **0.1 (157), 2026-12-11: The 7 chords, a lesson before the boogie.** Bart, after his blues
+  explainer went into `BLUES-EXPLAINER.md`: "before the current lesson 4 we have to explain that .md
+  ... a tutorial with a test ... The 7 chords. and make me play it a few times for the I IV and V.
+  that sets me up for the boogie lesson right after", and the melody's rules not yet. In B0 (C) and
+  B3 (E) lesson 4 is now **The 7 chords**: the card (was "The blues note in the chord") says the
+  explainer's chord rule, "play the major chord and add the note a whole step below its root, on
+  top", with C7, F7, G7 on three keyboards, the added key lit and the fingers 5 3 2 1; then the
+  step `sevens`, all four keys on the 1 and held, twelve bars, 60, two clean choruses. The boogie is
+  lesson 5 and no longer opens on the card; the songs and the solo sit one lesson later (`after`
+  3, 5, 6, 8). Bart's record (three lessons done) opens The 7 chords next. The 0.1 (156) check that
+  refused root, third, fifth, sixth and seventh in these modules is gone: his explainer uses them
+  and reads clearly, so the words were not the fault (he asked why it was there; it was mine, not
+  asked for).
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's
