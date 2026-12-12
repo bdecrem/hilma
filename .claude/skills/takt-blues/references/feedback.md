@@ -154,3 +154,8 @@ here.
 
 Date, his words in quotes, what it meant for the music, what changed (the build number). If it
 moved a number, change the sheet it lives in first and point at it from here.
+
+- **2026-12-11, your keys: a honky-tonk (0.1 (153)).** "give me an alt piano - a sick old school one
+  that sounds a little detuned (A LITTLE)". Built from our own upright samples with each note's
+  strings a few cents apart (`scripts/honky.py`: 4 to 7 sharp, 2 to 5 flat, per note), a fourth
+  option under Your instrument. His reaction to the amount is not in yet.

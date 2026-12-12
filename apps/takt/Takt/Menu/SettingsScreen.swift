@@ -57,9 +57,10 @@ struct SettingsScreen: View {
                                 Text("Piano").tag("piano")
                                 Text("Organ").tag("organ")
                                 Text("Rhodes").tag("rhodes")
+                                Text("Honky-tonk").tag("honky")
                             }
                             .pickerStyle(.segmented)
-                            .frame(width: 260)
+                            .frame(width: 360)
                         }
                         .id("sound")
                         .onChange(of: instrument) { app.player?.applyInstrument() }

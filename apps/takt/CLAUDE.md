@@ -2784,6 +2784,15 @@ a mode-specific control without putting it in the same place on the other screen
   repeat, and the line reads "You repeated the chord in every bar. This one is once a bar: play it
   and hold." (or "Play it only where it is written." when the bar has the chord more than once).
   The scoring is unchanged: the run still does not count. One check with his run in `LessonCheck`.
+- **0.1 (153), 2026-12-11: Honky-tonk, a fourth "Your instrument".** Bart: "give me an alt piano -
+  a sick old school one that sounds a little detuned (A LITTLE)". Not a new recording:
+  `scripts/honky.py` makes `hnk-*.caf` (66 files, 11 MB) from our own upright's samples, each one
+  mixed with two copies of itself, 4 to 7 cents sharp and 2 to 5 flat, a different amount for
+  every note (seeded by the note), six tenths of that under C3; then a little less top, a bump at
+  1.3 kHz and light drive. Registered as `honky` (the piano's zones with these files);
+  `Player.yourInstrument` maps the setting `honky`, the picker has four options. Same loudness as
+  the piano on the same phrase (−23.6 against −23.8 dBFS mean, offline render). To change the
+  amount: the three ranges at the top of `main()` in the script, rerun, rebuild.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

@@ -227,6 +227,8 @@ final class Player {
         switch UserDefaults.standard.string(forKey: "instrument") ?? "piano" {
         case "organ": return "organ"
         case "rhodes": return "rhodes73"
+        // The upright with its strings a few cents apart (`scripts/honky.py`, 0.1 (153)).
+        case "honky": return "honky"
         default: return nil
         }
     }
