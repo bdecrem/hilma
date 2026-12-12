@@ -61,6 +61,15 @@ struct WrongNoteApp: App {
         return player
     }
 
+    @AppStorage(Skin.key) private var skin = Skin.backRoom.rawValue
+
+    /// The skin picked in Settings, made the one the palette reads before the views are built.
+    private func applied(_ name: String) -> String {
+        let s = Skin(rawValue: name) ?? .backRoom
+        if Skin.current != s { Skin.current = s }
+        return s.rawValue
+    }
+
     var body: some Scene {
         WindowGroup {
             Group {
@@ -78,6 +87,8 @@ struct WrongNoteApp: App {
                 }
             }
             .overlay(Grain())
+            // A new skin redraws everything: the colours are read when a view is built.
+            .id(applied(skin))
             .preferredColorScheme(.dark)
             #if targetEnvironment(macCatalyst)
             .background(MacWindow())
