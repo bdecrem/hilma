@@ -172,7 +172,20 @@ private struct ChartCanvas: View, Equatable {
         if lineOnly {
             // The one line: through the row being played, across the gap, through the strip.
             guard chart.current != nil else { return }
-            let cx = gutter + CGFloat(chart.rowBeat) * beatW
+            // Chords alone: the line starts a bar on its first dot and reaches the next bar line
+            // as the bar ends, so on every click it stands on that beat's dot (2026-12-12: the
+            // dots were packed at the left of the bar and the line crossed the whole bar, so by
+            // beat 4 the line was well past its dot). With the strip, the line follows the
+            // strip's beats.
+            let cx: CGFloat
+            if hasRoll {
+                cx = gutter + CGFloat(chart.rowBeat) * beatW
+            } else {
+                let b = min(per - 1, max(0, Int(chart.rowBeat / Double(chart.beatsPerBar))))
+                let inBar = CGFloat(chart.rowBeat) - CGFloat(b) * beats
+                let lead = dotLead
+                cx = gutter + CGFloat(b) * barW + lead + inBar * (barW - lead) / beats
+            }
             let rowY = top + CGFloat(chart.row) * rowH
             line(&ctx, x: cx, from: rowY + 4, to: rowY + rowH - 6, width: 2, dash: [])
             guard hasRoll else { return }
@@ -202,6 +215,10 @@ private struct ChartCanvas: View, Equatable {
         roll(&ctx, notes, x: gutter, y: rollY, width: width, height: rollH, beatW: beatW)
     }
 
+    /// Chords alone: how far into its bar the first beat's dot is centered (under the chord's
+    /// name), which is where the line starts the bar.
+    private var dotLead: CGFloat { compact ? 13.5 : 20.5 }
+
     /// One bar of the chart: the chord's name, how its first chord landed, and its rhythm.
     private func bar(_ ctx: inout GraphicsContext, _ bar: PlayChart.Bar, index i: Int, x: CGFloat, y: CGFloat, width: CGFloat, height: CGFloat, small: Bool) {
         let now = chart.current == i
@@ -227,9 +244,11 @@ private struct ChartCanvas: View, Equatable {
         // the bar being played, brass once the bar is behind you, an outline while it is ahead.
         // Tall rows: under the chord name. Small rows (a melody is on screen): on the name's
         // line, after it.
-        let dotX = x + inset + (small ? nameSize * 2.3 : 0)
-        let step = min(compact ? 16 : 22, (x + width - inset - dotX) / CGFloat(chart.beatsPerBar))
         let r: CGFloat = small ? 3 : (compact ? 3.5 : 4.5)
+        // Tall rows: a beat's dot is centered where the line stands on that beat (`dotLead`).
+        let dotX = small ? x + inset + nameSize * 2.3 : x + dotLead - r
+        let step = small ? min(compact ? 16 : 22, (x + width - inset - dotX) / CGFloat(chart.beatsPerBar))
+                         : (width - dotLead) / CGFloat(chart.beatsPerBar)
         let dotY = small ? y + (height - 8) / 2 : y + height - (compact ? 20 : 28)
         let spans = PlayChart.spans(bar.onsets ?? (0..<chart.beatsPerBar).map(Double.init), beats: chart.beatsPerBar)
         for s in spans {
