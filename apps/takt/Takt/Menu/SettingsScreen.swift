@@ -47,23 +47,46 @@ struct SettingsScreen: View {
                     DailyTextSection(account: app.account)
 
                     SettingsSection(title: "Sound") {
-                        HStack(alignment: .center) {
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text("Your instrument").bodyText(15).foregroundStyle(Palette.text)
-                                Text("What your keys sound like · the electronic tracks keep their synths").dataLabel(10).foregroundStyle(Palette.muted)
+                        // Trying an instrument (Bart, 2026-12-11: "let me listen to the 4 instruments in
+                        // the Settings"): picking one plays a bar on it, Hear it plays the bar again,
+                        // and the keyboard plays the picked one right here (it always did; the line
+                        // says so now). No switch to turn on: nothing to forget.
+                        let instrumentLabel = VStack(alignment: .leading, spacing: 2) {
+                            Text("Your instrument").bodyText(15).foregroundStyle(Palette.text)
+                            Text("Pick one and play your keyboard to try it · the electronic tracks keep their synths")
+                                .dataLabel(10).foregroundStyle(Palette.muted)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        let instrumentPicker = Picker("Your instrument", selection: $instrument) {
+                            Text("Piano").tag("piano")
+                            Text("Organ").tag("organ")
+                            Text("Rhodes").tag("rhodes")
+                            Text("Honky-tonk").tag("honky")
+                        }
+                        .pickerStyle(.segmented)
+                        let hear = QuietButton(title: "Hear it") { app.player?.previewInstrument() }
+                        Group {
+                            if compact {
+                                // Four names do not fit beside the label on a phone: the picker
+                                // gets the row under it.
+                                VStack(alignment: .leading, spacing: 10) {
+                                    HStack(alignment: .center) { instrumentLabel; Spacer(); hear }
+                                    instrumentPicker
+                                }
+                            } else {
+                                HStack(alignment: .center) {
+                                    instrumentLabel
+                                    Spacer()
+                                    hear
+                                    instrumentPicker.frame(width: 360)
+                                }
                             }
-                            Spacer()
-                            Picker("Your instrument", selection: $instrument) {
-                                Text("Piano").tag("piano")
-                                Text("Organ").tag("organ")
-                                Text("Rhodes").tag("rhodes")
-                                Text("Honky-tonk").tag("honky")
-                            }
-                            .pickerStyle(.segmented)
-                            .frame(width: 360)
                         }
                         .id("sound")
-                        .onChange(of: instrument) { app.player?.applyInstrument() }
+                        .onChange(of: instrument) {
+                            app.player?.applyInstrument()
+                            app.player?.previewInstrument()
+                        }
                         Hairline()
                         HStack(alignment: .center) {
                             VStack(alignment: .leading, spacing: 2) {

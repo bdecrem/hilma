@@ -2808,6 +2808,17 @@ a mode-specific control without putting it in the same place on the other screen
   fails with the module, the step and the notes. Writing a blues lesson: put the card first, then
   the step. How to talk to him about it: chord notes for the left hand, the word "scale" only for
   the right; no mode names. `CURRICULUM.md` principle 9.
+- **0.1 (155), 2026-12-11: try an instrument in Settings.** Bart: "let me listen to the 4
+  instruments in the Settings - think like a designer, maybe a little Preview toggle where it
+  responds to the midi keyboard". No toggle (differs from his words, said to him): the keyboard
+  always played the picked instrument in Settings, nothing said so. Now picking one plays a bar
+  of blues in C on it (`Player.previewInstrument`: the notes go the way your own keys do, about
+  two seconds, a second call starts over), **Hear it** beside the picker plays it again, and the
+  row's line reads "Pick one and play your keyboard to try it". On the phone the picker sits
+  under the label (four names do not fit beside it; 0.1 (153) had widened it to 360 pt there too).
+  DEBUG `-InstrumentPreview 1` plays it a second after launch (with `-RecordTo`). Checked by a
+  recording on organ and honky-tonk; the Settings row itself was not looked at (no headless
+  picture of a menu screen).
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

@@ -151,6 +151,9 @@ final class Player {
         }
     }
     @ObservationIgnored var gameDifficulty = GameEngine.Difficulty.adaptive
+    /// The instrument preview in Settings (`previewInstrument`): the run under way and its keys.
+    @ObservationIgnored var previewRun = 0
+    @ObservationIgnored var previewHeld: Set<Int> = []
     /// `practiceTick` is where practice sits while held (observed, so a scrub redraws the
     /// highway); `practiceCountBase` is the tick a practice count-in lands on.
     var practiceTick = 0.0
@@ -240,6 +243,39 @@ final class Player {
         audio.send(.monitor(yours.map { SampledInstrument.shared($0) }))
     }
 
+    /// Settings → Sound → Your instrument: a bar of blues in C on the instrument just picked
+    /// (the bass note, a slide into the third, the C7 up top), about two seconds. Played like
+    /// your own keys, so it is the sound and the level you will get. A second call starts it
+    /// over; nothing is scored.
+    func previewInstrument() {
+        previewRun += 1
+        let run = previewRun
+        for n in previewHeld { audio.send(.noteOff(note: n)) }
+        previewHeld = []
+        let phrase: [(at: Double, notes: [Int], length: Double, velocity: Float)] = [
+            (0.00, [48, 55], 0.42, 0.80),
+            (0.32, [63], 0.09, 0.62),
+            (0.40, [64, 67, 70], 0.34, 0.76),
+            (0.78, [48], 1.30, 0.80),
+            (0.80, [64, 70, 72], 1.28, 0.84),
+        ]
+        for hit in phrase {
+            DispatchQueue.main.asyncAfter(deadline: .now() + hit.at) { [weak self] in
+                guard let self, self.previewRun == run else { return }
+                for n in hit.notes where !self.pressed.contains(n) {
+                    self.audio.send(.noteOn(note: n, velocity: hit.velocity))
+                    self.previewHeld.insert(n)
+                }
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + hit.at + hit.length) { [weak self] in
+                guard let self, self.previewRun == run else { return }
+                for n in hit.notes where self.previewHeld.remove(n) != nil && !self.pressed.contains(n) {
+                    self.audio.send(.noteOff(note: n))
+                }
+            }
+        }
+    }
+
     init(audio: AudioEngine, lesson: Lesson, progress: ProgressStore) {
         self.audio = audio
         self.progress = progress
@@ -289,6 +325,10 @@ final class Player {
         #if DEBUG
         // `-Demo 1`: Show me from launch (screenshots of it).
         if UserDefaults.standard.bool(forKey: "Demo") { DispatchQueue.main.async { self.toggleDemo() } }
+        // `-InstrumentPreview 1`: Settings' Hear it, a second after launch (with `-RecordTo`).
+        if UserDefaults.standard.bool(forKey: "InstrumentPreview") {
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) { self.applyInstrument(); self.previewInstrument() }
+        }
         #endif
     }
 
