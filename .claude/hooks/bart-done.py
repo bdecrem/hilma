@@ -99,7 +99,13 @@ def plan_usage():
 
 
 ENOUGH = 'HOW MUCH TO CHECK (Bart, Nov 27: "we are over-testing ... 1 quick test, not 30"). The default is ONE quick try of the real thing, by the session itself, then say what you saw. More only when being wrong would lose data, money, sign-in or something already sent to another person: then say what more and why in one line first. An experiment or a new idea: one run, a handful at most. Never a second agent to check, and never a batch of runs, unless Bart asked for it. Every other line below about proof and checking is read under this one: it says to look before you claim, not to look many times.'
-remind = "\n\n".join(x for x in (ENOUGH, plan_usage()) if x)
+EXPLAIN = ('EXPLAINING (Bart, Dec 11: "FOR ALL EXPLAINING ALWAYS using opus from now on i can\'t stand your way of '
+           'explaining shit"). When he asks how or why something works (how to play something, music theory, what a '
+           'thing is), and for any explanation text written into a product (a lesson card, the text of a step, a help line): '
+           'the words are written by an Opus agent (Agent tool, model "opus"), given his question in his own words, his '
+           'level (Takt: a grown-up beginner at level 1), and the facts already checked. Relay its answer as written, '
+           'without adding to it. A one-word yes/no or a status line is not explaining.')
+remind = "\n\n".join(x for x in (ENOUGH, EXPLAIN, plan_usage()) if x)
 if not isinstance(data, dict):
     if remind:
         print(json.dumps({"hookSpecificOutput": {"hookEventName": "UserPromptSubmit", "additionalContext": remind}}))

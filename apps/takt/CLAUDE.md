@@ -2819,6 +2819,22 @@ a mode-specific control without putting it in the same place on the other screen
   DEBUG `-InstrumentPreview 1` plays it a second after launch (with `-RecordTo`). Checked by a
   recording on organ and honky-tonk; the Settings row itself was not looked at (no headless
   picture of a menu screen).
+- **0.1 (156), 2026-12-11: the blues lessons say keys and fingers, in Opus's words.** Bart, on
+  the boogie lesson: "say it simple like that in the app - it's super confusing the way it
+  explains it", after accepting "Keep your pinky on C and play it on every beat. With each C,
+  play one more key above it: first G, then A, then B♭, then A again. Then start over." Then:
+  "FOR ALL EXPLAINING ALWAYS using opus from now on". The text of the boogie lesson and the
+  Sevenths lesson in B0 and B3 (the card before the boogie, both boogie steps, the two-key
+  chord card and step, the coach lines, the small card beside the coach, the lesson's summary
+  line) and the first sentences of "One chord a bar" in B0 to B3 were rewritten by an Opus
+  agent from his questions of the evening (what the keys on C are, why the G chord ends on F,
+  what his scale is, whether a scale's chords must belong to it). The card before the boogie now
+  says that B♭ and E♭ are outside the C scale and that this is the blues sound. `-LessonCheck`
+  refuses root, third, fifth, sixth and seventh in any step, coach, card or lesson line of B0 to
+  B3 (1029 passed). **Standing rule:** explanation text in the app (a card, a step's `about`, a
+  coach line) is written by an Opus agent given his words and the checked facts, never by the
+  session; `.claude/hooks/bart-done.py` prints the rule with every message. Not done: the other
+  modules' text (A1, the scales) still uses the theory words.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

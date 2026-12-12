@@ -571,6 +571,29 @@ enum LessonCheck {
             }
             check("blues modules: a lesson that brings a new note has a card before it that shows the note", unexplained.isEmpty,
                   unexplained.joined(separator: "; "))
+            // Bart, 2026-12-11: "say it simple like that in the app - it's super confusing the way it
+            // explains it". A level-1 player is told which keys and which fingers, never the theory
+            // names of the chord's notes.
+            var theory: [String] = []
+            let theoryWords: Set<String> = ["root", "third", "fifth", "sixth", "seventh"]
+            func theoryIn(_ text: String?) -> Bool {
+                guard let text else { return false }
+                return !theoryWords.isDisjoint(with: text.lowercased().split { !$0.isLetter }.map(String.init))
+            }
+            for code in ["B0", "B1", "B2", "B3"] {
+                let m = Lesson.bundled("lesson-\(code)")
+                for s in m.steps {
+                    let c = s.coach
+                    let texts: [String?] = [s.about, s.card, c.intro, c.change, c.hold, c.clean, c.again, c.join,
+                                            c.slow, c.passed, c.tomorrow, c.unlock, c.alone]
+                    if texts.contains(where: theoryIn) { theory.append("\(code) \(s.id)") }
+                }
+                for l in m.lessons where theoryIn(l.skill) || theoryIn(l.theme?.title) || theoryIn(l.theme?.line) {
+                    theory.append("\(code) lesson \(l.title)")
+                }
+            }
+            check("blues modules: the text names keys and fingers, never root, third, fifth, sixth or seventh",
+                  theory.isEmpty, theory.joined(separator: "; "))
             let tutSong = Song.bundled("song-tutwiler")
             let tutCards = tut.steps.filter { $0.figure == "keys" }
             check("tutwiler: the module is first on the path, in C (I IV V = C F G), seven lessons, four songs and a solo, and three cards with keyboards say what the hands play",

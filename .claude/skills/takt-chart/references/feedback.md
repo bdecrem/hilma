@@ -355,6 +355,21 @@ LEVELING.md, and this file keeps the pointer.
   when a module's song is written in the position its lesson teaches; any key outside the box and
   the planner takes the whole line.
 
+- **2026-12-11, 0.1 (156), the words of a lesson step.** Bart, on Tutwiler's boogie lesson: "explain
+  how to play the boogie - what notes for C chord", then, on an answer with a table of beats and
+  finger pairs, "SAY IT NORMAL", then "say it simple like that in the app - it's super confusing the
+  way it explains it". The step's text named the chord's notes by theory ("the pinky plays the root
+  ... the fifth with the index finger, then the sixth and the seventh") before saying any key. What he
+  accepted: "Keep your pinky on C and play it on every beat. With each C, play one more key above
+  it: first G, then A, then B♭, then A again. Then start over." Not a density or hand call: the
+  lesson's words. Rule for any step text at Level 1: which keys and which fingers, in the order the
+  hand does it; never root, third, fifth, sixth, seventh (`-LessonCheck` refuses them in B0 to B3).
+  The same evening he asked what "his scale" was, why the G chord ends on F, and whether the chords
+  of a scale must all belong to it: the blues adding a key outside the scale to each chord has to
+  be said once, plainly, on a card, before the step that plays it. And: "FOR ALL EXPLAINING ALWAYS
+  using opus from now on": lesson cards and step text are written by an Opus agent, not by the
+  session (`.claude/hooks/bart-done.py` prints the rule with every message).
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

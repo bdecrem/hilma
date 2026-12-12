@@ -52,7 +52,7 @@
   },
   {
    "title": "The boogie",
-   "skill": "The shuffle's left hand: the root, with the fifth, the sixth and the seventh",
+   "skill": "Left hand: pinky on every beat, with one key above it that moves up and back",
    "goal": "2 clean choruses at 72, then 2 at 96",
    "steps": [
     "seventh",
@@ -61,8 +61,8 @@
    ],
    "theme": {
     "glyph": "rock",
-    "title": "The root stays",
-    "line": "The pinky keeps the root. The top note walks: fifth, sixth, seventh, sixth."
+    "title": "The pinky stays",
+    "line": "Pinky on E every beat. With each E, one key above it: B, C♯, D, C♯. Then start over."
    }
   },
   {
@@ -76,8 +76,8 @@
    ],
    "theme": {
     "glyph": "keys:37",
-    "title": "Two notes say it",
-    "line": "The third and the seventh. One key down to the IV, two keys up to the V."
+    "title": "Two keys",
+    "line": "E7 is G♯ and D. For A7 both go one key down, for B7 one key above E7's."
    }
   },
   {
@@ -299,7 +299,7 @@
      "finger": 1
     }
    ],
-   "about": "Left hand, three fingers together: pinky (5) on the root, middle finger (3) on the third, thumb (1) on the fifth. Play the chord of the bar on the 1 and hold it: E G♯ B, A C♯ E, B D♯ F♯. The pads show which chord is next, so move the whole shape as the bar turns. Slow, at 60.",
+   "about": "Left hand, all three keys pressed together: pinky (5) on the lowest key, middle finger (3) on the middle key, thumb (1) on the top key. For E that is pinky on E, middle finger on G♯, thumb on B. Play the chord of the bar on the 1 and hold it: E G♯ B, A C♯ E, B D♯ F♯. The pads show which chord is next, so move the whole shape as the bar turns. Slow, at 60.",
    "coach": {
     "intro": "The chord on the 1. Hold it through the bar.",
     "change": "Get ready. {next} is next.",
@@ -583,7 +583,7 @@
    "keys": [
     {
      "title": "Plain major",
-     "line": "E G♯ B · its next note would be D♯",
+     "line": "E G♯ B and D♯ · as in the E scale",
      "notes": [
       52,
       56,
@@ -610,9 +610,9 @@
      "sharps": true
     }
    ],
-   "card": "So far you played three notes of each chord, plain major. A blues chord adds a fourth, one key lower than plain major would have it: on E a D, not a D♯. A gets a G, B gets an A. The boogie walks up to that note and back.",
+   "card": "The blues adds one key on top of each chord. E gets D, one key below the D♯ of the E major scale. A gets G, one below G♯. B gets A, one below A♯. D and G are not in the E scale. That is normal: it is the blues sound.",
    "coach": {
-    "intro": "The lowered seventh: D on E. That note is the blues."
+    "intro": "E gets D on top, A gets G, B gets A. That's the blues."
    },
    "transpose": 4
   },
@@ -670,11 +670,11 @@
      "finger": 1
     }
    ],
-   "about": "This is the left hand that drives a shuffle, and every blues pianist learns it first. The pinky (5) plays the root on every beat. Above it one note walks up and back: the fifth with the index finger (2), then the sixth and the seventh with the thumb (1), then the sixth again. On E that is B, C♯, D, C♯. These notes come from the E major scale with one change, D in place of D♯. That is the scale of a blues chord: not plain major, not minor. The same walk on A and on B. Two notes at a time, a beat each, at 72.",
+   "about": "Left hand. Keep your pinky on E and play it on every beat. With each E, play one more key above it: first B, then C♯, then D, then C♯ again. Then start over. The index finger plays the B. The thumb plays the C♯ and the D. When the chord changes, move the whole hand. On A, the pinky plays A, and above it E, F♯, G, F♯. On B, the pinky plays B, and above it F♯, G♯, A, G♯. At 72.",
    "coach": {
-    "intro": "The root, and the top note walks: fifth, sixth, seventh, sixth.",
+    "intro": "Pinky on E every beat. Above it: B, C♯, D, C♯.",
     "change": "Get ready. {next} is next.",
-    "hold": "{chord}. The root every beat, the top walks.",
+    "hold": "{chord}. Pinky on {chord} every beat, one key above it.",
     "clean": "Clean. {left} more.",
     "again": "{problem} Again.",
     "join": "From the top.",
@@ -737,11 +737,11 @@
      "finger": 1
     }
    ],
-   "about": "The same walk at 96. Keep the pinky heavy and the top note light. You play on the beat and the hat plays the skip between, and that is the shuffle.",
+   "about": "The same boogie, faster: 96. Pinky on every beat. Above it, on E: B, C♯, D, C♯. On A: E, F♯, G, F♯. On B: F♯, G♯, A, G♯. Play the pinky key strong and the key above it light.",
    "coach": {
     "intro": "The boogie, at 96.",
     "change": "Get ready. {next} is next.",
-    "hold": "{chord}. The root every beat, the top walks.",
+    "hold": "{chord}. Pinky on {chord} every beat, one key above it.",
     "clean": "Clean. {left} more.",
     "again": "{problem} Again.",
     "join": "From the top.",
@@ -826,9 +826,9 @@
      "finger": 1
     }
    ],
-   "card": "Blues chords are seventh chords: E7, A7 and B7. Two notes say everything about each of them, the third and the seventh, and the bass has the root. So the left hand plays only those two, index finger and thumb. Watch what they do: from E7 to A7 both notes move one key down. From A7 to B7 both move two keys up.",
+   "card": "E with D on top is called E7. You don't need all four keys. The left hand plays just G♯ and D, and the bass player plays the E. For A7 both fingers go one key down: G and C♯. For B7 both go one key above E7's: A and D♯.",
    "coach": {
-    "intro": "E7, A7, B7. Two notes each, and they barely move."
+    "intro": "E7 is G♯ and D. Two keys, and they barely move."
    }
   },
   {
@@ -909,7 +909,7 @@
      "finger": 1
     }
    ],
-   "about": "Index finger (2) and thumb (1), together on the 1, and hold. E7 is G♯ and D. For A7 slide both down one key, to G and C♯. For B7 both go up two keys, to A and D♯. The bass plays the root under you, which is why two notes sound like the whole chord. At 72.",
+   "about": "Index finger (2) and thumb (1), pressed together on the 1, and hold. For E7 the index finger is on G♯ and the thumb on D. For A7 move both one key down, to G and C♯. For B7 both go one key above E7's, to A and D♯. The bass player plays E, A or B under you, which is why two keys are enough. At 72.",
    "coach": {
     "intro": "Two notes on the 1. Hold them.",
     "change": "Get ready. {next} is next.",
@@ -1566,7 +1566,7 @@
    "difficulty": "medium",
    "grade": "A",
    "title": "Lake Street, the boogie",
-   "skill": "The boogie under the whole song: the root on every beat, the top note walking",
+   "skill": "The boogie under the whole song: the pinky on every beat, the top key walking",
    "goal": "Played to the end with an A (90% or better)",
    "after": 4,
    "invite": "That walk is what a shuffle stands on. Now the record: the boogie under Lake Street, from the first bar to the last."
