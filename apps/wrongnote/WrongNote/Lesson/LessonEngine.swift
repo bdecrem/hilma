@@ -277,6 +277,18 @@ final class LessonEngine {
     private var flexAsked: (bpm: Int, from: Int)?
     /// A tempo change waiting for the downbeat (the knob's or ours), as the host reports it.
     private var heardPending: Int?
+    /// The tempo the player turned the knob to (Bart, 2026-12-12: "if I was already at 90, leave
+    /// it at that bpm"). A step never slows the band below it: a step at 60, or a ramp from 60
+    /// to 84, plays at 90 when the player has turned it there; a ramp still counts its clean
+    /// choruses and brings its channels in on them. Set by the Player; this engine's module only.
+    var playerTempo: Int?
+    /// The tempo the band plays a step's `tempo` at: the player's own when it is faster.
+    private func played(_ tempo: Int) -> Int { max(tempo, playerTempo ?? 0) }
+    /// Ours asked the Player to stop and count the band back in (a ramp's step up): the epoch
+    /// that brings keeps the coach's line.
+    private var keepVerdict = false
+    /// A play step waiting on its intro for Start.
+    var isAwaiting: Bool { awaiting }
 
     var step: Lesson.Step { lesson.steps[stepIndex] }
     private var ticksPerBar: Int { 4 * ticksPerBeat }
@@ -451,7 +463,7 @@ final class LessonEngine {
         let tempo: Int? = step.kind == .ramp ? step.ramp!.from : step.tempo
         if let tempo {
             if step.kind == .ramp { rampTarget = tempo }
-            if Int(heardTempo.rounded()) != tempo { changeTempo(tempo) }
+            if Int(heardTempo.rounded()) != played(tempo) { changeTempo(played(tempo)) }
             unlock(upTo: tempo)
         }
         if step.kind == .payoff { armPayoff(firstChorus) }
@@ -482,6 +494,8 @@ final class LessonEngine {
 
     private func changeTempo(_ bpm: Int) {
         tempoChangeChorus = Int((heardTick / Double(loopTicks)).rounded(.down))
+        // Mid-step (not on an intro, not a card), the Player stops the band and counts it back in.
+        keepVerdict = !awaiting && step.kind != .card
         onAction?(.tempo(bpm))
     }
 
@@ -491,7 +505,7 @@ final class LessonEngine {
 
     /// The tempo the step counts at, where Flex takes the band back to; nil where there is
     /// nothing to play to a tempo (a card).
-    private var flexTop: Int? { step.kind == .ramp ? rampTarget : step.kind == .card ? nil : step.tempo }
+    private var flexTop: Int? { (step.kind == .ramp ? rampTarget : step.kind == .card ? nil : step.tempo).map(played) }
 
     /// A note of the step went by, played right or not: Flex turns the band when it tips.
     private func flexNote(ok: Bool, chorus c: Int, index i: Int) {
@@ -528,7 +542,8 @@ final class LessonEngine {
             endTempo.removeAll()
             flexLow.removeAll()
             flexTempo.reset()
-            verdict = nil
+            if !keepVerdict { verdict = nil }
+            keepVerdict = false
             liveMatched.removeAll()
             liveWrong.removeAll()
             liveChecked = tick
@@ -765,7 +780,8 @@ final class LessonEngine {
                     passed = true
                     line = coach.passed!
                 } else {
-                    changeTempo(rampTarget)
+                    // At the player's faster tempo the band stays where it is.
+                    if Int(heardTempo.rounded()) != played(rampTarget) { changeTempo(played(rampTarget)) }
                     line = opened.isEmpty ? coach.clean! : coach.unlock!.filled(["channel": Self.list(opened)])
                 }
             } else if result.clean {

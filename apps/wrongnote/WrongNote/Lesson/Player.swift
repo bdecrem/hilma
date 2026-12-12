@@ -379,9 +379,22 @@ final class Player {
             guard let self else { return }
             switch a {
             case .tempo(let bpm):
-                self.audio.send(.tempo(Double(bpm)))
                 self.flexMoved = false
                 self.lessonLog.info("tempo \(bpm)")
+                // A tempo the lesson asks for while the band plays is never turned under the
+                // player (Bart, 2026-12-12: "terrible SKIPS/Freezes ... when the app wants to adjust
+                // speed ... just stop the music and restart at the new BPM"): the band stops; mid-step
+                // it counts back in at the new tempo from the top, on an intro Start does that.
+                guard self.playing, self.game == nil, self.engine.step.kind != .card else {
+                    self.audio.send(.tempo(Double(bpm)))
+                    break
+                }
+                self.audio.send(.stop)
+                self.audio.send(.tempo(Double(bpm)))
+                if !self.engine.isAwaiting {
+                    self.audio.send(.countIn(beats: 4))
+                    self.audio.send(.play)
+                }
             case .flex(let bpm):
                 self.audio.send(.tempo(Double(bpm)))
                 self.flexMoved = true
@@ -472,7 +485,9 @@ final class Player {
         demoEnded = false
         engine.onAction = nil
         engine.onVerdict = nil
+        let kept = engine.playerTempo
         engine = LessonEngine(lesson: content, ticksPerBeat: audio.band.ticksPerBeat, gated: Self.gated)
+        engine.playerTempo = kept
         recorder.reset()
         takeNotes = 0
         loadBand()
@@ -701,6 +716,7 @@ final class Player {
         }
         let base = pendingTempo ?? tempo
         let next = min(Self.tempoRange.upperBound, max(Self.tempoRange.lowerBound, base + delta))
+        engine.playerTempo = next
         audio.send(.tempo(Double(next)))
     }
 

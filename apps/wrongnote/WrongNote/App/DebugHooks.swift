@@ -135,6 +135,14 @@ enum DebugHooks {
         player.autoplayMode = mode
     }
 
+    /// `-Knob <bpm>`: the knob turned to that tempo by hand two seconds after launch (a step then
+    /// keeps it when it is faster than the step's own).
+    static func knobIfRequested(_ player: Player) {
+        let bpm = UserDefaults.standard.integer(forKey: "Knob")
+        guard bpm > 0 else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2) { player.nudgeTempo(bpm - (player.pendingTempo ?? player.tempo)) }
+    }
+
     /// `-ChartDump <song>/<part>` prints every tier's chart (tick, bar.beat, key, length, weight)
     /// and exits: what the highway will show at each level.
     static func chartDumpIfRequested() {
