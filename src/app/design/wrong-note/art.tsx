@@ -152,10 +152,10 @@ export function ChartIcon({ size, id }: { size: number; id: string }) {
       <ellipse cx="34" cy="72" rx="5.4" ry="4" transform="rotate(-22 34 72)" fill={INK} />
       <line x1="38.9" y1="71" x2="38.9" y2="46" stroke={INK} strokeWidth="1.3" />
       {/* The circled note is E flat (the space under the top line), the blue note in C. */}
-      <path d="M55 33 L55 52 C61 48.5 62 43.5 55 45.5" fill="none" stroke={INK} strokeWidth="1.4" strokeLinejoin="round" />
-      <ellipse cx="66" cy="48" rx="5.4" ry="4" transform="rotate(-22 66 48)" fill={INK} />
-      <line x1="61.1" y1="49" x2="61.1" y2="74" stroke={INK} strokeWidth="1.3" />
-      <path d={pencilLoop(62, 50, 15, 20, 2)} fill="none" stroke={PENCIL} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M50 34 L50 52 C56 48.5 57 43.5 50 45.5" fill="none" stroke={INK} strokeWidth="1.5" strokeLinejoin="round" />
+      <ellipse cx="65" cy="48" rx="5.4" ry="4" transform="rotate(-22 65 48)" fill={INK} />
+      <line x1="60.1" y1="49" x2="60.1" y2="74" stroke={INK} strokeWidth="1.3" />
+      <path d={pencilLoop(59, 51, 18, 21, 2)} fill="none" stroke={PENCIL} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   )
 }
