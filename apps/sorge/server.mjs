@@ -48,9 +48,12 @@ let failures = []
 const safeEqual = (a, b) => a.length === b.length && crypto.timingSafeEqual(Buffer.from(a), Buffer.from(b))
 
 // --- helpers ---
+// which version of the app this server hands out. Every reply carries it, so a tab left open across an update notices
+// and reloads (Dec 12: Jim's tab from before the chapters update kept showing "which chapter?" on the Library)
+const BUILD = crypto.createHash('sha1').update(['index.html', 'app.js', 'app.css'].map(f => fs.readFileSync(path.join(PUBLIC, f))).join('')).digest('hex').slice(0, 12)
 function send(res, status, body, headers = {}) {
   const isBuf = Buffer.isBuffer(body) || typeof body === 'string'
-  res.writeHead(status, { 'Cache-Control': 'no-store', ...(isBuf ? {} : { 'Content-Type': 'application/json; charset=utf-8' }), ...headers })
+  res.writeHead(status, { 'Cache-Control': 'no-store', 'X-Build': BUILD, ...(isBuf ? {} : { 'Content-Type': 'application/json; charset=utf-8' }), ...headers })
   res.end(isBuf ? body : JSON.stringify(body))
 }
 async function readJson(req) {
@@ -65,7 +68,7 @@ async function sendFile(req, res, file, { type, headers = {}, cache = 'no-store'
   const ct = type || TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream'
   // the pages carry {{BASE}} where the app's address goes, so it is set in one place (lib/config.mjs)
   if (ct.startsWith('text/html')) {
-    const html = Buffer.from((await fsp.readFile(file, 'utf8')).replaceAll('{{BASE}}', BASE))
+    const html = Buffer.from((await fsp.readFile(file, 'utf8')).replaceAll('{{BASE}}', BASE).replaceAll('{{BUILD}}', BUILD))
     res.writeHead(200, { 'Content-Type': ct, 'Content-Length': html.length, 'Cache-Control': cache, ...headers })
     return res.end(req.method === 'HEAD' ? undefined : html)
   }

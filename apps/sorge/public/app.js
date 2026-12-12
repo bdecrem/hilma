@@ -31,9 +31,26 @@ function docDate(s) {
   return d.toLocaleDateString('en-US', o)
 }
 
+// a tab left open across an update runs the old app against the new server. Every reply names the server's version;
+// when it differs from this page's, reload: at once if nothing is being typed, otherwise at the next page change
+const BUILD = document.documentElement.dataset.build
+let stale = false
+const typing = () => [...document.querySelectorAll('textarea, input[type=text], input[type=search], input[type=password]')].some(i => i.value.trim())
+function noteBuild(res) {
+  const b = res.headers.get('X-Build')
+  if (!BUILD || !b || b === BUILD || stale) return
+  // once per server version, so a page that somehow comes back old does not reload forever
+  try { if (sessionStorage.getItem('sorge:reloaded') === b) return; sessionStorage.setItem('sorge:reloaded', b) } catch { return }
+  stale = true
+  if (!typing() && !document.querySelector('.working:not([hidden])')) location.reload()
+}
+window.addEventListener('hashchange', () => { if (stale) location.reload() })
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.me) api('/api/me').catch(() => {}) })
+
 async function api(path, { method = 'GET', body } = {}) {
   const res = await fetch(BASE + path, { method, headers: body ? { 'Content-Type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined })
   const data = await res.json().catch(() => ({}))
+  noteBuild(res)
   if (res.status === 401 && path !== '/api/login' && path !== '/api/me') { state.me = null; route(); throw new Error('signed out') }
   if (!res.ok) throw new Error(data.error || `${res.status} ${res.statusText}`)
   return data
