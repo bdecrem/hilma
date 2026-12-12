@@ -25,8 +25,8 @@ struct LevelGoalsScreen: View {
                     .frame(width: 480)
                     .frame(maxHeight: 820)
                     .background(Palette.ground)
-                    .clipShape(RoundedRectangle(cornerRadius: 2))
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                    .clipShape(RoundedRectangle(cornerRadius: Radius.card))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
                     .padding(.vertical, 30)
             }
         }

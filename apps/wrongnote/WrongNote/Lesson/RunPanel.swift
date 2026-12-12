@@ -11,7 +11,7 @@ struct RunPanel: View {
     var compact = false
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(spacing: 0) {
             HStack {
                 Text(title)
@@ -162,7 +162,7 @@ struct Staircase: View {
         var flats = false
 
         var body: some View {
-            let shape = RoundedRectangle(cornerRadius: 2)
+            let shape = RoundedRectangle(cornerRadius: Radius.control)
             let ink: Color = switch role {
             case .now: Palette.ground
             case .behind: Palette.muted

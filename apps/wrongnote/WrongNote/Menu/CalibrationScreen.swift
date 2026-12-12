@@ -252,7 +252,7 @@ struct TapPad: View {
     @State private var down = false
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         shape.fill(down ? Palette.signal.opacity(0.25) : Palette.panel)
             .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
             .overlay(Text("Tap").dataLabel(13, weight: .semibold).foregroundStyle(Palette.muted))

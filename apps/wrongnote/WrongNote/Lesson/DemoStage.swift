@@ -19,7 +19,7 @@ struct DemoStage: View {
     static let unitsPerKey: CGFloat = 40
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(spacing: 0) {
             HStack {
                 Text(title)

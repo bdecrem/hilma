@@ -76,7 +76,7 @@ struct ReadingModuleCard: View {
     var compact = false
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let content = Reading.bundled
         let done = app.readingDoneCount
         let n = app.nextReadingLesson

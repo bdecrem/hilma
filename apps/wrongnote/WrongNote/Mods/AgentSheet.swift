@@ -154,8 +154,8 @@ struct AgentSheet: View {
                         .foregroundStyle(showVersions ? Palette.blackKey : Palette.signal)
                         .padding(.horizontal, 12)
                         .frame(height: 32)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(showVersions ? Palette.signal : .clear))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(showVersions ? Palette.signal : Palette.line, lineWidth: 1))
+                        .background(RoundedRectangle(cornerRadius: Radius.control).fill(showVersions ? Palette.signal : .clear))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(showVersions ? Palette.signal : Palette.line, lineWidth: 1))
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Versions, \(versions.count)")
@@ -168,7 +168,7 @@ struct AgentSheet: View {
                         .foregroundStyle(Palette.muted)
                         .padding(.horizontal, 12)
                         .frame(height: 32)
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
                 }
                 .buttonStyle(.plain)
                 .disabled(removing)
@@ -202,9 +202,9 @@ struct AgentSheet: View {
                         .padding(.trailing, 12)
                         .padding(.vertical, 10)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
-                        .clipShape(RoundedRectangle(cornerRadius: 2))
+                        .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
+                        .clipShape(RoundedRectangle(cornerRadius: Radius.control))
                     }
                     .buttonStyle(.plain)
                 }
@@ -224,16 +224,16 @@ struct AgentSheet: View {
                 .onSubmit { send(input) }
                 .padding(.horizontal, 12)
                 .padding(.vertical, 11)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(focused ? Palette.signal : Palette.line, lineWidth: 1))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+                .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(focused ? Palette.signal : Palette.line, lineWidth: 1))
             Button { send(input) } label: {
                 Text("Send")
                     .dataLabel(13, weight: .semibold)
                     .foregroundStyle(canSend ? Palette.blackKey : Palette.muted)
                     .padding(.horizontal, 20)
                     .frame(height: 44)
-                    .background(RoundedRectangle(cornerRadius: 2).fill(canSend ? Palette.signal : Palette.panel))
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(canSend ? Palette.signal : Palette.line, lineWidth: 1))
+                    .background(RoundedRectangle(cornerRadius: Radius.control).fill(canSend ? Palette.signal : Palette.panel))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(canSend ? Palette.signal : Palette.line, lineWidth: 1))
             }
             .buttonStyle(.plain)
             .disabled(!canSend)
@@ -419,8 +419,8 @@ struct VersionsPanel: View {
                                 .foregroundStyle(Palette.text)
                                 .padding(.horizontal, 10)
                                 .frame(height: 28)
-                                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.ground))
-                                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                                .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.ground))
+                                .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
                         }
                         .buttonStyle(.plain)
                         .disabled(restoring != nil)
@@ -432,8 +432,8 @@ struct VersionsPanel: View {
         }
         .padding(compact ? 14 : 16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
         .transition(.opacity)
     }
 }
@@ -468,8 +468,8 @@ struct MessageRow: View {
             }
             .padding(.horizontal, mine ? 14 : 0)
             .padding(.vertical, mine ? 10 : 0)
-            .background(mine ? RoundedRectangle(cornerRadius: 2).fill(Palette.panel) : nil)
-            .overlay(mine ? RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1) : nil)
+            .background(mine ? RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel) : nil)
+            .overlay(mine ? RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1) : nil)
             if !mine { Spacer(minLength: compact ? 24 : 80) }
         }
     }
@@ -524,8 +524,8 @@ struct WorkingPanel: View {
         }
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
         .animation(.easeOut(duration: 0.25), value: steps.count)
     }
 }
@@ -542,7 +542,7 @@ struct ModCard: View {
     let practice: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .top, spacing: 14) {
                 SongArt(kind: mod.meta.art)
@@ -643,8 +643,8 @@ struct LadderStrip: View {
                     .padding(.horizontal, compact ? 8 : 10)
                     .padding(.vertical, 6)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(RoundedRectangle(cornerRadius: 2).fill(Palette.ground))
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(moved ? Palette.signal.opacity(0.5) : Palette.line, lineWidth: 1))
+                    .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.ground))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(moved ? Palette.signal.opacity(0.5) : Palette.line, lineWidth: 1))
                 }
             }
         }

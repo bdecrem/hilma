@@ -76,7 +76,7 @@ struct Tonight: View {
             HStack(alignment: .top, spacing: 24) {
                 VStack(alignment: .leading, spacing: compact ? 8 : 10) {
                     Text(row?.title ?? "Every lesson played")
-                        .font(.voice(compact ? 38 : 54))
+                        .voice(compact ? 38 : 54)
                         .foregroundStyle(Palette.text)
                         .lineLimit(2)
                         .minimumScaleFactor(0.7)
@@ -147,7 +147,7 @@ struct PathRow: View {
                 .frame(width: compact ? 44 : 62, alignment: .leading)
             VStack(alignment: .leading, spacing: 2) {
                 Text(row.title)
-                    .font(.voice(compact ? 21 : 25))
+                    .voice(compact ? 21 : 25)
                     .foregroundStyle(written ? Palette.text : Palette.muted)
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
@@ -190,7 +190,7 @@ struct LessonRow: View {
     private var status: EntryStatus { app.status(entry) }
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let enabled = status.open
         HStack(alignment: .center, spacing: compact ? 14 : 20) {
             Text(entry.code)
@@ -267,14 +267,24 @@ struct LessonRow: View {
 
 /// The band under the menu: what's playing, play/pause, the tempo.
 extension LessonsScreen {
-    func wordMark(compact: Bool) -> some View {
-        Text("Wrong Note")
-            .font(.custom("BarlowCondensed-SemiBold", fixedSize: compact ? 15 : 17))
-            .textCase(.uppercase)
-            .tracking((compact ? 15 : 17) * 0.32)
-            .foregroundStyle(Palette.signal)
-            .lineLimit(1)
-            .fixedSize()
+    @ViewBuilder func wordMark(compact: Bool) -> some View {
+        if Skin.current.typeface == .takt {
+            // Takt's word mark: the display face in capitals, in ink, beside the staff.
+            Text("Wrong Note")
+                .font(.display(compact ? 40 : 52))
+                .textCase(.uppercase)
+                .foregroundStyle(Palette.text)
+                .lineLimit(1)
+                .fixedSize()
+        } else {
+            Text("Wrong Note")
+                .font(.custom("BarlowCondensed-SemiBold", fixedSize: compact ? 15 : 17))
+                .textCase(.uppercase)
+                .tracking((compact ? 15 : 17) * 0.32)
+                .foregroundStyle(Palette.signal)
+                .lineLimit(1)
+                .fixedSize()
+        }
     }
 }
 
@@ -305,7 +315,7 @@ struct NowPlayingStrip: View {
     }
 
     private var strip: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         return HStack(spacing: 12) {
             LED(lit: player.playing)
             VStack(alignment: .leading, spacing: 2) {
@@ -360,8 +370,8 @@ struct TabBar: View {
             tab("Songs", symbol: "music.note.list", route: .stage)
             tab("Map", symbol: "map", route: .map)
         }
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
     }
 
     private func tab(_ title: String, symbol: String, route: Route) -> some View {

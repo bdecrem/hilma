@@ -63,6 +63,27 @@ the same `ChartView` from a `PlayChart` built each frame.
 
 Not built: the swap from the strip to a treble staff around month 4.
 
+## Takt's look (`Skin.takt`, the default since 2026-12-12)
+
+Bart: "i don't love the themes we have. make one that has font and other aesthetic choices like dark
+mode on the TAKT app." Settings → Display → Look, first of four (Takt, Back Room, Juke Joint, Bare
+Bulb); a new install opens in it. Stored as `skin` = `takt` in the app's defaults; `-skin takt` on the
+command line. It is Takt's dark theme with the Blues vibe (Takt's default vibe, and Wrong Note is blues
+only), read from `apps/takt/Takt/Design/`, on Wrong Note's own screens:
+
+- **Colors** (Takt's dark Blues pairs): ground `#100E0B`, panel `#1C1813`, line `#322B21`, text
+  `#F3E9D6`, muted `#A69B86`, signal `#F2811F` (amber), cue `#8DA9D6` (denim), mastery `#D9A35E`,
+  good / warn / bad `#4ADE80` / `#FACC15` / `#F87171`, black keys `#0D0D0D`. The roles stay Wrong Note's.
+- **Type**, all system fonts as in Takt: display SF Pro compressed heavy (titles in capitals, the
+  word mark at 52, the name of what you play capped at 44), labels American Typewriter (a point over
+  the size, 9% tracking), body New York (the system serif), finger numbers SF Rounded bold.
+- **Drawn**: Takt's corners (8 on a card, 6 on a control, `Radius`), five hairlines for the staff
+  beside a screen's name, no rail over the keys, a keyboard of dark keys (white keys `panel` with
+  `line` edges, as in Takt), the roll's notes ahead in Takt's ink, no grain.
+
+The other three looks are as they were; `Skin.typeface`, `Skin.rails`, `Radius` and the optional
+key colors in `Skin.Colors` are where a look differs beyond its colors.
+
 ## The icon
 
 `branding/icon.py` writes the Back Room icon from the page's own geometry (`art.tsx`,

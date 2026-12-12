@@ -301,7 +301,7 @@ struct GameHUD: View {
             TransportButton(symbol: "chevron.left", lit: false, size: compact ? 34 : 36, label: controls.leaveTitle == "Map" ? "Back to the map" : controls.leaveTitle == "Module" ? "Back to the module" : "Back to the stage", action: controls.leave)
             VStack(alignment: .leading, spacing: 2) {
                 Text(state.title)
-                    .font(.voice(compact ? 24 : 30))
+                    .voice(compact ? 24 : 30)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
@@ -599,8 +599,8 @@ struct Highway: View {
                     HandView(lit: state.nowFingers, next: state.nextFinger, right: state.rightHand)
                         .frame(width: compact ? 72 : 108, height: compact ? 60 : 90)
                         .padding(compact ? 6 : 8)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel.opacity(0.85)))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel.opacity(0.85)))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
                         .padding(.top, 10)
                         .padding(.trailing, 2)
                         .accessibilityLabel(state.nowFingers.isEmpty ? "Hand" : "Fingers \(state.nowFingers.sorted().map(String.init).joined(separator: ", "))")
@@ -732,8 +732,8 @@ struct PausedBadge: View {
             }
         }
         .padding(28)
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
     }
 }
 
@@ -788,8 +788,8 @@ struct TransportRow: View {
                             .foregroundStyle(state.call != nil ? Palette.ground : Palette.text)
                             .padding(.horizontal, 10)
                             .frame(height: 28)
-                            .background(RoundedRectangle(cornerRadius: 2).fill(state.call != nil ? Palette.signal : Palette.panel))
-                            .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(state.call != nil ? Palette.signal : Palette.line, lineWidth: 1))
+                            .background(RoundedRectangle(cornerRadius: Radius.control).fill(state.call != nil ? Palette.signal : Palette.panel))
+                            .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(state.call != nil ? Palette.signal : Palette.line, lineWidth: 1))
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(state.call != nil ? "Stop calling the notes" : "Call the notes: the next one spoken, finger then key")
@@ -811,8 +811,8 @@ struct TransportRow: View {
                             .foregroundStyle(state.muffle ? Palette.ground : Palette.text)
                             .padding(.horizontal, 10)
                             .frame(height: 28)
-                            .background(RoundedRectangle(cornerRadius: 2).fill(state.muffle ? Palette.signal : Palette.panel))
-                            .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(state.muffle ? Palette.signal : Palette.line, lineWidth: 1))
+                            .background(RoundedRectangle(cornerRadius: Radius.control).fill(state.muffle ? Palette.signal : Palette.panel))
+                            .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(state.muffle ? Palette.signal : Palette.line, lineWidth: 1))
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(state.muffle ? "Play the whole line full" : "Muffle the notes played for you, so yours stand out")
@@ -897,7 +897,7 @@ struct GameResultPanel: View {
     @Environment(\.gameControls) private var controls
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         Group {
             if compact {
                 ScrollView {
@@ -1263,7 +1263,7 @@ struct Leaderboard: View {
                 }
                 .padding(.vertical, 6)
                 .padding(.horizontal, 8)
-                .background(RoundedRectangle(cornerRadius: 2).fill(mine ? Palette.signal.opacity(0.12) : .clear))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(mine ? Palette.signal.opacity(0.12) : .clear))
             }
         }
     }
@@ -1383,9 +1383,9 @@ struct PlayedKeyBox: View {
         }
         .padding(.vertical, compact ? 4 : 6)
         .frame(maxWidth: .infinity)
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel.opacity(0.85)))
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.signal.opacity(flash)))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(played.shift == nil ? Palette.line : Palette.warn, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel.opacity(0.85)))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.signal.opacity(flash)))
+        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(played.shift == nil ? Palette.line : Palette.warn, lineWidth: 1))
         .opacity(resting)
     }
 

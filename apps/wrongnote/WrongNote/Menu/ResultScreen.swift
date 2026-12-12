@@ -65,7 +65,7 @@ struct ResultScreen: View {
                             .foregroundStyle(Palette.blackKey)
                             .padding(.horizontal, 22)
                             .frame(height: 44)
-                            .background(RoundedRectangle(cornerRadius: 2).fill(Palette.signal))
+                            .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.signal))
                     }
                     .buttonStyle(.plain)
                     .simultaneousGesture(TapGesture().onEnded { MIDIExport.exported(finish.code) })

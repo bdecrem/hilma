@@ -64,9 +64,11 @@ struct KeyboardStrip: View {
                 }
             }
             .frame(width: geo.size.width, height: geo.size.height, alignment: .topLeading)
-            // The rail over the keys: the landing page's brass line, unpolished.
+            // The rail over the keys: the landing page's brass line, unpolished (not in Takt's look).
             .overlay(alignment: .top) {
-                Rectangle().fill(Palette.rail).frame(height: 4).offset(y: -5).allowsHitTesting(false)
+                if Skin.current.rails {
+                    Rectangle().fill(Palette.rail).frame(height: 4).offset(y: -5).allowsHitTesting(false)
+                }
             }
             .overlay {
                 if !offscreen { TouchSurface { phase, id, point in touch(phase, id, layout.note(at: point)) } }
@@ -193,7 +195,7 @@ struct Key: View {
 
     var body: some View {
         let shape = UnevenRoundedRectangle(bottomLeadingRadius: 4, bottomTrailingRadius: 4)
-        let base = black ? Palette.blackKey : Palette.ivory
+        let base = black ? Palette.blackKey : Palette.whiteKey
         let fill: Color = switch role {
         case .pressed: Palette.good
         case .wrong: Palette.bad
@@ -203,7 +205,7 @@ struct Key: View {
         // On a key you played, the name is ink; on ivory, ink too; on a black key, ivory.
         let ink: Color = switch role {
         case .pressed, .wrong, .held: Palette.blackKey
-        default: black ? Palette.ivory : Palette.blackKey
+        default: black ? Palette.blackKeyInk : Palette.whiteKeyInk
         }
 
         ZStack(alignment: .bottom) {
@@ -217,7 +219,7 @@ struct Key: View {
                 shape.fill(Palette.cue.opacity((black ? 0.5 : 0.3) * soft))
             }
             if role == .rest || role == .pressed || role == .wrong || role == .held {
-                shape.strokeBorder(black ? Palette.line : Palette.ground.opacity(0.55), lineWidth: 1)
+                shape.strokeBorder(black ? Palette.line : Palette.keyEdge, lineWidth: 1)
             }
             VStack(spacing: 6) {
                 if let finger {
@@ -256,7 +258,7 @@ struct KeyCap: View {
     let role: Key.Role
 
     var body: some View {
-        let ink: Color = black && (role == .rest || role == .next || role == .now) ? Palette.ivory : Palette.blackKey
+        let ink: Color = role == .rest || role == .next || role == .now ? (black ? Palette.blackKeyInk : Palette.whiteKeyInk) : Palette.blackKey
         let strength = role == .rest ? 0.55 : 0.85
         let cap = RoundedRectangle(cornerRadius: 4, style: .continuous)
         Text(letter)

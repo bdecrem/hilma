@@ -145,7 +145,7 @@ private struct OptionButton: View {
     let action: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         Button(action: action) {
             HStack {
                 Text(title)

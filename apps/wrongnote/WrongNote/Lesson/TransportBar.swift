@@ -15,7 +15,7 @@ struct TransportBar: View {
                 // fit beside the back button and the transport).
                 VStack(alignment: .leading, spacing: 2) {
                     Text(state.lessonTitle.isEmpty ? "\(state.code) \(state.title)" : state.lessonTitle)
-                        .font(.voice(25))
+                        .voice(25)
                         .foregroundStyle(Palette.text)
                         .lineLimit(1)
                         .minimumScaleFactor(0.75)
@@ -54,7 +54,7 @@ struct TransportBar: View {
 
     private func title(size: CGFloat) -> some View {
         Text(state.lessonTitle.isEmpty ? "\(state.code) \(state.title)" : state.lessonTitle)
-            .font(.voice(size * 0.96))
+            .voice(size * 0.96)
             .foregroundStyle(Palette.text)
             .lineLimit(1)
     }
@@ -93,7 +93,7 @@ struct ShowMeButton: View {
     @Environment(\.lessonControls) private var controls
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.control)
         let ink = !enabled ? Palette.muted : on ? Palette.signal : Palette.text
         Button(action: controls.showMe) {
             HStack(spacing: 7) {
@@ -128,7 +128,7 @@ struct TransportButton: View {
     var action: () -> Void = {}
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.control)
         Button(action: action) {
             Image(systemName: symbol)
                 .font(.system(size: size * 0.36, weight: .semibold))
@@ -153,7 +153,7 @@ struct TempoReadout: View {
     @State private var dragSteps = 0
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.control)
         HStack(alignment: .firstTextBaseline, spacing: 6) {
             Text("\(pending ?? bpm)")
                 .font(.display(size))

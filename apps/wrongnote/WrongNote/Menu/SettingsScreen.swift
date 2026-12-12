@@ -6,7 +6,7 @@ struct SettingsScreen: View {
     let app: AppModel
     @AppStorage("theme") private var theme: Theme = .dark
     @AppStorage(GhostKeys.key) private var ghostKeys = GhostKeys.always.rawValue
-    @AppStorage(Skin.key) private var skin = Skin.backRoom.rawValue
+    @AppStorage(Skin.key) private var skin = Skin.fallback.rawValue
     @AppStorage("bandLevel") private var bandLevel = 1.0
     @AppStorage("pianoLevel") private var pianoLevel = 1.0
     @AppStorage("menuMusic") private var menuMusic = true
@@ -206,7 +206,7 @@ struct SettingsScreen: View {
                             ForEach(Skin.allCases) { Text($0.title).tag($0.rawValue) }
                         }
                         .pickerStyle(.segmented)
-                        .frame(maxWidth: 360)
+                        .frame(maxWidth: 440)
                         VStack(alignment: .leading, spacing: 2) {
                             Text("Ghost keys").bodyText(15).foregroundStyle(Palette.text)
                             Text("The keys that come next light up before they are due").dataLabel(10).foregroundStyle(Palette.muted)
@@ -301,7 +301,7 @@ struct SettingsSection<Content: View>: View {
     @ViewBuilder var content: Content
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(alignment: .leading, spacing: 12) {
             Text(title)
                 .dataLabel(12, weight: .semibold)
@@ -419,8 +419,8 @@ struct Field: View {
         .foregroundStyle(Palette.text)
         .padding(.horizontal, 12)
         .frame(height: 42)
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.ground))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.ground))
+        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
     }
 }
 
@@ -612,7 +612,7 @@ private struct ShiftButton: View {
             .dataLabel(13, weight: .semibold)
             .foregroundStyle(enabled ? Palette.text : Palette.muted)
             .frame(width: 44, height: 44)
-            .overlay(RoundedRectangle(cornerRadius: 2).stroke(Palette.line, lineWidth: 1))
+            .overlay(RoundedRectangle(cornerRadius: Radius.control).stroke(Palette.line, lineWidth: 1))
             .overlay(ShiftClicks(action: enabled ? action : { _ in }))
             .accessibilityElement()
             .accessibilityLabel(title == "+" ? "Shift up an octave" : "Shift down an octave")

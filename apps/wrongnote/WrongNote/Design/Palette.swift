@@ -19,12 +19,19 @@ enum Theme: String {
 ///   press, rust where the Back Room has brass, the same blue light, and the picture itself worn:
 ///   coarse grain, dust and scratches, the corners gone dark.
 /// - `bulb`: the juke joint under one bare bulb: the light is tungsten amber instead of blue.
+/// - `takt`: Takt's dark look, its Blues vibe (Bart, 2026-12-12: "make one that has font and other
+///   aesthetic choices like dark mode on the TAKT app"). Takt's own tokens (sepia black, amber
+///   `signal`, denim `cue`), its type (SF Pro compressed heavy, American Typewriter labels, New
+///   York body), its 6 and 8 pt corners, five hairlines for a staff, a keyboard of dark keys, and
+///   no grain. The first look a new install opens in.
 enum Skin: String, CaseIterable, Identifiable {
-    case backRoom, juke, bulb
+    case takt, backRoom, juke, bulb
 
     static let key = "skin"
+    /// What a new install opens in, and what an unknown stored name falls back to.
+    static let fallback = Skin.takt
     /// Read once at launch (`-skin juke` on the command line works too); Settings sets it.
-    static var current = Skin(rawValue: UserDefaults.standard.string(forKey: key) ?? "") ?? .backRoom {
+    static var current = Skin(rawValue: UserDefaults.standard.string(forKey: key) ?? "") ?? fallback {
         didSet { colors = current.colors }
     }
     static var colors = current.colors
@@ -33,14 +40,30 @@ enum Skin: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
+        case .takt: "Takt"
         case .backRoom: "Back Room"
         case .juke: "Juke Joint"
         case .bulb: "Bare Bulb"
         }
     }
 
+    /// The faces a skin sets its words in (`Typography.swift`).
+    enum Typeface { case barlow, takt }
+
+    var typeface: Typeface { self == .takt ? .takt : .barlow }
+
+    /// The brass rail in a screen's header and over the keys. Takt draws five hairlines, a staff,
+    /// in the header and nothing over the keys.
+    var rails: Bool { self != .takt }
+
     struct Colors {
         let ground, panel, line, text, muted, signal, cue, mastery, good, warn, bad, rail, lane, blackKey, ivory: Color
+        /// The keyboard at rest, where a skin's keys are not the ivory ones (nil: ivory keys,
+        /// a black key's name in ivory, a white key's in black-key ink, edges of ground).
+        var whiteKey: Color? = nil
+        var whiteKeyInk: Color? = nil
+        var blackKeyInk: Color? = nil
+        var keyEdge: Color? = nil
     }
 
     /// How worn the picture is: the grain's strength, dust and scratches, and how dark the
@@ -53,6 +76,7 @@ enum Skin: String, CaseIterable, Identifiable {
 
     var wear: Wear {
         switch self {
+        case .takt: Wear(grain: 0, scuffs: 0, vignette: 0)
         case .backRoom: Wear(grain: 0.035, scuffs: 0, vignette: 0)
         case .juke, .bulb: Wear(grain: 0.17, scuffs: 1, vignette: 0.5)
         }
@@ -61,6 +85,14 @@ enum Skin: String, CaseIterable, Identifiable {
     var colors: Colors {
         func c(_ hex: UInt32) -> Color { Color(hex: hex) }
         switch self {
+        case .takt:
+            // Takt's `Palette`, the dark theme's Blues pairs where a token has one, the dark
+            // value where it has not (mastery, the needles, the black keys). Takt's white keys
+            // are `panel`; `ivory` here is the roll's note still ahead, in Takt's ink.
+            return Colors(ground: c(0x100E0B), panel: c(0x1C1813), line: c(0x322B21), text: c(0xF3E9D6), muted: c(0xA69B86),
+                          signal: c(0xF2811F), cue: c(0x8DA9D6), mastery: c(0xD9A35E), good: c(0x4ADE80), warn: c(0xFACC15),
+                          bad: c(0xF87171), rail: c(0x322B21), lane: c(0x100E0B), blackKey: c(0x0D0D0D), ivory: c(0xF3E9D6),
+                          whiteKey: c(0x1C1813), whiteKeyInk: c(0xF3E9D6), blackKeyInk: c(0xF2F0EB), keyEdge: c(0x322B21))
         case .backRoom:
             return Colors(ground: c(0x0A0B11), panel: c(0x13141D), line: c(0x2A2B38), text: c(0xE4DDCB), muted: c(0x8A8C9E),
                           signal: c(0xC9A45C), cue: c(0x4A74FF), mastery: c(0xE9CD8A), good: c(0x4FBF7A), warn: c(0xD9A441),
@@ -107,6 +139,18 @@ enum Palette {
     static var blackKey: Color { Skin.colors.blackKey }
     /// White keys are old ivory, not the panel: this is a piano.
     static var ivory: Color { Skin.colors.ivory }
+
+    /// The keyboard at rest: a white key, the name on it, the name on a black key, a key's edge.
+    static var whiteKey: Color { Skin.colors.whiteKey ?? ivory }
+    static var whiteKeyInk: Color { Skin.colors.whiteKeyInk ?? blackKey }
+    static var blackKeyInk: Color { Skin.colors.blackKeyInk ?? ivory }
+    static var keyEdge: Color { Skin.colors.keyEdge ?? ground.opacity(0.55) }
+}
+
+/// Corner radii: Takt's two (a card 8, a control 6); the Back Room's looks square them all to 2.
+enum Radius {
+    static var card: CGFloat { Skin.current == .takt ? 8 : 2 }
+    static var control: CGFloat { Skin.current == .takt ? 6 : 2 }
 }
 
 extension Color {

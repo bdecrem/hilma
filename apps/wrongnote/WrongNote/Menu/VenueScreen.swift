@@ -24,8 +24,8 @@ struct VenueScreen: View {
                     .frame(width: 480)
                     .frame(maxHeight: 820)
                     .background(Palette.ground)
-                    .clipShape(RoundedRectangle(cornerRadius: 2))
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                    .clipShape(RoundedRectangle(cornerRadius: Radius.card))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
                     .padding(.vertical, 30)
             }
         }
@@ -148,7 +148,7 @@ private struct LevelBar: View {
             .padding(.horizontal, 14)
             .frame(maxWidth: .infinity, alignment: .leading)
             .frame(height: 56)
-            .background(RoundedRectangle(cornerRadius: 2).fill(Palette.text))
+            .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.text))
             .accessibilityElement(children: .combine)
             arrow("chevron.right", label: "Next venue", to: stop.level + 1)
         }
@@ -162,8 +162,8 @@ private struct LevelBar: View {
                 .font(.system(size: 14, weight: .bold))
                 .foregroundStyle(ok ? Palette.text : Palette.line)
                 .frame(width: 44, height: 44)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+                .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
         }
         .buttonStyle(.plain)
         .disabled(!ok)

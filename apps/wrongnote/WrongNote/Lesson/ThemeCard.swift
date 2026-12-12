@@ -14,7 +14,7 @@ struct ThemeCard: View {
     var compact = false
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         HStack(alignment: .center, spacing: compact ? 12 : 14) {
             ThemeGlyph(spec: theme.glyph, fingers: fingers, right: right)
                 .frame(width: compact ? 54 : 64, height: compact ? 40 : 48)

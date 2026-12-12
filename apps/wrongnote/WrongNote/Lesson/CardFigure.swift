@@ -88,7 +88,7 @@ private struct FormFigure: View {
         let height: CGFloat
 
         var body: some View {
-            let shape = RoundedRectangle(cornerRadius: 2)
+            let shape = RoundedRectangle(cornerRadius: Radius.control)
             let color = CardFigure.color(bar.numeral)
             let ink = now ? Palette.ground : color
             ZStack {
@@ -147,7 +147,7 @@ private struct ChordsFigure: View {
         if !Self.white(low) { low -= 1 }
         if !Self.white(high) { high += 1 }
         let color = CardFigure.color(chord.numeral)
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         return VStack(alignment: .leading, spacing: compact ? 4 : 8) {
             HStack(alignment: .firstTextBaseline, spacing: 8) {
                 Text(chord.numeral)
@@ -200,7 +200,7 @@ private struct KeysFigure: View {
         if !Self.white(low) { low -= 1 }
         if !Self.white(high) { high += 1 }
         let fingers = Dictionary(zip(group.notes, group.fingers ?? []), uniquingKeysWith: { a, _ in a })
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         return VStack(alignment: .leading, spacing: compact ? 4 : 8) {
             Text(group.title)
                 .font(.display(compact ? 24 : 34))

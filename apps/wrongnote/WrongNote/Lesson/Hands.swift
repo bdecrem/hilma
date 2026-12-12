@@ -927,8 +927,8 @@ struct HandPicker: View {
                         .padding(.vertical, 8)
                         .padding(.horizontal, 2)
                         .frame(maxWidth: .infinity)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(on ? Palette.ground : .clear))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(on ? Palette.signal : Palette.line, lineWidth: on ? 1.5 : 1))
+                        .background(RoundedRectangle(cornerRadius: Radius.control).fill(on ? Palette.ground : .clear))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(on ? Palette.signal : Palette.line, lineWidth: on ? 1.5 : 1))
                         .contentShape(Rectangle())
                     }
                     .buttonStyle(.plain)

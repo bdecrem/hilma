@@ -61,11 +61,11 @@ struct WrongNoteApp: App {
         return player
     }
 
-    @AppStorage(Skin.key) private var skin = Skin.backRoom.rawValue
+    @AppStorage(Skin.key) private var skin = Skin.fallback.rawValue
 
     /// The skin picked in Settings, made the one the palette reads before the views are built.
     private func applied(_ name: String) -> String {
-        let s = Skin(rawValue: name) ?? .backRoom
+        let s = Skin(rawValue: name) ?? Skin.fallback
         if Skin.current != s { Skin.current = s }
         return s.rawValue
     }

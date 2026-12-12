@@ -49,7 +49,7 @@ struct VersionHighway: View {
         TimelineView(.animation(paused: !playing)) { _ in
             Highway(state: controls.highway(keys), compact: compact)
         }
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel.opacity(0.5)))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel.opacity(0.5)))
     }
 }
 
@@ -254,7 +254,7 @@ struct CardPanel: View {
     /// A card with a picture: the title, the picture moving with the band, the words, Continue.
     private func explained(_ state: LessonState, _ figure: String) -> some View {
         let compact = sizeClass == .compact
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         return VStack(alignment: .leading, spacing: compact ? 10 : 16) {
             // The picture and the words scroll where the box is short (the phone); Continue stays.
             let content = VStack(alignment: .leading, spacing: compact ? 10 : 20) {
@@ -288,7 +288,7 @@ struct CardPanel: View {
     }
 
     private var plain: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         return VStack(alignment: .leading, spacing: 20) {
             Text(title)
                 .dataLabel(12)
@@ -303,8 +303,8 @@ struct CardPanel: View {
                         .font(.display(34))
                         .foregroundStyle(Palette.text)
                         .frame(width: 64, height: 52)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.ground))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                        .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.ground))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
                 }
             }
             Spacer(minLength: 0)
@@ -331,7 +331,7 @@ struct PrimaryButton: View {
                 .foregroundStyle(Palette.blackKey)
                 .padding(.horizontal, 22)
                 .frame(height: 44)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.signal))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.signal))
         }
         .buttonStyle(.plain)
     }
@@ -351,8 +351,8 @@ struct QuietButton: View {
                 .foregroundStyle(Palette.text)
                 .padding(.horizontal, 18)
                 .frame(height: 44)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+                .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
         }
         .buttonStyle(.plain)
     }

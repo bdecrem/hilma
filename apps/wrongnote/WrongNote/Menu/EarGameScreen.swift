@@ -87,8 +87,8 @@ struct EarGameScreen: View {
                 .foregroundStyle(Palette.text)
                 .frame(maxWidth: .infinity)
                 .frame(height: 64)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+                .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
             }
             .buttonStyle(.plain)
 
@@ -242,7 +242,7 @@ private struct ChordButton: View {
     let action: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         Button(action: action) {
             Text(title)
                 .font(.display(26))
@@ -278,8 +278,8 @@ private struct LevelChips: View {
                         .foregroundStyle(l.number == current ? Palette.blackKey : open ? Palette.text : Palette.muted)
                         .frame(maxWidth: .infinity)
                         .frame(height: 34)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(l.number == current ? Palette.signal : Palette.panel))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, style: StrokeStyle(lineWidth: 1, dash: open ? [] : [3, 3])))
+                        .background(RoundedRectangle(cornerRadius: Radius.control).fill(l.number == current ? Palette.signal : Palette.panel))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, style: StrokeStyle(lineWidth: 1, dash: open ? [] : [3, 3])))
                 }
                 .buttonStyle(.plain)
                 .allowsHitTesting(open && l.number != current)

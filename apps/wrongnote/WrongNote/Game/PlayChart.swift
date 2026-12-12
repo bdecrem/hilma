@@ -232,11 +232,11 @@ private struct ChartCanvas: View, Equatable {
         }
         let nameSize = min(height * 0.42, small ? (compact ? 19 : 24) : (compact ? 28 : 46))
         let inset: CGFloat = compact ? 10 : 16
-        c.draw(Text(bar.chord).font(.custom("BarlowCondensed-SemiBold", fixedSize: nameSize)).foregroundColor(past ? Palette.muted : Palette.text),
+        c.draw(Text(bar.chord).font(.chordName(nameSize)).foregroundColor(past ? Palette.muted : Palette.text),
                at: small ? CGPoint(x: x + inset, y: y + (height - 8) / 2) : CGPoint(x: x + inset, y: y + 10), anchor: small ? .leading : .topLeading)
         if let mark = bar.mark, !small || !compact {
             let s: CGFloat = compact ? 10 : 12
-            c.draw(Text(mark.word.uppercased()).font(.custom("BarlowCondensed-SemiBold", fixedSize: s)).tracking(s * 0.1).foregroundColor(Palette.bad),
+            c.draw(Text(mark.word.uppercased()).font(.chartLabel(s, weight: .semibold)).tracking(s * 0.1).foregroundColor(Palette.bad),
                    at: CGPoint(x: x + width - (compact ? 8 : 12), y: y + (small ? 7 : 14)), anchor: .topTrailing)
         }
 
@@ -282,7 +282,7 @@ private struct ChartCanvas: View, Equatable {
             ctx.fill(Path(CGRect(x: x, y: ly, width: width, height: laneH)), with: .color(KeyboardStrip.isBlack(key) ? Palette.lane : Palette.panel))
             if laneH >= 9, played.contains(key) || key % 12 == 0 {
                 let s = min(compact ? 11 : 13, laneH * 1.05)
-                ctx.draw(Text(PlayChart.name(key)).font(.custom("BarlowCondensed-Medium", fixedSize: s)).foregroundColor(played.contains(key) ? Palette.text : Palette.muted),
+                ctx.draw(Text(PlayChart.name(key)).font(.chartLabel(s)).foregroundColor(played.contains(key) ? Palette.text : Palette.muted),
                          at: CGPoint(x: x - 8, y: ly + laneH / 2), anchor: .trailing)
             }
         }
@@ -308,7 +308,7 @@ private struct ChartCanvas: View, Equatable {
             if playing { ctx.stroke(shape, with: .color(Palette.text.opacity(0.7)), lineWidth: 1.2) }
             if let f = n.finger, f > 0, rect.width >= 13, rect.height >= 11 {
                 let s = min(12, rect.height * 0.95)
-                ctx.draw(Text("\(f)").font(.custom("BarlowCondensed-Bold", fixedSize: s)).foregroundColor(playing ? Palette.text : Palette.blackKey),
+                ctx.draw(Text("\(f)").font(.fingerNumber(s)).foregroundColor(playing ? Palette.text : Palette.blackKey),
                          at: CGPoint(x: rect.minX + 4, y: rect.midY), anchor: .leading)
             }
         }

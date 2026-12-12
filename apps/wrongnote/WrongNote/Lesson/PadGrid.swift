@@ -42,7 +42,7 @@ struct Pad: View {
     let side: CGFloat
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.control)
         let ink = role == .now ? Palette.ground : Palette.text
         let label = role == .now ? Palette.ground : Palette.muted
         let pad = side * 0.11

@@ -97,8 +97,8 @@ private struct CheatTab: View {
                 .frame(width: 28, height: 150)
                 .frame(maxHeight: .infinity, alignment: .top)
                 .padding(.top, 8)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+                .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Show the cheat sheet")
@@ -317,11 +317,11 @@ struct StaffView: View {
                     let rx = s.g * 0.62
                     let frame = CGRect(x: nx - rx - 9, y: span.lowerBound - 7, width: 2 * rx + 18, height: span.upperBound - span.lowerBound + 14)
                     if n.mark == .now {
-                        let p = Path(roundedRect: frame, cornerRadius: 2)
+                        let p = Path(roundedRect: frame, cornerRadius: Radius.control)
                         c.fill(p, with: .color(Palette.signal.opacity(0.12)))
                         c.stroke(p, with: .color(Palette.signal), lineWidth: 2)
                     } else if n.mark == .next {
-                        c.stroke(Path(roundedRect: frame, cornerRadius: 2), with: .color(Palette.cue), lineWidth: 1.4)
+                        c.stroke(Path(roundedRect: frame, cornerRadius: Radius.control), with: .color(Palette.cue), lineWidth: 1.4)
                         c.fill(CornerTick(inset: 1, leg: 8).path(in: frame), with: .color(Palette.cue))
                     }
                     let lit = n.mark == .now || n.mark == .next
@@ -421,11 +421,11 @@ extension StaffView {
         }
         let frame = CGRect(x: nx - rx - 9, y: span.lowerBound - 7, width: 2 * rx + 18 + (heads.count > 1 ? rx : 0), height: span.upperBound - span.lowerBound + 14)
         if mark == .now {
-            let p = Path(roundedRect: frame, cornerRadius: 2)
+            let p = Path(roundedRect: frame, cornerRadius: Radius.control)
             c.fill(p, with: .color(Palette.signal.opacity(0.12)))
             c.stroke(p, with: .color(Palette.signal), lineWidth: 2)
         } else if mark == .next {
-            c.stroke(Path(roundedRect: frame, cornerRadius: 2), with: .color(Palette.cue), lineWidth: 1.4)
+            c.stroke(Path(roundedRect: frame, cornerRadius: Radius.control), with: .color(Palette.cue), lineWidth: 1.4)
             c.fill(CornerTick(inset: 1, leg: 8).path(in: frame), with: .color(Palette.cue))
         }
         let lit = mark == .now || mark == .next

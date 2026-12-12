@@ -118,7 +118,7 @@ struct AskSheet: View {
                         .foregroundStyle(Palette.muted)
                         .padding(.horizontal, 12)
                         .frame(height: 32)
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Clear the thread")
@@ -179,9 +179,9 @@ struct AskSheet: View {
                         .padding(.trailing, 12)
                         .padding(.vertical, 10)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
-                        .clipShape(RoundedRectangle(cornerRadius: 2))
+                        .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
+                        .clipShape(RoundedRectangle(cornerRadius: Radius.control))
                     }
                     .buttonStyle(.plain)
                 }
@@ -238,16 +238,16 @@ struct AskSheet: View {
                 .onSubmit { send(input) }
                 .padding(.horizontal, 12)
                 .padding(.vertical, 11)
-                .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-                .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(focused ? Palette.signal : Palette.line, lineWidth: 1))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+                .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(focused ? Palette.signal : Palette.line, lineWidth: 1))
             Button { send(input) } label: {
                 Text("Send")
                     .dataLabel(13, weight: .semibold)
                     .foregroundStyle(canSend ? Palette.blackKey : Palette.muted)
                     .padding(.horizontal, 20)
                     .frame(height: 44)
-                    .background(RoundedRectangle(cornerRadius: 2).fill(canSend ? Palette.signal : Palette.panel))
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(canSend ? Palette.signal : Palette.line, lineWidth: 1))
+                    .background(RoundedRectangle(cornerRadius: Radius.control).fill(canSend ? Palette.signal : Palette.panel))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(canSend ? Palette.signal : Palette.line, lineWidth: 1))
             }
             .buttonStyle(.plain)
             .disabled(!canSend)

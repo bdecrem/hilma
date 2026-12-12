@@ -123,7 +123,7 @@ struct IdeaCard: View {
     let compact: Bool
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(alignment: .leading, spacing: 10) {
             Text("One idea · \(idea.bars == 1 ? "1 bar" : "\(idea.bars) bars")")
                 .dataLabel(11, weight: .semibold)
@@ -158,7 +158,7 @@ struct TrackCard: View {
     let retry: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(alignment: .leading, spacing: 10) {
             Text("The whole track · \(job.baseTitle)")
                 .dataLabel(11, weight: .semibold)

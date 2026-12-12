@@ -26,7 +26,7 @@ struct ModuleScreen: View {
                     app.route = .lessons
                 }
                 Text(content.module.title)
-                    .font(.voice(compact ? 30 : 44))
+                    .voice(compact ? 30 : 44)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.45)
@@ -135,7 +135,7 @@ struct LessonRowView: View {
     let action: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let open = state == .done || state == .next || state == .open
         HStack(alignment: .center, spacing: compact ? 12 : 18) {
             ZStack {
@@ -199,7 +199,7 @@ struct JamRowView: View {
     let action: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let open = state != .locked
         HStack(alignment: .center, spacing: compact ? 12 : 18) {
             ZStack {
@@ -333,7 +333,7 @@ struct EarModuleCard: View {
     var compact = false
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let lessons = LessonEntry.earLessons
         let done = lessons.filter { app.earLessonDone($0.entry) }.count
         let next = app.nextEarLesson
@@ -387,7 +387,7 @@ struct ModuleCard: View {
     var compact = false
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let content = app.module(code)
         let done = app.lessonsDone(content)
         let finished = done >= content.lessons.count

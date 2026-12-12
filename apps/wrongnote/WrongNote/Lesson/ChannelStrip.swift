@@ -9,7 +9,7 @@ struct ChannelStrip: View {
     @Environment(\.lessonControls) private var controls
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.control)
         VStack(alignment: .leading, spacing: compact ? 8 : 10) {
             HStack(spacing: compact ? 6 : 8) {
                 LED(lit: channel.unlocked && !channel.muted, size: compact ? 7 : 8)

@@ -15,7 +15,7 @@ struct StepPanel: View {
 
     var body: some View {
         let compact = sizeClass == .compact
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         // Scrolls when the intro is taller than the pads' box (the Mac's Lesson complete).
         ScrollView {
         VStack(alignment: .leading, spacing: compact ? 10 : 14) {

@@ -156,8 +156,8 @@ private struct MapHeader: View {
             .fixedSize()
             .padding(.horizontal, 10)
             .padding(.vertical, compact ? 6 : 8)
-            .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-            .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+            .background(RoundedRectangle(cornerRadius: Radius.control).fill(Palette.panel))
+            .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
             .accessibilityLabel("\(cleared) of \(world.total) levels cleared")
     }
 

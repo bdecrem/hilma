@@ -13,17 +13,24 @@ struct Hairline: View {
 }
 
 /// The rule beside a screen's name: the brass rail that runs over the keys on the landing page,
-/// here unpolished. (Takt drew a five-line staff in this place; the name is kept for its call
-/// sites.)
+/// here unpolished. Takt's look draws Takt's five-line staff in this place, five hairlines.
 struct StaffLines: View {
     var spacing: CGFloat = 4
 
     var body: some View {
-        Rectangle()
-            .fill(Palette.rail)
-            .frame(height: 2)
-            .opacity(0.8)
-            .accessibilityHidden(true)
+        Group {
+            if Skin.current.rails {
+                Rectangle()
+                    .fill(Palette.rail)
+                    .frame(height: 2)
+                    .opacity(0.8)
+            } else {
+                VStack(spacing: spacing) {
+                    ForEach(0..<5, id: \.self) { _ in Hairline() }
+                }
+            }
+        }
+        .accessibilityHidden(true)
     }
 }
 
@@ -121,9 +128,11 @@ struct Grain: View {
                                    center: .center, startRadiusFraction: 0.28, endRadiusFraction: 0.78)
             }
             if wear.scuffs > 0 { Scuffs(strength: wear.scuffs) }
-            Image(uiImage: Self.tile)
-                .resizable(resizingMode: .tile)
-                .opacity(wear.grain)
+            if wear.grain > 0 {
+                Image(uiImage: Self.tile)
+                    .resizable(resizingMode: .tile)
+                    .opacity(wear.grain)
+            }
         }
         .ignoresSafeArea()
         .allowsHitTesting(false)

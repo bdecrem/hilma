@@ -223,8 +223,8 @@ struct PinToastView: View {
         }
         .padding(.horizontal, 14)
         .frame(height: 40)
-        .background(RoundedRectangle(cornerRadius: 2).fill(Palette.panel))
-        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+        .background(RoundedRectangle(cornerRadius: Radius.card).fill(Palette.panel))
+        .overlay(RoundedRectangle(cornerRadius: Radius.card).strokeBorder(Palette.line, lineWidth: 1))
     }
 }
 
@@ -243,7 +243,7 @@ struct PinButton: View {
                 .rotationEffect(.degrees(45))
                 .foregroundStyle(hover ? Palette.text : pinned ? Palette.muted : Palette.muted.opacity(0.7))
                 .frame(width: 30, height: 30)
-                .background(RoundedRectangle(cornerRadius: 2).fill(hover ? Palette.ground : .clear))
+                .background(RoundedRectangle(cornerRadius: Radius.control).fill(hover ? Palette.ground : .clear))
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -267,7 +267,7 @@ struct SongCard: View {
     let showBoard: () -> Void
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         let pinned = app.isPinned(song)
         let part = app.stagePart(song)
         let difficulty = app.stageDifficulty(song)
@@ -296,7 +296,7 @@ struct SongCard: View {
                 }
                 VStack(alignment: .leading, spacing: 4) {
                     Text(song.meta.title)
-                        .font(.voice(compact ? 28 : 36))
+                        .voice(compact ? 28 : 36)
                         .foregroundStyle(Palette.text)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
@@ -378,7 +378,7 @@ struct SongCard: View {
                     .foregroundStyle(Palette.muted)
                     .padding(.horizontal, 12)
                     .frame(height: 32)
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
             }
             .buttonStyle(.plain)
             if false { Button { app.call(song: song) } label: {
@@ -387,7 +387,7 @@ struct SongCard: View {
                     .foregroundStyle(Palette.muted)
                     .padding(.horizontal, 12)
                     .frame(height: 32)
-                    .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                    .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Call: \(song.meta.title) one note at a time, each called out, finger then key") }
@@ -400,7 +400,7 @@ struct SongCard: View {
                         .foregroundStyle(Palette.muted)
                         .padding(.horizontal, 12)
                         .frame(height: 32)
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("Jam: improvise over \(song.meta.title)'s band; the teacher sends back an idea at your level")
@@ -413,7 +413,7 @@ struct SongCard: View {
                         .foregroundStyle(Palette.signal)
                         .padding(.horizontal, 12)
                         .frame(height: 32)
-                        .overlay(RoundedRectangle(cornerRadius: 2).strokeBorder(Palette.line, lineWidth: 1))
+                        .overlay(RoundedRectangle(cornerRadius: Radius.control).strokeBorder(Palette.line, lineWidth: 1))
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(song.mod == nil ? "Agent mode: your own version of \(song.meta.title)" : "Agent mode: continue \(song.meta.title)")
@@ -503,7 +503,7 @@ struct AllTracksCard: View {
     let compact: Bool
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         Button {
             withAnimation(.easeInOut(duration: 0.2)) { open.toggle() }
         } label: {
@@ -687,7 +687,7 @@ struct SongArt: View {
     let kind: String
 
     var body: some View {
-        let shape = RoundedRectangle(cornerRadius: 2)
+        let shape = RoundedRectangle(cornerRadius: Radius.card)
         Canvas { ctx, size in draw(&ctx, size) }
         .background(shape.fill(Palette.ground))
         .overlay(shape.strokeBorder(Palette.line, lineWidth: 1))
