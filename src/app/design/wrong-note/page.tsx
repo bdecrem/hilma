@@ -134,6 +134,7 @@ export default function Page() {
       <header className="wn-top">
         <h1>Wrong Note</h1>
         <p>Three directions for the blues piano app. Each has an icon, the top of the landing page on a phone, a palette and its type. I&rsquo;d go with Back Room.</p>
+        <p className="wn-doc">The year-one curriculum: <a href="/design/wrong-note/curriculum.md">curriculum.md</a></p>
       </header>
 
       {DIRECTIONS.map((d) => (

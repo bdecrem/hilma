@@ -13,6 +13,8 @@
 .wn-top { max-width: 1120px; margin: 0 auto 24px; }
 .wn-top h1 { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 10px; }
 .wn-top p { font-size: 18px; line-height: 1.5; color: var(--muted); max-width: 620px; margin: 0; }
+.wn-top p.wn-doc { margin-top: 12px; }
+.wn-doc a { color: #ece6d6; text-underline-offset: 3px; }
 
 .wn-dir { max-width: 1120px; margin: 0 auto; padding: 56px 0 24px; border-top: 1px solid var(--rule); margin-top: 40px; }
 .wn-head h2 { font-size: 30px; font-weight: 700; letter-spacing: -0.015em; margin: 0 0 6px; }
