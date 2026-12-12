@@ -106,6 +106,18 @@ enum LessonCheck {
         check("two doubled notes are clean", r.clean && r.extras.count == 2, text(r))
         r = judge(doubled([1, 5, 9]))
         check("three doubled notes are not", !r.clean && r.problems.first == "Extra notes in bars 2, 6 and 10.", text(r))
+        do {
+            // Bart, 2026-12-11: the C chord on every beat of "One chord a bar" read "Extra notes in
+            // every bar"; it says what he did and what the step wants.
+            let triads: [ExpectedNote] = (0..<12).flatMap { bar in [0, 4, 7].map {
+                ExpectedNote(tick: bar * 48, bar: bar, pitchClass: $0, display: 48 + $0, chord: true) } }
+            let ms = 60000.0 / (60 * 12)
+            let everyBeat: [PlayedNote] = (0..<48).flatMap { beat in [48, 52, 55].map {
+                PlayedNote(note: $0, tick: Double(beat * 12), msPerTick: ms) } }
+            let v = Scorer.judge(chorus: 0, expected: triads, played: everyBeat, loopTicks: 576, ticksPerBeat: 12, rules: ScoringRules())
+            check("the chord on every beat of a once-a-bar step says so", !v.clean && v.hits == 36 && v.extras.count == 108
+                  && v.problems.first == "You repeated the chord in every bar. This one is once a bar: play it and hold.", text(v))
+        }
         r = judge(chorus() + chorus(note: { $0.display + 7 }))
         check("root and fifth together is not", !r.clean && r.problems.first == "Wrong notes in every bar.", text(r))
         r = judge(chorus(offsetMs: { $0.bar % 2 == 0 ? -120 : 0 }))

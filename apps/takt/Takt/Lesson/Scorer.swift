@@ -178,11 +178,25 @@ enum Scorer {
         ]
         // A wrong or out-of-range press marks the expected note it replaced as .wrong; the
         // sentence comes from the press, which says what was wrong with it.
+        // The bar's own chord played again where the step has none (Bart, 2026-12-11, the chord
+        // on every beat of "One chord a bar": 36 of 36 and 109 extra read "Extra notes in every
+        // bar", and he took it for a keyboard fault): say what it was, and what the step wants.
+        let chordAt = Dictionary(grouping: notes.filter(\.expected.chord), by: \.expected.bar)
+        func isRepeat(_ x: ChorusResult.Extra) -> Bool {
+            x.kind == .stray && (chordAt[x.bar] ?? []).contains { $0.expected.pitchClass == x.note % 12 }
+        }
+        let repeats = extras.filter(isRepeat).map(\.bar)
+        let others = extras.filter { [.doubled, .stray].contains($0.kind) && !isRepeat($0) }.map(\.bar)
+        let onceABar = Set(repeats).allSatisfy { Set((chordAt[$0] ?? []).map(\.expected.tick)).count == 1 }
+        let repeated: (Int, String)? = repeats.isEmpty ? nil : (repeats.count,
+            "You repeated the chord in \(barList(repeats, total: bars)). "
+            + (onceABar ? "This one is once a bar: play it and hold." : "Play it only where it is written."))
         let presses = [
+            repeated,
             sentence(barsOf([.wrong]), "Wrong note in", "Wrong notes in"),
             sentence(barsOf([.high]), "Too high in", "Too high in"),
             sentence(barsOf([.low]), "Too low in", "Too low in"),
-            sentence(barsOf([.doubled, .stray]), "Extra note in", "Extra notes in"),
+            sentence(others, "Extra note in", "Extra notes in"),
         ]
         func ranked(_ xs: [(Int, String)?]) -> [String] {
             xs.compactMap { $0 }.enumerated()

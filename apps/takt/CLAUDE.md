@@ -2776,6 +2776,14 @@ a mode-specific control without putting it in the same place on the other screen
   Medium. The engine's level-walking (`adapt`, the rungs, `adaptiveStart`, the `adaptive` block of
   charting.json) is still in the code and its checks, started from nowhere: remove it when the
   charter is next touched. Old board lines filed as Adaptive still read so.
+- **0.1 (152), 2026-12-11: a repeated chord is named, not "extra notes".** Bart, on the C
+  module's "One chord a bar": "why is it saying extra notes again? something is wrong. i wonder if
+  it's my midi keyboard settings". `lesson-log.txt` had the answer: clean three-note chords on every
+  beat of a step that wants the chord once a bar (36 of 36, 109 extra). The keyboard was fine; the
+  message was not. `Scorer.problems`: a stray press of a pitch class of its bar's own chord is a
+  repeat, and the line reads "You repeated the chord in every bar. This one is once a bar: play it
+  and hold." (or "Play it only where it is written." when the bar has the chord more than once).
+  The scoring is unchanged: the run still does not count. One check with his run in `LessonCheck`.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's
