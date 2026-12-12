@@ -49,13 +49,13 @@ function KeyRow(p: KeyRowProps) {
         </filter>
       </defs>
       {keys.filter((k) => k.i !== p.bent).map((k) => <g key={k.i}>{keyRect(k.x, { fill: `url(#${p.id}-ivory)` })}</g>)}
+      {keys.filter((k) => hasBlackAfter(k.i) && k.i < p.count - 1).map((k) => (
+        <rect key={`b${k.i}`} x={k.x + p.keyW + p.gap / 2 - blackW / 2} y={top - 1} width={blackW} height={p.blackH} rx={blackW * 0.08} fill="#080a14" stroke="#1a1d33" strokeWidth={p.keyW * 0.02} />
+      ))}
       <g transform={`translate(0 ${p.drop}) rotate(${p.angle} ${pivotX} ${top})`}>
         {keyRect(bent.x, { fill: 'none', stroke: '#3f6dff', strokeWidth: p.keyW * 0.16, filter: `url(#${p.id}-glow)`, opacity: 0.95 })}
         {keyRect(bent.x, { fill: `url(#${p.id}-ivory)`, stroke: '#7d9dff', strokeWidth: p.keyW * 0.025 })}
       </g>
-      {keys.filter((k) => hasBlackAfter(k.i) && k.i < p.count - 1).map((k) => (
-        <rect key={`b${k.i}`} x={k.x + p.keyW + p.gap / 2 - blackW / 2} y={top - 1} width={blackW} height={p.blackH} rx={blackW * 0.08} fill="#080a14" stroke="#1a1d33" strokeWidth={p.keyW * 0.02} />
-      ))}
       <rect x="0" y={p.feltY - p.height * 0.004} width={p.width} height={p.height * 0.011} fill="#b8914a" />
     </>
   )
@@ -65,7 +65,7 @@ export function BackRoomIcon({ size, id }: { size: number; id: string }) {
   return (
     <svg width={size} height={size} viewBox="0 0 100 100" role="img" aria-label="Back Room icon">
       <rect width="100" height="100" fill="#0c0f20" />
-      <KeyRow id={`bri-${id}`} width={100} height={100} keyW={21.5} gap={1.6} startX={-6.5} feltY={30} count={5} bent={2} angle={8} drop={2.5} blackH={40} />
+      <KeyRow id={`bri-${id}`} width={100} height={100} keyW={21.5} gap={1.6} startX={-6.5} feltY={30} count={5} bent={2} angle={11} drop={6} blackH={40} />
     </svg>
   )
 }
@@ -73,7 +73,7 @@ export function BackRoomIcon({ size, id }: { size: number; id: string }) {
 export function BackRoomKeys() {
   return (
     <svg className="br-keys" viewBox="0 0 390 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <KeyRow id="brh" width={390} height={330} keyW={47} gap={3} startX={-31} feltY={40} count={9} bent={4} angle={6.5} drop={6} blackH={150} />
+      <KeyRow id="brh" width={390} height={330} keyW={47} gap={3} startX={-31} feltY={40} count={9} bent={4} angle={9} drop={14} blackH={150} />
     </svg>
   )
 }
@@ -115,18 +115,11 @@ export function IndigoCloth() {
     <svg className="in-cloth" viewBox="0 0 390 470" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
       <defs>
         <DyeFilter id={f} scale={9} freq={0.035} />
-        <linearGradient id="inh-fade" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0.72" stopColor="#fff" />
-          <stop offset="0.95" stopColor="#fff" stopOpacity="0" />
-        </linearGradient>
-        <mask id="inh-mask"><rect width="390" height="470" fill="url(#inh-fade)" /></mask>
       </defs>
       <g fill={COTTON} filter={`url(#${f})`}>
-        <g mask="url(#inh-mask)">
-          <rect x="22" y="-20" width="30" height="520" />
-          <rect x="98" y="-20" width="30" height="520" />
-          <rect x="326" y="-20" width="30" height="520" />
-        </g>
+        <rect x="22" y="-20" width="30" height="430" />
+        <rect x="98" y="-20" width="30" height="392" />
+        <rect x="326" y="-20" width="30" height="412" />
         <rect x="236" y="-20" width="24" height="330" />
         <ellipse cx="216" cy="318" rx="42" ry="30" transform="rotate(-24 216 318)" />
       </g>
