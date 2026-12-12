@@ -106,8 +106,9 @@ struct Grain: View {
     var body: some View {
         Image(uiImage: Self.tile)
             .resizable(resizingMode: .tile)
-            .opacity(0.055)
-            .blendMode(.overlay)
+            // A plain blend, not .overlay: an overlay over the whole window makes the window
+            // composite offscreen on every frame of the play screen (2026-12-12, the skips).
+            .opacity(0.035)
             .ignoresSafeArea()
             .allowsHitTesting(false)
             .accessibilityHidden(true)

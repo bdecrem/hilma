@@ -236,10 +236,11 @@ struct LiveLessonScreen: View {
     let player: Player
 
     var body: some View {
-        // Redrawn every frame while the band plays: the chart's line moves between the beats.
-        TimelineView(.animation(paused: !player.playing)) { _ in
-            LessonScreen(state: player.lessonState())
-        }
+        // Redrawn when what it shows changes (the player is observed). Only the chart follows the
+        // transport every frame, through `liveChart` (Bart, 2026-12-12: skips and freezes; the
+        // whole screen rebuilt every frame took most of the main thread).
+        LessonScreen(state: player.lessonState())
+            .environment(\.liveChart, LiveChart(playing: player.playing, chart: player.lessonChart))
             .environment(\.lessonControls, LessonControls(
                 togglePlay: player.togglePlay,
                 restart: player.restart,

@@ -79,27 +79,74 @@ struct PlayChart: Equatable {
     }
 }
 
+/// The chart's position read from the transport every frame (`LiveLessonScreen`): only the
+/// chart redraws per frame, not the whole screen around it.
+struct LiveChart {
+    var playing = false
+    var chart: (() -> PlayChart)?
+}
+
+private struct LiveChartKey: EnvironmentKey {
+    static let defaultValue = LiveChart()
+}
+
+extension EnvironmentValues {
+    var liveChart: LiveChart {
+        get { self[LiveChartKey.self] }
+        set { self[LiveChartKey.self] = newValue }
+    }
+}
+
 struct ChartView: View {
     let chart: PlayChart
     var compact = false
+    @Environment(\.liveChart) private var live
 
     var body: some View {
+        // Two layers (Bart, 2026-12-12: skips and freezes while playing): the chart, its names
+        // and the strip are drawn again only when something on them changes (the beat held to
+        // the quarter, which is as fine as a dot lights), and only the moving line every frame.
+        // Drawn whole every frame, the chart took most of the main thread.
         VStack(alignment: .leading, spacing: compact ? 6 : 10) {
             if !chart.caption.isEmpty {
                 Text(chart.caption)
                     .dataLabel(compact ? 10 : 11)
                     .foregroundStyle(Palette.muted)
             }
-            Canvas { ctx, size in draw(&ctx, size) }
+            if let now = live.chart {
+                TimelineView(.animation(paused: !live.playing)) { _ in layers(now()) }
+            } else {
+                layers(chart)
+            }
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(spoken)
+    }
+
+    private func layers(_ chart: PlayChart) -> some View {
+        var still = chart
+        still.beat = (chart.beat * 4).rounded(.down) / 4
+        return ZStack {
+            ChartCanvas(chart: still, compact: compact, lineOnly: false).equatable()
+            ChartCanvas(chart: chart, compact: compact, lineOnly: true)
+        }
     }
 
     private var spoken: String {
         guard let i = chart.current, chart.bars.indices.contains(i) else { return "The chord chart" }
         let next = i + 1 < chart.bars.count ? ", then \(chart.bars[i + 1].chord)" : ""
         return "Bar \(i + 1) of \(chart.bars.count): \(chart.bars[i].chord)\(next)"
+    }
+}
+
+/// One layer of the chart: everything but the line, or the line alone.
+private struct ChartCanvas: View, Equatable {
+    let chart: PlayChart
+    var compact = false
+    let lineOnly: Bool
+
+    var body: some View {
+        Canvas { ctx, size in draw(&ctx, size) }
     }
 
     private func draw(_ ctx: inout GraphicsContext, _ size: CGSize) {
@@ -119,6 +166,20 @@ struct ChartView: View {
         let block = rowH * rows + gap + rollH
         let top = max(0, (size.height - block) / 2)
         let beats = CGFloat(chart.beatsPerBar)
+        let beatW = width / (CGFloat(per) * beats)
+        let rollY = top + rowH * rows + gap
+
+        if lineOnly {
+            // The one line: through the row being played, across the gap, through the strip.
+            guard chart.current != nil else { return }
+            let cx = gutter + CGFloat(chart.rowBeat) * beatW
+            let rowY = top + CGFloat(chart.row) * rowH
+            line(&ctx, x: cx, from: rowY + 4, to: rowY + rowH - 6, width: 2, dash: [])
+            guard hasRoll else { return }
+            line(&ctx, x: cx, from: rowY + rowH - 6, to: rollY, width: 1.5, dash: [3, 5], opacity: 0.55)
+            line(&ctx, x: cx, from: rollY, to: rollY + rollH, width: 2, dash: [])
+            return
+        }
 
         for r in 0..<chart.rows {
             let y = top + CGFloat(r) * rowH
@@ -138,17 +199,7 @@ struct ChartView: View {
         }
 
         guard let notes = chart.roll else { return }
-        let rollY = top + rowH * rows + gap
-        let beatW = width / (CGFloat(per) * beats)
         roll(&ctx, notes, x: gutter, y: rollY, width: width, height: rollH, beatW: beatW)
-
-        // The one line: through the row being played, across the gap, through the strip.
-        guard chart.current != nil else { return }
-        let cx = gutter + CGFloat(chart.rowBeat) * beatW
-        let rowY = top + CGFloat(chart.row) * rowH
-        line(&ctx, x: cx, from: rowY + 4, to: rowY + rowH - 6, width: 2, dash: [])
-        line(&ctx, x: cx, from: rowY + rowH - 6, to: rollY, width: 1.5, dash: [3, 5], opacity: 0.55)
-        line(&ctx, x: cx, from: rollY, to: rollY + rollH, width: 2, dash: [])
     }
 
     /// One bar of the chart: the chord's name, how its first chord landed, and its rhythm.
