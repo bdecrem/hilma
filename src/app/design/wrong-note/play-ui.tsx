@@ -48,19 +48,23 @@ function ChordRows(o: ChartOpts) {
       const now = i === o.current
       const nameFill = now ? IVORY : past ? SMOKE : IVORY
       const op = rowDim ? 0.35 : past ? 0.7 : 1
-      const dotY = y + o.rowH - 24
+      // Big chart: dots under the chord name. Compact rows: dots on the same line, after the name.
+      const inline = o.nameSize < 24
+      const dotY = inline ? y + (o.rowH - 6) / 2 : y + o.rowH - 24
+      const dotX = inline ? bx + 58 : bx + 18
+      const nameY = inline ? dotY + o.nameSize * 0.36 : y + 10 + o.nameSize
       out.push(
         <g key={i} opacity={op}>
           {now && <rect x={bx + 3} y={y + 2} width={o.barW - 6} height={o.rowH - 12} rx="8" fill="rgba(63,109,255,0.13)" stroke={BLUE} strokeWidth="1.5" />}
           <line x1={bx} x2={bx} y1={y + 6} y2={y + o.rowH - 10} stroke={LINE} strokeWidth="1.5" />
-          <text x={bx + 16} y={y + 10 + o.nameSize} fontFamily={COND} fontWeight="600" fontSize={o.nameSize} fill={nameFill}>{MINOR_BLUES[i]}</text>
+          <text x={bx + 16} y={nameY} fontFamily={COND} fontWeight="600" fontSize={o.nameSize} fill={nameFill}>{MINOR_BLUES[i]}</text>
           {o.late === i && <text x={bx + o.barW - 14} y={y + 26} textAnchor="end" fontFamily={COND} fontSize="13" letterSpacing="1" fill={RED}>LATE</text>}
           {HOLDS.has(i) ? (
-            <rect x={bx + 14} y={dotY - 4} width={3 * 20 + 8} height="8" rx="4" fill={past || now ? BRASS : 'none'} stroke={past || now ? 'none' : SMOKE} strokeWidth="1.3" />
+            <rect x={dotX - 4} y={dotY - 4} width={3 * 20 + 8} height="8" rx="4" fill={past || now ? BRASS : 'none'} stroke={past || now ? 'none' : SMOKE} strokeWidth="1.3" />
           ) : (
             [0, 1, 2, 3].map((d) => {
               const lit = past || (now && d < o.beat)
-              return <circle key={d} cx={bx + 18 + d * 20} cy={dotY} r="4" fill={now && lit ? BLUE : lit ? BRASS : 'none'} stroke={lit ? 'none' : SMOKE} strokeWidth="1.3" />
+              return <circle key={d} cx={dotX + d * 20} cy={dotY} r="4" fill={now && lit ? BLUE : lit ? BRASS : 'none'} stroke={lit ? 'none' : SMOKE} strokeWidth="1.3" />
             })
           )}
         </g>,
@@ -194,7 +198,7 @@ export function GhostKeysMock() {
   const wrong = new Set([63])
   const ghost = new Set([62, 65, 69])
   const keyFill = (n: number, isBlack: boolean) =>
-    right.has(n) ? GREEN : wrong.has(n) ? RED : ghost.has(n) ? (isBlack ? '#1d2a6b' : '#c6d2ff') : isBlack ? '#080a14' : IVORY
+    right.has(n) ? GREEN : wrong.has(n) ? RED : ghost.has(n) ? (isBlack ? '#1d2a6b' : '#d4dbf4') : isBlack ? '#080a14' : IVORY
   const seg = ['Off', 'When I hesitate', 'Always']
   return (
     <Frame title="The keys" right="Am now · Dm next" label="Keyboard: the next chord glows faintly, right keys green, wrong keys red">
