@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+<defs>
+<linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9a497"/><stop offset="0.22" stop-color="#ddd7c8"/><stop offset="1" stop-color="#efe9db"/></linearGradient>
+<linearGradient id="ebony" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0c18"/><stop offset="1" stop-color="#1a1f3d"/></linearGradient>
+<filter id="glow" x="-80%" y="-20%" width="260%" height="140%"><feGaussianBlur stdDeviation="2.649"/></filter>
+</defs>
+<rect width="100" height="100" fill="#0c0f20"/>
+<rect x="-18.500" y="30.600" width="21.5" height="89.400" rx="1.505" fill="url(#ivory)"/>
+<rect x="4.600" y="30.600" width="21.5" height="89.400" rx="1.505" fill="url(#ivory)"/>
+<rect x="27.700" y="30.600" width="21.5" height="89.400" rx="1.505" fill="url(#ivory)"/>
+<rect x="50.800" y="30.600" width="21.5" height="89.400" rx="1.505" fill="url(#ivory)"/>
+<rect x="73.900" y="30.600" width="21.5" height="89.400" rx="1.505" fill="url(#ivory)"/>
+<rect x="97.000" y="30.600" width="21.5" height="89.400" rx="1.505" fill="url(#ivory)"/>
+<rect x="20.880" y="29.600" width="12.040" height="46" rx="0.963" fill="#080a14" stroke="#1a1d33" stroke-width="0.430"/>
+<rect x="90.180" y="29.600" width="12.040" height="46" rx="0.963" fill="#080a14" stroke="#1a1d33" stroke-width="0.430"/>
+<rect x="43.980" y="29.600" width="12.040" height="46" rx="0.963" fill="#05060c" opacity="0.55"/>
+<g transform="translate(0 5) rotate(13 50.000 30.600)">
+<rect x="43.980" y="29.600" width="12.040" height="46" rx="0.963" fill="none" stroke="#3f6dff" stroke-width="3.612" filter="url(#glow)" opacity="0.95"/>
+<rect x="43.980" y="29.600" width="12.040" height="46" rx="0.963" fill="url(#ebony)" stroke="#7d9dff" stroke-width="0.645"/>
+</g>
+<rect x="0" y="29.600" width="100" height="1.100" fill="#b8914a"/>
+</svg>

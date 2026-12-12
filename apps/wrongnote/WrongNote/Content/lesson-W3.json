@@ -1,0 +1,224 @@
+{
+ "code": "W3",
+ "title": "Boogie left hand",
+ "module": {
+  "code": "w3",
+  "title": "Boogie left hand",
+  "detail": "The hard one. Rock C-G, C-A. Right hand stabs chords."
+ },
+ "lessons": [
+  {
+   "title": "The boogie",
+   "skill": "Left hand: pinky on every beat, with one key above it that moves up and back",
+   "goal": "2 clean choruses at 72, then 2 at 84",
+   "steps": [
+    "boogie",
+    "boogie-up"
+   ],
+   "theme": {
+    "glyph": "rock",
+    "title": "The pinky stays",
+    "line": "Pinky on C every beat. With each C, one key above it: G, A, B♭, A. Then start over."
+   }
+  }
+ ],
+ "band": "band-blues-C",
+ "chords": {
+  "C": {
+   "numeral": "I",
+   "root": 0
+  },
+  "F": {
+   "numeral": "IV",
+   "root": 5
+  },
+  "G": {
+   "numeral": "V",
+   "root": 7
+  }
+ },
+ "form": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "F",
+  "F",
+  "C",
+  "C",
+  "G",
+  "F",
+  "C",
+  "G"
+ ],
+ "range": {
+  "low": 36,
+  "high": 84
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns",
+   "unlockAt": 72
+  }
+ ],
+ "steps": [
+  {
+   "id": "boogie",
+   "kind": "play",
+   "title": "The boogie",
+   "skill": "lh.boogie.blues12.C",
+   "tempo": 72,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "sixth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "sixth",
+     "finger": 1
+    }
+   ],
+   "about": "Left hand. Keep your pinky on C and play it on every beat. With each C, play one more key above it: first G, then A, then B♭, then A again. Then start over. The index finger plays the G. The thumb plays the A and the B♭. When the chord changes, move the whole hand. On F, the pinky plays F, and above it C, D, E♭, D. On G, the pinky plays G, and above it D, E, F, E. At 72.",
+   "coach": {
+    "intro": "Pinky on C every beat. Above it: G, A, B♭, A.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Pinky on {chord} every beat, one key above it.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the boogie. Now at the song's speed."
+   }
+  },
+  {
+   "id": "boogie-up",
+   "kind": "play",
+   "title": "The boogie at 84",
+   "skill": "lh.boogie.blues12.C",
+   "tempo": 84,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 2
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "sixth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "seventh",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "sixth",
+     "finger": 1
+    }
+   ],
+   "about": "The same boogie, a little faster: 84. Pinky on every beat. Above it, on C: G, A, B♭, A. On F: C, D, E♭, D. On G: D, E, F, E. Play the pinky key strong and the key above it light.",
+   "coach": {
+    "intro": "The boogie, at 84.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Pinky on {chord} every beat, one key above it.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's a shuffle's left hand. Now with the record."
+   }
+  }
+ ],
+ "songs": [
+  {
+   "name": "song-tutwiler-boogie",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Tutwiler, the boogie",
+   "skill": "The boogie under the whole song: the pinky on every beat, the top key walking",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 1,
+   "invite": "That walk is what a shuffle stands on. Now the record: the boogie under Tutwiler, from the first bar to the last."
+  }
+ ]
+}

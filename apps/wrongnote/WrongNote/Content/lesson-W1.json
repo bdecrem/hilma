@@ -1,0 +1,519 @@
+{
+ "code": "W1",
+ "title": "12-bar in C",
+ "module": {
+  "code": "w1",
+  "title": "12-bar in C",
+  "detail": "Plain triads C, F, G. Left hand plays roots."
+ },
+ "lessons": [
+  {
+   "title": "The twelve bars",
+   "skill": "How a blues is built, Tutwiler's three chords, and what kind of chords they are",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "form",
+    "chords",
+    "kind",
+    "one"
+   ],
+   "theme": {
+    "glyph": "form",
+    "title": "I, IV and V",
+    "line": "Four bars home, two away and two back, then the turnaround. C, F and G in this song."
+   }
+  },
+  {
+   "title": "On every beat",
+   "skill": "The chord of the bar, four times a bar",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "beat"
+   ],
+   "theme": {
+    "glyph": "bars:1234",
+    "title": "Four a bar",
+    "line": "The same shape on every beat. Lift between them, and move on the 1."
+   }
+  },
+  {
+   "title": "Up to speed",
+   "skill": "From 60 to 84, 12 faster each clean chorus",
+   "goal": "Clean up to 84, then 2 clean choruses at 84",
+   "steps": [
+    "speed",
+    "hold"
+   ],
+   "theme": {
+    "glyph": "tempo",
+    "title": "Faster each clean",
+    "line": "60, 72, 84. The horns join at 72, and 84 is the song."
+   }
+  }
+ ],
+ "band": "band-blues-C",
+ "chords": {
+  "C": {
+   "numeral": "I",
+   "root": 0
+  },
+  "F": {
+   "numeral": "IV",
+   "root": 5
+  },
+  "G": {
+   "numeral": "V",
+   "root": 7
+  }
+ },
+ "form": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "F",
+  "F",
+  "C",
+  "C",
+  "G",
+  "F",
+  "C",
+  "G"
+ ],
+ "range": {
+  "low": 36,
+  "high": 84
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns",
+   "unlockAt": 72
+  }
+ ],
+ "steps": [
+  {
+   "id": "form",
+   "kind": "card",
+   "title": "Twelve bars",
+   "figure": "form",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "card": "A blues is twelve bars: three lines of four. It uses three chords, called I, IV and V, and they always come in this order. Listen to the bass walk through it.",
+   "coach": {
+    "intro": "Twelve bars, three chords. Watch it go round."
+   }
+  },
+  {
+   "id": "chords",
+   "kind": "card",
+   "title": "Tutwiler's three chords",
+   "figure": "chords",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "card": "Tutwiler is in C. So its I is C, its IV is F and its V is G. Each one is three notes under the left hand: pinky, middle finger, thumb. They are all white keys, and it is the same shape in three places.",
+   "coach": {
+    "intro": "C, F and G. The same shape, three places."
+   }
+  },
+  {
+   "id": "kind",
+   "kind": "card",
+   "title": "Major chords, minor tune",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      48,
+      52,
+      55
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      52
+     ]
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody, later",
+     "notes": [
+      60,
+      63,
+      65,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mark": [
+      63
+     ]
+    }
+   ],
+   "card": "These chords are major: the middle note of C is an E. The tune of a blues is minor, where that note is an E♭, one key lower. Major chords under a minor tune is how most blues is built. The left hand first.",
+   "coach": {
+    "intro": "Major chords under a minor tune. That rub is the blues."
+   }
+  },
+  {
+   "id": "one",
+   "kind": "play",
+   "title": "One chord a bar",
+   "skill": "lh.triad.blues12.C",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Left hand, all three keys pressed together: pinky (5) on the lowest key, middle finger (3) on the middle key, thumb (1) on the top key. For C that is pinky on C, middle finger on E, thumb on G. Play the chord of the bar on the 1 and hold it: C E G, F A C, G B D. The pads show which chord is next, so move the whole shape as the bar turns. Slow, at 60.",
+   "coach": {
+    "intro": "The chord on the 1. Hold it through the bar.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. On the 1, and hold.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the progression. Twelve bars, three chords."
+   }
+  },
+  {
+   "id": "beat",
+   "kind": "play",
+   "title": "On every beat",
+   "skill": "lh.triad.beat.blues12.C",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same three chords, now four times a bar: one on every beat, with the kick and the snare. Lift a little between them so each one speaks. On beat 4 your hand is already thinking about the next chord. Still at 60.",
+   "coach": {
+    "intro": "The chord on every beat. One, two, three, four.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Four a bar, all the way round."
+   }
+  },
+  {
+   "id": "speed",
+   "kind": "ramp",
+   "title": "Up to speed",
+   "skill": "lh.triad.beat.blues12.C",
+   "ramp": {
+    "from": 60,
+    "to": 84,
+    "by": 12
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "The same chords on every beat. Each clean chorus moves the tempo up 12: 60, 72, and then 84, the speed Tutwiler is played at. The horns join you at 72.",
+   "coach": {
+    "intro": "Same chords. Clean gets faster.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. Up 12.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
+    "passed": "Eighty-four. That's the song's speed.",
+    "unlock": "Clean. Up 12. {channel} are in."
+   }
+  },
+  {
+   "id": "hold",
+   "kind": "play",
+   "title": "Hold it at 84",
+   "skill": "lh.triad.beat.blues12.C",
+   "tempo": 84,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass",
+    "horns"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 1,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 2,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 3,
+     "tone": "fifth",
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "tone": "root",
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "tone": "third",
+     "finger": 3
+    },
+    {
+     "beat": 4,
+     "tone": "fifth",
+     "finger": 1
+    }
+   ],
+   "about": "Two clean choruses at 84 with the band. This is exactly what you will play in the song.",
+   "coach": {
+    "intro": "Every beat, at 84.",
+    "change": "Get ready. {next} is next.",
+    "hold": "{chord}. Every beat.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "You have the progression. Now the song."
+   }
+  }
+ ],
+ "songs": [
+  {
+   "name": "song-tutwiler-triads",
+   "part": "chords",
+   "difficulty": "medium",
+   "grade": "A",
+   "title": "Tutwiler",
+   "skill": "The whole song with the band, your three chords on every beat",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 3
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "code": "W0",
+ "title": "Warm-up",
+ "key": "C major",
+ "module": {
+  "code": "w0",
+  "title": "Warm-up",
+  "detail": "C major, hands separate. Add the C blues scale from lesson 4."
+ },
+ "lessons": [
+  {
+   "title": "Up and down",
+   "skill": "Up and back down, one note a beat",
+   "goal": "2 clean runs at 60",
+   "steps": [
+    "updown"
+   ],
+   "theme": {
+    "glyph": "hill",
+    "title": "Turn at the top",
+    "line": "Up to the pinky, straight back down: under on the way up, over on the way down."
+   }
+  },
+  {
+   "title": "The left hand",
+   "skill": "C major in the left hand, one octave up",
+   "goal": "2 clean runs at 60",
+   "steps": [
+    "left"
+   ],
+   "theme": {
+    "glyph": "hand",
+    "title": "The other hand",
+    "line": "Pinky first. Going up, the middle finger crosses over the thumb."
+   }
+  },
+  {
+   "title": "The blues scale",
+   "skill": "The C blues scale, up and back down",
+   "goal": "2 clean runs at 60",
+   "steps": [
+    "blues"
+   ],
+   "theme": {
+    "glyph": "blue",
+    "title": "The flat five",
+    "line": "Six notes. The G♭ between the four and the five is the blue one."
+   }
+  }
+ ],
+ "band": "band-blues-C",
+ "chords": {
+  "C": {
+   "numeral": "I",
+   "root": 0
+  }
+ },
+ "form": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C"
+ ],
+ "range": {
+  "low": 36,
+  "high": 84
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns"
+  }
+ ],
+ "steps": [
+  {
+   "id": "updown",
+   "kind": "play",
+   "title": "Up and down",
+   "skill": "rh.scale.updown.S1",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 4,
+   "hand": "right",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 0,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 2,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 4,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 5,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 7,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 9,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 11,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 12,
+     "finger": 5
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 11,
+     "finger": 4
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 9,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 3,
+     "semitones": 7,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 4,
+     "semitones": 5,
+     "finger": 1
+    },
+    {
+     "bar": 3,
+     "beat": 1,
+     "semitones": 4,
+     "finger": 3
+    },
+    {
+     "bar": 3,
+     "beat": 2,
+     "semitones": 2,
+     "finger": 2
+    },
+    {
+     "bar": 3,
+     "beat": 3,
+     "semitones": 0,
+     "finger": 1
+    }
+   ],
+   "about": "Both ways, one note a beat: up from C to C, turn on the pinky, and straight back down. The crossings are the whole game: thumb under on the way up, middle finger over on the way down. A beat to breathe, then again.",
+   "coach": {
+    "intro": "C major, up and over the top, and back.",
+    "change": "Up and over the top, and back down.",
+    "hold": "Up and over the top, and back down.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. You can play a scale."
+   },
+   "band": [
+    "drums"
+   ]
+  },
+  {
+   "id": "left",
+   "kind": "play",
+   "title": "The left hand",
+   "skill": "lh.scale.up.S1",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "left",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": -12,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": -10,
+     "finger": 4
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": -8,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": -7,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": -5,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": -3,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": -1,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 0,
+     "finger": 1
+    }
+   ],
+   "about": "The same scale in the left hand, an octave lower. Pinky on C, then ring, middle, index, thumb. Now the middle finger crosses over the thumb, and index, thumb bring you to the top C. Hold it a bar, then from the pinky again. Four runs a chorus.",
+   "coach": {
+    "intro": "C major, left hand. Pinky on C.",
+    "change": "Up the scale. Middle finger over the thumb.",
+    "hold": "Up the scale. Middle finger over the thumb.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. Both hands know the scale."
+   },
+   "band": [
+    "drums"
+   ]
+  },
+  {
+   "id": "blues",
+   "kind": "play",
+   "title": "The blues scale",
+   "skill": "rh.blues.updown.S1",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 4,
+   "hand": "right",
+   "key": "C blues",
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 0,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 3,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 5,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 6,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 7,
+     "finger": 1
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 10,
+     "finger": 2
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 12,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 10,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 7,
+     "finger": 1
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 6,
+     "finger": 4
+    },
+    {
+     "bar": 2,
+     "beat": 3,
+     "semitones": 5,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 4,
+     "semitones": 3,
+     "finger": 2
+    },
+    {
+     "bar": 3,
+     "beat": 1,
+     "semitones": 0,
+     "finger": 1
+    }
+   ],
+   "about": "Six notes, every blues solo lives here: C E♭ F G♭ G B♭ C. Right hand, one note a beat: thumb, index, middle, ring, then the thumb tucks under onto the fifth and index, middle finish on the top C. Turn around and come straight back down. Three runs a chorus.",
+   "coach": {
+    "intro": "C blues scale. Thumb on C.",
+    "change": "Up the blues scale and back down.",
+    "hold": "Up the blues scale and back down.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. That's the sound of the blues."
+   },
+   "band": [
+    "drums"
+   ]
+  }
+ ]
+}

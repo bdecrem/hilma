@@ -1,0 +1,297 @@
+{
+ "id": "wrongnote",
+ "title": "Wrong Note, year one",
+ "source": "public/design/wrong-note/curriculum.md",
+ "about": "20 minutes a day. Move on when it feels steady, not when the days run out.",
+ "levels": [
+  {
+   "n": 1,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "12-bar in C",
+   "text": "Plain triads C, F, G. Left hand plays roots.",
+   "items": [
+    {
+     "id": "tutwiler-triads",
+     "kind": "song",
+     "title": "Tutwiler",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-tutwiler-triads",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Make it bluesy",
+   "text": "C7, F7, G7, swung long-short.",
+   "items": [
+    {
+     "id": "tutwiler-comp",
+     "kind": "song",
+     "title": "Tutwiler, the groove",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-tutwiler-comp",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Boogie left hand",
+   "text": "The hard one. Rock C-G, C-A. Right hand stabs chords.",
+   "items": [
+    {
+     "id": "tutwiler-boogie",
+     "kind": "song",
+     "title": "Tutwiler, the boogie",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-tutwiler-boogie",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Right hand melody",
+   "text": "Noodle on the C blues scale. Hand independence starts here.",
+   "items": [
+    {
+     "id": "tutwiler",
+     "kind": "song",
+     "title": "Tutwiler, the melody",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-tutwiler",
+     "part": "melody",
+     "difficulty": "easy+",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Licks",
+   "text": "A few stock phrases, call and response.",
+   "items": []
+  },
+  {
+   "n": 6,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Turnarounds and endings",
+   "text": "Sounds like a real song.",
+   "items": []
+  },
+  {
+   "n": 7,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "The chords in F",
+   "text": "F7, B♭7, C7.",
+   "items": []
+  },
+  {
+   "n": 8,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "The melody in F",
+   "text": "F7, B♭7, C7.",
+   "items": []
+  },
+  {
+   "n": 9,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "The chords in G",
+   "text": "G7, C7, D7.",
+   "items": [
+    {
+     "id": "slow-burn-triads",
+     "kind": "song",
+     "title": "Slow Burn",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-slow-burn-triads",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    },
+    {
+     "id": "slow-burn-comp",
+     "kind": "song",
+     "title": "Slow Burn, the groove",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-slow-burn-comp",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "The melody in G",
+   "text": "G7, C7, D7.",
+   "items": [
+    {
+     "id": "slow-burn",
+     "kind": "song",
+     "title": "Slow Burn, the melody",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-slow-burn",
+     "part": "melody",
+     "difficulty": "easy",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Minor blues in A",
+   "text": "Am, Dm, E7. A blues scale on top, slow and spacious.",
+   "items": [
+    {
+     "id": "roosevelt-road-triads",
+     "kind": "song",
+     "title": "Roosevelt Road",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-roosevelt-road-triads",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    },
+    {
+     "id": "roosevelt-road-comp",
+     "kind": "song",
+     "title": "Roosevelt Road, the groove",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-roosevelt-road-comp",
+     "part": "chords",
+     "difficulty": "medium",
+     "grade": "A"
+    },
+    {
+     "id": "roosevelt-road",
+     "kind": "song",
+     "title": "Roosevelt Road, the melody",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-roosevelt-road",
+     "part": "melody",
+     "difficulty": "easy+",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "quarter": "Months 4 to 6",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 13,
+   "quarter": "Months 4 to 6",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 14,
+   "quarter": "Months 4 to 6",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 15,
+   "quarter": "Months 4 to 6",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 16,
+   "quarter": "Months 4 to 6",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 17,
+   "quarter": "Months 7 to 9",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 18,
+   "quarter": "Months 7 to 9",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 19,
+   "quarter": "Months 7 to 9",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 20,
+   "quarter": "Months 7 to 9",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 21,
+   "quarter": "Months 7 to 9",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 22,
+   "quarter": "Months 10 to 12",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 23,
+   "quarter": "Months 10 to 12",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 24,
+   "quarter": "Months 10 to 12",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 25,
+   "quarter": "Months 10 to 12",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  },
+  {
+   "n": 26,
+   "quarter": "Months 10 to 12",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
+  }
+ ]
+}

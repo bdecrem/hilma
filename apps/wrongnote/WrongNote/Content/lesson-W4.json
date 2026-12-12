@@ -1,0 +1,612 @@
+{
+ "code": "W4",
+ "title": "Right hand melody",
+ "module": {
+  "code": "w4",
+  "title": "Right hand melody",
+  "detail": "Noodle on the C blues scale. Hand independence starts here."
+ },
+ "lessons": [
+  {
+   "title": "Five notes",
+   "skill": "C E♭ F G B♭: the minor pentatonic under one hand, straight and then swung",
+   "goal": "2 clean choruses of each at 60",
+   "steps": [
+    "hands",
+    "penta",
+    "penta-swing"
+   ],
+   "theme": {
+    "glyph": "steps:5",
+    "title": "One hand, five keys",
+    "line": "Thumb on middle C, pinky on B♭. The hand never moves."
+   }
+  },
+  {
+   "title": "The blue note",
+   "skill": "G♭, the note between: slide it up into the G",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "bluescale",
+    "blue"
+   ],
+   "theme": {
+    "glyph": "blue",
+    "title": "The note between",
+    "line": "A black key between F and G. Lean on it, then slide up."
+   }
+  }
+ ],
+ "band": "band-blues-C",
+ "chords": {
+  "C": {
+   "numeral": "I",
+   "root": 0
+  },
+  "F": {
+   "numeral": "IV",
+   "root": 5
+  },
+  "G": {
+   "numeral": "V",
+   "root": 7
+  }
+ },
+ "form": [
+  "C",
+  "C",
+  "C",
+  "C",
+  "F",
+  "F",
+  "C",
+  "C",
+  "G",
+  "F",
+  "C",
+  "G"
+ ],
+ "range": {
+  "low": 36,
+  "high": 84
+ },
+ "displayRoot": 48,
+ "channels": [
+  {
+   "name": "Drums",
+   "channel": "drums"
+  },
+  {
+   "name": "Bass",
+   "channel": "bass"
+  },
+  {
+   "name": "Keys",
+   "channel": "keys"
+  },
+  {
+   "name": "Horns",
+   "channel": "horns",
+   "unlockAt": 72
+  }
+ ],
+ "steps": [
+  {
+   "id": "hands",
+   "kind": "card",
+   "title": "The other hand, other notes",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Major",
+     "line": "Left hand · the chords",
+     "notes": [
+      48,
+      52,
+      55
+     ],
+     "fingers": [
+      5,
+      3,
+      1
+     ],
+     "mark": [
+      52
+     ]
+    },
+    {
+     "title": "Minor",
+     "line": "Right hand · the melody",
+     "notes": [
+      60,
+      63,
+      65,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "mark": [
+      63
+     ]
+    }
+   ],
+   "card": "Now the right hand, on other notes: C, E♭, F, G and B♭, the C minor pentatonic. The left hand has an E, the right an E♭, the key beside it. Together they rub, and nobody fixes it. That rub is the blues.",
+   "coach": {
+    "intro": "Minor notes over major chords. Both are right."
+   }
+  },
+  {
+   "id": "penta",
+   "kind": "play",
+   "title": "Five notes",
+   "skill": "rh.penta.box.B0",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "key": "C minor pentatonic",
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
+   ],
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "Put the thumb on middle C and let the other fingers fall on E♭, F, G and B♭: one key under each finger, two of them black. That is the C minor pentatonic, and it is every note of Tutwiler's guitar line. Up to the pinky and back, one note a beat, at 60. The hand never moves.",
+   "coach": {
+    "intro": "Five notes. Thumb on middle C.",
+    "change": "Up the five notes and back.",
+    "hold": "Up the five notes and back.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "Clean. Five keys, and the hand stayed put."
+   },
+   "flats": true
+  },
+  {
+   "id": "penta-swing",
+   "kind": "play",
+   "title": "Long, short",
+   "skill": "rh.penta.swing.B0",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 2,
+   "hand": "right",
+   "key": "C minor pentatonic",
+   "feel": "shuffle",
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
+   ],
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 2,
+     "tick": 8
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 19,
+     "finger": 4,
+     "tick": 8
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 4,
+     "tick": 8
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 15,
+     "finger": 2,
+     "tick": 8
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "The same five notes in the shuffle's own rhythm: long, short, long, short. The long note is on the beat. The short one comes late, just before the next beat, where the hat skips. Up and back inside one bar, land on C and rest. Still at 60. Tutwiler's riff swings exactly like this.",
+   "coach": {
+    "intro": "Long, short. Thumb on middle C.",
+    "change": "Long, short, up and back. Land on C.",
+    "hold": "Long, short, up and back. Land on C.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's swing. The same notes, a different feel."
+   },
+   "flats": true
+  },
+  {
+   "id": "bluescale",
+   "kind": "card",
+   "title": "One more note",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Five notes",
+     "line": "The minor pentatonic",
+     "notes": [
+      60,
+      63,
+      65,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "title": "Six notes",
+     "line": "The blues scale",
+     "notes": [
+      60,
+      63,
+      65,
+      66,
+      67,
+      70
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      4,
+      5
+     ],
+     "mark": [
+      66
+     ]
+    }
+   ],
+   "card": "Add one note and it is the blues scale: the G♭, the black key between F and G. It is the sourest note against the chords, so it never stays: lean on it, then slide up to the G. Still a minor scale, still major chords under it.",
+   "coach": {
+    "intro": "The blues scale: the five notes and the G♭."
+   }
+  },
+  {
+   "id": "blue",
+   "kind": "play",
+   "title": "The blue note",
+   "skill": "rh.blues.box.B0",
+   "tempo": 60,
+   "gate": 2,
+   "cycle": 3,
+   "hand": "right",
+   "key": "C blues",
+   "band": [
+    "drums"
+   ],
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
+   ],
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 18,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 12,
+     "finger": 1
+    }
+   ],
+   "about": "The blue note is the G♭, the black key between F and G. It never rests. Play it with the ring finger (4) and slide the same finger off the black key up onto the G. On the way back down, leave it out. Up through the blue note, down without it, at 60.",
+   "coach": {
+    "intro": "Up through the blue note. Slide into the G.",
+    "change": "Up through the G♭, down without it.",
+    "hold": "Up through the G♭, down without it.",
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "passed": "That's the blue note. Keep it for your solo."
+   }
+  },
+  {
+   "id": "improv-tutwiler",
+   "kind": "free",
+   "title": "Your solo on Tutwiler",
+   "skill": "rh.improv.blues.B0",
+   "tempo": 84,
+   "hand": "right",
+   "feel": "shuffle",
+   "backing": "song-tutwiler",
+   "band": [
+    "drums",
+    "bass",
+    "keys"
+   ],
+   "minNotes": 8,
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "scale": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    10
+   ],
+   "about": "Tutwiler's band without its guitar: the solo is yours. Play anything on C E♭ F G B♭ for two choruses or more, and slide the G♭ into the G when you want some dirt. The piano is on major chords under you and your notes are minor. That is right. Start from the riff, change one note, leave a bar empty, answer yourself. When you're done, send it: the teacher listens and sends back notes and one idea, made from what you played.",
+   "coach": {
+    "change": "Get ready. {next} on the 1.",
+    "hold": "{chord}. Play what you hear.",
+    "clean": "That's a chorus. Keep going.",
+    "again": "{problem} Keep going.",
+    "join": "From the top.",
+    "intro": "Your solo. C E♭ F G B♭, and the G♭."
+   }
+  }
+ ],
+ "jams": [
+  {
+   "after": 2,
+   "title": "Your solo",
+   "skill": "Improvise on C E♭ F G B♭ and the blue note over Tutwiler's band",
+   "goal": "Improvise two choruses or more. Get notes and one idea back.",
+   "step": "improv-tutwiler",
+   "theme": {
+    "glyph": "keys:135",
+    "title": "Five notes, your way",
+    "line": "C E♭ F G B♭, the G♭ when you want it, and the band. Play, leave space, play again."
+   }
+  }
+ ],
+ "songs": [
+  {
+   "name": "song-tutwiler",
+   "part": "melody",
+   "difficulty": "easy+",
+   "grade": "A",
+   "title": "Tutwiler, the melody",
+   "skill": "Right hand: the guitar's riff on your five notes, over the chords you just played",
+   "goal": "Played to the end with an A (90% or better)",
+   "after": 2,
+   "invite": "Those five notes are the guitar's line. Now play it: the melody of Tutwiler, right hand, the hand never leaving its place. Listen in the second bar: your E♭ lands on the 3, right on top of the piano's E."
+  }
+ ]
+}
