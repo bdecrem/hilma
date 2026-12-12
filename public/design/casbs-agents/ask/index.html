@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3a1d12">
+<title>CASBS Agents · proposal 2, Try a question</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* Proposal 2. The whole first screen is the redwood in shade (the footer's colour), and the picture is something
+   to use: three questions from three fields, each answered from a made-up book, the quote marked on its page.
+   Grid at 1440: 1120 = answer 448 + gap 48 + page 624. */
+body { background: var(--bark); }
+.site-header, .hero { background: var(--bark); color: #fff; }
+.nav a:hover { color: #f3dfd4; }
+:focus-visible { outline-color: var(--mark); }
+
+.hero { padding: 56px 0 104px; }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 64px; align-items: end; }
+.top h1 { font-size: 72px; line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; }
+.top .lede { color: #eadbd3; font-size: 19px; line-height: 1.5; margin-bottom: 28px; }
+.hero .button { background: #fff; color: var(--bark); border-color: #fff; }
+.hero .button:hover { background: #f3e4dc; border-color: #f3e4dc; }
+.hero .button.secondary { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .55); }
+.hero .button.secondary:hover { border-color: #fff; }
+
+.try { margin-top: 88px; }
+.try-intro { color: #d9c7bd; font-size: 16px; margin-bottom: 16px; }
+.questions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 32px; }
+.questions button {
+  font: inherit; font-size: 17px; line-height: 1.4; font-weight: 500; text-align: left; cursor: pointer;
+  color: #fff; background: transparent; border: 1px solid rgba(255, 255, 255, .32); border-radius: 12px; padding: 16px 20px;
+}
+.questions button:hover { border-color: #fff; }
+.questions button[aria-pressed="true"] { background: #fff; color: var(--ink); border-color: #fff; }
+.questions .field { display: block; font-size: 14px; font-weight: 400; margin-top: 6px; color: #cdb8ad; }
+.questions button[aria-pressed="true"] .field { color: var(--muted); }
+
+.stage { display: grid; grid-template-columns: 448px minmax(0, 1fr); gap: 48px; align-items: start; }
+.answer { background: #fff; color: var(--ink); border-radius: 12px; padding: 28px 32px 30px; }
+.answer .a { font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 20px; }
+.answer blockquote { margin: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 18px; line-height: 1.55; }
+.answer blockquote::before { content: "\201C"; } .answer blockquote::after { content: "\201D"; }
+.answer .src { margin-top: 16px; font-size: 15px; color: var(--muted); }
+.stage .book { min-height: 432px; font-size: 16px; line-height: 26px; padding: 40px 44px; box-shadow: 0 24px 48px rgba(0, 0, 0, .35); }
+.stage .book .lines span:nth-child(n+5) { display: none; }
+.swap { transition: opacity .18s ease; }
+.swap.out { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .swap { transition: none; } }
+.made-up { color: #b9a296; font-size: 14px; margin-top: 16px; }
+
+.next { background: #fff; padding: 64px 0 88px; font-size: 19px; line-height: 1.5; }
+.next .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 64px; }
+.next .later { color: var(--muted); }
+.site-footer { border-top: 1px solid rgba(255, 255, 255, .08); }
+
+@media (max-width: 1100px) {
+  .top { grid-template-columns: 1fr; gap: 24px; }
+  .top .lede { max-width: 520px; }
+  .stage { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; }
+  .next .wrap { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 760px) {
+  .hero { padding: 32px 0 56px; }
+  .top h1 { font-size: 46px; }
+  .top .lede { font-size: 17px; margin-bottom: 24px; }
+  .try { margin-top: 48px; }
+  .questions { grid-template-columns: 1fr; gap: 8px; margin-bottom: 24px; }
+  .questions button { padding: 12px 16px; font-size: 16px; }
+  .stage { grid-template-columns: 1fr; gap: 16px; }
+  .answer { padding: 22px 22px 24px; }
+  .answer .a { font-size: 24px; }
+  .stage .book { min-height: 0; padding: 24px; font-size: 15px; line-height: 24px; }
+  .stage .book .lines { display: none; }
+  .next { padding: 40px 0 56px; font-size: 17px; }
+}
+</style>
+<script src="ask.js" defer></script>
+</head>
+<body>
+<div class="proposal"><div class="wrap"><span>Proposal 2 of 3: Try a question</span><a href="../">All four</a></div></div>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="#">CASBS Agents</a>
+    <nav class="nav" aria-label="Main"><a href="#">Sign in</a><a href="#">Create account</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="top">
+        <h1>Research assistants for CASBS fellows</h1>
+        <div>
+          <p class="lede">Researcher answers from your own papers, books and notes, and shows the quote and the page. It is being built and not open yet.</p>
+          <p class="actions"><a class="button" href="#">Create an account</a> <a class="button secondary" href="#">Sign in</a></p>
+        </div>
+      </div>
+
+      <div class="try">
+        <p class="try-intro">See what an answer looks like. Pick a question:</p>
+        <div class="questions" id="questions">
+          <button type="button" aria-pressed="true" data-i="0">What did dockworkers in Danzig earn next to farm hands?<span class="field">Economic history</span></button>
+          <button type="button" aria-pressed="false" data-i="1">How did night nurses describe the ward after midnight?<span class="field">Sociology of work</span></button>
+          <button type="button" aria-pressed="false" data-i="2">Why did the county board stop printing its minutes in 1952?<span class="field">Local politics</span></button>
+        </div>
+        <div class="stage" aria-live="polite">
+          <div class="answer swap" id="answer">
+            <p class="a">About twice as much in the shipping season.</p>
+            <blockquote><mark>a docker in the season took home in one week what a farm hand earned in two</mark></blockquote>
+            <p class="src">Lindqvist, Harbour Towns, p. 142</p>
+          </div>
+          <div class="book swap" id="page" aria-hidden="true">
+            <p class="head"><span>Harbour Towns</span><span>142</span></p>
+            <p>The wage books of the Neufahrwasser quays survive for eleven of the years between 1891 and 1908. They show how sharply pay followed the ships. In the busy months <mark>a docker in the season took home in one week what a farm hand earned in two</mark>, while in January many of the same men stood idle for weeks and borrowed against the spring.</p>
+            <p class="lines"><span></span><span></span><span></span><span></span><span></span></p>
+          </div>
+        </div>
+        <p class="made-up">The three books are made up. Researcher will answer from the sources you give it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="next">
+    <div class="wrap">
+      <p><strong>Fact Checker</strong> comes next. It checks the names, dates, numbers and quotes in a draft.</p>
+      <p class="later">Anyone can sign up for now.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap"><p>Made by Bart Decrem and Luke Miratrix, CASBS fellows 2026-27. Not an official CASBS or Stanford service.</p></div></footer>
+</body>
+</html>

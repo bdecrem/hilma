@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<title>CASBS Agents · proposal 3, Two apps, one book</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* Proposal 3. The page is laid out like the product: one account, and the apps in it, each with its own picture.
+   Both pictures use the same made-up book, so the two apps read as one desk: Researcher finds the line,
+   Fact Checker holds a draft to it. Yellow is Researcher's mark, red is the correction pen.
+   Grid at 1440: 1120 = words 416 + gap 96 + picture 608. */
+:root { --pen: #b3261e; }
+.site-header { border-bottom: 1px solid var(--rule); }
+
+.intro { padding-top: 96px; padding-bottom: 88px; }
+.intro h1 { font-size: 88px; line-height: 0.98; font-weight: 700; letter-spacing: -0.04em; max-width: 900px; }
+.intro .lede { font-size: 21px; line-height: 1.5; color: var(--muted); margin-top: 32px; max-width: 560px; }
+.intro .actions { margin-top: 36px; }
+
+.app { border-top: 1px solid var(--ink); }
+.app .wrap { display: grid; grid-template-columns: 416px minmax(0, 608px); justify-content: space-between; gap: 64px; padding-top: 48px; padding-bottom: 88px; }
+.app h2 { font-size: 48px; line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 20px; }
+.app .what { font-size: 19px; line-height: 1.5; margin-bottom: 20px; }
+.app .when { font-size: 16px; color: var(--muted); }
+
+.pic { background: #f1f2ef; padding: 40px; }
+.pic p { margin: 0; }
+
+/* Researcher: question, answer, quote, page */
+.r-q { font-size: 16px; color: var(--muted); margin-bottom: 8px !important; }
+.r-a { font-size: 26px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em; margin-bottom: 24px !important; }
+.r-row { display: grid; grid-template-columns: minmax(0, 1fr) 248px; gap: 24px; align-items: start; }
+.r-row blockquote { margin: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 18px; line-height: 1.55; }
+.r-row blockquote::before { content: "\201C"; } .r-row blockquote::after { content: "\201D"; }
+.r-src { font-size: 14px; color: var(--muted); margin-top: 12px !important; }
+.pic .book { padding: 20px 20px 24px; font-size: 12px; line-height: 19px; box-shadow: 0 1px 2px rgba(0, 0, 0, .12), 0 12px 24px rgba(40, 30, 20, .12); }
+.pic .book .head { font-size: 11px; margin-bottom: 14px; }
+.pic .book .lines { gap: 11px; margin-top: 8px; }
+.pic .book .lines span { height: 7px; }
+.pic .book .lines span:nth-child(n+4) { display: none; }
+
+/* Fact Checker: a sentence from a draft with one figure corrected, and the line it was checked against */
+.f-draft { background: #fff; padding: 28px 32px; font-size: 19px; line-height: 1.9; box-shadow: 0 1px 2px rgba(0, 0, 0, .1); }
+.f-draft del { color: var(--pen); text-decoration-thickness: 2px; text-decoration-color: var(--pen); }
+.f-draft ins { color: var(--pen); text-decoration: none; font-weight: 600; margin-left: 4px; }
+.f-check { margin-top: 24px; padding: 0 32px; }
+.f-check p + p { margin-top: 8px; }
+.f-check .said { font-family: "Source Serif 4", Georgia, serif; font-size: 17px; line-height: 1.55; }
+.f-check .said::before { content: "\201C"; } .f-check .said::after { content: "\201D"; }
+.f-check .src { font-size: 14px; color: var(--muted); }
+.f-rest { margin-top: 20px !important; font-size: 15px; color: var(--muted); }
+
+.now { background: var(--wood); color: #fff; }
+.now .wrap { display: grid; grid-template-columns: 416px minmax(0, 608px); justify-content: space-between; gap: 64px; padding-top: 56px; padding-bottom: 64px; align-items: start; }
+.now h2 { font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.015em; }
+.now p { font-size: 19px; line-height: 1.5; color: #f3e4dc; }
+.now .actions { margin-top: 28px; }
+.now .button { background: #fff; color: var(--wood-dark); border-color: #fff; }
+.now .button:hover { background: #f3e4dc; border-color: #f3e4dc; }
+.now .button.secondary { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .6); }
+.now .button.secondary:hover { border-color: #fff; }
+.now :focus-visible { outline-color: var(--mark); }
+.site-footer { border-top: 1px solid rgba(255, 255, 255, .1); }
+
+@media (max-width: 1100px) {
+  .app .wrap, .now .wrap { grid-template-columns: 1fr; gap: 32px; }
+  .app .words { max-width: 560px; }
+}
+@media (max-width: 760px) {
+  .intro { padding-top: 40px; padding-bottom: 48px; }
+  .intro h1 { font-size: 50px; }
+  .intro .lede { font-size: 18px; margin-top: 20px; }
+  .intro .actions { margin-top: 28px; }
+  .app .wrap { padding-top: 32px; padding-bottom: 56px; gap: 24px; }
+  .app h2 { font-size: 36px; margin-bottom: 12px; }
+  .app .what { font-size: 17px; margin-bottom: 12px; }
+  .pic { padding: 24px 20px; margin: 0 calc(-1 * var(--gutter)); }
+  .r-a { font-size: 22px; }
+  .r-row { grid-template-columns: 1fr; }
+  .f-draft { padding: 20px; font-size: 17px; }
+  .f-check { padding: 0 20px; }
+  .now .wrap { padding-top: 40px; padding-bottom: 48px; gap: 16px; }
+  .now h2 { font-size: 28px; }
+  .now p { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="proposal"><div class="wrap"><span>Proposal 3 of 3: Two apps, one book</span><a href="../">All four</a></div></div>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="#">CASBS Agents</a>
+    <nav class="nav" aria-label="Main"><a href="#">Sign in</a><a href="#">Create account</a></nav>
+  </div>
+</header>
+<main>
+  <section class="intro wrap">
+    <h1>Research assistants for CASBS fellows</h1>
+    <p class="lede">Two apps under one account. Both work from the sources behind your project, and both show you the page they read.</p>
+    <p class="actions"><a class="button" href="#">Create an account</a> <a class="button secondary" href="#">Sign in</a></p>
+  </section>
+
+  <section class="app" aria-labelledby="r-h">
+    <div class="wrap">
+      <div class="words">
+        <h2 id="r-h">Researcher</h2>
+        <p class="what">Answers your questions from your own papers, books and notes, and shows the quote and the page.</p>
+        <p class="when">Being built now. Not open yet.</p>
+      </div>
+      <div class="pic" role="img" aria-label="An example: a question, Researcher's answer with its quote, and the page of a made-up book the quote is on.">
+        <p class="r-q">What did dockworkers in Danzig earn next to farm hands?</p>
+        <p class="r-a">About twice as much in the shipping season.</p>
+        <div class="r-row">
+          <div>
+            <blockquote><mark>a docker in the season took home in one week what a farm hand earned in two</mark></blockquote>
+            <p class="r-src">Lindqvist, Harbour Towns, p. 142</p>
+          </div>
+          <div class="book">
+            <p class="head"><span>Harbour Towns</span><span>142</span></p>
+            <p>The wage books of the Neufahrwasser quays survive for eleven of the years between 1891 and 1908. They show how sharply pay followed the ships. In the busy months <mark>a docker in the season took home in one week what a farm hand earned in two</mark>, while in January many of the same men stood idle.</p>
+            <p class="lines"><span></span><span></span><span></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="app" aria-labelledby="f-h">
+    <div class="wrap">
+      <div class="words">
+        <h2 id="f-h">Fact Checker</h2>
+        <p class="what">Goes through a draft and checks its names, dates, numbers and quotations against their sources before it goes out.</p>
+        <p class="when">Comes after Researcher.</p>
+      </div>
+      <div class="pic" role="img" aria-label="An example: a sentence from a draft where Fact Checker corrected twelve to eleven, with the line from the made-up book it was checked against.">
+        <p class="f-draft">The quay wage books survive for <del>twelve</del><ins>eleven</ins> of the years between 1891 and 1908, and they show pay rising and falling with the ships.</p>
+        <div class="f-check">
+          <p class="said">The wage books of the Neufahrwasser quays survive for <mark>eleven</mark> of the years between 1891 and 1908.</p>
+          <p class="src">Lindqvist, Harbour Towns, p. 142</p>
+          <p class="f-rest">The two dates in the sentence match the book.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="now" aria-labelledby="now-h">
+    <div class="wrap">
+      <h2 id="now-h">Open now: your account and your team</h2>
+      <div>
+        <p>Make an account, start a team and invite the people you work with, so the apps are ready for you all when they open. Anyone can sign up for now.</p>
+        <p class="actions"><a class="button" href="#">Create an account</a> <a class="button secondary" href="#">Sign in</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap"><p>Made by Bart Decrem and Luke Miratrix, CASBS fellows 2026-27. Not an official CASBS or Stanford service.</p></div></footer>
+</body>
+</html>
