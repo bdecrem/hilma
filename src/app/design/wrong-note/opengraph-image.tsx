@@ -17,11 +17,14 @@ export default async function OgImage() {
         <div style={{ ...panel, background: '#0b0d1a', color: '#ece6d6' }}>
           <div style={{ position: 'absolute', left: 0, right: 0, top: 150, height: 5, background: '#b8914a' }} />
           {[0, 1, 2, 3, 4, 5].map((i) => (
-            <div key={i} style={{ position: 'absolute', top: i === 2 ? 162 : 155, left: -20 + i * (keyW + 4), width: keyW, height: 520, background: '#e4ded0', borderRadius: 4, ...(i === 2 ? { transform: 'rotate(7deg)', transformOrigin: 'top center', boxShadow: '0 0 18px 6px #3f6dff' } : {}) }} />
+            <div key={i} style={{ position: 'absolute', top: 155, left: -20 + i * (keyW + 4), width: keyW, height: 520, background: '#e4ded0', borderRadius: 4 }} />
           ))}
-          {[0, 1, 3, 4].map((i) => (
+          {/* Keys C D E F G A from the left; the black key after D (E flat, the blue note) is knocked out of line. */}
+          {[0, 3, 4].map((i) => (
             <div key={`b${i}`} style={{ position: 'absolute', top: 155, left: -20 + i * (keyW + 4) + keyW + 2 - 18, width: 36, height: 200, background: '#080a14', borderRadius: 3 }} />
           ))}
+          <div style={{ position: 'absolute', top: 155, left: -20 + (keyW + 4) + keyW + 2 - 18, width: 36, height: 200, background: '#05060c', opacity: 0.5, borderRadius: 3 }} />
+          <div style={{ position: 'absolute', top: 165, left: -20 + (keyW + 4) + keyW + 2 - 18, width: 36, height: 200, background: '#14182f', border: '2px solid #7d9dff', borderRadius: 3, transform: 'rotate(10deg)', transformOrigin: 'top center', boxShadow: '0 0 18px 6px #3f6dff' }} />
           <div style={{ ...label, position: 'relative', background: '#0b0d1a', padding: '10px 14px', alignSelf: 'flex-start', color: '#c9a45c' }}>Back Room</div>
         </div>
         <div style={{ ...panel, background: '#1d2a5c', color: '#ebe9e2' }}>

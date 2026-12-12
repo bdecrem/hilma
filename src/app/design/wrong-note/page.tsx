@@ -73,7 +73,7 @@ const DIRECTIONS: Direction[] = [
     slug: 'back-room',
     name: 'Back Room',
     tagline: 'Every blues starts with a wrong note.',
-    why: 'The last set of the night, in a room with one lamp. Near-black blue, one brass line, and a single key knocked out of place that catches the light. The name is said once, small. The joke is only in the tagline, and the tagline is also true: the blue note is the note that sounds wrong.',
+    why: 'The last set of the night, in a room with one lamp. Near-black blue, one brass line, and a single key knocked out of place that catches the light: E flat, the blue note in C. The name is said once, small. The joke is only in the tagline, and the tagline is also true: the blue note is the note that sounds wrong.',
     Icon: BackRoomIcon,
     Hero: BackRoomHero,
     palette: [
