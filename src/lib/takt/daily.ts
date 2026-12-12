@@ -1,6 +1,7 @@
 // Takt's daily text (schema apps/takt/schema/002): one iMessage a day at the user's hour, in
-// their zone, unless they already practiced today. The pure parts live here (streak, text, due
-// check, phone normalization) so scripts/takt/daily-check.ts can test them without a server;
+// their zone, unless they already practiced today, worded for the app they use (Takt or Wrong
+// Note, schema 008). The pure parts live here (streak, text, app from User-Agent, due check,
+// phone normalization) so scripts/takt/daily-check.ts can test them without a server;
 // the DB + send side is src/lib/takt/daily-send.ts. The hour math is Dodo's (f2/daily-time).
 
 import { dueAt, validTimeZone } from '@/lib/f2/daily-time'
@@ -50,15 +51,47 @@ export function practicedToday(days: string[] | undefined, today: string): boole
   return (days ?? []).includes(today)
 }
 
+/// The app a person uses (schema 008, `takt_users.app`). Wrong Note (apps/wrongnote) is a fork
+/// of Takt on the same accounts and tables; null (never seen) is treated as Takt.
+export type TaktApp = 'takt' | 'wrongnote'
+
+/// Which app sent a request, from its User-Agent. Neither app sets one, so URLSession sends
+/// CFNetwork's default, which starts with the bundle name, percent-encoded:
+/// "Wrong%20Note/1 CFNetwork/3896.100.1.1.1 Darwin/27.0.0", "Takt/157 CFNetwork/…".
+/// Anything else (a browser, a script, a missing header) is null and must not overwrite.
+export function appFromUserAgent(ua: string | null | undefined): TaktApp | null {
+  if (!ua) return null
+  if (/^Wrong(%20| )?Note\//i.test(ua)) return 'wrongnote'
+  if (/^Takt\//i.test(ua)) return 'takt'
+  return null
+}
+
+/// A stored `takt_users.app` value as a TaktApp (null for anything unknown).
+export function asApp(v: unknown): TaktApp | null {
+  return v === 'takt' || v === 'wrongnote' ? v : null
+}
+
 /// The day's challenge, the same every day since 0.1 (83): only a finished lesson or a Stage
 /// song played to the end counts for the streak (the app logs which in `practice`).
 export const CHALLENGE = 'finish a lesson or play a song on the Stage'
+/// Wrong Note has no Stage (its tabs are Lessons, Songs, Map).
+export const WRONG_NOTE_CHALLENGE = 'finish a lesson or play a song'
 
-export function composeText(snapshot: TaktSnapshot | null, now: Date, tz: string): string {
+export function composeText(snapshot: TaktSnapshot | null, now: Date, tz: string, app: TaktApp | null): string {
   const n = streak(snapshot?.days, localDate(now, tz))
+  if (app === 'wrongnote') {
+    return n > 0
+      ? `Wrong Note: you're on a ${n}-day streak. Today: ${WRONG_NOTE_CHALLENGE}. Open Wrong Note to keep it going.`
+      : `Wrong Note: today's challenge: ${WRONG_NOTE_CHALLENGE}. One song starts a streak.`
+  }
   return n > 0
     ? `Takt: you're on a ${n}-day streak. Today: ${CHALLENGE}. Open Takt to keep it going.`
     : `Takt: today's challenge: ${CHALLENGE}. One song starts a streak.`
+}
+
+/// The verification code's text, named after the app that asked for it.
+export function codeText(code: string, app: TaktApp | null): string {
+  return `${app === 'wrongnote' ? 'Wrong Note' : 'Takt'} code: ${code}`
 }
 
 /// Whether the tick should text this user at `now` (before the practiced-today check, which

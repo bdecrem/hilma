@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { getSessionUser } from '@/lib/takt/auth'
 import { f2Supabase } from '@/lib/f2/supabase'
+import { noteApp } from '@/lib/takt/daily-send'
 
 export const runtime = 'nodejs'
 
@@ -9,6 +10,7 @@ export const runtime = 'nodejs'
 export async function POST(req: Request) {
   const user = await getSessionUser()
   if (!user) return NextResponse.json({ error: 'Not signed in.' }, { status: 401 })
+  await noteApp(user.id, req)
   const body = (await req.json().catch(() => null)) as { code?: unknown } | null
   const code = typeof body?.code === 'string' ? body.code.trim() : typeof body?.code === 'number' ? String(body.code).padStart(4, '0') : ''
   if (!/^\d{4}$/.test(code)) return NextResponse.json({ error: 'Enter the 4-digit code.' }, { status: 400 })

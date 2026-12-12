@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server'
 import { getSessionUser } from '@/lib/takt/auth'
 import { f2Supabase } from '@/lib/f2/supabase'
+import { noteApp } from '@/lib/takt/daily-send'
 
 export const runtime = 'nodejs'
 
@@ -24,10 +25,13 @@ function keepHandSet(incoming: Record<string, LessonRecord>, stored: Record<stri
   }
 }
 
+// Both methods also note which app is syncing (Takt or Wrong Note, schema 008), for the daily text.
+
 // GET /api/takt/progress
-export async function GET() {
+export async function GET(req: Request) {
   const user = await getSessionUser()
   if (!user) return NextResponse.json({ error: 'Not signed in.' }, { status: 401 })
+  await noteApp(user.id, req)
   const { data, error } = await f2Supabase()
     .from('takt_progress')
     .select('snapshot')
@@ -41,6 +45,7 @@ export async function GET() {
 export async function PUT(req: Request) {
   const user = await getSessionUser()
   if (!user) return NextResponse.json({ error: 'Not signed in.' }, { status: 401 })
+  await noteApp(user.id, req)
   const body = (await req.json().catch(() => null)) as { progress?: { lessons?: unknown; skills?: unknown } } | null
   const p = body?.progress
   if (!p || typeof p.lessons !== 'object' || typeof p.skills !== 'object') {

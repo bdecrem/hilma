@@ -2981,9 +2981,26 @@ included: `GET/PUT /api/takt/daily` → `{phone, verified, enabled, hour, tz}`; 
 `?now=`, `?force=1&user=<id>`, `&dry=1`). The pure parts (streak, text, the shared challenge
 rotation `challengeFor(date, tz)` = `(dayOfYear - 1) % 4`, due check) are `src/lib/takt/daily.ts`,
 the DB/send side `daily-send.ts`. `TAKT_IMESSAGE_DRY=1` makes the sender log instead of texting.
-Check: `TAKT_IMESSAGE_DRY=1 pnpm exec next dev -p 3270`, then `npx tsx scripts/takt/daily-check.ts`
-(pure tests + a throwaway guest through every route and the tick, deleted afterwards;
-`SKIP_LIVE=1` for the pure part only).
+**Takt or Wrong Note** (2026-12-12, schema `008_takt_users_app.sql`): Wrong Note (`apps/wrongnote/`)
+uses these same accounts and routes, so the texts name the app the person uses. `takt_users.app`
+is `'takt'`, `'wrongnote'` or null (never seen). The progress route (GET/PUT) and every
+`/api/takt/daily*` route call `noteApp`, which reads the request's User-Agent and writes the
+column only when it changes. Neither app sets a User-Agent, so URLSession sends CFNetwork's
+default, which starts with the bundle name, percent-encoded: `Wrong%20Note/1 CFNetwork/3896.100.1.1.1
+Darwin/27.0.0` and `Takt/157 CFNetwork/…` (measured 2026-12-12; `appFromUserAgent` in `daily.ts`).
+Anything else (a browser, a script, no header) is unrecognized and never overwrites. The last app
+seen wins: someone who opens both gets the wording of whichever synced last. Wording: null or
+`'takt'` is the Takt text above, unchanged; `'wrongnote'` is "Wrong Note: you're on a N-day
+streak. Today: finish a lesson or play a song. Open Wrong Note to keep it going." / "Wrong Note:
+today's challenge: finish a lesson or play a song. One song starts a streak." (no Stage there; its
+tabs are Lessons, Songs, Map). The code text follows the request that asked for it: "Wrong Note
+code: 1234" from Wrong Note, otherwise "Takt code: 1234".
+Check: `TAKT_IMESSAGE_DRY=1 pnpm exec next dev -p 3270 > <log> 2>&1`, then
+`TAKT_DEV_LOG=<log> npx tsx scripts/takt/daily-check.ts` (pure tests + two throwaway guests, one
+with no app User-Agent and one as Wrong Note, through every route and the tick, deleted
+afterwards; the code text is read from the log; `SKIP_LIVE=1` for the pure part only). This
+iMac's `.env.local` has no `CRON_SECRET`: put the same made-up `CRON_SECRET=local-check` in
+front of both commands.
 
 ## Lesson engine and scoring (M2, M3)
 

@@ -56,7 +56,10 @@ the count-in launch. The electronic rack and its samples are still in the build 
   there, which a blues-only app cannot teach; waiting on a rewrite).
 - The treble staff in place of the strip (month 4).
 - The server is Takt's: accounts and progress go to `/api/takt/*` (a new install gets its own guest
-  account), and the daily text would still say Takt.
+  account). The daily text says Wrong Note since 2026-12-12: the server recognizes the app by its
+  default User-Agent (`Wrong%20Note/1 CFNetwork/…`) and stores it in `takt_users.app`, so an account
+  last synced from Wrong Note gets "Wrong Note: you're on a N-day streak…" and "Wrong Note code: 1234"
+  (see "Daily text" in `apps/takt/CLAUDE.md`).
 - `-LessonCheck` and the scripts in `apps/takt/scripts` name Takt's lessons and are not adapted.
 - iPhone: compiles in principle, never built or looked at. No TestFlight record.
 - The map stops being playable after stop 4 until lessons 5 to 8 exist.

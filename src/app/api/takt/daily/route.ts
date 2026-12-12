@@ -2,17 +2,19 @@ import { NextResponse } from 'next/server'
 import { getSessionUser } from '@/lib/takt/auth'
 import { f2Supabase } from '@/lib/f2/supabase'
 import { validHour, validTimeZone } from '@/lib/f2/daily-time'
-import { readSettings, SETTINGS_COLUMNS, toSettings } from '@/lib/takt/daily-send'
+import { noteApp, readSettings, SETTINGS_COLUMNS, toSettings } from '@/lib/takt/daily-send'
 
 export const runtime = 'nodejs'
 
 // The daily text's settings (schema apps/takt/schema/002). Shape: { phone, verified, enabled,
-// hour, tz }. Guests have them too (a guest is a takt_users row).
+// hour, tz }. Guests have them too (a guest is a takt_users row). Every daily route also notes
+// which app asked (Takt or Wrong Note, schema 008), so the text names the right one.
 
 // GET /api/takt/daily
-export async function GET() {
+export async function GET(req: Request) {
   const user = await getSessionUser()
   if (!user) return NextResponse.json({ error: 'Not signed in.' }, { status: 401 })
+  await noteApp(user.id, req)
   return NextResponse.json(await readSettings(user.id))
 }
 
@@ -20,6 +22,7 @@ export async function GET() {
 export async function PUT(req: Request) {
   const user = await getSessionUser()
   if (!user) return NextResponse.json({ error: 'Not signed in.' }, { status: 401 })
+  await noteApp(user.id, req)
   const body = (await req.json().catch(() => null)) as { enabled?: unknown; hour?: unknown; tz?: unknown } | null
   if (!body || typeof body !== 'object') return NextResponse.json({ error: 'JSON body required.' }, { status: 400 })
   const patch: Record<string, unknown> = {}

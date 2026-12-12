@@ -1,7 +1,7 @@
 import { randomInt } from 'node:crypto'
 import { f2Supabase } from '@/lib/f2/supabase'
 import { sendIMessage } from '@/lib/f2/bluebubbles'
-import { composeText, isDue, localDate, practicedToday, type DailyRow, type TaktSnapshot } from './daily'
+import { appFromUserAgent, asApp, composeText, isDue, localDate, practicedToday, type DailyRow, type TaktSnapshot } from './daily'
 
 // The server side of Takt's daily text: settings in the shape the app reads, the one sender
 // (Dodo's imsghttp / BlueBubbles path), and the hourly tick. TAKT_IMESSAGE_DRY=1 makes the
@@ -39,7 +39,25 @@ export function newCode(): string {
   return randomInt(0, 10_000).toString().padStart(4, '0')
 }
 
-type TickUser = DailyRow & { id: string; phone: string | null }
+/// Remember which app this person uses (`takt_users.app`, schema 008) when the request comes
+/// from Takt or Wrong Note (their User-Agent); written only when it changes. An unrecognized or
+/// missing User-Agent leaves the stored value alone. Called by the progress and daily routes;
+/// a failure is logged and never fails the request it rides on.
+export async function noteApp(userId: string, req: Request): Promise<void> {
+  const app = appFromUserAgent(req.headers.get('user-agent'))
+  if (!app) return
+  const sb = f2Supabase()
+  const { data, error } = await sb.from('takt_users').select('app').eq('id', userId).maybeSingle()
+  if (error || !data) {
+    console.error('[takt/daily] app read failed:', userId, error)
+    return
+  }
+  if (data.app === app) return
+  const { error: uErr } = await sb.from('takt_users').update({ app }).eq('id', userId)
+  if (uErr) console.error('[takt/daily] app update failed:', userId, uErr)
+}
+
+type TickUser = DailyRow & { id: string; phone: string | null; app: string | null }
 
 export type TickResult = {
   id: string
@@ -55,7 +73,7 @@ export async function runTick(opts: { now: Date; userId?: string; force?: boolea
   const sb = f2Supabase()
   let q = sb
     .from('takt_users')
-    .select('id, phone, phone_verified_at, daily_enabled, daily_hour, daily_tz, daily_sent_on')
+    .select('id, phone, phone_verified_at, daily_enabled, daily_hour, daily_tz, daily_sent_on, app')
   if (opts.userId) q = q.eq('id', opts.userId)
   else q = q.not('phone_verified_at', 'is', null).eq('daily_enabled', true)
   const { data, error } = await q
@@ -78,7 +96,7 @@ export async function runTick(opts: { now: Date; userId?: string; force?: boolea
       out.push({ id: u.id, status: 'practiced' })
       continue
     }
-    const text = composeText(snap, opts.now, u.daily_tz)
+    const text = composeText(snap, opts.now, u.daily_tz, asApp(u.app))
     if (opts.dry) {
       out.push({ id: u.id, status: 'dry', text })
       continue
