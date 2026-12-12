@@ -324,6 +324,14 @@ LEVELING.md, and this file keeps the pointer.
   My reading: when he says nothing registers, read `lesson-log.txt` first and compare the live
   marks with the verdicts before touching a chart.
 
+- **2026-12-11, 0.1 (154), a lesson step that brings a new note.** At the C boogie: "so this is a
+  different scale?", "you must properly explain this shit. IT's WAY harder than normal piano lessons
+  for kids ... you have to explain that". Not density, not the hand: the step asked for a note
+  (B♭) nobody had shown him. Rule for every lesson step from here: a new note gets a card with
+  the keys and the note lit before the step that plays it (CURRICULUM.md principle 9; the blues
+  modules are checked in LessonCheck). And when he asks what something is, answer in the lesson's
+  own words (chord notes, the lowered seventh), not theory names.
+
 - **2026-12-10, 0.1 (151), the two 1920s records' chords.** "For the two vintage tracks, chord mode:
   at all levels should be three finger chords. But on beginner just two chords with lots of time to
   swap, on easy a little less time to swap and three chords". Both axes at once, and a third he

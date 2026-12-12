@@ -55,6 +55,7 @@
    "skill": "The shuffle's left hand: the root, with the fifth, the sixth and the seventh",
    "goal": "2 clean choruses at 72, then 2 at 84",
    "steps": [
+    "seventh",
     "boogie",
     "boogie-up"
    ],
@@ -559,6 +560,49 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "You have the progression. Now the song."
+   }
+  },
+  {
+   "id": "seventh",
+   "kind": "card",
+   "title": "The blues note in the chord",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Plain major",
+     "line": "C E G · its next note would be B",
+     "notes": [
+      48,
+      52,
+      55,
+      59
+     ],
+     "mark": [
+      59
+     ]
+    },
+    {
+     "title": "Blues",
+     "line": "C E G and B♭ · this is C7",
+     "notes": [
+      48,
+      52,
+      55,
+      58
+     ],
+     "mark": [
+      58
+     ]
+    }
+   ],
+   "card": "So far you played three notes of each chord, plain major. A blues chord adds a fourth, one key lower than plain major would have it: on C a B♭, not a B. F gets an E♭, G gets an F. The boogie walks up to that note and back.",
+   "coach": {
+    "intro": "The lowered seventh: B♭ on C. That note is the blues."
    }
   },
   {

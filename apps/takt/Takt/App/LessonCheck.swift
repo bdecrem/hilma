@@ -545,6 +545,32 @@ enum LessonCheck {
             let tut = Lesson.bundled("lesson-B0")
             func tutStep(_ id: String) -> [ExpectedNote] { tut.expected(tut.steps.first { $0.id == id }!, ticksPerBeat: tpb) }
             let tutBeat = tutStep("beat"), tutPush = tutStep("push"), tutPenta = tutStep("penta"), tutBlue = tutStep("blue")
+            // A new note never arrives unexplained (Bart, 2026-12-11, at the C boogie: "so this is a
+            // different scale?", "you must properly explain this shit ... you have to explain
+            // that"; the second time a blues module showed a thing with no word for it). In the four
+            // blues modules, a lesson step that plays a note no earlier step has played must have a
+            // card with a keyboard since the last played step, and that card must mark the note.
+            var unexplained: [String] = []
+            for code in ["B0", "B1", "B2", "B3"] {
+                let m = Lesson.bundled("lesson-\(code)")
+                var played = Set<Int>(), marked = Set<Int>()
+                for s in m.steps.prefix(m.lessonStepCount) {
+                    if s.kind == .card {
+                        marked.formUnion((s.keys ?? []).flatMap { $0.mark ?? [] }.map { $0 % 12 })
+                        continue
+                    }
+                    let notes = Set(m.expected(s, ticksPerBeat: tpb).map(\.pitchClass))
+                    guard !notes.isEmpty else { continue }
+                    let new = notes.subtracting(played)
+                    if !new.isEmpty, marked.isDisjoint(with: new) {
+                        unexplained.append("\(code) \(s.id): \(new.sorted().map { Key.letter($0 + 60, flats: true) }.joined(separator: " "))")
+                    }
+                    played.formUnion(notes)
+                    marked = []
+                }
+            }
+            check("blues modules: a lesson that brings a new note has a card before it that shows the note", unexplained.isEmpty,
+                  unexplained.joined(separator: "; "))
             let tutSong = Song.bundled("song-tutwiler")
             let tutCards = tut.steps.filter { $0.figure == "keys" }
             check("tutwiler: the module is first on the path, in C (I IV V = C F G), seven lessons, four songs and a solo, and three cards with keyboards say what the hands play",
@@ -553,10 +579,12 @@ enum LessonCheck {
                   && tut.form == ["C", "C", "C", "C", "F", "F", "C", "C", "G", "F", "C", "G"] && tut.lessons.count == 7 && (tut.jams ?? []).count == 1
                   && tut.songGoals.map(\.goal.name) == ["song-tutwiler-triads", "song-tutwiler-boogie", "song-tutwiler-comp", "song-tutwiler"]
                   && tut.songGoals.map(\.after) == [3, 4, 5, 7] && Song.catalog.contains("song-tutwiler") && !Song.catalog.contains("song-tutwiler-triads")
-                  && tutCards.map(\.id) == ["kind", "hands", "bluescale"]
+                  && tutCards.map(\.id) == ["kind", "seventh", "hands", "bluescale"]
                   // The chord's E lit on the left, the scale's E♭ on the right; then the G♭.
-                  && tutCards[0].keys?.map { $0.mark ?? [] } == [[52], [63]] && tutCards[1].keys?.map { $0.mark ?? [] } == [[52], [63]]
-                  && tutCards[2].keys?.last?.mark == [66] && tut.steps.allSatisfy { ($0.transpose ?? 0) == 0 },
+                  && tutCards[0].keys?.map { $0.mark ?? [] } == [[52], [63]] && tutCards[2].keys?.map { $0.mark ?? [] } == [[52], [63]]
+                  // Before the boogie: plain major's B beside the blues chord's B♭.
+                  && tutCards[1].keys?.map { $0.mark ?? [] } == [[59], [58]]
+                  && tutCards[3].keys?.last?.mark == [66] && tut.steps.allSatisfy { ($0.transpose ?? 0) == 0 },
                   "\(tut.steps.prefix(3).map(\.figure)) \(tutCards.map(\.id)) \(tut.songGoals.map(\.after))")
             check("tutwiler: the chords are C E G, F A C, G B D with 5 3 1 on every beat; the sevenths E B♭, E♭ A, F B; the scale C E♭ F G B♭ from middle C with 1 2 3 4 5, the blue note G♭ under the ring finger",
                   tutBeat.count == 144 && tutBeat.prefix(3).map(\.display) == [48, 52, 55] && tutBeat.prefix(3).map(\.finger) == [5, 3, 1]

@@ -2793,6 +2793,21 @@ a mode-specific control without putting it in the same place on the other screen
   `Player.yourInstrument` maps the setting `honky`, the picker has four options. Same loudness as
   the piano on the same phrase (−23.6 against −23.8 dBFS mean, offline render). To change the
   amount: the three ranges at the top of `main()` in the script, rerun, rebuild.
+- **0.1 (154), 2026-12-11: a new note never arrives without a card that shows it.** Bart, at the C
+  module's boogie: "so this is a different scale?", "what is the fucking scale???", "well that's not
+  a major scale!!!", then "you must properly explain this shit. IT's WAY harder than normal piano
+  lessons for kids, this blues stuff. that makes it interesting but shyte, you have to explain
+  that." The boogie is the first lesson with the lowered seventh (B♭ on C), and nothing said so
+  before he played it. Now: a card `seventh`, "The blues note in the chord", opens the boogie
+  lesson in the C and E modules (plain major's next note beside the blues chord's, B against B♭,
+  D♯ against D, "F gets an E♭, G gets an F"), the E module has the `bluescale` card the C module
+  had, and both boogie intros say the notes are the major scale with one change. **The check**
+  (`LessonCheck`, "blues modules: a lesson that brings a new note has a card before it that shows
+  the note"): in B0 to B3, a lesson step that plays a pitch class no earlier step played needs a
+  card with a keyboard since the last played step whose `mark` holds one of the new notes; it
+  fails with the module, the step and the notes. Writing a blues lesson: put the card first, then
+  the step. How to talk to him about it: chord notes for the left hand, the word "scale" only for
+  the right; no mode names. `CURRICULUM.md` principle 9.
 - **The skills and their tools (2026-11-08):** `.claude/skills/takt-blues` (a new blues track,
   end to end) and `.claude/skills/takt-chart` (anything leveled: charts, steps, ideas, solos,
   mods), each a SKILL.md with `references/` (the sound, the recipe, the surfaces, and Bart's

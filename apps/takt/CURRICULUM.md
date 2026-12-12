@@ -30,6 +30,13 @@ producer-theory writers); the choices below are the ones that fit how Takt alrea
    the left hand's chords to the right hand's scale, and again where the blue note comes in. A
    minor blues (minor chords too: Roosevelt Road) is the other kind, comes later and is labeled.
    The first months are one key, C (module B0, Tutwiler); the other keys follow.
+9. **A new note is shown and named before it is played** (Bart, 2026-12-11, at the C boogie: "you
+   must properly explain this shit ... you have to explain that"). Blues is harder to follow than
+   a child's first piano book: major chords, one note of them lowered, a minor tune on top. So
+   every lesson that brings in a note the player has not played yet opens with a card: the keys,
+   the new note lit, and two or three sentences on what it is and why it is there. Chord notes for
+   the left hand, "scale" only for the right, no mode names. `LessonCheck` refuses a blues module
+   that skips one.
 
 ## Scales (module S: `lesson-S1.json` C major / `lesson-S1m.json` A minor, by the taste setting)
 

@@ -55,6 +55,7 @@
    "skill": "The shuffle's left hand: the root, with the fifth, the sixth and the seventh",
    "goal": "2 clean choruses at 72, then 2 at 96",
    "steps": [
+    "seventh",
     "boogie",
     "boogie-up"
    ],
@@ -99,6 +100,7 @@
    "skill": "B♭, the note between: slide it up into the B",
    "goal": "2 clean choruses at 60",
    "steps": [
+    "bluescale",
     "blue"
    ],
    "theme": {
@@ -567,6 +569,52 @@
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "You have the progression. Now the song."
    }
+  },
+  {
+   "id": "seventh",
+   "kind": "card",
+   "title": "The blues note in the chord",
+   "figure": "keys",
+   "tempo": 96,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Plain major",
+     "line": "E G♯ B · its next note would be D♯",
+     "notes": [
+      52,
+      56,
+      59,
+      63
+     ],
+     "mark": [
+      63
+     ],
+     "sharps": true
+    },
+    {
+     "title": "Blues",
+     "line": "E G♯ B and D · this is E7",
+     "notes": [
+      52,
+      56,
+      59,
+      62
+     ],
+     "mark": [
+      62
+     ],
+     "sharps": true
+    }
+   ],
+   "card": "So far you played three notes of each chord, plain major. A blues chord adds a fourth, one key lower than plain major would have it: on E a D, not a D♯. A gets a G, B gets an A. The boogie walks up to that note and back.",
+   "coach": {
+    "intro": "The lowered seventh: D on E. That note is the blues."
+   },
+   "transpose": 4
   },
   {
    "id": "boogie",
@@ -1271,6 +1319,65 @@
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That's swing. The same notes, a different feel."
    }
+  },
+  {
+   "id": "bluescale",
+   "kind": "card",
+   "title": "One more note",
+   "figure": "keys",
+   "tempo": 96,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "Five notes",
+     "line": "The minor pentatonic",
+     "notes": [
+      64,
+      67,
+      69,
+      71,
+      74
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "title": "Six notes",
+     "line": "The blues scale",
+     "notes": [
+      64,
+      67,
+      69,
+      70,
+      71,
+      74
+     ],
+     "fingers": [
+      1,
+      2,
+      3,
+      4,
+      4,
+      5
+     ],
+     "mark": [
+      70
+     ]
+    }
+   ],
+   "card": "Add one note and it is the blues scale: the B♭, the black key between A and B. It is the sourest note against the chords, so it never stays: lean on it, then slide up to the B. Still a minor scale, still major chords under it.",
+   "coach": {
+    "intro": "The blues scale: the five notes and the B♭."
+   },
+   "transpose": 4
   },
   {
    "id": "blue",
