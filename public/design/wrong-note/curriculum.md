@@ -41,3 +41,30 @@ Filler for fun: simple songs that only use chords you've learned, and jamming ov
 - House chord progressions with smooth voicings
 - Pick up a simple song by ear in an evening
 - Still weak at sight-reading and fast classical technique, which is the trade chosen
+
+## Play screen UI (the first chapters, playing on the MIDI keyboard)
+
+Mockups of all four are at https://ola.cx/design/wrong-note#play
+
+### 1. The chord chart
+- The whole song on one screen, like a page of chord sheets. One box per bar, 4 bars per row, so a 12-bar blues is 3 rows. Example, minor blues in A: Am Am Am Am / Dm Dm Am Am / E7 Dm Am E7.
+- The chart never moves. The current bar lights up.
+- Under each chord name are 4 beat dots that light one by one with the click. When the 4th dot lights, the glow jumps to the next bar, left to right, then down a row.
+- Rhythm marks: 4 separate dots means hit the chord on every beat. 4 dots joined into one long pill means play once and hold the bar.
+- The app listens over MIDI and marks early, on time or late, mostly on beat 1 of each new chord.
+
+### 2. The melody, Ableton style
+- A piano-roll strip. Each melody note is a bar: higher notes sit higher, longer notes are longer bars.
+- Time runs left to right, like an Ableton MIDI clip, under a moving line. Same axes as staff notation, so it warms you up for reading.
+- No falling Guitar Hero notes.
+
+### 3. Both at once
+- From lesson 4: chords in the left hand, melody in the right.
+- The piano-roll strip sits right under the chord rows, and one cursor sweeps across both in time, so you read one moving line.
+- Around month 4 the strip starts swapping to treble-clef staff notation.
+
+### 4. Ghost keyboard and feedback
+- A keyboard at the bottom of the screen.
+- The next key or chord shape glows faintly, a ghost, before it's due.
+- Correct keys flash green, wrong ones red.
+- Ghost keys are training wheels: always on, only when you hesitate, or off for songs you know.

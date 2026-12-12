@@ -1,3 +1,4 @@
+import { ChordChartMock, PianoRollMock, BothMock, GhostKeysMock } from './play-ui'
 import { BackRoomIcon, BackRoomKeys, IndigoIcon, IndigoCloth, ChartIcon, ChartLoop, CHART_BARS } from './art'
 
 type Swatch = { name: string; hex: string }
@@ -128,13 +129,20 @@ const DIRECTIONS: Direction[] = [
   },
 ]
 
+const PLAY = [
+  { title: '1. The chord chart.', Mock: ChordChartMock, text: 'The whole song on one screen, four bars to a row, and it never moves. The bar you are in lights up, and its four dots light one by one with the click; on the fourth, the light jumps to the next bar. Four dots mean hit the chord on every beat, one long bar means play it once and hold. The app hears you over MIDI and marks a chord that came in early or late.' },
+  { title: '2. The melody.', Mock: PianoRollMock, text: 'Like a MIDI clip in Ableton: each note is a bar, higher notes sit higher, longer notes are longer, and time runs left to right under a moving line. The same layout as written music, so reading the staff comes easier later.' },
+  { title: '3. Both at once.', Mock: BothMock, text: 'From lesson 4, chords in the left hand and melody in the right. The melody strip sits right under the chord rows and one line sweeps through both, so you follow one thing. Around month 4 the strip turns into treble-clef notation.' },
+  { title: '4. The keys.', Mock: GhostKeysMock, text: 'A keyboard along the bottom. The next chord glows faintly before it is due; keys you get right turn green, wrong ones red. The glow is training wheels: on, only when you hesitate, or off for songs you know.' },
+]
+
 export default function Page() {
   return (
     <main className="wn">
       <header className="wn-top">
         <h1>Wrong Note</h1>
-        <p>Three directions for the blues piano app. Each has an icon, the top of the landing page on a phone, a palette and its type. I&rsquo;d go with Back Room.</p>
-        <p className="wn-doc">The year-one curriculum: <a href="/design/wrong-note/curriculum.md">curriculum.md</a></p>
+        <p>Three directions for the blues piano app. Each has an icon, the top of the landing page on a phone, a palette and its type. We&rsquo;re going with Back Room.</p>
+        <p className="wn-doc">The year-one curriculum: <a href="/design/wrong-note/curriculum.md">curriculum.md</a>. How the screen looks while you play: <a href="#play">the play screen</a>.</p>
       </header>
 
       {DIRECTIONS.map((d) => (
@@ -169,6 +177,21 @@ export default function Page() {
           </div>
         </section>
       ))}
+
+      <section className="wn-dir pl" id="play">
+        <div className="wn-head">
+          <h2>The play screen</h2>
+          <p className="wn-tagline">What you see in the first chapters while you play the MIDI keyboard, in Back Room&rsquo;s colours.</p>
+        </div>
+        <div className="pl-grid">
+          {PLAY.map((p) => (
+            <figure className="pl-item" key={p.title}>
+              <p.Mock />
+              <figcaption><strong>{p.title}</strong> {p.text}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
     </main>
   )
 }

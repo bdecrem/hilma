@@ -107,3 +107,11 @@
 .ch-tag { margin: 0; font-family: var(--f-tight); font-weight: 650; font-size: 26px; line-height: 1.15; letter-spacing: -0.015em; }
 .ch-sub { margin: 10px 0 0; font-family: var(--f-tight); font-size: 16px; line-height: 1.45; color: #55575e; max-width: 300px; }
 .ch-btn { display: inline-block; margin-top: 24px; padding: 13px 24px; background: #17181c; color: #f4f4f0; font-family: var(--f-tight); font-weight: 600; font-size: 16px; border-radius: 4px; }
+
+/* The play screen: four stills, two by two. */
+.pl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 40px; }
+.pl-item { margin: 0; }
+.pl-svg { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 0 0 1px #262a45; }
+.pl-item figcaption { margin-top: 14px; font-size: 15px; line-height: 1.55; color: #c9cad1; max-width: 560px; }
+.pl-item figcaption strong { color: #fff; font-weight: 600; }
+@media (max-width: 1000px) { .pl-grid { grid-template-columns: 1fr; } }
