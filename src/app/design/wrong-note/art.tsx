@@ -1,0 +1,167 @@
+// The art for the three directions: icons and the drawings in each landing page.
+// Plain SVG, no client code. Every id is prefixed with the direction and a key,
+// so several copies can sit on one page.
+
+/** A hand-drawn loop around a point, the way a teacher circles a bar in blue pencil. */
+export function pencilLoop(cx: number, cy: number, rx: number, ry: number, seed = 1): string {
+  const pts: string[] = []
+  const start = -0.5
+  const end = Math.PI * 2 + 0.45
+  const steps = 46
+  for (let i = 0; i <= steps; i++) {
+    const t = start + ((end - start) * i) / steps
+    const wobble = 1 + 0.045 * Math.sin(t * 3 + seed) + 0.025 * Math.sin(t * 7 + seed * 2)
+    // The pen drifts outward a little on the second pass, so the ends do not meet.
+    const drift = 1 + 0.06 * Math.max(0, (t - Math.PI * 2 + 0.6) / 1.05)
+    const x = cx + Math.cos(t) * rx * wobble * drift
+    const y = cy + Math.sin(t) * ry * wobble * drift - (t > 5.5 ? (t - 5.5) * 2.2 : 0)
+    pts.push(`${i === 0 ? 'M' : 'L'}${x.toFixed(2)} ${y.toFixed(2)}`)
+  }
+  return pts.join(' ')
+}
+
+/* ---------------------------------------------------------------- Back Room */
+
+type KeyRowProps = { width: number; height: number; keyW: number; gap: number; startX: number; feltY: number; count: number; bent: number; angle: number; drop: number; blackH: number; id: string }
+
+// White keys of a keyboard seen from above, black keys on top, one white key knocked out of line.
+function KeyRow(p: KeyRowProps) {
+  // Which gaps carry a black key, starting from C: after C, D, F, G, A.
+  const names = ['C', 'D', 'E', 'F', 'G', 'A', 'B']
+  const hasBlackAfter = (i: number) => ['C', 'D', 'F', 'G', 'A'].includes(names[i % 7])
+  const blackW = p.keyW * 0.56
+  const top = p.feltY + p.height * 0.006
+  const keys = Array.from({ length: p.count }, (_, i) => ({ i, x: p.startX + i * (p.keyW + p.gap) }))
+  const bent = keys[p.bent]
+  const pivotX = bent.x + p.keyW / 2
+  const len = p.height - top + 20
+  const keyRect = (x: number, extra = {}) => <rect x={x} y={top} width={p.keyW} height={len} rx={p.keyW * 0.07} {...extra} />
+  return (
+    <>
+      <defs>
+        <linearGradient id={`${p.id}-ivory`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#a9a497" />
+          <stop offset="0.22" stopColor="#ddd7c8" />
+          <stop offset="1" stopColor="#efe9db" />
+        </linearGradient>
+        <filter id={`${p.id}-glow`} x="-60%" y="-20%" width="220%" height="140%">
+          <feGaussianBlur stdDeviation={p.keyW * 0.16} />
+        </filter>
+      </defs>
+      {keys.filter((k) => k.i !== p.bent).map((k) => <g key={k.i}>{keyRect(k.x, { fill: `url(#${p.id}-ivory)` })}</g>)}
+      <g transform={`translate(0 ${p.drop}) rotate(${p.angle} ${pivotX} ${top})`}>
+        {keyRect(bent.x, { fill: 'none', stroke: '#3f6dff', strokeWidth: p.keyW * 0.16, filter: `url(#${p.id}-glow)`, opacity: 0.95 })}
+        {keyRect(bent.x, { fill: `url(#${p.id}-ivory)`, stroke: '#7d9dff', strokeWidth: p.keyW * 0.025 })}
+      </g>
+      {keys.filter((k) => hasBlackAfter(k.i) && k.i < p.count - 1).map((k) => (
+        <rect key={`b${k.i}`} x={k.x + p.keyW + p.gap / 2 - blackW / 2} y={top - 1} width={blackW} height={p.blackH} rx={blackW * 0.08} fill="#080a14" stroke="#1a1d33" strokeWidth={p.keyW * 0.02} />
+      ))}
+      <rect x="0" y={p.feltY - p.height * 0.004} width={p.width} height={p.height * 0.011} fill="#b8914a" />
+    </>
+  )
+}
+
+export function BackRoomIcon({ size, id }: { size: number; id: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 100 100" role="img" aria-label="Back Room icon">
+      <rect width="100" height="100" fill="#0c0f20" />
+      <KeyRow id={`bri-${id}`} width={100} height={100} keyW={21.5} gap={1.6} startX={-6.5} feltY={30} count={5} bent={2} angle={8} drop={2.5} blackH={40} />
+    </svg>
+  )
+}
+
+export function BackRoomKeys() {
+  return (
+    <svg className="br-keys" viewBox="0 0 390 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <KeyRow id="brh" width={390} height={330} keyW={47} gap={3} startX={-31} feltY={40} count={9} bent={4} angle={6.5} drop={6} blackH={150} />
+    </svg>
+  )
+}
+
+/* ---------------------------------------------------------------- Indigo */
+
+const COTTON = '#ebe9e2'
+
+function DyeFilter({ id, scale, freq }: { id: string; scale: number; freq: number }) {
+  return (
+    <filter id={id} x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency={freq} numOctaves="3" seed="7" result="n" />
+      <feDisplacementMap in="SourceGraphic" in2="n" scale={scale} xChannelSelector="R" yChannelSelector="G" result="d" />
+      <feGaussianBlur in="d" stdDeviation={scale * 0.1} />
+    </filter>
+  )
+}
+
+export function IndigoIcon({ size, id }: { size: number; id: string }) {
+  const f = `ini-${id}`
+  return (
+    <svg width={size} height={size} viewBox="0 0 100 100" role="img" aria-label="Indigo icon">
+      <defs><DyeFilter id={f} scale={4} freq={0.08} /></defs>
+      <rect width="100" height="100" fill="#1d2a5c" />
+      <g fill={COTTON} filter={`url(#${f})`}>
+        <rect x="11" y="-8" width="9" height="116" />
+        <rect x="31" y="-8" width="9" height="116" />
+        <rect x="58" y="-8" width="7" height="77" />
+        <ellipse cx="52.5" cy="71" rx="12.5" ry="9" transform="rotate(-24 52.5 71)" />
+        <rect x="80" y="-8" width="9" height="116" />
+      </g>
+    </svg>
+  )
+}
+
+export function IndigoCloth() {
+  const f = 'inh-dye'
+  return (
+    <svg className="in-cloth" viewBox="0 0 390 470" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+      <defs>
+        <DyeFilter id={f} scale={9} freq={0.035} />
+        <linearGradient id="inh-fade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0.72" stopColor="#fff" />
+          <stop offset="0.95" stopColor="#fff" stopOpacity="0" />
+        </linearGradient>
+        <mask id="inh-mask"><rect width="390" height="470" fill="url(#inh-fade)" /></mask>
+      </defs>
+      <g fill={COTTON} filter={`url(#${f})`}>
+        <g mask="url(#inh-mask)">
+          <rect x="22" y="-20" width="30" height="520" />
+          <rect x="98" y="-20" width="30" height="520" />
+          <rect x="326" y="-20" width="30" height="520" />
+        </g>
+        <rect x="236" y="-20" width="24" height="330" />
+        <ellipse cx="216" cy="318" rx="42" ry="30" transform="rotate(-24 216 318)" />
+      </g>
+    </svg>
+  )
+}
+
+/* ---------------------------------------------------------------- Chart */
+
+const INK = '#17181c'
+const PENCIL = '#2350d8'
+
+export function ChartIcon({ size, id }: { size: number; id: string }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 100 100" role="img" aria-label="Chart icon" data-k={id}>
+      <rect width="100" height="100" fill="#f4f4f0" />
+      {[44, 52, 60, 68, 76].map((y) => <line key={y} x1="0" x2="100" y1={y} y2={y} stroke={INK} strokeWidth="1.1" />)}
+      <text x="15" y="30" fontFamily="var(--f-ch-hand)" fontSize="19" fill={INK}>C7</text>
+      <ellipse cx="34" cy="72" rx="5.4" ry="4" transform="rotate(-22 34 72)" fill={INK} />
+      <line x1="38.9" y1="71" x2="38.9" y2="46" stroke={INK} strokeWidth="1.3" />
+      <ellipse cx="64" cy="56" rx="5.4" ry="4" transform="rotate(-22 64 56)" fill={INK} />
+      <line x1="68.9" y1="55" x2="68.9" y2="30" stroke={INK} strokeWidth="1.3" />
+      <path d={pencilLoop(65, 50, 14, 20, 2)} fill="none" stroke={PENCIL} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
+/** The twelve bars, written the way a bandleader writes them on a chart. */
+export const CHART_BARS = ['C7', 'F7', 'C7', 'C7', 'F7', 'F7', 'C7', 'C7', 'G7', 'F7', 'C7', 'G7']
+
+export function ChartLoop() {
+  // Around bar 9: row 3 sits at y 204..268 of the chart, its first bar at x 22..108.5, so the centre is (65, 236).
+  return (
+    <svg className="ch-loop" viewBox="0 0 390 300" aria-hidden="true">
+      <path d={pencilLoop(64, 236, 48, 38, 5)} fill="none" stroke={PENCIL} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
