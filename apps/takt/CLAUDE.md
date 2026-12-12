@@ -3,6 +3,11 @@
 **Free blues we can ship** (public-domain 1920s records, songs free as compositions, what was
 ruled out, links and measured tempo; researched 2026-12-10): [`FREE-BLUES.md`](FREE-BLUES.md).
 
+**How the blues is explained to a player** (Bart's own explainer, 2026-12-11: the rules that hold
+in every key, then C, F, G; how it goes into the lessons is still open):
+[`BLUES-EXPLAINER.md`](BLUES-EXPLAINER.md). Read it before writing any lesson text about chords,
+scales or keys.
+
 A piano course for grown-ups: the conservatory and the club. Level 1 is the blues. **The spec is
 [`BRIEF.md`](BRIEF.md)** (product principles, design tokens, layouts, the Lesson 1 step table, the
 modules, milestones M0–M4); read it before any change. Started 2026-10-24.
