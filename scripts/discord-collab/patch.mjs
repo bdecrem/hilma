@@ -112,13 +112,33 @@ if (!done) {
   console.log(`already changed: ${file}`)
 }
 
+// --join <channel id> <my user id> <peer bot id>: set this machine up for that channel in one go.
+// The bot token is read from DISCORD_BOT_TOKEN in the environment and saved for the plugin.
+const join_ = process.argv.indexOf('--join')
 const at = process.argv.indexOf('--peer')
-if (at > -1) {
-  const [channel, bot] = process.argv.slice(at + 1)
-  if (!/^\d{17,20}$/.test(channel ?? '') || !/^\d{17,20}$/.test(bot ?? '')) throw new Error('--peer <channel id> <bot user id>')
+const id = v => /^\d{17,20}$/.test(v ?? '')
+if (join_ > -1 || at > -1) {
   const path = join(state, 'access.json')
-  const access = JSON.parse(readFileSync(path, 'utf8'))
-  const group = access.groups?.[channel]
+  mkdirSync(state, { recursive: true, mode: 0o700 })
+  const access = existsSync(path)
+    ? JSON.parse(readFileSync(path, 'utf8'))
+    : { dmPolicy: 'allowlist', allowFrom: [], groups: {}, pending: {} }
+  access.groups ??= {}
+  let channel, bot
+  if (join_ > -1) {
+    let me
+    ;[channel, me, bot] = process.argv.slice(join_ + 1)
+    if (!id(channel) || !id(me) || !id(bot)) throw new Error('--join <channel id> <my user id> <peer bot id>')
+    const token = process.env.DISCORD_BOT_TOKEN
+    if (token) writeFileSync(join(state, '.env'), `DISCORD_BOT_TOKEN=${token}\n`, { mode: 0o600 })
+    else if (!existsSync(join(state, '.env'))) throw new Error('no bot token: set DISCORD_BOT_TOKEN')
+    if (!access.allowFrom.includes(me)) access.allowFrom.push(me)
+    access.groups[channel] ??= { requireMention: true, allowFrom: [me] }
+  } else {
+    ;[channel, bot] = process.argv.slice(at + 1)
+    if (!id(channel) || !id(bot)) throw new Error('--peer <channel id> <bot user id>')
+  }
+  const group = access.groups[channel]
   if (!group) throw new Error(`channel ${channel} is not set up in ${path}; add it with /discord:access first`)
   group.peerBots = [...new Set([...(group.peerBots ?? []), bot])]
   writeFileSync(path, JSON.stringify(access, null, 2) + '\n', { mode: 0o600 })
