@@ -6,7 +6,19 @@ html:has(.wl), body:has(.wl) { background: #0b0d1a; }
 .wl { background: #0b0d1a; color: #ece6d6; font-family: var(--f-br-cond), system-ui, sans-serif; font-weight: 500; }
 
 .wl-hero { position: relative; min-height: 100dvh; overflow: hidden; box-sizing: border-box; padding: calc(env(safe-area-inset-top) + 32px) clamp(24px, 6vw, 96px) max(240px, 42dvh); }
-.wl-mark { display: block; max-width: 1240px; margin: 0 auto; font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.32em; color: #c9a45c; }
+.wl-top { position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 32px; }
+.wl-mark { display: block; font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.32em; color: #c9a45c; }
+/* Beside the name: what to do with the keyboard, then what is playing and the way to stop it (play.tsx). */
+.wl-now { margin: 0; display: flex; align-items: baseline; gap: 14px; font-size: 16px; letter-spacing: 0.02em; color: #8c90a8; }
+.wl-now span { animation: wl-now-in 260ms ease-out both; }
+.wl-now .wl-now-out { animation: wl-now-out 200ms ease-in both; }
+@keyframes wl-now-in { from { opacity: 0; } }
+@keyframes wl-now-out { to { opacity: 0; } }
+.wl-stop { appearance: none; background: none; border: 0; border-bottom: 1.5px solid #c9a45c; padding: 0 0 1px; margin: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em; color: #c9a45c; }
+.wl-stop:hover { color: #ece6d6; border-color: #ece6d6; }
+.wl-press { position: absolute; left: 0; bottom: 0; z-index: 2; width: 100%; height: max(220px, 40dvh); margin: 0; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.wl-press:focus-visible, .wl-stop:focus-visible { outline: 2px solid #c9a45c; outline-offset: -4px; }
+.wl-stop:focus-visible { outline-offset: 4px; }
 .wl-hero-text { position: relative; z-index: 1; max-width: 1240px; margin: clamp(56px, 12vh, 140px) auto 0; }
 .wl h1 { margin: 0; font-family: var(--f-br-fell); font-style: italic; font-weight: 400; font-size: clamp(44px, 6vw, 84px); line-height: 1.04; letter-spacing: -0.01em; max-width: 16ch; }
 .wl-sub { margin: 24px 0 0; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.35; color: #8c90a8; max-width: 30ch; }

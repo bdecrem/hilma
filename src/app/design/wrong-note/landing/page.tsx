@@ -1,5 +1,6 @@
 import { KeyRow } from '../art'
 import { GrittyKeys, InkFilter } from './gritty'
+import { PlayBar } from './play'
 import './landing.css'
 
 // The keyboard across the bottom of the first screen, drawn 1440 × 420 and cropped from the sides on narrower screens.
@@ -23,7 +24,10 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
   return (
     <main className={`wl${look}`}>
       <section className="wl-hero">
-        <span className="wl-mark">Wrong Note</span>
+        <div className="wl-top">
+          <span className="wl-mark">Wrong Note</span>
+          {gritty && <PlayBar />}
+        </div>
         <div className="wl-hero-text">
           {gritty && <InkFilter />}
           <h1>{tipped ? <>You&rsquo;re already playing the <span className="wl-word">wr<span className="wl-tip">o</span>ng</span> notes.</> : gritty ? <>You&rsquo;re already playing the <span className="wl-word"><span className="wl-nudge">w</span>rong</span> notes.</> : <>You&rsquo;re already playing the wrong notes.</>}</h1>
@@ -31,6 +35,8 @@ export default async function Landing({ searchParams }: { searchParams: Promise<
           <a className="wl-btn" href="#beta">Get the beta</a>
         </div>
         {gritty ? <GrittyKeys /> : <WideKeys />}
+        {/* The whole keyboard is one control: play.tsx plays the wrong note, then the record. */}
+        {gritty && <button type="button" id="wl-press" className="wl-press" aria-label="Play the piano" />}
       </section>
 
       <section className="wl-one" id="beta">

@@ -1,6 +1,8 @@
 // The Back Room keyboard after forty years in a bar, for ?alt=6.
 // Same geometry as the clean one (WideKeys in page.tsx): 1440 × 420, keys 70 wide with a 4 gap, starting on G at x -166,
 // the felt at y 44, black keys 236 long, E flat (after white key 11, a D) knocked out of line and lit blue.
+// The keys can be played: play.tsx finds each by data-k (w0..w21 the white keys from G2, b<i> the black key after white key i)
+// and what lies on a key by data-on. Key 10, the one taped C, is middle C, so the bent key is the E flat above it.
 // Wear lives in the objects: every ivory its own yellow, grime in the gaps, a chipped key top showing the wood,
 // a key that sticks low, a cigarette burn, and a beginner's masking tape on C, F and G.
 
@@ -101,6 +103,15 @@ export function GrittyKeys() {
           <stop offset="0" stopColor="#0a0c18" />
           <stop offset="1" stopColor="#1a1f3d" />
         </linearGradient>
+        <linearGradient id="gk-sunk" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#0b0d1a" stopOpacity="0.62" />
+          <stop offset="1" stopColor="#0b0d1a" stopOpacity="0" />
+        </linearGradient>
+        <linearGradient id="gk-lit" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#2a4fd0" stopOpacity="0.68" />
+          <stop offset="0.6" stopColor="#3f6dff" stopOpacity="0.56" />
+          <stop offset="1" stopColor="#6f93ff" stopOpacity="0.62" />
+        </linearGradient>
         <linearGradient id="gk-tape" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#e6dcb6" />
           <stop offset="1" stopColor="#dccfa2" />
@@ -125,10 +136,13 @@ export function GrittyKeys() {
 
       {/* White keys, each its own yellow; the sticky one sits low, so the felt's shadow runs further down it. */}
       {Array.from({ length: COUNT }, (_, i) => (
-        <g key={i}>
+        <g key={i} data-k={`w${i}`}>
           <rect x={keyX(i)} y={top + (i === STICKY ? 3 : 0)} width={KEY_W} height={len} rx={KEY_W * 0.07} fill={`url(#gk-iv-${i})`} />
           {/* Dirt worked into the edges, where fingers push it. */}
           <rect x={keyX(i) + 0.75} y={top} width={KEY_W - 1.5} height={len} rx={KEY_W * 0.07} fill="none" stroke="#5a4320" strokeOpacity={0.1 + r() * 0.08} strokeWidth="1.2" />
+          {/* Played (play.tsx): the key sinks, so the rail's shadow runs further down it, and it takes the blue light. */}
+          <rect className="wl-k-shade" x={keyX(i)} y={top} width={KEY_W} height={len * 0.42} fill="url(#gk-sunk)" opacity="0" />
+          <rect className="wl-k-light" x={keyX(i)} y={top} width={KEY_W} height={len} rx={KEY_W * 0.07} fill="url(#gk-lit)" opacity="0" />
         </g>
       ))}
 
@@ -136,35 +150,45 @@ export function GrittyKeys() {
       <rect x="0" y={top} width={W} height={H - top} filter="url(#gk-grime)" clipPath="url(#gk-whites)" opacity="0.07" />
 
       {/* The chipped key: a small piece of the ivory veneer gone from a front corner, the wood under it. */}
-      <g>
+      <g data-on={`w${CHIPPED}`}>
         <polygon points={`${keyX(CHIPPED) + 70},${396} ${keyX(CHIPPED) + 61},${399} ${keyX(CHIPPED) + 57},${408} ${keyX(CHIPPED) + 60},${420} ${keyX(CHIPPED) + 70},${420}`} fill="#b48a55" />
         <polyline points={`${keyX(CHIPPED) + 70},${396} ${keyX(CHIPPED) + 61},${399} ${keyX(CHIPPED) + 57},${408} ${keyX(CHIPPED) + 60},${420}`} fill="none" stroke="#6e4d26" strokeWidth="1" strokeOpacity="0.5" />
       </g>
 
       {/* A cigarette left on the key slip, long ago. */}
-      <ellipse cx={keyX(BURNT) + 50} cy="396" rx="17" ry="6" opacity="0.6" transform={`rotate(-8 ${keyX(BURNT) + 50} 396)`} fill="url(#gk-burn)" />
+      <g data-on={`w${BURNT}`}>
+        <ellipse cx={keyX(BURNT) + 50} cy="396" rx="17" ry="6" opacity="0.6" transform={`rotate(-8 ${keyX(BURNT) + 50} 396)`} fill="url(#gk-burn)" />
+      </g>
 
       {/* Black keys, the matte worn through at the front where they get played. */}
       {Array.from({ length: COUNT }, (_, i) => i).filter((i) => hasBlackAfter(i) && i < COUNT - 1 && i !== BENT).map((i) => {
         const x = blackX(i)
         return (
-          <g key={`b${i}`}>
+          <g key={`b${i}`} data-k={`b${i}`}>
+            <rect className="wl-k-glow" x={x} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="none" stroke="#3f6dff" strokeWidth={blackW * 0.3} filter="url(#gk-glow)" opacity="0" />
             <rect x={x} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#080a14" stroke="#1a1d33" strokeWidth={KEY_W * 0.02} />
             <rect x={x + 3} y={top + BLACK_H - 34} width={blackW - 6} height={26} rx="3" fill="#2a2d44" opacity={0.1 + r() * 0.08} />
+            <rect className="wl-k-light" x={x} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} opacity="0" />
           </g>
         )
       })}
 
       {/* Where E flat sat, and E flat itself, knocked out and lit. */}
       <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#05060c" opacity="0.55" />
-      <g transform={`translate(0 24) rotate(11 ${pivotX} ${top})`}>
-        <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="none" stroke="#3f6dff" strokeWidth={blackW * 0.3} filter="url(#gk-glow)" opacity="0.95" />
-        <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} />
+      {/* Two groups: the outer one is where the key lies (out of line, or home while the record plays), the inner one is the key being played. */}
+      <g data-bent="" style={{ transformBox: 'view-box', transformOrigin: `${pivotX}px ${top}px`, transform: 'translate(0px, 24px) rotate(11deg)' }}>
+        <g data-k={`b${BENT}`}>
+          <rect className="wl-k-glow" x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="none" stroke="#3f6dff" strokeWidth={blackW * 0.3} filter="url(#gk-glow)" style={{ opacity: 0.95 }} />
+          <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#080a14" stroke="#1a1d33" strokeWidth={KEY_W * 0.02} />
+          <rect className="wl-k-light" x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} style={{ opacity: 1 }} />
+        </g>
       </g>
 
       {/* Tape, put on by a beginner. */}
       {Object.entries(TAPED).map(([k, t]) => (
-        <Tape key={k} id="gk" cx={keyX(Number(k)) + KEY_W / 2} cy={t.y} rot={t.rot} label={t.label} peel={t.peel} />
+        <g key={k} data-on={`w${k}`}>
+          <Tape id="gk" cx={keyX(Number(k)) + KEY_W / 2} cy={t.y} rot={t.rot} label={t.label} peel={t.peel} />
+        </g>
       ))}
 
       {/* The felt rail, brass gone dull and uneven. */}
