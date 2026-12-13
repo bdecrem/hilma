@@ -31,6 +31,8 @@
 		<string>BarlowCondensed-Bold.ttf</string>
 		<string>IMFeENrm28P.ttf</string>
 		<string>IMFeENit28P.ttf</string>
+		<string>Anton-Regular.ttf</string>
+		<string>AlfaSlabOne-Regular.ttf</string>
 	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>

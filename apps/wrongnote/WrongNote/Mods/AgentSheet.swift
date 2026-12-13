@@ -545,7 +545,7 @@ struct ModCard: View {
         let shape = RoundedRectangle(cornerRadius: Radius.card)
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .top, spacing: 14) {
-                SongArt(kind: mod.meta.art)
+                SongCover(song: mod)
                     .frame(width: compact ? 56 : 72, height: compact ? 56 : 72)
                 VStack(alignment: .leading, spacing: 4) {
                     Text(mod.meta.title)

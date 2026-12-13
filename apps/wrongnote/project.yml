@@ -38,6 +38,9 @@ targets:
           - BarlowCondensed-Bold.ttf
           - IMFeENrm28P.ttf
           - IMFeENit28P.ttf
+          # Wood type for the song covers (SongCover.swift): a condensed gothic and an Antique slab.
+          - Anton-Regular.ttf
+          - AlfaSlabOne-Regular.ttf
         UILaunchScreen:
           UIColorName: LaunchBackground
         UISupportedInterfaceOrientations:

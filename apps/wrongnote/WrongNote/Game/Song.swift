@@ -59,7 +59,7 @@ struct Song {
         let tempo: Int
         /// "blues" or "electronic" when the file says so; else read from the style (`genre`).
         var genre: String? = nil
-        /// The cover's glyph (`SongArt`).
+        /// The song's family, the key to its cover (`SongCover.swift`: the bill, its stock and its cut).
         let art: String
         let line: String
         /// The disc a record song was cut on: the card draws it and names it.

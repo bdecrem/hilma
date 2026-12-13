@@ -22,6 +22,7 @@ struct WrongNoteApp: App {
         _app = State(initialValue: AppModel(player: Self.makePlayer(progress: progress), progress: progress, account: account, mods: mods, chat: chat))
         #if DEBUG
         DebugHooks.cardShotsIfRequested(_app.wrappedValue)
+        DebugHooks.offscreenShotIfRequested(_app.wrappedValue)
         if !UserDefaults.standard.bool(forKey: "Offline") {
             account.start()
         }
@@ -146,6 +147,12 @@ struct RootView: View {
                 MapScreen(app: app)
             case .stage:
                 StageScreen(app: app)
+            case .covers:
+                #if DEBUG
+                CoverSheet(app: app)
+                #else
+                StageScreen(app: app)
+                #endif
             case .game:
                 LiveGameScreen(app: app, player: player)
             case .module:
@@ -226,7 +233,7 @@ struct RootView: View {
     /// you paused stays paused.
     private func syncMenuMusic(toggled: Bool = false) {
         switch app.route {
-        case .lessons, .map, .module, .earModule, .readingModule, .settings, .stage:
+        case .lessons, .map, .module, .earModule, .readingModule, .settings, .stage, .covers:
             if !menuMusic && player.playing { player.togglePlay() }
             if menuMusic && toggled && !player.playing { player.togglePlay() }
         case .lesson:

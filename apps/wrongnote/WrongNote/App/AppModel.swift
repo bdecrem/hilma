@@ -4,6 +4,8 @@ import SwiftUI
 /// already playing); only the lesson screen scores what you play.
 enum Route: Equatable {
     case lessons, map, module, earModule, readingModule, lesson, result, settings, calibrate, quiz, earGame, stage, game
+    /// DEBUG: every song's cover on one sheet (`-Route covers`, `SongCover.swift`).
+    case covers
 }
 
 /// The app's screens and what they share: the player (band, monitor, lesson), the progress
@@ -526,6 +528,7 @@ final class AppModel {
                     if let p = d.string(forKey: "Part").flatMap(Song.PartKey.init(rawValue:)) { pick(song: song, part: p) }
                     if let dd = d.string(forKey: "Difficulty").flatMap(GameEngine.Difficulty.init(rawValue:)) { pick(song: song, difficulty: dd) }
                 }
+            case "covers": route = .covers
             case "game": break  // below
             case "eargame": break  // below
             case "quiz": break  // below, once everything is set

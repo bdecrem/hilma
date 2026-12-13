@@ -116,6 +116,37 @@ enum DebugHooks {
         }
     }
 
+    /// `-OffscreenShot <name.png> -Route stage|covers [-ShotSize 1148x1113]`: that screen drawn
+    /// offscreen at the window's size with the room's wear over it, at 2x, into the app's own
+    /// temporary folder (the sandbox writes nowhere else; `scripts/shot.sh` with OFFSCREEN=1
+    /// fetches it), then the app quits. ImageRenderer needs no window, so it works with the
+    /// screen locked.
+    @MainActor static func offscreenShotIfRequested(_ app: AppModel) {
+        guard let name = UserDefaults.standard.string(forKey: "OffscreenShot") else { return }
+        let file = (NSTemporaryDirectory() as NSString).appendingPathComponent(name)
+        let dims = (UserDefaults.standard.string(forKey: "ShotSize") ?? "1148x1113").split(separator: "x").compactMap { Double($0) }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+            let screen = Group {
+                switch app.route {
+                case .covers: CoverSheet(app: app)
+                default: StageScreen(app: app)
+                }
+            }
+                .frame(width: dims[0], height: dims[1], alignment: .top)
+                .clipped()
+                .overlay(Grain())
+                .background(Palette.ground)
+                .environment(\.horizontalSizeClass, .regular)
+                .environment(\.colorScheme, .dark)
+                .environment(\.offscreen, true)
+            let renderer = ImageRenderer(content: screen)
+            renderer.scale = 2
+            guard let png = renderer.uiImage?.pngData() else { fatalError("offscreen shot did not render") }
+            try? png.write(to: URL(fileURLWithPath: file))
+            exit(0)
+        }
+    }
+
     /// `-LaunchSoundCheck 1`: every launch set's six cues load from the bundle; prints their
     /// lengths and exits.
     @MainActor static func launchSoundCheckIfRequested(_ audio: AudioEngine) {

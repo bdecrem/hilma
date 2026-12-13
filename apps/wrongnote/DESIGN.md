@@ -84,6 +84,51 @@ only), read from `apps/takt/Takt/Design/`, on Wrong Note's own screens:
 The other three looks are as they were; `Skin.typeface`, `Skin.rails`, `Radius` and the optional
 key colors in `Skin.Colors` are where a look differs beyond its colors.
 
+## Song covers (`Menu/SongCover.swift`, since 2026-12-12)
+
+Bart: "make them feel much more like old school blues". Each song family's cover is a small
+letterpress handbill, the kind a job printer ran off for a Saturday dance and somebody nailed to a
+juke joint wall: one sheet of aged colored stock, one black ink, wood type (Anton, a condensed
+gothic, and Alfa Slab One), and a printer's cut, a one-ink woodcut of a place or an object. It is
+printed imperfectly (the form a hair off square, starved ink, salt, a mottled sheet darker at the
+edges), seeded from the song's name, and heavier in the worn looks. A version (Short, Groove, Chords,
+Boogie, II) is its family's bill with a strip of bone stock pasted across the foot; a mod's strip
+says "MOD 01", or "SHORT · MOD 01" when the base is a version and it still sets at 72 pt. The two
+record songs keep their 78s.
+
+Each family has its own stock and one layout from a small set: the cut over the title, under it or
+between two lines; the title in gothic or slab, plain or reversed out of a black band; and at most a
+rule, a star between rules, or a small italic line (Fell, dropped at 72 pt and under a strip).
+
+| Family (`meta.art`) | Song | Stock | Layout | Cut |
+|---|---|---|---|---|
+| river | Slow Burn | brick `#8E4A36` | cut, gothic, small line | the river at night, the moon left as stock |
+| el | Lake Street | mustard `#A5843A` | gothic, cut | the elevated trestle and a train |
+| lantern | Blue Lantern | green slate `#6F7F7E` | slab, cut, gothic | a lit brakeman's lantern in the night |
+| rails | Tutwiler | kraft `#9A7F5E` | gothic in a band, cut | rails to a depot and a water tower |
+| road | Roosevelt Road | blue grey `#6C7884` | cut, rule, slab in two lines | a street lamp, trolley wires, a row of shops |
+| stoptime | Maxwell Street | newsprint grey `#8B867A` | slab in two lines, star, cut | an awning and a pushcart |
+| crossroads | Dockery | olive `#7B7746` | cut, gothic in a band | a dirt crossroads, a signpost, cotton |
+| triplets | Friars Point | dusty rose `#9A6762` | cut, star, gothic, small line | a sternwheeler at the landing |
+| amp | Halsted | bottle green `#66785A` | slab, rule, cut, small line | a small tube amp |
+| duo | McLemore | manila `#B09C73` | star, gothic, cut | an upright piano, a guitar against it |
+| boots | Pearl Street | saddle `#8C6744` | slab in two lines, cut, small line | a pair of boots |
+| boogie | Boogie Shoes | faded orange `#AC6A3C` | gothic, cut, gothic | a pair of two-tone shoes |
+
+A new family gets a cover in three steps. Add its picture to `CUTS` in `scripts/covers.mjs` (the
+house style is in the script; a scene fills the frame, an object stands on the paper with
+`trim: true`), run `(set -a; source ../../.env.local; set +a; node scripts/covers.mjs <family>)`
+from this folder (it keeps the raw picture in `branding/covers/` and writes the mask to
+`Assets.xcassets/Covers/cut-<family>`; `--mask` remakes masks without the API). Then add a bill to
+`CoverBill.bills`. A family without a bill prints its title on warm grey with no cut. Look with
+`-Route covers` (every song at 192, 96 and 72 pt, two sample mods at the end), or headless with
+`OFFSCREEN=1 FULL=1 scripts/shot.sh covers-all-juke -Route covers -skin juke -ShotSize 1148x2090`.
+
+Ruled out: people and faces (the race-record ads of the period drew caricatures), text in the
+picture, sunburst rays, neon, flames, vintage badges, distressed-stamp clip art, the craft-beer
+look, and fine grey line work, which dies at 72 pt. The river, the lantern, the road, the market and
+the steamboat were each made a second time as bolder shapes for that reason.
+
 ## The icon
 
 `branding/icon.py` writes the Back Room icon from the page's own geometry (`art.tsx`,

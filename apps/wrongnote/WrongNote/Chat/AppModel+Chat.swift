@@ -55,6 +55,7 @@ extension AppModel {
             return "\(player.content.module.title) · \(player.currentStep.title)\(level)"
         case .lessons: return "Learn"
         case .stage: return "Stage"
+        case .covers: return "Covers"
         case .map: return chatLevel.map { "Map · Level \($0.n), \($0.title)" } ?? "Map"
         case .module: return module(currentModule).module.title
         case .earModule: return LessonEntry.ear.title

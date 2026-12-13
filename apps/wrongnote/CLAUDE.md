@@ -20,6 +20,9 @@ Launch args that open a screen (Takt's debug hooks, all still there):
 `-Route lessons|stage|map`, `-Module W1` (a lesson's page), `-Module W4 -Route lesson -Step 2 -Autoplay perfect -TestBegin 1`
 (a step, played), `-Route game -Song song-slow-burn -Part melody -Difficulty medium -Autoplay sloppy`
 (a song, played), `-Offline 1` (no account calls).
+`-Route covers` shows every song's cover at 192, 96 and 72 pt (debug builds; `DESIGN.md`, "Song covers").
+`OFFSCREEN=1 scripts/shot.sh <name> -Route stage|covers [-ShotSize WxH]` has the app draw the screen
+itself and quit, which works while the Mac is locked (`FULL=1` keeps the 2x picture).
 
 Bundle `com.bartdecrem.WrongNote`, version 0.1 (1). The samples are Takt's, by reference
 (`../takt/Takt/Sounds` in `project.yml`), not copied.
