@@ -46,6 +46,7 @@ apps/*/*/Secrets.swift
 # Python virtualenvs under scripts/
 scripts/*/.venv/
 scripts/*/__pycache__/
+.claude/hooks/__pycache__/
 
 # Supabase CLI local state (migrations/ and config.toml are checked in; the
 # rest is ephemeral)
