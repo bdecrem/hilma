@@ -8,17 +8,15 @@ import { handSvg, type HandOptions } from '../../src/lib/wrongnote/hand.ts'
 
 const outs = ['public/design/wrong-note/hand', 'apps/wrongnote/branding/hand']
 const files: [string, HandOptions][] = []
-for (const style of ['ink', 'woodcut'] as const) {
-  for (const right of [true, false]) {
-    const h = right ? 'right' : 'left'
-    files.push([`${style}-${h}-rest.svg`, { style, right }])
-    files.push([`${style}-${h}-rest-small.svg`, { style, right, small: true }])
-    for (const f of [1, 2, 3, 4, 5]) {
-      files.push([`${style}-${h}-${f}-down.svg`, { style, right, down: f }])
-      files.push([`${style}-${h}-${f}-next.svg`, { style, right, next: f }])
-    }
-    files.push([`${style}-${h}-thumb-tucked.svg`, { style, right, tuck: true, down: 1 }])
+for (const right of [true, false]) {
+  const h = right ? 'right' : 'left'
+  files.push([`${h}-rest.svg`, { right }])
+  files.push([`${h}-rest-small.svg`, { right, small: true }])
+  for (const f of [1, 2, 3, 4, 5]) {
+    files.push([`${h}-${f}-down.svg`, { right, down: f }])
+    files.push([`${h}-${f}-next.svg`, { right, next: f }])
   }
+  files.push([`${h}-thumb-tucked.svg`, { right, tuck: true, down: 1 }])
 }
 for (const dir of outs) {
   rmSync(dir, { recursive: true, force: true })

@@ -116,11 +116,7 @@
 .pl-item figcaption strong { color: #fff; font-weight: 600; }
 @media (max-width: 1000px) { .pl-grid { grid-template-columns: 1fr; } }
 
-.hd-style { margin-top: 32px; }
-.hd-style + .hd-style { margin-top: 56px; }
-.hd-style-name { font-size: 16px; color: #c9cad1; margin: 0 0 20px; max-width: 640px; }
-.hd-style-name strong { color: #fff; font-weight: 600; }
-.hd-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px 24px; }
+.hd-grid { margin-top: 32px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px 24px; }
 .hd-item { margin: 0; }
 .hd-svg svg { display: block; width: 100%; height: auto; }
 .hd-item .hd-svg { background: #0A0B11; border-radius: 14px; box-shadow: 0 0 0 1px #262a45; }
