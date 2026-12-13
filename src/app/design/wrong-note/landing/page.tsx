@@ -15,7 +15,8 @@ function WideKeys() {
 }
 
 export default async function Landing({ searchParams }: { searchParams: Promise<{ alt?: string }> }) {
-  const { alt } = await searchParams
+  // alt 7 (the gritty look, tipped) is the landing page, at wrongnote.xyz; the other looks stay behind ?alt=1 to 6.
+  const { alt = '7' } = await searchParams
   const gritty = alt === '6' || alt === '7'
   const tipped = alt === '7'
   const look = alt === '1' || alt === '2' || alt === '3' || alt === '4' || alt === '5' || alt === '6' || alt === '7' ? ` wl-alt${alt}` : ''

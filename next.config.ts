@@ -211,6 +211,17 @@ const nextConfig: NextConfig = {
           has: [{ type: 'host', value: 'www.casbs.quest' }],
           destination: '/semibart',
         },
+        // wrongnote.xyz root → the Wrong Note landing page (alt 7 is its default look)
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'wrongnote.xyz' }],
+          destination: '/design/wrong-note/landing',
+        },
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'www.wrongnote.xyz' }],
+          destination: '/design/wrong-note/landing',
+        },
         // takt.pizza root → /takt (the Takt landing page)
         {
           source: '/',
