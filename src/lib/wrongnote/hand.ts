@@ -74,22 +74,25 @@ function curve(pts: P[], closed = false): string {
 
 // ---------- the drawing ----------
 
-// A finger: where it leaves the hand (base), where its tip is, how wide it is, how it bows.
+// A finger: where it leaves the hand (base), where its tip is, its half width at the base (w) and
+// at the tip (t), and how it bows. Proportions from a real hand seen from above: the middle finger
+// about as long as the palm, index and ring a little shorter, the little finger about two thirds,
+// fingers close together at the base, the tips on a soft arc.
 type Finger = { base: P; tip: P; w: number; t: number; bow: number }
 const FINGERS: Record<number, Finger> = {
-  2: { base: [101, 126], tip: [96, 30], w: 13.2, t: 8.4, bow: 3.2 },
-  3: { base: [135, 118], tip: [134, 8], w: 13.8, t: 8.8, bow: 1.2 },
-  4: { base: [168, 122], tip: [171, 22], w: 13, t: 8.2, bow: -1.8 },
-  5: { base: [198, 136], tip: [205, 62], w: 11.2, t: 7.1, bow: -3 },
+  2: { base: [108, 113], tip: [98, 33], w: 10.4, t: 7.6, bow: 1.6 },
+  3: { base: [132, 107], tip: [133, 14], w: 10.8, t: 7.9, bow: 0.6 },
+  4: { base: [156, 111], tip: [165, 27], w: 10.2, t: 7.5, bow: -1 },
+  5: { base: [178, 121], tip: [195, 61], w: 8.6, t: 6.5, bow: -1.8 },
 }
-export const THUMB_REST = -42
-export const THUMB_TUCK = 58
-const THUMB_PIVOT: P = [86, 166]
-const THUMB_LEN = 88
+export const THUMB_REST = -31
+export const THUMB_TUCK = 40
+const THUMB_PIVOT: P = [97, 170]
+const THUMB_LEN = 74
 function thumb(angle: number): Finger {
   const a = (angle * Math.PI) / 180
   const dir: P = [Math.sin(a), -Math.cos(a)]
-  return { base: THUMB_PIVOT, tip: add(THUMB_PIVOT, mul(dir, THUMB_LEN)), w: 16.5, t: 9.6, bow: angle < 0 ? -2 : 2 }
+  return { base: THUMB_PIVOT, tip: add(THUMB_PIVOT, mul(dir, THUMB_LEN)), w: 13.5, t: 8.6, bow: angle < 0 ? -3 : 3 }
 }
 
 // The finger's outline from the hand, up its left side, round the tip, down its right side.
@@ -99,44 +102,45 @@ function fingerSides(f: Finger, from = 0): { left: P[]; tip: P[]; right: P[]; ax
   const n: P = [-d[1], d[0]] // to the right of the finger
   const L = Math.hypot(f.tip[0] - f.base[0], f.tip[1] - f.base[1])
   const axis = (s: number): P => add(add(f.base, mul(d, s * L)), mul(n, f.bow * Math.sin(Math.PI * s)))
-  // Half width: tapers gently, the pad rounds off the end.
-  const half = (s: number) => f.t + (f.w - f.t) * Math.pow(1 - s, 1.25)
-  const sh = 1 - (f.t * 1.22) / L // where the round tip starts
-  const ss = [from, from + (sh - from) * 0.35, from + (sh - from) * 0.72, sh]
+  // Half width: tapers gently, with the faintest swell at the middle knuckle.
+  const half = (s: number) => f.t + (f.w - f.t) * (1 - s) + 0.55 * Math.exp(-(((s - 0.5) / 0.12) ** 2))
+  const sh = 1 - (f.t * 1.15) / L // where the round tip starts
+  const ss = [from, from + (sh - from) * 0.25, from + (sh - from) * 0.5, from + (sh - from) * 0.78, sh]
   const left = ss.map((s) => sub(axis(s), mul(n, half(s))))
   const right = ss.map((s) => add(axis(s), mul(n, half(s)))).reverse()
   const r = half(sh)
   const c = axis(sh)
   const tip: P[] = [-60, -30, 0, 30, 60].map((deg) => {
     const a = (deg * Math.PI) / 180
-    return add(c, add(mul(n, r * Math.sin(a)), mul(d, r * 1.22 * Math.cos(a))))
+    return add(c, add(mul(n, r * Math.sin(a)), mul(d, r * 1.15 * Math.cos(a))))
   })
   return { left, tip, right, axis, n, d }
 }
 
 // The whole outline, from the wrist on the thumb side round to the wrist on the little-finger side.
 function handOutline(tucked: boolean): P[] {
-  const pts: P[] = [[70, 210]]
+  const pts: P[] = [[106, 212]]
   if (!tucked) {
     const t = fingerSides(thumb(THUMB_REST))
-    pts.push([71, 184], ...t.left.slice(1), ...t.tip, ...t.right.slice(0, 3))
-    pts.push([89, 151], [92, 152.5], [93.5, 148]) // the web between thumb and index
+    // The thumb grows out of the fleshy base of the palm, low on the thumb side.
+    pts.push([90, 192], ...t.left.slice(2), ...t.tip, ...t.right.slice(0, 3))
+    pts.push([98, 136]) // the web between thumb and index
   } else {
-    pts.push([74, 174], [84, 146])
+    pts.push([96, 186], [94, 152])
   }
   const order = [2, 3, 4, 5]
   order.forEach((f, i) => {
     const s = fingerSides(FINGERS[f])
-    pts.push(...(f === 2 && !tucked ? s.left.slice(1) : s.left), ...s.tip, ...s.right)
+    pts.push(...s.left, ...s.tip, ...s.right)
     if (i < order.length - 1) {
       const a = s.right[s.right.length - 1]
       const b = fingerSides(FINGERS[order[i + 1]]).left[0]
       // the web between two fingers: a small round U
-      const m: P = [(a[0] + b[0]) / 2, Math.max(a[1], b[1]) + 4]
-      pts.push([m[0] - 2.6, m[1] - 1.4], m, [m[0] + 2.6, m[1] - 1.4])
+      const m: P = [(a[0] + b[0]) / 2, Math.max(a[1], b[1]) + 3.5]
+      pts.push([m[0] - 1.8, m[1] - 1.2], m, [m[0] + 1.8, m[1] - 1.2])
     }
   })
-  pts.push([209, 164], [206, 210])
+  pts.push([188, 146], [186, 178], [178, 212])
   return pts
 }
 
@@ -193,10 +197,10 @@ export function handSvg(o: HandOptions = {}): string {
   }
 
   // Numbers, upright, on each finger.
-  const size = small ? 21 : 16
+  const size = small ? 19 : 14
   for (const f of [1, 2, 3, 4, 5]) {
     const fr = fingerSides(finger(f))
-    const at = mir(fr.axis(f === 1 ? (tucked ? 0.62 : 0.55) : 0.4))
+    const at = mir(fr.axis(f === 1 ? (tucked ? 0.66 : 0.58) : 0.42))
     const col = on.has(f) ? (f === 1 && tucked ? C.signal : C.ground) : next === f ? C.cue : C.muted
     out.push(digit(f, at, size, col))
   }

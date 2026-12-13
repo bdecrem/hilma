@@ -140,9 +140,13 @@ the steamboat were each made a second time as bolder shapes for that reason.
 Bart called the old Hand picker (Kontur, Linie, Skizze, Automat, Greif, Schaltplan, Bauhaus in
 `Lesson/Hands.swift`) terrible. A brush-ink and a woodcut hand followed and he turned both down
 ("those give me the ick ... they should be gracious piano fingers in simple smooth curves"). What
-stands is `src/lib/wrongnote/hand.ts` (`handSvg`): one smooth cream line round long, gently tapered
-fingers, no nails, folds or texture, the curve passing through a few points per finger. Same 240 by
-200 box and thumb pivot as `Hands.swift`. A finger down is filled brass (`signal`), the next one is
+stands is `src/lib/wrongnote/hand.ts` (`handSvg`): one smooth cream line, no nails, folds or texture,
+the curve passing through a few points per finger. Its first version had long, even fingers and he
+said it had "alien vibes", so it is drawn to a real hand's proportions: a wide palm, the middle
+finger about as long as the palm, the little finger about two thirds of it, fingers of slightly
+different widths close together at the base, tips on a soft arc, a faint swell at the middle
+knuckle, and a shorter thumb growing from the low, fleshy side of the palm. Same 240 by 200 box as
+`Hands.swift`, but the thumb pivot moved to (97,170), resting at -31° and tucked at +40°. A finger down is filled brass (`signal`), the next one is
 outlined blue (`cue`), a tucked thumb is a dashed thumb under the palm, the left hand is the right one
 mirrored with upright numbers, and `small` thickens the line for 64 to 120 px.
 `scripts/wrongnote/hand-export.ts` writes the 26 files to `branding/hand/` and
