@@ -1,4 +1,5 @@
 import { ChordChartMock, PianoRollMock, BothMock, GhostKeysMock } from './play-ui'
+import { handSvg, type HandOptions } from '@/lib/wrongnote/hand'
 import { BackRoomIcon, BackRoomKeys, IndigoIcon, IndigoCloth, ChartIcon, ChartLoop, CHART_BARS } from './art'
 
 type Swatch = { name: string; hex: string }
@@ -136,13 +137,30 @@ const PLAY = [
   { title: '4. The keys.', Mock: GhostKeysMock, text: 'A keyboard along the bottom. The next chord glows faintly before it is due; keys you get right turn green, wrong ones red. The glow is training wheels: on, only when you hesitate, or off for songs you know.' },
 ]
 
+
+type HandCase = { title: string; text: string; o: HandOptions }
+const HAND_CASES: HandCase[] = [
+  { title: 'At rest.', text: 'The right hand over the keys, fingers numbered 1 to 5.', o: {} },
+  { title: 'Finger 3 down, 4 next.', text: 'The finger you play turns brass; the one after it is outlined in blue.', o: { down: 3, next: 4 } },
+  { title: 'Thumb tucked.', text: 'The thumb passes under the palm: a dashed thumb where it goes, the number in brass.', o: { tuck: true, down: 1 } },
+  { title: 'Left hand, finger 2 down.', text: 'The same drawing, mirrored. The numbers stay upright.', o: { right: false, down: 2 } },
+]
+const HAND_STYLES = [
+  { style: 'ink' as const, name: 'Ink', text: 'A dark hand drawn with a brush in the label colour, for the play screen.' },
+  { style: 'woodcut' as const, name: 'Woodcut', text: 'A bone hand cut like the song covers, for teaching pages and the course map.' },
+]
+
+function Hand({ o, seed }: { o: HandOptions; seed: number }) {
+  return <div className="hd-svg" dangerouslySetInnerHTML={{ __html: handSvg({ ...o, seed }) }} />
+}
+
 export default function Page() {
   return (
     <main className="wn">
       <header className="wn-top">
         <h1>Wrong Note</h1>
         <p>Three directions for the blues piano app. Each has an icon, the top of the landing page on a phone, a palette and its type. We&rsquo;re going with Back Room.</p>
-        <p className="wn-doc">The year-one curriculum: <a href="/design/wrong-note/curriculum.md">curriculum.md</a>. How the screen looks while you play: <a href="#play">the play screen</a>.</p>
+        <p className="wn-doc">The year-one curriculum: <a href="/design/wrong-note/curriculum.md">curriculum.md</a>. How the screen looks while you play: <a href="#play">the play screen</a>. The hand that shows the fingering: <a href="#hand">the hand</a>.</p>
       </header>
 
       {DIRECTIONS.map((d) => (
@@ -191,6 +209,35 @@ export default function Page() {
             </figure>
           ))}
         </div>
+      </section>
+
+      <section className="wn-dir hd" id="hand">
+        <div className="wn-head">
+          <h2>The hand</h2>
+          <p className="wn-tagline">A drawn piano hand that shows which finger plays, in two styles.</p>
+        </div>
+        {HAND_STYLES.map((st, si) => (
+          <div className="hd-style" key={st.style}>
+            <p className="hd-style-name"><strong>{st.name}.</strong> {st.text}</p>
+            <div className="hd-grid">
+              {HAND_CASES.map((c, ci) => (
+                <figure className="hd-item" key={c.title}>
+                  <Hand o={{ ...c.o, style: st.style }} seed={100 + si * 10 + ci} />
+                  <figcaption><strong>{c.title}</strong> {c.text}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <div className="hd-small">
+              <div className="hd-small-row">
+                {[120, 80, 64].map((w, wi) => (
+                  <div key={w} style={{ width: w }}><Hand o={{ style: st.style, small: true, down: 3, next: 4 }} seed={200 + si * 10 + wi} /></div>
+                ))}
+              </div>
+              <p className="hd-small-text">Small, at 120, 80 and 64 pixels wide: heavier lines, no wrinkles, bigger numbers.</p>
+            </div>
+          </div>
+        ))}
+        <p className="hd-files">Every state as an SVG file, 240 by 200: <a href="/design/wrong-note/hand/index.html">the list of files</a>. They are drawn by <code>src/lib/wrongnote/hand.ts</code>; <code>scripts/wrongnote/hand-export.ts</code> writes them again.</p>
       </section>
     </main>
   )
