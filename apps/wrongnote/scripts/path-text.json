@@ -28,19 +28,14 @@
   "steps": {
    "seventh": {
     "title": "The 7 chords",
-    "card": "A 7 chord is the major chord plus the note a whole step below its root. C E G gets B♭, F A C gets E♭, and G B D gets F. Four notes is a lot for one hand, so blues players split the chord between the hands. The left hand plays the root, and the right hand plays three keys just above middle C.",
+    "card": "Watch the left hand travel. The right hand barely moves.",
     "coach": {
-     "intro": "One note in the left, three in the right."
-    },
-    "captions": {
-     "C7": "Left C · right E G B♭",
-     "F7": "Left F · right E♭ F A",
-     "G7": "Left G · right D F B"
+     "intro": "One key left, three keys right."
     }
    },
    "sevens": {
     "title": "The 7 chords",
-    "about": "Both hands for the first time, together on the 1 and held through the bar, at 60. For C7, the left pinky (5) plays the C below middle C. The right hand plays just above middle C: thumb (1) on E, index finger (2) on G, ring finger (4) on B♭. For F7, the left pinky drops to the F below, and the right hand plays E♭ F A. For G7, the left pinky goes up to G, and the right hand plays D F B. The right hand barely moves, while the left hand travels to each new root.",
+    "about": "Press both hands together on beat 1 and hold the whole bar. Twelve bars, slow, at 60.",
     "coach": {
      "intro": "Both hands on the 1. Hold through the bar.",
      "change": "{next} next. Small steps on the right.",

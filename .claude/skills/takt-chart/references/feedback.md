@@ -394,6 +394,16 @@ LEVELING.md, and this file keeps the pointer.
   `measure.ts --step` reads a pinky-and-thumb pair as a thumb tuck on every hit (rock-swing: 191
   moves), so its hand figure means nothing for two-note patterns; the density is 1.97 a second at 60.
 
+- **2026-12-13, Wrong Note, show the new shape moving, with almost no words.** Bart, about the
+  card that opened the 7 chords lesson (three small keyboards and a five-sentence paragraph on what
+  a 7 chord is): "we need to explain this better ... replace that explainer with the animation ...
+  and MINIMAL words", pointing at a design of both hands over one keyboard playing C7, F7, G7 in
+  turn. A new hand shape is explained by a picture of the hands doing it in time (which keys, which
+  fingers, how far each hand travels, the next chord's keys marked on the 4), and the words under
+  it are one line that says what to watch. What moved: card figure `sevens` (`SevensFigure.swift`,
+  `SevensArt.swift`), the card's text from 58 words to 10, the next step's intro from 90 to 17
+  (`path-text.json`, by an Opus agent); the card's band is the drums alone.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

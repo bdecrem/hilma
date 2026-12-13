@@ -303,7 +303,7 @@ struct Lesson: Decodable {
             switch step.kind {
             case .card:
                 need(step.card != nil, "card text")
-                need(step.figure == nil || ["form", "chords", "keys"].contains(step.figure!), "a picture the app can draw (form, chords, keys)")
+                need(step.figure == nil || ["form", "chords", "keys", "sevens"].contains(step.figure!), "a picture the app can draw (form, chords, keys, sevens)")
                 need(step.figure != "keys" || !(step.keys ?? []).isEmpty && step.keys!.allSatisfy { !$0.notes.isEmpty && ($0.fingers ?? $0.notes).count == $0.notes.count },
                      "its keyboards (keys), a finger a note where fingers are given")
                 continue

@@ -120,6 +120,11 @@ def play(code, sid, pattern, tempo, band, hand=None, sevens=True, **more):
 
 def card(code, sid, groups):
     t = TEXT[code]['steps'][sid]
+    if groups is None:
+        # The 7 chords: the app's own moving picture of both hands (SevensFigure), to the drums alone,
+        # because the picture changes chord every bar and a bass on the twelve bars would not.
+        return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'sevens', 'tempo': 84, 'band': ['drums'],
+                'card': t['card'], 'coach': t['coach']}
     return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'keys', 'tempo': 84, 'band': ['drums', 'bass'],
             'keys': [{'title': c, 'line': t['captions'][c], 'notes': notes, 'fingers': fingers, 'mark': mark} for c, notes, fingers, mark in groups],
             'card': t['card'], 'coach': t['coach']}
@@ -138,7 +143,7 @@ def bluesy(out):
     speed.update(kind='ramp', ramp={'from': 60, 'to': 84, 'by': 12}, coach={**RAMP, **TEXT['W2']['steps']['bounce-speed']['coach']})
     for k in ('tempo', 'gate', 'band'): speed.pop(k)
     out['steps'] = [
-        card('W2', 'seventh', [(c, [ROOT[c]] + RIGHT[c], [5, 1, 2, 4], [ADDED[c]]) for c in ('C7', 'F7', 'G7')]),
+        card('W2', 'seventh', None),
         play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both'),
         play('W2', 'bounce', split([1], [2, 4]), 60, ['drums', 'bass'], hand='both'),
         speed,
