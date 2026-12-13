@@ -151,9 +151,10 @@ outlined blue (`cue`), a tucked thumb is a dashed thumb under the palm, the left
 mirrored with upright numbers, and `small` thickens the line for 64 to 120 px.
 `scripts/wrongnote/hand-export.ts` writes the 26 files to `branding/hand/` and
 `public/design/wrong-note/hand/`; the designs page shows it at ola.cx/design/wrong-note#hand. In the
-app it is `Lesson/PianoHand.swift`, a point-for-point port drawn in the skin's colours (Canvas), the
-`HandStyle.wrongNote` case of `HandView` and the default for every skin; the heavier line switches on
-when the hand is drawn under 130 pt wide. The seven old styles stay compiled in behind it.
+app it is `Lesson/PianoHand.swift`, a point-for-point port drawn in the skin's colours (Canvas), and
+the only hand `HandView` draws; the heavier line switches on when the hand is drawn under 130 pt
+wide. The seven old styles and the Hand picker in Settings are gone (2026-12-13, Bart: "get rid of
+all the hand animations in Settings EXCEPT Wrong Note"); a stored choice of one is no longer read.
 
 ## Handbill (`Skin.handbill`, 2026-12-13, not the default)
 

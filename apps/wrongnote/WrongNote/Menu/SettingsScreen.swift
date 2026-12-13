@@ -201,7 +201,7 @@ struct SettingsScreen: View {
                     }
 
                     SettingsSection(title: "Display") {
-                        Text("Look").bodyText(15).foregroundStyle(Palette.text)
+                        Text("Look").bodyText(15).foregroundStyle(Palette.text).id("display")
                         Picker("Look", selection: $skin) {
                             ForEach(Skin.allCases) { Text($0.title).tag($0.rawValue) }
                         }
@@ -216,8 +216,6 @@ struct SettingsScreen: View {
                         }
                         .pickerStyle(.segmented)
                         .frame(maxWidth: 360)
-                        Text("Hand").bodyText(15).foregroundStyle(Palette.text).id("display")
-                        HandPicker()
                     }
 
                     SettingsSection(title: "Progress") {
