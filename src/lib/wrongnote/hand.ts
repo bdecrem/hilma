@@ -1,4 +1,4 @@
-// A piano player's hand for Wrong Note: one smooth line around long, tapered fingers, nothing else.
+// A piano player's hand for Wrong Note: one smooth line, drawn to a real hand's proportions, nothing else.
 // Bart, on the brush and woodcut hands: "they should be gracious piano fingers in simple smooth curves".
 //
 // Same contract as the app's HandView (apps/wrongnote/WrongNote/Lesson/Hands.swift): a right hand
