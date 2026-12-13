@@ -211,7 +211,23 @@ const nextConfig: NextConfig = {
           has: [{ type: 'host', value: 'www.casbs.quest' }],
           destination: '/semibart',
         },
-        // wrongnote.xyz root → the Wrong Note landing page (alt 7 is its default look)
+        // wrongnote.xyz root → the Wrong Note landing page (alt 7 is its default look).
+        // The page is static; ?alt=0 to 7 shows another look, each a static page of its own (/landing/N).
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'wrongnote.xyz' }, { type: 'query', key: 'alt', value: '(?<look>[0-7])' }],
+          destination: '/design/wrong-note/landing/:look',
+        },
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'www.wrongnote.xyz' }, { type: 'query', key: 'alt', value: '(?<look>[0-7])' }],
+          destination: '/design/wrong-note/landing/:look',
+        },
+        {
+          source: '/design/wrong-note/landing',
+          has: [{ type: 'query', key: 'alt', value: '(?<look>[0-7])' }],
+          destination: '/design/wrong-note/landing/:look',
+        },
         {
           source: '/',
           has: [{ type: 'host', value: 'wrongnote.xyz' }],

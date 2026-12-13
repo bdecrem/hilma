@@ -3,6 +3,11 @@
 // the felt at y 44, black keys 236 long, E flat (after white key 11, a D) knocked out of line and lit blue.
 // Wear lives in the objects: every ivory its own yellow, grime in the gaps, a chipped key top showing the wood,
 // a key that sticks low, a cigarette burn, and a beginner's masking tape on C, F and G.
+// The two soft layers (the grime and the blue light) are pictures baked by scripts/design/wrong-note-bake.mjs:
+// as SVG noise and blur filters the browser recomputed them on every repaint, most of the cost of drawing the page.
+
+import grime from './textures/grime.webp'
+import glow from './textures/glow.webp'
 
 const W = 1440
 const H = 420
@@ -110,17 +115,6 @@ export function GrittyKeys() {
           <stop offset="0.45" stopColor="#6b3f17" stopOpacity="0.75" />
           <stop offset="1" stopColor="#a87a3e" stopOpacity="0" />
         </radialGradient>
-        <filter id="gk-glow" x="-80%" y="-20%" width="260%" height="140%">
-          <feGaussianBlur stdDeviation={blackW * 0.22} />
-        </filter>
-        {/* Grime: low-frequency blotches, only where a hand or a glass has been. */}
-        <filter id="gk-grime" x="0" y="0" width="100%" height="100%">
-          <feTurbulence type="fractalNoise" baseFrequency="0.018 0.05" numOctaves="3" seed="11" />
-          <feColorMatrix type="matrix" values="0 0 0 0 0.32  0 0 0 0 0.24  0 0 0 0 0.12  0 0 0 -2.2 1.1" />
-        </filter>
-        <clipPath id="gk-whites">
-          {Array.from({ length: COUNT }, (_, i) => <rect key={i} x={keyX(i)} y={top} width={KEY_W} height={len} rx={KEY_W * 0.07} />)}
-        </clipPath>
       </defs>
 
       {/* White keys, each its own yellow; the sticky one sits low, so the felt's shadow runs further down it. */}
@@ -132,8 +126,11 @@ export function GrittyKeys() {
         </g>
       ))}
 
-      {/* Grime over the ivories, clipped to them. */}
-      <rect x="0" y={top} width={W} height={H - top} filter="url(#gk-grime)" clipPath="url(#gk-whites)" opacity="0.07" />
+      {/* Grime over the ivories: low blotches, only where a hand or a glass has been. Then the gaps between the keys
+          again, in the page's color, which keeps the grime on the ivories without a clip path (a clip of 22 shapes
+          cost as much to draw as the picture). */}
+      <image href={grime.src} x="0" y="0" width={W} height={H} preserveAspectRatio="none" opacity="0.07" />
+      {Array.from({ length: COUNT - 1 }, (_, i) => <rect key={`gap${i}`} x={keyX(i) + KEY_W} y={top} width={GAP} height={H - top} fill="#0b0d1a" />)}
 
       {/* The chipped key: a small piece of the ivory veneer gone from a front corner, the wood under it. */}
       <g>
@@ -158,7 +155,8 @@ export function GrittyKeys() {
       {/* Where E flat sat, and E flat itself, knocked out and lit. */}
       <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#05060c" opacity="0.55" />
       <g transform={`translate(0 24) rotate(11 ${pivotX} ${top})`}>
-        <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="none" stroke="#3f6dff" strokeWidth={blackW * 0.3} filter="url(#gk-glow)" opacity="0.95" />
+        {/* The blue light: the same box as GLOW in the bake script. */}
+        <image href={glow.src} x={Math.round(bx - 34)} y={Math.round(top - 50)} width="108" height="336" preserveAspectRatio="none" opacity="0.95" />
         <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} />
       </g>
 
@@ -169,21 +167,6 @@ export function GrittyKeys() {
 
       {/* The felt rail, brass gone dull and uneven. */}
       <rect x="0" y={FELT_Y - H * 0.004} width={W} height={H * 0.011} fill="#a8853f" />
-    </svg>
-  )
-}
-
-/** The letterpress filter for the headline: edges that bit into the paper, ink that ran thin in places. */
-export function InkFilter() {
-  return (
-    <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true">
-      <filter id="wl-ink" x="-2%" y="-5%" width="104%" height="110%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" result="edge" />
-        <feDisplacementMap in="SourceGraphic" in2="edge" scale="0.9" xChannelSelector="R" yChannelSelector="G" result="bitten" />
-        <feTurbulence type="fractalNoise" baseFrequency="0.03 0.06" numOctaves="2" seed="8" result="blot" />
-        <feColorMatrix in="blot" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -0.35 0 0 0 1.12" result="thin" />
-        <feComposite in="bitten" in2="thin" operator="in" />
-      </filter>
     </svg>
   )
 }

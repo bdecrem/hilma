@@ -36,15 +36,19 @@ html:has(.wl), body:has(.wl) { background: #0b0d1a; }
 .wl-alt5 h1, .wl-alt5 .wl-one h2 { font-family: var(--f-wl-geist); font-style: normal; letter-spacing: -0.02em; line-height: 1.02; }
 .wl-alt5 h1 { font-size: clamp(46px, 6.4vw, 92px); max-width: 15ch; }
 .wl-alt5 .wl-one h2 { font-size: clamp(40px, 5.2vw, 72px); }
-/* 6: Caprasimo, printed: the type bitten into the paper and one letter set a hair low; the keyboard worn (gritty.tsx). */
-.wl-alt6 h1, .wl-alt6 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; filter: url(#wl-ink); }
+/* 6: Caprasimo, printed: the ink run thin in places and one letter set a hair low; the keyboard worn (gritty.tsx).
+   The thin ink is a mask, a 512px tile baked by scripts/design/wrong-note-bake.mjs. It was an SVG noise filter,
+   which the browser recomputed on every repaint (and on every frame of the tipping o). The padding and the
+   equal negative margin give the mask room for descenders and the dropped o without moving anything. */
+.wl-alt6 h1, .wl-alt6 .wl-one h2, .wl-alt7 h1, .wl-alt7 .wl-one h2 { -webkit-mask: url(./textures/ink.webp) 0 0 / 512px 512px; mask: url(./textures/ink.webp) 0 0 / 512px 512px; padding-block: 0.3em; margin-block: -0.3em; }
+.wl-alt6 h1, .wl-alt6 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; }
 .wl-alt6 h1 { font-size: clamp(42px, 5.6vw, 78px); max-width: 17ch; }
 .wl-alt6 .wl-one h2 { font-size: clamp(36px, 4.6vw, 64px); }
 .wl-word { white-space: nowrap; }
 .wl-nudge { display: inline-block; transform: translateY(0.02em) rotate(-0.6deg); }
 /* 7: alt 6, and the o in "wrong" knocked out of line like the E flat: slipped a fifth of an em below the line, a little turned.
    It tips once, a second after load, with a small clunk at the end. No loop, no hover. */
-.wl-alt7 h1, .wl-alt7 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; filter: url(#wl-ink); }
+.wl-alt7 h1, .wl-alt7 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; }
 .wl-alt7 h1 { font-size: clamp(42px, 5.6vw, 78px); max-width: 17ch; }
 .wl-alt7 .wl-one h2 { font-size: clamp(36px, 4.6vw, 64px); }
 .wl-tip { display: inline-block; transform-origin: 50% 100%; transform: translateY(0.2em) rotate(-8deg); animation: wl-tip 480ms cubic-bezier(0.55, 0, 0.8, 0.35) 1s both; }
