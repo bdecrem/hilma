@@ -4,9 +4,8 @@ import SwiftUI
 /// Settings: the account (sign up / log in), sound levels, inputs, the theme, progress, about.
 struct SettingsScreen: View {
     let app: AppModel
-    @AppStorage("theme") private var theme: Theme = .dark
     @AppStorage(GhostKeys.key) private var ghostKeys = GhostKeys.always.rawValue
-    @AppStorage(Skin.key) private var skin = Skin.fallback.rawValue
+    @AppStorage(Skin.key) private var mode = Skin.fallback.rawValue
     @AppStorage("bandLevel") private var bandLevel = 1.0
     @AppStorage("pianoLevel") private var pianoLevel = 1.0
     @AppStorage("menuMusic") private var menuMusic = true
@@ -201,12 +200,17 @@ struct SettingsScreen: View {
                     }
 
                     SettingsSection(title: "Display") {
-                        Text("Look").bodyText(15).foregroundStyle(Palette.text).id("display")
-                        Picker("Look", selection: $skin) {
-                            ForEach(Skin.allCases) { Text($0.title).tag($0.rawValue) }
+                        HStack(alignment: .center) {
+                            Text("Mode").bodyText(15).foregroundStyle(Palette.text)
+                            Spacer()
+                            Picker("Mode", selection: $mode) {
+                                ForEach(Skin.allCases) { Text($0.title).tag($0.rawValue) }
+                            }
+                            .pickerStyle(.segmented)
+                            .frame(width: 200)
                         }
-                        .pickerStyle(.segmented)
-                        .frame(maxWidth: 440)
+                        .id("display")
+                        Hairline()
                         VStack(alignment: .leading, spacing: 2) {
                             Text("Ghost keys").bodyText(15).foregroundStyle(Palette.text)
                             Text("The keys that come next light up before they are due").dataLabel(10).foregroundStyle(Palette.muted)

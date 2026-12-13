@@ -12,7 +12,7 @@ import CoreText
 /// Printed the way a small shop printed: the form a hair off square on the sheet, the ink
 /// starved in patches and salted with specks where the stock shows through, the sheet mottled
 /// and darker at its edges. All of it seeded from the song's name, so a cover is the same on
-/// every launch, and stronger in the worn looks (Juke Joint, Bare Bulb) than in Takt's.
+/// every launch.
 ///
 /// A song's versions (Short, Groove, Chords, Boogie, II) and the player's mods are the same bill
 /// with a strip pasted across its foot, the way a snipe went over a show card: the family is the
@@ -220,8 +220,8 @@ struct CoverPrinter {
     /// 0 to 1: how worn the print and the sheet are.
     let wear: Double
 
-    /// The print's own imperfection is there in every look; the worn looks make it heavier.
-    static var wear: Double { 0.4 + 0.6 * Skin.current.wear.scuffs }
+    /// The print's own imperfection: a small shop's press, not a ruined sheet.
+    static let wear = 0.4
 
     /// Black ink with a little warmth, printed multiply so the stock's hue comes through it.
     static let ink = Color(hex: 0x1A1612)

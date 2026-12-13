@@ -26,8 +26,8 @@ import SwiftUI
 ///   (LessonCheck.swift).
 ///
 /// `-SnapshotAt "name:tick,..." -SnapshotDir <dir>` renders the wide (Mac) lesson screen
-///   offscreen when each transport tick is heard, in both themes: `<dir>/<name>-dark.png` and
-///   `-paper.png`, 1100×768 pt at 2x. ImageRenderer needs no window, so it works with the screen
+///   offscreen when each transport tick is heard, in both modes: `<dir>/<name>-dark.png` and
+///   `-light.png`, 1100×768 pt at 2x. ImageRenderer needs no window, so it works with the screen
 ///   locked, when a window capture fails.
 enum DebugHooks {
     /// The way back's title in an offscreen picture of a song (the live screen gets it from
@@ -57,13 +57,16 @@ enum DebugHooks {
         snapshot(player, name: next.name, dir: dir)
     }
 
-    /// The screen now, both themes, to `<dir>/<name>-<theme>.png` (the Mac layout, offscreen;
+    /// The screen now, in both modes, to `<dir>/<name>-<dark|light>.png` (the Mac layout, offscreen;
     /// `-SnapshotPhone 1`: the phone's, 393 × 852, so the compact layout can be looked at
     /// without a simulator).
     static func snapshot(_ player: Player, name: String, dir: String) {
         let phone = UserDefaults.standard.bool(forKey: "SnapshotPhone")
         MainActor.assumeIsolated {
-            for theme in [Theme.dark, .paper] {
+            let was = Skin.current
+            defer { Skin.current = was }
+            for theme in Skin.allCases {
+                Skin.current = theme
                 // A song under way renders the game screen instead of the lesson's.
                 let screen = Group {
                     if player.game != nil {
@@ -86,14 +89,15 @@ enum DebugHooks {
     }
 
     /// `-CardShots <dir> [-CardSongs a,b,c] [-DiscRise n]`: those songs' Stage cards stacked as on
-    /// the set list, offscreen, both themes, the Mac's width and the phone's:
-    /// `<dir>/cards-<wide|phone>-<theme>.png`. Then the app quits.
+    /// the set list, offscreen, both modes, the Mac's width and the phone's:
+    /// `<dir>/cards-<wide|phone>-<dark|light>.png`. Then the app quits.
     @MainActor static func cardShotsIfRequested(_ app: AppModel) {
         guard let dir = UserDefaults.standard.string(forKey: "CardShots") else { return }
         let names = (UserDefaults.standard.string(forKey: "CardSongs") ?? "song-friars-point,song-texas-moaner,song-dipper-mouth,song-halsted").split(separator: ",").map(String.init)
         let songs = names.compactMap { n in app.songs.first { $0.name == n } }
         DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
-            for theme in [Theme.dark, .paper] {
+            for theme in Skin.allCases {
+                Skin.current = theme
                 for compact in [false, true] {
                     let cards = VStack(alignment: .leading, spacing: 12) {
                         ForEach(songs, id: \.name) { song in
@@ -137,7 +141,7 @@ enum DebugHooks {
                 .overlay(Grain())
                 .background(Palette.ground)
                 .environment(\.horizontalSizeClass, .regular)
-                .environment(\.colorScheme, .dark)
+                .environment(\.colorScheme, Skin.current.colorScheme)
                 .environment(\.offscreen, true)
             let renderer = ImageRenderer(content: screen)
             renderer.scale = 2

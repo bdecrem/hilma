@@ -2,7 +2,6 @@ import SwiftUI
 
 @main
 struct WrongNoteApp: App {
-    @AppStorage("theme") private var theme: Theme = .dark
     @State private var app: AppModel
 
     init() {
@@ -62,13 +61,14 @@ struct WrongNoteApp: App {
         return player
     }
 
-    @AppStorage(Skin.key) private var skin = Skin.fallback.rawValue
+    @AppStorage(Skin.key) private var mode = Skin.fallback.rawValue
 
-    /// The skin picked in Settings, made the one the palette reads before the views are built.
-    private func applied(_ name: String) -> String {
+    /// The mode picked in Settings (Dark or Light), made the one the palette reads before the
+    /// views are built.
+    private func applied(_ name: String) -> Skin {
         let s = Skin(rawValue: name) ?? Skin.fallback
         if Skin.current != s { Skin.current = s }
-        return s.rawValue
+        return s
     }
 
     var body: some Scene {
@@ -88,9 +88,9 @@ struct WrongNoteApp: App {
                 }
             }
             .overlay(Grain())
-            // A new skin redraws everything: the colours are read when a view is built.
-            .id(applied(skin))
-            .preferredColorScheme(.dark)
+            // Dark or Light redraws everything at once: the colours are read when a view is built.
+            .id(applied(mode))
+            .preferredColorScheme(applied(mode).colorScheme)
             #if targetEnvironment(macCatalyst)
             .background(MacWindow())
             #endif

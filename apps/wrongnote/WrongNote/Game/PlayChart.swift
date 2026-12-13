@@ -230,7 +230,7 @@ private struct ChartCanvas: View, Equatable {
         if past { c.opacity *= 0.7 }
         if now {
             let lit = Path(roundedRect: CGRect(x: x + 3, y: y + 2, width: width - 6, height: height - 10), cornerRadius: 5)
-            c.fill(lit, with: .color(Palette.cue.opacity(0.13)))
+            c.fill(lit, with: .color(Palette.cueWash))
             c.stroke(lit, with: .color(Palette.cue), lineWidth: 1.5)
         }
         let nameSize = min(height * 0.42, small ? (compact ? 19 : 24) : (compact ? 28 : 46))
@@ -308,10 +308,10 @@ private struct ChartCanvas: View, Equatable {
             // Ahead: ivory. Sounding: blue. Behind you: gone grey, or red when it went by unplayed.
             let fill: Color = playing ? Palette.cue : done ? (n.missed ? Palette.bad.opacity(0.75) : Palette.muted.opacity(0.55)) : Palette.ivory
             ctx.fill(shape, with: .color(fill))
-            if playing { ctx.stroke(shape, with: .color(Palette.text.opacity(0.7)), lineWidth: 1.2) }
+            if playing { ctx.stroke(shape, with: .color(Palette.onCue.opacity(0.7)), lineWidth: 1.2) }
             if let f = n.finger, f > 0, rect.width >= 13, rect.height >= 11 {
                 let s = min(12, rect.height * 0.95)
-                ctx.draw(Text("\(f)").font(.fingerNumber(s)).foregroundColor(playing ? Palette.text : Palette.blackKey),
+                ctx.draw(Text("\(f)").font(.fingerNumber(s)).foregroundColor(playing ? Palette.onCue : Palette.blackKey),
                          at: CGPoint(x: rect.minX + 4, y: rect.midY), anchor: .leading)
             }
         }

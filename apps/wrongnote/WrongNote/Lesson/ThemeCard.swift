@@ -149,7 +149,7 @@ struct ThemeGlyph: View {
                 }
                 for i in [0, 1, 3, 4, 5] {
                     let r = CGRect(x: CGFloat(i + 1) * w - w * 0.3, y: 0, width: w * 0.6, height: size.height * 0.58)
-                    ctx.fill(Path(roundedRect: r, cornerRadius: 1.5), with: .color(Palette.blackKey))
+                    ctx.fill(Path(roundedRect: r, cornerRadius: 1.5), with: .color(Palette.ebony))
                 }
                 let targets = rock ? [1, 5, 6] : dots
                 for d in targets where (1...7).contains(d) {

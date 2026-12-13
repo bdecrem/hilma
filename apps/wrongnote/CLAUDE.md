@@ -19,7 +19,8 @@ pkill -x "Wrong Note"; rm -rf ~/Applications/"Wrong Note.app"; cp -R "build/dd/B
 Launch args that open a screen (Takt's debug hooks, all still there):
 `-Route lessons|stage|map`, `-Module W1` (a lesson's page), `-Module W4 -Route lesson -Step 2 -Autoplay perfect -TestBegin 1`
 (a step, played), `-Route game -Song song-slow-burn -Part melody -Difficulty medium -Autoplay sloppy`
-(a song, played), `-Offline 1` (no account calls).
+(a song, played), `-Offline 1` (no account calls), `-mode light` or `-mode dark` (the look's two
+modes; Settings → Display → Mode sets it for good, `DESIGN.md`).
 `-Route covers` shows every song's cover at 192, 96 and 72 pt (debug builds; `DESIGN.md`, "Song covers").
 `OFFSCREEN=1 scripts/shot.sh <name> -Route stage|covers [-ShotSize WxH]` has the app draw the screen
 itself and quit, which works while the Mac is locked (`FULL=1` keeps the 2x picture).
@@ -57,8 +58,7 @@ Any new lesson text goes through an Opus agent (the EXPLAINING rule) and the `ta
 ## Cut from Takt, and what is only hidden
 
 Deleted: the electronic songs, map and pictures; Takt's own lesson and plan files.
-Hidden, code still compiled in: the vibe switch (`Vibe.current` is always blues), the paper theme,
-Ask the teacher, Call, Jam and Agent mode on the song cards, the highway / staff switch in a song,
+Hidden, code still compiled in: the vibe switch (`Vibe.current` is always blues), Ask the teacher, Call, Jam and Agent mode on the song cards, the highway / staff switch in a song,
 the count-in launch. The electronic rack and its samples are still in the build (240 MB app).
 
 ## Not done

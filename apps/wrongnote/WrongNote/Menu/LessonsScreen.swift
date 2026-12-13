@@ -267,24 +267,14 @@ struct LessonRow: View {
 
 /// The band under the menu: what's playing, play/pause, the tempo.
 extension LessonsScreen {
-    @ViewBuilder func wordMark(compact: Bool) -> some View {
-        if Skin.current.typeface == .takt {
-            // Takt's word mark: the display face in capitals, in ink, beside the staff.
-            Text("Wrong Note")
-                .font(.display(compact ? 40 : 52))
-                .textCase(.uppercase)
-                .foregroundStyle(Palette.text)
-                .lineLimit(1)
-                .fixedSize()
-        } else {
-            Text("Wrong Note")
-                .font(.custom("BarlowCondensed-SemiBold", fixedSize: compact ? 15 : 17))
-                .textCase(.uppercase)
-                .tracking((compact ? 15 : 17) * 0.32)
-                .foregroundStyle(Palette.signal)
-                .lineLimit(1)
-                .fixedSize()
-        }
+    func wordMark(compact: Bool) -> some View {
+        Text("Wrong Note")
+            .font(.custom("BarlowCondensed-SemiBold", fixedSize: compact ? 15 : 17))
+            .textCase(.uppercase)
+            .tracking((compact ? 15 : 17) * 0.32)
+            .foregroundStyle(Palette.signal)
+            .lineLimit(1)
+            .fixedSize()
     }
 }
 

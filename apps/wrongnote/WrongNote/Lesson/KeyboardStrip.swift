@@ -64,11 +64,9 @@ struct KeyboardStrip: View {
                 }
             }
             .frame(width: geo.size.width, height: geo.size.height, alignment: .topLeading)
-            // The rail over the keys: the landing page's brass line, unpolished (not in Takt's look).
+            // The rail over the keys: the landing page's brass line, unpolished.
             .overlay(alignment: .top) {
-                if Skin.current.rails {
-                    Rectangle().fill(Palette.rail).overlay(Tarnish()).frame(height: 4).offset(y: -5).allowsHitTesting(false)
-                }
+                Rectangle().fill(Palette.rail).overlay(Tarnish()).frame(height: 4).offset(y: -5).allowsHitTesting(false)
             }
             .overlay {
                 if !offscreen { TouchSurface { phase, id, point in touch(phase, id, layout.note(at: point)) } }
@@ -195,25 +193,24 @@ struct Key: View {
 
     var body: some View {
         let shape = UnevenRoundedRectangle(bottomLeadingRadius: 4, bottomTrailingRadius: 4)
-        let base = black ? Palette.blackKey : Palette.whiteKey
+        let base = black ? Palette.ebony : Palette.whiteKey
         let fill: Color = switch role {
         case .pressed: Palette.good
         case .wrong: Palette.bad
         case .held: Palette.signal
         default: base
         }
-        // On a key you played, the name is ink; on ivory, ink too; on a black key, ivory.
+        // On a key you played, the name is `blackKey` (ink in Dark, the paper in Light); on
+        // ivory, ink; on a black key, ivory or paper.
         let ink: Color = switch role {
         case .pressed, .wrong, .held: Palette.blackKey
         default: black ? Palette.blackKeyInk : Palette.whiteKeyInk
         }
 
-        let worn = Skin.current.wear.wornKeys && role == .rest
+        let worn = role == .rest
         ZStack(alignment: .bottom) {
             shape.fill(fill)
-            if Skin.current.wear.wornKeys {
-                KeyWear(note: note, black: black).clipShape(shape)
-            }
+            KeyWear(note: note, black: black).clipShape(shape)
             // The ghost: blue light on the key, faint for the one that comes next, stronger
             // when it is due.
             if role == .next || role == .now {
@@ -294,7 +291,7 @@ extension EnvironmentValues {
     }
 }
 
-/// Handbill: the keys of an old upright (`Skin.Wear.wornKeys`), the same every launch. No two
+/// The keys of an old upright, the same every launch. No two
 /// ivories are quite alike, grime collects at the back by the fallboard, the front of a black key
 /// is rubbed lighter, one key has lost a corner to the wood, the F above middle C has gone dull.
 private struct KeyWear: View {
@@ -369,6 +366,5 @@ struct Tarnish: View {
             .init(color: .black.opacity(0.22), location: 0.86),
             .init(color: .black.opacity(0.0), location: 1),
         ], startPoint: .leading, endPoint: .trailing)
-        .opacity(Skin.current.wear.wornKeys ? 1 : 0)
     }
 }
