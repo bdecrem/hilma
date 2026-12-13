@@ -41,6 +41,9 @@ targets:
           # Wood type for the song covers (SongCover.swift): a condensed gothic and an Antique slab.
           - Anton-Regular.ttf
           - AlfaSlabOne-Regular.ttf
+          # The Handbill skin: the landing page's headline face, and a marker for the tape on the keys.
+          - Caprasimo-Regular.ttf
+          - PermanentMarker-Regular.ttf
         UILaunchScreen:
           UIColorName: LaunchBackground
         UISupportedInterfaceOrientations:

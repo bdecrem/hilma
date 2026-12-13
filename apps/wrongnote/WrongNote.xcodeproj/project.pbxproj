@@ -393,6 +393,7 @@
 		494389324C97CB4A644BC8F9 /* gz-bass-15-33-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = E92643A124D448D1A7EE0BEA /* gz-bass-15-33-44.caf */; };
 		497C4F0C664EE2178C9EF1BF /* saxl-82.caf in Resources */ = {isa = PBXBuildFile; fileRef = 8121E1261013E93A48D21C99 /* saxl-82.caf */; };
 		498EE596D955BA514ECCB394 /* pno-85-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 7E2525CF78AE6776F8CD1DF5 /* pno-85-1.caf */; };
+		49DCA15010C8F6A7570D21BE /* Caprasimo-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C854261ACA01BFD7E6C8A361 /* Caprasimo-Regular.ttf */; };
 		4A3EAEE0504BDB2CEBB06FF7 /* egt-57-2-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0CF00615881F04400A3E9594 /* egt-57-2-2.caf */; };
 		4A5DE5ED5998FA0377E2203E /* egt-72-1-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = F93B6EE1D96764F7F0245C87 /* egt-72-1-1.caf */; };
 		4AA7256F5DFF098A71A9660A /* egt-75-2-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 95C879792C3C07B16FABB3DC /* egt-75-2-1.caf */; };
@@ -460,6 +461,7 @@
 		59EFA824D74A307FCC144447 /* Anton-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F25545684678D8A2BCC7AB51 /* Anton-Regular.ttf */; };
 		5A607CB8BAA30AA1B1AF0151 /* pno-57-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 5863AD3448CF0E3219E971D4 /* pno-57-2.caf */; };
 		5A684E6C80AB7A30978A2F5C /* sax-54-s.caf in Resources */ = {isa = PBXBuildFile; fileRef = 101ECF4BC32A88BBF7F6202B /* sax-54-s.caf */; };
+		5ACA747DE9D460DDA36E4832 /* LICENSE-PermanentMarker.txt in Resources */ = {isa = PBXBuildFile; fileRef = F9640DF217555FAF9E37EF91 /* LICENSE-PermanentMarker.txt */; };
 		5AEBF3F3061EC75DAAF9493B /* charting.json in Resources */ = {isa = PBXBuildFile; fileRef = 87B0B75082CE76ACC9C8EDFD /* charting.json */; };
 		5B0F3029756B877F44FC5BEE /* gmute-45-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = A07A6E45BAF4B2D29DBC7F9E /* gmute-45-2.caf */; };
 		5B7C891F1EB5831E521793FC /* pno-67-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = E3D685CB0A31CD58E3B4D668 /* pno-67-2.caf */; };
@@ -494,6 +496,7 @@
 		6238DE35C11E4567B6803CD3 /* hnk-49-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 89DF54EACEFEA14AA31CEED3 /* hnk-49-1.caf */; };
 		6246826B10B9E9CA63F167F8 /* rho-29-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = EED501558AB91AA2104DED4C /* rho-29-2.caf */; };
 		625D80A0935EC16F8C984DCC /* gtr-51-1-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 62219AE7C126B0932AA5EC53 /* gtr-51-1-1.caf */; };
+		6265F4895B177668613522B6 /* OFL-Caprasimo.txt in Resources */ = {isa = PBXBuildFile; fileRef = AF39CA1D9FA2D0E1C04F5A8A /* OFL-Caprasimo.txt */; };
 		628A7847274FBFBE881BBEA8 /* hatOpen-1b.caf in Resources */ = {isa = PBXBuildFile; fileRef = D946EC766BE11AEBA52FBC45 /* hatOpen-1b.caf */; };
 		6290AF5319DA89456A84E55B /* syn-bleep-63-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 33C58EAA0A1379296BD98E42 /* syn-bleep-63-2.caf */; };
 		62DEED8848F61912FB0FCD43 /* gtr-54-2-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = A894236142AD1966C12CE58C /* gtr-54-2-1.caf */; };
@@ -1004,6 +1007,7 @@
 		C1C80E33EAA165F390226441 /* gtr-78-4-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = A81BB135CE00FC220101B946 /* gtr-78-4-1.caf */; };
 		C1D6DA91D79060505107B282 /* syn-bleep-60-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 03E51341D0C9357A6A0935F6 /* syn-bleep-60-0.caf */; };
 		C201A6A91AA12D676B61D3FF /* saxl-50.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4D241988248117BE7CAEA3BA /* saxl-50.caf */; };
+		C23E0D225C675ED1C4C11C89 /* PianoHand.swift in Sources */ = {isa = PBXBuildFile; fileRef = F88355AA3A72E3DBF931EBD9 /* PianoHand.swift */; };
 		C25895F6E791893675286169 /* KeyCatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = E37CA13B70BFC1C4108CEDBD /* KeyCatcher.swift */; };
 		C2D21EBD682569318BB79B3C /* egt-37-2-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 088294DA11A94692257CE45A /* egt-37-2-2.caf */; };
 		C35A47668688036E5BFE1F3D /* gtr-57-3-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 688D20566FF6FB8BB8B0BF40 /* gtr-57-3-2.caf */; };
@@ -1074,12 +1078,14 @@
 		D13162936F62797D470F1B9C /* egt-45-3-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 1174682A22FC2F099FA3CC1D /* egt-45-3-2.caf */; };
 		D16056489F87E9600665C6C6 /* rho-71-4.caf in Resources */ = {isa = PBXBuildFile; fileRef = B5112DD0142CC743809B61D7 /* rho-71-4.caf */; };
 		D1632D7DD12A26E1CD64D724 /* egt-48-3-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 611A8D954AB85CE707DEC047 /* egt-48-3-1.caf */; };
+		D16D03A2B2F3F35B92A9A941 /* InkWear.metal in Sources */ = {isa = PBXBuildFile; fileRef = 11784B63B02C2BB550103413 /* InkWear.metal */; };
 		D187B85171923105677B08E7 /* egt-66-3-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 1B1924094859EC47028A4723 /* egt-66-3-2.caf */; };
 		D1DA72D91CE94A80F138270D /* MapWorld.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5915B3E6F471277CE00170DA /* MapWorld.swift */; };
 		D26D08828AFAC7BBDC043149 /* gl-riser-86.caf in Resources */ = {isa = PBXBuildFile; fileRef = 3B676C4AE41DFD6C4CF7A482 /* gl-riser-86.caf */; };
 		D28E4ABA968E4FB065A8A723 /* hs-shk-0-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = F26B6D952EDD6C4DE01E8841 /* hs-shk-0-44.caf */; };
 		D2A3CC9C799E457A023569F8 /* saxl-80.caf in Resources */ = {isa = PBXBuildFile; fileRef = A1449C861B6F0110DA5BD544 /* saxl-80.caf */; };
 		D2B74890AAEDB9D842A58A63 /* snare-3c.caf in Resources */ = {isa = PBXBuildFile; fileRef = 73AF79067EC3778CEC1C0606 /* snare-3c.caf */; };
+		D2B8E8B290901BA6B6855B80 /* PermanentMarker-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E948557FE9C6130004C3FF51 /* PermanentMarker-Regular.ttf */; };
 		D2E0522F9670E1CF87C1DFA9 /* gtr-60-4-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 1EEA2C495426BEEFE3242099 /* gtr-60-4-1.caf */; };
 		D338F9924217E8433F06693C /* hs-riser-0-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 67354A6A1524D1E1C0827553 /* hs-riser-0-44.caf */; };
 		D3C6DF0AFAF59C645F603BCA /* kick-2b.caf in Resources */ = {isa = PBXBuildFile; fileRef = 5116292652B47C1CFEC5CD3E /* kick-2b.caf */; };
@@ -1408,6 +1414,7 @@
 		111F2FC5850A88738AE90052 /* band-minor-A.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "band-minor-A.json"; sourceTree = "<group>"; };
 		1125A76F5C73E96E6D70D0A8 /* egt-57-1-1.caf */ = {isa = PBXFileReference; path = "egt-57-1-1.caf"; sourceTree = "<group>"; };
 		1174682A22FC2F099FA3CC1D /* egt-45-3-2.caf */ = {isa = PBXFileReference; path = "egt-45-3-2.caf"; sourceTree = "<group>"; };
+		11784B63B02C2BB550103413 /* InkWear.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = InkWear.metal; sourceTree = "<group>"; };
 		1180941F66B6A8285431FE74 /* gtr-72-3-2.caf */ = {isa = PBXFileReference; path = "gtr-72-3-2.caf"; sourceTree = "<group>"; };
 		11AF241F3364405209B323F9 /* hat-3c.caf */ = {isa = PBXFileReference; path = "hat-3c.caf"; sourceTree = "<group>"; };
 		11F38F3B3310FF8130E26A05 /* pno-49-1.caf */ = {isa = PBXFileReference; path = "pno-49-1.caf"; sourceTree = "<group>"; };
@@ -2222,6 +2229,7 @@
 		AEC97B501A8BE7A039D5B670 /* egt-78-2-2.caf */ = {isa = PBXFileReference; path = "egt-78-2-2.caf"; sourceTree = "<group>"; };
 		AEED162BAE99A0929D29E527 /* hs-tom-53-l.caf */ = {isa = PBXFileReference; path = "hs-tom-53-l.caf"; sourceTree = "<group>"; };
 		AF04CA81DED39A5E4D1C88FD /* syn-hatOpenDH-0b.caf */ = {isa = PBXFileReference; path = "syn-hatOpenDH-0b.caf"; sourceTree = "<group>"; };
+		AF39CA1D9FA2D0E1C04F5A8A /* OFL-Caprasimo.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Caprasimo.txt"; sourceTree = "<group>"; };
 		AF3A0C8AB4E88356A1D6BFC0 /* gtr-78-2-1.caf */ = {isa = PBXFileReference; path = "gtr-78-2-1.caf"; sourceTree = "<group>"; };
 		AF50AE388852EB8F854DAA4C /* Instrument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Instrument.swift; sourceTree = "<group>"; };
 		AF7C1B38F8CDA246D479B87A /* rl-snare-1.caf */ = {isa = PBXFileReference; path = "rl-snare-1.caf"; sourceTree = "<group>"; };
@@ -2357,6 +2365,7 @@
 		C76D6C750EECEE978D65C67D /* hs-stab-dm9-3-44.caf */ = {isa = PBXFileReference; path = "hs-stab-dm9-3-44.caf"; sourceTree = "<group>"; };
 		C80B3F11440FA82C016374FC /* hs-bass-25-36-44.caf */ = {isa = PBXFileReference; path = "hs-bass-25-36-44.caf"; sourceTree = "<group>"; };
 		C84EE0A260BE1771BD0EB199 /* WrongNoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrongNoteApp.swift; sourceTree = "<group>"; };
+		C854261ACA01BFD7E6C8A361 /* Caprasimo-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Caprasimo-Regular.ttf"; sourceTree = "<group>"; };
 		C87DF8B0974990F3923F0F6C /* syn-bleep-60-2.caf */ = {isa = PBXFileReference; path = "syn-bleep-60-2.caf"; sourceTree = "<group>"; };
 		C8A066313B517B0BB6FAF7D7 /* sax-80-h.caf */ = {isa = PBXFileReference; path = "sax-80-h.caf"; sourceTree = "<group>"; };
 		C8DCAF11CF336FC85633C7B2 /* pno-91-2.caf */ = {isa = PBXFileReference; path = "pno-91-2.caf"; sourceTree = "<group>"; };
@@ -2528,6 +2537,7 @@
 		E8D529AEAB94B7E8629AE5F9 /* call-a-flat.caf */ = {isa = PBXFileReference; path = "call-a-flat.caf"; sourceTree = "<group>"; };
 		E92643A124D448D1A7EE0BEA /* gz-bass-15-33-44.caf */ = {isa = PBXFileReference; path = "gz-bass-15-33-44.caf"; sourceTree = "<group>"; };
 		E93EF733EBE99BE87E106B53 /* snare-3a.caf */ = {isa = PBXFileReference; path = "snare-3a.caf"; sourceTree = "<group>"; };
+		E948557FE9C6130004C3FF51 /* PermanentMarker-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PermanentMarker-Regular.ttf"; sourceTree = "<group>"; };
 		E94CA61373259ED1E26192FE /* egt-78-4-1.caf */ = {isa = PBXFileReference; path = "egt-78-4-1.caf"; sourceTree = "<group>"; };
 		E9597A4EB85B310C6C8F4EC9 /* syn-stabMin-49-1.caf */ = {isa = PBXFileReference; path = "syn-stabMin-49-1.caf"; sourceTree = "<group>"; };
 		E98E9FF37CA48875CEC9375D /* hs-stab-dm9-1.caf */ = {isa = PBXFileReference; path = "hs-stab-dm9-1.caf"; sourceTree = "<group>"; };
@@ -2597,10 +2607,12 @@
 		F7B0248893630A85A41C3F53 /* syn-bassDH-30.caf */ = {isa = PBXFileReference; path = "syn-bassDH-30.caf"; sourceTree = "<group>"; };
 		F821482AD739F07A85EFB8D6 /* rl-ir-room-48.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "rl-ir-room-48.wav"; sourceTree = "<group>"; };
 		F825E06480D56144952B98D0 /* sl-clap-1-44.caf */ = {isa = PBXFileReference; path = "sl-clap-1-44.caf"; sourceTree = "<group>"; };
+		F88355AA3A72E3DBF931EBD9 /* PianoHand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PianoHand.swift; sourceTree = "<group>"; };
 		F8BEAF5E2D2A92597613143F /* il-tom-47.caf */ = {isa = PBXFileReference; path = "il-tom-47.caf"; sourceTree = "<group>"; };
 		F8E0155FC327CAEA6838C489 /* tomHi-2a.caf */ = {isa = PBXFileReference; path = "tomHi-2a.caf"; sourceTree = "<group>"; };
 		F8E7C59A8934E768F1FC393E /* rho-55-2.caf */ = {isa = PBXFileReference; path = "rho-55-2.caf"; sourceTree = "<group>"; };
 		F93B6EE1D96764F7F0245C87 /* egt-72-1-1.caf */ = {isa = PBXFileReference; path = "egt-72-1-1.caf"; sourceTree = "<group>"; };
+		F9640DF217555FAF9E37EF91 /* LICENSE-PermanentMarker.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "LICENSE-PermanentMarker.txt"; sourceTree = "<group>"; };
 		F975A18BA53AAA708CA76137 /* rho-91-2.caf */ = {isa = PBXFileReference; path = "rho-91-2.caf"; sourceTree = "<group>"; };
 		F9916D796511E1DA9DAF5A6D /* gl-ir-room-44.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "gl-ir-room-44.wav"; sourceTree = "<group>"; };
 		F9B3CA8FC9D1A996ED1AF090 /* gtr-63-4-1.caf */ = {isa = PBXFileReference; path = "gtr-63-4-1.caf"; sourceTree = "<group>"; };
@@ -2657,6 +2669,7 @@
 				6D22A22DD5118AFC78AFC834 /* LessonState.swift */,
 				B49F1245CEFEEE9F08A39322 /* NoteNeedle.swift */,
 				741B6FAE2C8DFD9129905CEB /* PadGrid.swift */,
+				F88355AA3A72E3DBF931EBD9 /* PianoHand.swift */,
 				FA790BF88E73C0B5DF170960 /* Player.swift */,
 				E07A63A5FC219ACC477B67AD /* Player+Calibration.swift */,
 				592816744B66380FA050F5A3 /* Player+Call.swift */,
@@ -2692,6 +2705,7 @@
 		198CBE8EE9F2A0C1AFA6CA0C /* Design */ = {
 			isa = PBXGroup;
 			children = (
+				11784B63B02C2BB550103413 /* InkWear.metal */,
 				DDA2E059550C55393115E028 /* Motifs.swift */,
 				6D51899E989F6434C96582B7 /* Palette.swift */,
 				2EB0F4D78200DCDD38F7A4E4 /* Typography.swift */,
@@ -4124,12 +4138,16 @@
 				ADF5B2CA1FF75C408D4E4C8F /* BarlowCondensed-Bold.ttf */,
 				4C180D94B827AAE27D7B1F71 /* BarlowCondensed-Medium.ttf */,
 				4F382B2AB48E9361C1F8B665 /* BarlowCondensed-SemiBold.ttf */,
+				C854261ACA01BFD7E6C8A361 /* Caprasimo-Regular.ttf */,
 				D6657C6378F12CE78BA8808A /* IMFeENit28P.ttf */,
 				01C4E056AB0107735C22EDAD /* IMFeENrm28P.ttf */,
+				F9640DF217555FAF9E37EF91 /* LICENSE-PermanentMarker.txt */,
 				6AF5CDB5B7E40A40B055F04D /* OFL-AlfaSlabOne.txt */,
 				8F276C619A3575FBDD7C5ABB /* OFL-Anton.txt */,
 				846D3F5E8CC590FAA9C4E5FB /* OFL-BarlowCondensed.txt */,
+				AF39CA1D9FA2D0E1C04F5A8A /* OFL-Caprasimo.txt */,
 				1A999DA835BA55AA194CAB51 /* OFL-IMFellEnglish.txt */,
+				E948557FE9C6130004C3FF51 /* PermanentMarker-Regular.ttf */,
 			);
 			path = Fonts;
 			sourceTree = "<group>";
@@ -4208,12 +4226,16 @@
 				9BF5946DD80B93E97D06CDDA /* BarlowCondensed-Bold.ttf in Resources */,
 				FBC751862AED3A90578E4C5A /* BarlowCondensed-Medium.ttf in Resources */,
 				4E11461E7A77003B2903359E /* BarlowCondensed-SemiBold.ttf in Resources */,
+				49DCA15010C8F6A7570D21BE /* Caprasimo-Regular.ttf in Resources */,
 				0F19138B550FBE334617C08B /* IMFeENit28P.ttf in Resources */,
 				0B6E8C84BEF130E3DDA35312 /* IMFeENrm28P.ttf in Resources */,
+				5ACA747DE9D460DDA36E4832 /* LICENSE-PermanentMarker.txt in Resources */,
 				FCDD58274F759A018B9E5432 /* OFL-AlfaSlabOne.txt in Resources */,
 				2EC58584F1AF9558E2CBC014 /* OFL-Anton.txt in Resources */,
 				44A843F44C93E8F1B6E4CEFB /* OFL-BarlowCondensed.txt in Resources */,
+				6265F4895B177668613522B6 /* OFL-Caprasimo.txt in Resources */,
 				BF44BD280639B4A95A5669AC /* OFL-IMFellEnglish.txt in Resources */,
+				D2B8E8B290901BA6B6855B80 /* PermanentMarker-Regular.ttf in Resources */,
 				964E6D671E96837CBF3F7D26 /* band-blues-C.json in Resources */,
 				BEBB94F15C61C56375458B1F /* band-minor-A.json in Resources */,
 				A3ECB10320CC65363BD76607 /* bass-28.caf in Resources */,
@@ -5459,6 +5481,7 @@
 				C3FFEC6D5ED7F94121E2EF3C /* Improv.swift in Sources */,
 				56544220E5BD84CE459C0826 /* ImprovClient.swift in Sources */,
 				35C4AF3E7BDB9D2EACBFCFD5 /* ImprovSheet.swift in Sources */,
+				D16D03A2B2F3F35B92A9A941 /* InkWear.metal in Sources */,
 				A347CAA2BBF8DC6A234F8AE5 /* InputDevice.swift in Sources */,
 				A0F9C9AAFB9179A77C2FF87B /* Instrument.swift in Sources */,
 				C25895F6E791893675286169 /* KeyCatcher.swift in Sources */,
@@ -5484,6 +5507,7 @@
 				397460055807045A000817CC /* NoteNeedle.swift in Sources */,
 				1873D54D270B78AC0F476F81 /* PadGrid.swift in Sources */,
 				3909840B40585E2246E44DAE /* Palette.swift in Sources */,
+				C23E0D225C675ED1C4C11C89 /* PianoHand.swift in Sources */,
 				491C70651B5EE9F1BD865D38 /* PlayChart.swift in Sources */,
 				AF91C83B91F43C0445D080B9 /* Player+Calibration.swift in Sources */,
 				2DF0DFF16EDF8B5F84BE577C /* Player+Call.swift in Sources */,

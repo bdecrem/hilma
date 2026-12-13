@@ -22,7 +22,7 @@ struct CalibrationScreen: View {
                     app.leaveCalibration()
                 }
                 Text("Timing")
-                    .font(.display(compact ? 34 : 44))
+                    .screenTitle(compact ? 34 : 44)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                 StaffLines()

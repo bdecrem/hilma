@@ -28,7 +28,9 @@ extension Font {
     /// The voice: IM Fell English italic. A lesson's or a song's name, a verdict, the tagline.
     /// (Takt's look sets these names as titles: the `voice(_:)` view modifier.)
     static func voice(_ size: CGFloat) -> Font {
-        .custom("IM_FELL_English_Italic", fixedSize: size)
+        // Handbill: the landing page's headline face on a name set big; small names keep Fell.
+        if Skin.current.poster, size >= 26 { return .custom("Caprasimo-Regular", fixedSize: size * 0.82) }
+        return .custom("IM_FELL_English_Italic", fixedSize: size)
     }
 
     /// A chord's name on the chart: Barlow Condensed SemiBold, or Takt's display face.
@@ -66,6 +68,8 @@ struct VoiceTitle: ViewModifier {
         if Skin.current.typeface == .takt {
             // No title outranks the word mark (52): capped at 44, Takt's biggest title.
             content.font(.display(min(size, 44))).textCase(.uppercase)
+        } else if Skin.current.poster, size >= 26 {
+            content.font(.voice(size)).textCase(nil).inkWorn()
         } else {
             content.font(.voice(size))
         }
@@ -147,6 +151,22 @@ struct BodyText: ViewModifier {
 }
 
 extension View {
+    /// Handbill: printed short of ink, the way a poster comes off a worn press: the edges eaten a
+    /// little and nudged off true (`InkWear.metal`). Nothing in other skins.
+    @ViewBuilder func inkWorn() -> some View {
+        let ink = Skin.current.wear.ink
+        if ink > 0 {
+            self.layerEffect(ShaderLibrary.inkWear(.float(Float(ink))), maxSampleOffset: CGSize(width: 1, height: 1))
+        } else {
+            self
+        }
+    }
+
+    /// A screen's title (`ScreenTitle`).
+    func screenTitle(_ size: CGFloat) -> some View {
+        modifier(ScreenTitle(size: size))
+    }
+
     func dataLabel(_ size: CGFloat = 12, weight: Font.Weight = .regular) -> some View {
         modifier(DataLabel(size: size, weight: weight))
     }
@@ -158,5 +178,23 @@ extension View {
     /// The name of what you are playing (`VoiceTitle`).
     func voice(_ size: CGFloat) -> some View {
         modifier(VoiceTitle(size: size))
+    }
+}
+
+/// A screen's title: the display face, or in Handbill the landing page's headline face,
+/// Caprasimo, printed short of ink. Caprasimo comes in one weight, a heavy one, so it goes only
+/// on titles (and big names, `VoiceTitle`): everything else set in `display` (numbers, chord
+/// names, small headers) stays Barlow, where a fat face would fill in. It is set the way the
+/// landing page sets it, never in capitals: Caprasimo in caps shouts (the inner `textCase(nil)`
+/// wins over a call site's `.textCase(.uppercase)`).
+struct ScreenTitle: ViewModifier {
+    let size: CGFloat
+
+    func body(content: Content) -> some View {
+        if Skin.current.poster {
+            content.font(.custom("Caprasimo-Regular", fixedSize: size * 0.8)).textCase(nil).inkWorn()
+        } else {
+            content.font(.display(size))
+        }
     }
 }

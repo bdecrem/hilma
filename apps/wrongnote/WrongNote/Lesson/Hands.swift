@@ -5,13 +5,14 @@ import SwiftUI
 /// whole-hand pose), `next` is outlined `cue`, `tuck` folds the thumb in under the palm, `right`
 /// mirrors the drawing for the left hand.
 enum HandStyle: String, CaseIterable, Identifiable {
-    case kontur, linie, skizze, automat, greif, schaltplan, bauhaus
+    case wrongNote, kontur, linie, skizze, automat, greif, schaltplan, bauhaus
 
     static let key = "hand"
     var id: String { rawValue }
 
     var title: String {
         switch self {
+        case .wrongNote: "Wrong Note"
         case .kontur: "Kontur"
         case .linie: "Linie"
         case .skizze: "Skizze"
@@ -24,6 +25,7 @@ enum HandStyle: String, CaseIterable, Identifiable {
 
     var detail: String {
         switch self {
+        case .wrongNote: "One smooth line, a real hand's proportions"
         case .kontur: "One outline, traced from a photo"
         case .linie: "A clean hand-drawn line"
         case .skizze: "A normal hand, sketched"
@@ -49,7 +51,7 @@ struct HandView: View {
     var right = true
     /// A fixed style (the Settings thumbnails); nil draws the chosen one.
     var style: HandStyle? = nil
-    @AppStorage(HandStyle.key) private var chosen: HandStyle = .kontur
+    @AppStorage(HandStyle.key) private var chosen: HandStyle = .wrongNote
 
     /// Finger geometry, right hand: (center x, top y, width), thumb to pinky by number. Fingers
     /// end at `fingerBottom`; the thumb is `thumbLength` long from its base in the palm's side.
@@ -74,7 +76,7 @@ struct HandView: View {
     var body: some View {
         GeometryReader { g in
             let s = min(g.size.width / 240, g.size.height / 200)
-            drawing
+            drawing(heavy: s * 240 < 130)
                 .frame(width: 240, height: 200)
                 .scaleEffect(s)
                 .frame(width: g.size.width, height: g.size.height)
@@ -84,8 +86,10 @@ struct HandView: View {
     }
 
     @ViewBuilder
-    private var drawing: some View {
-        if current == .kontur {
+    private func drawing(heavy: Bool) -> some View {
+        if current == .wrongNote {
+            PianoHand(tone: tone, tuck: tuck, right: right, heavy: heavy)
+        } else if current == .kontur {
             KonturHand(motion: KonturMotion(fold: tuck ? 1 : 0, press: (2...5).map { tone($0) == .on ? 1 : 0 }),
                        tone: tone, right: right)
                 .frame(width: 240, height: 200)
@@ -135,7 +139,7 @@ struct HandView: View {
         let t = tone(f)
         switch current {
         case .linie: LinieFinger(tone: t, w: w, len: len, seed: f, ghost: ghost)
-        case .kontur, .skizze: EmptyView()
+        case .wrongNote, .kontur, .skizze: EmptyView()
         case .automat: AutomatFinger(tone: t, w: w, len: len, thumb: thumb)
         case .greif: GreifFinger(tone: t, w: w, len: len)
         case .schaltplan: SchaltplanFinger(tone: t, w: w, len: len)
@@ -147,7 +151,7 @@ struct HandView: View {
     private var palm: some View {
         switch current {
         case .linie: LiniePalm()
-        case .kontur, .skizze: EmptyView()
+        case .wrongNote, .kontur, .skizze: EmptyView()
         case .automat: AutomatPalm()
         case .greif: GreifPalm()
         case .schaltplan: SchaltplanPalm()
@@ -159,7 +163,7 @@ struct HandView: View {
     private func number(_ f: Int, width w: CGFloat, length len: CGFloat, counter: Double) -> some View {
         let t = tone(f)
         let dy: CGFloat = switch current {
-        case .kontur, .linie, .skizze: 24
+        case .wrongNote, .kontur, .linie, .skizze: 24
         case .automat: 26
         case .greif: 40
         case .schaltplan: 34

@@ -43,4 +43,4 @@ left hand), `small` (heavier line), `background` (a colour behind the hand), `se
 ## In the app
 
 The app's own hands are in `apps/wrongnote/WrongNote/Lesson/Hands.swift` (same 240 by 200 box). This
-drawing is not in the app yet. Its thumb pivots at (97,170): -31 degrees at rest, +40 tucked.
+drawing is in the app as `Lesson/PianoHand.swift` (the default hand). Its thumb pivots at (97,170): -31 degrees at rest, +40 tucked.

@@ -22,6 +22,7 @@ struct StaffLines: View {
             if Skin.current.rails {
                 Rectangle()
                     .fill(Palette.rail)
+                    .overlay(Tarnish())
                     .frame(height: 2)
                     .opacity(0.8)
             } else {

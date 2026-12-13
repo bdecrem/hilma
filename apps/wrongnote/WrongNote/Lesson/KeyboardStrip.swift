@@ -67,7 +67,7 @@ struct KeyboardStrip: View {
             // The rail over the keys: the landing page's brass line, unpolished (not in Takt's look).
             .overlay(alignment: .top) {
                 if Skin.current.rails {
-                    Rectangle().fill(Palette.rail).frame(height: 4).offset(y: -5).allowsHitTesting(false)
+                    Rectangle().fill(Palette.rail).overlay(Tarnish()).frame(height: 4).offset(y: -5).allowsHitTesting(false)
                 }
             }
             .overlay {
@@ -208,8 +208,12 @@ struct Key: View {
         default: black ? Palette.blackKeyInk : Palette.whiteKeyInk
         }
 
+        let worn = Skin.current.wear.wornKeys && role == .rest
         ZStack(alignment: .bottom) {
             shape.fill(fill)
+            if Skin.current.wear.wornKeys {
+                KeyWear(note: note, black: black).clipShape(shape)
+            }
             // The ghost: blue light on the key, faint for the one that comes next, stronger
             // when it is due.
             if role == .next || role == .now {
@@ -230,7 +234,9 @@ struct Key: View {
                 }
                 // With the keycaps on, an unnamed white key keeps the name's room, so every cap
                 // sits on one row.
-                if role != .rest || (!black && (note % 12 == 0 || keyCap != nil)) {
+                if worn, !black, note % 12 == 0 {
+                    Tape(text: Self.name(note))
+                } else if role != .rest || (!black && (note % 12 == 0 || keyCap != nil)) {
                     Text(black ? PlayChart.name(note) : Self.name(note))
                         .dataLabel(black ? 9 : 11, weight: .medium)
                         .foregroundStyle(ink.opacity(role == .rest ? 0.55 : 1))
@@ -285,5 +291,84 @@ extension EnvironmentValues {
     var offscreen: Bool {
         get { self[OffscreenKey.self] }
         set { self[OffscreenKey.self] = newValue }
+    }
+}
+
+/// Handbill: the keys of an old upright (`Skin.Wear.wornKeys`), the same every launch. No two
+/// ivories are quite alike, grime collects at the back by the fallboard, the front of a black key
+/// is rubbed lighter, one key has lost a corner to the wood, the F above middle C has gone dull.
+private struct KeyWear: View {
+    let note: Int
+    let black: Bool
+
+    /// 0...1, fixed per key and salt.
+    private func h(_ salt: Int) -> Double {
+        var x = UInt64(truncatingIfNeeded: note &* 7919 &+ salt &* 104_729)
+        x = (x ^ (x >> 13)) &* 0x5BD1E995
+        x ^= x >> 15
+        return Double(x % 1000) / 1000
+    }
+
+    var body: some View {
+        let grime = Color(hex: 0x5A4426)
+        ZStack {
+            if black {
+                LinearGradient(colors: [.clear, Color.white.opacity(0.07)], startPoint: UnitPoint(x: 0.5, y: 0.7), endPoint: .bottom)
+            } else {
+                // Each ivory yellowed its own amount, and a little more on the keys played most.
+                grime.opacity(0.03 + 0.07 * h(1) + (note == 65 ? 0.08 : 0))
+                LinearGradient(colors: [grime.opacity(0.16 + 0.08 * h(2)), .clear], startPoint: .top, endPoint: UnitPoint(x: 0.5, y: 0.14))
+                if note == 64 {
+                    // A chipped corner: the wood under the key top.
+                    GeometryReader { g in
+                        Path { p in
+                            let x = g.size.width, y = g.size.height
+                            p.move(to: CGPoint(x: x, y: y - 13))
+                            p.addLine(to: CGPoint(x: x - 3, y: y - 9))
+                            p.addLine(to: CGPoint(x: x - 7, y: y - 1))
+                            p.addLine(to: CGPoint(x: x - 9, y: y))
+                            p.addLine(to: CGPoint(x: x, y: y))
+                            p.closeSubpath()
+                        }
+                        .fill(Color(hex: 0xA98352).opacity(0.85))
+                    }
+                }
+            }
+        }
+        .allowsHitTesting(false)
+    }
+}
+
+/// A strip of masking tape with a key's name in marker, the way a teacher labels the Cs.
+private struct Tape: View {
+    let text: String
+
+    var body: some View {
+        Text(text)
+            .font(.custom("PermanentMarker-Regular", fixedSize: 14))
+            .foregroundStyle(Color(hex: 0x221E19).opacity(0.9))
+            .padding(.horizontal, 5)
+            .frame(minWidth: 30, minHeight: 21)
+            .background(Color(hex: 0xD9C9A0).opacity(0.82))
+            .rotationEffect(.degrees(-2.5))
+            .accessibilityHidden(true)
+    }
+}
+
+/// The rail's brass, tarnished in patches: darker here and there along its length.
+struct Tarnish: View {
+    var body: some View {
+        LinearGradient(stops: [
+            .init(color: .black.opacity(0.0), location: 0),
+            .init(color: .black.opacity(0.28), location: 0.09),
+            .init(color: .black.opacity(0.05), location: 0.2),
+            .init(color: .black.opacity(0.0), location: 0.38),
+            .init(color: .black.opacity(0.34), location: 0.47),
+            .init(color: .black.opacity(0.08), location: 0.55),
+            .init(color: .black.opacity(0.0), location: 0.72),
+            .init(color: .black.opacity(0.22), location: 0.86),
+            .init(color: .black.opacity(0.0), location: 1),
+        ], startPoint: .leading, endPoint: .trailing)
+        .opacity(Skin.current.wear.wornKeys ? 1 : 0)
     }
 }

@@ -14,7 +14,7 @@ struct ResultScreen: View {
         VStack(alignment: .leading, spacing: 0) {
             HStack(alignment: .center, spacing: 16) {
                 Text("\(player?.content.code ?? "") \(player?.content.title ?? "")")
-                    .font(.display(compact ? 30 : 44))
+                    .screenTitle(compact ? 30 : 44)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)

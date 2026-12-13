@@ -265,7 +265,7 @@ struct EarModuleScreen: View {
                     app.route = .lessons
                 }
                 Text(LessonEntry.ear.title)
-                    .font(.display(compact ? 30 : 44))
+                    .screenTitle(compact ? 30 : 44)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)

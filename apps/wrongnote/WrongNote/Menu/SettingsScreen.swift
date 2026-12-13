@@ -31,7 +31,7 @@ struct SettingsScreen: View {
                     app.route = .lessons
                 }
                 Text("Settings")
-                    .font(.display(compact ? 34 : 44))
+                    .screenTitle(compact ? 34 : 44)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                 StaffLines()

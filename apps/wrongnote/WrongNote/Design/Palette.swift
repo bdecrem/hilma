@@ -25,8 +25,13 @@ enum Theme: String {
 ///   `signal`, denim `cue`), its type (SF Pro compressed heavy, American Typewriter labels, New
 ///   York body), its 6 and 8 pt corners, five hairlines for a staff, a keyboard of dark keys, and
 ///   no grain.
+/// - `handbill`: the landing page's look (2026-12-13, ola.cx/design/wrong-note/landing?alt=7): the
+///   Back Room's colours with its headline face, Caprasimo, on the big titles, and grit that is
+///   not specks: the titles printed short of ink (worn edges, `inkWorn()`), the keys of an old
+///   upright (no two ivories alike, grime at the back, one chipped key, masking tape on the Cs
+///   with the name in marker), the rail tarnished in patches. Small to medium, never loud.
 enum Skin: String, CaseIterable, Identifiable {
-    case takt, backRoom, juke, bulb
+    case takt, backRoom, juke, bulb, handbill
 
     static let key = "skin"
     /// What a new install opens in, and what an unknown stored name falls back to.
@@ -45,6 +50,7 @@ enum Skin: String, CaseIterable, Identifiable {
         case .backRoom: "Back Room"
         case .juke: "Juke Joint"
         case .bulb: "Bare Bulb"
+        case .handbill: "Handbill"
         }
     }
 
@@ -52,6 +58,9 @@ enum Skin: String, CaseIterable, Identifiable {
     enum Typeface { case barlow, takt }
 
     var typeface: Typeface { self == .takt ? .takt : .barlow }
+
+    /// Caprasimo on the big titles (`Font.display`, `Font.voice`).
+    var poster: Bool { self == .handbill }
 
     /// The brass rail in a screen's header and over the keys. Takt draws five hairlines, a staff,
     /// in the header and nothing over the keys.
@@ -73,6 +82,10 @@ enum Skin: String, CaseIterable, Identifiable {
         let grain: Double
         let scuffs: Double
         let vignette: Double
+        /// Titles printed short of ink (`inkWorn()`), 0...1.
+        var ink: Double = 0
+        /// The keys of an old upright (`Key`).
+        var wornKeys = false
     }
 
     var wear: Wear {
@@ -80,6 +93,8 @@ enum Skin: String, CaseIterable, Identifiable {
         case .takt: Wear(grain: 0, scuffs: 0, vignette: 0)
         case .backRoom: Wear(grain: 0.035, scuffs: 0, vignette: 0)
         case .juke, .bulb: Wear(grain: 0.17, scuffs: 1, vignette: 0.5)
+        // No dust or scratches: the grit is in the type and the keys, not laid over the picture.
+        case .handbill: Wear(grain: 0.045, scuffs: 0, vignette: 0.22, ink: 1, wornKeys: true)
         }
     }
 
@@ -94,7 +109,7 @@ enum Skin: String, CaseIterable, Identifiable {
                           signal: c(0xF2811F), cue: c(0x8DA9D6), mastery: c(0xD9A35E), good: c(0x4ADE80), warn: c(0xFACC15),
                           bad: c(0xF87171), rail: c(0x322B21), lane: c(0x100E0B), blackKey: c(0x0D0D0D), ivory: c(0xF3E9D6),
                           whiteKey: c(0x1C1813), whiteKeyInk: c(0xF3E9D6), blackKeyInk: c(0xF2F0EB), keyEdge: c(0x322B21))
-        case .backRoom:
+        case .backRoom, .handbill:
             return Colors(ground: c(0x0A0B11), panel: c(0x13141D), line: c(0x2A2B38), text: c(0xE4DDCB), muted: c(0x8A8C9E),
                           signal: c(0xC9A45C), cue: c(0x4A74FF), mastery: c(0xE9CD8A), good: c(0x4FBF7A), warn: c(0xD9A441),
                           bad: c(0xE0533F), rail: c(0x9C7C40), lane: c(0x0E0F17), blackKey: c(0x07080E), ivory: c(0xD8D1BE))

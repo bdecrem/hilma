@@ -1717,7 +1717,7 @@ enum LessonCheck {
         let folded = SkizzeSilhouette(fold: 1).path(in: box).boundingRect
         check("the Skizze silhouette stays in its box", box.insetBy(dx: -2, dy: -2).contains(out) && box.contains(folded),
               "out \(Int(out.minX))…\(Int(out.maxX)) × \(Int(out.minY))…\(Int(out.maxY)), folded \(Int(folded.minX))…\(Int(folded.maxX))")
-        check("the folded thumb sits under the palm", out.minX < 12 && folded.minX > 60 && HandStyle.allCases.count == 7
+        check("the folded thumb sits under the palm", out.minX < 12 && folded.minX > 60 && HandStyle.allCases.count == 8
               && HandStyle(rawValue: "skizze") == .skizze && HandStyle(rawValue: "kontur") == .kontur)
 
         // The Kontur hand: every part inside the box, the thumb out beside the palm at rest and,

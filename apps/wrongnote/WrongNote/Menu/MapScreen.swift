@@ -129,7 +129,7 @@ private struct MapHeader: View {
 
     private var title: some View {
         Text("Map")
-            .font(.display(compact ? 38 : 48))
+            .screenTitle(compact ? 38 : 48)
             .textCase(.uppercase)
             .foregroundStyle(Palette.text)
             .fixedSize()

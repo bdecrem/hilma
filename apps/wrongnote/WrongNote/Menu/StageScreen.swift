@@ -81,7 +81,7 @@ struct StageScreen: View {
         VStack(alignment: .leading, spacing: 0) {
             HStack(alignment: .center, spacing: 16) {
                 Text("Songs")
-                    .font(.display(compact ? 40 : 52))
+                    .screenTitle(compact ? 40 : 52)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                 StaffLines()

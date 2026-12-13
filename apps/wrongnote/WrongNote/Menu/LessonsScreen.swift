@@ -194,7 +194,7 @@ struct LessonRow: View {
         let enabled = status.open
         HStack(alignment: .center, spacing: compact ? 14 : 20) {
             Text(entry.code)
-                .font(.display(compact ? 40 : 52))
+                .screenTitle(compact ? 40 : 52)
                 .foregroundStyle(enabled ? Palette.text : Palette.muted)
                 .frame(width: compact ? 58 : 76, alignment: .leading)
             VStack(alignment: .leading, spacing: 6) {

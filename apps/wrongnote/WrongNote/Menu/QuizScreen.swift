@@ -16,7 +16,7 @@ struct QuizScreen: View {
                     app.leaveQuiz()
                 }
                 Text(session.mode == .placement ? "Ear check" : "Today's five")
-                    .font(.display(compact ? 34 : 44))
+                    .screenTitle(compact ? 34 : 44)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)

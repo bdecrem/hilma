@@ -135,7 +135,7 @@ the steamboat were each made a second time as bolder shapes for that reason.
 `branding/icon.py` writes the Back Room icon from the page's own geometry (`art.tsx`,
 `BackRoomIcon`) as `branding/icon.svg` and renders every size into the asset catalog.
 
-## The hand (2026-12-13, drawn, not yet in the app)
+## The hand (2026-12-13, in the app)
 
 Bart called the old Hand picker (Kontur, Linie, Skizze, Automat, Greif, Schaltplan, Bauhaus in
 `Lesson/Hands.swift`) terrible. A brush-ink and a woodcut hand followed and he turned both down
@@ -150,5 +150,31 @@ knuckle, and a shorter thumb growing from the low, fleshy side of the palm. Same
 outlined blue (`cue`), a tucked thumb is a dashed thumb under the palm, the left hand is the right one
 mirrored with upright numbers, and `small` thickens the line for 64 to 120 px.
 `scripts/wrongnote/hand-export.ts` writes the 26 files to `branding/hand/` and
-`public/design/wrong-note/hand/`; the designs page shows it at ola.cx/design/wrong-note#hand. Not yet
-ported into `Hands.swift`.
+`public/design/wrong-note/hand/`; the designs page shows it at ola.cx/design/wrong-note#hand. In the
+app it is `Lesson/PianoHand.swift`, a point-for-point port drawn in the skin's colours (Canvas), the
+`HandStyle.wrongNote` case of `HandView` and the default for every skin; the heavier line switches on
+when the hand is drawn under 130 pt wide. The seven old styles stay compiled in behind it.
+
+## Handbill (`Skin.handbill`, 2026-12-13, not the default)
+
+The landing page's look (ola.cx/design/wrong-note/landing?alt=7) in the app: the Back Room's colours,
+Caprasimo for the headline, and grit that is not specks (Bart: every agent adds specks when asked for
+grit; that is not it). Settings → Display → Look, fifth; `-skin handbill`.
+
+- **Caprasimo only on titles.** It has one weight, a heavy one. At title size (a screen's name, a
+  lesson's or song's name, 26 pt and up) that weight is what makes it a headline; under that its
+  counters fill in, so labels, numbers, chord names and small names stay Barlow and Fell. Titles go
+  through `screenTitle(_:)` (Barlow `display` in the other skins) and `voice(_:)`, at 0.8 and 0.82 of
+  the asked size (it sets much bigger than Barlow). Never in capitals: Caprasimo in caps shouts, and
+  the landing page sets it in sentence case, so `screenTitle` overrides a call site's uppercase.
+- **The type is printed short of ink** (`inkWorn()`, `Design/InkWear.metal`): edges sampled a
+  fraction of a point off true and eaten where a slow noise says the press was light. That thins the
+  heavy face a little, which is the answer to its weight. Only on the titles.
+- **The keys of an old upright** (`KeyWear` in `KeyboardStrip.swift`): no two ivories alike, grime at
+  the back by the fallboard, the black keys rubbed lighter at the front, E4 chipped to the wood, F4
+  gone dull, and masking tape on each C with its name in Permanent Marker.
+- **The rail tarnished in patches** (`Tarnish`), over the keys and under the screen names.
+- No dust, scratches or stains; grain a touch over the Back Room's, the corners a little dark.
+  Small to medium, never loud (Bart, on the landing page: "too loud ... I want small to medium").
+
+Building the shader needs Xcode's Metal toolchain (`xcodebuild -downloadComponent MetalToolchain`).

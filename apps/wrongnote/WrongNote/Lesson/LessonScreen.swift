@@ -259,7 +259,7 @@ struct CardPanel: View {
             // The picture and the words scroll where the box is short (the phone); Continue stays.
             let content = VStack(alignment: .leading, spacing: compact ? 10 : 20) {
                 Text(title)
-                    .font(.display(compact ? 24 : 36))
+                    .screenTitle(compact ? 24 : 36)
                     .textCase(.uppercase)
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)

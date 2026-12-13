@@ -26,7 +26,7 @@ struct StepPanel: View {
                     Image(systemName: "checkmark.circle.fill")
                         .font(.system(size: compact ? 22 : 28, weight: .semibold))
                     Text(c.next != nil ? "Part complete" : state.moduleSong != nil ? "Parts complete" : "Lesson complete")
-                        .font(.display(compact ? 28 : 40))
+                        .screenTitle(compact ? 28 : 40)
                         .textCase(.uppercase)
                 }
                 .foregroundStyle(Palette.good)
@@ -97,7 +97,7 @@ struct StepPanel: View {
     @ViewBuilder
     private func about(_ s: LessonEngine.StepInfo, compact: Bool, titleSize: CGFloat, hand: Bool) -> some View {
         Text(s.title)
-            .font(.display(titleSize))
+            .screenTitle(titleSize)
             .textCase(.uppercase)
             .foregroundStyle(Palette.text)
         HStack(alignment: .firstTextBaseline, spacing: 8) {
@@ -185,7 +185,7 @@ struct OctavePanel: View {
         let name = String(Key.name(octave.start).prefix { !$0.isNumber && $0 != "-" })
         VStack(alignment: .leading, spacing: compact ? 10 : 16) {
             Text("\(n == 1 ? "One octave" : "\(n) octaves") \(octave.octaves > 0 ? "lower" : "higher")")
-                .font(.display(compact ? 30 : 44))
+                .screenTitle(compact ? 30 : 44)
                 .textCase(.uppercase)
                 .foregroundStyle(Palette.signal)
             Text("Right notes, wrong place. Play the lit \(name) to start again.")
