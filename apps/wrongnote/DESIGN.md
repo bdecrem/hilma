@@ -167,9 +167,16 @@ grit; that is not it). Settings → Display → Look, fifth; `-skin handbill`.
   through `screenTitle(_:)` (Barlow `display` in the other skins) and `voice(_:)`, at 0.8 and 0.82 of
   the asked size (it sets much bigger than Barlow). Never in capitals: Caprasimo in caps shouts, and
   the landing page sets it in sentence case, so `screenTitle` overrides a call site's uppercase.
-- **The type is printed short of ink** (`inkWorn()`, `Design/InkWear.metal`): edges sampled a
-  fraction of a point off true and eaten where a slow noise says the press was light. That thins the
-  heavy face a little, which is the answer to its weight. Only on the titles.
+- **The type is printed short of ink** (`inkWorn(size:)`, `Design/InkWear.metal`), the landing
+  page's headline filter (`InkFilter` in `gritty.tsx`) made for the app. Two things, both soft: the
+  edge is read a fraction of a point off true along a smooth noise (a move, so the edge keeps its
+  antialiased pixel), and the whole letter goes 0 to 26% transparent in patches about a third of a
+  letter wide, so the dark ground comes through where the ink ran thin. Both scale with the type's
+  size. Only on the titles. The first version (2026-12-13) cut the edge at a threshold and wobbled
+  it at the size of a pixel; Bart: "pixelated ... silly / tacky ... amateur" beside the landing
+  page. The rule it broke: wear on type is tone and a soft edge, never a hard cut, and nothing
+  about it may be the size of a pixel. Judge it on a full-resolution window capture, title
+  cropped, beside the landing page.
 - **The keys of an old upright** (`KeyWear` in `KeyboardStrip.swift`): no two ivories alike, grime at
   the back by the fallboard, the black keys rubbed lighter at the front, E4 chipped to the wood, F4
   gone dull, and masking tape on each C with its name in Permanent Marker.

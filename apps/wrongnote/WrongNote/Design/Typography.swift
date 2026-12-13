@@ -69,7 +69,7 @@ struct VoiceTitle: ViewModifier {
             // No title outranks the word mark (52): capped at 44, Takt's biggest title.
             content.font(.display(min(size, 44))).textCase(.uppercase)
         } else if Skin.current.poster, size >= 26 {
-            content.font(.voice(size)).textCase(nil).inkWorn()
+            content.font(.voice(size)).textCase(nil).inkWorn(size: size * 0.82)
         } else {
             content.font(.voice(size))
         }
@@ -153,10 +153,11 @@ struct BodyText: ViewModifier {
 extension View {
     /// Handbill: printed short of ink, the way a poster comes off a worn press: the edges eaten a
     /// little and nudged off true (`InkWear.metal`). Nothing in other skins.
-    @ViewBuilder func inkWorn() -> some View {
+    /// `size` is the type's size in points: the wear scales with it.
+    @ViewBuilder func inkWorn(size: CGFloat) -> some View {
         let ink = Skin.current.wear.ink
         if ink > 0 {
-            self.layerEffect(ShaderLibrary.inkWear(.float(Float(ink))), maxSampleOffset: CGSize(width: 1, height: 1))
+            self.layerEffect(ShaderLibrary.inkWear(.float(Float(ink)), .float(Float(size))), maxSampleOffset: CGSize(width: 2, height: 2))
         } else {
             self
         }
@@ -192,7 +193,7 @@ struct ScreenTitle: ViewModifier {
 
     func body(content: Content) -> some View {
         if Skin.current.poster {
-            content.font(.custom("Caprasimo-Regular", fixedSize: size * 0.8)).textCase(nil).inkWorn()
+            content.font(.custom("Caprasimo-Regular", fixedSize: size * 0.8)).textCase(nil).inkWorn(size: size * 0.8)
         } else {
             content.font(.display(size))
         }
