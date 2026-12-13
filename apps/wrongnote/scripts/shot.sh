@@ -30,7 +30,8 @@ open -n -g "$app" --args -Silent 1 -Offline 1 -ProgressFile "${PROGRESS:-/tmp/wr
 pid=""
 for _ in $(seq 1 20); do
   for p in $(pgrep -x "Wrong Note" || true); do
-    case " $before " in *" $p "*) ;; *) pid=$p ;; esac
+    # Only a copy started from this folder's build: another checkout's screenshot copy is not ours.
+    case " $before " in *" $p "*) ;; *) ps -o args= -p "$p" | grep -qF "$PWD/$app" && pid=$p ;; esac
   done
   [ -n "$pid" ] && break
   sleep 0.5
