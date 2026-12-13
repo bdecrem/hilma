@@ -4,21 +4,35 @@
  "module": {
   "code": "w3",
   "title": "Boogie left hand",
-  "detail": "The hard one. Rock C-G, C-A. Right hand stabs chords."
+  "detail": "The hard one. Rock C-G, C-A, then walk the thumb up to B♭."
  },
  "lessons": [
   {
    "title": "The boogie",
-   "skill": "Left hand: pinky on every beat, with one key above it that moves up and back",
+   "skill": "Left hand: the pinky on the root every beat, the thumb rocking between two keys above it",
+   "goal": "2 clean choruses at 72, then 2 swung at 60",
+   "steps": [
+    "rock",
+    "rock-swing"
+   ],
+   "theme": {
+    "glyph": "rock",
+    "title": "The rock",
+    "line": "The thumb rocks G, A, G, A over a pinky on C. Then the same, swung."
+   }
+  },
+  {
+   "title": "Up to the B♭",
+   "skill": "The thumb walks one key further, G, A, B♭, A, up to the song's speed",
    "goal": "2 clean choruses at 72, then 2 at 84",
    "steps": [
     "boogie",
     "boogie-up"
    ],
    "theme": {
-    "glyph": "rock",
-    "title": "The pinky stays",
-    "line": "Pinky on C every beat. With each C, one key above it: G, A, B♭, A. Then start over."
+    "glyph": "walk",
+    "title": "One key further",
+    "line": "Pinky on C, thumb walks G, A, B♭, A. Open the hand for the B♭."
    }
   }
  ],
@@ -77,10 +91,10 @@
  ],
  "steps": [
   {
-   "id": "boogie",
+   "id": "rock",
    "kind": "play",
-   "title": "The boogie",
-   "skill": "lh.boogie.blues12.C",
+   "title": "The rock",
+   "skill": "wn.w3.rock",
    "tempo": 72,
    "gate": 2,
    "band": [
@@ -90,62 +104,673 @@
    "pattern": [
     {
      "beat": 1,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 1,
-     "tone": "fifth",
-     "finger": 2
+     "chord": "C",
+     "note": 55,
+     "finger": 1
     },
     {
      "beat": 2,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 2,
-     "tone": "sixth",
+     "chord": "C",
+     "note": 57,
      "finger": 1
     },
     {
      "beat": 3,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 3,
-     "tone": "seventh",
+     "chord": "C",
+     "note": 55,
      "finger": 1
     },
     {
      "beat": 4,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 4,
-     "tone": "sixth",
+     "chord": "C",
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 52,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 52,
      "finger": 1
     }
    ],
-   "about": "Left hand. Keep your pinky on C and play it on every beat. With each C, play one more key above it: first G, then A, then B♭, then A again. Then start over. The index finger plays the G. The thumb plays the A and the B♭. When the chord changes, move the whole hand. On F, the pinky plays F, and above it C, D, E♭, D. On G, the pinky plays G, and above it D, E, F, E. At 72.",
+   "about": "Left hand, pinky (5) and thumb (1) only. The pinky plays C on every beat. With each C the thumb plays a key above it, rocking G, A, G, A. On F the thumb rocks C and D, and on G it rocks D and E. Move the whole hand when the chord changes, and keep the same shape. At 72.",
    "coach": {
-    "intro": "Pinky on C every beat. Above it: G, A, B♭, A.",
-    "change": "Get ready. {next} is next.",
-    "hold": "{chord}. Pinky on {chord} every beat, one key above it.",
     "clean": "Clean. {left} more.",
     "again": "{problem} Again.",
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
-    "passed": "That's the boogie. Now at the song's speed."
+    "intro": "Pinky on C every beat. Thumb: G, A, G, A.",
+    "change": "{next} next. Same shape, new place.",
+    "hold": "{chord}. Pinky down, thumb rocking.",
+    "passed": "That's the rock. Now swing it."
+   }
+  },
+  {
+   "id": "rock-swing",
+   "kind": "play",
+   "title": "The rock, swung",
+   "skill": "wn.w3.rock-swing",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "feel": "shuffle",
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "C",
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "C",
+     "note": 48,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 1,
+     "chord": "C",
+     "note": 57,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 2,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "C",
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "C",
+     "note": 48,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 2,
+     "chord": "C",
+     "note": 57,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 3,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "C",
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "C",
+     "note": 48,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 3,
+     "chord": "C",
+     "note": 57,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 4,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "C",
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "C",
+     "note": 48,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 4,
+     "chord": "C",
+     "note": 57,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 41,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 50,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 41,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 50,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 41,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 50,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 41,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 50,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 43,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 52,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 43,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 52,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 43,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 52,
+     "finger": 1,
+     "tick": 8
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 43,
+     "finger": 5,
+     "tick": 8
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 52,
+     "finger": 1,
+     "tick": 8
+    }
+   ],
+   "about": "The same rock, twice as often, in the shuffle's long-short rhythm. Play on every beat, and again late, just before the next beat. The pinky plays C every time, and the thumb gets through G, A, G, A in two beats. It is the long-short you played with the five notes, now in the left hand. Slower, at 60.",
+   "coach": {
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "intro": "Long, short. Pinky on C every time.",
+    "change": "{next} next. Keep the swing going.",
+    "hold": "{chord}. Long, short, rocking.",
+    "passed": "That's the shuffle in the left hand."
+   }
+  },
+  {
+   "id": "boogie",
+   "kind": "play",
+   "title": "Up to the B♭",
+   "skill": "wn.w3.boogie",
+   "tempo": 72,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "C",
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "C",
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "C",
+     "note": 58,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "C",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "C",
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 51,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 52,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 53,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 52,
+     "finger": 1
+    }
+   ],
+   "about": "Pinky on C every beat, as before. Now the thumb walks one key further: G, A, B♭, A, then start over. On F it walks C, D, E♭, D, and on G it walks D, E, F, E. The thumb plays all three top keys. The B♭ is a stretch, so open the whole hand instead of reaching with a stiff thumb. Back up to 72.",
+   "coach": {
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "intro": "Pinky on C. Thumb walks G, A, B♭, A.",
+    "change": "{next} next. The same walk, new root.",
+    "hold": "{chord}. Pinky every beat, thumb walking.",
+    "passed": "That's the boogie walk. Now at 84."
    }
   },
   {
    "id": "boogie-up",
    "kind": "play",
    "title": "The boogie at 84",
-   "skill": "lh.boogie.blues12.C",
+   "skill": "wn.w3.boogie-up",
    "tempo": 84,
    "gate": 2,
    "band": [
@@ -156,55 +781,159 @@
    "pattern": [
     {
      "beat": 1,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 1,
-     "tone": "fifth",
-     "finger": 2
+     "chord": "C",
+     "note": 55,
+     "finger": 1
     },
     {
      "beat": 2,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 2,
-     "tone": "sixth",
+     "chord": "C",
+     "note": 57,
      "finger": 1
     },
     {
      "beat": 3,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 3,
-     "tone": "seventh",
+     "chord": "C",
+     "note": 58,
      "finger": 1
     },
     {
      "beat": 4,
-     "tone": "root",
+     "chord": "C",
+     "note": 48,
      "finger": 5
     },
     {
      "beat": 4,
-     "tone": "sixth",
+     "chord": "C",
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "F",
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "F",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "F",
+     "note": 51,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "F",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "G",
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 2,
+     "chord": "G",
+     "note": 52,
+     "finger": 1
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 3,
+     "chord": "G",
+     "note": 53,
+     "finger": 1
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 4,
+     "chord": "G",
+     "note": 52,
      "finger": 1
     }
    ],
-   "about": "The same boogie, a little faster: 84. Pinky on every beat. Above it, on C: G, A, B♭, A. On F: C, D, E♭, D. On G: D, E, F, E. Play the pinky key strong and the key above it light.",
+   "about": "The same walk at 84, the song's speed, and the whole band is in. Pinky on the root every beat, thumb walking above it. Play the pinky strong and the thumb light. On C: G, A, B♭, A. On F: C, D, E♭, D. On G: D, E, F, E.",
    "coach": {
-    "intro": "The boogie, at 84.",
-    "change": "Get ready. {next} is next.",
-    "hold": "{chord}. Pinky on {chord} every beat, one key above it.",
     "clean": "Clean. {left} more.",
     "again": "{problem} Again.",
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
-    "passed": "That's a shuffle's left hand. Now with the record."
+    "intro": "The boogie at 84. Pinky strong, thumb light.",
+    "change": "{next} next. Pinky lands strong.",
+    "hold": "{chord}. Strong pinky, light thumb.",
+    "passed": "That's the boogie at full speed. Now the record."
    }
   }
  ],
@@ -217,7 +946,7 @@
    "title": "Tutwiler, the boogie",
    "skill": "The boogie under the whole song: the pinky on every beat, the top key walking",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 1,
+   "after": 2,
    "invite": "That walk is what a shuffle stands on. Now the record: the boogie under Tutwiler, from the first bar to the last."
   }
  ]

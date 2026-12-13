@@ -395,7 +395,7 @@ extension Player {
             // A Reading lesson lights only the keys you press: the staff is the thing to read
             // (Bart, 2026-11-07: lit keys are a cheat that defeats the lesson).
             pressedNotes: pressed, wrongNotes: wrongNotes, stray: stray(at: tick, bars: game.ticksPerBar), fingers: reading != nil ? [:] : cue.fingers, nowFingers: cue.nowFingers, nextFinger: cue.nextFingers.min(),
-            rightHand: game.part == .melody, played: reading == nil ? played : nil, result: gameResult, lastRun: lastRun, mastery: lastMastery,
+            rightHand: game.rightHand(at: tick, msPerTick: msPerTick) ?? (game.part == .melody), played: reading == nil ? played : nil, result: gameResult, lastRun: lastRun, mastery: lastMastery,
             mastered: progress.mastered(song: song.name, part: game.part.rawValue, difficulty: game.difficulty.rawValue),
             board: progress.scores(song: song.name), sections: song.meta.sections, reading: reading,
             staff: nil, chart: songChart(game, tick: tick, bar: min(bar, song.bars - 1)))

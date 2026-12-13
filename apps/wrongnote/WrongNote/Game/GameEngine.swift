@@ -639,6 +639,20 @@ final class GameEngine {
         return out
     }
 
+    /// In a part for both hands (`Song.Note.h`): whether the notes to play now, or the next ones
+    /// when nothing is due, are the right hand's. Nil: the part has one hand.
+    func rightHand(at tick: Double, msPerTick: Double) -> Bool? {
+        let reach = msPerTick.isFinite ? Self.goodMs / msPerTick : 0
+        var now: Bool?, next: (t: Int, right: Bool)?
+        for i in notes.indices where status[i] == .pending && active(i) {
+            guard let h = notes[i].h else { continue }
+            let t = Double(notes[i].t)
+            if abs(t - tick) <= reach { now = h == "r" }
+            else if t > tick, next == nil || notes[i].t < next!.t { next = (notes[i].t, h == "r") }
+        }
+        return now ?? next?.right
+    }
+
     /// Keys of the pending notes inside the window now, and of the next tick's notes after,
     /// with the fingers of each (the hand in the corner shows them).
     func cue(at tick: Double, msPerTick: Double) -> (now: Set<Int>, next: Set<Int>, fingers: [Int: Int],

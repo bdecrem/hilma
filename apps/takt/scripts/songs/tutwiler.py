@@ -12,6 +12,15 @@ played; the music is ours. The band is the one he called great (guitar, piano, b
     python3 apps/takt/scripts/songs/tutwiler.py --triads   -> song-tutwiler-triads.json
     python3 apps/takt/scripts/songs/tutwiler.py --boogie   -> song-tutwiler-boogie.json
     python3 apps/takt/scripts/songs/tutwiler.py --comp     -> song-tutwiler-comp.json
+    python3 apps/takt/scripts/songs/tutwiler.py --sevens   -> apps/wrongnote/…/song-tutwiler-sevens.json
+    python3 apps/takt/scripts/songs/tutwiler.py --boogie --wrongnote  -> apps/wrongnote/…/song-tutwiler-boogie.json
+
+Wrong Note's two (Bart, 2026-12-13: "never 4 left-hand fingers" for the 7 chords, his teacher's
+plan): `--sevens` is the chord split between the hands, the root under the left pinky on the 1
+(C3, F2, G2) and three notes in the right on the 2 and the 4, fingers 1 2 4 (C7 E G B♭, F7
+E♭ F A, G7 D F B); every note names its hand (`h`). `--boogie --wrongnote` is the boogie with
+the thumb on every top key and the IV and the V on the low roots (F2, G2). Both are written to
+Wrong Note's Content, never Takt's.
 
 The three variants are the songs of the Learn module "C Blues: Tutwiler" (lesson-B0): the same
 record with the chords part replaced by what a lesson just taught. `--triads`: C, F and G
@@ -56,16 +65,30 @@ from common import BAR, TPB, Song  # noqa: E402
 TRIADS = "--triads" in sys.argv
 BOOGIE = "--boogie" in sys.argv
 COMP = "--comp" in sys.argv
+SEVENS = "--sevens" in sys.argv
+WRONGNOTE = SEVENS or "--wrongnote" in sys.argv
+if WRONGNOTE:
+    import common
+    common.CONTENT = Path(__file__).resolve().parents[3] / "wrongnote/WrongNote/Content"
+    assert common.CONTENT.is_dir(), common.CONTENT
 FORM = ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7"]
 NAMES = ["Head", "Verse", "Guitar", "Out"]
 HEAD, VERSE, SOLO, OUT = range(4)
 STYLE, KEY, TEMPO, ART, SEED = "Lazy shuffle", "C", 84, "rails", 1903
+# The song list's line for Wrong Note's both-hands version: its words are in the lesson text file.
+SEVENS_LINE = ""
+if SEVENS:
+    import json
+    SEVENS_LINE = json.load(open(Path(__file__).resolve().parents[3] / "wrongnote/scripts/path-text.json"))["W2"]["song"]["line"]
 if TRIADS:
     s = Song("song-tutwiler-triads", "Tutwiler Chords", STYLE, KEY, TEMPO, ART,
              "C, F and G on every beat, under the guitar.", seed=SEED)
 elif BOOGIE:
     s = Song("song-tutwiler-boogie", "Tutwiler Boogie", STYLE, KEY, TEMPO, ART,
              "The left hand that drives a shuffle: the root with the fifth, the sixth, the seventh and back.", seed=SEED)
+elif SEVENS:
+    s = Song("song-tutwiler-sevens", "Tutwiler, Both Hands", STYLE, KEY, TEMPO, ART,
+             SEVENS_LINE, seed=SEED)
 elif COMP:
     s = Song("song-tutwiler-comp", "Tutwiler Groove", STYLE, KEY, TEMPO, ART,
              "C7, F7 and G7 in two notes, the way the piano plays them: the 1, the push, and the gaps.", seed=SEED)
@@ -220,7 +243,18 @@ SHELL = {
 # The lesson's keys (displayRoot 48 + the root): C E G, F A C, G B D.
 ROOT3 = {"C7": 48, "F7": 53, "G7": 55}
 LUMP = [(7, "fifth", 2), (9, "sixth", 1), (10, "seventh", 1), (9, "sixth", 1)]
-title = "Three chords" if TRIADS else "The boogie" if BOOGIE else "The groove" if COMP else "The comp"
+if WRONGNOTE:
+    # The left pinky's roots where Wrong Note teaches them (the IV and the V below the I), and
+    # the thumb on every top key of the boogie.
+    ROOT3 = {"C7": 48, "F7": 41, "G7": 43}
+    LUMP = [(step, role, 1) for step, role, _ in LUMP]
+# Wrong Note's right hand over that root: three notes, fingers 1 2 4.
+RIGHT3 = {
+    "C7": [(64, "third", 1), (67, "fifth", 2), (70, "seventh", 4)],   # E G B♭
+    "F7": [(63, "seventh", 1), (65, "root", 2), (69, "third", 4)],    # E♭ F A
+    "G7": [(62, "fifth", 1), (65, "seventh", 2), (71, "third", 4)],   # D F B
+}
+title = "Three chords" if TRIADS else "The boogie" if BOOGIE else "The groove" if COMP else "Root and chord" if SEVENS else "The comp"
 chords = s.part("chords", title, "piano", "keys", "piano")
 V = SHELL if COMP else VOICING
 for bar in range(s.bars):
@@ -233,10 +267,18 @@ for bar in range(s.bars):
             for step, role, f in ((0, "root", 5), (4, "third", 3), (7, "fifth", 1)):
                 s.pnote(chords, o + beat * TPB, ROOT3[ch] + step, 40 if bar == LAST else 10, 1, f, role)
         continue
+    if SEVENS:
+        # The left pinky's root on the 1 (weight 1), the right hand's chord on the 2 and the 4
+        # (weight 2, short). The last bar is the stop: both hands on the 1, held.
+        s.pnote(chords, o, ROOT3[ch], 40 if bar == LAST else 10, 1, 5, "root", hand="l")
+        for beat in ((0,) if bar == LAST else (1, 3)):
+            for n, role, f in RIGHT3[ch]:
+                s.pnote(chords, o + beat * TPB, n, 40 if bar == LAST else 6, 1 if bar == LAST else 2, f, role, hand="r")
+        continue
     if BOOGIE:
         if bar == LAST:
             s.pnote(chords, o, ROOT3[ch], 40, 1, 5, "root")
-            s.pnote(chords, o, ROOT3[ch] + 7, 40, 1, 2, "fifth")
+            s.pnote(chords, o, ROOT3[ch] + 7, 40, 1, LUMP[0][2], "fifth")
             continue
         for beat, (step, role, f) in enumerate(LUMP):
             # The beat (the 1 weight 1, the others 2), then the same two keys on the late eighth (3).
@@ -267,6 +309,8 @@ def comp_v(e):
         return 0.62 if t == 0 else 0.5
     if BOOGIE:
         return 0.68 if t == 0 else 0.6 if t % TPB == 0 else 0.42
+    if SEVENS:
+        return 0.7 if t == 0 else 0.6
     soft = 0.85 if e["t"] // BAR // 12 == VERSE else 1.0
     return soft * (0.8 if t == 0 else 0.7 if t in (20, 24, 36) else 0.58)
 
@@ -290,7 +334,7 @@ HIGH = {"C7": [E5, G5, C6], "F7": [Eb5, A5, C6]}
 for b in (1, 3, 5, 7):
     for t in (24, 36):
         s.chord(s.keys, (OUT * 12 + b) * BAR + t, HIGH[FORM[b]], 0.52, 6)
-if not (TRIADS or BOOGIE):
+if not (TRIADS or BOOGIE or SEVENS):
     # The left hand's lump under the guitar's solo (the channel only): the root with the fifth,
     # then with the sixth, each on the beat and its late eighth.
     LOW = {"C7": 36, "F7": 41, "G7": 43}

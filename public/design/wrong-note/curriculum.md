@@ -4,12 +4,12 @@
 
 ## Months 1-3: the blues core (about 75-90 practice days)
 
-Every session: 5-min warm-up, C major scale, hands separate. Add the C blues scale from lesson 4.
+Every session: 5-min warm-up, C major scale, hands separate. Add the C blues scale from lesson 3.
 
 1. **12-bar in C** (4-5 days): plain triads C, F, G. Left hand plays roots.
-2. **Make it bluesy** (5-7 days): C7, F7, G7, swung long-short.
-3. **Boogie left hand** (10-14 days, the hard one): rock C-G, C-A. Right hand stabs chords.
-4. **Right hand melody** (5-7 days): noodle on the C blues scale. Hand independence starts here.
+2. **Make it bluesy** (5-7 days): C7, F7, G7 with both hands, the root in the left and three keys in the right.
+3. **Right hand melody** (5-7 days): noodle on the C blues scale, then two-note chords in the left hand under it. The hands start doing different things here.
+4. **Boogie left hand** (10-14 days, the hard one): rock C-G, C-A, then walk the thumb up to B♭. Pinky and thumb only.
 5. **Licks** (7-10 days): a few stock phrases, call and response.
 6. **Turnarounds and endings** (5-7 days): sounds like a real song.
 7-8. **Same routine in F** (7-10 days): F7, B♭7, C7.
@@ -59,7 +59,7 @@ Mockups of all four are at https://ola.cx/design/wrong-note#play
 - No falling Guitar Hero notes.
 
 ### 3. Both at once
-- From lesson 4: chords in the left hand, melody in the right.
+- From lesson 3: chords in the left hand, melody in the right.
 - The piano-roll strip sits right under the chord rows, and one cursor sweeps across both in time, so you read one moving line.
 - Around month 4 the strip starts swapping to treble-clef staff notation.
 

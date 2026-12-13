@@ -52,6 +52,9 @@ struct Lesson: Decodable {
         /// The key itself (MIDI, C4 = 60) instead of a tone from the chord's root: the improv
         /// teacher's idea, written for a backing in one place (`Improv.versionStep`).
         var note: Int? = nil
+        /// "left" or "right" in a step for both hands (`Step.hand` "both"): whose finger it is.
+        /// Nil: the step's one hand.
+        var hand: String? = nil
 
         var interval: Int? { semitones ?? tone.flatMap { Lesson.tones[$0] } }
     }
@@ -173,7 +176,8 @@ struct Lesson: Decodable {
         let pattern: [PatternNote]?
         /// Bars the pattern spans before it repeats (1: every bar the same).
         let cycle: Int?
-        /// "left" (default) or "right": the hand the intro draws.
+        /// "left" (default) or "right": the hand the intro draws. "both": each pattern note names
+        /// its own (`PatternNote.hand`), and the intro draws the two.
         let hand: String?
         /// A run in another key than the module's ("A blues"): the run panel's name.
         let key: String?
@@ -334,6 +338,9 @@ struct Lesson: Decodable {
                 || !(0..<(step.cycle ?? 1)).contains(p.bar ?? 0) {
                 fatalError("lesson \(code) step \(step.id): bad pattern note \(p)")
             }
+            if step.hand == "both" || pattern.contains(where: { $0.hand != nil }) {
+                need(step.hand == "both" && pattern.allSatisfy { $0.hand == "left" || $0.hand == "right" }, "a hand (left or right) on every note of a step for both hands")
+            }
             let stepChords = chords(of: step)
             for c in pattern.compactMap(\.chord) where stepChords[c] == nil {
                 fatalError("lesson \(code) step \(step.id): pattern note for a chord \(c) the step has no bar of")
@@ -432,7 +439,8 @@ struct Lesson: Decodable {
                     pitchClass: (display % 12 + 12) % 12,
                     display: display,
                     finger: p.finger,
-                    chord: together > 1))
+                    chord: together > 1,
+                    right: p.hand.map { $0 == "right" }))
             }
         }
         return notes
@@ -469,6 +477,8 @@ struct ExpectedNote: Equatable {
     var finger: Int? = nil
     /// Part of a chord: other expected notes share its tick. The timing window is wider.
     var chord = false
+    /// In a step for both hands: the right hand's note (false: the left's). Nil: the step's hand.
+    var right: Bool? = nil
 }
 
 extension String {

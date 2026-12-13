@@ -26,14 +26,14 @@
    "n": 2,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "Make it bluesy",
-   "text": "C7, F7, G7, swung long-short.",
+   "text": "C7, F7, G7 with both hands: one key in the left, three in the right.",
    "items": [
     {
-     "id": "tutwiler-comp",
+     "id": "tutwiler-sevens",
      "kind": "song",
-     "title": "Tutwiler, the groove",
+     "title": "Tutwiler, both hands",
      "detail": "Played to the end with an A (90% or better).",
-     "song": "song-tutwiler-comp",
+     "song": "song-tutwiler-sevens",
      "part": "chords",
      "difficulty": "medium",
      "grade": "A"
@@ -43,26 +43,8 @@
   {
    "n": 3,
    "quarter": "Months 1 to 3 · the blues core",
-   "title": "Boogie left hand",
-   "text": "The hard one. Rock C-G, C-A. Right hand stabs chords.",
-   "items": [
-    {
-     "id": "tutwiler-boogie",
-     "kind": "song",
-     "title": "Tutwiler, the boogie",
-     "detail": "Played to the end with an A (90% or better).",
-     "song": "song-tutwiler-boogie",
-     "part": "chords",
-     "difficulty": "medium",
-     "grade": "A"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "quarter": "Months 1 to 3 · the blues core",
    "title": "Right hand melody",
-   "text": "Noodle on the C blues scale. Hand independence starts here.",
+   "text": "The C blues scale on top, then two notes in the left hand under it.",
    "items": [
     {
      "id": "tutwiler",
@@ -72,6 +54,24 @@
      "song": "song-tutwiler",
      "part": "melody",
      "difficulty": "easy+",
+     "grade": "A"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "quarter": "Months 1 to 3 · the blues core",
+   "title": "Boogie left hand",
+   "text": "The hard one. Rock C-G, C-A, then walk the thumb up to B♭.",
+   "items": [
+    {
+     "id": "tutwiler-boogie",
+     "kind": "song",
+     "title": "Tutwiler, the boogie",
+     "detail": "Played to the end with an A (90% or better).",
+     "song": "song-tutwiler-boogie",
+     "part": "chords",
+     "difficulty": "medium",
      "grade": "A"
     }
    ]

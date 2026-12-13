@@ -29,20 +29,28 @@ Bundle `com.bartdecrem.WrongNote`, version 0.1 (1). The samples are Takt's, by r
 
 ## The lesson path
 
-`scripts/path.py` writes it from Takt's lessons, word for word (no lesson text was written for
-Wrong Note): `Content/path.json` (the eleven lessons of months 1 to 3 from curriculum.md),
-`lesson-W*.json`, and `plan-wrongnote.json` (the map: stop n is cleared by lesson n's songs).
+`scripts/path.py` writes it: `Content/path.json` (the eleven lessons of months 1 to 3 from
+curriculum.md), `lesson-W*.json`, and `plan-wrongnote.json` (the map: stop n is cleared by lesson
+n's songs). Lessons 1, 9-10, 11 and the warm-up are Takt's, word for word. **Lessons 2, 3 and 4 are
+Wrong Note's own since 2026-12-13** (Bart: "never 4 left-hand fingers" for the 7 chords, with his
+teacher's plan): their notes and fingers are in `path.py`, their words in `scripts/path-text.json`
+(written by an Opus agent). They are the first steps for both hands: a step with `hand: "both"`
+names a hand on every pattern note, its intro draws the two hands, and the keyboard under the
+chart widens to reach the left hand's low roots (F2, G2).
 
-| Lesson | From Takt | State |
+| Lesson | What it is | State |
 |---|---|---|
-| Warm-up (W0) | scales S1: up and down, the left hand, the blues scale | plays |
-| 1 12-bar in C (W1) | Tutwiler lessons 1 to 3 and the triads song | plays |
-| 2 Make it bluesy (W2) | the 7 chords, sevenths, the comp song | plays |
-| 3 Boogie left hand (W3) | the boogie and its song | plays |
-| 4 Right hand melody (W4) | five notes, the blue note, the melody song, a jam | plays |
-| 5 Licks, 6 Turnarounds and endings, 7-8 The routine in F | nothing in Takt | not written, shown as such |
-| 9-10 The routine in G (W9) | Slow Burn | plays |
-| 11 Minor blues in A (W11) | Roosevelt Road | plays |
+| Warm-up (W0) | Takt's scales S1: up and down, the left hand, the blues scale | plays |
+| 1 12-bar in C (W1) | Takt's Tutwiler lessons 1 to 3 and the triads song | plays |
+| 2 Make it bluesy (W2) | C7 F7 G7 split between the hands (left pinky on the root, right 1 2 4), held, then root on the 1 and chord on the 2 and 4 up to 84; song `song-tutwiler-sevens` (`tutwiler.py --sevens`) | plays |
+| 3 Right hand melody (W4) | Takt's five notes, the blue note, the jam and the melody song; then the left hand's two notes (root and seventh, pinky and thumb) and both hands at once | plays |
+| 4 Boogie left hand (W3) | pinky and thumb only: the rock (5th, 6th), swung at 60, then the walk up to the 7th at 72 and 84; song `song-tutwiler-boogie` (`tutwiler.py --boogie --wrongnote`: low roots, thumb on top) | plays |
+| 5 Licks, 6 Turnarounds and endings, 7-8 The routine in F | nothing written | not written, shown as such |
+| 9-10 The routine in G (W9) | Takt's Slow Burn | plays |
+| 11 Minor blues in A (W11) | Takt's Roosevelt Road | plays |
+
+Lesson 3 is file W4 and lesson 4 is file W3: the order changed on 2026-12-13 and the files kept
+their names so nobody's record moved.
 
 Any new lesson text goes through an Opus agent (the EXPLAINING rule) and the `takt-chart` skill.
 

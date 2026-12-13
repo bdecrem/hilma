@@ -1087,7 +1087,8 @@ final class Player {
     private func runState(nowIndex: Int?) -> LessonState.Run? {
         let step = engine.step
         // An improv's pattern is a starting idea: the run shows only while Show me plays it.
-        guard let cycle = step.cycle, let pattern = step.pattern, !pattern.isEmpty, step.kind != .card, step.kind != .free || demo else { return nil }
+        // A step for both hands is not a run, whatever its cycle: the chart shows it.
+        guard step.hand != "both", let cycle = step.cycle, let pattern = step.pattern, !pattern.isEmpty, step.kind != .card, step.kind != .free || demo else { return nil }
         let one = content.expected(step, ticksPerBeat: audio.band.ticksPerBeat).prefix(pattern.count)
         let notes = one.map { LessonState.Run.Note(key: $0.display, finger: $0.finger ?? 0) }
         let resting = !pattern.contains { ($0.bar ?? 0) == bar % cycle }

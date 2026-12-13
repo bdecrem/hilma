@@ -147,7 +147,8 @@ struct WideLessonLayout: View {
             if !state.highway || state.intro != nil || state.complete != nil {
                 Hairline()
                 // A right-hand improv plays higher than the left hand's chords: its keys start at A3.
-                let keys = LessonState.Run.keyboard(state.run, keys: 24, fallback: state.improv != nil && state.rightHand ? 57...80 : 48...71)
+                let usual: ClosedRange<Int> = state.improv != nil && state.rightHand ? 57...80 : 48...71
+                let keys = LessonState.keyboard(span: state.chart.span, fallback: usual) ?? LessonState.Run.keyboard(state.run, keys: 24, fallback: usual)
                 KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
                               pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
                     .frame(height: 128)
@@ -220,7 +221,8 @@ struct StackedLessonLayout: View {
                 }
 
                 Spacer(minLength: 16)
-                let keys = LessonState.Run.keyboard(state.run, keys: 18, fallback: state.highway || (state.improv != nil && state.rightHand) ? 57...74 : 48...65)
+                let usual: ClosedRange<Int> = state.highway || (state.improv != nil && state.rightHand) ? 57...74 : 48...65
+                let keys = LessonState.keyboard(span: state.chart.span, fallback: usual) ?? LessonState.Run.keyboard(state.run, keys: 18, fallback: usual)
                 KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
                               pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
                     .frame(height: 112)

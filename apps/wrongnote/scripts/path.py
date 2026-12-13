@@ -9,6 +9,18 @@ Takt module (apps/takt/Takt/Content/lesson-*.json), same steps, same words. This
   path.json                          the list the Lessons tab draws
   plan-wrongnote.json                the map: stop n is lesson n, cleared by its songs
 
+Lessons 2, 3 and 4 are Wrong Note's own since 2026-12-13 (Bart: "we're changing the fingering
+and exercises for the dominant 7 chords: never 4 left-hand fingers for those chords", with his
+teacher's plan): the 7 chords are split between the hands (the root under the left pinky, three
+notes in the right, fingers 1 2 4), the left hand alone plays two notes (root and seventh, pinky
+and thumb) under the right hand's five, and the boogie is pinky and thumb only. The order follows
+the plan: chords, then the melody over two-note chords, then the boogie. The notes and fingers
+are below; every word on screen is in path-text.json (written by an Opus agent, the EXPLAINING
+rule). The two Tutwiler versions these lessons end on come from Takt's generator:
+
+    python3 apps/takt/scripts/songs/tutwiler.py --sevens
+    python3 apps/takt/scripts/songs/tutwiler.py --boogie --wrongnote
+
 Run from anywhere: python3 apps/wrongnote/scripts/path.py
 """
 import json, os
@@ -47,12 +59,128 @@ def cut(src, code, title, detail, lessons, songs=(), jam=None):
     json.dump(out, open(os.path.join(OUT, f'lesson-{code}.json'), 'w'), ensure_ascii=False, indent=1)
     return out
 
+TEXT = json.load(open(os.path.join(HERE, 'path-text.json')))
+
+# The 7 chords, by key (MIDI, middle C = 60). The left pinky's root, the right hand's three keys
+# (fingers 1 2 4), the left hand's two notes (pinky and thumb).
+FORM7 = ['C7', 'C7', 'C7', 'C7', 'F7', 'F7', 'C7', 'C7', 'G7', 'F7', 'C7', 'G7']
+CHORDS7 = {'C7': {'numeral': 'I', 'root': 0}, 'F7': {'numeral': 'IV', 'root': 5}, 'G7': {'numeral': 'V', 'root': 7}}
+ROOT = {'C7': 48, 'F7': 41, 'G7': 43}
+RIGHT = {'C7': [64, 67, 70], 'F7': [63, 65, 69], 'G7': [62, 65, 71]}
+SEVENTH = {'C7': 58, 'F7': 51, 'G7': 53}
+ADDED = {'C7': 70, 'F7': 63, 'G7': 65}      # the 7 chord's added note where the right hand has it
+COACH = {'clean': 'Clean. {left} more.', 'again': '{problem} Again.', 'join': 'From the top.',
+         'slow': 'Clean at {tempo}. It counts at {gateTempo}.'}
+RAMP = {'clean': 'Clean. Up 12.', 'again': '{problem} Again.', 'join': 'From the top.',
+        'slow': 'Clean at {tempo}. Keep it at {gateTempo}.', 'unlock': 'Clean. Up 12. {channel} are in.'}
+
+def split(left, right):
+    """Both hands: the root on the beats `left`, the three keys on the beats `right`."""
+    out = []
+    for c in ('C7', 'F7', 'G7'):
+        out += [{'beat': b, 'chord': c, 'note': ROOT[c], 'finger': 5, 'hand': 'left'} for b in left]
+        out += [{'beat': b, 'chord': c, 'note': n, 'finger': f, 'hand': 'right'} for b in right for n, f in zip(RIGHT[c], (1, 2, 4))]
+    return out
+
+def shell(hand=None, bar=None):
+    """The left hand's two notes on the 1."""
+    out = []
+    for c in ('C7', 'F7', 'G7'):
+        for n, f in ((ROOT[c], 5), (SEVENTH[c], 1)):
+            e = {'beat': 1, 'chord': c, 'note': n, 'finger': f}
+            if hand: e['hand'] = hand
+            if bar is not None: e['bar'] = bar
+            out.append(e)
+    return out
+
+def lump(steps, late=None, names=('C', 'F', 'G')):
+    """The boogie: the pinky's root with the thumb `steps` semitones above it, a beat each; with
+    `late`, the same again on the late eighth with those steps."""
+    out = []
+    for c in names:
+        r = ROOT[c + '7']
+        for i, st in enumerate(steps):
+            for tick, top in ((0, st),) + (((8, late[i]),) if late else ()):
+                for n, f in ((r, 5), (r + top, 1)):
+                    e = {'beat': i + 1, 'chord': c, 'note': n, 'finger': f}
+                    if tick: e['tick'] = tick
+                    out.append(e)
+    return out
+
+def play(code, sid, pattern, tempo, band, hand=None, sevens=True, **more):
+    t = TEXT[code]['steps'][sid]
+    e = {'id': sid, 'kind': 'play', 'title': t['title'], 'skill': f'wn.{code.lower()}.{sid}', 'tempo': tempo, 'gate': 2, 'band': band}
+    if hand: e['hand'] = hand
+    if sevens: e['form'] = FORM7; e['chords'] = CHORDS7
+    e.update(more)
+    e['pattern'] = pattern
+    e['about'] = t['about']
+    e['coach'] = {**COACH, **t['coach']}
+    return e
+
+def card(code, sid, groups):
+    t = TEXT[code]['steps'][sid]
+    return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'keys', 'tempo': 84, 'band': ['drums', 'bass'],
+            'keys': [{'title': c, 'line': t['captions'][c], 'notes': notes, 'fingers': fingers, 'mark': mark} for c, notes, fingers, mark in groups],
+            'card': t['card'], 'coach': t['coach']}
+
+def rows(code, steps, glyphs):
+    return [{'title': l['title'], 'skill': l['skill'], 'goal': l['goal'], 'steps': st, 'theme': {'glyph': g, **l['theme']}}
+            for l, st, g in zip(TEXT[code]['lessons'], steps, glyphs)]
+
+def save(out):
+    json.dump(out, open(os.path.join(OUT, f"lesson-{out['code']}.json"), 'w'), ensure_ascii=False, indent=1)
+    return out
+
+def bluesy(out):
+    """Lesson 2: the 7 chords with both hands, held and then taking turns."""
+    speed = play('W2', 'bounce-speed', split([1], [2, 4]), 60, None, hand='both')
+    speed.update(kind='ramp', ramp={'from': 60, 'to': 84, 'by': 12}, coach={**RAMP, **TEXT['W2']['steps']['bounce-speed']['coach']})
+    for k in ('tempo', 'gate', 'band'): speed.pop(k)
+    out['steps'] = [
+        card('W2', 'seventh', [(c, [ROOT[c]] + RIGHT[c], [5, 1, 2, 4], [ADDED[c]]) for c in ('C7', 'F7', 'G7')]),
+        play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both'),
+        play('W2', 'bounce', split([1], [2, 4]), 60, ['drums', 'bass'], hand='both'),
+        speed,
+    ]
+    out['lessons'] = rows('W2', [['seventh', 'sevens'], ['bounce', 'bounce-speed']], ['bars:1', 'bars:24'])
+    g = TEXT['W2']['song']
+    out['songs'] = [{'name': 'song-tutwiler-sevens', 'part': 'chords', 'difficulty': 'medium', 'grade': 'A', 'title': g['title'],
+                     'skill': g['skill'], 'goal': 'Played to the end with an A (90% or better)', 'after': 2, 'invite': g['invite']}]
+    return save(out)
+
+def melody(out):
+    """Lesson 3: after the five notes and the blue note, the left hand's two notes, then both."""
+    walk = [(0, 1, 60, 1), (0, 2, 63, 2), (0, 3, 65, 3), (0, 4, 67, 4), (1, 1, 70, 5), (1, 2, 67, 4), (1, 3, 65, 3), (1, 4, 63, 2)]
+    both = shell('left', 0) + shell('left', 1) + [{'bar': b, 'beat': bt, 'note': n, 'finger': f, 'hand': 'right'} for b, bt, n, f in walk]
+    new = [
+        card('W4', 'shell-card', [(c, [ROOT[c], SEVENTH[c]], [5, 1], [SEVENTH[c]]) for c in ('C7', 'F7', 'G7')]),
+        play('W4', 'shells', shell(), 60, ['drums', 'bass'], hand='left'),
+        play('W4', 'together', both, 60, ['drums', 'bass'], hand='both', cycle=2, flats=True),
+    ]
+    jam = [s for s in out['steps'] if s['kind'] == 'free']
+    out['steps'] = [s for s in out['steps'] if s['kind'] != 'free'] + new + jam
+    out['lessons'] += rows('W4', [['shell-card', 'shells'], ['together']], ['keys:17', 'alone'])
+    return save(out)
+
+def boogie(out):
+    """Lesson 4: the boogie with pinky and thumb, the rock first, then the walk up to the seventh."""
+    out['steps'] = [
+        play('W3', 'rock', lump([7, 9, 7, 9]), 72, ['drums', 'bass'], sevens=False),
+        play('W3', 'rock-swing', lump([7, 7, 7, 7], late=[9, 9, 9, 9]), 60, ['drums', 'bass'], sevens=False, feel='shuffle'),
+        play('W3', 'boogie', lump([7, 9, 10, 9]), 72, ['drums', 'bass'], sevens=False),
+        play('W3', 'boogie-up', lump([7, 9, 10, 9]), 84, ['drums', 'bass', 'horns'], sevens=False),
+    ]
+    out['lessons'] = rows('W3', [['rock', 'rock-swing'], ['boogie', 'boogie-up']], ['rock', 'walk'])
+    for g in out['songs']: g['after'] = 2
+    return save(out)
+
 # The curriculum's own titles, day counts and lines.
 PATH = [
     dict(n='1', title='12-bar in C', days='4 to 5 days', line='Plain triads C, F, G. Left hand plays roots.'),
-    dict(n='2', title='Make it bluesy', days='5 to 7 days', line='C7, F7, G7, swung long-short.'),
-    dict(n='3', title='Boogie left hand', days='10 to 14 days', line='The hard one. Rock C-G, C-A. Right hand stabs chords.'),
-    dict(n='4', title='Right hand melody', days='5 to 7 days', line='Noodle on the C blues scale. Hand independence starts here.'),
+    dict(n='2', title='Make it bluesy', days='5 to 7 days', line=TEXT['path']['W2']),
+    dict(n='3', title='Right hand melody', days='5 to 7 days', line=TEXT['path']['W4']),
+    dict(n='4', title='Boogie left hand', days='10 to 14 days', line=TEXT['path']['W3']),
     dict(n='5', title='Licks', days='7 to 10 days', line='A few stock phrases, call and response.'),
     dict(n='6', title='Turnarounds and endings', days='5 to 7 days', line='Sounds like a real song.'),
     dict(n='7-8', title='Same routine in F', days='7 to 10 days', line='F7, B♭7, C7.'),
@@ -62,14 +190,14 @@ PATH = [
 
 built = {
     '1': cut('B0', 'W1', '12-bar in C', PATH[0]['line'], [0, 1, 2], songs=[(0, 3)]),
-    '2': cut('B0', 'W2', 'Make it bluesy', PATH[1]['line'], [3, 5], songs=[(2, 2)]),
-    '3': cut('B0', 'W3', 'Boogie left hand', PATH[2]['line'], [4], songs=[(1, 1)]),
-    '4': cut('B0', 'W4', 'Right hand melody', PATH[3]['line'], [6, 7], songs=[(3, 2)], jam=2),
+    '2': bluesy(cut('B0', 'W2', 'Make it bluesy', PATH[1]['line'], [3, 5], songs=[(2, 2)])),
+    '3': melody(cut('B0', 'W4', 'Right hand melody', PATH[2]['line'], [6, 7], songs=[(3, 2)], jam=2)),
+    '4': boogie(cut('B0', 'W3', 'Boogie left hand', PATH[3]['line'], [4], songs=[(1, 1)])),
     '9-10': cut('B1', 'W9', 'Same routine in G', PATH[7]['line'], [0, 1, 2, 3, 4, 5], songs=[(0, 3), (1, 4), (2, 6)], jam=6),
     '11': cut('B2', 'W11', 'Minor blues in A', PATH[8]['line'], [0, 1, 2, 3, 4, 5], songs=[(0, 3), (1, 4), (2, 6)], jam=6),
 }
 # The warm-up before every session: C major, hands separate, then the C blues scale.
-cut('S1', 'W0', 'Warm-up', 'C major, hands separate. Add the C blues scale from lesson 4.', [2, 4, 5])
+cut('S1', 'W0', 'Warm-up', 'C major, hands separate. Add the C blues scale from lesson 3.', [2, 4, 5])
 
 for p in PATH:
     p['code'] = built[p['n']]['code'] if p['n'] in built else None
@@ -88,8 +216,8 @@ def song_items(code, picks):
 LEVELS = [
     ('12-bar in C', PATH[0]['line'], song_items('1', [0])),
     ('Make it bluesy', PATH[1]['line'], song_items('2', [0])),
-    ('Boogie left hand', PATH[2]['line'], song_items('3', [0])),
-    ('Right hand melody', PATH[3]['line'], song_items('4', [0])),
+    ('Right hand melody', PATH[2]['line'], song_items('3', [0])),
+    ('Boogie left hand', PATH[3]['line'], song_items('4', [0])),
     ('Licks', PATH[4]['line'], []),
     ('Turnarounds and endings', PATH[5]['line'], []),
     ('The chords in F', PATH[6]['line'], []),

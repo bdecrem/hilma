@@ -81,7 +81,16 @@ extension Player {
         let inChorus = heardTick.truncatingRemainder(dividingBy: Double(tpBar))
         chart.beat = playing ? max(0, inChorus / Double(tpb)) : Double(beat)
 
-        if (lesson.rightHand || step.cycle != nil) && !expected.isEmpty {
+        // Both hands, or one hand's chords: the keyboard reaches every key the step asks for.
+        let both = step.hand == "both"
+        if both || step.cycle == nil, let lo = expected.map(\.display).min(), let hi = expected.map(\.display).max() {
+            chart.span = lo...hi
+        }
+        // The strip is the right hand's line: in a step for both hands, without the left's chords.
+        let line = both ? expected.filter { $0.right == true } : expected
+        let melodic = both ? Set(line.map(\.tick)).count == line.count && !line.isEmpty : lesson.rightHand || step.cycle != nil
+        if melodic && !expected.isEmpty {
+            let expected = line
             let row = bar / PlayChart.barsPerRow
             let rowTick = row * PlayChart.barsPerRow * tpBar
             let ticks = Array(Set(expected.map(\.tick))).sorted()

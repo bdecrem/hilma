@@ -112,7 +112,37 @@ struct StepPanel: View {
                 .foregroundStyle(Palette.text)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        if !s.fingering.isEmpty {
+        if !s.hands.isEmpty {
+            // Both hands: the left on the left, the right on the right, each with its fingers
+            // and the key under each.
+            HStack(alignment: .top, spacing: compact ? 14 : 36) {
+                ForEach(Array(s.hands.enumerated()), id: \.offset) { _, h in
+                    HStack(alignment: .center, spacing: compact ? 10 : 16) {
+                        if hand {
+                            HandView(lit: Set(h.fingers), right: h.right)
+                                .frame(width: compact ? 80 : 124, height: compact ? 66 : 104)
+                        }
+                        VStack(alignment: .leading, spacing: compact ? 6 : 8) {
+                            Text((h.right ? "Right hand" : "Left hand") + " · " + h.when)
+                                .dataLabel(10)
+                                .foregroundStyle(Palette.muted)
+                                .fixedSize()
+                            HStack(spacing: compact ? 8 : 12) {
+                                ForEach(Array(zip(h.fingers, h.keys).enumerated()), id: \.offset) { _, pair in
+                                    VStack(spacing: 4) {
+                                        FingerBadge(finger: pair.0, onFill: false)
+                                        Text(pair.1)
+                                            .bodyText(compact ? 12 : 14, weight: .semibold)
+                                            .foregroundStyle(Palette.text)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .padding(.top, compact ? 0 : 4)
+        } else if !s.fingering.isEmpty {
             // A run: the hand, and the fingers in playing order.
             HStack(alignment: .center, spacing: compact ? 14 : 24) {
                 if hand {

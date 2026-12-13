@@ -4,36 +4,35 @@
  "module": {
   "code": "w2",
   "title": "Make it bluesy",
-  "detail": "C7, F7, G7, swung long-short."
+  "detail": "C7, F7, G7 with both hands: one key in the left, three in the right."
  },
  "lessons": [
   {
    "title": "The 7 chords",
-   "skill": "C7, F7 and G7: the major chord plus one key, all four together",
+   "skill": "C7, F7 and G7 split between the hands: the root in the left, three keys in the right",
    "goal": "2 clean choruses at 60",
    "steps": [
     "seventh",
     "sevens"
    ],
    "theme": {
-    "glyph": "hand",
-    "title": "Four keys",
-    "line": "C E G and B♭. F A C and E♭. G B D and F."
+    "glyph": "bars:1",
+    "title": "Split the chord",
+    "line": "Left pinky on the root. Right thumb, index and ring just above middle C."
    }
   },
   {
-   "title": "Sevenths",
-   "skill": "C7, F7 and G7 in two notes, and the push that makes them swing",
-   "goal": "2 clean choruses at 72, then 2 at 84",
+   "title": "Root, then the chord",
+   "skill": "The left hand on the 1, the right hand on the 2 and the 4, then up to 84",
+   "goal": "2 clean choruses at 60, then clean up to 84",
    "steps": [
-    "sevenths",
-    "shells",
-    "push"
+    "bounce",
+    "bounce-speed"
    ],
    "theme": {
-    "glyph": "keys:37",
-    "title": "Two keys",
-    "line": "C7 is E and B♭. For F7 both go one key down, for G7 one key above C7's."
+    "glyph": "bars:24",
+    "title": "Taking turns",
+    "line": "The left on the 1, the right on 2 and 4. Then up to 84."
    }
   }
  ],
@@ -104,122 +103,79 @@
    "keys": [
     {
      "title": "C7",
-     "line": "C E G and B♭",
+     "line": "Left C · right E G B♭",
      "notes": [
       48,
-      52,
-      55,
-      58
-     ],
-     "mark": [
-      58
+      64,
+      67,
+      70
      ],
      "fingers": [
       5,
-      3,
+      1,
       2,
-      1
+      4
+     ],
+     "mark": [
+      70
      ]
     },
     {
      "title": "F7",
-     "line": "F A C and E♭",
+     "line": "Left F · right E♭ F A",
      "notes": [
-      53,
-      57,
-      60,
-      63
-     ],
-     "mark": [
-      63
+      41,
+      63,
+      65,
+      69
      ],
      "fingers": [
       5,
-      3,
+      1,
       2,
-      1
+      4
+     ],
+     "mark": [
+      63
      ]
     },
     {
      "title": "G7",
-     "line": "G B D and F",
+     "line": "Left G · right D F B",
      "notes": [
-      55,
-      59,
+      43,
       62,
-      65
-     ],
-     "mark": [
-      65
+      65,
+      71
      ],
      "fingers": [
       5,
-      3,
+      1,
       2,
-      1
+      4
+     ],
+     "mark": [
+      65
      ]
     }
    ],
-   "card": "The blues has one rule for chords: play the major chord and add the note a whole step below its root, on top. C E G gets B♭. F A C gets E♭. G B D gets F. Those are C7, F7 and G7, the three chords of this song.",
+   "card": "A 7 chord is the major chord plus the note a whole step below its root. C E G gets B♭, F A C gets E♭, and G B D gets F. Four notes is a lot for one hand, so blues players split the chord between the hands. The left hand plays the root, and the right hand plays three keys just above middle C.",
    "coach": {
-    "intro": "Major chord, plus the note a whole step below the root."
+    "intro": "One note in the left, three in the right."
    }
   },
   {
    "id": "sevens",
    "kind": "play",
    "title": "The 7 chords",
-   "skill": "lh.seventh.blues12.C",
+   "skill": "wn.w2.sevens",
    "tempo": 60,
    "gate": 2,
    "band": [
     "drums",
     "bass"
    ],
-   "pattern": [
-    {
-     "beat": 1,
-     "tone": "root",
-     "finger": 5
-    },
-    {
-     "beat": 1,
-     "tone": "third",
-     "finger": 3
-    },
-    {
-     "beat": 1,
-     "tone": "fifth",
-     "finger": 2
-    },
-    {
-     "beat": 1,
-     "tone": "seventh",
-     "finger": 1
-    }
-   ],
-   "about": "Left hand, all four keys together on the 1, and hold: pinky (5) on C, middle finger (3) on E, index finger (2) on G, thumb (1) on B♭. When the chord changes, move the whole hand and keep the shape: F7 is F A C E♭, G7 is G B D F. The pads show which chord is next. Slow, at 60.",
-   "coach": {
-    "intro": "Four keys on the 1. Hold them through the bar.",
-    "change": "Get ready. {next} is next.",
-    "hold": "{chord}. Four keys on the 1, and hold.",
-    "clean": "Clean. {left} more.",
-    "again": "{problem} Again.",
-    "join": "From the top.",
-    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
-    "passed": "Those are the blues chords. Next, the boogie."
-   }
-  },
-  {
-   "id": "sevenths",
-   "kind": "card",
-   "title": "Sevenths, in two notes",
-   "figure": "chords",
-   "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
-   ],
+   "hand": "both",
    "form": [
     "C7",
     "C7",
@@ -252,56 +208,112 @@
     {
      "beat": 1,
      "chord": "C7",
-     "tone": "third",
-     "finger": 2
+     "note": 48,
+     "finger": 5,
+     "hand": "left"
     },
     {
      "beat": 1,
      "chord": "C7",
-     "tone": "seventh",
-     "finger": 1
+     "note": 64,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 67,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 70,
+     "finger": 4,
+     "hand": "right"
     },
     {
      "beat": 1,
      "chord": "F7",
-     "semitones": -2,
-     "finger": 2
+     "note": 41,
+     "finger": 5,
+     "hand": "left"
     },
     {
      "beat": 1,
      "chord": "F7",
-     "tone": "third",
-     "finger": 1
+     "note": 63,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 69,
+     "finger": 4,
+     "hand": "right"
     },
     {
      "beat": 1,
      "chord": "G7",
-     "semitones": -2,
-     "finger": 2
+     "note": 43,
+     "finger": 5,
+     "hand": "left"
     },
     {
      "beat": 1,
      "chord": "G7",
-     "tone": "third",
-     "finger": 1
+     "note": 62,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 71,
+     "finger": 4,
+     "hand": "right"
     }
    ],
-   "card": "C with B♭ on top is called C7. You don't need all four keys. The left hand plays just E and B♭, and the bass player plays the C. For F7 both fingers go one key down: E♭ and A. For G7 both go one key above C7's: F and B.",
+   "about": "Both hands for the first time, together on the 1 and held through the bar, at 60. For C7, the left pinky (5) plays the C below middle C. The right hand plays just above middle C: thumb (1) on E, index finger (2) on G, ring finger (4) on B♭. For F7, the left pinky drops to the F below, and the right hand plays E♭ F A. For G7, the left pinky goes up to G, and the right hand plays D F B. The right hand barely moves, while the left hand travels to each new root.",
    "coach": {
-    "intro": "C7 is E and B♭. Two keys, and they barely move."
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "intro": "Both hands on the 1. Hold through the bar.",
+    "change": "{next} next. Small steps on the right.",
+    "hold": "{chord}. Both hands on the 1, and hold.",
+    "passed": "Both hands, all twelve bars. Next, they take turns."
    }
   },
   {
-   "id": "shells",
+   "id": "bounce",
    "kind": "play",
-   "title": "Two notes a bar",
-   "skill": "lh.shell.blues12.C",
-   "tempo": 72,
+   "title": "Root, then the chord",
+   "skill": "wn.w2.bounce",
+   "tempo": 60,
    "gate": 2,
    "band": [
     "drums",
     "bass"
    ],
+   "hand": "both",
    "form": [
     "C7",
     "C7",
@@ -334,64 +346,169 @@
     {
      "beat": 1,
      "chord": "C7",
-     "tone": "third",
-     "finger": 2
+     "note": 48,
+     "finger": 5,
+     "hand": "left"
     },
     {
-     "beat": 1,
+     "beat": 2,
      "chord": "C7",
-     "tone": "seventh",
-     "finger": 1
+     "note": 64,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "C7",
+     "note": 67,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "C7",
+     "note": 70,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "C7",
+     "note": 64,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "C7",
+     "note": 67,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "C7",
+     "note": 70,
+     "finger": 4,
+     "hand": "right"
     },
     {
      "beat": 1,
      "chord": "F7",
-     "semitones": -2,
-     "finger": 2
+     "note": 41,
+     "finger": 5,
+     "hand": "left"
     },
     {
-     "beat": 1,
+     "beat": 2,
      "chord": "F7",
-     "tone": "third",
-     "finger": 1
+     "note": 63,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "F7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "F7",
+     "note": 69,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "F7",
+     "note": 63,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "F7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "F7",
+     "note": 69,
+     "finger": 4,
+     "hand": "right"
     },
     {
      "beat": 1,
      "chord": "G7",
-     "semitones": -2,
-     "finger": 2
+     "note": 43,
+     "finger": 5,
+     "hand": "left"
     },
     {
-     "beat": 1,
+     "beat": 2,
      "chord": "G7",
-     "tone": "third",
-     "finger": 1
+     "note": 62,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "G7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "G7",
+     "note": 71,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "G7",
+     "note": 62,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "G7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "G7",
+     "note": 71,
+     "finger": 4,
+     "hand": "right"
     }
    ],
-   "about": "Index finger (2) and thumb (1), pressed together on the 1, and hold. For C7 the index finger is on E and the thumb on B♭. For F7 move both one key down, to E♭ and A. For G7 both go one key above C7's, to F and B. The bass player plays C, F or G under you, which is why two keys are enough. At 72.",
+   "about": "The same keys and fingers, but now the hands take turns. The left pinky plays the root on beat 1. The right hand plays its three keys on beats 2 and 4, short, and lifts. Beat 3 is empty. Count it at first: root, chord, rest, chord. Still at 60.",
    "coach": {
-    "intro": "Two notes on the 1. Hold them.",
-    "change": "Get ready. {next} is next.",
-    "hold": "{chord}. On the 1, and hold.",
     "clean": "Clean. {left} more.",
     "again": "{problem} Again.",
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
-    "passed": "Those are the sevenths. Now make them swing."
+    "intro": "Root on 1. Chord on 2 and 4.",
+    "change": "{next} next. The left hand lands first.",
+    "hold": "{chord}. Root, chord, rest, chord.",
+    "passed": "The hands take turns. Now faster."
    }
   },
   {
-   "id": "push",
-   "kind": "play",
-   "title": "The push",
-   "skill": "lh.shell.push.blues12.C",
-   "tempo": 84,
-   "gate": 2,
-   "band": [
-    "drums",
-    "bass",
-    "horns"
-   ],
+   "id": "bounce-speed",
+   "kind": "ramp",
+   "title": "Up to speed",
+   "skill": "wn.w2.bounce-speed",
+   "hand": "both",
    "form": [
     "C7",
     "C7",
@@ -424,106 +541,181 @@
     {
      "beat": 1,
      "chord": "C7",
-     "tone": "third",
-     "finger": 2
+     "note": 48,
+     "finger": 5,
+     "hand": "left"
     },
     {
-     "beat": 1,
+     "beat": 2,
      "chord": "C7",
-     "tone": "seventh",
-     "finger": 1
-    },
-    {
-     "beat": 1,
-     "chord": "F7",
-     "semitones": -2,
-     "finger": 2
-    },
-    {
-     "beat": 1,
-     "chord": "F7",
-     "tone": "third",
-     "finger": 1
-    },
-    {
-     "beat": 1,
-     "chord": "G7",
-     "semitones": -2,
-     "finger": 2
-    },
-    {
-     "beat": 1,
-     "chord": "G7",
-     "tone": "third",
-     "finger": 1
+     "note": 64,
+     "finger": 1,
+     "hand": "right"
     },
     {
      "beat": 2,
-     "tick": 8,
      "chord": "C7",
-     "tone": "third",
-     "finger": 2
+     "note": 67,
+     "finger": 2,
+     "hand": "right"
     },
     {
      "beat": 2,
-     "tick": 8,
      "chord": "C7",
-     "tone": "seventh",
-     "finger": 1
+     "note": 70,
+     "finger": 4,
+     "hand": "right"
     },
     {
-     "beat": 2,
-     "tick": 8,
+     "beat": 4,
+     "chord": "C7",
+     "note": 64,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "C7",
+     "note": 67,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "C7",
+     "note": 70,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
      "chord": "F7",
-     "semitones": -2,
-     "finger": 2
+     "note": 41,
+     "finger": 5,
+     "hand": "left"
     },
     {
      "beat": 2,
-     "tick": 8,
      "chord": "F7",
-     "tone": "third",
-     "finger": 1
+     "note": 63,
+     "finger": 1,
+     "hand": "right"
     },
     {
      "beat": 2,
-     "tick": 8,
-     "chord": "G7",
-     "semitones": -2,
-     "finger": 2
+     "chord": "F7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
     },
     {
      "beat": 2,
-     "tick": 8,
+     "chord": "F7",
+     "note": 69,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "F7",
+     "note": 63,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "F7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "F7",
+     "note": 69,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
      "chord": "G7",
-     "tone": "third",
-     "finger": 1
+     "note": 43,
+     "finger": 5,
+     "hand": "left"
+    },
+    {
+     "beat": 2,
+     "chord": "G7",
+     "note": 62,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "G7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 2,
+     "chord": "G7",
+     "note": 71,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "G7",
+     "note": 62,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "G7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 4,
+     "chord": "G7",
+     "note": 71,
+     "finger": 4,
+     "hand": "right"
     }
    ],
-   "about": "Twice a bar now: on the 1, and again just before the 3, on the skip after beat 2. Play that second one short and let it hang, with nothing on the 3. It is one of the oldest rhythms in swing, and it is what the piano plays under Tutwiler's riff. At 84, the song's speed.",
+   "about": "Root on the 1, the chord on 2 and 4, as before. Every clean chorus adds 12 to the tempo: 60, then 72, then 84, Tutwiler's speed. The horns come in at 72. Keep the right hand's chords short as it gets faster.",
    "coach": {
-    "intro": "The 1, and the push before the 3.",
-    "change": "Get ready. {next} is next.",
-    "hold": "{chord}. The 1, and the push.",
-    "clean": "Clean. {left} more.",
+    "clean": "Clean. Up 12.",
     "again": "{problem} Again.",
     "join": "From the top.",
-    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
-    "passed": "That swings. Now with the record."
+    "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
+    "unlock": "Clean. Up 12. {channel} are in.",
+    "intro": "Root, then the chord. Clean gets faster.",
+    "change": "{next} coming. Keep the chords short.",
+    "hold": "{chord}. Root on 1, chord on 2 and 4.",
+    "passed": "Both hands at eighty-four. Ready for Tutwiler."
+   },
+   "ramp": {
+    "from": 60,
+    "to": 84,
+    "by": 12
    }
   }
  ],
  "songs": [
   {
-   "name": "song-tutwiler-comp",
+   "name": "song-tutwiler-sevens",
    "part": "chords",
    "difficulty": "medium",
    "grade": "A",
-   "title": "Tutwiler, the groove",
-   "skill": "The sevenths the way the piano plays them: the 1 and the push, then the 3 and the 4 where the guitar leaves room",
+   "title": "Tutwiler, both hands",
+   "skill": "The whole song with the band, the root on the 1 and the chord on the 2 and the 4",
    "goal": "Played to the end with an A (90% or better)",
    "after": 2,
-   "invite": "You have the 1 and the push. Now the record: every other bar the guitar leaves room, and the piano fills it on the 3 and the 4."
+   "invite": "Root on the 1, chord on the 2 and the 4: that is a whole piano part. Play it under Tutwiler with the band, all the way through."
   }
  ]
 }

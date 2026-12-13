@@ -380,6 +380,20 @@ LEVELING.md, and this file keeps the pointer.
   the 1, held, at 60) before the boogie. The melody's rule waits: "we don't YET explain the rules
   for the melody".
 
+- **2026-12-13, Wrong Note, the 7 chords are never four fingers of the left hand.** Bart: "we're
+  changing the fingering and exercises for the dominant 7 chords: never 4 left-hand fingers for
+  those chords", with his teacher's plan for C7, F7, G7. The hand axis, said as a rule about one
+  hand: a full four-note seventh in one hand is not a beginner's shape. What moved (Wrong Note
+  only, `apps/wrongnote/scripts/path.py` and `path-text.json`; Takt's B0 still has the four keys):
+  the chord is split between the hands (left pinky on the root, C3 F2 G2; right 1 2 4 on E G B♭,
+  E♭ F A, D F B), held on the 1 at 60, then root on the 1 and the chord on the 2 and the 4 up to
+  84; the left hand's two notes (root and seventh, pinky and thumb) under the right hand's five
+  notes; the boogie with pinky and thumb only (5th and 6th, then swung at 60, then up to the 7th).
+  Order: chords, melody over two notes, boogie. The first steps for both hands (`hand: "both"`, a
+  `hand` on every pattern note; the Stage song `song-tutwiler-sevens` has `h` on every note).
+  `measure.ts --step` reads a pinky-and-thumb pair as a thumb tuck on every hit (rock-swing: 191
+  moves), so its hand figure means nothing for two-note patterns; the density is 1.97 a second at 60.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

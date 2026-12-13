@@ -1,0 +1,204 @@
+{
+ "path": {
+  "W2": "C7, F7, G7 with both hands: one key in the left, three in the right.",
+  "W4": "The C blues scale on top, then two notes in the left hand under it.",
+  "W3": "The hard one. Rock C-G, C-A, then walk the thumb up to B♭."
+ },
+ "W2": {
+  "lessons": [
+   {
+    "title": "The 7 chords",
+    "skill": "C7, F7 and G7 split between the hands: the root in the left, three keys in the right",
+    "goal": "2 clean choruses at 60",
+    "theme": {
+     "title": "Split the chord",
+     "line": "Left pinky on the root. Right thumb, index and ring just above middle C."
+    }
+   },
+   {
+    "title": "Root, then the chord",
+    "skill": "The left hand on the 1, the right hand on the 2 and the 4, then up to 84",
+    "goal": "2 clean choruses at 60, then clean up to 84",
+    "theme": {
+     "title": "Taking turns",
+     "line": "The left on the 1, the right on 2 and 4. Then up to 84."
+    }
+   }
+  ],
+  "steps": {
+   "seventh": {
+    "title": "The 7 chords",
+    "card": "A 7 chord is the major chord plus the note a whole step below its root. C E G gets B♭, F A C gets E♭, and G B D gets F. Four notes is a lot for one hand, so blues players split the chord between the hands. The left hand plays the root, and the right hand plays three keys just above middle C.",
+    "coach": {
+     "intro": "One note in the left, three in the right."
+    },
+    "captions": {
+     "C7": "Left C · right E G B♭",
+     "F7": "Left F · right E♭ F A",
+     "G7": "Left G · right D F B"
+    }
+   },
+   "sevens": {
+    "title": "The 7 chords",
+    "about": "Both hands for the first time, together on the 1 and held through the bar, at 60. For C7, the left pinky (5) plays the C below middle C. The right hand plays just above middle C: thumb (1) on E, index finger (2) on G, ring finger (4) on B♭. For F7, the left pinky drops to the F below, and the right hand plays E♭ F A. For G7, the left pinky goes up to G, and the right hand plays D F B. The right hand barely moves, while the left hand travels to each new root.",
+    "coach": {
+     "intro": "Both hands on the 1. Hold through the bar.",
+     "change": "{next} next. Small steps on the right.",
+     "hold": "{chord}. Both hands on the 1, and hold.",
+     "passed": "Both hands, all twelve bars. Next, they take turns."
+    }
+   },
+   "bounce": {
+    "title": "Root, then the chord",
+    "about": "The same keys and fingers, but now the hands take turns. The left pinky plays the root on beat 1. The right hand plays its three keys on beats 2 and 4, short, and lifts. Beat 3 is empty. Count it at first: root, chord, rest, chord. Still at 60.",
+    "coach": {
+     "intro": "Root on 1. Chord on 2 and 4.",
+     "change": "{next} next. The left hand lands first.",
+     "hold": "{chord}. Root, chord, rest, chord.",
+     "passed": "The hands take turns. Now faster."
+    }
+   },
+   "bounce-speed": {
+    "title": "Up to speed",
+    "about": "Root on the 1, the chord on 2 and 4, as before. Every clean chorus adds 12 to the tempo: 60, then 72, then 84, Tutwiler's speed. The horns come in at 72. Keep the right hand's chords short as it gets faster.",
+    "coach": {
+     "intro": "Root, then the chord. Clean gets faster.",
+     "change": "{next} coming. Keep the chords short.",
+     "hold": "{chord}. Root on 1, chord on 2 and 4.",
+     "passed": "Both hands at eighty-four. Ready for Tutwiler."
+    }
+   }
+  },
+  "song": {
+   "title": "Tutwiler, both hands",
+   "skill": "The whole song with the band, the root on the 1 and the chord on the 2 and the 4",
+   "invite": "Root on the 1, chord on the 2 and the 4: that is a whole piano part. Play it under Tutwiler with the band, all the way through.",
+   "line": "C7, F7 and G7 split between the hands: a root on the 1, a short chord on the 2 and the 4."
+  }
+ },
+ "W4": {
+  "lessons": [
+   {
+    "title": "Two notes for a chord",
+    "skill": "Left hand alone: the root under the pinky, the 7 chord's added note under the thumb",
+    "goal": "2 clean choruses at 60",
+    "theme": {
+     "title": "Pinky and thumb",
+     "line": "C and B♭. F and E♭. G and F. The whole hand moves."
+    }
+   },
+   {
+    "title": "Both hands",
+    "skill": "The left hand holds its two notes, the right walks the five notes on top",
+    "goal": "2 clean choruses at 60",
+    "theme": {
+     "title": "Two jobs",
+     "line": "The left lands and holds. The right keeps walking."
+    }
+   }
+  ],
+  "steps": {
+   "shell-card": {
+    "title": "The chord in two notes",
+    "card": "The left hand can stand for a whole 7 chord with just two notes. The pinky plays the root, and the thumb plays the note the 7 chord adds. For C7 that is C and B♭, for F7 F and E♭, and for G7 G and F. Two notes that stand for the whole chord are called a shell. They leave the right hand free for the melody.",
+    "coach": {
+     "intro": "Two notes, the whole chord. Pinky and thumb."
+    },
+    "captions": {
+     "C7": "Pinky C · thumb B♭",
+     "F7": "Pinky F · thumb E♭",
+     "G7": "Pinky G · thumb F"
+    }
+   },
+   "shells": {
+    "title": "Two notes, left hand",
+    "about": "Left hand alone, both keys together on the 1, held through the bar. Pinky (5) on the root, thumb (1) on the top key: C and B♭, F and E♭, G and F. For C7 and F7 the thumb lands on a black key, so slide the whole hand further into the keys. Don't curl the fingers into a claw. The hand moves as one piece: C down to F, up to G, and back to C. At 60, one chord a bar.",
+    "coach": {
+     "intro": "Pinky on the root, thumb on top. Hold.",
+     "change": "{next} next. Move the whole hand.",
+     "hold": "{chord}. Pinky and thumb, and hold.",
+     "passed": "Two notes, three chords. The right hand is free."
+    }
+   },
+   "together": {
+    "title": "Both hands, two jobs",
+    "about": "For the first time, the two hands do different things. The left hand plays its two notes on the 1 of every bar and holds them. The right thumb starts on middle C and walks the five notes you know, one a beat: C E♭ F G up in one bar, B♭ G F E♭ down in the next. The right hand plays that in every bar, whatever the chord. It is normal for this to fall apart at first, so let the left hand land and hold while the right keeps walking. Take it at 60.",
+    "coach": {
+     "intro": "Left on the 1, and hold. Right walks on.",
+     "change": "{next} next. The right hand doesn't change.",
+     "hold": "{chord}. Hold it, and walk on top.",
+     "passed": "Two hands, two jobs, all the way round."
+    }
+   }
+  }
+ },
+ "W3": {
+  "lessons": [
+   {
+    "title": "The boogie",
+    "skill": "Left hand: the pinky on the root every beat, the thumb rocking between two keys above it",
+    "goal": "2 clean choruses at 72, then 2 swung at 60",
+    "theme": {
+     "title": "The rock",
+     "line": "The thumb rocks G, A, G, A over a pinky on C. Then the same, swung."
+    }
+   },
+   {
+    "title": "Up to the B♭",
+    "skill": "The thumb walks one key further, G, A, B♭, A, up to the song's speed",
+    "goal": "2 clean choruses at 72, then 2 at 84",
+    "theme": {
+     "title": "One key further",
+     "line": "Pinky on C, thumb walks G, A, B♭, A. Open the hand for the B♭."
+    }
+   }
+  ],
+  "steps": {
+   "rock": {
+    "title": "The rock",
+    "about": "Left hand, pinky (5) and thumb (1) only. The pinky plays C on every beat. With each C the thumb plays a key above it, rocking G, A, G, A. On F the thumb rocks C and D, and on G it rocks D and E. Move the whole hand when the chord changes, and keep the same shape. At 72.",
+    "coach": {
+     "intro": "Pinky on C every beat. Thumb: G, A, G, A.",
+     "change": "{next} next. Same shape, new place.",
+     "hold": "{chord}. Pinky down, thumb rocking.",
+     "passed": "That's the rock. Now swing it."
+    }
+   },
+   "rock-swing": {
+    "title": "The rock, swung",
+    "about": "The same rock, twice as often, in the shuffle's long-short rhythm. Play on every beat, and again late, just before the next beat. The pinky plays C every time, and the thumb gets through G, A, G, A in two beats. It is the long-short you played with the five notes, now in the left hand. Slower, at 60.",
+    "coach": {
+     "intro": "Long, short. Pinky on C every time.",
+     "change": "{next} next. Keep the swing going.",
+     "hold": "{chord}. Long, short, rocking.",
+     "passed": "That's the shuffle in the left hand."
+    }
+   },
+   "boogie": {
+    "title": "Up to the B♭",
+    "about": "Pinky on C every beat, as before. Now the thumb walks one key further: G, A, B♭, A, then start over. On F it walks C, D, E♭, D, and on G it walks D, E, F, E. The thumb plays all three top keys. The B♭ is a stretch, so open the whole hand instead of reaching with a stiff thumb. Back up to 72.",
+    "coach": {
+     "intro": "Pinky on C. Thumb walks G, A, B♭, A.",
+     "change": "{next} next. The same walk, new root.",
+     "hold": "{chord}. Pinky every beat, thumb walking.",
+     "passed": "That's the boogie walk. Now at 84."
+    }
+   },
+   "boogie-up": {
+    "title": "The boogie at 84",
+    "about": "The same walk at 84, the song's speed, and the whole band is in. Pinky on the root every beat, thumb walking above it. Play the pinky strong and the thumb light. On C: G, A, B♭, A. On F: C, D, E♭, D. On G: D, E, F, E.",
+    "coach": {
+     "intro": "The boogie at 84. Pinky strong, thumb light.",
+     "change": "{next} next. Pinky lands strong.",
+     "hold": "{chord}. Strong pinky, light thumb.",
+     "passed": "That's the boogie at full speed. Now the record."
+    }
+   }
+  }
+ },
+ "curriculum": {
+  "2": "**Make it bluesy** (5-7 days): C7, F7, G7 with both hands, the root in the left and three keys in the right.",
+  "3": "**Right hand melody** (5-7 days): noodle on the C blues scale, then two-note chords in the left hand under it. The hands start doing different things here.",
+  "4": "**Boogie left hand** (10-14 days, the hard one): rock C-G, C-A, then walk the thumb up to B♭. Pinky and thumb only."
+ }
+}

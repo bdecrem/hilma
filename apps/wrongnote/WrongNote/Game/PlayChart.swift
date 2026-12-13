@@ -59,6 +59,9 @@ struct PlayChart: Equatable {
     var roll: [Note]? = nil
     /// The strip's lowest and highest key.
     var rollKeys: ClosedRange<Int> = 60...72
+    /// A lesson step whose keys are not a run's: the lowest and the highest key it asks for, so
+    /// the keyboard under the chart can reach both hands (`LessonState.Run.keyboard(span:)`).
+    var span: ClosedRange<Int>? = nil
 
     static let barsPerRow = 4
 

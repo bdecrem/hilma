@@ -4,7 +4,7 @@
  "module": {
   "code": "w4",
   "title": "Right hand melody",
-  "detail": "Noodle on the C blues scale. Hand independence starts here."
+  "detail": "The C blues scale on top, then two notes in the left hand under it."
  },
  "lessons": [
   {
@@ -34,6 +34,33 @@
     "glyph": "blue",
     "title": "The note between",
     "line": "A black key between F and G. Lean on it, then slide up."
+   }
+  },
+  {
+   "title": "Two notes for a chord",
+   "skill": "Left hand alone: the root under the pinky, the 7 chord's added note under the thumb",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "shell-card",
+    "shells"
+   ],
+   "theme": {
+    "glyph": "keys:17",
+    "title": "Pinky and thumb",
+    "line": "C and B♭. F and E♭. G and F. The whole hand moves."
+   }
+  },
+  {
+   "title": "Both hands",
+   "skill": "The left hand holds its two notes, the right walks the five notes on top",
+   "goal": "2 clean choruses at 60",
+   "steps": [
+    "together"
+   ],
+   "theme": {
+    "glyph": "alone",
+    "title": "Two jobs",
+    "line": "The left lands and holds. The right keeps walking."
    }
   }
  ],
@@ -518,6 +545,366 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That's the blue note. Keep it for your solo."
+   }
+  },
+  {
+   "id": "shell-card",
+   "kind": "card",
+   "title": "The chord in two notes",
+   "figure": "keys",
+   "tempo": 84,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "keys": [
+    {
+     "title": "C7",
+     "line": "Pinky C · thumb B♭",
+     "notes": [
+      48,
+      58
+     ],
+     "fingers": [
+      5,
+      1
+     ],
+     "mark": [
+      58
+     ]
+    },
+    {
+     "title": "F7",
+     "line": "Pinky F · thumb E♭",
+     "notes": [
+      41,
+      51
+     ],
+     "fingers": [
+      5,
+      1
+     ],
+     "mark": [
+      51
+     ]
+    },
+    {
+     "title": "G7",
+     "line": "Pinky G · thumb F",
+     "notes": [
+      43,
+      53
+     ],
+     "fingers": [
+      5,
+      1
+     ],
+     "mark": [
+      53
+     ]
+    }
+   ],
+   "card": "The left hand can stand for a whole 7 chord with just two notes. The pinky plays the root, and the thumb plays the note the 7 chord adds. For C7 that is C and B♭, for F7 F and E♭, and for G7 G and F. Two notes that stand for the whole chord are called a shell. They leave the right hand free for the melody.",
+   "coach": {
+    "intro": "Two notes, the whole chord. Pinky and thumb."
+   }
+  },
+  {
+   "id": "shells",
+   "kind": "play",
+   "title": "Two notes, left hand",
+   "skill": "wn.w4.shells",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "hand": "left",
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 58,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 51,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 53,
+     "finger": 1
+    }
+   ],
+   "about": "Left hand alone, both keys together on the 1, held through the bar. Pinky (5) on the root, thumb (1) on the top key: C and B♭, F and E♭, G and F. For C7 and F7 the thumb lands on a black key, so slide the whole hand further into the keys. Don't curl the fingers into a claw. The hand moves as one piece: C down to F, up to G, and back to C. At 60, one chord a bar.",
+   "coach": {
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "intro": "Pinky on the root, thumb on top. Hold.",
+    "change": "{next} next. Move the whole hand.",
+    "hold": "{chord}. Pinky and thumb, and hold.",
+    "passed": "Two notes, three chords. The right hand is free."
+   }
+  },
+  {
+   "id": "together",
+   "kind": "play",
+   "title": "Both hands, two jobs",
+   "skill": "wn.w4.together",
+   "tempo": 60,
+   "gate": 2,
+   "band": [
+    "drums",
+    "bass"
+   ],
+   "hand": "both",
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "cycle": 2,
+   "flats": true,
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 48,
+     "finger": 5,
+     "hand": "left",
+     "bar": 0
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 58,
+     "finger": 1,
+     "hand": "left",
+     "bar": 0
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 41,
+     "finger": 5,
+     "hand": "left",
+     "bar": 0
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 51,
+     "finger": 1,
+     "hand": "left",
+     "bar": 0
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 43,
+     "finger": 5,
+     "hand": "left",
+     "bar": 0
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 53,
+     "finger": 1,
+     "hand": "left",
+     "bar": 0
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 48,
+     "finger": 5,
+     "hand": "left",
+     "bar": 1
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 58,
+     "finger": 1,
+     "hand": "left",
+     "bar": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 41,
+     "finger": 5,
+     "hand": "left",
+     "bar": 1
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 51,
+     "finger": 1,
+     "hand": "left",
+     "bar": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 43,
+     "finger": 5,
+     "hand": "left",
+     "bar": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 53,
+     "finger": 1,
+     "hand": "left",
+     "bar": 1
+    },
+    {
+     "bar": 0,
+     "beat": 1,
+     "note": 60,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "note": 63,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "note": 65,
+     "finger": 3,
+     "hand": "right"
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "note": 67,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "note": 70,
+     "finger": 5,
+     "hand": "right"
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "note": 67,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "note": 65,
+     "finger": 3,
+     "hand": "right"
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "note": 63,
+     "finger": 2,
+     "hand": "right"
+    }
+   ],
+   "about": "For the first time, the two hands do different things. The left hand plays its two notes on the 1 of every bar and holds them. The right thumb starts on middle C and walks the five notes you know, one a beat: C E♭ F G up in one bar, B♭ G F E♭ down in the next. The right hand plays that in every bar, whatever the chord. It is normal for this to fall apart at first, so let the left hand land and hold while the right keeps walking. Take it at 60.",
+   "coach": {
+    "clean": "Clean. {left} more.",
+    "again": "{problem} Again.",
+    "join": "From the top.",
+    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "intro": "Left on the 1, and hold. Right walks on.",
+    "change": "{next} next. The right hand doesn't change.",
+    "hold": "{chord}. Hold it, and walk on top.",
+    "passed": "Two hands, two jobs, all the way round."
    }
   },
   {

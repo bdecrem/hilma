@@ -221,6 +221,16 @@ struct LessonState {
         }
     }
 
+    /// The keyboard under a step that is not a run: the usual keys, widened to the step's own
+    /// lowest and highest key when they lie outside (both hands: the left's roots below C3).
+    static func keyboard(span: ClosedRange<Int>?, fallback: ClosedRange<Int>) -> ClosedRange<Int>? {
+        guard let span, !(fallback.contains(span.lowerBound) && fallback.contains(span.upperBound)) else { return nil }
+        var low = min(span.lowerBound, fallback.lowerBound), high = max(span.upperBound, fallback.upperBound)
+        while KeyboardStrip.isBlack(low) { low -= 1 }
+        while KeyboardStrip.isBlack(high) { high += 1 }
+        return low...high
+    }
+
     /// A1 step 1, beat 3 of bar 4, one bar before the first F.
     static let preview = LessonState(
         code: "A1",

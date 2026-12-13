@@ -113,7 +113,7 @@ class Song:
         return p["notes"]
 
     @staticmethod
-    def pnote(notes, t, n, ln, lv, finger=None, role=None, tier=None):
+    def pnote(notes, t, n, ln, lv, finger=None, role=None, tier=None, hand=None):
         """`tier`: the lowest tier the note is on at all (`from` in the file), in every pass of
         the cutter, the phrase cover included: for a figure whose new keys must not leak into
         the levels under it (Blue Lantern II's hand moves from 6, its Hard-only extras from 7)."""
@@ -126,6 +126,10 @@ class Song:
         if tier:
             assert tier >= 1, tier
             e["from"] = tier
+        if hand:
+            # A part for both hands (Wrong Note's root in the left, chord in the right): "l" or "r".
+            assert hand in ("l", "r"), hand
+            e["h"] = hand
         notes.append(e)
 
     @staticmethod

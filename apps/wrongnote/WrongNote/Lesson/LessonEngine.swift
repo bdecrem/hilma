@@ -75,6 +75,17 @@ final class LessonEngine {
         let rightHand: Bool
         /// Play mode: `number` is the lesson it sits under.
         var jam = false
+        /// A step for both hands: the left hand and the right, each with its fingers and keys on
+        /// the first chord, lowest key first for a chord, in playing order for a line.
+        var hands: [Hand] = []
+        struct Hand: Equatable {
+            let right: Bool
+            let fingers: [Int]
+            /// The key under each finger, by letter ("B♭").
+            let keys: [String]
+            /// "on the 1", "on the 2 and the 4", "on every beat".
+            let when: String
+        }
         struct Finger: Equatable {
             let finger: Int
             let tone: String
@@ -396,24 +407,45 @@ final class LessonEngine {
         // Chords: two notes of the bar at one moment. A run is one note at a time.
         let chordal = Set(shown.map { [$0.bar ?? 0, $0.beat, $0.tick ?? 0] }).count < shown.count
         var seen: Set<String> = []
+        // What a finger plays: the chord tone, or the key's letter where the pattern names keys.
+        func label(_ p: Lesson.PatternNote) -> String { p.tone ?? p.note.map { Key.letter($0, flats: true) } ?? "" }
         let fingers = shown.compactMap { p -> StepInfo.Finger? in
-            guard let f = p.finger, seen.insert("\(f) \(p.tone ?? "")").inserted else { return nil }
-            let mine = shown.filter { $0.finger == f && $0.tone == p.tone }
+            guard let f = p.finger, seen.insert("\(f) \(label(p))").inserted else { return nil }
+            let mine = shown.filter { $0.finger == f && label($0) == label(p) }
             var beats: [Int] = [], before: [Int] = []
             for m in mine {
                 if (m.tick ?? 0) == 0 { if !beats.contains(m.beat) { beats.append(m.beat) } }
                 else if !before.contains(m.beat % 4 + 1) { before.append(m.beat % 4 + 1) }
             }
-            let tone = p.tone.map { p.chord != nil ? "\($0) of \(p.chord!)" : $0 } ?? ""
+            let tone = p.tone.map { p.chord != nil ? "\($0) of \(p.chord!)" : $0 } ?? label(p)
             return .init(finger: f, tone: tone, beats: beats, before: before)
         }
         let run = pattern.count > 4 && !chordal ? pattern.compactMap(\.finger) : []
+        // Both hands: one entry a hand, from the notes of the first chord.
+        let hands: [StepInfo.Hand] = s.hand != "both" ? [] : [false, true].compactMap { right in
+            let mine = shown.filter { ($0.hand == "right") == right }
+            guard !mine.isEmpty else { return nil }
+            var keys: [(finger: Int, key: Int)] = []
+            for p in mine {
+                guard let f = p.finger, let root = lesson.chords(of: s)[home ?? lesson.form(of: s)[0]]?.root else { continue }
+                let key = p.note ?? lesson.displayRoot + root + (p.interval ?? 0)
+                if !keys.contains(where: { $0.finger == f && $0.key == key }) { keys.append((f, key)) }
+            }
+            let onsets = Set(mine.map { [$0.bar ?? 0, $0.beat, $0.tick ?? 0] })
+            // Several notes at one moment is a chord: lowest key first. A line stays in playing order.
+            if onsets.count < mine.count { keys.sort { $0.key < $1.key } }
+            let beats = Set(mine.filter { ($0.tick ?? 0) == 0 }.map(\.beat)).sorted()
+            let late = mine.contains { ($0.tick ?? 0) != 0 }
+            let when = beats == [1, 2, 3, 4] ? (late ? "on every beat and between" : "on every beat")
+                : "on the " + beats.map(String.init).joined(separator: " and the ")
+            return .init(right: right, fingers: keys.map(\.finger), keys: keys.map { Key.letter($0.key, flats: true) }, when: when)
+        }
         if let j = lesson.jam(ofStep: i) {
             return StepInfo(number: j.after, count: lesson.lessons.count, title: j.title, skill: j.skill, goal: j.goal,
-                            about: s.about, kind: s.kind, fingers: fingers, fingering: run, rightHand: s.hand == "right", jam: true)
+                            about: s.about, kind: s.kind, fingers: fingers, fingering: run, rightHand: s.hand == "right", jam: true, hands: hands)
         }
         return StepInfo(number: l + 1, count: lesson.lessons.count, title: spec.title, skill: spec.skill, goal: spec.goal,
-                        about: s.about, kind: s.kind, fingers: fingers, fingering: run, rightHand: s.hand == "right")
+                        about: s.about, kind: s.kind, fingers: fingers, fingering: run, rightHand: s.hand == "right", hands: hands)
     }
 
     /// The judged unit of a step: one run of a play step with a cycle when every cycle of the
@@ -983,7 +1015,8 @@ final class LessonEngine {
         let barInForm = ((absBar % bars) + bars) % bars
         var c = Cue()
         // A run (a step with a cycle) numbers every key it uses; a bar's pattern only its own.
-        for e in expected where step.cycle != nil || e.bar == barInForm { if let f = e.finger { c.fingers[e.display] = f } }
+        // A run shows every finger of its cycle. Chords, and a step for both hands, this bar's only.
+        for e in expected where (step.cycle != nil && step.hand != "both") || e.bar == barInForm { if let f = e.finger { c.fingers[e.display] = f } }
         // Into the judged unit (a run, or the chorus).
         let t = tick - Double(Int((tick / Double(loopTicks)).rounded(.down)) * loopTicks)
         let i = expected.lastIndex { Double($0.tick) <= t + 1e-6 } ?? expected.count - 1

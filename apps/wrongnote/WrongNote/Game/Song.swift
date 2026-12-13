@@ -27,6 +27,9 @@ struct Song {
         /// by note (a rack's stab is one event a hit): what the band plays it at when a level
         /// leaves it out.
         var v: Double? = nil
+        /// The hand, in a part for both ("l" or "r"): a chords part with the root in the left
+        /// hand and the chord in the right. Nil: the part's one hand.
+        var h: String? = nil
     }
 
     struct Part: Decodable {
