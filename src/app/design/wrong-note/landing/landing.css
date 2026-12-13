@@ -1,5 +1,8 @@
 /* Wrong Note landing, Back Room: after hours #0b0d1a, smoke #8c90a8, ivory #ece6d6, brass #c9a45c.
    IM Fell English italic for the headline, Barlow Condensed for everything else. */
+/* The page behind the page: iPhone Safari colors the status bar and the overscroll from the body's
+   background (theme-color alone left a white band at the top, Bart 2026-12-13). */
+html:has(.wl), body:has(.wl) { background: #0b0d1a; }
 .wl { background: #0b0d1a; color: #ece6d6; font-family: var(--f-br-cond), system-ui, sans-serif; font-weight: 500; }
 
 .wl-hero { position: relative; min-height: 100dvh; overflow: hidden; box-sizing: border-box; padding: calc(env(safe-area-inset-top) + 32px) clamp(24px, 6vw, 96px) max(240px, 42dvh); }
