@@ -53,6 +53,7 @@ struct WrongNoteApp: App {
         DebugHooks.recordIfRequested(audio)
         DebugHooks.pressIfRequested(player)
         DebugHooks.keysIfRequested(player)
+        DebugHooks.chordsIfRequested(player)
         DebugHooks.calibrateIfRequested(player)
         DebugHooks.autoplayIfRequested(player)
         DebugHooks.knobIfRequested(player)

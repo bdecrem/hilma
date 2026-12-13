@@ -96,10 +96,8 @@
    "title": "The 7 chords",
    "figure": "sevens",
    "tempo": 84,
-   "band": [
-    "drums"
-   ],
-   "card": "Watch the left hand travel. The right hand barely moves.",
+   "band": [],
+   "card": "Play the lit keys. Let go, and it moves on.",
    "coach": {
     "intro": "One key left, three keys right."
    }

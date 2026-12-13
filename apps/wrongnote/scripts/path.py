@@ -121,9 +121,9 @@ def play(code, sid, pattern, tempo, band, hand=None, sevens=True, **more):
 def card(code, sid, groups):
     t = TEXT[code]['steps'][sid]
     if groups is None:
-        # The 7 chords: the app's own moving picture of both hands (SevensFigure), to the drums alone,
-        # because the picture changes chord every bar and a bass on the twelve bars would not.
-        return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'sevens', 'tempo': 84, 'band': ['drums'],
+        # The 7 chords: the app's own picture of both hands (SevensFigure), which waits for each
+        # bar's chord to be played, so no band plays behind it.
+        return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'sevens', 'tempo': 84, 'band': [],
                 'card': t['card'], 'coach': t['coach']}
     return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'keys', 'tempo': 84, 'band': ['drums', 'bass'],
             'keys': [{'title': c, 'line': t['captions'][c], 'notes': notes, 'fingers': fingers, 'mark': mark} for c, notes, fingers, mark in groups],

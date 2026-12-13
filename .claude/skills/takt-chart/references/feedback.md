@@ -402,7 +402,12 @@ LEVELING.md, and this file keeps the pointer.
   fingers, how far each hand travels, the next chord's keys marked on the 4), and the words under
   it are one line that says what to watch. What moved: card figure `sevens` (`SevensFigure.swift`,
   `SevensArt.swift`), the card's text from 58 words to 10, the next step's intro from 90 to 17
-  (`path-text.json`, by an Opus agent); the card's band is the drums alone.
+  (`path-text.json`, by an Opus agent). The same hour, on the picture playing by itself: "almost
+  perfect. but let me do it step by step and play along ... it shows the hands and waits for me to
+  play the chord correctly, then the next one ... through all twelve ... and THEN in the next step i
+  do the 12 bar play to the music." A new shape is first played with no clock: the picture waits
+  for each bar's chord, shows what is right and wrong on its keys, moves on when the hands lift,
+  and only the step after it has the band and a tempo. The card has no band now.
 
 ## How to add a line
 

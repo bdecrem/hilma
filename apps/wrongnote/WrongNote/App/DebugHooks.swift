@@ -275,6 +275,24 @@ enum DebugHooks {
         }
     }
 
+    /// `-TestChords "48+64+67+70,41+63+65+69" [-TestKeysAt 4]`: presses each group of keys
+    /// together, held 0.4 s, 0.8 s apart, starting that many seconds after launch (a card that
+    /// waits for a chord, `SevensFigure`). `-TestChordHold 1` keeps the last group down.
+    static func chordsIfRequested(_ player: Player) {
+        let d = UserDefaults.standard
+        guard let list = d.string(forKey: "TestChords") else { return }
+        let at = d.double(forKey: "TestKeysAt") > 0 ? d.double(forKey: "TestKeysAt") : 4
+        let groups = list.split(separator: ",")
+        let hold = d.bool(forKey: "TestChordHold")
+        for (i, group) in groups.enumerated() {
+            let notes = group.split(separator: "+").compactMap { Int($0) }
+            let t = at + 0.8 * Double(i)
+            DispatchQueue.main.asyncAfter(deadline: .now() + t) { notes.forEach { player.press($0) } }
+            if hold, i == groups.count - 1 { continue }
+            DispatchQueue.main.asyncAfter(deadline: .now() + t + 0.4) { notes.forEach { player.release($0) } }
+        }
+    }
+
     /// `-ReplayLog <lesson-log.txt> -ReplayModule S1 -ReplayStep 14 -ReplayTempo 50 [-ReplayEpoch 4]
     /// [-ReplayFilter 2026-11-04T18]`: runs a session's presses (the lines `Player.dump` wrote)
     /// through a fresh engine on that step and prints every verdict, run by run, with the

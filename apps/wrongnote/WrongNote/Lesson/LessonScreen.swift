@@ -131,7 +131,7 @@ struct WideLessonLayout: View {
                                 .frame(width: geo.size.width, height: geo.size.height)
                         }
                     }
-                    LessonFooter(state: state)
+                    if !state.cardWaits { LessonFooter(state: state) }
                 }
                 .padding(32)
                 .frame(maxWidth: .infinity)
@@ -144,7 +144,7 @@ struct WideLessonLayout: View {
             }
 
             // The version's highway brings its own keyboard (above); otherwise the keys run full width.
-            if !state.highway || state.intro != nil || state.complete != nil {
+            if !state.cardWaits, !state.highway || state.intro != nil || state.complete != nil {
                 Hairline()
                 // A right-hand improv plays higher than the left hand's chords: its keys start at A3.
                 let usual: ClosedRange<Int> = state.improv != nil && state.rightHand ? 57...80 : 48...71
@@ -223,12 +223,14 @@ struct StackedLessonLayout: View {
                 Spacer(minLength: 16)
                 let usual: ClosedRange<Int> = state.highway || (state.improv != nil && state.rightHand) ? 57...74 : 48...65
                 let keys = LessonState.keyboard(span: state.chart.span, fallback: usual) ?? LessonState.Run.keyboard(state.run, keys: 18, fallback: usual)
-                KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
-                              pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
-                    .frame(height: 112)
-                Spacer(minLength: 14)
-                LessonFooter(state: state, compact: true)
-                    .padding(.bottom, 8)
+                if !state.cardWaits {
+                    KeyboardStrip(low: keys.lowerBound, high: keys.upperBound, now: state.nowNotes, next: state.nextNotes,
+                                  pressed: state.pressedNotes, wrong: state.wrongNotes, fingers: state.fingers)
+                        .frame(height: 112)
+                    Spacer(minLength: 14)
+                    LessonFooter(state: state, compact: true)
+                        .padding(.bottom, 8)
+                }
             }
             .padding(.horizontal, 16)
         }
