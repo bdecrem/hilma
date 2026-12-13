@@ -8,17 +8,29 @@
  },
  "lessons": [
   {
-   "title": "The 7 chords",
-   "skill": "C7, F7 and G7 split between the hands: the root in the left, three keys in the right",
+   "title": "Find the 7 chords",
+   "skill": "C7, F7 and G7 bar by bar, no band. Do it again any time.",
+   "goal": "All twelve bars, once through",
+   "steps": [
+    "seventh"
+   ],
+   "theme": {
+    "glyph": "bars:1",
+    "title": "At your pace",
+    "line": "Left pinky on the root. Right thumb, index and ring above middle C. No hurry."
+   }
+  },
+  {
+   "title": "Play with the band",
+   "skill": "The same twelve bars with drums and bass: both hands on the 1, held.",
    "goal": "2 clean choruses at 60",
    "steps": [
-    "seventh",
     "sevens"
    ],
    "theme": {
     "glyph": "bars:1",
-    "title": "Split the chord",
-    "line": "Left pinky on the root. Right thumb, index and ring just above middle C."
+    "title": "Hit and hold",
+    "line": "Both hands together on the 1, then hold through the bar. The band keeps time."
    }
   },
   {
@@ -93,7 +105,7 @@
   {
    "id": "seventh",
    "kind": "card",
-   "title": "The 7 chords",
+   "title": "Find the 7 chords",
    "figure": "sevens",
    "tempo": 84,
    "band": [],
@@ -105,7 +117,7 @@
   {
    "id": "sevens",
    "kind": "play",
-   "title": "The 7 chords",
+   "title": "Play with the band",
    "skill": "wn.w2.sevens",
    "tempo": 60,
    "gate": 2,
@@ -142,6 +154,7 @@
      "root": 7
     }
    },
+   "figure": "sevens",
    "pattern": [
     {
      "beat": 1,
@@ -652,7 +665,7 @@
    "title": "Tutwiler, both hands",
    "skill": "The whole song with the band, the root on the 1 and the chord on the 2 and the 4",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 2,
+   "after": 3,
    "invite": "Root on the 1, chord on the 2 and the 4: that is a whole piano part. Play it under Tutwiler with the band, all the way through."
   }
  ]

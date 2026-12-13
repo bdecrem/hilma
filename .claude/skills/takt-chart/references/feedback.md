@@ -408,6 +408,13 @@ LEVELING.md, and this file keeps the pointer.
   do the 12 bar play to the music." A new shape is first played with no clock: the picture waits
   for each bar's chord, shows what is right and wrong on its keys, moves on when the hands lift,
   and only the step after it has the band and a tempo. The card has no band now.
+  After playing it: "the tutorial with the step by step was great, but once i did it once i could
+  not get it again - it should be a separate step in the UI that i can repeat", and "in the
+  exercise after it, where the music plays, show the fingering drawing - either on the right or
+  above the 12 bar box". The untimed walk-through is a part of its own on the lesson's page (a
+  part that is one card), so it can be opened again; the step that follows with the band keeps
+  the same hands picture above the bars, following the band. A picture that taught the shape
+  stays on screen for the first timed step.
 
 ## How to add a line
 

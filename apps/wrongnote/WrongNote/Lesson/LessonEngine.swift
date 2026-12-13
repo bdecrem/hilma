@@ -338,10 +338,20 @@ final class LessonEngine {
         startStep(index)
     }
 
-    /// The card's Continue: the next step starts with the next chorus (gated: its intro).
+    /// The card's Continue: the next step starts with the next chorus (gated: its intro). A card
+    /// that is the last step of its lesson (a lesson that is one card to play through, the 7
+    /// chords step by step) ends the lesson in a gated engine: Lesson complete, the next waiting.
     func continueCard() {
-        guard step.kind == .card, stepIndex + 1 < lesson.steps.count else { return }
-        startStep(stepIndex + 1)
+        guard step.kind == .card else { return }
+        let next = stepIndex + 1, l = lesson.lessonIndex(ofStep: stepIndex)
+        if gated, completed == nil, next >= lesson.lessonStepCount || lesson.lessonIndex(ofStep: next) != l {
+            completed = (l, next)
+            completedCard = nil
+            update()
+            return
+        }
+        guard next < lesson.steps.count else { return }
+        startStep(next)
     }
 
     /// The intro's Start: scoring begins with the next chorus (the Player restarts the band from

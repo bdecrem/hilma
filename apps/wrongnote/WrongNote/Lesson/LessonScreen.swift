@@ -127,8 +127,18 @@ struct WideLessonLayout: View {
                         } else {
                             // Wrong Note: the chord chart, and under it the melody's strip
                             // when the step is the right hand's.
-                            ChartView(chart: state.chart)
+                            if state.chart.figure == "sevens" {
+                                // The hands on the bar's chord, over the twelve bars.
+                                VStack(spacing: 14) {
+                                    SevensFigure(state: state, follows: true)
+                                        .frame(maxWidth: 440)
+                                    ChartView(chart: state.chart)
+                                }
                                 .frame(width: geo.size.width, height: geo.size.height)
+                            } else {
+                                ChartView(chart: state.chart)
+                                    .frame(width: geo.size.width, height: geo.size.height)
+                            }
                         }
                     }
                     if !state.cardWaits { LessonFooter(state: state) }

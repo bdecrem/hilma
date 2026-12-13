@@ -12,6 +12,9 @@ import SwiftUI
 struct SevensFigure: View {
     let state: LessonState
     var compact = false
+    /// Over the chart of a step that plays with the band: the hands on the chord of the bar
+    /// being played, the next bar's keys marked on the 4, no names or squares (the chart has them).
+    var follows = false
     @Environment(\.lessonControls) private var controls
     /// The bar being asked for, and whether its chord has been played (the hands not yet lifted).
     @State private var index = 0
@@ -44,13 +47,15 @@ struct SevensFigure: View {
     var body: some View {
         let chords = SevensArt.chords
         let bars = self.bars
-        let at = min(index, bars.count - 1)
+        let at = follows ? ((state.bar % bars.count) + bars.count) % bars.count : min(index, bars.count - 1)
+        let hit = follows ? max(0, min(3, state.beat)) == 3 : self.hit
         let chord = chords[bars[at]]
-        let next = at + 1 < bars.count ? chords[bars[at + 1]] : nil
+        let next = at + 1 < bars.count ? chords[bars[at + 1]] : follows ? chords[bars[0]] : nil
         let pose = bars[at]
         let held = state.pressedNotes
         let classes = Set(([chord.left] + chord.right).map { $0 % 12 })
         return VStack(alignment: .leading, spacing: compact ? 4 : 8) {
+            if !follows {
             HStack(alignment: .firstTextBaseline, spacing: compact ? 10 : 14) {
                 Text(chord.name)
                     .font(.custom("IM_FELL_English_Italic", fixedSize: compact ? 36 : 52))
@@ -75,6 +80,7 @@ struct SevensFigure: View {
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel("Bar \(at + 1) of \(bars.count)")
+            }
             }
             GeometryReader { g in
                 let s = g.size.width / Self.box.width
@@ -107,13 +113,13 @@ struct SevensFigure: View {
             .accessibilityLabel("Both hands over the keyboard, on \(chord.name)")
         }
         .onChange(of: held) { _, held in
-            guard !finished else { return }
+            guard !finished, !follows else { return }
             let ok = Self.played(chord, held: held)
-            if ok, !hit {
-                hit = true
-            } else if hit, !ok {
-                // The hands lifted: on to the next bar, or past the last one to the next step.
-                hit = false
+            if ok, !self.hit {
+                self.hit = true
+            } else if self.hit, !ok {
+                // The hands lifted: on to the next bar, or past the last one, which ends the part.
+                self.hit = false
                 if at + 1 < bars.count {
                     index = at + 1
                 } else {

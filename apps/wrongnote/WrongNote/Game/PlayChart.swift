@@ -62,6 +62,9 @@ struct PlayChart: Equatable {
     /// A lesson step whose keys are not a run's: the lowest and the highest key it asks for, so
     /// the keyboard under the chart can reach both hands (`LessonState.Run.keyboard(span:)`).
     var span: ClosedRange<Int>? = nil
+    /// A picture drawn over the chart while the step plays (`Lesson.Step.figure` on a play step:
+    /// "sevens", both hands on the bar's chord).
+    var figure: String? = nil
 
     static let barsPerRow = 4
 

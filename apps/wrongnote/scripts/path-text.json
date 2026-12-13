@@ -7,12 +7,21 @@
  "W2": {
   "lessons": [
    {
-    "title": "The 7 chords",
-    "skill": "C7, F7 and G7 split between the hands: the root in the left, three keys in the right",
+    "title": "Find the 7 chords",
+    "skill": "C7, F7 and G7 bar by bar, no band. Do it again any time.",
+    "goal": "All twelve bars, once through",
+    "theme": {
+     "title": "At your pace",
+     "line": "Left pinky on the root. Right thumb, index and ring above middle C. No hurry."
+    }
+   },
+   {
+    "title": "Play with the band",
+    "skill": "The same twelve bars with drums and bass: both hands on the 1, held.",
     "goal": "2 clean choruses at 60",
     "theme": {
-     "title": "Split the chord",
-     "line": "Left pinky on the root. Right thumb, index and ring just above middle C."
+     "title": "Hit and hold",
+     "line": "Both hands together on the 1, then hold through the bar. The band keeps time."
     }
    },
    {
@@ -27,14 +36,14 @@
   ],
   "steps": {
    "seventh": {
-    "title": "The 7 chords",
+    "title": "Find the 7 chords",
     "card": "Play the lit keys. Let go, and it moves on.",
     "coach": {
      "intro": "One key left, three keys right."
     }
    },
    "sevens": {
-    "title": "The 7 chords",
+    "title": "Play with the band",
     "about": "Press both hands together on beat 1 and hold the whole bar. Twelve bars, slow, at 60.",
     "coach": {
      "intro": "Both hands on the 1. Hold through the bar.",

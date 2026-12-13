@@ -71,6 +71,7 @@ extension Player {
         }
 
         var chart = PlayChart()
+        chart.figure = step.kind == .card ? nil : step.figure
         let expected = chartExpected
         chart.bars = form.enumerated().map { i, f in
             PlayChart.Bar(chord: f.chord,

@@ -138,20 +138,22 @@ def save(out):
     return out
 
 def bluesy(out):
-    """Lesson 2: the 7 chords with both hands, held and then taking turns."""
+    """Lesson 2: the 7 chords with both hands. Part 1 is the picture alone, step by step with no
+    band, a part of its own so it can be played again (Bart, 2026-12-13); part 2 holds them with
+    the band, the picture over the bars; part 3 takes turns."""
     speed = play('W2', 'bounce-speed', split([1], [2, 4]), 60, None, hand='both')
     speed.update(kind='ramp', ramp={'from': 60, 'to': 84, 'by': 12}, coach={**RAMP, **TEXT['W2']['steps']['bounce-speed']['coach']})
     for k in ('tempo', 'gate', 'band'): speed.pop(k)
     out['steps'] = [
         card('W2', 'seventh', None),
-        play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both'),
+        play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both', figure='sevens'),
         play('W2', 'bounce', split([1], [2, 4]), 60, ['drums', 'bass'], hand='both'),
         speed,
     ]
-    out['lessons'] = rows('W2', [['seventh', 'sevens'], ['bounce', 'bounce-speed']], ['bars:1', 'bars:24'])
+    out['lessons'] = rows('W2', [['seventh'], ['sevens'], ['bounce', 'bounce-speed']], ['bars:1', 'bars:1', 'bars:24'])
     g = TEXT['W2']['song']
     out['songs'] = [{'name': 'song-tutwiler-sevens', 'part': 'chords', 'difficulty': 'medium', 'grade': 'A', 'title': g['title'],
-                     'skill': g['skill'], 'goal': 'Played to the end with an A (90% or better)', 'after': 2, 'invite': g['invite']}]
+                     'skill': g['skill'], 'goal': 'Played to the end with an A (90% or better)', 'after': 3, 'invite': g['invite']}]
     return save(out)
 
 def melody(out):
