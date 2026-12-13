@@ -115,3 +115,20 @@
 .pl-item figcaption { margin-top: 14px; font-size: 15px; line-height: 1.55; color: #c9cad1; max-width: 560px; }
 .pl-item figcaption strong { color: #fff; font-weight: 600; }
 @media (max-width: 1000px) { .pl-grid { grid-template-columns: 1fr; } }
+
+.hd-style { margin-top: 32px; }
+.hd-style + .hd-style { margin-top: 56px; }
+.hd-style-name { font-size: 16px; color: #c9cad1; margin: 0 0 20px; max-width: 640px; }
+.hd-style-name strong { color: #fff; font-weight: 600; }
+.hd-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px 24px; }
+.hd-item { margin: 0; }
+.hd-svg svg { display: block; width: 100%; height: auto; }
+.hd-item .hd-svg { background: #0A0B11; border-radius: 14px; box-shadow: 0 0 0 1px #262a45; }
+.hd-item figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: #c9cad1; }
+.hd-item figcaption strong { color: #fff; font-weight: 600; }
+.hd-small { display: flex; align-items: flex-end; gap: 24px; margin-top: 28px; flex-wrap: wrap; }
+.hd-small-row { display: flex; align-items: flex-end; gap: 16px; padding: 12px; background: #0A0B11; border-radius: 10px; box-shadow: 0 0 0 1px #262a45; }
+.hd-small-text { font-size: 14px; color: #9a9ca6; margin: 0; max-width: 360px; }
+.hd-files { margin-top: 48px; font-size: 15px; color: #c9cad1; }
+.hd-files code { font-size: 13px; color: #e4ddcb; }
+@media (max-width: 1000px) { .hd-grid { grid-template-columns: 1fr 1fr; } }
