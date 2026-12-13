@@ -227,6 +227,25 @@
       ],
       "og": []
     },
+    "Caprasimo": {
+      "family": "Caprasimo",
+      "dir": "caprasimo",
+      "kind": "static",
+      "repoDir": "ofl/caprasimo",
+      "sources": {
+        "Caprasimo-Regular.ttf": "39e7c43d453be4df2bcf5b6ac7f0f6ddf9a9926a"
+      },
+      "axes": {},
+      "web": [
+        {
+          "file": "Caprasimo-400.woff2",
+          "style": "normal",
+          "weight": 400,
+          "bytes": 21628
+        }
+      ],
+      "og": []
+    },
     "Caveat": {
       "family": "Caveat",
       "dir": "caveat",
@@ -998,5 +1017,5 @@
       "og": []
     }
   },
-  "generated": "2026-11-13"
+  "generated": "2026-12-13"
 }

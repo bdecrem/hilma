@@ -1,0 +1,53 @@
+/* Wrong Note landing, Back Room: after hours #0b0d1a, smoke #8c90a8, ivory #ece6d6, brass #c9a45c.
+   IM Fell English italic for the headline, Barlow Condensed for everything else. */
+.wl { background: #0b0d1a; color: #ece6d6; font-family: var(--f-br-cond), system-ui, sans-serif; font-weight: 500; }
+
+.wl-hero { position: relative; min-height: 100dvh; overflow: hidden; box-sizing: border-box; padding: calc(env(safe-area-inset-top) + 32px) clamp(24px, 6vw, 96px) max(240px, 42dvh); }
+.wl-mark { display: block; max-width: 1240px; margin: 0 auto; font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.32em; color: #c9a45c; }
+.wl-hero-text { position: relative; z-index: 1; max-width: 1240px; margin: clamp(56px, 12vh, 140px) auto 0; }
+.wl h1 { margin: 0; font-family: var(--f-br-fell); font-style: italic; font-weight: 400; font-size: clamp(44px, 6vw, 84px); line-height: 1.04; letter-spacing: -0.01em; max-width: 16ch; }
+.wl-sub { margin: 24px 0 0; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.35; color: #8c90a8; max-width: 30ch; }
+.wl-btn { display: inline-block; margin-top: 32px; padding: 14px 26px 13px; border: 1.5px solid #c9a45c; color: #c9a45c; text-decoration: none; font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em; }
+.wl-btn:hover { background: #c9a45c; color: #0b0d1a; }
+.wl-keys { position: absolute; left: 0; bottom: 0; width: 100%; height: max(220px, 40dvh); display: block; }
+
+.wl-one { max-width: 760px; margin: 0 auto; padding: clamp(96px, 14vw, 180px) 24px calc(env(safe-area-inset-bottom) + 140px); text-align: center; }
+.wl-one h2 { margin: 0; font-family: var(--f-br-fell); font-style: italic; font-weight: 400; font-size: clamp(40px, 5.4vw, 76px); line-height: 1.06; letter-spacing: -0.01em; }
+.wl-one p { margin: 20px 0 0; font-size: clamp(19px, 1.7vw, 24px); color: #8c90a8; }
+
+/* Headline alternatives. 1: Alfa Slab One, a gig-poster slab. 2: Anton, tall condensed poster capitals. 3: Barlow Condensed bold, no display face. */
+.wl-alt1 h1, .wl-alt1 .wl-one h2 { font-family: var(--f-wl-alfa); font-style: normal; letter-spacing: -0.005em; line-height: 1.06; }
+.wl-alt1 h1 { font-size: clamp(38px, 5.2vw, 72px); max-width: 17ch; }
+.wl-alt1 .wl-one h2 { font-size: clamp(32px, 4.2vw, 58px); }
+.wl-alt2 h1, .wl-alt2 .wl-one h2 { font-family: var(--f-wl-anton); font-style: normal; text-transform: uppercase; letter-spacing: 0.005em; line-height: 1.0; }
+.wl-alt2 h1 { font-size: clamp(48px, 7vw, 100px); max-width: 15ch; }
+.wl-alt2 .wl-one h2 { font-size: clamp(40px, 5.4vw, 76px); }
+.wl-alt3 h1, .wl-alt3 .wl-one h2 { font-family: var(--f-br-cond); font-style: normal; font-weight: 700; letter-spacing: -0.01em; line-height: 1.0; }
+.wl-alt3 h1 { font-size: clamp(50px, 7vw, 100px); max-width: 15ch; }
+.wl-alt3 .wl-one h2 { font-size: clamp(42px, 5.4vw, 76px); }
+/* 4: Caprasimo, a soft fat serif in the Cooper Black line: 70s soul and blues sleeves. */
+.wl-alt4 h1, .wl-alt4 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; }
+.wl-alt4 h1 { font-size: clamp(42px, 5.6vw, 78px); max-width: 17ch; }
+.wl-alt4 .wl-one h2 { font-size: clamp(36px, 4.6vw, 64px); }
+/* 5: Geist Serif (2026), a high-contrast display serif with sharp hairlines. */
+.wl-alt5 h1, .wl-alt5 .wl-one h2 { font-family: var(--f-wl-geist); font-style: normal; letter-spacing: -0.02em; line-height: 1.02; }
+.wl-alt5 h1 { font-size: clamp(46px, 6.4vw, 92px); max-width: 15ch; }
+.wl-alt5 .wl-one h2 { font-size: clamp(40px, 5.2vw, 72px); }
+/* 6: Caprasimo, printed: the type bitten into the paper and one letter set a hair low; the keyboard worn (gritty.tsx). */
+.wl-alt6 h1, .wl-alt6 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; filter: url(#wl-ink); }
+.wl-alt6 h1 { font-size: clamp(42px, 5.6vw, 78px); max-width: 17ch; }
+.wl-alt6 .wl-one h2 { font-size: clamp(36px, 4.6vw, 64px); }
+.wl-word { white-space: nowrap; }
+.wl-nudge { display: inline-block; transform: translateY(0.02em) rotate(-0.6deg); }
+/* 7: alt 6, and the o in "wrong" knocked out of line like the E flat: slipped a fifth of an em below the line, a little turned.
+   It tips once, a second after load, with a small clunk at the end. No loop, no hover. */
+.wl-alt7 h1, .wl-alt7 .wl-one h2 { font-family: var(--f-wl-capra); font-style: normal; letter-spacing: -0.012em; line-height: 1.04; filter: url(#wl-ink); }
+.wl-alt7 h1 { font-size: clamp(42px, 5.6vw, 78px); max-width: 17ch; }
+.wl-alt7 .wl-one h2 { font-size: clamp(36px, 4.6vw, 64px); }
+.wl-tip { display: inline-block; transform-origin: 50% 100%; transform: translateY(0.2em) rotate(-8deg); animation: wl-tip 480ms cubic-bezier(0.55, 0, 0.8, 0.35) 1s both; }
+@keyframes wl-tip {
+  0% { transform: none; }
+  80% { transform: translateY(0.23em) rotate(-9deg); }
+  100% { transform: translateY(0.2em) rotate(-8deg); }
+}
+@media (prefers-reduced-motion: reduce) { .wl-tip { animation: none; } }

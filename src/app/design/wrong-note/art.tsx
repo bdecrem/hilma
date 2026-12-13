@@ -26,7 +26,7 @@ type KeyRowProps = { width: number; height: number; keyW: number; gap: number; s
 
 // White keys of a keyboard seen from above, black keys on top, and one black key knocked out of line:
 // the one after white key `bentAfter`, which is always a D, so the bent key is E flat, the blue note in C.
-function KeyRow(p: KeyRowProps) {
+export function KeyRow(p: KeyRowProps) {
   const names = ['C', 'D', 'E', 'F', 'G', 'A', 'B']
   // Which gaps carry a black key: after C, D, F, G, A.
   const hasBlackAfter = (i: number) => ['C', 'D', 'F', 'G', 'A'].includes(names[(i + p.firstNote) % 7])
