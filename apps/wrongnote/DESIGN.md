@@ -63,11 +63,12 @@ the same `ChartView` from a `PlayChart` built each frame.
 
 Not built: the swap from the strip to a treble staff around month 4.
 
-## Takt's look (`Skin.takt`, the default since 2026-12-12)
+## Takt's look (`Skin.takt`)
 
 Bart: "i don't love the themes we have. make one that has font and other aesthetic choices like dark
 mode on the TAKT app." Settings → Display → Look, first of four (Takt, Back Room, Juke Joint, Bare
-Bulb); a new install opens in it. Stored as `skin` = `takt` in the app's defaults; `-skin takt` on the
+Bulb). It was the default for a few hours on 2026-12-12; Bart found it "a little off" and went back
+to Juke Joint, which is what a new install opens in now (`Skin.fallback`). Stored as `skin` = `takt` in the app's defaults; `-skin takt` on the
 command line. It is Takt's dark theme with the Blues vibe (Takt's default vibe, and Wrong Note is blues
 only), read from `apps/takt/Takt/Design/`, on Wrong Note's own screens:
 

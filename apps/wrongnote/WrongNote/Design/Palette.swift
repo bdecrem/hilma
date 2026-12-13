@@ -17,19 +17,20 @@ enum Theme: String {
 /// - `backRoom`: the brand. A dark blue room, brass, old ivory, one blue light.
 /// - `juke`: a juke joint after closing. Soot black with no blue in it, whitewash for what you
 ///   press, rust where the Back Room has brass, the same blue light, and the picture itself worn:
-///   coarse grain, dust and scratches, the corners gone dark.
+///   coarse grain, dust and scratches, the corners gone dark. The look a new install opens in
+///   (Bart, 2026-12-12, after a day with the Takt look as the default: yes to Juke Joint).
 /// - `bulb`: the juke joint under one bare bulb: the light is tungsten amber instead of blue.
 /// - `takt`: Takt's dark look, its Blues vibe (Bart, 2026-12-12: "make one that has font and other
 ///   aesthetic choices like dark mode on the TAKT app"). Takt's own tokens (sepia black, amber
 ///   `signal`, denim `cue`), its type (SF Pro compressed heavy, American Typewriter labels, New
 ///   York body), its 6 and 8 pt corners, five hairlines for a staff, a keyboard of dark keys, and
-///   no grain. The first look a new install opens in.
+///   no grain.
 enum Skin: String, CaseIterable, Identifiable {
     case takt, backRoom, juke, bulb
 
     static let key = "skin"
     /// What a new install opens in, and what an unknown stored name falls back to.
-    static let fallback = Skin.takt
+    static let fallback = Skin.juke
     /// Read once at launch (`-skin juke` on the command line works too); Settings sets it.
     static var current = Skin(rawValue: UserDefaults.standard.string(forKey: key) ?? "") ?? fallback {
         didSet { colors = current.colors }
