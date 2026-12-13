@@ -138,12 +138,13 @@ the steamboat were each made a second time as bolder shapes for that reason.
 ## The hand (2026-12-13, drawn, not yet in the app)
 
 Bart called the old Hand picker (Kontur, Linie, Skizze, Automat, Greif, Schaltplan, Bauhaus in
-`Lesson/Hands.swift`) terrible and asked for a natural, hand-drawn piano hand in SVG that fits Back
-Room. It is drawn by `src/lib/wrongnote/hand.ts` (`handSvg`), same 240 by 200 box, finger tips and
-thumb pivot as `Hands.swift`, in two styles: **Ink** (a dark hand with a brush contour in the label
-colour, for the play screen) and **Woodcut** (a bone hand cut like the song covers). A finger down is
-filled brass (`signal`), the next one is outlined blue (`cue`), a tucked thumb is a dashed brass thumb
-under the palm, the left hand is the right one mirrored with upright numbers, and `small` drops the
-wrinkles and thickens the lines for 64 to 120 px. `scripts/wrongnote/hand-export.ts` writes the 52
-files to `branding/hand/` and `public/design/wrong-note/hand/`; the designs page shows it at
-ola.cx/design/wrong-note#hand. Not yet ported into `Hands.swift`.
+`Lesson/Hands.swift`) terrible. A brush-ink and a woodcut hand followed and he turned both down
+("those give me the ick ... they should be gracious piano fingers in simple smooth curves"). What
+stands is `src/lib/wrongnote/hand.ts` (`handSvg`): one smooth cream line round long, gently tapered
+fingers, no nails, folds or texture, the curve passing through a few points per finger. Same 240 by
+200 box and thumb pivot as `Hands.swift`. A finger down is filled brass (`signal`), the next one is
+outlined blue (`cue`), a tucked thumb is a dashed thumb under the palm, the left hand is the right one
+mirrored with upright numbers, and `small` thickens the line for 64 to 120 px.
+`scripts/wrongnote/hand-export.ts` writes the 26 files to `branding/hand/` and
+`public/design/wrong-note/hand/`; the designs page shows it at ola.cx/design/wrong-note#hand. Not yet
+ported into `Hands.swift`.
