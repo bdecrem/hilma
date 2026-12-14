@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>FDA novel drugs 2026 and their studies</title>
+<style>
+  :root { --ink: #14181d; --soft: #5b6470; --rule: #d9dde2; --head: #f3f5f7; --blue: #0b4f8a; --before: #1d6b45; --after: #8a5a00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px max(18px, env(safe-area-inset-right)) 70px max(18px, env(safe-area-inset-left)); }
+  a { color: var(--blue); }
+  h1 { font-size: 27px; line-height: 1.2; margin: 0 0 6px; max-width: 26ch; }
+  h2 { font-size: 19px; margin: 44px 0 10px; }
+  .lead { color: var(--soft); max-width: 70ch; margin: 0; }
+  .totals { display: flex; flex-wrap: wrap; gap: 14px 44px; margin: 26px 0 8px; }
+  .totals b { display: block; font-size: 32px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .totals span { color: var(--soft); font-size: 14px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin: 26px 0 10px; }
+  .bar input { font: inherit; padding: 7px 10px; border: 1px solid #aab1ba; border-radius: 5px; width: 260px; max-width: 100%; }
+  .bar input:focus { outline: 2px solid var(--blue); outline-offset: -1px; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  thead th { font-weight: 600; white-space: nowrap; background: #fff; position: sticky; top: 0; cursor: pointer; user-select: none; vertical-align: bottom; }
+  thead th.sorted::after { content: " ↓"; } thead th.sorted.up::after { content: " ↑"; }
+  thead tr.groups th { cursor: default; border-bottom: 0; padding-bottom: 0; color: var(--soft); font-weight: 400; }
+  .n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tbody tr.drug { cursor: pointer; }
+  tbody tr.drug:hover td { background: #f7f9fa; }
+  td.name b { font-size: 15px; } td.name span, td.cond span { display: block; color: var(--soft); }
+  td.cond { max-width: 300px; }
+  tr.open td { border-bottom-color: transparent; background: #f7f9fa; }
+  tr.detail > td { padding: 4px 0 26px 22px; background: #f7f9fa; }
+  .use { max-width: 80ch; margin: 6px 0 4px; }
+  .meta { color: var(--soft); max-width: 90ch; margin: 2px 0; font-size: 13.5px; }
+  .studies { margin-top: 12px; font-size: 13.5px; background: #fff; }
+  .studies th { position: static; cursor: default; padding-left: 8px; } .studies td { padding-left: 8px; }
+  .studies td.t { max-width: 440px; }
+  .b1 { color: var(--before); } .b2 { color: var(--after); }
+  .how p { max-width: 82ch; margin: 0 0 10px; }
+  @media (max-width: 700px) { h1 { font-size: 23px; } .totals { gap: 12px 28px; } .totals b { font-size: 26px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Novel drugs FDA approved in 2026, and their studies</h1>
+  <p class="lead" id="lead"></p>
+  <div class="totals" id="totals"></div>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Find a drug, ingredient or condition" aria-label="Find a drug, ingredient or condition">
+    <a href="FDA%20novel%20drugs%202026.xlsx" download>Download the spreadsheet</a>
+  </div>
+  <div class="wrap">
+    <table id="drugs">
+      <thead>
+        <tr class="groups"><th colspan="3"></th><th class="n"></th><th class="n" colspan="2">Primary completion</th><th class="n" colspan="2">Results posted</th><th class="n"></th></tr>
+        <tr>
+          <th data-k="name">Drug</th><th data-k="approved">Approved</th><th data-k="condition">Condition searched</th>
+          <th class="n" data-k="NumberOfTrials">Studies</th>
+          <th class="n" data-k="NumPrimCompBeforeApproved">before approval</th><th class="n" data-k="NumPrimCompAfterApproved">after</th>
+          <th class="n" data-k="NumResultsPostedBefore">before approval</th><th class="n" data-k="NumResultsPostedAfter">after</th>
+          <th class="n" data-k="NumberOfRCT">Randomized</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <h2 id="howTitle"></h2>
+  <div class="how" id="how"></div>
+</main>
+<script>
+const D = /*DATA*/null
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const date = s => s ? new Date(s + (s.length === 7 ? '-01' : '') + 'T12:00:00').toLocaleDateString('en-US', s.length === 7 ? { month: 'short', year: 'numeric' } : { month: 'short', day: 'numeric', year: 'numeric' }) : ''
+const num = n => Number(n).toLocaleString('en-US')
+let sort = { k: 'approved', up: true }, open = new Set(), q = ''
+
+const sum = k => D.drugs.reduce((a, d) => a + d.counts[k], 0)
+document.getElementById('lead').textContent = `FDA's list as of ${date(D.made_at.slice(0, 10))}, with every study registered on clinicaltrials.gov for each drug and the condition it was approved for. Click a drug to see its studies.`
+document.getElementById('totals').innerHTML = [
+  [D.totals.drugs, 'drugs'], [D.totals.studies, 'studies'],
+  [sum('NumPrimCompBeforeApproved'), 'reached primary completion before the approval'],
+  [sum('NumResultsPostedBefore'), 'had posted results before the approval'],
+].map(([n, t]) => `<div><b>${num(n)}</b><span>${t}</span></div>`).join('')
+document.getElementById('howTitle').textContent = D.method[0]
+document.getElementById('how').innerHTML = D.method.slice(1).map(l => `<p>${esc(l)}</p>`).join('')
+
+const val = (d, k) => k in d.counts ? d.counts[k] : d[k]
+const when = { 1: 'before', 2: 'after' }
+function studies(d) {
+  if (!d.studies.length) return '<p class="meta">No study found.</p>'
+  return `<table class="studies"><thead><tr><th>Study</th><th>Title</th><th>Phase</th><th>Status</th><th class="n">People</th><th>Primary completion</th><th>Results posted</th></tr></thead><tbody>` +
+    d.studies.map(s => `<tr>
+      <td><a href="https://clinicaltrials.gov/study/${s['NCT Number']}" target="_blank" rel="noopener">${s['NCT Number']}</a></td>
+      <td class="t">${esc(s['Study Title'])}<span class="meta" style="display:block">${esc(s['Sponsor'])}${s['Study Design Filtered'] ? ' · randomized' : ''}${s['Study Type'] !== 'INTERVENTIONAL' ? ' · ' + esc(s['Study Type'].toLowerCase().replace('_', ' ')) : ''}</span></td>
+      <td>${esc((s['Phases'] || '').replace(/PHASE/g, '').replace(/\|/g, '/').replace('EARLY_1', 'early 1') || '')}</td>
+      <td>${esc((s['Study Status'] || '').toLowerCase().replace(/_/g, ' '))}</td>
+      <td class="n">${s['Enrollment'] ? num(s['Enrollment']) : ''}</td>
+      <td>${date(s['Primary Completion Date'])}${s.PrimCompBeforeAfterApproved ? ` <span class="b${s.PrimCompBeforeAfterApproved}">${when[s.PrimCompBeforeAfterApproved]}</span>` : ''}</td>
+      <td>${s['Results First Posted'] ? date(s['Results First Posted']) + ` <span class="b${s.ResultsPostedBeforeAfterApproved}">${when[s.ResultsPostedBeforeAfterApproved]}</span>` : ''}</td>
+    </tr>`).join('') + '</tbody></table>'
+}
+function draw() {
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean)
+  const list = D.drugs.filter(d => words.every(w => (d.name + ' ' + d.ingredient + ' ' + d.condition + ' ' + d.use).toLowerCase().includes(w)))
+  list.sort((a, b) => { const x = val(a, sort.k), y = val(b, sort.k); return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * (sort.up ? 1 : -1) })
+  document.querySelector('#drugs tbody').innerHTML = list.map(d => {
+    const c = d.counts, on = open.has(d.id)
+    return `<tr class="drug${on ? ' open' : ''}" data-id="${d.id}" tabindex="0" aria-expanded="${on}">
+      <td class="name"><b>${esc(d.name)}</b><span>${esc(d.ingredient)}</span></td><td style="white-space:nowrap">${date(d.approved)}</td>
+      <td class="cond">${esc(d.condition)}</td>
+      <td class="n">${c.NumberOfTrials}</td><td class="n">${c.NumPrimCompBeforeApproved}</td><td class="n">${c.NumPrimCompAfterApproved}</td>
+      <td class="n">${c.NumResultsPostedBefore}</td><td class="n">${c.NumResultsPostedAfter}</td><td class="n">${c.NumberOfRCT}</td></tr>` +
+      (on ? `<tr class="detail"><td colspan="9">
+        <p class="use">${esc(d.use)}</p>
+        <p class="meta">Searched for: ${esc(d.other_terms)}. <a href="${esc(d.link)}" target="_blank" rel="noopener">The same search on clinicaltrials.gov</a></p>
+        ${d.other_names.length ? `<p class="meta">${d.by_ingredient_name} of the ${c.NumberOfTrials} are found by the ingredient name alone.</p>` : ''}
+        ${d.why ? `<p class="meta">${esc(d.why[0].toUpperCase() + d.why.slice(1))}.</p>` : ''}
+        ${studies(d)}</td></tr>` : '')
+  }).join('')
+  document.querySelectorAll('#drugs thead th[data-k]').forEach(th => { th.classList.toggle('sorted', th.dataset.k === sort.k); th.classList.toggle('up', th.dataset.k === sort.k && sort.up) })
+}
+const toggle = tr => { const id = tr.dataset.id; open.has(id) ? open.delete(id) : open.add(id); draw() }
+document.querySelector('#drugs tbody').addEventListener('click', e => { if (e.target.closest('a')) return; const tr = e.target.closest('tr.drug'); if (tr) toggle(tr) })
+document.querySelector('#drugs tbody').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('tr.drug')) toggle(e.target) })
+document.querySelector('#drugs thead').addEventListener('click', e => { const th = e.target.closest('th[data-k]'); if (!th) return; sort = { k: th.dataset.k, up: sort.k === th.dataset.k ? !sort.up : !(th.dataset.k in D.drugs[0].counts) }; draw() })
+document.getElementById('q').addEventListener('input', e => { q = e.target.value; draw() })
+draw()
+</script>
+</body>
+</html>

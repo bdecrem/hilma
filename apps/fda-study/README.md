@@ -74,6 +74,35 @@ what Python ships with, plus `curl`, `pdftotext` and (for scanned pages) `tesser
    (the mini's disk is small): `source_url` is the file at FDA. About four hours for everything; run it detached:
    `cd ~/hilma-deploy/apps/fda-study && nohup python3 ingest/documents.py > ~/fda-study/documents.log 2>&1 &`.
 
+## 2026 (`ingest/year2026/`, added 2026-12-14)
+
+The 59 drugs on FDA's Novel Drug Approvals for 2026 page, each with its studies on clinicaltrials.gov, collected the
+way Bart briefed it: one search per drug, Condition = the condition read out of FDA's approved use, Other terms =
+the active ingredient. 837 studies. The report is at **https://ola.cx/fda-study/reports/2026/** (signed in; the
+page and its spreadsheet are files in `~/fda-study/reports/2026/` on the mini, served by `server.mjs`).
+
+- `conditions.json`: for every drug, the condition and the drug name searched, written by reading each approved-use
+  sentence (never by a rule or a small model), a `why` where the choice was not obvious, and `also`: the other names
+  the drug is registered under (company code names, earlier names). A third of the trials are found only by those:
+  icotrokinra's phase 3 trials are all registered as JNJ-77242113. Each name was checked by reading what it returned
+  (`names_check.py` prints that); a name that brought in another drug's trials was left out.
+- `search.py` runs the searches and keeps, per drug, the query, the site's own CSV of the result list and the
+  records; `download.py` fetches every study's full record; `report.py` checks each CSV row against the full record
+  and writes the spreadsheet and the page (`report.html` is the page, `method.json` its "How this was made" notes,
+  written by Opus); `load.py` puts the drugs and studies into `study.db`.
+- **The dossier** (source material for quality control) is `~/fda-study/2026/dossier/` on the mini, and
+  `~/fda-study-2026/dossier/` on Bart's iMac where it was collected: FDA's page as downloaded, `searches/<no>-<drug>/`
+  (query.json, results.csv, results.json), `studies/<NCT>.json`, `checks.json`, `report/`.
+- The search is by condition, so it leaves out a drug's trials in other diseases and most healthy-volunteer trials.
+  That is the 2016-2024 sheet's method. `trials.py` (name only, any condition) was not run for the 2026 drugs: their
+  `trial_search` column says which search they got.
+- The 2026 drugs have no rows in the sheet's columns, no FDA application, documents, boxed warning or committee vote
+  yet. To add the FDA records, `fda.py` needs a date to match on (it reads `sheet_approval_date`).
+- Run order, from `ingest/year2026/`: `search.py`, `download.py`, `~/fda-study-2026/venv/bin/python report.py`
+  (openpyxl), copy the dossier to the mini, then there `FDA_2026_WORK=~/fda-study/2026 python3 ingest/year2026/load.py`
+  and copy `dossier/report/index.html` and the `.xlsx` into `~/fda-study/reports/2026/`. `work.py` holds the paths and
+  writes the progress page's `status.json` (a throwaway page served from the iMac while the run was watched).
+
 ## What the first load found (2026-12-11)
 
 - **The sheet**: 424 rows, 419 drugs. Five drugs are on two rows (Spinraza, Giapreza, Lutathera, Jeuveau, Adbry).

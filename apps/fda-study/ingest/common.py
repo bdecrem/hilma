@@ -92,3 +92,42 @@ def fetch_json(url, **kw):
     if code != 200:
         raise RuntimeError(f'HTTP {code} from {url}')
     return json.loads(body)
+
+
+def _date(m, key):
+    return (m.get(key) or {}).get('date')
+
+
+def save_trial(db, study):
+    """One study from clinicaltrials.gov into trials, trial_records and trial_results. Returns its NCT number."""
+    p = study.get('protocolSection', {})
+    ident, status, design = p.get('identificationModule', {}), p.get('statusModule', {}), p.get('designModule', {})
+    spons, out = p.get('sponsorCollaboratorsModule', {}), p.get('outcomesModule', {})
+    info = design.get('designInfo', {})
+    nct = ident.get('nctId')
+    if not nct:
+        return None
+    measures = lambda k: ' | '.join(o.get('measure', '') + (f" ({o['timeFrame']})" if o.get('timeFrame') else '') for o in out.get(k, [])) or None
+    db.execute('''INSERT OR REPLACE INTO trials (nct_id, title, official_title, acronym, status, why_stopped, study_type, phases,
+      allocation, intervention_model, masking, primary_purpose, enrollment, enrollment_type, sponsor, sponsor_class, collaborators,
+      start_date, primary_completion_date, completion_date, first_posted, results_first_posted, last_update_posted, has_results,
+      conditions, interventions, primary_outcomes, secondary_outcomes, brief_summary, fetched_at)
+      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)''', (
+        nct, ident.get('briefTitle'), ident.get('officialTitle'), ident.get('acronym'), status.get('overallStatus'),
+        status.get('whyStopped'), design.get('studyType'), '|'.join(design.get('phases', [])) or None,
+        info.get('allocation'), info.get('interventionModel'), (info.get('maskingInfo') or {}).get('masking'),
+        info.get('primaryPurpose'), (design.get('enrollmentInfo') or {}).get('count'), (design.get('enrollmentInfo') or {}).get('type'),
+        (spons.get('leadSponsor') or {}).get('name'), (spons.get('leadSponsor') or {}).get('class'),
+        ' | '.join(c.get('name', '') for c in spons.get('collaborators', [])) or None,
+        _date(status, 'startDateStruct'), _date(status, 'primaryCompletionDateStruct'), _date(status, 'completionDateStruct'),
+        _date(status, 'studyFirstPostDateStruct'), _date(status, 'resultsFirstPostDateStruct'), _date(status, 'lastUpdatePostDateStruct'),
+        1 if study.get('hasResults') else 0,
+        ' | '.join((p.get('conditionsModule') or {}).get('conditions', [])) or None,
+        ' | '.join(f"{i.get('type', '')}: {i.get('name', '')}" for i in (p.get('armsInterventionsModule') or {}).get('interventions', [])) or None,
+        measures('primaryOutcomes'), measures('secondaryOutcomes'), (p.get('descriptionModule') or {}).get('briefSummary'), now()))
+    results = study.get('resultsSection')
+    db.execute('INSERT OR REPLACE INTO trial_records (nct_id, record) VALUES (?,?)',
+               (nct, json.dumps({k: v for k, v in study.items() if k != 'resultsSection'})))
+    if results:
+        db.execute('INSERT OR REPLACE INTO trial_results (nct_id, results) VALUES (?,?)', (nct, json.dumps(results)))
+    return nct

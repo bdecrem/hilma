@@ -1,0 +1,369 @@
+{
+ "_about": "For each drug on FDA's 2026 list (by its number there): the condition to search clinicaltrials.gov for, read out of FDA's approved-use sentence, and the drug name to search for (the active ingredient without a biologic's four-letter suffix or a salt). Written by reading each sentence, not by a rule. 'why' is there only where the choice was not obvious. 'also' lists the other names the same drug is registered under on clinicaltrials.gov (the company's code name, an earlier name), each one checked by reading what it returns: a trial registered before the drug had its name is found only this way.",
+ "1": {
+  "condition": "Menkes disease",
+  "drug": "copper histidinate"
+ },
+ "2": {
+  "condition": "atopic dermatitis",
+  "drug": "difamilast",
+  "also": [
+   "OPA-15406"
+  ]
+ },
+ "3": {
+  "condition": "schizophrenia OR bipolar disorder",
+  "drug": "milsaperidone",
+  "why": "two approved uses",
+  "also": [
+   "VHX-896"
+  ]
+ },
+ "4": {
+  "condition": "arginase 1 deficiency OR hyperarginemia",
+  "drug": "pegzilarginase",
+  "why": "the disease and the finding it is treated for are registered under either name",
+  "also": [
+   "AEB1102"
+  ]
+ },
+ "5": {
+  "condition": "achondroplasia",
+  "drug": "navepegritide",
+  "also": [
+   "TransCon CNP"
+  ]
+ },
+ "6": {
+  "condition": "primary biliary cholangitis OR pruritus OR cholestasis",
+  "drug": "linerixibat",
+  "why": "the use is the itch of a liver disease; trials are registered under the disease, the itch or the bile blockage",
+  "also": [
+   "GSK2330672"
+  ]
+ },
+ "7": {
+  "condition": "psoriasis",
+  "drug": "icotrokinra",
+  "also": [
+   "JNJ-77242113"
+  ]
+ },
+ "8": {
+  "condition": "mucopolysaccharidosis II OR Hunter syndrome",
+  "drug": "tividenofusp alfa"
+ },
+ "9": {
+  "condition": "ovarian cancer OR fallopian tube cancer OR peritoneal cancer",
+  "drug": "relacorilant",
+  "why": "the three cancers the use names"
+ },
+ "10": {
+  "condition": "type 2 diabetes",
+  "drug": "insulin icodec",
+  "also": [
+   "NNC0148-0287",
+   "insulin 287"
+  ]
+ },
+ "11": {
+  "condition": "obesity OR overweight",
+  "drug": "orforglipron"
+ },
+ "12": {
+  "condition": "HIV infection OR HIV-1 infection OR HIV",
+  "drug": "doravirine AND islatravir",
+  "why": "a fixed combination: both parts must be in the trial"
+ },
+ "13": {
+  "condition": "breast cancer",
+  "drug": "vepdegestrant",
+  "also": [
+   "ARV-471"
+  ]
+ },
+ "14": {
+  "condition": "mantle cell lymphoma",
+  "drug": "sonrotoclax"
+ },
+ "15": {
+  "condition": "hypertension",
+  "drug": "baxdrostat",
+  "also": [
+   "CIN-107"
+  ]
+ },
+ "16": {
+  "condition": "hepatitis D OR hepatitis delta OR HDV",
+  "drug": "bulevirtide",
+  "also": [
+   "Myrcludex B"
+  ],
+  "why": "the same infection under the names trials use"
+ },
+ "17": {
+  "condition": "blastic plasmacytoid dendritic cell neoplasm",
+  "drug": "pivekimab sunirine",
+  "also": [
+   "IMGN632"
+  ]
+ },
+ "18": {
+  "condition": "urinary tract infection OR pyelonephritis",
+  "drug": "cefepime AND zidebactam",
+  "why": "a fixed combination: both parts must be in the trial"
+ },
+ "19": {
+  "condition": "COVID-19",
+  "drug": "ensitrelvir"
+ },
+ "20": {
+  "condition": "anesthesia",
+  "drug": "cipepofol",
+  "also": [
+   "HSK3486",
+   "ciprofol"
+  ],
+  "why": "ciprofol is the name this drug has had in China since 2020, where most of its trials were run"
+ },
+ "21": {
+  "condition": "magnetic resonance imaging OR contrast media OR lesion",
+  "drug": "gadoquatrane",
+  "why": "a contrast agent: the use names no disease, trials are registered under the scan or the lesions looked for",
+  "also": [
+   "BAY 1747846",
+   "BAY1747846"
+  ]
+ },
+ "22": {
+  "condition": "urinary tract infection OR pyelonephritis",
+  "drug": "tebipenem"
+ },
+ "23": {
+  "condition": "thyroid eye disease",
+  "drug": "veligrotug"
+ },
+ "24": {
+  "condition": "IgA nephropathy",
+  "drug": "atacicept"
+ },
+ "25": {
+  "condition": "breast cancer",
+  "drug": "gedatolisib"
+ },
+ "26": {
+  "condition": "hypercholesterolemia OR hyperlipidemia OR dyslipidemia OR atherosclerotic cardiovascular disease",
+  "drug": "enlicitide",
+  "why": "the use names a lab value (LDL cholesterol), not a disease; these are the conditions such trials register",
+  "also": [
+   "MK-0616"
+  ]
+ },
+ "27": {
+  "condition": "non-small cell lung cancer OR solid tumor",
+  "drug": "zidesamtinib",
+  "also": [
+   "NVL-520"
+  ],
+  "why": "the company's main trial is registered under 'solid tumor' although it is a lung cancer trial"
+ },
+ "28": {
+  "condition": "age-related macular degeneration",
+  "drug": "bevacizumab",
+  "why": "bevacizumab has been used off-label in the eye for twenty years, so this search returns far more than this product's own trials"
+ },
+ "29": {
+  "condition": "attention deficit hyperactivity disorder",
+  "drug": "centanafadine",
+  "also": [
+   "EB-1020"
+  ]
+ },
+ "30": {
+  "condition": "narcolepsy",
+  "drug": "oveporexton",
+  "also": [
+   "TAK-861"
+  ]
+ },
+ "31": {
+  "condition": "Alzheimer disease OR cognitive impairment",
+  "drug": "florquinitau",
+  "why": "an imaging agent for people being evaluated for Alzheimer disease; nearly every record calls it MK-6240, and many use it as a scan inside a trial of something else",
+  "also": [
+   "MK-6240",
+   "XTR006"
+  ]
+ },
+ "32": {
+  "condition": "multiple myeloma",
+  "drug": "iberdomide"
+ },
+ "33": {
+  "condition": "fibrodysplasia ossificans progressiva",
+  "drug": "garetosmab",
+  "also": [
+   "REGN2477"
+  ]
+ },
+ "34": {
+  "condition": "pancreatic cancer",
+  "drug": "daraxonrasib",
+  "also": [
+   "RMC-6236"
+  ]
+ },
+ "35": {
+  "condition": "dermatomyositis",
+  "drug": "brepocitinib"
+ },
+ "36": {
+  "condition": "polycythemia vera",
+  "drug": "rusfertide",
+  "also": [
+   "PTG-300",
+   "TAK-121"
+  ]
+ },
+ "37": {
+  "condition": "Alexander disease",
+  "drug": "zilganersen"
+ },
+ "38": {
+  "condition": "breast cancer",
+  "drug": "camizestrant",
+  "also": [
+   "AZD9833"
+  ]
+ },
+ "39": {
+  "condition": "spinal muscular atrophy",
+  "drug": "apitegromab"
+ },
+ "40": {
+  "condition": "glioma",
+  "drug": "floretyrosine",
+  "why": "an imaging agent used in glioma; the substance (FET) has been used in European hospitals for twenty years, so most records are not this product's own trials",
+  "also": [
+   "fluoroethyl-L-tyrosine",
+   "fluoroethyltyrosine",
+   "18F-FET",
+   "FET-PET",
+   "FET PET"
+  ]
+ },
+ "41": {
+  "condition": "type 2 diabetes",
+  "drug": "insulin efsitora alfa",
+  "also": [
+   "LY3209590"
+  ]
+ },
+ "42": {
+  "condition": "cholangiocarcinoma",
+  "drug": "lirafugratinib"
+ },
+ "43": {
+  "condition": "Parkinson disease",
+  "drug": "tavapadon",
+  "also": [
+   "PF-06649751",
+   "CVL-751"
+  ]
+ },
+ "44": {
+  "condition": "fibrodysplasia ossificans progressiva",
+  "drug": "zilurgisertib",
+  "also": [
+   "INCB000928"
+  ]
+ },
+ "45": {
+  "condition": "MCT8 deficiency OR Allan-Herndon-Dudley syndrome",
+  "drug": "tiratricol",
+  "why": "the same disease under its two names"
+ },
+ "46": {
+  "condition": "herpes simplex",
+  "drug": "pritelivir"
+ },
+ "47": {
+  "condition": "hepatitis B",
+  "drug": "bepirovirsen",
+  "also": [
+   "GSK3228836"
+  ]
+ },
+ "48": {
+  "condition": "stroke OR transient ischemic attack",
+  "drug": "asundexian",
+  "also": [
+   "BAY 2433334",
+   "BAY2433334"
+  ]
+ },
+ "49": {
+  "condition": "tenosynovial giant cell tumor",
+  "drug": "pimicotinib",
+  "also": [
+   "ABSK021"
+  ]
+ },
+ "50": {
+  "condition": "myasthenia gravis",
+  "drug": "gefurulimab",
+  "also": [
+   "ALXN1720"
+  ]
+ },
+ "51": {
+  "condition": "breast cancer",
+  "drug": "giredestrant"
+ },
+ "52": {
+  "condition": "non-small cell lung cancer OR solid tumor",
+  "drug": "neladalkib",
+  "also": [
+   "NVL-655"
+  ],
+  "why": "the company's main trial is registered under 'solid tumor' although it is a lung cancer trial"
+ },
+ "53": {
+  "condition": "Niemann-Pick disease type C",
+  "drug": "adrabetadex",
+  "also": [
+   "VTS-270"
+  ]
+ },
+ "54": {
+  "condition": "Gaucher disease",
+  "drug": "venglustat"
+ },
+ "55": {
+  "condition": "myasthenia gravis",
+  "drug": "cemdisiran"
+ },
+ "56": {
+  "condition": "limb-girdle muscular dystrophy",
+  "drug": "ribitol",
+  "also": [
+   "BBP-418"
+  ]
+ },
+ "57": {
+  "condition": "gastrointestinal stromal tumor",
+  "drug": "bezuclastinib",
+  "also": [
+   "CGT9486",
+   "PLX9486"
+  ]
+ },
+ "58": {
+  "condition": "central nervous system lymphoma",
+  "drug": "tirabrutinib"
+ },
+ "59": {
+  "condition": "pyruvate dehydrogenase complex deficiency",
+  "drug": "dichloroacetate"
+ }
+}
