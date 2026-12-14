@@ -191,10 +191,10 @@ http.createServer(async (req, res) => {
     if (at === '/api/logout' && req.method === 'POST') return send(res, 200, { ok: true }, { 'Set-Cookie': `${COOKIE}=; Path=${BASE}; Max-Age=0` })
     const who = whoIs(req)
     // a year's report (reports/<year>/ in the data folder: the page and its spreadsheet), for people signed in
-    const rep = at.match(/^\/reports\/(\d{4})\/([^/]*)$/)
+    const rep = at.match(/^\/reports\/(\d{4})(?:\/([^/]*))?$/)   // ola.cx drops a trailing slash, so both forms
     if (rep) {
       if (!who) return send(res, 302, '', { Location: BASE + '/' })
-      const name = decodeURIComponent(rep[2]) || 'index.html'
+      const name = decodeURIComponent(rep[2] || '') || 'index.html'
       const file = path.join(DATA, 'reports', rep[1], path.basename(name))
       if (!fs.existsSync(file)) return send(res, 404, 'Not found')
       const type = { '.html': 'text/html; charset=utf-8', '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', '.json': 'application/json; charset=utf-8' }[path.extname(file)] || 'application/octet-stream'

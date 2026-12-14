@@ -51,7 +51,7 @@
   <div class="totals" id="totals"></div>
   <div class="bar">
     <input id="q" type="search" placeholder="Find a drug, ingredient or condition" aria-label="Find a drug, ingredient or condition">
-    <a href="FDA%20novel%20drugs%202026.xlsx" download>Download the spreadsheet</a>
+    <a id="sheet" href="FDA%20novel%20drugs%202026.xlsx" download>Download the spreadsheet</a>
   </div>
   <div class="wrap">
     <table id="drugs">
@@ -76,6 +76,8 @@ const D = /*DATA*/null
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 const date = s => s ? new Date(s + (s.length === 7 ? '-01' : '') + 'T12:00:00').toLocaleDateString('en-US', s.length === 7 ? { month: 'short', year: 'numeric' } : { month: 'short', day: 'numeric', year: 'numeric' }) : ''
 const num = n => Number(n).toLocaleString('en-US')
+// the page is served with and without a trailing slash: the spreadsheet is always inside its folder
+document.getElementById('sheet').href = location.pathname.replace(/\/(index\.html)?$/, '') + '/FDA%20novel%20drugs%202026.xlsx'
 let sort = { k: 'approved', up: true }, open = new Set(), q = ''
 
 const sum = k => D.drugs.reduce((a, d) => a + d.counts[k], 0)
