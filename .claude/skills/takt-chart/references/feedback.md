@@ -428,7 +428,15 @@ LEVELING.md, and this file keeps the pointer.
   shape goes. What moved: one general picture (`HandsFigure.swift`, `HandPose`, the `PianoHand`
   posed so each used fingertip lands on its key), figure `find` on a card with its own pattern and
   `hands` on a play or ramp step (`path.py`); lesson 2's own drawings (`SevensFigure`,
-  `SevensArt`) retired once the general hand drew C7, F7 and G7 as well.
+  `SevensArt`) retired once the general hand drew C7, F7 and G7 as well. Lessons 1, 9-10 and 11
+  open on Find the chords in place of the form, chords and kind cards; lesson 3 has Find the five
+  notes, Find the blue note and Find the two notes in place of its three keys cards (4 parts to
+  7); lesson 4 has Find the rock and Find the walk up (2 parts to 4), one bar of each chord,
+  because the boogie's shapes change inside a bar and twelve bars would be 24 to 48 shapes. A run
+  of single notes under one hand position keeps the hand still and puts down only the finger.
+  The hands go over the bars of every band step that plays chords, not over melody or scale
+  steps (their strip already carries the fingers). On the map each song opens its lesson's Find
+  part from a button beside Practice.
 
 ## How to add a line
 
