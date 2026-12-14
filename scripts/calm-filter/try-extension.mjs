@@ -39,6 +39,8 @@ const seen = await page.evaluate(() => {
     box: document.getElementById('box_chart_id')?.innerText || '(no box)',
     onScreen: posts.length,
     marked: posts.filter((p) => p.dataset.calm).map((p) => p.dataset.calm + ' | ' + p.innerText.replace(/\s+/g, ' ').slice(0, 140)),
+    bordered: posts.filter((p) => p.dataset.calmAffect && getComputedStyle(p).borderTopWidth !== '0px').length,
+    tagged: posts.filter((p) => p.dataset.calmFlag && getComputedStyle(p, '::after').content.includes('inflammatory')).length,
   }
 })
 const saved = await worker.evaluate(() => chrome.storage.local.get(null))
@@ -53,4 +55,11 @@ for (const key of Object.keys(saved)) {
 console.log('posts on screen:', seen.onScreen)
 console.log('box:', seen.box.replace(/\n+/g, ' / '))
 console.log(seen.marked.length ? seen.marked.join('\n') : 'no post on screen is marked')
+console.log('posts with a colored border:', seen.bordered, '| with the inflammatory tag:', seen.tagged)
 await ctx.close()
+// Bart, 2026-12-14: "i want to see its work in action. the color boxes do that." A build that
+// scores posts and draws no border on them fails here.
+if (!seen.bordered) {
+  console.error('FAIL: no scored post on screen has a colored border')
+  process.exit(1)
+}
