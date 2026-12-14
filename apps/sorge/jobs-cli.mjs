@@ -67,3 +67,5 @@ if (cmd === 'chapters') {
 } else {
   console.log(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').filter(l => l.startsWith('//')).join('\n'))
 }
+// the store and the jobs module keep timers and connections open; without this a command sat for minutes after its work was done
+process.exit(0)
