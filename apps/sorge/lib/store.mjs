@@ -22,6 +22,8 @@ CREATE TABLE IF NOT EXISTS jobs (id TEXT PRIMARY KEY, chapter_id TEXT NOT NULL, 
   found INTEGER DEFAULT 0, added INTEGER DEFAULT 0, total INTEGER, not_got TEXT, summary TEXT, error TEXT, parent_id TEXT,
   cost_usd REAL, created TEXT, updated TEXT, started TEXT, finished TEXT);
 CREATE INDEX IF NOT EXISTS jobs_chat ON jobs(chat_id);
+-- week_reset: Bart set the count of the week's collecting back to 0 at this time (jobs-cli reset-week)
+CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT);
 `)
 // the chapters a conversation is about, set by the agent (label_conversation): a JSON array of chapter ids. When the
 // column is new, the conversations already there were all about German reunification.
@@ -108,9 +110,12 @@ export const jobs = {
   lastAsked: () => jobRow(db.prepare(`SELECT * FROM jobs WHERE state = 'waiting' AND approval = 'asked' ORDER BY asked_at DESC LIMIT 1`).get()),
   // documents collected in the last 7 days, counting what running and queued collections may still add
   committedWeek() {
-    const since = new Date(Date.now() - 7 * 864e5).toISOString()
+    let since = new Date(Date.now() - 7 * 864e5).toISOString()
+    const reset = db.prepare(`SELECT value FROM settings WHERE key = 'week_reset'`).get()?.value
+    if (reset > since) since = reset
     return db.prepare(`SELECT coalesce(sum(CASE WHEN state IN ('queued', 'collecting', 'adding') THEN max(limit_docs, added) ELSE added END), 0) AS n
       FROM jobs WHERE state IN ('queued', 'collecting', 'adding') OR (coalesce(finished, updated) >= ? AND added > 0)`).get(since).n
   },
+  resetWeek: () => db.prepare(`INSERT INTO settings (key, value) VALUES ('week_reset', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value`).run(new Date().toISOString()),
   remove: id => db.prepare('DELETE FROM jobs WHERE id = ?').run(id),
 }

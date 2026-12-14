@@ -7,6 +7,7 @@
 //       --approved: Bart's OK given here (any size); without it the usual rules apply (over 50 waits and texts him)
 //   run list [--chapter pepfar]
 //   run approve <id> | refuse <id> | cancel <id>
+//   run reset-week                            the count of the week's collecting starts again at 0 (Bart's call)
 //   run text-preview <id> [local|remote]      the text a waiting request sends Bart, built and stopped before it leaves
 //   run remove-chapter <id>                   a check chapter: its documents, pages, PDFs, collections, leads and the
 //                                             conversations labelled with it alone go; refuses a chapter older than a day
@@ -44,6 +45,9 @@ if (cmd === 'chapters') {
   const j = store.jobs.get(rest[0])
   if (!['waiting', 'queued'].includes(j?.state)) throw new Error(`it is ${j?.state || 'not there'}: cancel a running collection in the app`)
   show(jobs.cancel(rest[0], 'bart (command line)'))
+} else if (cmd === 'reset-week') {
+  store.jobs.resetWeek()
+  console.log(`the week's count is now ${store.jobs.committedWeek()}`)
 } else if (cmd === 'text-preview') {
   console.log(await jobs.previewText(rest[0], rest[1] || 'local'))
 } else if (cmd === 'remove-chapter') {
