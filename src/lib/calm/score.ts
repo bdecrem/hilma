@@ -66,9 +66,8 @@ function format(topics: string[]) {
               affect: { type: 'string', enum: [...AFFECTS] },
               inflammatory: { type: 'boolean' },
               reason: { type: 'string' },
-              about: topics.length
-                ? { type: 'array', items: { type: 'string', enum: topics } }
-                : { type: 'array', items: { type: 'string' }, maxItems: 0 },
+              // with no topics the list is free text, and the filter below empties it
+              about: { type: 'array', items: topics.length ? { type: 'string', enum: topics } : { type: 'string' } },
             },
             required: ['n', 'affect', 'inflammatory', 'reason', 'about'],
             additionalProperties: false,

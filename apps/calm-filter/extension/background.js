@@ -14,7 +14,12 @@ chrome.runtime.onMessage.addListener(function (msg, sender, sendResponse) {
     headers: { 'content-type': 'application/json', 'x-calm-key': CALM_KEY },
     body: JSON.stringify({ posts: msg.posts, topics: msg.topics || [] })
   }).then(function (res) {
-    if (!res.ok) throw new Error('the scorer answered ' + res.status);
+    if (!res.ok) {
+      return res.text().then(function (body) {
+        console.warn('[calm] scorer answered', res.status, body.slice(0, 300), 'for', msg.posts.length, 'posts');
+        throw new Error('the scorer answered ' + res.status);
+      });
+    }
     return res.json();
   }).then(function (data) {
     sendResponse({ ok: true, verdicts: data.verdicts || [] });
