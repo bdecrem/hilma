@@ -6,9 +6,30 @@ renders them, code checks and the untouched model itself (reading the picture) s
 add-on is trained on the best tries. Then again with the tuned model. Inspired by Carrie Chen's post of
 Dec 13, 2026. Bart, Dec 14: "Just cuz I'm curious. Don't replace our inkling 2 mini install".
 
-## Status: not run (Dec 14, 2026)
+## Status: ran once, Dec 14, 2026 (one round)
 
-The code is written but no GPU has run it, so nothing here is tested on a card. Renting failed:
+8 preemptible H100s on Together, 51 minutes from create to delete, about $14 at most. Results in
+`~/Desktop/inkling-art/` on Bart's iMac (before-after.png, the 8+8 pictures, the 70 MB adapter).
+
+- Round 0: the untouched model, 4 tries on each of 42 prompts: 140 of 168 gave an SVG, 118 passed the
+  checks, mean score 5.27 (the judge gives 7 or 8 to nearly everything that renders, so it hardly ranks).
+- 77 best tries (score 6 or more) trained a rank-16 LoRA on attention, 2 epochs, 216 s, loss 0.37.
+- Held-out 8: untouched 5 pictures, mean score 5.0; tuned 5 pictures, mean 4.62. The tuned model mostly
+  starts straight with the SVG instead of thinking first; its pictures are softer and emptier; one
+  poem came out as "line one / line two ...". Three tuned tries ran out of the 2,800-token cap.
+
+What had to change on the card (all in the code now):
+- The untouched model thinks out loud in the reply even with reasoning effort none, and mentions `<svg>`
+  there: generation needs 7,000 tokens and `extract_svg` takes the last complete SVG that parses.
+- vLLM will not load the adapter: its Inkling 2 Mini attention modules are named `wq_du`, `wk_dv`, ...,
+  Unsloth trains `q_proj.linear`, `o_proj.gate_proj`. So the tuned model is sampled in Unsloth
+  (`tuned_generate.py`), about 3 tokens a second per sequence (no `causal_conv1d` kernel), hence the cap.
+- The vLLM image has no git and no Python headers: `apt-get install git python3.12-dev` before the venv.
+- `pod/run2.sh` is the layout that ran. Creating the cluster needs the volume inline (`pod/create_cluster.py`,
+  `shared_volume=`), a separate volume was "not in the datacenter"; the cluster then counts it.
+- The cluster API hostname stopped resolving midway on the iMac; pinning its IP in the kubeconfig fixed it.
+
+Earlier attempts (refused for credit):
 
 - Together's GPU clusters (the path smallgpt step 13 used) rent only in whole nodes: "Number of GPUs
   must be at least 8 and a multiple of 8". On demand that is 8 x $3.99 = $31.92 an hour, billed by the hour.

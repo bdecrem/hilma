@@ -15,7 +15,7 @@ ap.add_argument("--out", required=True)
 ap.add_argument("--ports", default="8000")
 ap.add_argument("--seed", type=int, default=None)
 ap.add_argument("--temperature", type=float, default=1.0)
-ap.add_argument("--max-tokens", type=int, default=3500)
+ap.add_argument("--max-tokens", type=int, default=7000)
 ap.add_argument("--concurrency", type=int, default=48)
 a = ap.parse_args()
 

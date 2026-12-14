@@ -12,6 +12,7 @@ ap.add_argument("--dirs", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--top", type=int, default=2)
 ap.add_argument("--floor", type=float, default=6)
+ap.add_argument("--min-examples", type=int, default=30)
 a = ap.parse_args()
 
 P = {p["id"]: p for p in load_prompts()}
@@ -27,6 +28,11 @@ for r in rows:
         continue
     by[r["id"]].append(r)
 os.makedirs(os.path.dirname(a.out), exist_ok=True)
+# lower the floor one point at a time (not below 4) until there are enough examples to train on
+floor = a.floor
+while floor > 4 and sum(min(a.top, sum(r["score"] >= floor for r in rs)) for rs in by.values()) < a.min_examples:
+    floor -= 1
+a.floor = floor
 n = 0
 with open(a.out, "w") as f:
     for pid, rs in sorted(by.items()):
@@ -38,4 +44,4 @@ with open(a.out, "w") as f:
             msgs = messages(P[pid]) + [{"role": "assistant", "content": svg}]
             f.write(json.dumps({"messages": msgs, "score": r["score"], "src": r["dir"] + "/" + r["name"]}) + "\n")
             n += 1
-print(f"selected {n} examples from {len(by)} prompts into {a.out}", flush=True)
+print(f"floor {a.floor}: selected {n} examples from {len(by)} prompts into {a.out}", flush=True)

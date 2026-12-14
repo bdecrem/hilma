@@ -16,8 +16,10 @@ for i in $(seq 1 30); do
   [ "$n" = "0" ] && break
   sleep 30
 done
-[ -n "$VOL" ] && for i in $(seq 1 20); do
-  ( set -a; . "$ENVF"; set +a; tg clusters storage delete "$VOL" --force --non-interactive --json ) >> "$LOG" 2>&1 && break
+# the volume made with the cluster: find it by name when no id was given
+[ -z "$VOL" ] && sleep 60 && VOL=$( ( set -a; . "$ENVF"; set +a; tg clusters storage list --json ) 2>/dev/null | python3 -c "import json,sys; print(' '.join(v['volume_id'] for v in json.load(sys.stdin).get('volumes') or [] if v.get('volume_name')=='inkling-art-vol'))")
+[ -n "$VOL" ] && for V in $VOL; do for i in $(seq 1 20); do
+  ( set -a; . "$ENVF"; set +a; tg clusters storage delete "$V" --force --non-interactive --json ) >> "$LOG" 2>&1 && break
   sleep 30
-done
+done; done
 echo "$(date) watchdog done" >> "$LOG"

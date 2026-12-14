@@ -48,26 +48,26 @@ while [ ! -f /work/adapters/lora1/DONE ]; do sleep 10; [ $(left) -lt 600 ] && { 
 LP=$(load_lora lora1); log "lora1 loaded on: $LP"
 if [ -z "$LP" ]; then log "vLLM would not take the adapter; see /work/logs/load_lora1_*.txt"; exit 1; fi
 
-log "round 1: lora1"
-python3 generate.py --model lora1 --set train --tries $TRIES --out /work/runs/r1 --ports $LP
-python3 score.py --dir /work/runs/r1 --ports $(up_ports all)
-python3 select_best.py --dirs /work/runs/r0,/work/runs/r1 --out /work/data/train_r1.jsonl && touch /work/data/train_r1.jsonl.ready
-
-FINAL=lora1
-log "waiting for lora2"
-while [ ! -f /work/adapters/lora2/DONE ]; do sleep 10; [ $(left) -lt 480 ] && break; done
-if [ -f /work/adapters/lora2/DONE ]; then
-  LP2=$(load_lora lora2); log "lora2 loaded on: $LP2"
-  [ -n "$LP2" ] && FINAL=lora2 && LP=$LP2
-fi
-log "held-out, tuned model ($FINAL)"
-python3 generate.py --model $FINAL --set held --tries 1 --seed $SEED --out /work/runs/held-tuned --ports $LP
+# the before/after comes first: held-out with lora1 right away, round 1 only if time is left
+log "held-out, tuned model (lora1)"
+python3 generate.py --model lora1 --set held --tries 1 --seed $SEED --out /work/runs/held-tuned --ports $LP
 python3 score.py --dir /work/runs/held-tuned --ports $(up_ports all)
-echo $FINAL > /work/runs/FINAL
+echo lora1 > /work/runs/FINAL
+log "before/after done, $(left)s left"
 
-if [ "$FINAL" = lora2 ] && [ $(left) -gt 600 ]; then
-  log "round 2: lora2 (scored only, not trained on)"
-  python3 generate.py --model lora2 --set train --tries $TRIES --out /work/runs/r2 --ports $LP
-  python3 score.py --dir /work/runs/r2 --ports $(up_ports all)
+if [ $(left) -gt 1200 ]; then
+  log "round 1: lora1"
+  python3 generate.py --model lora1 --set train --tries $TRIES --out /work/runs/r1 --ports $LP
+  python3 score.py --dir /work/runs/r1 --ports $(up_ports all)
+  python3 select_best.py --dirs /work/runs/r0,/work/runs/r1 --out /work/data/train_r1.jsonl && touch /work/data/train_r1.jsonl.ready
+  log "waiting for lora2"
+  while [ ! -f /work/adapters/lora2/DONE ]; do sleep 10; [ $(left) -lt 420 ] && break; done
+  if [ -f /work/adapters/lora2/DONE ]; then
+    LP2=$(load_lora lora2); log "lora2 loaded on: $LP2"
+    if [ -n "$LP2" ]; then
+      python3 generate.py --model lora2 --set held --tries 1 --seed $SEED --out /work/runs/held-tuned2 --ports $LP2
+      python3 score.py --dir /work/runs/held-tuned2 --ports $(up_ports all)
+    fi
+  fi
 fi
 log "ALL DONE"

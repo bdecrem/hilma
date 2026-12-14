@@ -7,6 +7,8 @@ mkdir -p /work/logs /work/runs /work/data /work/adapters
 export HF_HOME=/work/hf HF_HUB_ENABLE_HF_TRANSFER=1
 MODEL=unsloth/Inkling-2-Mini
 
+apt-get install -y -q git python3.12-dev > /work/logs/apt.log 2>&1 || (apt-get update -q > /dev/null && apt-get install -y -q git python3.12-dev >> /work/logs/apt.log 2>&1)
+
 # 1. renderer (system python of the vLLM image)
 ( pip install -q playwright pillow && playwright install --with-deps chromium ) > /work/logs/playwright.log 2>&1 &
 

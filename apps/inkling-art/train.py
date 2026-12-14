@@ -50,12 +50,19 @@ for r in [int(x) for x in a.rounds.split(",")]:
         continue
     ds = Dataset.from_dict({"text": texts})
     epochs = 2 if r == 0 else 1
-    trainer = SFTTrainer(model=model, tokenizer=tokenizer, train_dataset=ds, args=SFTConfig(
+    cfg = dict(train_dataset=ds, args=SFTConfig(
         dataset_text_field="text", max_length=a.max_len, per_device_train_batch_size=1,
         gradient_accumulation_steps=4, warmup_steps=3, num_train_epochs=epochs, learning_rate=a.lr,
         logging_steps=1, optim="adamw_8bit", weight_decay=0.001, lr_scheduler_type="linear",
         seed=3407, output_dir=f"/work/outputs/r{r}", report_to="none", save_strategy="no"))
-    trainer = train_on_responses_only(trainer, instruction_part="<|message_user|>", response_part="<|message_model|>")
+    try:
+        trainer = SFTTrainer(model=model, tokenizer=tokenizer, **cfg)
+    except TypeError:
+        trainer = SFTTrainer(model=model, processing_class=tokenizer, **cfg)
+    try:
+        trainer = train_on_responses_only(trainer, instruction_part="<|message_user|>", response_part="<|message_model|>")
+    except Exception as e:
+        print("train_on_responses_only failed, training on whole text:", str(e)[:300], flush=True)
     t1 = time.time()
     stats = trainer.train()
     out = os.path.join(a.adapters, f"lora{r+1}")

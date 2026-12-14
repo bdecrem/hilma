@@ -46,8 +46,21 @@ REASON: <one short line>"""
 def extract_svg(text):
     if not text:
         return None
-    m = re.search(r"<svg\b.*?</svg>", text, re.S | re.I)
-    return m.group(0) if m else None
+    # the model often thinks out loud before the picture and mentions "<svg>" there: take the last
+    # complete <svg ...>...</svg> that parses, else the last complete one
+    cands = []
+    for m in re.finditer(r"<svg\b[^>]*>", text, re.I):
+        end = text.find("</svg>", m.start())
+        if end < 0:
+            continue
+        cands.append(text[m.start(): end + 6])
+    for c in reversed(cands):
+        try:
+            ET.fromstring(c)
+            return c
+        except ET.ParseError:
+            pass
+    return cands[-1] if cands else None
 
 def hard_checks(svg, png_std=None):
     """Return (ok, penalties, notes). ok=False means the try scores 0."""
