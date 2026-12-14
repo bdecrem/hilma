@@ -149,7 +149,14 @@ struct HandsFigure: View {
             for note in layout.low...layout.high where HandPose.isBlack(note) {
                 // A black key sits over the line between the white keys either side of it.
                 let key = CGRect(x: HandPose.center(note) - 8.85, y: top, width: 17.7, height: 130)
-                ctx.fill(Path(key), with: .color(tint(note) ?? Palette.ebony))
+                ctx.fill(Path(key), with: .color(Palette.ebony))
+                if let t = tint(note) {
+                    // A lit black key stays a black key (Bart, 2026-12-14: the same green as a
+                    // white key made it "hard to tell what key to press"): the color sits on the
+                    // ebony as a light would, darker and greyer, inside the key's own edge.
+                    ctx.fill(Path(CGRect(x: key.minX + 1.6, y: key.minY, width: key.width - 3.2, height: key.height - 1.6)),
+                             with: .color(t.opacity(Palette.onEbony)))
+                }
                 if soon.contains(note) {
                     ctx.fill(Path(CGRect(x: key.minX + 3, y: 56, width: 11.7, height: 8)), with: .color(Palette.cue))
                 }

@@ -77,6 +77,11 @@ follow) and slides between shapes. Two ways a lesson asks for it, both in `path.
   scale steps: the strip and the keyboard already carry the fingers there). `PlayChart.hands`
   carries the walk (`Player+Hands.swift`); the picture follows the transport a beat at a time.
 
+A lit black key stays a black key (Bart, 2026-12-14: in the same green as a white key it was
+"hard to tell what key to press"): in this picture and on the bottom keyboard a black key keeps
+its ebony and its edge, and the color (to press, right, wrong) sits on it at `Palette.onEbony`,
+darker and greyer than on a white key.
+
 A song's chord part gets the same hands over its bars on the play screen when every shape in the
 bars on screen fits a hand (`Player.songHands`: a finger on every key, an octave at most a hand,
 fingers in order); otherwise the chart is drawn alone. Held in practice, the hands sit on the

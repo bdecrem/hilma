@@ -131,6 +131,10 @@ enum Palette {
     static var blackKey: Color { Skin.colors.blackKey }
     /// The black keys of the keyboard: ebony in both modes.
     static var ebony: Color { Skin.colors.ebony ?? blackKey }
+    /// How strongly a color (a key to press, a key played right or wrong) sits on a black key:
+    /// short of solid, so the ebony shows through and the key is darker and greyer than a white
+    /// key in the same color.
+    static var onEbony: Double { Skin.current == .dark ? 0.68 : 0.85 }
     /// White keys are old ivory, not the panel: this is a piano. In Light, also the roll's notes
     /// still ahead, printed in the ink.
     static var ivory: Color { Skin.colors.ivory }

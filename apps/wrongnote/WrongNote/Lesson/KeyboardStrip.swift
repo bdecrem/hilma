@@ -194,12 +194,15 @@ struct Key: View {
     var body: some View {
         let shape = UnevenRoundedRectangle(bottomLeadingRadius: 4, bottomTrailingRadius: 4)
         let base = black ? Palette.ebony : Palette.whiteKey
-        let fill: Color = switch role {
+        let tint: Color? = switch role {
         case .pressed: Palette.good
         case .wrong: Palette.bad
         case .held: Palette.signal
-        default: base
+        default: nil
         }
+        // A white key takes the color whole. A black key keeps its ebony and its edge and wears
+        // the color as a light on it (`Palette.onEbony`), so it never reads as a narrow white key.
+        let fill = black ? base : tint ?? base
         // On a key you played, the name is `blackKey` (ink in Dark, the paper in Light); on
         // ivory, ink; on a black key, ivory or paper.
         let ink: Color = switch role {
@@ -210,6 +213,9 @@ struct Key: View {
         let worn = role == .rest
         ZStack(alignment: .bottom) {
             shape.fill(fill)
+            if black, let tint {
+                shape.fill(tint.opacity(Palette.onEbony)).padding(.horizontal, 2).padding(.bottom, 2)
+            }
             KeyWear(note: note, black: black).clipShape(shape)
             // The ghost: blue light on the key, faint for the one that comes next, stronger
             // when it is due.
