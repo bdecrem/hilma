@@ -100,7 +100,8 @@ struct LevelGoalsScreen: View {
                         ForEach(level.items) { item in
                             GoalRow(item: item, fingers: app.fingerLine(item), done: goals.done(level, item),
                                     status: goals.status(level, item), action: goals.action(level, item), compact: compact,
-                                    practice: item.kind == .song ? { app.start(goal: item, level: level, practice: true) } : nil) {
+                                    practice: item.kind == .song ? { app.start(goal: item, level: level, practice: true) } : nil,
+                                    find: app.findPart(for: item).map { f in (f.title, { app.startFind(for: item, level: level) }) }) {
                                 app.start(goal: item, level: level)
                             }
                             .padding(.horizontal, 20)
@@ -124,7 +125,8 @@ struct LevelGoalsScreen: View {
 }
 
 /// One goal: the mark, the words, a scale's fingering, where it stands, and its button (a song
-/// goal has Practice beside it: the song held at bar 1 with the scrubber; 0.1 (113)).
+/// goal has Practice beside it: the song held at bar 1 with the scrubber; 0.1 (113); and the
+/// lesson's Find it for its shapes, 2026-12-13).
 private struct GoalRow: View {
     let item: LearningPlan.Item
     /// A scale goal's fingering, the way you'd say it ("1-2-3, tuck, …").
@@ -134,6 +136,8 @@ private struct GoalRow: View {
     let action: String
     let compact: Bool
     var practice: (() -> Void)? = nil
+    /// The lesson's Find it for the song's shapes, untimed (`AppModel.findPart`): its title.
+    var find: (title: String, action: () -> Void)? = nil
     let start: () -> Void
 
     var body: some View {
@@ -193,6 +197,18 @@ private struct GoalRow: View {
                         }
                         .buttonStyle(.plain)
                         .accessibilityLabel("Practice \(item.title): the song held at bar 1, the scrubber and the speed")
+                    }
+                    if let find {
+                        Button(action: find.action) {
+                            Text(find.title)
+                                .dataLabel(11, weight: .semibold)
+                                .foregroundStyle(Palette.muted)
+                                .padding(.horizontal, 12)
+                                .frame(height: 34)
+                                .overlay(RoundedRectangle(cornerRadius: 4).strokeBorder(Palette.line, lineWidth: 1))
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(find.title): the hands on each shape, at your pace")
                     }
                 }
                 .padding(.top, 4)

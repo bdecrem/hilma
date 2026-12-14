@@ -79,7 +79,14 @@ follow) and slides between shapes. Two ways a lesson asks for it, both in `path.
 
 A song's chord part gets the same hands over its bars on the play screen when every shape in the
 bars on screen fits a hand (`Player.songHands`: a finger on every key, an octave at most a hand,
-fingers in order); otherwise the chart is drawn alone.
+fingers in order); otherwise the chart is drawn alone. Held in practice, the hands sit on the
+shape of the bar the rail is on.
+
+On the map, a song goal has a third button beside Play the song and Practice: the Find it part
+its lesson teaches its shapes in (`AppModel.findPart`: the last Find part before the song whose
+walk matches the part, chords or single notes), titled as that part ("Find the 7 chords", "Find
+the walk up"). Leaving it goes back to the map. Look at it with `-Route map -Venue 3 -Goal
+tutwiler-boogie -GoalFind 1`.
 
 ## Cut from Takt, and what is only hidden
 

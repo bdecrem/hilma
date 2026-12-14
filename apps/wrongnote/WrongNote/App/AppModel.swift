@@ -91,6 +91,36 @@ final class AppModel {
         fromLevel = level.n
     }
 
+    /// A song goal's Find it: the lesson the song comes after, and the last Find part before it
+    /// that walks the shapes of the song's part (single notes for the melody, chords for the
+    /// chords). Nil when that lesson has none. The map offers it beside Practice (2026-12-13).
+    func findPart(for item: LearningPlan.Item) -> (module: String, step: String, title: String)? {
+        guard item.kind == .song, let name = item.song, let part = item.part else { return nil }
+        for entry in LessonEntry.path where entry.kind == .lesson {
+            let content = module(entry.code)
+            guard let g = content.songGoals.first(where: { $0.goal.name == name && $0.goal.part == part }) else { continue }
+            let ids = Set(content.lessons.prefix(g.after).flatMap { $0.steps })
+            let finds = content.steps.filter { step in
+                guard ids.contains(step.id), step.figure == "find", let pattern = step.pattern else { return false }
+                let together = Set(pattern.map { "\($0.bar ?? 0).\($0.beat).\($0.tick ?? 0)" }).count < pattern.count
+                return together == (part == "chords")
+            }
+            return finds.last.map { (content.code, $0.id, $0.title) }
+        }
+        return nil
+    }
+
+    /// Opens a song goal's Find it from the map; leaving it goes back to the map.
+    func startFind(for item: LearningPlan.Item, level: LearningPlan.Level) {
+        guard let player, let find = findPart(for: item) else { return }
+        openVenue = nil
+        ensure(module: find.module)
+        currentModule = find.module
+        player.start(stepId: find.step, tempo: nil)
+        open(lesson: find.module)
+        fromLevel = level.n
+    }
+
     /// The level whose goals opened the lesson or the song; nil when it came from the menu, a
     /// module or the Stage.
     private(set) var fromLevel: Int?
@@ -518,7 +548,8 @@ final class AppModel {
                 if let id = d.string(forKey: "Goal") {
                     guard let level = plan.levels.first(where: { $0.n == max(1, d.integer(forKey: "Venue")) }),
                           let item = level.items.first(where: { $0.id == id }) else { fatalError("-Goal: no goal \(id)") }
-                    start(goal: item, level: level)
+                    // `-GoalFind 1`: the song's Find it, as its button on the map opens it.
+                    if d.bool(forKey: "GoalFind") { startFind(for: item, level: level) } else { start(goal: item, level: level) }
                     if d.bool(forKey: "Back") { item.kind == .song ? leaveGame() : leaveLesson() }
                 }
             case "stage":
