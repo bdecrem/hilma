@@ -1,0 +1,56 @@
+{
+    "manifest_version": 3,
+    "name": "Calm Filter 2",
+    "description": "Reads each post in your feed, hides the ones written to make you angry, and shows the mix of what you have seen.",
+    "version": "2.0",
+    "icons": {
+        "16": "icon/image16.png",
+        "32": "icon/image32.png",
+        "48": "icon/image48.png",
+        "64": "icon/image64.png",
+        "128": "icon/image128.png"
+    },
+
+    "permissions": ["storage"],
+    "host_permissions": [
+        "*://*.twitter.com/*",
+        "*://*.x.com/*",
+        "*://*.bsky.app/*",
+        "https://ola.cx/*",
+        "http://localhost/*"
+    ],
+
+    "background": {
+        "service_worker": "background.js"
+    },
+
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.twitter.com/*",
+                "*://*.x.com/*"
+            ],
+            "js": [
+                "chart.js",
+                "sites/x.js",
+                "content.js"
+            ],
+            "run_at": "document_end"
+        },
+        {
+            "matches": [
+                "*://*.bsky.app/*"
+            ],
+            "js": [
+                "chart.js",
+                "sites/bluesky.js",
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "action": {
+        "default_icon": "icon/image128.png",
+        "default_popup": "settings.html"
+    }
+}
