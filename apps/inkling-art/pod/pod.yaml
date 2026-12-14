@@ -1,0 +1,23 @@
+# One pod with the node's eight GPUs: six vLLM servers, one trainer, one spare.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: inkling-art
+spec:
+  restartPolicy: Never
+  terminationGracePeriodSeconds: 30
+  containers:
+    - name: main
+      image: vllm/vllm-openai:latest
+      command: ["sleep", "infinity"]
+      resources:
+        limits:
+          nvidia.com/gpu: 8
+      volumeMounts:
+        - { name: shm, mountPath: /dev/shm }
+        - { name: work, mountPath: /work }
+  volumes:
+    - name: shm
+      emptyDir: { medium: Memory, sizeLimit: 64Gi }
+    - name: work
+      emptyDir: {}

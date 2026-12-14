@@ -1,0 +1,352 @@
+[
+ {
+  "id": "p00",
+  "fruit": "a pear",
+  "mood": "a slow Sunday",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p01",
+  "fruit": "a pear",
+  "mood": "a rainy afternoon",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p02",
+  "fruit": "green grapes",
+  "mood": "after a picnic",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p03",
+  "fruit": "green grapes",
+  "mood": "a birthday",
+  "form": "haiku",
+  "held_out": true
+ },
+ {
+  "id": "p04",
+  "fruit": "a strawberry",
+  "mood": "late summer",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p05",
+  "fruit": "a strawberry",
+  "mood": "first frost",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p06",
+  "fruit": "a guava",
+  "mood": "a hot noon",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p07",
+  "fruit": "a guava",
+  "mood": "first frost",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p08",
+  "fruit": "two plums",
+  "mood": "a slow Sunday",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p09",
+  "fruit": "two plums",
+  "mood": "dusk",
+  "form": "haiku",
+  "held_out": true
+ },
+ {
+  "id": "p10",
+  "fruit": "a fig",
+  "mood": "late summer",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p11",
+  "fruit": "a fig",
+  "mood": "a hot noon",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p12",
+  "fruit": "a lemon",
+  "mood": "spring morning",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p13",
+  "fruit": "a lemon",
+  "mood": "late summer",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p14",
+  "fruit": "cherries",
+  "mood": "first frost",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p15",
+  "fruit": "cherries",
+  "mood": "after a picnic",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p16",
+  "fruit": "a peach",
+  "mood": "after a picnic",
+  "form": "tanka",
+  "held_out": true
+ },
+ {
+  "id": "p17",
+  "fruit": "a peach",
+  "mood": "first frost",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p18",
+  "fruit": "a persimmon",
+  "mood": "spring morning",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p19",
+  "fruit": "a persimmon",
+  "mood": "first frost",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p20",
+  "fruit": "a pomegranate",
+  "mood": "a hot noon",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p21",
+  "fruit": "a pomegranate",
+  "mood": "after a picnic",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p22",
+  "fruit": "a quince",
+  "mood": "late summer",
+  "form": "tanka",
+  "held_out": true
+ },
+ {
+  "id": "p23",
+  "fruit": "a quince",
+  "mood": "dusk",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p24",
+  "fruit": "blueberries",
+  "mood": "first frost",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p25",
+  "fruit": "blueberries",
+  "mood": "spring morning",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p26",
+  "fruit": "an apricot",
+  "mood": "a birthday",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p27",
+  "fruit": "an apricot",
+  "mood": "a birthday",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p28",
+  "fruit": "a halved melon",
+  "mood": "dusk",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p29",
+  "fruit": "a halved melon",
+  "mood": "late summer",
+  "form": "double haiku",
+  "held_out": true
+ },
+ {
+  "id": "p30",
+  "fruit": "a mandarin",
+  "mood": "dusk",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p31",
+  "fruit": "a mandarin",
+  "mood": "dusk",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p32",
+  "fruit": "red currants",
+  "mood": "after a picnic",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p33",
+  "fruit": "red currants",
+  "mood": "late summer",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p34",
+  "fruit": "a green apple",
+  "mood": "spring morning",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p35",
+  "fruit": "a green apple",
+  "mood": "late summer",
+  "form": "double haiku",
+  "held_out": true
+ },
+ {
+  "id": "p36",
+  "fruit": "a lychee",
+  "mood": "a hot noon",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p37",
+  "fruit": "a lychee",
+  "mood": "a rainy afternoon",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p38",
+  "fruit": "a sliced kiwi",
+  "mood": "midwinter",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p39",
+  "fruit": "a sliced kiwi",
+  "mood": "after a picnic",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p40",
+  "fruit": "a pear and green grapes",
+  "mood": "a rainy afternoon",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p41",
+  "fruit": "a pear and green grapes",
+  "mood": "a hot noon",
+  "form": "double haiku",
+  "held_out": true
+ },
+ {
+  "id": "p42",
+  "fruit": "a strawberry and a fig",
+  "mood": "first frost",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p43",
+  "fruit": "a strawberry and a fig",
+  "mood": "dusk",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p44",
+  "fruit": "two cherries and a lemon",
+  "mood": "midwinter",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p45",
+  "fruit": "two cherries and a lemon",
+  "mood": "a hot noon",
+  "form": "haiku",
+  "held_out": false
+ },
+ {
+  "id": "p46",
+  "fruit": "a peach and blueberries",
+  "mood": "a birthday",
+  "form": "tanka",
+  "held_out": false
+ },
+ {
+  "id": "p47",
+  "fruit": "a peach and blueberries",
+  "mood": "a rainy afternoon",
+  "form": "double haiku",
+  "held_out": false
+ },
+ {
+  "id": "p48",
+  "fruit": "a persimmon and a quince",
+  "mood": "first frost",
+  "form": "haiku",
+  "held_out": true
+ },
+ {
+  "id": "p49",
+  "fruit": "a persimmon and a quince",
+  "mood": "dusk",
+  "form": "tanka",
+  "held_out": false
+ }
+]
