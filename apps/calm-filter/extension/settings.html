@@ -20,6 +20,8 @@
     .choice label + label span { border-left: 1px solid #ccc; }
     .choice input:checked + span { background: #1da1f2; color: #fff; }
     .choice input:focus-visible + span { outline: 2px solid #000; outline-offset: -2px; }
+    .list { padding: 9px 0; border-bottom: 1px solid #eee; }
+    .list textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 5px; font: 13px system-ui, sans-serif; resize: vertical; }
     h3.export { margin-top: 14px; }
     #counterList label { justify-content: flex-start; gap: 8px; padding: 5px 0; border: none; }
     #counterList .n { color: #777; margin-left: auto; white-space: nowrap; }
@@ -32,7 +34,7 @@
 </head>
 <body>
   <h3>Calm Filter 2</h3>
-  <div class="row">Inflammatory posts
+  <div class="row">Flagged posts
     <span class="choice">
       <label><input type="radio" name="inflammatory" value="hide"><span>Hide</span></label>
       <label><input type="radio" name="inflammatory" value="dim"><span>Dim</span></label>
@@ -41,6 +43,12 @@
   </div>
   <label>Color post borders <span class="switch"><input type="checkbox" id="showColors"><span class="slider"></span></span></label>
   <label>Affect distribution <span class="switch"><input type="checkbox" id="showChart"><span class="slider"></span></span></label>
+  <div class="list">Topics that upset me, one per line
+    <textarea id="topics" rows="3" placeholder="Trump"></textarea>
+  </div>
+  <div class="list">People I trust, one handle per line
+    <textarea id="trusted" rows="3" placeholder="mattyglesias"></textarea>
+  </div>
   <h3 class="export">Export distributions</h3>
   <div id="counterList"></div>
   <div class="buttons">

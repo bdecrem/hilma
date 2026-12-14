@@ -13,8 +13,17 @@ For Bart's own use. The original, untouched, is in `~/Documents/coding2025/calm_
 - **Two answers per post**: one affect category (HAN, LAN, NEU, LAP, HAP: exactly one, where the word
   list could give two) and `inflammatory`, true or false. They are independent: a disaster reported
   plainly is negative and not inflammatory; a polite sneer is calm in tone and inflammatory.
-- **What is hidden is the inflammatory posts**, not every high-arousal negative one. The popup's
-  choice is Hide (the default), Dim (faded, full on hover) or Show.
+- **What is hidden is the flagged posts**: inflammatory ones, and any post about a topic on the
+  reader's own list. The popup's choice is Hide (the default), Dim (faded, full on hover) or Show.
+- **Two lists of Bart's own in the popup** (2026-12-14): *Topics that upset me* (e.g. Trump: a post
+  about one is flagged whatever its tone; the model also catches nicknames and indirect references)
+  and *People I trust* (handles whose own posts are never hidden or dimmed, colors and reason still
+  shown). Bart: "don't special-treat COMMENTS or quote tweets about matty: those are often
+  inflammatory", so trust goes by the author of the post itself, never by who is quoted or replied to.
+  Changing the topics scores what is on screen again.
+- **Every scored post says why**, in one line in its top right corner (Bart: "it's important that i
+  see the logic"): "Inflammatory: mocks a quoted post", "Trump: plain report of a tariff order",
+  "Trusted @mattyglesias · Inflammatory: ...", "calm: thanks a colleague". Red background when flagged.
 - **The model reads more than the post's text**: the post it quotes, the author, the descriptions of
   the pictures and the link card (`extract` in `extension/sites/*.js`).
 - **Colored borders show its work** (popup: Color post borders, on by default): every scored post

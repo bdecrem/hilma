@@ -33,6 +33,14 @@ var CalmFilterSite = {
     };
   },
 
+  // The handle of whoever wrote the post itself (for a repost, the original author;
+  // the first name block in a post is its own, a quoted post's comes after it).
+  handle: function (item) {
+    var name = item.querySelector("[data-testid='User-Name']");
+    var m = name && /@([A-Za-z0-9_]+)/.exec(name.innerText);
+    return m ? m[1].toLowerCase() : '';
+  },
+
   // The Post button in the side navigation.
   chartAnchor: function () {
     return document.querySelector("[data-testid='SideNav_NewTweet_Button']") ||

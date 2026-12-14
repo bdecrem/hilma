@@ -33,7 +33,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: (err as Error).message }, { status: 500 })
   }
 
-  const body = (await req.json().catch(() => null)) as { posts?: unknown } | null
+  const body = (await req.json().catch(() => null)) as { posts?: unknown; topics?: unknown } | null
   if (!body || !Array.isArray(body.posts) || body.posts.length > MAX_POSTS) {
     return NextResponse.json({ error: `send { posts: [...] }, at most ${MAX_POSTS}` }, { status: 400 })
   }
@@ -52,8 +52,12 @@ export async function POST(req: Request) {
     if (id && (post.text || post.quoted || post.images || post.link)) posts.push(post)
   }
 
+  const topics = Array.isArray(body.topics)
+    ? [...new Set((body.topics as unknown[]).map(field).filter((t): t is string => !!t).map((t) => t.slice(0, 60)))].slice(0, 20)
+    : []
+
   try {
-    return NextResponse.json({ verdicts: await scorePosts(posts) })
+    return NextResponse.json({ verdicts: await scorePosts(posts, topics) })
   } catch (err) {
     console.error('[calm] scoring failed:', err)
     return NextResponse.json({ error: 'scoring failed' }, { status: 502 })

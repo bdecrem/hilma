@@ -26,6 +26,11 @@ var CalmFilterSite = {
     };
   },
 
+  // The handle of whoever wrote the post itself, e.g. name.bsky.social.
+  handle: function (item) {
+    return (item.getAttribute('data-testid') || '').replace('feedItem-by-', '').toLowerCase();
+  },
+
   // The New post button in the left navigation.
   chartAnchor: function () {
     return document.querySelector("[aria-label='New post']") ||

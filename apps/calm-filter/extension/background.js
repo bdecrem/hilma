@@ -12,7 +12,7 @@ chrome.runtime.onMessage.addListener(function (msg, sender, sendResponse) {
   fetch(CALM_BACKEND + '/api/calm/score', {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-calm-key': CALM_KEY },
-    body: JSON.stringify({ posts: msg.posts })
+    body: JSON.stringify({ posts: msg.posts, topics: msg.topics || [] })
   }).then(function (res) {
     if (!res.ok) throw new Error('the scorer answered ' + res.status);
     return res.json();

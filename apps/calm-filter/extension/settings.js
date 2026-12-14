@@ -17,6 +17,32 @@ document.querySelectorAll('input[name="inflammatory"]').forEach(function(radio) 
   });
 });
 
+// The two lists: saved a moment after typing stops. Handles are kept without @, in lower case.
+function readList(id, handles) {
+  var seen = {};
+  return document.getElementById(id).value.split('\n').map(function(line) {
+    line = line.trim();
+    return handles ? line.replace(/^@/, '').toLowerCase() : line;
+  }).filter(function(line) {
+    if (!line || seen[line]) return false;
+    seen[line] = true;
+    return true;
+  });
+}
+chrome.storage.local.get({ topics: [], trusted: [] }, function(saved) {
+  document.getElementById('topics').value = saved.topics.join('\n');
+  document.getElementById('trusted').value = saved.trusted.join('\n');
+});
+[['topics', false], ['trusted', true]].forEach(function(list) {
+  var timer = null;
+  document.getElementById(list[0]).addEventListener('input', function() {
+    clearTimeout(timer);
+    timer = setTimeout(function() {
+      chrome.storage.local.set({ [list[0]]: readList(list[0], list[1]) });
+    }, 600);
+  });
+});
+
 // ---- Export: reads the counters the page saved, so it works from any tab ----
 var exportable = [];   // distributions as {site, name, startedOn, n, counts}
 
@@ -42,7 +68,7 @@ function updateButtons() {
 
 function summary(c) {
   var out = { site: c.site, name: c.name, started_on: c.startedOn, n: c.n,
-              inflammatory: { count: c.flagged, pct: c.n ? Math.round(c.flagged / c.n * 100) : 0 } };
+              flagged: { count: c.flagged, pct: c.n ? Math.round(c.flagged / c.n * 100) : 0 } };
   CALM_CATEGORIES.forEach(function(cat) {
     out[cat.key] = { count: c.counts[cat.key], pct: affectPercent(c.counts, cat.key) };
   });

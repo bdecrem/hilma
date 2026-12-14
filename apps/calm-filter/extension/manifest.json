@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Calm Filter 2",
     "description": "Reads each post in your feed, hides the ones written to make you angry, and shows the mix of what you have seen.",
-    "version": "2.1",
+    "version": "2.2",
     "icons": {
         "16": "icon/image16.png",
         "32": "icon/image32.png",

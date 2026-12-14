@@ -19,7 +19,7 @@ export type CalmPost = {
   link?: string
 }
 
-export type CalmVerdict = { id: string; affect: Affect; inflammatory: boolean }
+export type CalmVerdict = { id: string; affect: Affect; inflammatory: boolean; reason: string; about: string[] }
 
 let _client: Anthropic | null = null
 function anthropic(): Anthropic {
@@ -45,36 +45,46 @@ The two answers are independent. A plain report of a disaster is negative in ton
 
 Judge each post as a whole: its own text, the post it quotes, the descriptions of its images, and its link card. A post that shares an inflammatory quote with approval is inflammatory. A post that quotes one in order to answer it calmly is not. The author is context only. Hold every political side, country and cause to the same standard, and never decide by who is speaking. Posts can be in any language.
 
+reason: at most 8 plain words saying what in the post decided your answer, e.g. "mocks a quoted post", "plain report of a fire", "excited about passing an exam". No labels or category names.
+
+about: the reader also lists topics that upset them, given after the posts. List each topic the post is about, also when it is named indirectly (a nickname, a title, an obvious reference) or is the subject of the quoted post, link or images. An empty list when none apply, or when no topics are given.
+
 Return one verdict per post, with the post's n.`
 
-const FORMAT = {
-  type: 'json_schema',
-  schema: {
-    type: 'object',
-    properties: {
-      verdicts: {
-        type: 'array',
-        items: {
-          type: 'object',
-          properties: {
-            n: { type: 'integer' },
-            affect: { type: 'string', enum: [...AFFECTS] },
-            inflammatory: { type: 'boolean' },
+function format(topics: string[]) {
+  return {
+    type: 'json_schema',
+    schema: {
+      type: 'object',
+      properties: {
+        verdicts: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              n: { type: 'integer' },
+              affect: { type: 'string', enum: [...AFFECTS] },
+              inflammatory: { type: 'boolean' },
+              reason: { type: 'string' },
+              about: topics.length
+                ? { type: 'array', items: { type: 'string', enum: topics } }
+                : { type: 'array', items: { type: 'string' }, maxItems: 0 },
+            },
+            required: ['n', 'affect', 'inflammatory', 'reason', 'about'],
+            additionalProperties: false,
           },
-          required: ['n', 'affect', 'inflammatory'],
-          additionalProperties: false,
         },
       },
+      required: ['verdicts'],
+      additionalProperties: false,
     },
-    required: ['verdicts'],
-    additionalProperties: false,
-  },
-} as const
+  } as const
+}
 
 /** The model declined or was cut off: the batch as sent has no answer. */
 class NoAnswer extends Error {}
 
-async function scoreBatch(posts: CalmPost[]): Promise<CalmVerdict[]> {
+async function scoreBatch(posts: CalmPost[], topics: string[]): Promise<CalmVerdict[]> {
   const listed = posts.map((p, i) => ({
     n: i + 1,
     author: p.author || undefined,
@@ -86,11 +96,14 @@ async function scoreBatch(posts: CalmPost[]): Promise<CalmVerdict[]> {
   const res = await anthropic().messages.create({
     model: MODEL,
     max_tokens: 8192,
-    output_config: { effort: 'low', format: FORMAT },
+    output_config: { effort: 'low', format: format(topics) },
     system: SYSTEM,
-    messages: [{ role: 'user', content: JSON.stringify(listed) }],
+    messages: [{
+      role: 'user',
+      content: JSON.stringify({ posts: listed, topics_that_upset_the_reader: topics }),
+    }],
   })
-  let parsed: { verdicts?: Array<{ n: number; affect: string; inflammatory: boolean }> }
+  let parsed: { verdicts?: Array<{ n: number; affect: string; inflammatory: boolean; reason?: string; about?: string[] }> }
   try {
     parsed = JSON.parse(completedText(res))
   } catch (err) {
@@ -103,7 +116,13 @@ async function scoreBatch(posts: CalmPost[]): Promise<CalmVerdict[]> {
     if (!post || seen.has(v.n)) continue
     if (!(AFFECTS as readonly string[]).includes(v.affect)) continue
     seen.add(v.n)
-    out.push({ id: post.id, affect: v.affect as Affect, inflammatory: v.inflammatory === true })
+    out.push({
+      id: post.id,
+      affect: v.affect as Affect,
+      inflammatory: v.inflammatory === true,
+      reason: String(v.reason ?? '').slice(0, 80),
+      about: (v.about ?? []).filter((t) => topics.includes(t)),
+    })
   }
   return out
 }
@@ -114,15 +133,15 @@ async function scoreBatch(posts: CalmPost[]): Promise<CalmVerdict[]> {
  * cost the others their verdicts. A post it declines on its own gets no verdict.
  * Network and API errors are thrown: the caller should try again later.
  */
-export async function scorePosts(posts: CalmPost[]): Promise<CalmVerdict[]> {
+export async function scorePosts(posts: CalmPost[], topics: string[] = []): Promise<CalmVerdict[]> {
   if (!posts.length) return []
   try {
-    return await scoreBatch(posts)
+    return await scoreBatch(posts, topics)
   } catch (err) {
     if (!(err instanceof NoAnswer)) throw err
     if (posts.length === 1) return []
     const mid = Math.ceil(posts.length / 2)
-    const halves = await Promise.all([scorePosts(posts.slice(0, mid)), scorePosts(posts.slice(mid))])
+    const halves = await Promise.all([scorePosts(posts.slice(0, mid), topics), scorePosts(posts.slice(mid), topics)])
     return halves.flat()
   }
 }

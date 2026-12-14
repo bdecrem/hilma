@@ -14,10 +14,9 @@ const posts = [
 ]
 
 const t = Date.now()
-scorePosts(posts).then((verdicts) => {
+scorePosts([...posts, { id: 'i', author: 'Pat @pat', text: 'The orange man signed another executive order today on tariffs.' }], ['Trump']).then((verdicts) => {
   console.log(`${Date.now() - t} ms`)
   for (const v of verdicts) {
-    const p = posts.find((x) => x.id === v.id)!
-    console.log(v.affect, v.inflammatory ? 'INFLAMMATORY' : '-', '|', p.text.slice(0, 70))
+    console.log(v.affect, v.inflammatory ? 'INFLAMMATORY' : '-', v.about.join(',') || '-', '|', v.reason)
   }
 })

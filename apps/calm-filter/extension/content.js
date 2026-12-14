@@ -18,13 +18,17 @@ var KEYS = {
   counters: 'counters:' + Site.key,
   active: 'activeCounter:' + Site.key,
   writer: 'countersWriter:' + Site.key,
-  verdicts: 'verdicts:' + Site.key
+  verdicts: 'verdicts2:' + Site.key,
+  verdictsTopics: 'verdictsTopics:' + Site.key
 };
 
 // inflammatory: what happens to a post written to make you angry: 'hide', 'dim' or 'show'.
 // showColors: every scored post gets a border in its category's color, and an inflammatory
 // one a red "inflammatory" tag in its corner.
-var settings = { inflammatory: 'hide', showColors: true, showChart: true };
+// topics: subjects that upset the reader; a post about one is flagged whatever its tone.
+// trusted: handles (no @, lower case) whose OWN posts are never hidden or dimmed. Replies and
+// quote posts about them are written by someone else and get no special treatment.
+var settings = { inflammatory: 'hide', showColors: true, showChart: true, topics: [], trusted: [] };
 
 // Up to MAX_COUNTERS named counters. Every running counter counts every post the user sees,
 // wherever they browse; pausing a counter stops it adding more. The "active" counter is only
@@ -40,12 +44,13 @@ var activeId = null;
 var countersLoaded = false;
 var writerId = Math.random().toString(36).slice(2);   // tells this tab's own saves from another tab's
 
-chrome.storage.local.get(['inflammatory', 'showColors', 'showChart', KEYS.counters, KEYS.active, KEYS.verdicts], function(res) {
+chrome.storage.local.get(['inflammatory', 'showColors', 'showChart', 'topics', 'trusted', KEYS.counters, KEYS.active, KEYS.verdicts, KEYS.verdictsTopics], function(res) {
   Object.keys(settings).forEach(function(key) {
     if (res[key] !== undefined) settings[key] = res[key];
   });
   loadCounters(res[KEYS.counters], res[KEYS.active]);
-  loadVerdicts(res[KEYS.verdicts]);
+  // verdicts made for another topic list do not say which posts are about the current topics
+  if (res[KEYS.verdictsTopics] === topicsKey()) loadVerdicts(res[KEYS.verdicts]);
   addStyles();
   observer.observe(document, {
     subtree: true,
@@ -59,6 +64,12 @@ chrome.storage.onChanged.addListener(function(changes, area) {
     loadCounters(changes[KEYS.counters].newValue, changes[KEYS.active] ? changes[KEYS.active].newValue : activeId);
   }
   for (var key in changes) if (key in settings) settings[key] = changes[key].newValue;
+  if (changes.topics) {
+    // score everything on screen again against the new list
+    verdicts = {}; waiting = {}; declined = {}; queue = [];
+    scheduleSave();
+    runCALM();
+  }
   refreshAllTweets();
   var box = document.getElementById('box_chart_id');
   if (settings.showChart) {
@@ -88,12 +99,16 @@ var retryAt = 0;
 var BATCH = 20;
 var MAX_VERDICTS = 4000;
 
-// saved compactly as "HAN1" / "NEU0"
+function topicsKey() {
+  return (settings.topics || []).join('\n');
+}
+
 function loadVerdicts(raw) {
   if (!raw || typeof raw !== 'object') return;
   Object.keys(raw).forEach(function(id) {
-    var v = String(raw[id]);
-    verdicts[id] = { affect: v.slice(0, 3), inflammatory: v.slice(3) === '1' };
+    var v = raw[id];
+    if (!v || typeof v.a !== 'string') return;
+    verdicts[id] = { affect: v.a, inflammatory: v.f === 1, reason: v.r || '', about: Array.isArray(v.t) ? v.t : [] };
   });
 }
 function packVerdicts() {
@@ -103,7 +118,10 @@ function packVerdicts() {
     ids = ids.slice(ids.length - MAX_VERDICTS);
   }
   var out = {};
-  ids.forEach(function(id) { out[id] = verdicts[id].affect + (verdicts[id].inflammatory ? '1' : '0'); });
+  ids.forEach(function(id) {
+    var v = verdicts[id];
+    out[id] = { a: v.affect, f: v.inflammatory ? 1 : 0, r: v.reason, t: v.about };
+  });
   return out;
 }
 
@@ -127,7 +145,8 @@ function flush() {
     }
     scorerError = '';
     res.verdicts.forEach(function(v) {
-      verdicts[v.id] = { affect: v.affect, inflammatory: v.inflammatory === true };
+      verdicts[v.id] = { affect: v.affect, inflammatory: v.inflammatory === true,
+                         reason: v.reason || '', about: Array.isArray(v.about) ? v.about : [] };
     });
     batch.forEach(function(p) {
       delete waiting[p.id];
@@ -137,7 +156,7 @@ function flush() {
     runCALM();
   };
   try {
-    chrome.runtime.sendMessage({ type: 'score', posts: batch }, function(res) {
+    chrome.runtime.sendMessage({ type: 'score', posts: batch, topics: settings.topics || [] }, function(res) {
       done(chrome.runtime.lastError ? { ok: false, error: chrome.runtime.lastError.message } : res);
     });
   } catch (e) {
@@ -216,7 +235,7 @@ function countPost(itemId, verdict) {
     c.ids[itemId] = 1;
     c.n += 1;
     if (verdict.affect in c.counts) c.counts[verdict.affect] += 1;
-    if (verdict.inflammatory) c.flagged += 1;
+    if (verdict.inflammatory || verdict.about.length) c.flagged += 1;
     changed = true;
   });
   return changed;
@@ -235,6 +254,7 @@ function saveCounters() {
     data[KEYS.active] = activeId;
     data[KEYS.writer] = writerId;
     data[KEYS.verdicts] = packVerdicts();
+    data[KEYS.verdictsTopics] = topicsKey();
     chrome.storage.local.set(data, function() { void chrome.runtime.lastError; });
   } catch (e) {}
 }
@@ -332,9 +352,12 @@ function addStyles() {
     "[data-calm-affect='NEU']{border:thick solid gray !important}" +
     "[data-calm-affect='LAP']{border:thick solid green !important}" +
     "[data-calm-affect='HAP']{border:thick solid yellow !important}" +
-    "[data-calm-flag]{position:relative}" +
-    "[data-calm-flag]::after{content:'inflammatory';position:absolute;top:0;right:0;z-index:2;" +
-      "background:#d00;color:#fff;font:bold 12px/18px arial,sans-serif;padding:0 7px;pointer-events:none}";
+    // why: one line in the post's top right corner saying what decided it
+    "[data-calm-why]{position:relative}" +
+    "[data-calm-why]::after{content:attr(data-calm-why);position:absolute;top:0;right:0;z-index:2;" +
+      "max-width:70%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;" +
+      "background:rgba(0,0,0,.72);color:#fff;font:12px/18px arial,sans-serif;padding:0 7px;pointer-events:none}" +
+    "[data-calm-flag]::after{background:#d00;font-weight:bold}";
   (document.head || document.documentElement).appendChild(style);
 }
 
@@ -343,11 +366,28 @@ function setMark(item, name, value) {
   if (value) item.dataset[name] = value; else delete item.dataset[name];
 }
 
+var TONE = { HAN: 'angry', LAN: 'sad', NEU: 'neutral', LAP: 'calm', HAP: 'excited' };
+
+// What the extension does with a post, and the line that says why.
+function decide(item, verdict) {
+  var handle = Site.handle(item);
+  var trusted = handle && (settings.trusted || []).indexOf(handle) !== -1;
+  var flagged = verdict.inflammatory || verdict.about.length > 0;
+  var parts = [];
+  if (trusted) parts.push('Trusted @' + handle);
+  if (verdict.about.length) parts.push(verdict.about.join(', '));
+  if (verdict.inflammatory) parts.push('Inflammatory');
+  if (!flagged) parts.push(TONE[verdict.affect] || '');
+  var why = parts.join(' · ') + (verdict.reason ? ': ' + verdict.reason : '');
+  return { flagged: flagged, hidden: flagged && !trusted, why: why };
+}
+
 function applyVerdict(item, verdict) {
-  var mark = verdict.inflammatory && settings.inflammatory !== 'show' ? settings.inflammatory : '';
-  setMark(item, 'calm', mark);
+  var d = decide(item, verdict);
+  setMark(item, 'calm', d.hidden && settings.inflammatory !== 'show' ? settings.inflammatory : '');
   setMark(item, 'calmAffect', settings.showColors ? verdict.affect : '');
-  setMark(item, 'calmFlag', settings.showColors && verdict.inflammatory ? '1' : '');
+  setMark(item, 'calmFlag', settings.showColors && d.flagged ? '1' : '');
+  setMark(item, 'calmWhy', settings.showColors ? d.why : '');
 }
 
 function refreshAllTweets() {
@@ -577,7 +617,7 @@ function renderChart() {
   ui.canvas.style.display = counter ? 'block' : 'none';
   ui.note.style.display = counter || scorerError ? 'block' : 'none';
   ui.note.textContent = scorerError ? 'Posts are not being scored: ' + scorerError
-                      : counter ? counter.flagged + ' of ' + counter.n + ' inflammatory' : '';
+                      : counter ? counter.flagged + ' of ' + counter.n + ' flagged' : '';
   ui.switcher.style.display = counters.length > 1 ? 'block' : 'none';
   ui.add.style.display = counters.length < MAX_COUNTERS ? 'block' : 'none';
   ui.add.textContent = counter ? 'Add' : 'Add affect distribution';
