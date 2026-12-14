@@ -29,7 +29,6 @@
 		03197D667183EAB443AC58A3 /* egt-75-4-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = BCD6CB99EAC5736B7D299DEA /* egt-75-4-2.caf */; };
 		0339E54ED9D9B39FEB759ADE /* gtr-81-1-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 58619692D5CBA13621D5D252 /* gtr-81-1-2.caf */; };
 		033E71BA767F09008E4D559C /* gtr-84-4-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 491DF60EFC79CFB8C86D12EC /* gtr-84-4-1.caf */; };
-		0367F6DB1685EDCC077FF9AA /* SevensArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7349623BEC6215FB8860B43E /* SevensArt.swift */; };
 		039C39ABF21BFC0A4B005955 /* egt-63-3-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 2D50830C897EA6EB1D981B57 /* egt-63-3-1.caf */; };
 		03D18D99FE584DD3ACCCAF12 /* snare-4b.caf in Resources */ = {isa = PBXBuildFile; fileRef = A006518CA4E8C85D38A366FB /* snare-4b.caf */; };
 		03FA2FC5E59AE078C5D3711A /* hs-chh-2-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 79A7EC0F4E57E6A8B1507D74 /* hs-chh-2-44.caf */; };
@@ -781,7 +780,6 @@
 		9B0F3ED8BAB7A47972D396B1 /* egt-42-4-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = EFFA8E3BB6E794213A7C32DA /* egt-42-4-2.caf */; };
 		9B9732BCA5D11C8E59BA2951 /* egt-75-1-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = EADDC8780FD249F26D0B169F /* egt-75-1-1.caf */; };
 		9BA0ED0E8A2264A661928DE5 /* syn-subMin-40.caf in Resources */ = {isa = PBXBuildFile; fileRef = E82258030E4E4252A1D8A00D /* syn-subMin-40.caf */; };
-		9BBA1BED9305CB48A6CF93E6 /* SevensFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 897118CF421A27561C57C146 /* SevensFigure.swift */; };
 		9BC0B6DD758A62669657917A /* syn-bleep-69-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = E6D057BCF705298FA73A5982 /* syn-bleep-69-0.caf */; };
 		9BEEAC768568E8C8D2DE14CC /* pno-73-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 7E10A90AA56320F48BEFDAA3 /* pno-73-2.caf */; };
 		9BF5946DD80B93E97D06CDDA /* BarlowCondensed-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ADF5B2CA1FF75C408D4E4C8F /* BarlowCondensed-Bold.ttf */; };
@@ -1139,6 +1137,7 @@
 		DD32667FB69DEEE19616AD64 /* gtr-42-2-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = EB1A9CAF9604271FB03D1B46 /* gtr-42-2-2.caf */; };
 		DD768D987BABBAAB931D0B23 /* hat-0c.caf in Resources */ = {isa = PBXBuildFile; fileRef = A8C41AC99871C08F93FB2F7D /* hat-0c.caf */; };
 		DD81798ECFB29DD5608E68BA /* gl-riser-90.caf in Resources */ = {isa = PBXBuildFile; fileRef = 431A5E0F332FBFA149CEC697 /* gl-riser-90.caf */; };
+		DD9DAFFAEF304393DB870456 /* Player+Hands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87F63607905B606D58A2AFC9 /* Player+Hands.swift */; };
 		DDB8125C1E068A26F24270E2 /* rl-kick.caf in Resources */ = {isa = PBXBuildFile; fileRef = C54C129DA0C02425DEDF6492 /* rl-kick.caf */; };
 		DDF3A3782B65D7E1D4FFEE25 /* hnk-95-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 6092C0D3045F59285D8DDFDD /* hnk-95-1.caf */; };
 		DE09FE01FD8F4E749047D7EA /* gl-chh-2.caf in Resources */ = {isa = PBXBuildFile; fileRef = 61BB30F9588ECECF438F3356 /* gl-chh-2.caf */; };
@@ -1274,6 +1273,7 @@
 		F497F5E2E6145FEF90F53949 /* syn-rhodes-72-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 2CEAE39B7938769798559BCD /* syn-rhodes-72-1.caf */; };
 		F5189E54D5578C3ACF749FE2 /* sl-ohh-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 351A92DED1F9BC926D2A3B04 /* sl-ohh-0.caf */; };
 		F51A7BA826C0B4A112DE03FF /* hs-stab-cm9-2-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = 39731CBFA4401FAA42A575D2 /* hs-stab-cm9-2-44.caf */; };
+		F525CF6D9AD8EEBD00E1CD95 /* HandsFigure.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B57B309D394772AE0C4A440 /* HandsFigure.swift */; };
 		F57889D0E8C0E48E9CFF7513 /* hnk-77-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 2D265701A1FBA21A33FF4A7E /* hnk-77-1.caf */; };
 		F5B3DBA9F8DD8F68A2889CDD /* rho-76-5.caf in Resources */ = {isa = PBXBuildFile; fileRef = 662E944B3386BB26F8A28CB3 /* rho-76-5.caf */; };
 		F5DE2622D74EAEA463703978 /* syn-bleep-57-0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 001E9A354C574090321A0EF2 /* syn-bleep-57-0.caf */; };
@@ -1927,7 +1927,6 @@
 		70FD61055D99E1387AF7A1C4 /* egt-37-1-1.caf */ = {isa = PBXFileReference; path = "egt-37-1-1.caf"; sourceTree = "<group>"; };
 		712DFC6C79369760B06364CA /* gl-chh-0-44.caf */ = {isa = PBXFileReference; path = "gl-chh-0-44.caf"; sourceTree = "<group>"; };
 		714282523155F58EE53FC966 /* tomHi-0a.caf */ = {isa = PBXFileReference; path = "tomHi-0a.caf"; sourceTree = "<group>"; };
-		7349623BEC6215FB8860B43E /* SevensArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SevensArt.swift; sourceTree = "<group>"; };
 		7355B71EDB67277B67C5C0A0 /* hs-tom-53-l-44.caf */ = {isa = PBXFileReference; path = "hs-tom-53-l-44.caf"; sourceTree = "<group>"; };
 		73A863823ADE5BEACDFDA0DF /* hs-ir-room-44.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "hs-ir-room-44.wav"; sourceTree = "<group>"; };
 		73AF38C6B2C454E843EFE093 /* il-ohh-1-44.caf */ = {isa = PBXFileReference; path = "il-ohh-1-44.caf"; sourceTree = "<group>"; };
@@ -1965,6 +1964,7 @@
 		7AC018EDA7FE2AE84BBA8832 /* il-tom-47-44.caf */ = {isa = PBXFileReference; path = "il-tom-47-44.caf"; sourceTree = "<group>"; };
 		7AD30C190C8C863E4AC00B52 /* hs-tom-50-r-44.caf */ = {isa = PBXFileReference; path = "hs-tom-50-r-44.caf"; sourceTree = "<group>"; };
 		7AF37E0B988032E29EE4BAA7 /* launch-deep-land.caf */ = {isa = PBXFileReference; path = "launch-deep-land.caf"; sourceTree = "<group>"; };
+		7B57B309D394772AE0C4A440 /* HandsFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandsFigure.swift; sourceTree = "<group>"; };
 		7BED018CA0039D82B8474514 /* hnk-73-2.caf */ = {isa = PBXFileReference; path = "hnk-73-2.caf"; sourceTree = "<group>"; };
 		7C1B4819EF2ABFE1A80DCB7A /* gmute-59-1.caf */ = {isa = PBXFileReference; path = "gmute-59-1.caf"; sourceTree = "<group>"; };
 		7C59336963C723C6C0AFE754 /* rho-50-1.caf */ = {isa = PBXFileReference; path = "rho-50-1.caf"; sourceTree = "<group>"; };
@@ -2027,6 +2027,7 @@
 		8768B99279B37C3F5EB03E94 /* Player+Stage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Player+Stage.swift"; sourceTree = "<group>"; };
 		87996826354339C6F42C9BC9 /* call-d-flat.caf */ = {isa = PBXFileReference; path = "call-d-flat.caf"; sourceTree = "<group>"; };
 		87B0B75082CE76ACC9C8EDFD /* charting.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = charting.json; sourceTree = "<group>"; };
+		87F63607905B606D58A2AFC9 /* Player+Hands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Player+Hands.swift"; sourceTree = "<group>"; };
 		8807D8D235A7BAB56FD864EE /* gtr-45-3-1.caf */ = {isa = PBXFileReference; path = "gtr-45-3-1.caf"; sourceTree = "<group>"; };
 		882BACEE7124599007655E9E /* gtr-40-4-1.caf */ = {isa = PBXFileReference; path = "gtr-40-4-1.caf"; sourceTree = "<group>"; };
 		883BAE58CEF7AAB5BD4A1E6F /* egt-51-4-1.caf */ = {isa = PBXFileReference; path = "egt-51-4-1.caf"; sourceTree = "<group>"; };
@@ -2037,7 +2038,6 @@
 		88E246D0A01FC4FAEEF9B511 /* lesson-W11.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "lesson-W11.json"; sourceTree = "<group>"; };
 		896245CF136EF9FC350872DF /* pno-61-1.caf */ = {isa = PBXFileReference; path = "pno-61-1.caf"; sourceTree = "<group>"; };
 		8969E7BBB4334DE98C2D334E /* egt-81-2-1.caf */ = {isa = PBXFileReference; path = "egt-81-2-1.caf"; sourceTree = "<group>"; };
-		897118CF421A27561C57C146 /* SevensFigure.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SevensFigure.swift; sourceTree = "<group>"; };
 		899522154501A53E5A0A23ED /* kick-0b.caf */ = {isa = PBXFileReference; path = "kick-0b.caf"; sourceTree = "<group>"; };
 		89DF54EACEFEA14AA31CEED3 /* hnk-49-1.caf */ = {isa = PBXFileReference; path = "hnk-49-1.caf"; sourceTree = "<group>"; };
 		89E022E6ED2914047FD3BEB6 /* Quiz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quiz.swift; sourceTree = "<group>"; };
@@ -2668,6 +2668,7 @@
 				D744E456334ADBFB1EF95CFF /* DemoStage.swift */,
 				19C8E3F8724515161BE15A34 /* FlexTempo.swift */,
 				95266CDA65842D3E66082B15 /* Hands.swift */,
+				7B57B309D394772AE0C4A440 /* HandsFigure.swift */,
 				59E1DCADAD8A23A845533667 /* KeyboardStrip.swift */,
 				91257F9D96728FF260A3963D /* Lesson.swift */,
 				BED6A91A585ADF7EE8437305 /* LessonEngine.swift */,
@@ -2682,6 +2683,7 @@
 				C3FB562E3BA12A856DE52E69 /* Player+Chart.swift */,
 				4873BBD370F0C9C3DA056E28 /* Player+Debug.swift */,
 				94E718028169AB0E6A5A3A5C /* Player+Demo.swift */,
+				87F63607905B606D58A2AFC9 /* Player+Hands.swift */,
 				3001D0220D1F8233086DC904 /* Player+Improv.swift */,
 				E04A276A42B1E9294F4C6F58 /* Player+Reading.swift */,
 				38F158DEBB22A7C63C2FE1D1 /* Player+Staff.swift */,
@@ -2689,8 +2691,6 @@
 				1E688F3DB80FE7423AD0F42E /* PressQueue.swift */,
 				8731A77EBBA5D45D26746A64 /* RunPanel.swift */,
 				9FD76FC85143E7B856B62CFB /* Scorer.swift */,
-				7349623BEC6215FB8860B43E /* SevensArt.swift */,
-				897118CF421A27561C57C146 /* SevensFigure.swift */,
 				5BB40895F7099BCADF8B5961 /* StepPanel.swift */,
 				B42DB05F4A9C941A2B29B0AB /* TempoKnob.swift */,
 				4FCC9F84A48C9E68B3D3C79A /* ThemeCard.swift */,
@@ -5488,6 +5488,7 @@
 				452CC9F7227747C7B543C1A7 /* GameScreen.swift in Sources */,
 				3DF15C3854E1A7897596AF2E /* GuitarAmp.swift in Sources */,
 				0464B233C5EEC8EA3C8F91F1 /* Hands.swift in Sources */,
+				F525CF6D9AD8EEBD00E1CD95 /* HandsFigure.swift in Sources */,
 				C3FFEC6D5ED7F94121E2EF3C /* Improv.swift in Sources */,
 				56544220E5BD84CE459C0826 /* ImprovClient.swift in Sources */,
 				35C4AF3E7BDB9D2EACBFCFD5 /* ImprovSheet.swift in Sources */,
@@ -5524,6 +5525,7 @@
 				9903EFFC609ABE0E35DF74A5 /* Player+Chart.swift in Sources */,
 				6D564459CA1933A37EAE0A73 /* Player+Debug.swift in Sources */,
 				D7741F391D5613838A87B5F2 /* Player+Demo.swift in Sources */,
+				DD9DAFFAEF304393DB870456 /* Player+Hands.swift in Sources */,
 				35C4295A0F65BFC09288993A /* Player+Improv.swift in Sources */,
 				4C267FEBAA091181AD80D929 /* Player+Reading.swift in Sources */,
 				F88862E195DDBC4D774B9B97 /* Player+Staff.swift in Sources */,
@@ -5542,8 +5544,6 @@
 				A5F8F95DEE4E1638E6782C63 /* RunPanel.swift in Sources */,
 				FFE4FACB9C84B2751904076C /* Scorer.swift in Sources */,
 				9C43AE770B30A8B597E6DBBA /* SettingsScreen.swift in Sources */,
-				0367F6DB1685EDCC077FF9AA /* SevensArt.swift in Sources */,
-				9BBA1BED9305CB48A6CF93E6 /* SevensFigure.swift in Sources */,
 				42B3585DA112257A25A7C434 /* Song.swift in Sources */,
 				21DC711F0B513A9D5A678725 /* SongCover.swift in Sources */,
 				C97E258C42BC9B122E88233D /* StageJam.swift in Sources */,

@@ -8,7 +8,8 @@ import SwiftUI
 /// - `keys`: one keyboard a group of the card's `keys`, side by side: the left hand's chord
 ///   beside the right hand's scale, the one key that differs lit in each (2026-12-10, the C
 ///   module: major chords under a minor melody, said out loud).
-/// - `sevens`: both hands over one keyboard, playing C7, F7 and G7 a bar each (`SevensFigure`).
+/// - `find`: Find it, the hands over one keyboard on the card's own pattern, shape by shape,
+///   waiting for each (`HandsFigure`; it replaced lesson 2's own 7-chord drawings, 2026-12-13).
 /// Built 2026-12-08 for "Blues Chord Progressions: Slow Burn" (Bart: "an illustration /
 /// explanation ... animated cards ... that explains the structure of blues, and then the
 /// specific chords in this song").
@@ -16,13 +17,18 @@ struct CardFigure: View {
     let kind: String
     let state: LessonState
     var compact = false
+    @Environment(\.lessonControls) private var controls
 
     var body: some View {
         switch kind {
         case "form": FormFigure(state: state, compact: compact)
         case "chords": ChordsFigure(state: state, compact: compact)
         case "keys": KeysFigure(state: state, compact: compact)
-        case "sevens": SevensFigure(state: state, compact: compact)
+        case "find":
+            if let walk = state.chart.hands {
+                HandsFigure(walk: walk, held: state.pressedNotes, compact: compact, done: controls.continueCard)
+                    .id(walk.id)
+            }
         default: EmptyView()
         }
     }

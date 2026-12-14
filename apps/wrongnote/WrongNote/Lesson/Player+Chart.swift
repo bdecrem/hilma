@@ -25,6 +25,7 @@ extension Player {
         chart.beat = max(0, min(Double(game.ticksPerBar) / Double(tpb), tick / Double(tpb) - Double(bar * tpBar / tpb)))
 
         if game.part == .chords {
+            chart.hands = songHands(game, notes: notes, start: start, end: end)
             for b in start..<end {
                 let mine = notes.filter { $0.note.t / tpBar == b }
                 bars[b - start].onsets = mine.map { Double($0.note.t - b * tpBar) / Double(tpb) }
@@ -72,6 +73,7 @@ extension Player {
 
         var chart = PlayChart()
         chart.figure = step.kind == .card ? nil : step.figure
+        chart.hands = handWalk(step)
         let expected = chartExpected
         chart.bars = form.enumerated().map { i, f in
             PlayChart.Bar(chord: f.chord,

@@ -120,14 +120,21 @@ def play(code, sid, pattern, tempo, band, hand=None, sevens=True, **more):
 
 def card(code, sid, groups):
     t = TEXT[code]['steps'][sid]
-    if groups is None:
-        # The 7 chords: the app's own picture of both hands (SevensFigure), which waits for each
-        # bar's chord to be played, so no band plays behind it.
-        return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'sevens', 'tempo': 84, 'band': [],
-                'card': t['card'], 'coach': t['coach']}
     return {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'keys', 'tempo': 84, 'band': ['drums', 'bass'],
             'keys': [{'title': c, 'line': t['captions'][c], 'notes': notes, 'fingers': fingers, 'mark': mark} for c, notes, fingers, mark in groups],
             'card': t['card'], 'coach': t['coach']}
+
+def find(code, sid, pattern, hand=None, sevens=False, cycle=None):
+    """Find it: a card that walks the pattern's shapes, waiting for each (HandsFigure), no band.
+    A pattern with a cycle is walked once through (a run up and back, a chord's moves); without,
+    bar by bar through the form."""
+    t = TEXT[code]['steps'][sid]
+    e = {'id': sid, 'kind': 'card', 'title': t['title'], 'figure': 'find', 'tempo': 84, 'band': []}
+    if hand: e['hand'] = hand
+    if sevens: e['form'] = FORM7; e['chords'] = CHORDS7
+    if cycle: e['cycle'] = cycle
+    e.update(pattern=pattern, card=t['card'], coach=t['coach'])
+    return e
 
 def rows(code, steps, glyphs):
     return [{'title': l['title'], 'skill': l['skill'], 'goal': l['goal'], 'steps': st, 'theme': {'glyph': g, **l['theme']}}
@@ -141,19 +148,19 @@ def bluesy(out):
     """Lesson 2: the 7 chords with both hands. Part 1 is the picture alone, step by step with no
     band, a part of its own so it can be played again (Bart, 2026-12-13); part 2 holds them with
     the band, the picture over the bars; part 3 takes turns."""
-    speed = play('W2', 'bounce-speed', split([1], [2, 4]), 60, None, hand='both')
+    speed = play('W2', 'bounce-speed', split([1], [2, 4]), 60, None, hand='both', figure='hands')
     speed.update(kind='ramp', ramp={'from': 60, 'to': 84, 'by': 12}, coach={**RAMP, **TEXT['W2']['steps']['bounce-speed']['coach']})
     for k in ('tempo', 'gate', 'band'): speed.pop(k)
     # Part 2 steps up: clean at 60, then 70, then 80 (Bart, 2026-12-13: "you need to get to 80 to
     # complete that part, not 60 ... you beat 60, then 70, then 80").
-    held = play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both', figure='sevens')
+    held = play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both', figure='hands')
     held.update(kind='ramp', ramp={'from': 60, 'to': 80, 'by': 10, 'through': True},
                 coach={**{k: v.replace('Up 12', 'Up 10') for k, v in RAMP.items()}, **TEXT['W2']['steps']['sevens']['coach']})
     for k in ('tempo', 'gate'): held.pop(k)
     out['steps'] = [
-        card('W2', 'seventh', None),
+        find('W2', 'seventh', split([1], [1]), hand='both', sevens=True),
         held,
-        play('W2', 'bounce', split([1], [2, 4]), 60, ['drums', 'bass'], hand='both'),
+        play('W2', 'bounce', split([1], [2, 4]), 60, ['drums', 'bass'], hand='both', figure='hands'),
         speed,
     ]
     out['lessons'] = rows('W2', [['seventh'], ['sevens'], ['bounce', 'bounce-speed']], ['bars:1', 'bars:1', 'bars:24'])

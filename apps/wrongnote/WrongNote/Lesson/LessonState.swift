@@ -46,9 +46,9 @@ struct LessonState {
     /// The card's picture (`Lesson.Step.figure`), and for "chords" each chord of the form once,
     /// in the order the form meets them, with its keys and fingers.
     var cardFigure: String? = nil
-    /// A card the player plays through at their own pace (the "sevens" picture waits for each
-    /// chord): no band, so the bars under it and the keyboard below, which it draws itself, go.
-    var cardWaits: Bool { card != nil && cardFigure == "sevens" && complete == nil }
+    /// A card the player plays through at their own pace (Find it waits for each shape): no
+    /// band, so the bars under it and the keyboard below, which it draws itself, go.
+    var cardWaits: Bool { card != nil && cardFigure == "find" && complete == nil }
     var cardChords: [CardChord] = []
     /// For "keys": the card's keyboards (`Lesson.Step.keys`).
     var cardKeys: [Lesson.KeyGroup] = []

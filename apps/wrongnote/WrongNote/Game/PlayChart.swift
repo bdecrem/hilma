@@ -63,8 +63,11 @@ struct PlayChart: Equatable {
     /// the keyboard under the chart can reach both hands (`LessonState.Run.keyboard(span:)`).
     var span: ClosedRange<Int>? = nil
     /// A picture drawn over the chart while the step plays (`Lesson.Step.figure` on a play step:
-    /// "sevens", both hands on the bar's chord).
+    /// "hands", the hands on the shape being played).
     var figure: String? = nil
+    /// The shapes the hands play (`HandsFigure`): a Find it card's walk, the hands over the bars
+    /// of a step with figure `hands`, a song's chord part when its shapes fit the hands.
+    var hands: HandWalk? = nil
 
     static let barsPerRow = 4
 

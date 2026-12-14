@@ -44,7 +44,7 @@ chart widens to reach the left hand's low roots (F2, G2).
 |---|---|---|
 | Warm-up (W0) | Takt's scales S1: up and down, the left hand, the blues scale | plays |
 | 1 12-bar in C (W1) | Takt's Tutwiler lessons 1 to 3 and the triads song | plays |
-| 2 Make it bluesy (W2) | three parts since 2026-12-13. Part 1, Find the 7 chords, is one card and nothing else, so it can be played again from the lesson's page (Bart: "once i did it once i could not get it again - it should be a separate step in the UI that i can repeat"): a picture of both hands over a keyboard that waits, shows the bar's chord, the player plays it (keys go green, a wrong key red), lets go, and the hands slide to the next, through all twelve bars; no band; after the twelfth (or Continue) the part is complete (`LessonEngine.continueCard` ends a lesson whose last step is a card). `SevensFigure`, card figure `sevens`; the drawings in `SevensArt.swift` come from the design Bart pointed at; try it with `-TestChords "48+64+67+70,41+63+65+69" [-TestChordHold 1]`. Part 2, Play with the band: C7 F7 G7 split between the hands (left pinky on the root, right 1 2 4), held, clean at 60, then 70, then 80 (a ramp with `through`: the top tempo is played clean too; Bart: "you need to get to 80 to complete that part, not 60 ... you beat 60, then 70, then 80"), with the same picture above the twelve bars following the band (`figure: "sevens"` on a play step, `PlayChart.figure`, `SevensFigure(follows: true)`; the next bar's keys get their blue marks on beat 4). Part 3: root on the 1 and chord on the 2 and 4 up to 84. Song `song-tutwiler-sevens` (`tutwiler.py --sevens`), after part 3 | plays |
+| 2 Make it bluesy (W2) | three parts since 2026-12-13. Part 1, Find the 7 chords, is one card and nothing else, so it can be played again from the lesson's page (Bart: "once i did it once i could not get it again - it should be a separate step in the UI that i can repeat"): a picture of both hands over a keyboard that waits, shows the bar's chord, the player plays it (keys go green, a wrong key red), lets go, and the hands slide to the next, through all twelve bars; no band; after the twelfth (or Continue) the part is complete (`LessonEngine.continueCard` ends a lesson whose last step is a card). card figure `find` (`HandsFigure`, below; the 7-chord-only drawings `SevensFigure` / `SevensArt` it started as were retired 2026-12-13 once the general hand drew them as well); try it with `-TestChords "48+64+67+70,41+63+65+69" [-TestChordHold 1]`. Part 2, Play with the band: C7 F7 G7 split between the hands (left pinky on the root, right 1 2 4), held, clean at 60, then 70, then 80 (a ramp with `through`: the top tempo is played clean too; Bart: "you need to get to 80 to complete that part, not 60 ... you beat 60, then 70, then 80"), with the same picture above the twelve bars following the band (`figure: "hands"` on a play step; the next bar's keys get their blue marks on beat 4). Part 3: root on the 1 and chord on the 2 and 4 up to 84. Song `song-tutwiler-sevens` (`tutwiler.py --sevens`), after part 3 | plays |
 | 3 Right hand melody (W4) | Takt's five notes, the blue note, the jam and the melody song; then the left hand's two notes (root and seventh, pinky and thumb) and both hands at once | plays |
 | 4 Boogie left hand (W3) | pinky and thumb only: the rock (5th, 6th), swung at 60, then the walk up to the 7th at 72 and 84; song `song-tutwiler-boogie` (`tutwiler.py --boogie --wrongnote`: low roots, thumb on top) | plays |
 | 5 Licks, 6 Turnarounds and endings, 7-8 The routine in F | nothing written | not written, shown as such |
@@ -55,6 +55,31 @@ Lesson 3 is file W4 and lesson 4 is file W3: the order changed on 2026-12-13 and
 their names so nobody's record moved.
 
 Any new lesson text goes through an Opus agent (the EXPLAINING rule) and the `takt-chart` skill.
+
+## The hands picture: Find it, and hands over the bars (2026-12-13)
+
+Bart: "the hand with animations panels + showing the finger positions above the 12 bars - much
+much better than what we did before, so update the app throughout to reflect this".
+`HandsFigure.swift` draws any shape the lessons teach: one hand or both, chords, two-note shapes,
+single notes. `HandPose` poses `PianoHand` so each used fingertip lands on its key (the hand rises
+when a thumb or pinky is on a black key, the fingers lean the rest of the way, the ones between
+follow) and slides between shapes. Two ways a lesson asks for it, both in `path.py`:
+
+- **Find it**: `find(code, id, pattern, hand=…, sevens=…, cycle=…)`, a card with figure `find`
+  and its own pattern, alone in its part so it can be played again from the lesson's page. No
+  band. It waits for each shape (`HandWalk.played`: every key of the shape held in any octave,
+  nothing else, the shape's lowest key lowest), ticks a square, marks the next shape, and moves on
+  when the hands lift; after the last the part is complete. Without `cycle` the pattern is walked
+  bar by bar through the form; with one, once through (a run up and back, `cycle: 12` with notes
+  only in some bars for one bar of each chord). Try it with `-TestChords` (a group of one key is a
+  single note).
+- **Hands over the bars**: `figure='hands'` on a play or ramp step with chords (not on melody or
+  scale steps: the strip and the keyboard already carry the fingers there). `PlayChart.hands`
+  carries the walk (`Player+Hands.swift`); the picture follows the transport a beat at a time.
+
+A song's chord part gets the same hands over its bars on the play screen when every shape in the
+bars on screen fits a hand (`Player.songHands`: a finger on every key, an octave at most a hand,
+fingers in order); otherwise the chart is drawn alone.
 
 ## Cut from Takt, and what is only hidden
 

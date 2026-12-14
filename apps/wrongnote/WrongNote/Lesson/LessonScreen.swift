@@ -127,10 +127,10 @@ struct WideLessonLayout: View {
                         } else {
                             // Wrong Note: the chord chart, and under it the melody's strip
                             // when the step is the right hand's.
-                            if state.chart.figure == "sevens" {
-                                // The hands on the bar's chord, over the twelve bars.
+                            if let walk = state.chart.hands, state.chart.figure == "hands" {
+                                // The hands on the shape being played, over the twelve bars.
                                 VStack(spacing: 14) {
-                                    SevensFigure(state: state, follows: true)
+                                    HandsFigure(walk: walk, held: state.pressedNotes, now: Double(state.bar * 4 + state.beat))
                                         .frame(maxWidth: 440)
                                     ChartView(chart: state.chart)
                                 }

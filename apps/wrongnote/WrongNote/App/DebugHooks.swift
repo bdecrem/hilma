@@ -277,7 +277,8 @@ enum DebugHooks {
 
     /// `-TestChords "48+64+67+70,41+63+65+69" [-TestKeysAt 4]`: presses each group of keys
     /// together, held 0.4 s, 0.8 s apart, starting that many seconds after launch (a card that
-    /// waits for a chord, `SevensFigure`). `-TestChordHold 1` keeps the last group down.
+    /// waits for a shape, `HandsFigure`; a group of one key is a single note). `-TestChordHold 1`
+    /// keeps the last group down.
     static func chordsIfRequested(_ player: Player) {
         let d = UserDefaults.standard
         guard let list = d.string(forKey: "TestChords") else { return }

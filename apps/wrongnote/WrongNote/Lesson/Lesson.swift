@@ -306,11 +306,14 @@ struct Lesson: Decodable {
             switch step.kind {
             case .card:
                 need(step.card != nil, "card text")
-                need(step.figure == nil || ["form", "chords", "keys", "sevens"].contains(step.figure!), "a picture the app can draw (form, chords, keys, sevens)")
+                need(step.figure == nil || ["form", "chords", "keys", "find"].contains(step.figure!), "a picture the app can draw (form, chords, keys, find)")
+                need(step.figure != "find" || (step.pattern ?? []).contains { $0.finger != nil } && step.pattern!.allSatisfy { $0.finger != nil },
+                     "its shapes (pattern), a finger on every note")
                 need(step.figure != "keys" || !(step.keys ?? []).isEmpty && step.keys!.allSatisfy { !$0.notes.isEmpty && ($0.fingers ?? $0.notes).count == $0.notes.count },
                      "its keyboards (keys), a finger a note where fingers are given")
                 continue
             case .play:
+                need(step.figure == nil || step.figure == "hands", "a picture over the bars the app can draw (hands)")
                 need(step.tempo != nil && step.gate != nil, "tempo and gate")
                 need(c.clean != nil && c.again != nil && c.slow != nil && c.passed != nil, "clean, again, slow and passed lines")
                 need(step.maxAttempts == nil || c.tomorrow != nil, "a tomorrow line with maxAttempts")
@@ -325,6 +328,7 @@ struct Lesson: Decodable {
             case .ramp:
                 guard let r = step.ramp else { fatalError("lesson \(code) step \(step.id): a ramp step needs ramp") }
                 need(r.by > 0 && r.to > r.from, "a rising ramp")
+                need(step.figure == nil || step.figure == "hands", "a picture over the bars the app can draw (hands)")
                 need(c.clean != nil && c.again != nil && c.slow != nil && c.unlock != nil && c.passed != nil,
                      "clean, again, slow, unlock and passed lines")
             case .payoff:

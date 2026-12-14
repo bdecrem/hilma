@@ -106,9 +106,124 @@
    "id": "seventh",
    "kind": "card",
    "title": "Find the 7 chords",
-   "figure": "sevens",
+   "figure": "find",
    "tempo": 84,
    "band": [],
+   "hand": "both",
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
+   ],
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "pattern": [
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 48,
+     "finger": 5,
+     "hand": "left"
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 64,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 67,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "C7",
+     "note": 70,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 41,
+     "finger": 5,
+     "hand": "left"
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 63,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 69,
+     "finger": 4,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 43,
+     "finger": 5,
+     "hand": "left"
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 62,
+     "finger": 1,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 65,
+     "finger": 2,
+     "hand": "right"
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 71,
+     "finger": 4,
+     "hand": "right"
+    }
+   ],
    "card": "Play the lit keys. Let go, and it moves on.",
    "coach": {
     "intro": "One key left, three keys right."
@@ -152,7 +267,7 @@
      "root": 7
     }
    },
-   "figure": "sevens",
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -298,6 +413,7 @@
      "root": 7
     }
    },
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -493,6 +609,7 @@
      "root": 7
     }
    },
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,

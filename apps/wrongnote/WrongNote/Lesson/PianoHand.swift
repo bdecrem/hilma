@@ -13,62 +13,67 @@ struct PianoHand: View {
 
     var body: some View {
         Canvas { ctx, _ in
-            let w: CGFloat = heavy ? 3.4 : 2
-            let mir: (CGPoint) -> CGPoint = { right ? $0 : CGPoint(x: 240 - $0.x, y: $0.y) }
-            let M: ([CGPoint]) -> [CGPoint] = { $0.map(mir) }
-            let on = Set((1...5).filter { tone($0) == .on })
-            let next = (1...5).first { tone($0) == .cue }
-
-            let outline = M(Self.outline(tucked: tuck))
-            var hand = Self.curve(outline)
-            hand.closeSubpath()
-            ctx.fill(hand, with: .color(Palette.ground))
-
-            // Fills under the line, kept inside the hand.
-            ctx.drawLayer { layer in
-                layer.clip(to: hand)
-                for f in 1...5 where !(f == 1 && tuck) {
-                    let shape = Self.curve(M(Self.fingerShape(finger(f), from: f == 1 ? 0.4 : 0)), closed: true)
-                    if on.contains(f) {
-                        layer.fill(shape, with: .color(Palette.signal))
-                    } else if next == f {
-                        layer.fill(shape, with: .color(Palette.cue.opacity(0.16)))
-                    }
-                }
-            }
-
-            ctx.stroke(Self.curve(outline), with: .color(Palette.text),
-                       style: StrokeStyle(lineWidth: w, lineCap: .round, lineJoin: .round))
-
-            // A blue line round the next finger, where it leaves the hand too.
-            if let next, !(next == 1 && tuck) {
-                let shape = Self.fingerShape(finger(next), from: next == 1 ? 0.4 : 0.06).dropLast()
-                ctx.stroke(Self.curve(M(Array(shape))), with: .color(Palette.cue),
-                           style: StrokeStyle(lineWidth: w * 1.15, lineCap: .round, lineJoin: .round))
-            }
-
-            // The tucked thumb: dashed, under the palm.
-            if tuck {
-                let color = on.contains(1) ? Palette.signal : next == 1 ? Palette.cue : Palette.muted
-                let ghost = Self.fingerShape(Self.thumb(Self.thumbTuck), from: 0.3).dropLast()
-                ctx.stroke(Self.curve(M(Array(ghost))), with: .color(color),
-                           style: StrokeStyle(lineWidth: w * 0.9, lineCap: .round, dash: heavy ? [5, 4] : [4, 3.5]))
-            }
-
-            // Numbers, upright, on each finger.
-            for f in 1...5 {
-                let at = mir(Self.sides(finger(f)).axis(f == 1 ? (tuck ? 0.66 : 0.58) : 0.42))
-                let color = on.contains(f) ? (f == 1 && tuck ? Palette.signal : Palette.ground) : next == f ? Palette.cue : Palette.muted
-                ctx.draw(Text("\(f)").font(.custom("BarlowCondensed-Bold", fixedSize: heavy ? 21 : 16)).foregroundColor(color),
-                         at: at, anchor: .center)
+            Self.draw(ctx, tone: tone, tuck: tuck, right: right, heavy: heavy) { f in
+                f == 1 ? Self.thumb(tuck ? Self.thumbTuck : Self.thumbRest) : Self.fingers[f]!
             }
         }
         .frame(width: 240, height: 200)
         .clipped()
     }
 
-    private func finger(_ f: Int) -> Finger {
-        f == 1 ? Self.thumb(tuck ? Self.thumbTuck : Self.thumbRest) : Self.fingers[f]!
+    /// The hand in its 240 × 200 box, into a context already moved and scaled to it. `finger`
+    /// gives each finger as drawn: the rest pose, or one leaning to its keys (`HandPose`).
+    static func draw(_ ctx: GraphicsContext, tone: (Int) -> HandTone, tuck: Bool, right: Bool, heavy: Bool,
+                     numbers: CGFloat? = nil, finger: (Int) -> Finger) {
+        let w: CGFloat = heavy ? 3.4 : 2
+        let mir: (CGPoint) -> CGPoint = { right ? $0 : CGPoint(x: 240 - $0.x, y: $0.y) }
+        let M: ([CGPoint]) -> [CGPoint] = { $0.map(mir) }
+        let on = Set((1...5).filter { tone($0) == .on })
+        let next = (1...5).first { tone($0) == .cue }
+
+        let outline = M(Self.outline(tucked: tuck, finger: finger))
+        var hand = Self.curve(outline)
+        hand.closeSubpath()
+        ctx.fill(hand, with: .color(Palette.ground))
+
+        // Fills under the line, kept inside the hand.
+        ctx.drawLayer { layer in
+            layer.clip(to: hand)
+            for f in 1...5 where !(f == 1 && tuck) {
+                let shape = Self.curve(M(Self.fingerShape(finger(f), from: f == 1 ? 0.4 : 0)), closed: true)
+                if on.contains(f) {
+                    layer.fill(shape, with: .color(Palette.signal))
+                } else if next == f {
+                    layer.fill(shape, with: .color(Palette.cue.opacity(0.16)))
+                }
+            }
+        }
+
+        ctx.stroke(Self.curve(outline), with: .color(Palette.text),
+                   style: StrokeStyle(lineWidth: w, lineCap: .round, lineJoin: .round))
+
+        // A blue line round the next finger, where it leaves the hand too.
+        if let next, !(next == 1 && tuck) {
+            let shape = Self.fingerShape(finger(next), from: next == 1 ? 0.4 : 0.06).dropLast()
+            ctx.stroke(Self.curve(M(Array(shape))), with: .color(Palette.cue),
+                       style: StrokeStyle(lineWidth: w * 1.15, lineCap: .round, lineJoin: .round))
+        }
+
+        // The tucked thumb: dashed, under the palm.
+        if tuck {
+            let color = on.contains(1) ? Palette.signal : next == 1 ? Palette.cue : Palette.muted
+            let ghost = Self.fingerShape(Self.thumb(Self.thumbTuck), from: 0.3).dropLast()
+            ctx.stroke(Self.curve(M(Array(ghost))), with: .color(color),
+                       style: StrokeStyle(lineWidth: w * 0.9, lineCap: .round, dash: heavy ? [5, 4] : [4, 3.5]))
+        }
+
+        // Numbers, upright, on each finger.
+        for f in 1...5 {
+            let at = mir(Self.sides(finger(f)).axis(f == 1 ? (tuck ? 0.66 : 0.58) : 0.42))
+            let color = on.contains(f) ? (f == 1 && tuck ? Palette.signal : Palette.ground) : next == f ? Palette.cue : Palette.muted
+            ctx.draw(Text("\(f)").font(.custom("BarlowCondensed-Bold", fixedSize: numbers ?? (heavy ? 21 : 16))).foregroundColor(color),
+                     at: at, anchor: .center)
+        }
     }
 
     // MARK: - The drawing (hand.ts, point for point)
@@ -94,9 +99,12 @@ struct PianoHand: View {
     static let thumbPivot = CGPoint(x: 97, y: 170)
     static let thumbLength: CGFloat = 74
 
-    static func thumb(_ angle: CGFloat) -> Finger {
+    /// A finger at rest, the thumb out.
+    static func restFinger(_ f: Int) -> Finger { f == 1 ? thumb(thumbRest) : fingers[f]! }
+
+    static func thumb(_ angle: CGFloat, length: CGFloat = thumbLength) -> Finger {
         let a = angle * .pi / 180
-        let tip = thumbPivot + CGPoint(x: sin(a), y: -cos(a)) * thumbLength
+        let tip = thumbPivot + CGPoint(x: sin(a), y: -cos(a)) * length
         return Finger(base: thumbPivot, tip: tip, w: 13.5, t: 8.6, bow: angle < 0 ? -3 : 3)
     }
 
@@ -130,10 +138,10 @@ struct PianoHand: View {
     }
 
     /// The whole outline, from the wrist on the thumb side round to the wrist on the other.
-    static func outline(tucked: Bool) -> [CGPoint] {
+    static func outline(tucked: Bool, finger: (Int) -> Finger = restFinger) -> [CGPoint] {
         var pts = [CGPoint(x: 106, y: 212)]
         if !tucked {
-            let t = sides(thumb(thumbRest))
+            let t = sides(finger(1))
             // The thumb grows out of the fleshy base of the palm, low on the thumb side.
             pts.append(CGPoint(x: 90, y: 192))
             pts += t.left.dropFirst(2) + t.tip + t.right.prefix(3)
@@ -143,10 +151,10 @@ struct PianoHand: View {
         }
         let order = [2, 3, 4, 5]
         for (i, f) in order.enumerated() {
-            let s = sides(fingers[f]!)
+            let s = sides(finger(f))
             pts += s.left + s.tip + s.right
             if i < order.count - 1 {
-                let a = s.right.last!, b = sides(fingers[order[i + 1]]!).left[0]
+                let a = s.right.last!, b = sides(finger(order[i + 1])).left[0]
                 // The web between two fingers: a small round U.
                 let m = CGPoint(x: (a.x + b.x) / 2, y: max(a.y, b.y) + 3.5)
                 pts += [CGPoint(x: m.x - 1.8, y: m.y - 1.2), m, CGPoint(x: m.x + 1.8, y: m.y - 1.2)]

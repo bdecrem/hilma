@@ -416,6 +416,20 @@ LEVELING.md, and this file keeps the pointer.
   the same hands picture above the bars, following the band. A picture that taught the shape
   stays on screen for the first timed step.
 
+- **2026-12-13, Wrong Note, the hands picture everywhere a shape is taught.** Bart, after
+  playing lesson 2: "the new UI for EXPLAINING stuff and then doing exercises is AWESOME: the hand
+  with animations panels + showing the finger positions above the 12 bars - much much better than
+  what we did before, so update the app throughout to reflect this - and think like a product
+  owner." Axis: hand moves (how a new position is first met), not density. Wherever a lesson
+  introduces a shape, the first part is Find it: the hands over one keyboard, the shape lit with
+  its fingers, waiting for it to be played, no band and no clock; chords bar by bar through the
+  form, single notes key by key up and back; a part of its own, so it can be played again. The
+  timed steps that follow keep the same hands above the bars. A paragraph explainer card for a
+  shape goes. What moved: one general picture (`HandsFigure.swift`, `HandPose`, the `PianoHand`
+  posed so each used fingertip lands on its key), figure `find` on a card with its own pattern and
+  `hands` on a play or ramp step (`path.py`); lesson 2's own drawings (`SevensFigure`,
+  `SevensArt`) retired once the general hand drew C7, F7 and G7 as well.
+
 ## How to add a line
 
 Date and build, his words in quotes, which axis, the figure before and after, what moved (the

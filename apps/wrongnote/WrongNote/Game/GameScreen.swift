@@ -210,8 +210,16 @@ struct GameScreen: View {
                 } else {
                     if state.staff == nil {
                         // Wrong Note: the chart that never moves and the melody's strip under
-                        // it. No notes fall.
-                        ChartView(chart: state.chart, compact: compact)
+                        // it. No notes fall. Taking the chords, the hands on the shape over it
+                        // when the part's shapes fit them (`HandsFigure`).
+                        VStack(spacing: compact ? 8 : 14) {
+                            if state.part == .chords, let walk = state.chart.hands {
+                                HandsFigure(walk: walk, held: state.pressedNotes, compact: compact,
+                                            now: Double(state.chart.current ?? 0) * 4 + state.chart.beat)
+                                    .frame(maxWidth: compact ? .infinity : 440)
+                            }
+                            ChartView(chart: state.chart, compact: compact)
+                        }
                             .padding(.horizontal, compact ? 16 : 40)
                             .padding(.vertical, compact ? 8 : 18)
                             .frame(maxWidth: 1100)
