@@ -17,8 +17,13 @@ For Bart's own use. The original, untouched, is in `~/Documents/coding2025/calm_
   choice is Hide (the default), Dim (faded, full on hover) or Show.
 - **The model reads more than the post's text**: the post it quotes, the author, the descriptions of
   the pictures and the link card (`extract` in `extension/sites/*.js`).
-- **No colored borders on posts.** The distribution box is as before, with one line under the bar:
-  "9 of 120 inflammatory". The export has the same number.
+- **Colored borders show its work** (popup: Color post borders, on by default): every scored post
+  gets a border in its category's color, the colors of the bar, and an inflammatory one a red
+  "inflammatory" tag in its top right corner. A post with no border has not been scored yet.
+  Bart, 2026-12-14, after a first version without them: "i want to see its work in action. the
+  color boxes do that." Keep them.
+- The distribution box is as before, with one line under the bar: "9 of 120 inflammatory". The
+  export has the same number.
 - **Post text leaves the browser**: it goes to our server, and from there to Anthropic.
 - Chrome only (the background worker is Chrome's kind). Firefox support was dropped.
 

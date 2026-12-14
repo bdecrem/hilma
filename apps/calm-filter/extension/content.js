@@ -22,7 +22,9 @@ var KEYS = {
 };
 
 // inflammatory: what happens to a post written to make you angry: 'hide', 'dim' or 'show'.
-var settings = { inflammatory: 'hide', showChart: true };
+// showColors: every scored post gets a border in its category's color, and an inflammatory
+// one a red "inflammatory" tag in its corner.
+var settings = { inflammatory: 'hide', showColors: true, showChart: true };
 
 // Up to MAX_COUNTERS named counters. Every running counter counts every post the user sees,
 // wherever they browse; pausing a counter stops it adding more. The "active" counter is only
@@ -38,7 +40,7 @@ var activeId = null;
 var countersLoaded = false;
 var writerId = Math.random().toString(36).slice(2);   // tells this tab's own saves from another tab's
 
-chrome.storage.local.get(['inflammatory', 'showChart', KEYS.counters, KEYS.active, KEYS.verdicts], function(res) {
+chrome.storage.local.get(['inflammatory', 'showColors', 'showChart', KEYS.counters, KEYS.active, KEYS.verdicts], function(res) {
   Object.keys(settings).forEach(function(key) {
     if (res[key] !== undefined) settings[key] = res[key];
   });
@@ -323,15 +325,29 @@ function addStyles() {
   style.textContent =
     "[data-calm='hide']{display:none !important}" +
     "[data-calm='dim']{opacity:.28;transition:opacity .15s}" +
-    "[data-calm='dim']:hover{opacity:1}";
+    "[data-calm='dim']:hover{opacity:1}" +
+    // the same colors as the bar in the box
+    "[data-calm-affect='HAN']{border:thick solid red !important}" +
+    "[data-calm-affect='LAN']{border:thick solid blue !important}" +
+    "[data-calm-affect='NEU']{border:thick solid gray !important}" +
+    "[data-calm-affect='LAP']{border:thick solid green !important}" +
+    "[data-calm-affect='HAP']{border:thick solid yellow !important}" +
+    "[data-calm-flag]{position:relative}" +
+    "[data-calm-flag]::after{content:'inflammatory';position:absolute;top:0;right:0;z-index:2;" +
+      "background:#d00;color:#fff;font:bold 12px/18px arial,sans-serif;padding:0 7px;pointer-events:none}";
   (document.head || document.documentElement).appendChild(style);
+}
+
+function setMark(item, name, value) {
+  if ((item.dataset[name] || '') === value) return;
+  if (value) item.dataset[name] = value; else delete item.dataset[name];
 }
 
 function applyVerdict(item, verdict) {
   var mark = verdict.inflammatory && settings.inflammatory !== 'show' ? settings.inflammatory : '';
-  if ((item.dataset.calm || '') !== mark) {
-    if (mark) item.dataset.calm = mark; else delete item.dataset.calm;
-  }
+  setMark(item, 'calm', mark);
+  setMark(item, 'calmAffect', settings.showColors ? verdict.affect : '');
+  setMark(item, 'calmFlag', settings.showColors && verdict.inflammatory ? '1' : '');
 }
 
 function refreshAllTweets() {

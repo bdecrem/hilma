@@ -1,11 +1,15 @@
-chrome.storage.local.get({ inflammatory: 'hide', showChart: true }, function(saved) {
-  document.getElementById('showChart').checked = saved.showChart;
+var SWITCHES = ['showColors', 'showChart'];
+
+chrome.storage.local.get({ inflammatory: 'hide', showColors: true, showChart: true }, function(saved) {
+  SWITCHES.forEach(function(id) { document.getElementById(id).checked = saved[id]; });
   var picked = document.querySelector('input[name="inflammatory"][value="' + saved.inflammatory + '"]');
   if (picked) picked.checked = true;
 });
 
-document.getElementById('showChart').addEventListener('change', function(e) {
-  chrome.storage.local.set({ showChart: e.target.checked });
+SWITCHES.forEach(function(id) {
+  document.getElementById(id).addEventListener('change', function(e) {
+    chrome.storage.local.set({ [id]: e.target.checked });
+  });
 });
 document.querySelectorAll('input[name="inflammatory"]').forEach(function(radio) {
   radio.addEventListener('change', function() {
