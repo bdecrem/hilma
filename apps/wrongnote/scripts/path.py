@@ -7,7 +7,7 @@ Takt module (apps/takt/Takt/Content/lesson-*.json), same steps, same words. This
 
   lesson-W0.json … lesson-W11.json   the warm-up and the lessons that exist
   path.json                          the list the Lessons tab draws
-  plan-wrongnote.json                the map: stop n is lesson n, cleared by its songs
+  plan-wrongnote.json                the map: stop 1 is lessons 1 and 2, then a stop a lesson, cleared by their songs
 
 Lessons 2, 3 and 4 are Wrong Note's own since 2026-12-13 (Bart: "we're changing the fingering
 and exercises for the dominant 7 chords: never 4 left-hand fingers for those chords", with his
@@ -144,9 +144,15 @@ def bluesy(out):
     speed = play('W2', 'bounce-speed', split([1], [2, 4]), 60, None, hand='both')
     speed.update(kind='ramp', ramp={'from': 60, 'to': 84, 'by': 12}, coach={**RAMP, **TEXT['W2']['steps']['bounce-speed']['coach']})
     for k in ('tempo', 'gate', 'band'): speed.pop(k)
+    # Part 2 steps up: clean at 60, then 70, then 80 (Bart, 2026-12-13: "you need to get to 80 to
+    # complete that part, not 60 ... you beat 60, then 70, then 80").
+    held = play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both', figure='sevens')
+    held.update(kind='ramp', ramp={'from': 60, 'to': 80, 'by': 10, 'through': True},
+                coach={**{k: v.replace('Up 12', 'Up 10') for k, v in RAMP.items()}, **TEXT['W2']['steps']['sevens']['coach']})
+    for k in ('tempo', 'gate'): held.pop(k)
     out['steps'] = [
         card('W2', 'seventh', None),
-        play('W2', 'sevens', split([1], [1]), 60, ['drums', 'bass'], hand='both', figure='sevens'),
+        held,
         play('W2', 'bounce', split([1], [2, 4]), 60, ['drums', 'bass'], hand='both'),
         speed,
     ]
@@ -211,7 +217,9 @@ for p in PATH:
 json.dump({'title': 'The blues core', 'months': 'Months 1 to 3', 'warmup': 'W0', 'lessons': PATH},
           open(os.path.join(OUT, 'path.json'), 'w'), ensure_ascii=False, indent=1)
 
-# The map: 26 stops on the road. Stop n is lesson n; its songs, each with an A, clear it.
+# The map: 26 stops on the road, each cleared by its songs, each with an A. Stop 1 (Dockery Farms)
+# is lessons 1 and 2 together (Bart, 2026-12-13: "you complete Dockery Farms when you complete
+# 12-bar and Make it bluesy"); from there a stop is the next lesson.
 def song_items(code, picks):
     items = []
     for i in picks:
@@ -221,8 +229,7 @@ def song_items(code, picks):
     return items
 
 LEVELS = [
-    ('12-bar in C', PATH[0]['line'], song_items('1', [0])),
-    ('Make it bluesy', PATH[1]['line'], song_items('2', [0])),
+    ('12-bar in C, then make it bluesy', PATH[0]['line'] + ' ' + PATH[1]['line'], song_items('1', [0]) + song_items('2', [0])),
     ('Right hand melody', PATH[2]['line'], song_items('3', [0])),
     ('Boogie left hand', PATH[3]['line'], song_items('4', [0])),
     ('Licks', PATH[4]['line'], []),

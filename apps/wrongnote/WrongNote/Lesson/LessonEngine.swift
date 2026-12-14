@@ -815,10 +815,11 @@ final class LessonEngine {
             let r = step.ramp!
             counted = result.clean && full && (endTempo[c] ?? tempo) >= Double(rampTarget) - 0.5
             if counted {
+                let top = rampTarget >= r.to
                 rampTarget = min(r.to, rampTarget + r.by)
                 clean += 1
                 let opened = unlock(upTo: rampTarget)
-                if rampTarget >= r.to {
+                if r.through == true ? top : rampTarget >= r.to {
                     passed = true
                     line = coach.passed!
                 } else {
@@ -925,7 +926,7 @@ final class LessonEngine {
         o.stepTitle = step.title
         o.card = step.kind == .card ? step.card : nil
         o.clean = clean
-        o.gate = step.kind == .ramp ? (step.ramp!.to - step.ramp!.from) / step.ramp!.by : step.kind.isJam ? 0 : step.gate ?? 0
+        o.gate = step.kind == .ramp ? (step.ramp!.to - step.ramp!.from) / step.ramp!.by + (step.ramp!.through == true ? 1 : 0) : step.kind.isJam ? 0 : step.gate ?? 0
         o.jam = step.kind.isJam
         o.passed = passed
         o.holding = holding

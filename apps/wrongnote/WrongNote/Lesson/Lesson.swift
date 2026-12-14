@@ -87,6 +87,9 @@ struct Lesson: Decodable {
         let from: Int
         let to: Int
         let by: Int
+        /// The last tempo is played clean too: 60, 70, then 80 itself passes (Bart, 2026-12-13:
+        /// "you beat 60, then 70, then 80"). Without it, reaching `to` passes.
+        let through: Bool?
     }
 
     enum Kind: String, Decodable {

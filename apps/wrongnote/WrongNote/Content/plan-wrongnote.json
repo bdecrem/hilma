@@ -7,8 +7,8 @@
   {
    "n": 1,
    "quarter": "Months 1 to 3 · the blues core",
-   "title": "12-bar in C",
-   "text": "Plain triads C, F, G. Left hand plays roots.",
+   "title": "12-bar in C, then make it bluesy",
+   "text": "Plain triads C, F, G. Left hand plays roots. C7, F7, G7 with both hands: one key in the left, three in the right.",
    "items": [
     {
      "id": "tutwiler-triads",
@@ -19,15 +19,7 @@
      "part": "chords",
      "difficulty": "medium",
      "grade": "A"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "quarter": "Months 1 to 3 · the blues core",
-   "title": "Make it bluesy",
-   "text": "C7, F7, G7 with both hands: one key in the left, three in the right.",
-   "items": [
+    },
     {
      "id": "tutwiler-sevens",
      "kind": "song",
@@ -41,7 +33,7 @@
    ]
   },
   {
-   "n": 3,
+   "n": 2,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "Right hand melody",
    "text": "The C blues scale on top, then two notes in the left hand under it.",
@@ -59,7 +51,7 @@
    ]
   },
   {
-   "n": 4,
+   "n": 3,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "Boogie left hand",
    "text": "The hard one. Rock C-G, C-A, then walk the thumb up to B♭.",
@@ -77,35 +69,35 @@
    ]
   },
   {
-   "n": 5,
+   "n": 4,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "Licks",
    "text": "A few stock phrases, call and response.",
    "items": []
   },
   {
-   "n": 6,
+   "n": 5,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "Turnarounds and endings",
    "text": "Sounds like a real song.",
    "items": []
   },
   {
-   "n": 7,
+   "n": 6,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "The chords in F",
    "text": "F7, B♭7, C7.",
    "items": []
   },
   {
-   "n": 8,
+   "n": 7,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "The melody in F",
    "text": "F7, B♭7, C7.",
    "items": []
   },
   {
-   "n": 9,
+   "n": 8,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "The chords in G",
    "text": "G7, C7, D7.",
@@ -133,7 +125,7 @@
    ]
   },
   {
-   "n": 10,
+   "n": 9,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "The melody in G",
    "text": "G7, C7, D7.",
@@ -151,7 +143,7 @@
    ]
   },
   {
-   "n": 11,
+   "n": 10,
    "quarter": "Months 1 to 3 · the blues core",
    "title": "Minor blues in A",
    "text": "Am, Dm, E7. A blues scale on top, slow and spacious.",
@@ -187,6 +179,13 @@
      "grade": "A"
     }
    ]
+  },
+  {
+   "n": 11,
+   "quarter": "Months 4 to 6",
+   "title": "Further down the road",
+   "text": "This part of the year is not written yet.",
+   "items": []
   },
   {
    "n": 12,

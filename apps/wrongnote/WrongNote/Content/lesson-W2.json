@@ -23,7 +23,7 @@
   {
    "title": "Play with the band",
    "skill": "The same twelve bars with drums and bass: both hands on the 1, held.",
-   "goal": "2 clean choruses at 60",
+   "goal": "Clean choruses at 60, then 70, then 80",
    "steps": [
     "sevens"
    ],
@@ -116,11 +116,9 @@
   },
   {
    "id": "sevens",
-   "kind": "play",
+   "kind": "ramp",
    "title": "Play with the band",
    "skill": "wn.w2.sevens",
-   "tempo": 60,
-   "gate": 2,
    "band": [
     "drums",
     "bass"
@@ -241,16 +239,23 @@
      "hand": "right"
     }
    ],
-   "about": "Press both hands together on beat 1 and hold the whole bar. Twelve bars, slow, at 60.",
+   "about": "Press both hands together on beat 1 and hold the whole bar. Each clean chorus moves the band up: 60, 70, 80. A clean one at 80 finishes it.",
    "coach": {
-    "clean": "Clean. {left} more.",
+    "clean": "Clean. Up 10.",
     "again": "{problem} Again.",
     "join": "From the top.",
-    "slow": "Clean at {tempo}. It counts at {gateTempo}.",
+    "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
+    "unlock": "Clean. Up 10. {channel} are in.",
     "intro": "Both hands on the 1. Hold through the bar.",
     "change": "{next} next. Small steps on the right.",
     "hold": "{chord}. Both hands on the 1, and hold.",
     "passed": "Both hands, all twelve bars. Next, they take turns."
+   },
+   "ramp": {
+    "from": 60,
+    "to": 80,
+    "by": 10,
+    "through": true
    }
   },
   {
