@@ -33,7 +33,7 @@ Bundle `com.bartdecrem.WrongNote`, version 0.1 (1). The samples are Takt's, by r
 `scripts/path.py` writes it: `Content/path.json` (the eleven lessons of months 1 to 3 from
 curriculum.md), `lesson-W*.json`, and `plan-wrongnote.json` (the map: stop 1, Dockery Farms, is
 cleared by the songs of lessons 1 and 2 together, Bart 2026-12-13; from there a stop is the next
-lesson's songs). Lessons 1, 9-10, 11 and the warm-up are Takt's, word for word. **Lessons 2, 3 and 4 are
+lesson's songs). Lessons 1, 9-10, 11 and the warm-up are Takt's, word for word, except their first two parts (Find it, 2026-12-13). **Lessons 2, 3 and 4 are
 Wrong Note's own since 2026-12-13** (Bart: "never 4 left-hand fingers" for the 7 chords, with his
 teacher's plan): their notes and fingers are in `path.py`, their words in `scripts/path-text.json`
 (written by an Opus agent). They are the first steps for both hands: a step with `hand: "both"`
@@ -43,13 +43,13 @@ chart widens to reach the left hand's low roots (F2, G2).
 | Lesson | What it is | State |
 |---|---|---|
 | Warm-up (W0) | Takt's scales S1: up and down, the left hand, the blues scale | plays |
-| 1 12-bar in C (W1) | Takt's Tutwiler lessons 1 to 3 and the triads song | plays |
+| 1 12-bar in C (W1) | Takt's Tutwiler lessons 1 to 3 and the triads song; since 2026-12-13 part 1 is Find the chords (C, F, G bar by bar, left hand 5 3 1, no band) in place of the form, chords and kind cards, part 2 the chord on the 1 then every beat, part 3 up to speed, the hands over the bars in parts 2 and 3. Still three parts, so a finished record stays finished | plays |
 | 2 Make it bluesy (W2) | three parts since 2026-12-13. Part 1, Find the 7 chords, is one card and nothing else, so it can be played again from the lesson's page (Bart: "once i did it once i could not get it again - it should be a separate step in the UI that i can repeat"): a picture of both hands over a keyboard that waits, shows the bar's chord, the player plays it (keys go green, a wrong key red), lets go, and the hands slide to the next, through all twelve bars; no band; after the twelfth (or Continue) the part is complete (`LessonEngine.continueCard` ends a lesson whose last step is a card). card figure `find` (`HandsFigure`, below; the 7-chord-only drawings `SevensFigure` / `SevensArt` it started as were retired 2026-12-13 once the general hand drew them as well); try it with `-TestChords "48+64+67+70,41+63+65+69" [-TestChordHold 1]`. Part 2, Play with the band: C7 F7 G7 split between the hands (left pinky on the root, right 1 2 4), held, clean at 60, then 70, then 80 (a ramp with `through`: the top tempo is played clean too; Bart: "you need to get to 80 to complete that part, not 60 ... you beat 60, then 70, then 80"), with the same picture above the twelve bars following the band (`figure: "hands"` on a play step; the next bar's keys get their blue marks on beat 4). Part 3: root on the 1 and chord on the 2 and 4 up to 84. Song `song-tutwiler-sevens` (`tutwiler.py --sevens`), after part 3 | plays |
-| 3 Right hand melody (W4) | Takt's five notes, the blue note, the jam and the melody song; then the left hand's two notes (root and seventh, pinky and thumb) and both hands at once | plays |
-| 4 Boogie left hand (W3) | pinky and thumb only: the rock (5th, 6th), swung at 60, then the walk up to the 7th at 72 and 84; song `song-tutwiler-boogie` (`tutwiler.py --boogie --wrongnote`: low roots, thumb on top) | plays |
+| 3 Right hand melody (W4) | seven parts since 2026-12-13: Find the five notes (key by key up and back), Five notes with the band, Find the blue note, The blue note with the band, then the song and the jam, Find the two notes (the left hand's root and seventh bar by bar), Two notes for a chord (hands over the bars), Both hands. The Find parts replace Takt's two keys cards and the shell card | plays |
+| 4 Boogie left hand (W3) | pinky and thumb only, four parts since 2026-12-13: Find the rock (one bar each of C, F, G: 5th then 6th), The rock (at 72, swung at 60), Find the walk up (5th, 6th, 7th, 6th), Up to the B♭ (72 and 84); the hands over the bars on every band step; song `song-tutwiler-boogie` (`tutwiler.py --boogie --wrongnote`: low roots, thumb on top) after part 4 | plays |
 | 5 Licks, 6 Turnarounds and endings, 7-8 The routine in F | nothing written | not written, shown as such |
-| 9-10 The routine in G (W9) | Takt's Slow Burn | plays |
-| 11 Minor blues in A (W11) | Takt's Roosevelt Road | plays |
+| 9-10 The routine in G (W9) | Takt's Slow Burn; part 1 Find the chords and part 2 with the band as in lesson 1, the hands over the bars on the chord steps | plays |
+| 11 Minor blues in A (W11) | Takt's Roosevelt Road; part 1 Find the chords and part 2 with the band as in lesson 1, the hands over the bars on the chord steps | plays |
 
 Lesson 3 is file W4 and lesson 4 is file W3: the order changed on 2026-12-13 and the files kept
 their names so nobody's record moved.

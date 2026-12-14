@@ -4,6 +4,90 @@
   "W4": "The C blues scale on top, then two notes in the left hand under it.",
   "W3": "The hard one. Rock C-G, C-A, then walk the thumb up to B♭."
  },
+ "W1": {
+  "lessons": {
+   "find": {
+    "title": "Find the chords",
+    "skill": "C, F and G bar by bar, no band. Do it again any time.",
+    "goal": "All twelve bars, once through",
+    "theme": {
+     "glyph": "bars:1",
+     "title": "At your pace",
+     "line": "Pinky, middle finger, thumb. The same shape in three places."
+    }
+   },
+   "play": {
+    "title": "Play with the band",
+    "skill": "The chord on the 1, then on every beat",
+    "goal": "2 clean choruses of each at 60"
+   }
+  },
+  "steps": {
+   "find-chords": {
+    "title": "Find the chords",
+    "card": "Play the lit keys. Let go, and it moves on.",
+    "coach": {
+     "intro": "Pinky on C. Middle finger, thumb."
+    }
+   }
+  }
+ },
+ "W9": {
+  "lessons": {
+   "find": {
+    "title": "Find the chords",
+    "skill": "G, C and D bar by bar, no band. Do it again any time.",
+    "goal": "All twelve bars, once through",
+    "theme": {
+     "glyph": "bars:1",
+     "title": "At your pace",
+     "line": "Pinky, middle finger, thumb. The same shape in three places."
+    }
+   },
+   "play": {
+    "title": "Play with the band",
+    "skill": "The chord on the 1, then on every beat",
+    "goal": "2 clean choruses of each at 60"
+   }
+  },
+  "steps": {
+   "find-chords": {
+    "title": "Find the chords",
+    "card": "Play the lit keys. Let go, and it moves on.",
+    "coach": {
+     "intro": "Pinky on G. Middle finger, thumb."
+    }
+   }
+  }
+ },
+ "W11": {
+  "lessons": {
+   "find": {
+    "title": "Find the chords",
+    "skill": "Am, Dm and Em bar by bar, no band. Do it again any time.",
+    "goal": "All twelve bars, once through",
+    "theme": {
+     "glyph": "bars:1",
+     "title": "At your pace",
+     "line": "Pinky, middle finger, thumb. The same shape in three places."
+    }
+   },
+   "play": {
+    "title": "Play with the band",
+    "skill": "The chord on the 1, then on every beat",
+    "goal": "2 clean choruses of each at 60"
+   }
+  },
+  "steps": {
+   "find-chords": {
+    "title": "Find the chords",
+    "card": "Play the lit keys. Let go, and it moves on.",
+    "coach": {
+     "intro": "Pinky on A. Middle finger, thumb."
+    }
+   }
+  }
+ },
  "W2": {
   "lessons": [
    {
@@ -81,37 +165,80 @@
   }
  },
  "W4": {
-  "lessons": [
-   {
+  "lessons": {
+   "find-five": {
+    "title": "Find the five notes",
+    "skill": "C E♭ F G B♭ key by key, up and back, no band",
+    "goal": "Up and back, once through",
+    "theme": {
+     "glyph": "steps:5",
+     "title": "At your pace",
+     "line": "Thumb on middle C, a finger on each key."
+    }
+   },
+   "penta": "Five notes with the band",
+   "find-blue": {
+    "title": "Find the blue note",
+    "skill": "The five notes and the G♭, up and back, no band",
+    "goal": "Up and back, once through",
+    "theme": {
+     "glyph": "blue",
+     "title": "At your pace",
+     "line": "Ring finger on G♭, then slide it up to G."
+    }
+   },
+   "blue": "The blue note with the band",
+   "find-shells": {
+    "title": "Find the two notes",
+    "skill": "C and B♭, F and E♭, G and F, bar by bar, no band",
+    "goal": "All twelve bars, once through",
+    "theme": {
+     "glyph": "keys:17",
+     "title": "At your pace",
+     "line": "Pinky on the root, thumb above. The whole hand moves."
+    }
+   },
+   "shells": {
     "title": "Two notes for a chord",
     "skill": "Left hand alone: the root under the pinky, the 7 chord's added note under the thumb",
     "goal": "2 clean choruses at 60",
     "theme": {
+     "glyph": "keys:17",
      "title": "Pinky and thumb",
      "line": "C and B♭. F and E♭. G and F. The whole hand moves."
     }
    },
-   {
+   "together": {
     "title": "Both hands",
     "skill": "The left hand holds its two notes, the right walks the five notes on top",
     "goal": "2 clean choruses at 60",
     "theme": {
+     "glyph": "alone",
      "title": "Two jobs",
      "line": "The left lands and holds. The right keeps walking."
     }
    }
-  ],
+  },
   "steps": {
-   "shell-card": {
-    "title": "The chord in two notes",
-    "card": "The left hand can stand for a whole 7 chord with just two notes. The pinky plays the root, and the thumb plays the note the 7 chord adds. For C7 that is C and B♭, for F7 F and E♭, and for G7 G and F. Two notes that stand for the whole chord are called a shell. They leave the right hand free for the melody.",
+   "find-five": {
+    "title": "Find the five notes",
+    "card": "Play the lit key. Let go, and it moves on.",
     "coach": {
-     "intro": "Two notes, the whole chord. Pinky and thumb."
-    },
-    "captions": {
-     "C7": "Pinky C · thumb B♭",
-     "F7": "Pinky F · thumb E♭",
-     "G7": "Pinky G · thumb F"
+     "intro": "Thumb on middle C."
+    }
+   },
+   "find-blue": {
+    "title": "Find the blue note",
+    "card": "Play the lit key. Let go, and it moves on.",
+    "coach": {
+     "intro": "Ring finger on G♭, then up to G."
+    }
+   },
+   "find-shells": {
+    "title": "Find the two notes",
+    "card": "Play the lit keys. Let go, and it moves on.",
+    "coach": {
+     "intro": "Pinky on the root, thumb above."
     }
    },
    "shells": {
@@ -137,27 +264,63 @@
   }
  },
  "W3": {
-  "lessons": [
-   {
-    "title": "The boogie",
+  "lessons": {
+   "find-rock": {
+    "title": "Find the rock",
+    "skill": "Pinky on the root, the thumb on two keys above it, for C, F and G. No band.",
+    "goal": "Once through",
+    "theme": {
+     "glyph": "rock",
+     "title": "At your pace",
+     "line": "Pinky on C, thumb on G, then on A. Then F, then G."
+    }
+   },
+   "rock": {
+    "title": "The rock",
     "skill": "Left hand: the pinky on the root every beat, the thumb rocking between two keys above it",
     "goal": "2 clean choruses at 72, then 2 swung at 60",
     "theme": {
+     "glyph": "rock",
      "title": "The rock",
      "line": "The thumb rocks G, A, G, A over a pinky on C. Then the same, swung."
     }
    },
-   {
+   "find-walk": {
+    "title": "Find the walk up",
+    "skill": "The thumb on G, A, B♭, A over the pinky, for C, F and G. No band.",
+    "goal": "Once through",
+    "theme": {
+     "glyph": "walk",
+     "title": "At your pace",
+     "line": "One key further for the thumb: open the hand for the B♭."
+    }
+   },
+   "boogie": {
     "title": "Up to the B♭",
     "skill": "The thumb walks one key further, G, A, B♭, A, up to the song's speed",
     "goal": "2 clean choruses at 72, then 2 at 84",
     "theme": {
+     "glyph": "walk",
      "title": "One key further",
      "line": "Pinky on C, thumb walks G, A, B♭, A. Open the hand for the B♭."
     }
    }
-  ],
+  },
   "steps": {
+   "find-rock": {
+    "title": "Find the rock",
+    "card": "Play the lit keys. Let go, and it moves on.",
+    "coach": {
+     "intro": "Pinky on the root, thumb above it."
+    }
+   },
+   "find-walk": {
+    "title": "Find the walk up",
+    "card": "Play the lit keys. Let go, and it moves on.",
+    "coach": {
+     "intro": "The thumb goes one key further."
+    }
+   },
    "rock": {
     "title": "The rock",
     "about": "Left hand, pinky (5) and thumb (1) only. The pinky plays C on every beat. With each C the thumb plays a key above it, rocking G, A, G, A. On F the thumb rocks C and D, and on G it rocks D and E. Move the whole hand when the chord changes, and keep the same shape. At 72.",

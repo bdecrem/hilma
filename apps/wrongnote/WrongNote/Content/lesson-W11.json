@@ -8,32 +8,30 @@
  },
  "lessons": [
   {
-   "title": "The twelve bars",
-   "skill": "How a minor blues is built, and Roosevelt Road's three chords",
-   "goal": "2 clean choruses at 60",
+   "title": "Find the chords",
+   "skill": "Am, Dm and Em bar by bar, no band. Do it again any time.",
+   "goal": "All twelve bars, once through",
    "steps": [
-    "form",
-    "chords",
-    "kind",
-    "one"
+    "find-chords"
+   ],
+   "theme": {
+    "glyph": "bars:1",
+    "title": "At your pace",
+    "line": "Pinky, middle finger, thumb. The same shape in three places."
+   }
+  },
+  {
+   "title": "Play with the band",
+   "skill": "The chord on the 1, then on every beat",
+   "goal": "2 clean choruses of each at 60",
+   "steps": [
+    "one",
+    "beat"
    ],
    "theme": {
     "glyph": "form",
     "title": "i, iv and v",
     "line": "Four bars home, two away and two back, then the turnaround. Am, Dm and Em in this song."
-   }
-  },
-  {
-   "title": "On every beat",
-   "skill": "The chord of the bar, four times a bar",
-   "goal": "2 clean choruses at 60",
-   "steps": [
-    "beat"
-   ],
-   "theme": {
-    "glyph": "bars:1234",
-    "title": "Four a bar",
-    "line": "The same shape on every beat. Lift between them, and move on the 1."
    }
   },
   {
@@ -146,30 +144,12 @@
  ],
  "steps": [
   {
-   "id": "form",
+   "id": "find-chords",
    "kind": "card",
-   "title": "Twelve bars",
-   "figure": "form",
-   "tempo": 90,
-   "band": [
-    "drums",
-    "bass"
-   ],
-   "card": "A blues is twelve bars: three lines of four. It uses three chords, and they always come in this order. In a minor blues all three are minor chords, so they are written small: i, iv and v. Listen to the bass walk through it.",
-   "coach": {
-    "intro": "Twelve bars, three minor chords. Watch it go round."
-   }
-  },
-  {
-   "id": "chords",
-   "kind": "card",
-   "title": "Roosevelt Road's three chords",
-   "figure": "chords",
-   "tempo": 90,
-   "band": [
-    "drums",
-    "bass"
-   ],
+   "title": "Find the chords",
+   "figure": "find",
+   "tempo": 84,
+   "band": [],
    "pattern": [
     {
      "beat": 1,
@@ -187,56 +167,9 @@
      "finger": 1
     }
    ],
-   "card": "Roosevelt Road is in A minor. So its i is A minor, its iv is D minor and its v is E minor. Each one is three notes under the left hand: pinky, middle finger, thumb. All of them are white keys.",
+   "card": "Play the lit keys. Let go, and it moves on.",
    "coach": {
-    "intro": "Am, Dm and Em. The same shape, three places."
-   }
-  },
-  {
-   "id": "kind",
-   "kind": "card",
-   "title": "Minor chords, minor tune",
-   "figure": "keys",
-   "tempo": 90,
-   "band": [
-    "drums",
-    "bass"
-   ],
-   "keys": [
-    {
-     "title": "Minor",
-     "line": "This song · A minor",
-     "notes": [
-      57,
-      60,
-      64
-     ],
-     "fingers": [
-      5,
-      3,
-      1
-     ],
-     "mark": [
-      60
-     ]
-    },
-    {
-     "title": "Major",
-     "line": "Most blues · A major",
-     "notes": [
-      57,
-      61,
-      64
-     ],
-     "mark": [
-      61
-     ],
-     "sharps": true
-    }
-   ],
-   "card": "Roosevelt Road is a minor blues: its chords are minor and so is its tune, so the two agree. That is the less common kind. Most blues puts major chords under the same minor tune: a C♯ where this song has a C.",
-   "coach": {
-    "intro": "A minor blues: minor chords, minor tune."
+    "intro": "Pinky on A. Middle finger, thumb."
    }
   },
   {
@@ -277,7 +210,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That's the progression. Twelve bars, three minor chords."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "beat",
@@ -362,7 +296,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "Four a bar, all the way round."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "speed",
@@ -447,7 +382,8 @@
     "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
     "passed": "Ninety. That's the song's speed.",
     "unlock": "Clean. Up 10. {channel} are in."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "hold",
@@ -533,7 +469,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "You have the progression. Now the song."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "groove",
@@ -589,7 +526,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That's a groove. Now with the record."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "scale-up",

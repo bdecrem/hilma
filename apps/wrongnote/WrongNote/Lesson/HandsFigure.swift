@@ -262,9 +262,8 @@ struct HandsLayout {
         for right in hands {
             var mine: [Int: HandPose] = [:]
             for (i, stop) in walk.stops.enumerated() {
-                let keys = stop.keys.filter { $0.right == right }
-                guard !keys.isEmpty else { continue }
-                let p = HandPose(keys, right: right)
+                guard stop.keys.contains(where: { $0.right == right }) else { continue }
+                let p = HandPose(Self.position(walk.stops, at: i, right: right), right: right)
                 mine[i] = p
                 minX = min(minX, p.x)
                 maxX = max(maxX, p.x + 240)
@@ -279,6 +278,27 @@ struct HandsLayout {
         low = HandPose.white(a)
         high = HandPose.white(b)
         box = CGRect(x: CGFloat(a) * W - 12, y: -76, width: CGFloat(b - a + 1) * W + 24, height: 296)
+    }
+
+    /// The keys a hand is over at a stop: its own, and those of the stops either side for as long
+    /// as no finger has to change key, so a run of single notes under one hand position keeps the
+    /// hand still and only the fingers go down.
+    static func position(_ stops: [HandWalk.Stop], at i: Int, right: Bool) -> [HandWalk.Key] {
+        var keys = stops[i].keys.filter { $0.right == right }
+        var finger = Dictionary(keys.map { ($0.finger, $0.note) }, uniquingKeysWith: { a, _ in a })
+        for direction in [-1, 1] {
+            var j = i + direction
+            walk: while stops.indices.contains(j) {
+                let mine = stops[j].keys.filter { $0.right == right }
+                for k in mine where finger[k.finger].map({ $0 != k.note }) ?? false { break walk }
+                for k in mine where finger[k.finger] == nil {
+                    finger[k.finger] = k.note
+                    keys.append(k)
+                }
+                j += direction
+            }
+        }
+        return keys
     }
 
     /// A hand's place on a stop of the walk: its own keys there, or else the next stop that has

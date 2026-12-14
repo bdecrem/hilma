@@ -8,7 +8,20 @@
  },
  "lessons": [
   {
-   "title": "The boogie",
+   "title": "Find the rock",
+   "skill": "Pinky on the root, the thumb on two keys above it, for C, F and G. No band.",
+   "goal": "Once through",
+   "steps": [
+    "find-rock"
+   ],
+   "theme": {
+    "glyph": "rock",
+    "title": "At your pace",
+    "line": "Pinky on C, thumb on G, then on A. Then F, then G."
+   }
+  },
+  {
+   "title": "The rock",
    "skill": "Left hand: the pinky on the root every beat, the thumb rocking between two keys above it",
    "goal": "2 clean choruses at 72, then 2 swung at 60",
    "steps": [
@@ -19,6 +32,19 @@
     "glyph": "rock",
     "title": "The rock",
     "line": "The thumb rocks G, A, G, A over a pinky on C. Then the same, swung."
+   }
+  },
+  {
+   "title": "Find the walk up",
+   "skill": "The thumb on G, A, B♭, A over the pinky, for C, F and G. No band.",
+   "goal": "Once through",
+   "steps": [
+    "find-walk"
+   ],
+   "theme": {
+    "glyph": "walk",
+    "title": "At your pace",
+    "line": "One key further for the thumb: open the hand for the B♭."
    }
   },
   {
@@ -91,6 +117,93 @@
  ],
  "steps": [
   {
+   "id": "find-rock",
+   "kind": "card",
+   "title": "Find the rock",
+   "figure": "find",
+   "tempo": 84,
+   "band": [],
+   "cycle": 12,
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 1,
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "bar": 4,
+     "beat": 1,
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "bar": 4,
+     "beat": 1,
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "bar": 4,
+     "beat": 2,
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "bar": 4,
+     "beat": 2,
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "bar": 8,
+     "beat": 1,
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "bar": 8,
+     "beat": 1,
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "bar": 8,
+     "beat": 2,
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "bar": 8,
+     "beat": 2,
+     "note": 52,
+     "finger": 1
+    }
+   ],
+   "card": "Play the lit keys. Let go, and it moves on.",
+   "coach": {
+    "intro": "Pinky on the root, thumb above it."
+   }
+  },
+  {
    "id": "rock",
    "kind": "play",
    "title": "The rock",
@@ -101,6 +214,7 @@
     "drums",
     "bass"
    ],
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -271,6 +385,7 @@
     "bass"
    ],
    "feel": "shuffle",
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -598,6 +713,165 @@
    }
   },
   {
+   "id": "find-walk",
+   "kind": "card",
+   "title": "Find the walk up",
+   "figure": "find",
+   "tempo": 84,
+   "band": [],
+   "cycle": 12,
+   "pattern": [
+    {
+     "bar": 0,
+     "beat": 1,
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 1,
+     "note": 55,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 2,
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "note": 58,
+     "finger": 1
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "note": 48,
+     "finger": 5
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "note": 57,
+     "finger": 1
+    },
+    {
+     "bar": 4,
+     "beat": 1,
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "bar": 4,
+     "beat": 1,
+     "note": 48,
+     "finger": 1
+    },
+    {
+     "bar": 4,
+     "beat": 2,
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "bar": 4,
+     "beat": 2,
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "bar": 4,
+     "beat": 3,
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "bar": 4,
+     "beat": 3,
+     "note": 51,
+     "finger": 1
+    },
+    {
+     "bar": 4,
+     "beat": 4,
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "bar": 4,
+     "beat": 4,
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "bar": 8,
+     "beat": 1,
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "bar": 8,
+     "beat": 1,
+     "note": 50,
+     "finger": 1
+    },
+    {
+     "bar": 8,
+     "beat": 2,
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "bar": 8,
+     "beat": 2,
+     "note": 52,
+     "finger": 1
+    },
+    {
+     "bar": 8,
+     "beat": 3,
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "bar": 8,
+     "beat": 3,
+     "note": 53,
+     "finger": 1
+    },
+    {
+     "bar": 8,
+     "beat": 4,
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "bar": 8,
+     "beat": 4,
+     "note": 52,
+     "finger": 1
+    }
+   ],
+   "card": "Play the lit keys. Let go, and it moves on.",
+   "coach": {
+    "intro": "The thumb goes one key further."
+   }
+  },
+  {
    "id": "boogie",
    "kind": "play",
    "title": "Up to the B♭",
@@ -608,6 +882,7 @@
     "drums",
     "bass"
    ],
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -778,6 +1053,7 @@
     "bass",
     "horns"
    ],
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -946,7 +1222,7 @@
    "title": "Tutwiler, the boogie",
    "skill": "The boogie under the whole song: the pinky on every beat, the top key walking",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 2,
+   "after": 4,
    "invite": "That walk is what a shuffle stands on. Now the record: the boogie under Tutwiler, from the first bar to the last."
   }
  ]

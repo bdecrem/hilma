@@ -8,11 +8,23 @@
  },
  "lessons": [
   {
-   "title": "Five notes",
+   "title": "Find the five notes",
+   "skill": "C E♭ F G B♭ key by key, up and back, no band",
+   "goal": "Up and back, once through",
+   "steps": [
+    "find-five"
+   ],
+   "theme": {
+    "glyph": "steps:5",
+    "title": "At your pace",
+    "line": "Thumb on middle C, a finger on each key."
+   }
+  },
+  {
+   "title": "Five notes with the band",
    "skill": "C E♭ F G B♭: the minor pentatonic under one hand, straight and then swung",
    "goal": "2 clean choruses of each at 60",
    "steps": [
-    "hands",
     "penta",
     "penta-swing"
    ],
@@ -23,11 +35,23 @@
    }
   },
   {
-   "title": "The blue note",
+   "title": "Find the blue note",
+   "skill": "The five notes and the G♭, up and back, no band",
+   "goal": "Up and back, once through",
+   "steps": [
+    "find-blue"
+   ],
+   "theme": {
+    "glyph": "blue",
+    "title": "At your pace",
+    "line": "Ring finger on G♭, then slide it up to G."
+   }
+  },
+  {
+   "title": "The blue note with the band",
    "skill": "G♭, the note between: slide it up into the G",
    "goal": "2 clean choruses at 60",
    "steps": [
-    "bluescale",
     "blue"
    ],
    "theme": {
@@ -37,11 +61,23 @@
    }
   },
   {
+   "title": "Find the two notes",
+   "skill": "C and B♭, F and E♭, G and F, bar by bar, no band",
+   "goal": "All twelve bars, once through",
+   "steps": [
+    "find-shells"
+   ],
+   "theme": {
+    "glyph": "keys:17",
+    "title": "At your pace",
+    "line": "Pinky on the root, thumb above. The whole hand moves."
+   }
+  },
+  {
    "title": "Two notes for a chord",
    "skill": "Left hand alone: the root under the pinky, the 7 chord's added note under the thumb",
    "goal": "2 clean choruses at 60",
    "steps": [
-    "shell-card",
     "shells"
    ],
    "theme": {
@@ -119,58 +155,93 @@
  ],
  "steps": [
   {
-   "id": "hands",
+   "id": "find-five",
    "kind": "card",
-   "title": "The other hand, other notes",
-   "figure": "keys",
+   "title": "Find the five notes",
+   "figure": "find",
    "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
+   "band": [],
+   "hand": "right",
+   "cycle": 3,
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
    ],
-   "keys": [
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
     {
-     "title": "Major",
-     "line": "Left hand · the chords",
-     "notes": [
-      48,
-      52,
-      55
-     ],
-     "fingers": [
-      5,
-      3,
-      1
-     ],
-     "mark": [
-      52
-     ]
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
     },
     {
-     "title": "Minor",
-     "line": "Right hand · the melody",
-     "notes": [
-      60,
-      63,
-      65,
-      67,
-      70
-     ],
-     "fingers": [
-      1,
-      2,
-      3,
-      4,
-      5
-     ],
-     "mark": [
-      63
-     ]
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
     }
    ],
-   "card": "Now the right hand, on other notes: C, E♭, F, G and B♭, the C minor pentatonic. The left hand has an E, the right an E♭, the key beside it. Together they rub, and nobody fixes it. That rub is the blues.",
+   "card": "Play the lit key. Let go, and it moves on.",
    "coach": {
-    "intro": "Minor notes over major chords. Both are right."
+    "intro": "Thumb on middle C."
    }
   },
   {
@@ -383,61 +454,99 @@
    "flats": true
   },
   {
-   "id": "bluescale",
+   "id": "find-blue",
    "kind": "card",
-   "title": "One more note",
-   "figure": "keys",
+   "title": "Find the blue note",
+   "figure": "find",
    "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
+   "band": [],
+   "hand": "right",
+   "cycle": 3,
+   "form": [
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm",
+    "Cm"
    ],
-   "keys": [
+   "chords": {
+    "Cm": {
+     "numeral": "i",
+     "root": 0
+    }
+   },
+   "pattern": [
     {
-     "title": "Five notes",
-     "line": "The minor pentatonic",
-     "notes": [
-      60,
-      63,
-      65,
-      67,
-      70
-     ],
-     "fingers": [
-      1,
-      2,
-      3,
-      4,
-      5
-     ]
+     "bar": 0,
+     "beat": 1,
+     "semitones": 12,
+     "finger": 1
     },
     {
-     "title": "Six notes",
-     "line": "The blues scale",
-     "notes": [
-      60,
-      63,
-      65,
-      66,
-      67,
-      70
-     ],
-     "fingers": [
-      1,
-      2,
-      3,
-      4,
-      4,
-      5
-     ],
-     "mark": [
-      66
-     ]
+     "bar": 0,
+     "beat": 2,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 0,
+     "beat": 3,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 0,
+     "beat": 4,
+     "semitones": 18,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 1,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 2,
+     "semitones": 22,
+     "finger": 5
+    },
+    {
+     "bar": 1,
+     "beat": 3,
+     "semitones": 19,
+     "finger": 4
+    },
+    {
+     "bar": 1,
+     "beat": 4,
+     "semitones": 17,
+     "finger": 3
+    },
+    {
+     "bar": 2,
+     "beat": 1,
+     "semitones": 15,
+     "finger": 2
+    },
+    {
+     "bar": 2,
+     "beat": 2,
+     "semitones": 12,
+     "finger": 1
     }
    ],
-   "card": "Add one note and it is the blues scale: the G♭, the black key between F and G. It is the sourest note against the chords, so it never stays: lean on it, then slide up to the G. Still a minor scale, still major chords under it.",
+   "card": "Play the lit key. Let go, and it moves on.",
    "coach": {
-    "intro": "The blues scale: the five notes and the G♭."
+    "intro": "Ring finger on G♭, then up to G."
    }
   },
   {
@@ -548,65 +657,82 @@
    }
   },
   {
-   "id": "shell-card",
+   "id": "find-shells",
    "kind": "card",
-   "title": "The chord in two notes",
-   "figure": "keys",
+   "title": "Find the two notes",
+   "figure": "find",
    "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
+   "band": [],
+   "hand": "left",
+   "form": [
+    "C7",
+    "C7",
+    "C7",
+    "C7",
+    "F7",
+    "F7",
+    "C7",
+    "C7",
+    "G7",
+    "F7",
+    "C7",
+    "G7"
    ],
-   "keys": [
+   "chords": {
+    "C7": {
+     "numeral": "I",
+     "root": 0
+    },
+    "F7": {
+     "numeral": "IV",
+     "root": 5
+    },
+    "G7": {
+     "numeral": "V",
+     "root": 7
+    }
+   },
+   "pattern": [
     {
-     "title": "C7",
-     "line": "Pinky C · thumb B♭",
-     "notes": [
-      48,
-      58
-     ],
-     "fingers": [
-      5,
-      1
-     ],
-     "mark": [
-      58
-     ]
+     "beat": 1,
+     "chord": "C7",
+     "note": 48,
+     "finger": 5
     },
     {
-     "title": "F7",
-     "line": "Pinky F · thumb E♭",
-     "notes": [
-      41,
-      51
-     ],
-     "fingers": [
-      5,
-      1
-     ],
-     "mark": [
-      51
-     ]
+     "beat": 1,
+     "chord": "C7",
+     "note": 58,
+     "finger": 1
     },
     {
-     "title": "G7",
-     "line": "Pinky G · thumb F",
-     "notes": [
-      43,
-      53
-     ],
-     "fingers": [
-      5,
-      1
-     ],
-     "mark": [
-      53
-     ]
+     "beat": 1,
+     "chord": "F7",
+     "note": 41,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "F7",
+     "note": 51,
+     "finger": 1
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 43,
+     "finger": 5
+    },
+    {
+     "beat": 1,
+     "chord": "G7",
+     "note": 53,
+     "finger": 1
     }
    ],
-   "card": "The left hand can stand for a whole 7 chord with just two notes. The pinky plays the root, and the thumb plays the note the 7 chord adds. For C7 that is C and B♭, for F7 F and E♭, and for G7 G and F. Two notes that stand for the whole chord are called a shell. They leave the right hand free for the melody.",
+   "card": "Play the lit keys. Let go, and it moves on.",
    "coach": {
-    "intro": "Two notes, the whole chord. Pinky and thumb."
+    "intro": "Pinky on the root, thumb above."
    }
   },
   {
@@ -649,6 +775,7 @@
      "root": 7
     }
    },
+   "figure": "hands",
    "pattern": [
     {
      "beat": 1,
@@ -971,7 +1098,7 @@
  ],
  "jams": [
   {
-   "after": 2,
+   "after": 4,
    "title": "Your solo",
    "skill": "Improvise on C E♭ F G B♭ and the blue note over Tutwiler's band",
    "goal": "Improvise two choruses or more. Get notes and one idea back.",
@@ -992,7 +1119,7 @@
    "title": "Tutwiler, the melody",
    "skill": "Right hand: the guitar's riff on your five notes, over the chords you just played",
    "goal": "Played to the end with an A (90% or better)",
-   "after": 2,
+   "after": 4,
    "invite": "Those five notes are the guitar's line. Now play it: the melody of Tutwiler, right hand, the hand never leaving its place. Listen in the second bar: your E♭ lands on the 3, right on top of the piano's E."
   }
  ]

@@ -8,32 +8,30 @@
  },
  "lessons": [
   {
-   "title": "The twelve bars",
-   "skill": "How a blues is built, Tutwiler's three chords, and what kind of chords they are",
-   "goal": "2 clean choruses at 60",
+   "title": "Find the chords",
+   "skill": "C, F and G bar by bar, no band. Do it again any time.",
+   "goal": "All twelve bars, once through",
    "steps": [
-    "form",
-    "chords",
-    "kind",
-    "one"
+    "find-chords"
+   ],
+   "theme": {
+    "glyph": "bars:1",
+    "title": "At your pace",
+    "line": "Pinky, middle finger, thumb. The same shape in three places."
+   }
+  },
+  {
+   "title": "Play with the band",
+   "skill": "The chord on the 1, then on every beat",
+   "goal": "2 clean choruses of each at 60",
+   "steps": [
+    "one",
+    "beat"
    ],
    "theme": {
     "glyph": "form",
     "title": "I, IV and V",
     "line": "Four bars home, two away and two back, then the turnaround. C, F and G in this song."
-   }
-  },
-  {
-   "title": "On every beat",
-   "skill": "The chord of the bar, four times a bar",
-   "goal": "2 clean choruses at 60",
-   "steps": [
-    "beat"
-   ],
-   "theme": {
-    "glyph": "bars:1234",
-    "title": "Four a bar",
-    "line": "The same shape on every beat. Lift between them, and move on the 1."
    }
   },
   {
@@ -106,30 +104,12 @@
  ],
  "steps": [
   {
-   "id": "form",
+   "id": "find-chords",
    "kind": "card",
-   "title": "Twelve bars",
-   "figure": "form",
+   "title": "Find the chords",
+   "figure": "find",
    "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
-   ],
-   "card": "A blues is twelve bars: three lines of four. It uses three chords, called I, IV and V, and they always come in this order. Listen to the bass walk through it.",
-   "coach": {
-    "intro": "Twelve bars, three chords. Watch it go round."
-   }
-  },
-  {
-   "id": "chords",
-   "kind": "card",
-   "title": "Tutwiler's three chords",
-   "figure": "chords",
-   "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
-   ],
+   "band": [],
    "pattern": [
     {
      "beat": 1,
@@ -147,64 +127,9 @@
      "finger": 1
     }
    ],
-   "card": "Tutwiler is in C. So its I is C, its IV is F and its V is G. Each one is three notes under the left hand: pinky, middle finger, thumb. They are all white keys, and it is the same shape in three places.",
+   "card": "Play the lit keys. Let go, and it moves on.",
    "coach": {
-    "intro": "C, F and G. The same shape, three places."
-   }
-  },
-  {
-   "id": "kind",
-   "kind": "card",
-   "title": "Major chords, minor tune",
-   "figure": "keys",
-   "tempo": 84,
-   "band": [
-    "drums",
-    "bass"
-   ],
-   "keys": [
-    {
-     "title": "Major",
-     "line": "Left hand · the chords",
-     "notes": [
-      48,
-      52,
-      55
-     ],
-     "fingers": [
-      5,
-      3,
-      1
-     ],
-     "mark": [
-      52
-     ]
-    },
-    {
-     "title": "Minor",
-     "line": "Right hand · the melody, later",
-     "notes": [
-      60,
-      63,
-      65,
-      67,
-      70
-     ],
-     "fingers": [
-      1,
-      2,
-      3,
-      4,
-      5
-     ],
-     "mark": [
-      63
-     ]
-    }
-   ],
-   "card": "These chords are major: the middle note of C is an E. The tune of a blues is minor, where that note is an E♭, one key lower. Major chords under a minor tune is how most blues is built. The left hand first.",
-   "coach": {
-    "intro": "Major chords under a minor tune. That rub is the blues."
+    "intro": "Pinky on C. Middle finger, thumb."
    }
   },
   {
@@ -245,7 +170,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "That's the progression. Twelve bars, three chords."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "beat",
@@ -330,7 +256,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "Four a bar, all the way round."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "speed",
@@ -415,7 +342,8 @@
     "slow": "Clean at {tempo}. Keep it at {gateTempo}.",
     "passed": "Eighty-four. That's the song's speed.",
     "unlock": "Clean. Up 12. {channel} are in."
-   }
+   },
+   "figure": "hands"
   },
   {
    "id": "hold",
@@ -501,7 +429,8 @@
     "join": "From the top.",
     "slow": "Clean at {tempo}. It counts at {gateTempo}.",
     "passed": "You have the progression. Now the song."
-   }
+   },
+   "figure": "hands"
   }
  ],
  "songs": [

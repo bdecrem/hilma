@@ -124,7 +124,7 @@ def card(code, sid, groups):
             'keys': [{'title': c, 'line': t['captions'][c], 'notes': notes, 'fingers': fingers, 'mark': mark} for c, notes, fingers, mark in groups],
             'card': t['card'], 'coach': t['coach']}
 
-def find(code, sid, pattern, hand=None, sevens=False, cycle=None):
+def find(code, sid, pattern, hand=None, sevens=False, cycle=None, **more):
     """Find it: a card that walks the pattern's shapes, waiting for each (HandsFigure), no band.
     A pattern with a cycle is walked once through (a run up and back, a chord's moves); without,
     bar by bar through the form."""
@@ -133,6 +133,7 @@ def find(code, sid, pattern, hand=None, sevens=False, cycle=None):
     if hand: e['hand'] = hand
     if sevens: e['form'] = FORM7; e['chords'] = CHORDS7
     if cycle: e['cycle'] = cycle
+    e.update(more)
     e.update(pattern=pattern, card=t['card'], coach=t['coach'])
     return e
 
@@ -169,30 +170,76 @@ def bluesy(out):
                      'skill': g['skill'], 'goal': 'Played to the end with an A (90% or better)', 'after': 3, 'invite': g['invite']}]
     return save(out)
 
-def melody(out):
-    """Lesson 3: after the five notes and the blue note, the left hand's two notes, then both."""
-    walk = [(0, 1, 60, 1), (0, 2, 63, 2), (0, 3, 65, 3), (0, 4, 67, 4), (1, 1, 70, 5), (1, 2, 67, 4), (1, 3, 65, 3), (1, 4, 63, 2)]
-    both = shell('left', 0) + shell('left', 1) + [{'bar': b, 'beat': bt, 'note': n, 'finger': f, 'hand': 'right'} for b, bt, n, f in walk]
-    new = [
-        card('W4', 'shell-card', [(c, [ROOT[c], SEVENTH[c]], [5, 1], [SEVENTH[c]]) for c in ('C7', 'F7', 'G7')]),
-        play('W4', 'shells', shell(), 60, ['drums', 'bass'], hand='left'),
-        play('W4', 'together', both, 60, ['drums', 'bass'], hand='both', cycle=2, flats=True),
-    ]
-    jam = [s for s in out['steps'] if s['kind'] == 'free']
-    out['steps'] = [s for s in out['steps'] if s['kind'] != 'free'] + new + jam
-    out['lessons'] += rows('W4', [['shell-card', 'shells'], ['together']], ['keys:17', 'alone'])
+def like(code, sid, step):
+    """Find it on a step's own shapes: its pattern, hand, cycle, form and chords."""
+    return find(code, sid, step['pattern'], hand=step.get('hand'), cycle=step.get('cycle'),
+                **{k: step[k] for k in ('form', 'chords') if k in step})
+
+def row(t, steps):
+    return {'title': t['title'], 'skill': t['skill'], 'goal': t['goal'], 'steps': steps, 'theme': t['theme']}
+
+def triads(out):
+    """Lessons 1, 9-10 and 11: part 1 is Find the chords, the triads bar by bar with no band, in
+    place of the form, chords and kind cards (Bart, 2026-12-13: the hands picture "much much better
+    than what we did before, so update the app throughout"); part 2 is the chord on the 1, then on
+    every beat, with the band and the hands over the bars. Three parts stay three, so a finished
+    lesson stays finished."""
+    code = out['code']
+    t = TEXT[code]
+    st = {s['id']: s for s in out['steps']}
+    for sid in ('one', 'beat', 'speed', 'hold', 'groove'):
+        if sid in st: st[sid]['figure'] = 'hands'
+    chords = find(code, 'find-chords', st['one']['pattern'])
+    out['steps'] = [chords] + [s for s in out['steps'] if s['id'] not in ('form', 'chords', 'kind')]
+    old = out['lessons']
+    play2 = {**t['lessons']['play'], 'steps': ['one', 'beat'], 'theme': old[0]['theme']}
+    out['lessons'] = [row(t['lessons']['find'], ['find-chords']), play2] + old[2:]
     return save(out)
 
+def melody(out):
+    """Lesson 3: Find the five notes, then with the band; Find the blue note, then with the band;
+    the left hand's two notes, found and then played; then both hands. Each Find it walks the
+    step's own shapes once (key by key up and back, or bar by bar)."""
+    t = TEXT['W4']['lessons']
+    st = {s['id']: s for s in out['steps']}
+    walk = [(0, 1, 60, 1), (0, 2, 63, 2), (0, 3, 65, 3), (0, 4, 67, 4), (1, 1, 70, 5), (1, 2, 67, 4), (1, 3, 65, 3), (1, 4, 63, 2)]
+    both = shell('left', 0) + shell('left', 1) + [{'bar': b, 'beat': bt, 'note': n, 'finger': f, 'hand': 'right'} for b, bt, n, f in walk]
+    shells = play('W4', 'shells', shell(), 60, ['drums', 'bass'], hand='left', figure='hands')
+    jam = [s for s in out['steps'] if s['kind'] == 'free']
+    out['steps'] = [like('W4', 'find-five', st['penta']), st['penta'], st['penta-swing'],
+                    like('W4', 'find-blue', st['blue']), st['blue'],
+                    like('W4', 'find-shells', shells), shells,
+                    play('W4', 'together', both, 60, ['drums', 'bass'], hand='both', cycle=2, flats=True)] + jam
+    five, blue = out['lessons']
+    out['lessons'] = [row(t['find-five'], ['find-five']), {**five, 'title': t['penta'], 'steps': ['penta', 'penta-swing']},
+                      row(t['find-blue'], ['find-blue']), {**blue, 'title': t['blue'], 'steps': ['blue']},
+                      row(t['find-shells'], ['find-shells']), row(t['shells'], ['shells']), row(t['together'], ['together'])]
+    for g in out['songs']: g['after'] = 4
+    for j in out['jams']: j['after'] = 4
+    return save(out)
+
+def thumb(c, tops, bar):
+    """One bar of the boogie under the hand, a beat a pair: the pinky's root, the thumb `tops` above."""
+    r = ROOT[c + '7']
+    return [{'bar': bar, 'beat': i + 1, 'note': n, 'finger': f} for i, top in enumerate(tops) for n, f in ((r, 5), (r + top, 1))]
+
 def boogie(out):
-    """Lesson 4: the boogie with pinky and thumb, the rock first, then the walk up to the seventh."""
+    """Lesson 4: the boogie with pinky and thumb. Find the rock, then the rock with the band; Find
+    the walk up, then the walk with the band. Each Find it is one bar of each chord (C, F, G): the
+    shapes change inside the bar, so twelve bars would be 24 to 48 shapes."""
+    t = TEXT['W3']['lessons']
+    hands = dict(sevens=False, figure='hands')
     out['steps'] = [
-        play('W3', 'rock', lump([7, 9, 7, 9]), 72, ['drums', 'bass'], sevens=False),
-        play('W3', 'rock-swing', lump([7, 7, 7, 7], late=[9, 9, 9, 9]), 60, ['drums', 'bass'], sevens=False, feel='shuffle'),
-        play('W3', 'boogie', lump([7, 9, 10, 9]), 72, ['drums', 'bass'], sevens=False),
-        play('W3', 'boogie-up', lump([7, 9, 10, 9]), 84, ['drums', 'bass', 'horns'], sevens=False),
+        find('W3', 'find-rock', thumb('C', [7, 9], 0) + thumb('F', [7, 9], 4) + thumb('G', [7, 9], 8), cycle=12),
+        play('W3', 'rock', lump([7, 9, 7, 9]), 72, ['drums', 'bass'], **hands),
+        play('W3', 'rock-swing', lump([7, 7, 7, 7], late=[9, 9, 9, 9]), 60, ['drums', 'bass'], feel='shuffle', **hands),
+        find('W3', 'find-walk', thumb('C', [7, 9, 10, 9], 0) + thumb('F', [7, 9, 10, 9], 4) + thumb('G', [7, 9, 10, 9], 8), cycle=12),
+        play('W3', 'boogie', lump([7, 9, 10, 9]), 72, ['drums', 'bass'], **hands),
+        play('W3', 'boogie-up', lump([7, 9, 10, 9]), 84, ['drums', 'bass', 'horns'], **hands),
     ]
-    out['lessons'] = rows('W3', [['rock', 'rock-swing'], ['boogie', 'boogie-up']], ['rock', 'walk'])
-    for g in out['songs']: g['after'] = 2
+    out['lessons'] = [row(t['find-rock'], ['find-rock']), row(t['rock'], ['rock', 'rock-swing']),
+                      row(t['find-walk'], ['find-walk']), row(t['boogie'], ['boogie', 'boogie-up'])]
+    for g in out['songs']: g['after'] = 4
     return save(out)
 
 # The curriculum's own titles, day counts and lines.
@@ -209,12 +256,12 @@ PATH = [
 ]
 
 built = {
-    '1': cut('B0', 'W1', '12-bar in C', PATH[0]['line'], [0, 1, 2], songs=[(0, 3)]),
+    '1': triads(cut('B0', 'W1', '12-bar in C', PATH[0]['line'], [0, 1, 2], songs=[(0, 3)])),
     '2': bluesy(cut('B0', 'W2', 'Make it bluesy', PATH[1]['line'], [3, 5], songs=[(2, 2)])),
     '3': melody(cut('B0', 'W4', 'Right hand melody', PATH[2]['line'], [6, 7], songs=[(3, 2)], jam=2)),
     '4': boogie(cut('B0', 'W3', 'Boogie left hand', PATH[3]['line'], [4], songs=[(1, 1)])),
-    '9-10': cut('B1', 'W9', 'Same routine in G', PATH[7]['line'], [0, 1, 2, 3, 4, 5], songs=[(0, 3), (1, 4), (2, 6)], jam=6),
-    '11': cut('B2', 'W11', 'Minor blues in A', PATH[8]['line'], [0, 1, 2, 3, 4, 5], songs=[(0, 3), (1, 4), (2, 6)], jam=6),
+    '9-10': triads(cut('B1', 'W9', 'Same routine in G', PATH[7]['line'], [0, 1, 2, 3, 4, 5], songs=[(0, 3), (1, 4), (2, 6)], jam=6)),
+    '11': triads(cut('B2', 'W11', 'Minor blues in A', PATH[8]['line'], [0, 1, 2, 3, 4, 5], songs=[(0, 3), (1, 4), (2, 6)], jam=6)),
 }
 # The warm-up before every session: C major, hands separate, then the C blues scale.
 cut('S1', 'W0', 'Warm-up', 'C major, hands separate. Add the C blues scale from lesson 3.', [2, 4, 5])
