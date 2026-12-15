@@ -22,10 +22,10 @@ const projects: Project[] = [
     status: 'wip',
   },
   {
-    name: 'takt',
-    url: 'https://takt.pizza',
-    shortDesc: 'keyboard and piano lessons for adults, around two specific genres: blues (mostly) and underground electronic (wip). play-along to songs, a game map, the music fundamentals, but in a grown-up setting.',
-    fullDesc: 'mac and iphone app.',
+    name: 'wrong note',
+    url: 'https://wrongnote.xyz',
+    shortDesc: 'you’re already playing the wrong notes, so you’re off to a great start. a mac app that teaches keyboard beginners to play the blues: real piano lessons, as loose as the blues. one year, twenty minutes a day.',
+    fullDesc: 'mac app.',
     status: 'wip',
   },
   {
