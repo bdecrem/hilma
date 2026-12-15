@@ -84,7 +84,7 @@ export function sorgeServer(ctx = {}) {
         return text(`${plural(ids.length, 'lead')} saved for ${c.title}`)
       })),
 
-    tool('start_collection', `Collect the documents of one source into a chapter: a separate collector finds them, downloads them and the app adds them to the library, while the conversation goes on. One call per source. Up to ${jobs.RULES.autoLimit} documents starts at once (and adds at most ${jobs.RULES.autoLimit}). More than ${jobs.RULES.autoLimit}, or any request once more than ${jobs.RULES.weekLimit} documents were collected in the last 7 days, waits for Bart's OK: the app texts him, and the result says so. A single PDF or link is a collection of one. Start one only when the person asks for it.`,
+    tool('start_collection', `Collect the documents of one source into a chapter: a separate collector finds them, downloads them and the app adds them to the library, while the conversation goes on. One call per source. Up to ${jobs.RULES.autoLimit} documents starts at once. More than ${jobs.RULES.autoLimit} waits for Bart's OK: the app texts him, and the result says so. A single PDF or link is a collection of one. Start one only when the person asks for it.`,
       { chapter_id: z.string(),
         title: z.string().describe('what is being collected, as it will read in "Collecting <title>": e.g. "Bush\'s public papers on PEPFAR"'),
         what: z.string().describe('for the collector: the source and its address, exactly what to get and what to leave out, dates, and anything you already know about where the documents are listed'),

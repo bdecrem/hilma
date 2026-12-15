@@ -94,13 +94,15 @@ Decided by Bart (by voice, Dec 11; the terminal conversation before it):
   sandbox cannot start, nothing starts. `check/confine.mjs` proves it on the mini (2026-12-11: reading
   `~/.sorge.env`, `~/.ssh` and `~/.claude.json` by shell, writing to `~` by shell, Read of `~/.sorge.env` and
   Write to `~` all refused; writing inside the folder and reaching govinfo.gov worked).
-- **Approval before cost** (Bart's numbers, enforced in `lib/jobs.mjs`): up to 50 documents in one request starts at
-  once and may add at most 50. More than 50 waits; so does every request once the documents collected in the last 7
-  days (added by finished collections, plus what running and queued ones may still add) pass 250. A waiting request
-  texts Bart: who asks, the source, the chapter, the count, the cost at 40 cents a document in plan usage, "Reply yes
-  or no." On yes it starts with a limit of the approved count; on no it is cancelled and the conversation line says
-  so. If the collector finds more than was approved, the rest becomes a new request that always waits for Bart.
-  Signed in as Bart, the Library shows "Collect" / "Don't collect" beside a waiting request.
+- **Bart's OK** is a fail-safe against accidents, for large requests only (his numbers of 2026-12-15, "over $200 or 500
+  documents"; enforced in `lib/jobs.mjs`, `RULES`). Up to 500 documents, about $200 at 40 cents each, starts at once.
+  More waits and texts Bart: who asks, the source, the chapter, the count, the cost in plan usage, "Reply yes or no."
+  On yes it starts; on no it is cancelled and the conversation line says so. One collecting run never spends more than
+  $200 (`maxBudgetUsd`) unless he approved more. What the collector found beyond its run is collected next by itself,
+  until the source passes 500 in all (or what he approved); then it waits for him. A run that added nothing is not
+  followed by another. Signed in as Bart, the Library shows "Collect" / "Don't collect" beside a waiting request.
+- **A collector that hangs**: silent for 20 minutes, it is stopped and started again in the same folder, at most twice
+  (two approved on 2026-12-14 hung for a day until a restart).
 - **The iMessage route.** Out: `lib/notify.mjs` posts to `https://ola.cx/api/hannelore/imsg` with
   `SORGE_BRIDGE_SECRET` (on Vercel `HANNELORE_BRIDGE_SECRET`, the same value); that route sends through the same
   bridge as Venture's texts, to Bart's phone, every text starting "Hannelore:" (the webhook drops those echoes). In:

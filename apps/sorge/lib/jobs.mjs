@@ -5,12 +5,14 @@
 //   manifest and runs ingest/ingest.mjs on it, a document at a time, so the Library fills as it goes) → done
 // or failed / cancelled. The collector never writes to the library; it runs confined (lib/confine.mjs).
 //
-// Approval before cost (Bart, 2026-12-11), enforced here and not left to the model:
-//   - up to 50 documents in one request: collected at once, and the most it may add is 50;
-//   - more than 50: the request waits; Bart gets a text (lib/notify.mjs) and answers yes or no, or in the app;
-//   - once the documents collected in the last 7 days pass 250, every request waits for him, whatever its size;
-//   - a collection never adds more than was approved (limit_docs); what the collector found beyond it becomes a new
-//     request for the rest, which waits for Bart.
+// Bart's OK is a fail-safe against accidents, for large requests only (Bart, 2026-12-15: "only LARGE requests should
+// require my signup ... over $200 or 500 documents"; before, 50 in one request or 250 in a week), enforced here:
+//   - up to 500 documents, which is about $200: collected at once, and the most it may add is 500;
+//   - more than 500: the request waits; Bart gets a text (lib/notify.mjs) and answers yes or no, or in the app;
+//   - no single collecting run spends more than $200 (more only when he approved more): it stops there;
+//   - what the collector found and did not bring in is collected next by itself, until the source as a whole passes
+//     500 (or the number he approved); then the rest waits for him.
+// A collector that goes silent for 20 minutes is stopped and started again, at most twice (Dec 14: two hung for a day).
 import { query } from '@anthropic-ai/claude-agent-sdk'
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
@@ -24,7 +26,7 @@ import { textBart } from './notify.mjs'
 import { DATA, MODEL } from './config.mjs'
 import { refreshStats } from './db.mjs'
 
-export const RULES = { autoLimit: 50, weekLimit: 250, dollarsPerDoc: 0.4, concurrency: 2 }
+export const RULES = { autoLimit: 500, maxDollars: 200, dollarsPerDoc: 0.4, concurrency: 2, silentMs: 20 * 60e3, restarts: 2 }
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const APP = path.join(HERE, '..')
 const JOBS = path.join(DATA, 'jobs')
@@ -33,6 +35,7 @@ const BRIEF = fs.readFileSync(path.join(HERE, 'collector-brief.md'), 'utf8')
 const FINAL = ['done', 'failed', 'cancelled']
 const ID_RE = /^[a-z0-9][a-z0-9.-]{2,90}$/
 const running = new Map()   // job id → { abort, child }
+const stalls = new Map()    // job id → how often its collector went silent
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), 'collect', ...a)
 const plural = (n, w) => `${Number(n).toLocaleString('en-US')} ${w}${n === 1 ? '' : 's'}`
 const who = s => s ? s[0].toUpperCase() + s.slice(1) : 'Someone'
@@ -66,13 +69,10 @@ export async function request({ chapter, chat = null, by, title, what, note = nu
   const n = Math.round(Number(estimate))
   if (!Number.isFinite(n) || n < 1) throw new Error('give an estimate of how many documents (a whole number, at least 1)')
   if (!String(title || '').trim() || !String(what || '').trim()) throw new Error('a collection needs a title and what to get')
-  const week = store.jobs.committedWeek()
-  const reason = approvedBy ? null : mustAsk ? mustAsk
-    : n > RULES.autoLimit ? `more than ${RULES.autoLimit} documents`
-    : week > RULES.weekLimit ? `${week} documents collected in the last 7 days, past ${RULES.weekLimit}` : null
+  const reason = approvedBy ? null : mustAsk ? mustAsk : n > RULES.autoLimit ? `more than ${RULES.autoLimit} documents` : null
   const id = store.jobs.create({ chapter_id: c.id, chat_id: chat, requested_by: String(by).toLowerCase(), request_note: note,
     title: String(title).trim(), what: String(what).trim(), estimate: n,
-    limit_docs: approvedBy ? n : reason ? 0 : RULES.autoLimit,
+    limit_docs: approvedBy ? Math.max(n, RULES.autoLimit) : reason ? 0 : RULES.autoLimit,
     state: reason ? 'waiting' : 'queued', approval: approvedBy ? 'yes' : reason ? 'asked' : null, approval_reason: reason,
     asked_at: reason ? new Date().toISOString() : null, parent_id: parent,
     ...(approvedBy ? { decided_by: approvedBy, decided_at: new Date().toISOString() } : {}) })
@@ -86,8 +86,7 @@ export async function request({ chapter, chat = null, by, title, what, note = nu
 
 async function askBart(j, opts) {
   const c = chapters.get(j.chapter_id)
-  const week = j.approval_reason?.includes('7 days') ? ` This week's collections are past ${RULES.weekLimit} documents.` : ''
-  return textBart(`${who(j.requested_by)} asks to collect ${j.title} for the chapter ${c?.title || j.chapter_id}: about ${plural(j.estimate, 'document')}, about ${cost(j.estimate)} in plan usage.${week} Reply yes or no.`, opts)
+  return textBart(`${who(j.requested_by)} asks to collect ${j.title} for the chapter ${c?.title || j.chapter_id}: about ${plural(j.estimate, 'document')}, about ${cost(j.estimate)} in plan usage. Reply yes or no.`, opts)
 }
 // for check/approval: the text a waiting request sends, built and stopped before it leaves (dry: 'local' or 'remote')
 export const previewText = (id, dry) => askBart(store.jobs.get(id), { dry })
@@ -97,7 +96,7 @@ export function decide(id, yes, by) {
   if (!j) throw new Error('no such collection')
   const t = new Date().toISOString()
   const ok = yes
-    ? store.jobs.move(id, ['waiting'], { state: 'queued', approval: 'yes', decided_by: by, decided_at: t, limit_docs: j.estimate, error: null })
+    ? store.jobs.move(id, ['waiting'], { state: 'queued', approval: 'yes', decided_by: by, decided_at: t, limit_docs: Math.max(j.estimate, RULES.autoLimit), error: null })
     : store.jobs.move(id, ['waiting'], { state: 'cancelled', approval: 'no', decided_by: by, decided_at: t, finished: t })
   if (!ok) throw new Error(`that request is no longer waiting (it is ${j.state})`)
   log(id, yes ? 'approved' : 'refused', 'by', by)
@@ -175,10 +174,14 @@ async function runJob(id) {
         if (found !== store.jobs.get(id).found && store.jobs.get(id).state === 'collecting') store.jobs.update(id, { found })
       } catch {}
     }, 4000)
-    let result = null, error = null
+    let result = null, error = null, silent = false, quiet = null
+    const heard = () => { clearTimeout(quiet); quiet = setTimeout(() => { silent = true; abort.abort() }, RULES.silentMs) }
+    heard()
     try {
       for await (const m of query({ prompt: 'Read job.json in your folder and do the collection it describes.', options: {
-        ...confinedOptions(dir), model: MODEL, effort: 'high', systemPrompt: BRIEF, maxTurns: 600, persistSession: false, abortController: abort } })) {
+        ...confinedOptions(dir), model: MODEL, effort: 'high', systemPrompt: BRIEF, maxTurns: 600, persistSession: false, abortController: abort,
+        maxBudgetUsd: Math.max(RULES.maxDollars, j.estimate * RULES.dollarsPerDoc) } })) {
+        heard()
         if (m.type === 'assistant') for (const b of m.message?.content || []) {
           if (b.type === 'text' && b.text.trim()) w(`say: ${b.text.trim().slice(0, 2000)}`)
           if (b.type === 'tool_use') w(`${b.name}: ${JSON.stringify(b.input).slice(0, 600)}`)
@@ -190,14 +193,22 @@ async function runJob(id) {
         if (m.type === 'result') result = m
       }
     } catch (e) { error = abort.signal.aborted ? 'cancelled' : String(e?.message || e) }
-    finally { clearInterval(status) }
+    finally { clearInterval(status); clearTimeout(quiet) }
     w(`collector ended: ${result?.subtype || error} cost ${result?.total_cost_usd ?? '?'}`)
     logf.end()
     if (result?.total_cost_usd != null) store.jobs.update(id, { cost_usd: result.total_cost_usd })
     if (cancelled(id)) return
+    if (silent && result?.subtype !== 'success') {
+      const n = (stalls.get(id) || 0) + 1
+      stalls.set(id, n)
+      log(id, 'silent for 20 minutes,', n <= RULES.restarts ? 'starting it again' : 'giving up')
+      if (n > RULES.restarts) return fail(id, 'the collecting kept stopping halfway; ask again later')
+      store.jobs.update(id, { state: 'queued' })   // it carries on from its own folder
+      return
+    }
     if (error || result?.subtype !== 'success') {
       const why = error || [result?.subtype, ...(result?.errors || [])].join(': ')
-      return fail(id, /limit|429|overloaded/i.test(why) ? 'the plan\'s usage limit was reached; ask again later' : `the collecting did not finish (${why.slice(0, 200)})`)
+      return fail(id, /budget/i.test(why) ? `it reached $${Math.max(RULES.maxDollars, j.estimate * RULES.dollarsPerDoc)} in plan usage and was stopped` : /limit|429|overloaded/i.test(why) ? 'the plan\'s usage limit was reached; ask again later' : `the collecting did not finish (${why.slice(0, 200)})`)
     }
     await addPhase(id, dir)
   } finally { running.delete(id); kick() }
@@ -275,22 +286,25 @@ async function addPhase(id, dir, resumed = false) {
   const KEEP = new Set(['job.json', 'manifest.json', 'approved.json', 'source-note.md', 'status.json'])
   for (const f of fs.readdirSync(dir)) if (!KEEP.has(f)) fs.rmSync(path.join(dir, f), { recursive: true, force: true })
   refreshStats()
+  const rest = over.length + more.length
+  if (rest && !added) notGot.push(...over.concat(more).map(x => ({ what: String(x.title).slice(0, 300), why: 'found, not collected' })))
   if (cancelled(id)) { store.jobs.update(id, { added, not_got: notGot }); return }
   store.jobs.update(id, { state: 'done', added, not_got: notGot, finished: new Date().toISOString(),
     summary: `${plural(added, 'document')} added${notGot.length ? `; could not be got: ${notGot.map(x => `${x.what} (${x.why})`).join('; ')}` : ''}.` })
   log(id, 'done', added, 'added', notGot.length, 'not got')
-  // what the collector found and did not bring in is a new request. Inside the number Bart already said yes to, it
-  // starts by itself (Dec 11: 13 Congressional Record items of an approved 60 asked him a second time); beyond it, it waits for him
-  const rest = over.length + more.length
-  const within = j.approval === 'yes' && added + rest <= j.limit_docs
-  if (rest) {
+  // what the collector found and did not bring in is a new request, which starts by itself while the source as a whole
+  // stays inside 500 or the number Bart said yes to; past that it waits for him. A run that added nothing ends there.
+  let total = added
+  for (let p = j.parent_id && store.jobs.get(j.parent_id); p; p = p.parent_id && store.jobs.get(p.parent_id)) total += p.added || 0
+  const within = total + rest <= Math.max(RULES.autoLimit, j.approval === 'yes' ? j.limit_docs : 0)
+  if (rest && added) {
     const list = [...over.map(e => `${e.title}${e.doc_date ? ` (${e.doc_date})` : ''}: ${e.source_url || e.file_url || ''}`),
       ...more.map(x => `${x.title}${x.date ? ` (${x.date})` : ''}: ${x.url || ''}`)].slice(0, 300).join('\n')
     const r = await request({ chapter: j.chapter_id, chat: j.chat_id, by: j.requested_by, note: j.request_note, estimate: rest,
       title: `${j.title.replace(/ \(the rest\)$/, '')} (the rest)`,
       what: `${j.what}\n\nAn earlier collection of this source brought in ${added}; these were found and not yet collected:\n${list}`,
-      ...(within ? { approvedBy: j.decided_by } : { mustAsk: 'the rest of a collection, beyond what was approved' }), parent: id })
-    log(id, within ? 'the rest starts, inside what was approved:' : 'the rest waits for Bart:', r.job.id)
+      ...(within ? (j.approval === 'yes' ? { approvedBy: j.decided_by } : {}) : { mustAsk: `the rest of a collection, past ${RULES.autoLimit} documents in all` }), parent: id })
+    log(id, within ? 'the rest starts:' : 'the rest waits for Bart:', r.job.id)
   }
 }
 const plainFailure = s => /HTTP 404/.test(s) ? 'the link no longer works' : /HTTP 40[13]/.test(s) ? 'the site refused it'

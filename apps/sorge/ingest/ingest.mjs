@@ -103,21 +103,38 @@ async function pdfPages(file, lang) {
   return { pages, ocred }
 }
 
-// HTML transcript: the text between two markers, split into pages of about 4,000 characters at paragraph breaks
+// where a marker stands in the text, whatever the spaces and line breaks between its words (tags leave them behind)
+function findMarker(s, marker) {
+  const m = s.match(new RegExp(marker.trim().split(/\s+/).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('\\s*')))
+  return m ? m.index : -1
+}
+// HTML transcript: the text between two markers, split into pages of about 4,000 characters at paragraph breaks.
+// Headers, footers and menus are left out; when the start marker stands in one of them (an article's own <header> with
+// its byline: Zoellick's essays, 2026-12-15), the page is read again with them in.
 function htmlPages(file, e) {
-  let s = fs.readFileSync(file, 'utf8').replace(/<(script|style|nav|header|footer)[\s\S]*?<\/\1>/gi, '')
-  s = s.replace(/<\/(p|div|h\d|li|tr|blockquote)>|<br\s*\/?>/gi, '\n\n').replace(/<[^>]+>/g, '')
-  s = s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
-    .replace(/&#0?39;|&rsquo;|&lsquo;/g, "'").replace(/&ldquo;|&rdquo;/g, '"').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&sect;/g, '§').replace(/&pound;/g, '£')
-  if (e.selector_start) { const i = s.indexOf(e.selector_start); if (i < 0) throw new Error('start marker not found'); s = s.slice(i) }
-  if (e.selector_end) { const i = s.indexOf(e.selector_end); if (i > 0) s = s.slice(0, i) }
+  const raw = fs.readFileSync(file, 'utf8')
+  let s = htmlText(raw, 'script|style|nav|header|footer')
+  if (e.selector_start) {
+    let i = findMarker(s, e.selector_start)
+    if (i < 0) { s = htmlText(raw, 'script|style'); i = findMarker(s, e.selector_start) }
+    if (i < 0) throw new Error('start marker not found')
+    s = s.slice(i)
+  }
+  if (e.selector_end) { const i = findMarker(s, e.selector_end); if (i > 0) s = s.slice(0, i) }
   const paras = s.split(/\n\s*\n/).map(x => x.replace(/[ \t]+/g, ' ').trim()).filter(Boolean)
   const pages = []; let cur = ''
   for (const p of paras) { if (cur && cur.length + p.length > 4000) { pages.push(cur); cur = '' } cur += (cur ? '\n\n' : '') + p }
   if (cur) pages.push(cur)
   return { pages, ocred: [] }
+}
+function htmlText(raw, drop) {
+  let s = raw.replace(new RegExp(`<(${drop})\\b[\\s\\S]*?<\\/\\1>`, 'gi'), '')
+  s = s.replace(/<\/(p|div|h\d|li|tr|blockquote)>|<br\s*\/?>/gi, '\n\n').replace(/<[^>]+>/g, '')
+  s = s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
+    .replace(/&#0?39;|&rsquo;|&lsquo;/g, "'").replace(/&ldquo;|&rdquo;/g, '"').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&sect;/g, '§').replace(/&pound;/g, '£')
+  return s
 }
 
 const has_ = db.prepare('SELECT pages, (SELECT count(*) FROM pages WHERE document_id = ?1) AS n FROM documents WHERE id = ?1')
