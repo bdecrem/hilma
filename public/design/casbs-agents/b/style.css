@@ -92,10 +92,9 @@ button, input, textarea { font: inherit; color: inherit; }
   .shot-frame > div { padding: 24px; }
   .desk, .desk-2 { grid-template-columns: 1fr; grid-template-rows: auto 1fr; height: auto; min-height: 100dvh; }
   .rail { flex-direction: row; align-items: center; border-right: 0; border-bottom: 1px solid var(--rule); padding: 12px 16px; overflow: hidden; }
-  .rail .word { padding: 0 8px 0 0; }
-  .rail h2, .rail a.p:not([aria-current]), .rail .sub { display: none; }
-  .rail .me { margin: 0 0 0 auto; padding: 0; }
-  .rail a.p[aria-current] { background: none; padding: 0 0 0 12px; border-left: 1px solid var(--rule); border-radius: 0; color: var(--soft); }
+  .rail .word { padding: 0; white-space: nowrap; }
+  .rail h2, .rail a.p, .rail .sub { display: none; }
+  .rail .me { margin: 0 0 0 auto; padding: 0; white-space: nowrap; color: var(--soft); }
   .bar { padding: 12px 16px; }
   .scroll { padding: 24px 16px; }
   .compose { position: sticky; bottom: 0; padding: 8px 12px 16px; background: var(--pane); }
