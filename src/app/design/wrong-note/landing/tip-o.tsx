@@ -1,14 +1,15 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
+import { isEflat, preload, tune } from './piano'
 
-// The fallen o in "wrong" is the only thing on the page that makes a sound. Each tap plays the next note of a
-// blues line in C; tap fast and you play the lick. Every E flat comes out a little flat, and the lit E flat on
-// the keyboard jolts. Two seconds without a tap and the line starts over.
-// Piano: two notes from Takt's piano (pno-61, pno-67), pitched to the rest by playback rate.
+// The two things on the page you can play, one note a tap (piano.ts): the fallen o in "wrong" and the knocked-out
+// E flat on the keyboard, each with its own tune. Tap fast and you play the lick. Each one moves when the other
+// lands on an E flat.
 
-// MIDI numbers, C4 = 60. 63 is the E flat.
-const LINE = [
+// MIDI numbers, C4 = 60; 63 is the E flat.
+// The o: a blues line in C, up high.
+const O_LINE = [
   67, 70, 72, 70, 67, 63, 64, 60, // over C
   67, 70, 72, 70, 67, 63, 64, 60,
   72, 70, 65, 66, 67, 63, 64, 60, // over F, back to C
@@ -16,81 +17,78 @@ const LINE = [
   63, 64, 67, 70, 72, 70, 67, 63, // turnaround up and back
   64, 60, 63, 64, 67, 63, 64, 60,
 ]
-const OFF_CENTS = -35 // how far the E flat is out
-const RESET_MS = 2000
-const SAMPLES = [
-  { midi: 61, url: '/design/wrong-note/pno-61.m4a' },
-  { midi: 67, url: '/design/wrong-note/pno-67.m4a' },
+// The E flat: a boogie-woogie walking bass in C, down low, its flat third bent in.
+const EB_LINE = [
+  48, 52, 55, 57, 58, 57, 55, 51, // C
+  48, 52, 55, 57, 58, 57, 55, 51,
+  53, 57, 60, 62, 63, 62, 60, 57, // F
+  48, 52, 55, 57, 58, 57, 55, 51, // C
+  55, 59, 62, 64, 65, 64, 62, 59, // G
+  53, 57, 60, 62, 63, 62, 60, 57, // F
+  48, 51, 52, 55, 43, 47, 50, 55, // C, then the turnaround on G
 ]
 
-type Audio = { ctx: AudioContext; buffers: Promise<AudioBuffer>[] }
+function hop(el: Element | null) {
+  el?.animate(
+    [
+      { transform: 'translateY(0.2em) rotate(-8deg)' },
+      { transform: 'translateY(0.04em) rotate(-3deg)', offset: 0.3 },
+      { transform: 'translateY(0.2em) rotate(-8deg)' },
+    ],
+    { duration: 160, easing: 'ease-out' },
+  )
+}
+
+function jolt(el: Element | null) {
+  el?.animate(
+    [
+      { transform: 'none' },
+      { transform: 'translate(0, 6px) rotate(-2deg)', offset: 0.25 },
+      { transform: 'translate(0, -2px) rotate(1deg)', offset: 0.6 },
+      { transform: 'none' },
+    ],
+    { duration: 220, easing: 'ease-out' },
+  )
+}
+
+function wiggle(el: Element | null) {
+  el?.animate(
+    [
+      { transform: 'none' },
+      { transform: 'rotate(-3.5deg)', offset: 0.2 },
+      { transform: 'rotate(2.5deg)', offset: 0.45 },
+      { transform: 'rotate(-1.2deg)', offset: 0.7 },
+      { transform: 'none' },
+    ],
+    { duration: 300, easing: 'ease-out' },
+  )
+}
 
 export function TipO() {
-  const audio = useRef<Audio | null>(null)
-  const step = useRef(0)
-  const last = useRef(0)
   const o = useRef<HTMLSpanElement>(null)
-  // The two samples (42 KB) are fetched once the page is up, so the first tap is not silent.
-  const files = useRef<Promise<ArrayBuffer>[] | null>(null)
+  const playO = useRef(tune(O_LINE))
+
   useEffect(() => {
-    const t = setTimeout(() => { files.current ??= SAMPLES.map((s) => fetch(s.url).then((r) => r.arrayBuffer())) }, 1500)
-    return () => clearTimeout(t)
+    const t = setTimeout(preload, 1500)
+    // The E flat is drawn in the keyboard's SVG (gritty.tsx); its tune is wired here.
+    const key = document.querySelector('.gk-eb')
+    const playEb = tune(EB_LINE)
+    const onKey = () => {
+      const midi = playEb()
+      wiggle(key)
+      if (isEflat(midi)) hop(o.current)
+    }
+    key?.addEventListener('pointerdown', onKey)
+    return () => { clearTimeout(t); key?.removeEventListener('pointerdown', onKey) }
   }, [])
 
-  function ensureAudio(): Audio {
-    if (audio.current) return audio.current
-    const ctx = new AudioContext()
-    files.current ??= SAMPLES.map((s) => fetch(s.url).then((r) => r.arrayBuffer()))
-    audio.current = { ctx, buffers: files.current.map((f) => f.then((b) => ctx.decodeAudioData(b))) }
-    return audio.current
-  }
-
-  async function play(a: Audio, midi: number) {
-    const i = midi <= 64 ? 0 : 1
-    const buf = await a.buffers[i]
-    const cents = (midi - SAMPLES[i].midi) * 100 + (midi === 63 ? OFF_CENTS : 0)
-    const src = a.ctx.createBufferSource()
-    src.buffer = buf
-    src.playbackRate.value = Math.pow(2, cents / 1200)
-    const gain = a.ctx.createGain()
-    gain.gain.value = 0.7
-    src.connect(gain).connect(a.ctx.destination)
-    src.start()
-  }
-
-  function tap() {
-    const a = ensureAudio()
-    if (a.ctx.state === 'suspended') a.ctx.resume()
-    const now = performance.now()
-    if (now - last.current > RESET_MS) step.current = 0
-    last.current = now
-    const midi = LINE[step.current % LINE.length]
-    step.current++
-    play(a, midi)
-
-    // The o hops back toward the line and drops again.
-    o.current?.animate(
-      [
-        { transform: 'translateY(0.2em) rotate(-8deg)' },
-        { transform: 'translateY(0.04em) rotate(-3deg)', offset: 0.3 },
-        { transform: 'translateY(0.2em) rotate(-8deg)' },
-      ],
-      { duration: 160, easing: 'ease-out' },
-    )
-    if (midi === 63) {
-      document.querySelector('.gk-eb')?.animate(
-        [
-          { transform: 'none' },
-          { transform: 'translate(0, 6px) rotate(-2deg)', offset: 0.25 },
-          { transform: 'translate(0, -2px) rotate(1deg)', offset: 0.6 },
-          { transform: 'none' },
-        ],
-        { duration: 220, easing: 'ease-out' },
-      )
-    }
+  function tapO() {
+    const midi = playO.current()
+    hop(o.current)
+    if (isEflat(midi)) jolt(document.querySelector('.gk-eb'))
   }
 
   return (
-    <span ref={o} className="wl-tip" onPointerDown={tap}>o</span>
+    <span ref={o} className="wl-tip" onPointerDown={tapO}>o</span>
   )
 }

@@ -61,4 +61,4 @@ html:has(.wl), body:has(.wl) { background: #0b0d1a; }
 /* The o is played by tapping it (tip-o.tsx): a bigger hit area than the letter, no zoom or text selection on fast taps. */
 .wl-tip { position: relative; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
 .wl-tip::after { content: ''; position: absolute; inset: -0.25em -0.15em; }
-.gk-eb { transform-box: fill-box; transform-origin: 50% 0; }
+.gk-eb { transform-box: fill-box; transform-origin: 50% 0; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
