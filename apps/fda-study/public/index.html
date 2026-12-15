@@ -248,6 +248,7 @@ async function drugPage(id) {
       ${fact('Trials in the approval', d.trials_in_approval)}${fact('Kind of application', d.submission_class)}
     </dl>
     ${d.sheet_approval_date && d.fda_approval_date && d.sheet_approval_date !== d.fda_approval_date ? `<p class="note">The spreadsheet gives ${date(d.sheet_approval_date)} as the approval date; FDA's record says ${date(d.fda_approval_date)}.</p>` : ''}
+    ${d.listed_approval_date && d.fda_approval_date && d.listed_approval_date !== d.fda_approval_date ? `<p class="note">FDA's list of the year's novel approvals gives ${date(d.listed_approval_date)} as the approval date; its application record says ${date(d.fda_approval_date)}.</p>` : ''}
     ${d.application_number ? '' : `<p class="note">No FDA application was matched to this drug${d.fda_match ? ': ' + esc(d.fda_match.replace(/^not matched: /, '')) : ''}.</p>`}
 
     <h3>Advisory committee</h3>

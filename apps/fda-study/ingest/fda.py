@@ -100,22 +100,24 @@ for d in db.execute('SELECT * FROM drugs ORDER BY sheet_year, sheet_approval_ord
             if a:
                 cands = [a]
     best, how = None, None
+    # the date to agree with: the sheet's, or for a drug that is not in the sheet the one on FDA's yearly list
+    said, says = (d['sheet_approval_date'], 'the sheet') if d['sheet_approval_date'] else (d['listed_approval_date'], "FDA's list of the year's novel approvals")
     scored = [(original(a), a) for a in cands]
     scored = [(o, a) for o, a in scored if o[0]]
-    if scored and d['sheet_approval_date']:
-        scored.sort(key=lambda x: days(x[0][0], d['sheet_approval_date']))
-        gap = days(scored[0][0][0], d['sheet_approval_date'])
+    if scored and said:
+        scored.sort(key=lambda x: days(x[0][0], said))
+        gap = days(scored[0][0][0], said)
         if gap <= 45:
             best, how = scored[0], 'brand name, and the approval dates agree' + ('' if gap == 0 else f' within {gap} days')
         else:
             # the sheet's date is off by whole years on a few rows (same day and month): FDA's date is taken
-            same_day = [x for x in scored if x[0][0][4:] == d['sheet_approval_date'][4:] and 2016 <= int(x[0][0][:4]) <= 2024]
+            same_day = [x for x in scored if x[0][0][4:] == said[4:] and 2016 <= int(x[0][0][:4]) <= 2024]
             if len(same_day) == 1:
-                best, how = same_day[0], f'brand name; the sheet says {d["sheet_approval_date"]}, FDA\'s record says {same_day[0][0][0]} (the same day in another year)'
+                best, how = same_day[0], f'brand name; {says} says {said}, FDA\'s record says {same_day[0][0][0]} (the same day in another year)'
             else:
-                how = f'not matched: the application under this name was approved {scored[0][0][0]}, the sheet says {d["sheet_approval_date"]}'
+                how = f'not matched: the application under this name was approved {scored[0][0][0]}, {says} says {said}'
     elif scored:
-        year = d['sheet_year']
+        year = d['sheet_year'] or d['approval_year']
         near = [x for x in scored if year and abs(int(x[0][0][:4]) - year) <= 1]
         if len(near) == 1:
             best, how = near[0], 'brand name; the sheet has no approval date, FDA approved it in or next to the sheet\'s year'
@@ -152,8 +154,8 @@ for d in db.execute('SELECT * FROM drugs ORDER BY sheet_year, sheet_approval_ord
         g('breakthrough'), g('fast_track'), g('qidp'), g('prv_issued'), g('prv_redeemed'), how, d['id']))
     matched += 1
 
-db.execute('UPDATE drugs SET approval_date = COALESCE(fda_approval_date, sheet_approval_date)')
-db.execute('UPDATE drugs SET approval_year = CAST(substr(approval_date, 1, 4) AS INTEGER)')
+db.execute('UPDATE drugs SET approval_date = COALESCE(fda_approval_date, sheet_approval_date, listed_approval_date)')
+db.execute('UPDATE drugs SET approval_year = CAST(substr(approval_date, 1, 4) AS INTEGER) WHERE approval_date IS NOT NULL')
 source(db, 'openfda', 'drugs@FDA, as published by openFDA', 'FDA', OPENFDA_URL,
        f'{len(apps)} applications in the file; {matched} matched to the study\'s drugs, with their submissions and document links.')
 db.commit()

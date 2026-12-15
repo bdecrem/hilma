@@ -19,11 +19,12 @@ if clash:
 saved = set()
 for r in report['drugs']:
     search = f"Condition: {r['condition']} | Other terms: {r['other_terms']}"
-    db.execute('''INSERT INTO drugs (id, name, active_ingredient, approval_date, approval_year, indication, trial_search, trials_found)
-      VALUES (?,?,?,?,2026,?,?,?) ON CONFLICT(id) DO UPDATE SET name = excluded.name, active_ingredient = excluded.active_ingredient,
-      approval_date = excluded.approval_date, indication = excluded.indication, trial_search = excluded.trial_search,
+    db.execute('''INSERT INTO drugs (id, name, active_ingredient, approval_date, listed_approval_date, approval_year, indication, trial_search, trials_found)
+      VALUES (?,?,?,?,?,2026,?,?,?) ON CONFLICT(id) DO UPDATE SET name = excluded.name, active_ingredient = excluded.active_ingredient,
+      approval_date = COALESCE(drugs.fda_approval_date, excluded.approval_date),
+      listed_approval_date = excluded.listed_approval_date, indication = excluded.indication, trial_search = excluded.trial_search,
       trials_found = excluded.trials_found''',
-               (r['id'], r['name'], r['ingredient'], r['approved'], r['use'], search, len(r['studies'])))
+               (r['id'], r['name'], r['ingredient'], r['approved'], r['approved'], r['use'], search, len(r['studies'])))
     db.execute('DELETE FROM drug_trials WHERE drug_id = ?', (r['id'],))
     for s in r['studies']:
         nct = s['NCT Number']

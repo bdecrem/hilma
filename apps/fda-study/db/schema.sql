@@ -43,6 +43,7 @@ CREATE TABLE IF NOT EXISTS drugs (
   ac_notes TEXT,
   ac_source TEXT,
   sheet_comment TEXT,
+  listed_approval_date TEXT,    -- for a drug that is not in the sheet (2026): the date on FDA's Novel Drug Approvals page
   -- the sheet's counts of the drug's trials on clinicaltrials.gov, before and after approval
   sheet_trials INTEGER,
   sheet_primary_done_before INTEGER, sheet_primary_done_after INTEGER,
