@@ -109,9 +109,10 @@ extension View {
     /// Printed short of ink, the way a poster comes off a worn press: the edges nudged a little
     /// off true and the ink thin in patches, so the ground shows through it (`InkWear.metal`):
     /// the dark room at night, the paper by day. `size` is the type's size in points: the wear
-    /// scales with it.
+    /// scales with it. At half strength since 2026-12-14 (Bart: the titles looked like they had
+    /// "dirt stains"; "make it half as prominent").
     func inkWorn(size: CGFloat) -> some View {
-        layerEffect(ShaderLibrary.inkWear(.float(1), .float(Float(size))), maxSampleOffset: CGSize(width: 2, height: 2))
+        layerEffect(ShaderLibrary.inkWear(.float(0.5), .float(Float(size))), maxSampleOffset: CGSize(width: 2, height: 2))
     }
 
     /// A screen's title (`ScreenTitle`).
