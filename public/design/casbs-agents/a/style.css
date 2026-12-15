@@ -1,0 +1,101 @@
+/* Concept A, "Plain page": white, black, and the highlighter. Type and space do all the structure. */
+@font-face { font-family: "Inter Tight"; src: url("../fonts/InterTight.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --ink: #111111; --soft: #6e6e6e; --faint: #a3a3a3; --rule: #e8e8e8; --wash: #f4f4f4; --mark: #f4d35e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: "Inter Tight", system-ui, sans-serif; font-size: 17px; line-height: 1.5; color: var(--ink); background: #fff; min-height: 100dvh; display: flex; flex-direction: column; font-feature-settings: "ss01", "cv11"; }
+a { color: inherit; }
+mark { background: var(--mark); color: var(--ink); padding: 0 2px; }
+button, input, textarea { font: inherit; color: inherit; }
+
+.top { display: flex; align-items: center; justify-content: space-between; padding: 24px 40px; }
+.word { font-weight: 700; letter-spacing: -0.02em; text-decoration: none; font-size: 18px; }
+.top nav { display: flex; gap: 32px; }
+.top nav a { text-decoration: none; color: var(--soft); }
+.top nav a[aria-current] { color: var(--ink); }
+
+.btn { display: inline-block; background: var(--ink); color: #fff; border: 0; padding: 14px 24px; border-radius: 999px; text-decoration: none; font-weight: 600; cursor: pointer; }
+.btn-quiet { background: none; color: var(--ink); padding: 14px 8px; text-decoration: underline; text-underline-offset: 4px; font-weight: 500; }
+
+/* landing */
+.hero { flex: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: end; padding: 96px 40px 120px; max-width: 1440px; width: 100%; margin: 0 auto; }
+.hero h1 { font-size: clamp(64px, 10vw, 152px); line-height: 0.92; letter-spacing: -0.055em; font-weight: 700; }
+.lede { font-size: 22px; line-height: 1.4; color: var(--soft); max-width: 22ch; margin-top: 32px; }
+.hero .actions { margin-top: 40px; display: flex; gap: 16px; align-items: center; }
+.demo { border-top: 1px solid var(--ink); padding-top: 24px; }
+.demo .q { color: var(--soft); }
+.demo .a { font-size: 26px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; margin-top: 16px; }
+.demo blockquote { font-size: 20px; line-height: 1.5; margin-top: 16px; }
+.demo .src { color: var(--soft); font-size: 15px; margin-top: 16px; }
+.foot { padding: 32px 40px; color: var(--faint); font-size: 14px; }
+
+/* app frame */
+.app { flex: 1; width: 100%; max-width: 760px; margin: 0 auto; padding: 48px 40px 0; display: flex; flex-direction: column; }
+.app-wide { max-width: 960px; }
+.title { font-size: 40px; line-height: 1.1; letter-spacing: -0.035em; font-weight: 700; }
+.tabs { display: flex; gap: 24px; margin-top: 16px; border-bottom: 1px solid var(--rule); }
+.tabs a { text-decoration: none; color: var(--soft); padding: 8px 0 12px; }
+.tabs a[aria-current] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--ink); }
+
+/* conversation */
+.talk { flex: 1; display: flex; flex-direction: column; gap: 32px; padding: 40px 0 48px; }
+.me { align-self: flex-end; max-width: 80%; background: var(--wash); padding: 12px 18px; border-radius: 20px; }
+.it { max-width: 100%; }
+.it p + p, .it p + ol, .it ol + p { margin-top: 12px; }
+.it ol { padding-left: 22px; }
+.it blockquote { font-size: 20px; line-height: 1.5; margin-top: 12px; }
+.cite { display: inline-block; margin-top: 8px; color: var(--soft); font-size: 15px; }
+.files { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; align-self: flex-end; }
+.file { border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
+.choice { list-style: none; border-top: 1px solid var(--rule); margin-top: 16px; }
+.choice li { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.choice span { color: var(--soft); }
+.choice b { font-weight: 600; color: var(--ink); }
+.yesno { display: flex; gap: 16px; flex: none; }
+.yesno button { background: none; border: 0; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.yesno button:first-child { font-weight: 600; }
+.yesno button + button { color: var(--soft); }
+
+.compose { position: sticky; bottom: 0; background: #fff; padding: 16px 0 24px; }
+.compose form { display: flex; align-items: flex-end; gap: 8px; border: 1px solid var(--ink); border-radius: 28px; padding: 8px 8px 8px 20px; }
+.compose textarea { flex: 1; border: 0; resize: none; outline: none; padding: 10px 0; min-height: 24px; height: 44px; background: none; }
+.icon { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; border: 0; background: none; cursor: pointer; flex: none; }
+.icon svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon-go { background: var(--ink); color: #fff; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* library */
+.find { display: flex; gap: 8px; margin-top: 40px; }
+.find input { flex: 1; border: 0; border-bottom: 2px solid var(--ink); padding: 8px 0; font-size: 24px; letter-spacing: -0.02em; outline: none; }
+.find input::placeholder { color: var(--faint); }
+.docs { list-style: none; margin-top: 40px; border-top: 1px solid var(--rule); }
+.docs li { border-bottom: 1px solid var(--rule); }
+.docs a { display: flex; justify-content: space-between; gap: 24px; padding: 20px 0; text-decoration: none; }
+.docs strong { font-weight: 600; font-size: 19px; }
+.docs span { color: var(--soft); }
+.add { margin-top: 32px; }
+
+/* reader */
+.pager { display: flex; justify-content: space-between; align-items: center; color: var(--soft); margin-top: 24px; font-size: 15px; }
+.pager a { text-decoration: none; }
+.page { font-size: 21px; line-height: 1.65; padding: 48px 0 96px; max-width: 34em; }
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .top { padding: 16px 20px; }
+  .top nav { gap: 20px; }
+  .hero { grid-template-columns: 1fr; gap: 56px; padding: 40px 20px 64px; }
+  .lede { font-size: 19px; margin-top: 24px; }
+  .hero .actions { margin-top: 32px; }
+  .demo .a { font-size: 22px; }
+  .foot { padding: 24px 20px; }
+  .app { padding: 24px 20px 0; }
+  .title { font-size: 30px; }
+  .talk { gap: 24px; padding: 32px 0; }
+  .me { max-width: 88%; }
+  .choice li { flex-direction: column; gap: 8px; }
+  .compose { padding: 12px 0 16px; }
+  .find input { font-size: 20px; }
+  .docs a { flex-direction: column; gap: 2px; }
+  .page { font-size: 19px; padding: 32px 0 64px; }
+}
