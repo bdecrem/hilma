@@ -47,6 +47,12 @@ by hand: copy to `papers/<Article.ID>.pdf`, set the manifest row to `downloaded`
 `catalog.py` (catalog.py reads the spreadsheet from `~/GAMI/GAMI_Database_FINAL.xlsx`). Do not run `verify.py` over
 OCR'd files without looking: it moves a file whose title it cannot read.
 
+Coding pilot, 2026-12-15 (for Fran Moore's typology of adaptation decisions): 20 random studies coded into her data
+sheet, 114 decisions, every quote checked against the page text. On the mini in `~/GAMI/coding-pilot-2026-12-15/`:
+`BRIEF.md` (the coding rules), `pull.py` (the draw, seed 20261215), `check.py` (fields and quotes), `out/<id>.json`,
+`build.py` (the spreadsheet). Found on the way: the extracted text of 6713859 has no minus signs (read its tables from
+the PDF), and our PDF of 6713776 lacks Tables 5-19.
+
 Reach it from the iMac with `ssh admin@171.66.240.175` (key auth). The mini has `python3` but no `uv`.
 
 ## How the PDFs were fetched
