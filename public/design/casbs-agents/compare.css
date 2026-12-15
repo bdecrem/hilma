@@ -26,3 +26,7 @@ figcaption { font-size: 14px; color: #6e6e6e; margin-top: 8px; }
   .desk iframe { transform: scale(0.24); }
   .ref img { width: 100%; }
 }
+.icon img { width: 128px; height: 128px; display: block; }
+.icon.small img { width: 32px; height: 32px; image-rendering: auto; }
+.og img { width: 600px; height: auto; display: block; border-radius: 8px; }
+@media (max-width: 700px) { .og img { width: 100%; } }
