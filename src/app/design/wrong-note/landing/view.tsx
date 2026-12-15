@@ -1,5 +1,6 @@
 import { KeyRow } from '../art'
 import { GrittyKeys } from './gritty'
+import { TipO } from './tip-o'
 import './landing.css'
 
 // The keyboard across the bottom of the first screen, drawn 1440 × 420 and cropped from the sides on narrower screens.
@@ -26,7 +27,7 @@ export function LandingView({ alt }: { alt: string }) {
       <section className="wl-hero">
         <span className="wl-mark">Wrong Note</span>
         <div className="wl-hero-text">
-          <h1>{tipped ? <>You&rsquo;re already playing the <span className="wl-word">wr<span className="wl-tip">o</span>ng</span> notes.</> : gritty ? <>You&rsquo;re already playing the <span className="wl-word"><span className="wl-nudge">w</span>rong</span> notes.</> : <>You&rsquo;re already playing the wrong notes.</>}</h1>
+          <h1>{tipped ? <>You&rsquo;re already playing the <span className="wl-word">wr<TipO />ng</span> notes.</> : gritty ? <>You&rsquo;re already playing the <span className="wl-word"><span className="wl-nudge">w</span>rong</span> notes.</> : <>You&rsquo;re already playing the wrong notes.</>}</h1>
           <p className="wl-sub">So you&rsquo;re off to a great start. Wrong Note is a Mac app that teaches keyboard beginners to play the blues.</p>
           <a className="wl-btn" href="#beta">Get the beta</a>
         </div>

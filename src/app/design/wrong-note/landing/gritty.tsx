@@ -155,9 +155,11 @@ export function GrittyKeys() {
       {/* Where E flat sat, and E flat itself, knocked out and lit. */}
       <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#05060c" opacity="0.55" />
       <g transform={`translate(0 24) rotate(11 ${pivotX} ${top})`}>
+        <g className="gk-eb">
         {/* The blue light: the same box as GLOW in the bake script. */}
         <image href={glow.src} x={Math.round(bx - 34)} y={Math.round(top - 50)} width="108" height="336" preserveAspectRatio="none" opacity="0.95" />
         <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} />
+        </g>
       </g>
 
       {/* Tape, put on by a beginner. */}
