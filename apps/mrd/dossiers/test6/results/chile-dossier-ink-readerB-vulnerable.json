@@ -1,0 +1,185 @@
+{
+ "name": "chile-dossier-ink-readerB-vulnerable",
+ "key": "vulnerable",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerB",
+ "qids": [
+  3,
+  5,
+  7
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.223Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 13 | Artículo 16 | Artículo 41 | Artículo 42 | Artículo 19 | Artículo 22",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 13.- | Artículo 16.- | Artículo 41.- | Artículo 42.- | Artículo 19.- | Artículo 22.- | Artículo 4.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "embarazadas | Los extranjeros, independientemente de su situación | no acompañados | expulsión de niños | Última modificación | Ley 21",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 131.- | Artículo 132.- | Artículo 129.- | niños, niñas y adolescentes no | discapacidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1173643",
+    "find": "Artículo 19.- | extranjeros que se encuentren en territorio chileno",
+    "ok": true
+   },
+   {
+    "url": "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+    "find": "artículo 41 | días | inmediata | resultados | conclusiones",
+    "ok": true
+   },
+   {
+    "url": "https://www.magistradaschilenas.cl/2024/07/24/visa-humanitaria-para-victimas-de-violencia-intrafamiliar-o-de-genero/",
+    "find": "otorgad | visas | 2022 | 2023 | institución",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/03/PMG-Genero-Informe-anual-2024.pdf",
+    "find": "violencia intrafamiliar | embarazadas | trata | baja cobertura",
+    "ok": true
+   },
+   {
+    "url": "https://disversa.com/2026/09/13/examen-de-chile-ante-la-onu-principales-observaciones-del-comite-para-el-estado/",
+    "find": "migra | movilidad",
+    "ok": true
+   },
+   {
+    "url": "https://observatoriodiscapacidad.cl/wp-content/uploads/2026/07/Informe-alternativo-en-la-revision-de-Chile-ante-el-Comite-de-Derechos-de-las-PcD-CRPD.pdf",
+    "find": "migrant | Migraciones | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CRPD%2FC%2FCHL%2FCO%2F2-4&Lang=en",
+    "find": "migra | Article 18 | Liberty of movement",
+    "ok": true
+   },
+   {
+    "url": "https://cil.sofofa.cl/wp-content/uploads/2023/06/Informe-Chile-Incluyeme.com-comprimido.pdf",
+    "find": "facilidades | residencia | permiso | Servicio Nacional de Migraciones",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "niños niñas adolescentes migrantes no acompañados Chile frontera informe 2025 Defensoría de la Niñez",
+   "mujeres migrantes víctimas violencia de género visa humanitaria artículo 13 Ley 21.325 Sermig cifras otorgadas informe",
+   "migrantes con discapacidad Chile Servicio Nacional de Migraciones artículo 42 credencial discapacidad residencia barreras informe",
+   "Committee on the Rights of Persons with Disabilities concluding observations Chile 2023 migrants",
+   "CRPD/C/CHL/CO/2-4 concluding observations Chile migrant persons with disabilities"
+  ],
+  "cost_usd": 0.8080868000000001,
+  "error": null,
+  "limit": false,
+  "turns": 20,
+  "usage": {
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 55445,
+   "cache_read_input_tokens": 513509,
+   "output_tokens": 10071,
+   "output_tokens_details": {
+    "thinking_tokens": 2341
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 55445,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2383,
+     "cache_read_input_tokens": 55160,
+     "cache_creation_input_tokens": 1940,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1940
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.5
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 3,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated text of Ley 21.325 on LeyChile, not the coder's 2024 version. Art. 4 states the best interest of the child, applies 'desde su ingreso al país y cualquiera sea la situación migratoria de sus padres' (from entry, whatever the parents' migration status), and says children 'no estarán sujetos a las sanciones' (shall not be subject to the sanctions) for migration offences. Under Art. 41, temporary residence is granted 'de forma inmediata y con plena vigencia' (immediately and with full validity) regardless of the parents' status, and unaccompanied children are referred to the child-protection authority. Art. 28 requires the best interest of the child for unaccompanied children at entry. Art. 19 makes child family-reunification requests a priority. Art. 129.6 requires the best interest of the child to be weighed before an expulsion. Art. 19 of Ley 21.430 gives foreign children the same rights as nationals 'con independencia de su situación administrativa' (whatever their administrative status). The answer is Yes. One correction: the coder's 'Art. 16' point (rights from the day of entry) actually belongs to Art. 4; Art. 16 is the social-security article. On practice, the Children's Ombudsman (Defensoría de la Niñez) working paper no. 10 (2026), using SERMIG data, shows 94,426 humanitarian residence permits granted to children in 2022-2024, so the rule is widely applied. However, processing took 126 days on average rather than being 'immediate', and the Ombudsman's 2025 annual report criticises the lack of specialised legal representation and due process in child migration procedures. That supports 'Sometimes; Usually'. Confidence: high.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1173643",
+     "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf"
+    ]
+   },
+   {
+    "question_id": 5,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "In the current text of Ley 21.325, the final paragraph of Art. 13 says the State 'promoverá el respeto y protección hacia la mujer extranjera, cualquiera que sea su situación migratoria' (shall promote respect for and protection of foreign women, whatever their migration status), so that they suffer no gender-based discrimination or violence. Pregnant women and victims of trafficking, gender or domestic violence or smuggling 'tendrán un trato especial por el Estado' (shall receive special treatment from the State), and SERMIG 'podrá entregar una visa' (may grant a visa) to them. Art. 22.2 names women among the vulnerable groups the migration policy must address. This is a specific protection for vulnerable migrant women, so the answer is Yes. On practice, the Asociación de Magistradas Chilenas report records only 1 violence-victim visa in 2022 and 1 in 2023, and describes access barriers. The visa requires a Family Court finding under Decreto 177, Art. 38. SERMIG's own gender report (PMG Género) for 2024 shows improvement: 37 such permits in 2024, about 970 pregnancy permits and few trafficking permits. That is still very low against the more than 15,000 domestic-violence complaints by migrant women that SERMIG's civil-society council (COSOC) has cited. The pregnancy permit also requires the woman to already hold a transitory or temporary permit. 'Rarely; Sometimes' stands. Confidence: medium.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.magistradaschilenas.cl/2024/07/24/visa-humanitaria-para-victimas-de-violencia-intrafamiliar-o-de-genero/",
+     "https://serviciomigraciones.cl/wp-content/uploads/2025/03/PMG-Genero-Informe-anual-2024.pdf"
+    ]
+   },
+   {
+    "question_id": 7,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "In the current text of Ley 21.325, Art. 42 ('Personas con discapacidad', persons with disabilities) says the State 'propenderá a crear todas las condiciones necesarias' (shall strive to create all the necessary conditions) for persons with disabilities to apply for residence permits. They may apply through a caregiver, guardian, legal representative or specially appointed agent, and where they are abandoned or have no representative the State 'procurará una ayuda prioritaria y establecerá los mecanismos para auxiliar' (shall seek to give priority help and set up mechanisms to assist them). Art. 19 allows family reunification with 'hijos con discapacidad' (children with disabilities) of any age, and Art. 22.2 names persons with disabilities as a vulnerable group. These are specific, if soft, migration-context protections, so the answer is Yes. The coder's 'Sometimes' rested on no evidence. An Incluyeme.com study (2023) of Venezuelan migrants with disabilities found 'No hay facilidades para personas migrantes con discapacidad' (no facilities for migrants with disabilities) when obtaining residence and work permits. A summary of the UN disability committee's August 2026 concluding observations (Disversa, secondary) reports concern at the lack of a disability perspective in migration policy. I could not open the official document (CRPD/C/CHL/CO/2-4). I rate 'Rarely; Sometimes'. Confidence: low.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://cil.sofofa.cl/wp-content/uploads/2023/06/Informe-Chile-Incluyeme.com-comprimido.pdf",
+     "https://disversa.com/2026/09/13/examen-de-chile-ante-la-onu-principales-observaciones-del-comite-para-el-estado/",
+     "https://observatoriodiscapacidad.cl/wp-content/uploads/2026/07/Informe-alternativo-en-la-revision-de-Chile-ante-el-Comite-de-Derechos-de-las-PcD-CRPD.pdf"
+    ]
+   }
+  ]
+ }
+}

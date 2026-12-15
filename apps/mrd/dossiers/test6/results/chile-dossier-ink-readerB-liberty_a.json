@@ -1,0 +1,247 @@
+{
+ "name": "chile-dossier-ink-readerB-liberty_a",
+ "key": "liberty_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerB",
+ "qids": [
+  15,
+  17,
+  19
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.244Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 134 | representante consular | niños, niñas o adolescentes | privado de libertad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 134 | representante consular | En ningún caso se aplicará esta medida | cinco días",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/21/44530/01/2854335.pdf",
+    "find": "artículo 134 | 21.325 | privado de libertad | niños",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "134 | privación de libertad | días | consular | niños | Diario Oficial | promulg",
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16836-06",
+    "find": "Ley N | Diario Oficial | Estado | promulga | Oficio",
+    "ok": true
+   },
+   {
+    "url": "https://comovotan.birdie.cl/boletin/16836-06",
+    "find": "134 | estado | ley | publicad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 4.- | Artículo 131.- | Artículo 137.- | consular",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "contraviniendo la prohibición de ingreso del número 3 | Artículo 132.- | 132 BIS",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "recurribles desde el exterior",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+    "find": "consul | niños | plazo | días | recomend | información",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/2016/01/13/visitas-2/",
+    "find": "expulsión administrativa | migrantes",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+    "find": "consul | expulsión | niñ",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/seguimiento-recomendaciones/",
+    "find": "expulsión administrativa",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/wp-content/uploads/2023/11/Informe-Mision-Migrante-Norte_2411.pdf",
+    "find": "consul | niños, niñas | expulsión | 48 horas",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page139.html",
+    "find": "consul | expulsión | niñ | días",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page140.html",
+    "find": "consul | expulsión | niñ | días",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page141.html",
+    "find": "consul | expulsión | niñ | días",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page137.html",
+    "find": "consul | expulsión | niñ | días",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page136.html",
+    "find": "consul | expulsión | niñ | días",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/wp-content/uploads/2024/12/Informe-de-Visita-Colchane-Lobito.docx-1_compressed.pdf",
+    "find": "niños | privación de libertad | libertad de movimiento | salir | encierro",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/wp-content/uploads/2024/12/Informe-de-Visita-Colchane-Lobito.docx-1_compressed.pdf",
+    "find": "voluntari | libre | autodenuncia | reconduc | carabineros | PDI",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "niños, niñas y adolescentes | privación de libertad | detenid | consular",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 artículo 134 \"representante consular\" \"cinco días corridos\" texto vigente",
+   "ley 2026 modifica ley 21.325 expulsión privación de libertad artículo 134 publicada Diario Oficial",
+   "ley perfecciona expulsiones administrativas publicada Diario Oficial noviembre diciembre 2026 boletín 16836-06",
+   "Chile decreto promulga Convención de Viena sobre Relaciones Consulares 1968 leychile",
+   "INDH expulsión migrantes privados de libertad cuartel PDI derechos comunicación consulado informe observación",
+   "Defensoría de la Niñez niños migrantes detenidos expulsión reconducción Chile 2024 2025 informe",
+   "CPT Chile \"Privación de libertad de personas migrantes en proceso de expulsión administrativa\" informe pdf consular",
+   "mnpt.cl wp-content uploads informe expulsión administrativa migrantes PDI 2025",
+   "CPT \"Niñez Migrante\" Arica informe 2026 mnpt",
+   "mnpt.cl wp-content uploads 2025 \"expulsion\" informe visita privacion libertad migrantes pdf"
+  ],
+  "cost_usd": 1.1958446,
+  "error": null,
+  "limit": false,
+  "turns": 34,
+  "usage": {
+   "input_tokens": 46,
+   "cache_creation_input_tokens": 80719,
+   "cache_read_input_tokens": 985262,
+   "output_tokens": 11660,
+   "output_tokens_details": {
+    "thinking_tokens": 3739
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 80719,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3705,
+     "cache_read_input_tokens": 78180,
+     "cache_creation_input_tokens": 4194,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4194
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.73
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 15,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "I read the current consolidated Ley 21.325 on LeyChile (obtxml, idNorma 1158549). Art. 134 now ends with 'cinco días corridos' (the Ley 21.590 amendment) and still gives people held for expulsion the right to '4. Comunicarse con su representante consular', so Yes stands. Chile also promulgated the Vienna Convention on Consular Relations (VCCR) by Decreto 709 of 1967; I saw only the BCN index entry for it, not its text. Boletín 16.836-06, a bill that would amend Art. 134, was at the presidential-approval stage in late 2026 and is not in the LeyChile text, so it is not law. The coder rated implementation without any practice evidence: expulsion counts say nothing about consular contact. The CPT/INDH 4th Annual Report (2025, p.137), from monitoring PDI expulsion holding units, found that all outside contact 'depende de su exclusiva gestión' (depends entirely on the detainee's own efforts) and that information on consular assistance is 'escasa' (scarce) and depends on the escort. Phones and visits were allowed. That supports Sometimes. Confidence: medium.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134, as amended by Ley N° 21.590 (2023). Once an expulsion order is final, the person may be deprived of liberty only to carry it out, for at most 'five calendar days', in the person's home or in specially equipped police premises. Foreigners held this way have the right, among others, to '4. Communicate with their consular representative.' They also have the right to contact family and lawyers with privacy guaranteed (no. 1), to be told their rights in writing within two hours (no. 2), and to an interpreter (no. 5). The statutory duty covers migrants held under the only form of immigration detention the law provides. Art. 131 (immediate reconduction at the border) lists rights to be heard, informed, to contact family and to an interpreter, but does not mention consular contact. Chile is a party to the 1963 Vienna Convention on Consular Relations (Decreto N° 709 of 1967, Ministry of Foreign Affairs), whose Article 36 sets the general obligation. Its text was not reviewed here, so this coding rests on the statute. Implementation: the Committee for the Prevention of Torture (CPT, Chile's national preventive mechanism within INDH), in its 2025 annual report on PDI expulsion units, found that contact with the outside depends entirely on detainees' own efforts and that information on consular assistance is scarce.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://mnpt.cl/informe2025/files/basic-html/page137.html",
+     "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+     "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+     "https://comovotan.birdie.cl/boletin/16836-06",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+     "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf"
+    ]
+   },
+   {
+    "question_id": 17,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "In the current LeyChile text of Ley 21.325, Art. 134 still reads 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes' (in no case will this measure be applied to children or adolescents). Art. 4, second paragraph, still says foreign children who commit a migration infraction 'no estarán sujetos a las sanciones previstas en esta ley' (will not be subject to the sanctions in this law). Art. 131 (reconduction) and Art. 137 (control measures) provide no custodial measure. The pending Boletín 16.836-06 is not law. So Yes. The coder's practice sources were unopened summaries. I found indirect support for Usually: the CPT/INDH 2025 report on PDI expulsion units describes only adults held, with the risk being separation from children left outside. The 2024 CPT Children's Area visit to the Colchane and Lobito humanitarian shelters concerns care conditions, not immigration detention. Confidence: low to medium.\n\nCitation: National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 4 and 134. Article 134 allows a foreigner with a final expulsion order to be subjected to 'restrictions and deprivations of liberty' to carry out the expulsion, for at most five calendar days. It then states: 'In no case will this measure be applied to children or adolescents.' Article 4 (best interests of the child) requires the State to ensure children's rights 'from their entry into the country and whatever the migration status of their parents or of the adults who care for them'. It adds that 'foreign children and adolescents who commit a migration infraction will not be subject to the sanctions provided for in this law.' The only other enforcement tools are non-custodial: the control measures of Art. 137 (taking a statement, fixing a residence, periodic reporting) and immediate reconduction under Art. 131. The law therefore excludes all migrant children, whatever their status or that of their parents, from immigration detention. Unaccompanied children are referred to the family courts (Art. 28; SERMIG Exempt Resolution 14.784 of 2026). Implementation: CPT/INDH monitoring of PDI expulsion holding units (2023-2024) describes only adults being held. Its concern is that children are separated from detained parents, not that children are detained. No source reviewed documents a child held on immigration grounds.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://mnpt.cl/informe2025/files/basic-html/page137.html",
+     "https://mnpt.cl/informe2025/files/basic-html/page141.html",
+     "https://mnpt.cl/wp-content/uploads/2024/12/Informe-de-Visita-Colchane-Lobito.docx-1_compressed.pdf",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/21/44530/01/2854335.pdf",
+     "https://comovotan.birdie.cl/boletin/16836-06"
+    ]
+   },
+   {
+    "question_id": 19,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "The current LeyChile text of Ley 21.325 Art. 134 allows a person with a final expulsion order to be subjected to 'restricciones y privaciones de libertad' (restrictions and deprivations of liberty) 'por un plazo máximo de cinco días corridos' (for a maximum of five calendar days). The coder's quote of the amended text is accurate. Art. 137's control measures are non-custodial. The law therefore permits detention on immigration grounds and does not prohibit it, so No, and implementation is Does Not Apply. The pending Boletín 16.836-06 would, if enacted, only widen enforcement powers.\n\nCitation: No protection of this right in Chile. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134, provides that 'once the resolution ordering the expulsion is final, the affected person may be subjected to restrictions and deprivations of liberty.' This may take place only at the person's home or in police premises specially set up for the purpose, separated by sex and kept apart from people held for other legal reasons. As amended by Ley N° 21.590 (2023), the article now reads: 'the affected person may be deprived of liberty solely to carry out the expulsion for a maximum period of five calendar days' (formerly forty-eight hours). Detained persons have safeguards under Art. 134 nos. 1-6, and children are excluded. Article 9 declares that irregular migration is not a crime. For other breaches of the law, Article 137 allows only non-custodial control measures: taking a statement, fixing a residence and periodic reporting. National law thus limits immigration detention to the execution stage, but it still allows migrants to be deprived of liberty solely because of their migration situation. It does not prohibit migrant detention. A bill to strengthen expulsion powers (Boletín 16.836-06) was awaiting presidential approval in late 2026 and is not in force.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://comovotan.birdie.cl/boletin/16836-06",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/"
+    ]
+   }
+  ]
+ }
+}

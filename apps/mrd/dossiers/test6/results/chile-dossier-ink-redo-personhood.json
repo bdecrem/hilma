@@ -1,0 +1,203 @@
+{
+ "name": "chile-dossier-ink-redo-personhood",
+ "key": "personhood",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "redo",
+ "qids": [
+  27,
+  33
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.229Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+    "find": "destruya documentos | destruyendo o inutilizando | Art. 242 | Art. 484 | documento u otro papel",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "retener | retención | retirar la documentación | documento de identidad | destru | pasaporte",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "destruya documentos | destruyendo o inutilizando | documento u otro papel | reteniendo | documentos de identidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "retener | retención | retirar la documentación | documento de identidad | destru | retiro de",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=238928",
+    "find": "Artículo 21 | confiscar | destruir",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "documentación | pasaportes | tratados internacionales ratificados | reten | Tripulantes | incaut",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "ART. 484 | ART. 487 | 411 quáter | ART. 193 | documentos de identidad | ART. 495",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+    "find": "Artículo 21 | confiscar | destruir",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 11.- | retir | tarjeta | Artículo 137 | Artículo 14.- Derechos laborales",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "ART. 411 quáter | 21.° | apropiaren o distrajeren | ART. 432 | ART. 446",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+    "find": "llévese a efecto | promúlgase | Artículo 84 | Artículo 83 | reserva",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "tratados internacionales ratificados por Chile | Las disposiciones de un tratado sólo podrán",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+    "find": "Convención | tratado | Trabajadores Migratorios",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:2cd17784-33dc-4a0a-806c-1c59974510f3/corte%20suprema%2018597-2024.pdf",
+    "find": "Convención | tratado | Trabajadores Migratorios",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
+    "find": "pasaporte | retiene | retención | trabajos forzados | documentos",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/document/2130540.html",
+    "find": "passport | documents | confiscat | labor trafficking | convict | labor inspect",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2026/10/11/a-100-anos-de-la-convencion-sobre-la-esclavitud-nuevas-regulaciones-viejas-omisiones/",
+    "find": "retención de documentos | circular | pasaporte | Dirección del Trabajo | condenas",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "respetar y promover tales derechos | cosas que son suyas | derecho de propiedad en sus diversas especies",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/10/08/corte-suprema-revoca-amparo-y-valida-expulsion-de-extranjero-por-ingreso-clandestino/",
+    "find": "Trabajadores Migratorios | Rol | Convención",
+    "ok": true
+   },
+   {
+    "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
+    "find": "documentos de identidad | confisc | retención | explotación laboral | Iquique | destru",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2021/10/18/detienen-a-tres-personas-involucradas-en-ataque-a-migrantes-en-iquique",
+    "find": "detenid | formaliz | daños | incendio | documentos",
+    "ok": true
+   },
+   {
+    "url": "https://www.theclinic.cl/2021/09/25/el-relato-de-ciudadana-venezolana-tras-sufrir-ataque-en-iquique-nos-quemaron-todo-eso-no-se-le-hace-a-un-ser-humano/",
+    "find": "documentos | quemaron",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/97897",
+    "find": "absuelve | juicio abreviado | 541 | migrantes | documentos | incendio",
+    "ok": true
+   },
+   {
+    "url": "https://www.resumenlatinoamericano.org/?p=594197",
+    "find": "pasaporte | retención | Fiscalía | Inspección del Trabajo | Dirección del Trabajo",
+    "ok": true
+   },
+   {
+    "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/1b65c53d-0d51-4f71-ad22-058246c4969d/content",
+    "find": "Jamás entregue | pasaporte | retener",
+    "ok": true
+   },
+   {
+    "url": "http://tratadepersonas.subinterior.gov.cl/media/2015/07/Instrucciones-complementarias-Direccion-del-Trabajo-TP-TIM-y-Migrantes.pdf",
+    "find": "retención | pasaporte | documentos de identidad | Ministerio Público",
+    "ok": false
+   }
+  ],
+  "searches": [
+   "Decreto 84 2005 Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios bcn.cl leychile",
+   "Chile retención de cédula de identidad o pasaporte por empleador ilegal trabajadores migrantes Dirección del Trabajo dictamen retener documentos",
+   "Corte Suprema Chile \"Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios\" amparo expulsión sentencia rol aplica artículo",
+   "Chile trata de personas trabajo forzoso retención de pasaportes trabajadores migrantes condena tribunal fiscalía 2023 2024 2025",
+   "Chile 2025 Trafficking in Persons Report passports confiscated labor trafficking migrants employers withheld documents",
+   "Iquique quema de pertenencias migrantes venezolanos documentos quemados fiscalía investigación formalizados condena daños 2021",
+   "Comité de Trabajadores Migratorios observaciones finales Chile 2021 CMW/C/CHL/CO/2 confiscación retención documentos de identidad empleadores",
+   "Chile empleador retuvo pasaporte trabajadora migrante casa particular denuncia Inspección del Trabajo retención de documentos INDH informe",
+   "Chile Carabineros destruyeron rompieron documentos migrantes cédula pasaporte denuncia frontera Colchane expulsión INDH",
+   "quema carpas migrantes Iquique 2021 condenados sentencia tribunal oral juicio abreviado detenidos resultado causa",
+   "Chile migrantes \"retención de pasaporte\" OR \"le retuvieron el pasaporte\" OR \"retenían sus pasaportes\" trabajadores extranjeros empleador 2024 2025 2026",
+   "Corte de Apelaciones Iquique empleador retuvo pasaportes temporeros bolivianos trata de personas 2023 2024 fiscalía"
+  ],
+  "cost_usd": 2.1859796,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 39,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 97044,
+   "cache_read_input_tokens": 445071,
+   "output_tokens": 10301,
+   "output_tokens_details": {
+    "thinking_tokens": 4542
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 97044,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 735,
+     "cache_read_input_tokens": 91282,
+     "cache_creation_input_tokens": 5762,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 5762
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 4.52
+ },
+ "output": null
+}

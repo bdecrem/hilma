@@ -1,0 +1,316 @@
+{
+ "name": "chile-dossier-claude-redo-labor_b",
+ "key": "labor_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "redo",
+ "qids": [
+  101,
+  115
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.221Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+    "find": "Artículo 19 | no será por sí solo | relación laboral vigente | con excepción de aquellos | no podrá computarse | Artículo 18",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 78 | Artículo 79 | Artículo 90 | expresamente admita postular | conservar los permisos | Artículo 73",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "no será por sí solo | relación laboral vigente | con excepción de aquellos | no podrá computarse | oferta formal de trabajo",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "expresamente admita postular | conservar los permisos | que permita postular | Residencia definitiva es el permiso | cambio de empleador",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 70 | Artículo 71 | Artículo 72 | Artículo 73 | Artículo 37 | Artículo 79 | Artículo 43",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "fechaVersion | Artículo 26 | Artículo 28 | Artículo 29 | Artículo 30 | Artículo 9º | Artículo 5º",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "fechaVersion=\"202 | Trabajadores de temporada | LEY 21655 | Ley 21655 | Artículo 162",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "Artículo 17.- | Artículo 22.- | cambiar de subcategoría | Artículo 16.-",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/residencia-temporal/prorroga/",
+    "find": "relación laboral vigente | 60% | dependencia | 90 días | cuenta propia",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/09/22/corte-de-temuco-deja-sin-efecto-rechazo-de-residencia-temporal-y-orden-de-abandono-del-territorio-nacional/",
+    "find": "prórroga | relación laboral | contrato | arraigo | abandono",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+    "find": "Última Versión | Versiones | Última Modificación | Texto Original",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+    "find": "fechaVersion | expresamente admita postular | sólo si la subcategoría | conservar los permisos | siendo siempre admisible",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "residencia definitiva | 60% | término del contrato | revocación | trabajadores de temporada",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "Artículo 55.- | Artículo 56.- | Artículo 62.- | Artículo 63.- | Artículo 64.- | estabilidad laboral",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&tipoVersion=0",
+    "find": "Versión: | Última Versión | Texto Original | Única",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trabajadores-de-temporada/",
+    "find": "Residencia Definitiva | término del contrato | cambiar de empleador | 6 meses",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/08/Informe-Cuenta-Publica-Participativa-2026.pdf",
+    "find": "atrasadas | prórroga | rechaz | actividades lícitas remuneradas | revoca",
+    "ok": true
+   },
+   {
+    "url": "https://www.cnnchile.com/pais/contraloria-sumario-servicio-migraciones-residencia/",
+    "find": "días | demora | retraso | prórroga",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/119147",
+    "find": "relación laboral | prórroga | contrato | cotizaciones | rechaz",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/06/INFORME-DEL-III-ANO-CONSEJO-DE-LA-SOCIEDAD-CIVIL.pdf",
+    "find": "unificación de criterios | prórroga | contrato | laboral | rechazo",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/actividades-licitas-remuneradas/",
+    "find": "termina el contrato | término del contrato | cambiar de empleador | 90 días | Residencia Definitiva",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "dejen de cumplir | Serán revocados | Artículo 3º | Artículo 7º",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica decreto 177 de 2022 subcategorías migratorias de residencia temporal modificación 2025 2026",
+   "ley modifica ley 21.325 migración y extranjería 2025 2026 publicada Diario Oficial residencia temporal",
+   "Servicio Nacional de Migraciones rechazo prórroga residencia temporal \"60%\" relación laboral vigente contrato de trabajo cesante Corte",
+   "migrantes pierden empleo residencia temporal prórroga rechazada Servicio Jesuita a Migrantes informe 2024 2025 demora tramitación residencia",
+   "boletín 16072 ley modifica ley 21.325 publicada \"Ley 21.\" 2025 OR 2026 migración promulgada Senado aprobó",
+   "\"Ley 21.816\" OR \"Ley 21816\" Ministerio de Transportes modifica ley 21.325 migración 2026",
+   "Chile trabajadores migrantes de temporada permiso residencia temporal \"trabajadores de temporada\" Servicio Nacional de Migraciones no habilita residencia definitiva",
+   "Contraloría informe auditoría Servicio Nacional de Migraciones demora residencias temporales prórroga 2024 2025 trabajadores migrantes pierden trabajo por demora visa",
+   "Corte amparo Servicio Nacional de Migraciones rechaza prórroga residencia temporal \"actividades lícitas remuneradas\" no acreditó \"relación laboral vigente\" orden de abandono",
+   "Chile migrante \"quedé sin trabajo\" OR \"perdió su trabajo\" OR \"cesante\" prórroga residencia temporal Migraciones qué pasa si termina contrato Ley 21.325 \"no será por sí solo motivo\""
+  ],
+  "cost_usd": 2.680713000000001,
+  "error": null,
+  "limit": false,
+  "turns": 34,
+  "usage": {
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 109666,
+   "cache_read_input_tokens": 669545,
+   "output_tokens": 16771,
+   "output_tokens_details": {
+    "thinking_tokens": 5659
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 109666,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 7543,
+     "cache_read_input_tokens": 107646,
+     "cache_creation_input_tokens": 2020,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2020
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 3.36
+ },
+ "output": {
+  "answers": [
+   {
+    "question_id": 101,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+      "implementation": "Usually"
+     }
+    ],
+    "reason": "CITATION. National law in Chile protects this right, in a limited way, in the Supreme Decree establishing the temporary residence subcategories (Decreto N° 177 de 2022, Ministerio del Interior y Seguridad Pública, que establece las subcategorías migratorias de residencia temporal), Articles 3, 18, 19, 21 and 27(3), read with the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), Articles 37, 78 and 90(2). For holders of the permit for foreigners who carry out lawful paid work, Article 19 provides that 'the termination of the contract on which the grant of the permit was based shall not by itself be a ground for its revocation', and the holder 'may change employer without needing to inform the National Migration Service'. Article 27(3) repeats the rule for seasonal workers. A current permit therefore survives job loss. The protection ends at renewal. Under Article 21(a), a dependent worker extending the permit 'must have a current employment relationship at the time of application' and prove paid work during 'at least 60% of the period' for which residence was granted. Act Article 37 requires the extension to be requested between 90 and 10 days before expiry. A worker who has lost the job must therefore be re-employed by that window, or qualify for another subcategory (Decree art. 9), to keep regular status. Decree Article 3 and Act Article 90(2) also allow revocation of those who cease to meet the requirements to 'keep' a permit. The 90-day permit granted on a job offer (art. 18) is cancelled, with an order to leave, if the contract is not filed within 45 days. Definitive residence (Act art. 78: 'any lawful activity') and family, humanitarian, study and refugee permits do not depend on employment.\n\nWHY THE ANSWER CHANGED. The first coding ('does not affect') read Article 19 alone. I read Decreto 177 on LeyChile (single version of 14-05-2022, no amendments) and agree with the reader's objection: status outlasts job loss only until the renewal window, and only if the person is employed again by then. This matches the MRD's Peru coding ('unless a new job is found before the initial residence permit expires'). The current text of Ley 21.325 (latest version 02-06-2026) was checked.\n\nIMPLEMENTATION (Usually, low confidence). All the evidence concerns regular labour migrants; none of it measures directly how SERMIG treats job loss or applies the 60% test. (1) SERMIG's public guidance restates the non-revocation rule for seasonal workers and, for renewals, requires a notarised certificate that the contract is current plus pension and health contribution certificates, so the renewal condition is applied as written. (2) I found no report of work permits revoked mid-term because a job ended. (3) Known gaps: the Comptroller General's audit found delays of up to 990 days in residence applications; SERMIG's 2026 public account reports 185,250 overdue temporary and definitive residence files at 11-03-2026; SERMIG's Civil Society Council (COSOC) complained in 2025-2026 of disparate criteria and 'arbitrariness' in residence decisions; and a Supreme Court amparo ruling of December 2024 (read only in the Poder Judicial press note, used as practice evidence, not for the protection answer) found a rejection based on missing employer documents disproportionate.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "Artículo 19.- Exceptuando la situación del permiso de 90 días de vigencia establecido en el inciso segundo del artículo precedente, el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "Artículo 21.- Quienes deseen prorrogar el permiso correspondiente a esta subcategoría de residencia temporal, deberán acreditar que continúan desarrollando actividades remuneradas lícitas [...] a) En caso de trabajadores bajo vínculo de subordinación o dependencia, deberán tener una relación laboral vigente al momento de la postulación y acreditar que, durante al menos el 60% del periodo por el cual se le otorgó la residencia, se encontraba desarrollando actividades lícitas remuneradas bajo el régimen de contratación del Código del Trabajo."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "Artículo 3º.- Serán revocados los permisos de residencia temporal de quienes no cumplan o dejen de cumplir con los requisitos establecidos en la ley N° 21.325, su reglamento, y el presente decreto, que les habilitan para obtenerlos o conservarlos."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "[Art. 18] En caso de no cumplirse con lo exigido en el inciso anterior, el Servicio junto con dejar sin efecto el permiso de 90 días, dispondrá el abandono del extranjero del territorio nacional."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "[Art. 27 N° 3] El término del contrato de trabajo que sirvió de fundamento al otorgamiento del permiso no será por sí solo motivo para su revocación, por lo que un extranjero que ya sea titular del permiso de residencia regulado en el presente párrafo podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&tipoVersion=0",
+      "words": "Decreto 177 [...] Promulgación: 10-MAY-2022 Publicación: 14-MAY-2022 Versión: Única - 14-MAY-2022"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 90.- Revocación facultativa. Podrán revocarse los permisos de residencia o permanencia de quienes: [...] 2. No cumplan con los requisitos que habilitan para obtener o conservar los permisos de residencia o permanencia establecidos en esta ley, su reglamento y los decretos respectivos que fijen las subcategorías migratorias."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "[Art. 37] La prórroga de un permiso de residencia deberá ser solicitada al Servicio con no más de noventa y no menos de diez días de anticipación a la expiración del permiso de residencia vigente."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+      "words": "Artículo 78.- Definición. Residencia definitiva es el permiso para radicarse indefinidamente en Chile, que autoriza a desarrollar cualquier actividad lícita, sin otras limitaciones que las que establezcan las disposiciones legales y reglamentarias."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+      "words": "Última Versión De 02-JUN-2026 [...] LEY 21816 MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES 02-JUN-2026"
+     },
+     {
+      "url": "https://serviciomigraciones.cl/residencia-temporal/prorroga/",
+      "words": "Si eres trabajador bajo vínculo de subordinación o dependencia: Acreditar tener una relación laboral vigente presentando un Certificado de vigencia de contrato (firmado ante notario) y Certificados de cotizaciones previsionales de AFP y Salud. [...] El plazo para solicitar la prórroga de tu Residencia Temporal es dentro de los últimos 90 días anteriores al vencimiento de tu actual permiso."
+     },
+     {
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trabajadores-de-temporada/",
+      "words": "El término del contrato de trabajo que sirvió de fundamento al otorgamiento del permiso no será por sí solo motivo para su revocación, por lo que una persona extranjera que ya sea titular del permiso de residencia para trabajadores de temporada podrá cambiar de empleador sin necesidad de informar al Servicio Nacional de Migraciones."
+     },
+     {
+      "url": "https://www.cnnchile.com/pais/contraloria-sumario-servicio-migraciones-residencia/",
+      "words": "cuyo informe dio cuenta sobre la existencia de retrasos de hasta 990 días en el procesamiento de solicitudes de residencia temporal y permanente, “lo que indica una falta de eficiencia en el servicio”"
+     },
+     {
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/08/Informe-Cuenta-Publica-Participativa-2026.pdf",
+      "words": "Reporte al 11.03.2026 [...] 185.250 Residencias Definitivas y Temporales atrasadas en total"
+     },
+     {
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/06/INFORME-DEL-III-ANO-CONSEJO-DE-LA-SOCIEDAD-CIVIL.pdf",
+      "words": "Demandar la unificación de criterios en el análisis de solicitudes de residencia temporal, residencia definitiva y nacionalización, terminando con la arbitrariedad que afectaba a miles de solicitantes."
+     },
+     {
+      "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/119147",
+      "words": "al rechazar, el 17 de septiembre de 2024, la solicitud de residencia temporal, fundando esa determinación en que la amparada no acompañó documentos que acrediten los recursos del empleador para la contratación del trabajo, sin que se haya considerado las graves consecuencias que conlleva dicha decisión [...] la actuación recurrida resulta en definitiva ilegal, por desproporcionada"
+     }
+    ],
+    "confidence": "low"
+   },
+   {
+    "question_id": 115,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "reason": "CITATION. No protection of this right in Chile. Temporary migrant workers can move to permanent status, but access depends on the type of permit. The Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), Article 75, provides that holders of temporary residence 'may apply for definitive residence only if the migratory subcategory they hold admits it'. Article 78 adds that definitive residence 'may only be granted to foreigners holding a temporary residence permit that expressly admits applying for it', and Article 79 refers to a permit 'that admits their application'. Article 70 (final paragraph) leaves admissibility to the subcategories decree and guarantees it only for the situations in its numbers 1, 2, 3, 5, 8, 9, 10 and 12, which leaves out number 4, seasonal workers. The Supreme Decree establishing the temporary residence subcategories (Decreto N° 177 de 2022, Ministerio del Interior y Seguridad Pública), Article 10, final paragraph, then states that holders of the listed permits 'shall be entitled to apply for definitive residence, except those holding the permits indicated in letters d), f), g) and k)'. Letter d) is the seasonal workers' permit; the others are persons in Prison Service custody, persons in Chile by court order and medical patients. Under Decree Article 27(3), a seasonal worker may switch to the general paid-work subcategory, but the time held under the seasonal permit 'may not be counted' towards the residence period for definitive residence. The Regulations of the Act (Decreto N° 296 de 2022), Article 62, repeat the rule. The general paid-work permit and the job-opportunities permit do lead to definitive residence; holders of the seasonal labour permit cannot apply directly.\n\nWHY THE ANSWER IS KEPT. The first coding failed only because the decree text could not be read. I read Decreto 177 arts. 10 and 27(3) on LeyChile (single version of 14-05-2022, no amendments) and the current text of Ley 21.325 arts. 70, 75, 78 and 79 (latest version 02-06-2026). They say what the first coding said. The exclusion is narrow in practice, but the Act itself makes eligibility depend on the subcategory, so access is not unconditional on visa type.\n\nIMPLEMENTATION. Does Not Apply, because the protection answer is the lowest option. For context, SERMIG's own guidance for seasonal workers repeats that time under the seasonal permit does not count towards definitive residence.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "Los titulares de estos permisos estarán habilitados para postular a la residencia definitiva, con excepción de aquellos que cuenten con los permisos indicados en las letras d), f), g), y k) del presente artículo."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+      "words": "[Art. 27 N° 3] En caso de producirse este cambio de subcategoría migratoria, no podrá computarse para el periodo de permanencia necesario para postular a la residencia definitiva, el tiempo durante el cual el extranjero fue titular del permiso para trabajadores de temporada."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&tipoVersion=0",
+      "words": "Párrafo Cuarto Permiso para trabajadores de temporada [...] Versión: Única - 14-MAY-2022"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+      "words": "Artículo 75.- Postulación a residencia definitiva. Los poseedores de residencia temporal podrán postular a la residencia definitiva sólo si la subcategoría migratoria de la cual son titulares lo admite, circunstancia que será definida conforme a lo dispuesto en el artículo 70."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+      "words": "[Art. 78] La residencia definitiva sólo se podrá otorgar a los extranjeros poseedores de un permiso de residencia temporal que expresamente admita postular a ella y que cumplan con los requisitos establecidos en la presente ley, su reglamento y el decreto supremo que fija las subcategorías señalado en el artículo 70."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+      "words": "[Art. 70] El decreto supremo señalado en el inciso primero definirá para cada subcategoría migratoria, la admisibilidad de la postulación a la residencia definitiva, siendo siempre admisible en las situaciones descritas en los numerales 1, 2, 3, 5, 8, 9, 10 y 12 de este artículo."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "[Art. 70] 4. Trabajadores de temporada que ingresen al país por períodos limitados, único o interanuales, a fin de realizar trabajos estacionales específicos. [...] Artículo 79.- [...] Se podrá otorgar la residencia definitiva a los extranjeros titulares de un permiso de residencia temporal que admita su postulación y que hayan residido en el país en tal calidad por a lo menos veinticuatro meses."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+      "words": "Artículo 62.- Los poseedores de residencia temporal podrán postular a la residencia definitiva, solo en aquellos casos en que la subcategoría migratoria de la cual son titulares así lo admita. circunstancia que será definida conforme a lo dispuesto en el artículo 70 de la ley Nº 21.325."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+      "words": "Última Versión De 02-JUN-2026 [...] LEY 21816 MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES 02-JUN-2026"
+     },
+     {
+      "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/trabajadores-de-temporada/",
+      "words": "En caso de producirse este cambio de subcategoría migratoria, no podrá computarse para el periodo de permanencia necesario para postular a la Residencia Definitiva, el tiempo durante el cual el extranjero fue titular del permiso para trabajadores de temporada."
+     }
+    ],
+    "confidence": "high"
+   }
+  ]
+ }
+}

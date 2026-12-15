@@ -1,0 +1,120 @@
+{
+ "name": "chile-dossier-ink-redo-expulsion_a",
+ "key": "expulsion_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "redo",
+ "qids": [
+  47,
+  49,
+  51,
+  53
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-15T21:29:58.993Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 32 | Artículo 33 | Artículo 88 | Artículo 89 | Artículo 90 | Registro de Pasajeros Infractores",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+    "find": "Artículo 2 | Artículo 3 | Artículo 4 | Artículo 5 | no devolución",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 32.- | Artículo 33.- | Pasajeros Infractores | crimen o simple delito",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 2 | Artículo 6 | Artículo 28 | raza",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 88.- | Artículo 89.- | Artículo 90.- | 18.287 | Artículo 91.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 127.- | Artículo 128.- | Artículo 129.- | Artículo 131.- | Artículo 97.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "2. Padezcan enfermedades | contraviniendo la prohibición de ingreso del número 3 | Artículo 117.- | Artículo 118.- | Artículo 119.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1224696",
+    "find": "21.325 | Migración y Extranjería | Pasajeros Infractores | Publicación | fechaPublicacion",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "recurribles desde el exterior | víctimas de trata | Artículo 132.- | Artículo 13.- | Artículo 8",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16836-06",
+    "find": "Tribunal Constitucional | Oficio | promulg | Ley N",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "ley modifica ley 21.325 artículo 88 \"Registro de Pasajeros Infractores\" rechazo residencia extranjeros evasión publicada Diario Oficial",
+   "boletín 16.836 expulsiones ley de migración Tribunal Constitucional promulgación diciembre 2026"
+  ],
+  "cost_usd": 1.0541971,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 14,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 50371,
+   "cache_read_input_tokens": 116694,
+   "output_tokens": 5017,
+   "output_tokens_details": {
+    "thinking_tokens": 2928
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 50371,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 760,
+     "cache_read_input_tokens": 40557,
+     "cache_creation_input_tokens": 9814,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 9814
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.07
+ },
+ "output": null
+}

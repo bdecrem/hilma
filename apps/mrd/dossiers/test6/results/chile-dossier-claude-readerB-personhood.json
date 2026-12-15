@@ -1,0 +1,74 @@
+{
+ "name": "chile-dossier-claude-readerB-personhood",
+ "key": "personhood",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerB",
+ "qids": [
+  27,
+  29,
+  31,
+  33
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:30:47.289Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 43 | Artículo 44 | Artículo 45 | Artículo 73 | retener | documentos de identidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 43.- | Artículo 44.- | Artículo 45.- | Artículo 73.- | fechaVersion | Artículo 14.-",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Chile ley prohíbe empleador retener pasaporte cédula de identidad trabajador extranjero"
+  ],
+  "cost_usd": 0.174758,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 4,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 17215,
+   "cache_read_input_tokens": 16513,
+   "output_tokens": 1081,
+   "output_tokens_details": {
+    "thinking_tokens": 630
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 17215,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 259,
+     "cache_read_input_tokens": 14858,
+     "cache_creation_input_tokens": 4012,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4012
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.29
+ },
+ "output": null
+}

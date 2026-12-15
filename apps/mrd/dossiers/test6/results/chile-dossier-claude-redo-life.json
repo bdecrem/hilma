@@ -1,0 +1,201 @@
+{
+ "name": "chile-dossier-claude-redo-life",
+ "key": "life",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "redo",
+ "qids": [
+  11
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.213Z",
+  "pages": [
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+    "find": "Regla Nº 3 | Regla Nº 7 | Regla Nº 8 | Regla Nº 9 | Artículo 12",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Regla Nº 5 | Regla Nº 8 | Artículo 13 | Artículo 15 | Artículo 16 | Derógase | decreto con fuerza de ley | frontera | fronterizas | transitorio",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
+    "find": "Regla Nº 8 | fronterizas | Artículo 13 | Artículo 18 | transitorio",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Página 5 de 6 | conminado",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "find": "Versión | Regla Nº 8 | Regla N° 8 | modific",
+    "ok": true
+   },
+   {
+    "url": "https://academiajudicial.cl/wp-content/uploads/2026/10/Ficha_resumen_Ley_21849-1.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+    "find": "Versión | Regla Nº 8 | Regla N° 8 | Cumplimiento del deber | Última",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229756",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "áreas de las zonas fronterizas | QUINCUAGÉSIMA TERCERA | Quincuagésima tercera | infraestructura crítica",
+    "ok": true
+   },
+   {
+    "url": "https://www.t13.cl/598780-tw",
+    "find": "dispar | Colchane | delegado",
+    "ok": true
+   },
+   {
+    "url": "https://www.24horas.cl/regiones/zona-norte/tarapaca/trasladaba-a-una-persona-techo-militares-disparo-colchane",
+    "find": "dispar | delegado | facultad | herid",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1188583",
+    "find": "zonas fronterizas | no implicará la suspensión | QUINCUAGÉSIMA TERCERA",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=18914",
+    "find": "Art. 410 | Art. 411 | Art. 412 | ARTICULO 410 | ARTICULO 411 | preso o detenido que huya",
+    "ok": true
+   },
+   {
+    "url": "https://www.theclinic.cl/2024/02/03/pdi-balazos-colchane-migrantes-ilegales/",
+    "find": "dispar | balazos | PDI | herid",
+    "ok": true
+   },
+   {
+    "url": "https://www.infobae.com/peru/2026/05/19/peruano-muere-abatido-durante-operativo-de-carabineros-en-frontera-chile-peru-fiscalia-investiga-intervención-en-paso-ilegal/",
+    "find": "Carabineros | dispar | Fiscalía | Escudo Fronterizo",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=18914&idParte=8950889",
+    "find": "intimaciones | huya | hiciere uso de sus armas | haga uso de sus armas",
+    "ok": true
+   },
+   {
+    "url": "https://radio.uchile.cl/2026/11/04/mas-fuerza-menos-control-reglas-de-uso-de-la-fuerza-reforma-al-indh-y-el-examen-de-chile-ante-naciones-unidas/",
+    "find": "fuga | letal | proporcionalidad | Corte Interamericana | migrant",
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2026/10/11/1213858/toha-cordero-reglas-uso-fuerza.html",
+    "find": "fuga | letal | proporcionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=18914",
+    "find": "intimaciones de detenerse | preso o detenido que huya",
+    "ok": true
+   },
+   {
+    "url": "https://www.americatv.com.pe/noticias/actualidad/peruano-murio-baleado-carabineros-chilenos-n518440",
+    "find": "carabiner | dispar | frontera | Fiscalía",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "find": "uso de la fuerza | Reglas de Uso | 21.849 | Artículo cuarto",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Última modificación | uso de la fuerza | armas | Artículo 166",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-de-arica-y-parinacota/2026/05/19/carabinero-da-muerte-a-extranjero-en-medio-de-procedimiento-por-contrabando-en-frontera-con-peru.shtml",
+    "find": "dispar | legítima defensa | fiscal | contrabando",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229756",
+    "find": "Decreto: | Artículo primero | Artículo segundo | Artículo tercero | uso de la fuerza | 21.849",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.849 reglas de uso de la fuerza Carabineros PDI Fuerzas Armadas bcn.cl",
+   "ley reglas del uso de la fuerza RUF publicada Diario Oficial 2026 \"uso de la fuerza\" ley 21.849",
+   "decreto 156 2026 resguardo áreas de zonas fronterizas Fuerzas Armadas prórroga noviembre 2026",
+   "militares disparan migrantes frontera Colchane disparos vehículo migrantes ingreso irregular Ejército",
+   "Tribunal Constitucional requerimiento ley reglas uso de la fuerza RUF sentencia noviembre 2026 artículo 7 fuga",
+   "DFL 1 2023 Ministerio del Interior \"resguardo de las áreas de zonas fronterizas\" bcn.cl leychile idNorma",
+   "Diario Oficial decreto prorroga resguardo áreas zonas fronterizas Arica Tarapacá Antofagasta noviembre 2026 decreto supremo Ministerio del Interior \"zonas fronterizas\"",
+   "ley RUF artículo 7 \"impedir su fuga\" fuerza potencialmente letal críticas INDH Amnistía ONU derechos humanos proporcionalidad",
+   "migrante muerto baleado por militares o carabineros frontera norte Chile paso no habilitado 2025 2026 disparo fallece",
+   "Human Rights Watch World Report 2026 Chile migrants border armed forces use of force",
+   "Carabineros General Lagos Laguna Blanca peruano muere disparo control vehicular mayo 2026 Fiscalía Arica investigación"
+  ],
+  "cost_usd": 2.2080421,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 38,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 96050,
+   "cache_read_input_tokens": 442455,
+   "output_tokens": 11258,
+   "output_tokens_details": {
+    "thinking_tokens": 5777
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 96050,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1145,
+     "cache_read_input_tokens": 90411,
+     "cache_creation_input_tokens": 5639,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 5639
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 3.08
+ },
+ "output": null
+}

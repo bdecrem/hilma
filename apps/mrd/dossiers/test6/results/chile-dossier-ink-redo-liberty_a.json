@@ -1,0 +1,178 @@
+{
+ "name": "chile-dossier-ink-redo-liberty_a",
+ "key": "liberty_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "redo",
+ "qids": [
+  19
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.225Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 134 | privaciones de libertad | cinco días corridos | cuarenta y ocho horas | Artículo 137 | Artículo 131",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1194911",
+    "find": "artículo 134 | cinco días corridos | cuarenta y ocho horas",
+    "ok": true
+   },
+   {
+    "url": "https://www.senado.cl/comunicaciones/noticias/en-condiciones-de-convertirse-en-ley-nuevas-reglas-para-expulsiones",
+    "find": "134 | privación de libertad | detención | días | plazo",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221500",
+    "find": "privaciones de libertad | cinco días corridos | cuarenta y ocho horas | Ejecución de la medida de expulsión",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "privaciones de libertad | cinco días corridos | cuarenta y ocho horas | medidas de control administrativo | 132 bis",
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16836-06",
+    "find": "Ley N | publicado | Diario Oficial | Oficio | Tribunal Constitucional | promulg",
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/?p=100301",
+    "find": "134 | privación de libertad | detención | días | plazo | retención",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "fechaVersion | Versión | Ley 21590 | Ley 21655 | Ley 2178 | Ley 2179 | Ley 218 | D.O.",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "expulsión | cinco días | arrestado o detenido sino por orden",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 131 | reconducido | Artículo 5 | Artículo 166 | libertad personal",
+    "ok": true
+   },
+   {
+    "url": "https://latendencia.cl/expulsiones-administrativas-el-senado-vota-el-proyecto-y-kast-ordena-expulsar-a-extranjeros-del-18-o/",
+    "find": "Tribunal Constitucional | promulgación | 134 | privación de libertad | detención | Diario Oficial",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "Diario Oficial | publicad | vigencia | 134 | privación de libertad | detención | Ley N° | Ley 21.",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
+    "find": "134 | privación de libertad | detención | Rol | aprehen | cinco días",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 141 | Artículo 166 | Artículo 13.",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 9 | no es constitutiva de delito",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 artículo 134 \"cinco días corridos\" privado de libertad expulsión Ley 21.590",
+   "modifica Ley 21.325 migración 2025 2026 ley publicada expulsión detención administrativa extranjeros Diario Oficial",
+   "ley publicada Diario Oficial noviembre 2026 expulsión administrativa boletín 16836-06 \"Ley N° 21.\" modifica ley 21.325 promulgada",
+   "\"expulsión administrativa\" ley promulgada publicada Diario Oficial noviembre diciembre 2026 \"21.325\" nueva ley Kast promulga expulsiones",
+   "Tribunal Constitucional control proyecto expulsión administrativa boletín 16836-06 sentencia rol promulgación ley publicada",
+   "\"Ley 21.325\" expulsión administrativa nueva ley \"publicada en el Diario Oficial\" diciembre 2026 OR noviembre 2026 \"ingreso al domicilio\" PDI juez de garantía ley número"
+  ],
+  "cost_usd": 1.2333891,
+  "error": null,
+  "limit": false,
+  "turns": 23,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 54144,
+   "cache_read_input_tokens": 194854,
+   "output_tokens": 6410,
+   "output_tokens_details": {
+    "thinking_tokens": 1297
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 54144,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1875,
+     "cache_read_input_tokens": 52548,
+     "cache_creation_input_tokens": 1596,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1596
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.96
+ },
+ "output": {
+  "answers": [
+   {
+    "question_id": 19,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "reason": "Answer: No. Implementation: Does Not Apply (lowest option). I rely on statute and the Constitution only, not on any court decision or treaty.\n\nThe source-check objection is dealt with as follows. The earlier answer quoted 'cinco días corridos' from a PDF of the 2021 text, which still said forty-eight hours. This time I read the consolidated text of Ley 21.325 on LeyChile, the amending Ley 21.590 itself, and Article 19 No. 7 c) of the Constitution. All three contain the five-day wording.\n\nOne point of currency is not fully confirmed. A further reform bill (Boletín 16.836-06) was passed by Congress on 20 October 2026. Diario Constitucional reported on 4 December 2026 that it had only just been sent to the Tribunal Constitucional for preventive review. I found no promulgation or Diario Oficial publication, so I treat it as not yet in force. As reported, it would add coercive powers rather than a prohibition, so the answer would be No either way.\n\nCitation: No protection of this right in Chile. National law does not prohibit the detention of migrants on the basis of their migration status; it expressly authorises it at the stage of enforcing an expulsion. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 134, provides that once the expulsion order is final and enforceable, 'the affected person may be subjected to restrictions and deprivations of liberty'. This may take place only at the person's home or in police premises specially fitted out for the purpose, separate from facilities for persons detained on other legal grounds. It is never applied to children or adolescents. Detainees have listed rights, including contact with family, lawyers and consul, written information within two hours, medical care and an interpreter. The final paragraph, as amended by Law 21.590 (Ley N° 21.590, 2023), states that the person 'may be deprived of liberty solely to carry out the expulsion for a maximum period of five calendar days' (previously forty-eight hours). The Constitution (Constitución Política de la República), Article 19 No. 7 c), itself contemplates this detention: the 48-hour period 'shall not be considered for the purposes of carrying out administrative expulsions', and the law fixes a maximum that may not 'exceed five calendar days'. The closest protective provisions fall short. Article 9 of Law 21.325 says 'irregular migration does not constitute a crime', and Article 137 limits control measures for other breaches to taking a statement, fixing a domicile and periodic reporting. These confine detention to expulsion enforcement but do not prohibit it. The rules apply to any foreigner under a final expulsion order, typically irregular migrants.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 134.- Ejecución de la medida de expulsión. Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad. [...] En ningún caso se aplicará esta medida a niños, niñas o adolescentes. [...] En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 9.- No criminalización. La migración irregular no es constitutiva de delito. [...] Artículo 137.- Medidas de control. [...] 1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1194911",
+      "words": "Artículo único.- Sustitúyese en el inciso final del artículo 134 de la ley N° 21.325, de Migración y Extranjería, la expresión \"cuarenta y ocho horas\" por la frase \"cinco días corridos\"."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+      "words": "Este lapso de cuarenta y ocho horas no se considerará para efectos de materialización de expulsiones administrativas. En este último caso, corresponderá a la ley fijar el plazo máximo, el que no podrá, en todo caso, exceder de cinco días corridos;"
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
+      "words": "El proyecto de ley que perfecciona el procedimiento de expulsión administrativa de extranjeros regulado en la Ley N°21.325 [...] fue remitido al Tribunal Constitucional para que se pronuncie, en control preventivo obligatorio [...] se autoriza el traslado de dichas personas a dependencias policiales que cuenten con la tecnología necesaria para obtener sus datos biométricos, por un plazo máximo de 24 horas."
+     }
+    ],
+    "confidence": "high"
+   }
+  ]
+ }
+}

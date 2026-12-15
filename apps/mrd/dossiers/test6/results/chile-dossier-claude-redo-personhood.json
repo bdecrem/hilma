@@ -1,0 +1,179 @@
+{
+ "name": "chile-dossier-claude-redo-personhood",
+ "key": "personhood",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "redo",
+ "qids": [
+  27,
+  33
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-15T21:28:01.220Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+    "find": "destruyendo o inutilizando | sustraiga o destruya documentos | Ocultando en perjuicio del Estado | obligación de entregarla o devolverla | 411 quáter",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "retener | retención | pasaporte | documentos de identidad | destru",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "destruyendo o inutilizando | sustraiga o destruya | Ocultando en perjuicio | obligación de entregarla | retención de documentos | documentos de identidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+    "find": "Artículo 21 | confiscar | destruir",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "retener | retención | pasaporte | documentos de identidad | destru | Artículo 14 | Artículo 11",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "ART. 242 | substraiga | ART. 470 | ART. 484 | ART. 487 | pasaporte | cédula de identidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2026/10/11/a-100-anos-de-la-convencion-sobre-la-esclavitud-nuevas-regulaciones-viejas-omisiones/",
+    "find": "retención | documentos | circular | ley | pasaporte",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "ART. 411 quáter | Artículo 411 quáter | trabajos o servicios forzados | trabajo forzoso | documentación | retuviere | Artículo 411 bis",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "retener | retención | cédula | pasaporte | documentos personales | documentación personal",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=238928",
+    "find": "llévese a efecto | Artículo único | Artículo 21 | entró en vigor | entrará en vigor",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "tratados internacionales ratificados por Chile | Las disposiciones de un tratado sólo podrán | acción u omisión ilegal | Artículo 20",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2021/09/28/fiscalia-investiga-denuncia-de-trabajo-forzado-masivo-de-inmigrantes-en-cosecha-de-arandanos-y-mandarinas/",
+    "find": "pasaporte | documentos | cédula | retuv | reten",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2022/06/14/mitos-sobre-trabajo-forzado-y-trata-laboral-en-chile/",
+    "find": "pasaporte | documentos | cédula | retuv | reten",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+    "find": "llévese a efecto | Promúlgase | entrará en vigor para Chile | Artículo 79",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "respetar y promover tales derechos | derechos esenciales que emanan",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
+    "find": "pasaporte | retuvo | documentos",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/file/local/2069127/G2132648.pdf",
+    "find": "document | confiscat | passport | trafficking | exploitation",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/document/2130540.html",
+    "find": "confiscat | documents | passport | forced labor | labor inspectors",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2021/10/18/detienen-a-tres-personas-involucradas-en-ataque-a-migrantes-en-iquique",
+    "find": "detenid | pertenencias | documentos | delito",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2023/01/20/retencion-de-pasaporte-a-ciudadano-extranjero-por-parte-de-la-pdi-no-se-justifica-si-la-condena-ya-se-encuentra-cumplida-resuelve-la-corte-de-concepcion/",
+    "find": "pasaporte | retención | Corte",
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2021/09/26/1033694/fiscalia-investigacion-quema-iquique.html",
+    "find": "incendio | daños | documentos | damnificados",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Decreto 84 2005 promulga Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios bcn.cl leychile",
+   "Chile \"retener\" \"cédula de identidad\" ilegal norma \"ninguna persona\" puede retener cédula ley Registro Civil",
+   "Chile trabajadores migrantes \"retención de pasaporte\" OR \"retención de documentos\" empleador trata de personas trabajo forzoso informe",
+   "Chile trata de personas víctimas \"les retenían\" OR \"le retuvo\" OR \"retenía sus\" pasaportes empleador condena tribunal oral trata laboral migrantes",
+   "Chile PDI retiene pasaporte cédula migrantes \"retención de documentos\" autodenuncia INDH informe migrantes documentos retenidos Policía de Investigaciones",
+   "Tribunal Constitucional Chile Rol 309 \"autoejecutables\" \"self executing\" tratado \"fuente del derecho interno\" sentencia texto",
+   "Comité de Trabajadores Migratorios observaciones finales Chile CMW/C/CHL/CO/2 2021 documentos de identidad confiscación artículo 21 retención",
+   "Iquique quema pertenencias migrantes venezolanos septiembre 2021 documentos quemados pasaportes fiscalía investigación resultado condena",
+   "2025 Trafficking in Persons Report Chile state.gov \"confiscat\" documents forced labor migrants Chile",
+   "tribunalconstitucional.cl sentencia Rol 309-00 Convenio 169 \"self executing\" \"non self executing\" \"autoejecutables\" considerando 48 texto sentencia",
+   "Corte Suprema amparo extranjero PDI \"retención\" pasaporte OR \"cédula de identidad\" ilegal devolver documento migrante fallo 2022 OR 2023 OR 2024 OR 2025",
+   "Iquique quema pertenencias migrantes 2021 juicio condenados OR sentencia OR \"sin condenas\" OR \"archivada\" causa daños incendio tribunal 2023 OR 2024",
+   "Chile trabajadoras de casa particular migrantes empleador \"retiene\" OR \"retuvo\" OR \"retenidos\" pasaporte denuncia Dirección del Trabajo INDH informe trata laboral 2023 2024 2025"
+  ],
+  "cost_usd": 2.1804483999999995,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 35,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 92329,
+   "cache_read_input_tokens": 355631,
+   "output_tokens": 11881,
+   "output_tokens_details": {
+    "thinking_tokens": 6753
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 92329,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 703,
+     "cache_read_input_tokens": 82684,
+     "cache_creation_input_tokens": 9645,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 9645
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 3.09
+ },
+ "output": null
+}

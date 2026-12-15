@@ -50,10 +50,10 @@ Checks run so far: 71 sessions, $40.62 at API prices.
 ### Dossier
 - [x] 1 Cheap, with Inkling · 18 of 18 groups · same as Cornell: 50 of 64 · to people: 15 · $15 (checks $10)
 - [x] 2 Cheap, Claude only · 18 of 18 groups · same as Cornell: 50 of 64 · to people: 4 · $22 (checks $4)
-- [~] 3 Medium, with Inkling · 11 of 18 groups · same as Cornell: 33 of 37 · to people: 0 · $17 (checks $12)
-- [~] 4 Medium, Claude only · 15 of 18 groups · same as Cornell: 43 of 53 · to people: 0 · $34 (checks $16)
-- [ ] 5 Expensive, with Inkling
-- [ ] 6 Expensive, Claude only
+- [~] 3 Medium, with Inkling · 12 of 18 groups · same as Cornell: 36 of 40 · to people: 0 · $19 (checks $14)
+- [~] 4 Medium, Claude only · 16 of 18 groups · same as Cornell: 46 of 57 · to people: 1 · $38 (checks $20)
+- [~] 5 Expensive, with Inkling · 2 of 18 groups · same as Cornell: 6 of 6 · to people: 0 · to a lawyer: 0 · $10 (checks $5)
+- [~] 6 Expensive, Claude only · 2 of 18 groups · same as Cornell: 6 of 6 · to people: 0 · to a lawyer: 0 · $22 (checks $4)
 
 ### Update
 - [ ] 1 Cheap, with Inkling
