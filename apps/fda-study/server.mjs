@@ -86,7 +86,7 @@ const NAMES = new Set(SHEETS.map(s => s[0]))
 // the drugs sheet leads with what is read most; every other column follows in the table's own order
 const DRUGS_FIRST = ['name', 'active_ingredient', 'approval_date', 'indication', 'sponsor', 'application_number', 'review_priority',
   'orphan', 'accelerated_approval', 'breakthrough', 'fast_track', 'ac_vote', 'ac_for', 'ac_against', 'ac_abstain', 'ac_vote_on',
-  'boxed_warning', 'withdrawn', 'trials_in_approval', 'trials_found']
+  'boxed_at_approval', 'boxed_warning_about', 'boxed_warning', 'withdrawn', 'trials_in_approval', 'trials_found']
 const HIDDEN = { drugs: ['approval_year', 'application_type'], applications: ['products'], drug_trial_timing: ['drug_id'], documents: ['id'] }
 function columns(t) {
   let cols = db.prepare(`PRAGMA table_xinfo(${t})`).all().map(c => c.name).filter(c => !(HIDDEN[t] || []).includes(c))

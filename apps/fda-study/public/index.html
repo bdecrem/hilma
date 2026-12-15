@@ -135,7 +135,7 @@ const api = async (path, body) => {
 }
 const WORDS = { ac: 'AC', fda: 'FDA', nct: 'NCT', rct: 'RCT', rcts: 'RCTs', qidp: 'QIDP', prv: 'PRV', id: 'ID', url: 'URL' }
 const label = c => /[A-Z ]/.test(c) ? c : c.split('_').map((w, i) => WORDS[w] || (i ? w : w[0].toUpperCase() + w.slice(1))).join(' ')
-const YESNO = new Set(['boxed_warning', 'withdrawn', 'has_results', 'in_sheet', 'in_search', 'started_before_approval', 'primary_done_before_approval', 'results_before_approval'])
+const YESNO = new Set(['boxed_warning', 'boxed_at_approval', 'withdrawn', 'has_results', 'in_sheet', 'in_search', 'started_before_approval', 'primary_done_before_approval', 'results_before_approval'])
 const date = s => { if (!s) return ''; const [y, m, d] = s.split('-'); const mo = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1]; return d ? `${mo} ${+d}, ${y}` : mo ? `${mo} ${y}` : y }
 
 // ---- sign-in
@@ -244,7 +244,7 @@ async function drugPage(id) {
       ${fact('Sponsor', d.sponsor)}${fact('Application', d.application_number)}${fact('Received by FDA', date(d.receipt_date))}
       ${fact('Review', d.review_priority && d.review_priority[0] + d.review_priority.slice(1).toLowerCase())}
       ${fact('Orphan drug', d.orphan)}${fact('Accelerated approval', d.accelerated_approval)}${fact('Breakthrough therapy', d.breakthrough)}
-      ${fact('Fast track', d.fast_track)}${fact('Boxed warning', yn(d.boxed_warning))}${fact('Withdrawn', yn(d.withdrawn))}
+      ${fact('Fast track', d.fast_track)}${fact('Boxed warning in the approved label', d.boxed_at_approval == null ? null : d.boxed_at_approval ? 'Yes' + (d.boxed_warning_about ? ': ' + d.boxed_warning_about.toLowerCase() : '') : 'No')}${fact('Boxed warning, per the spreadsheet', yn(d.boxed_warning))}${fact('Withdrawn', yn(d.withdrawn))}
       ${fact('Trials in the approval', d.trials_in_approval)}${fact('Kind of application', d.submission_class)}
     </dl>
     ${d.sheet_approval_date && d.fda_approval_date && d.sheet_approval_date !== d.fda_approval_date ? `<p class="note">The spreadsheet gives ${date(d.sheet_approval_date)} as the approval date; FDA's record says ${date(d.fda_approval_date)}.</p>` : ''}

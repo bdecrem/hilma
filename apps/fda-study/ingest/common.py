@@ -17,8 +17,10 @@ def connect():
     db.execute('PRAGMA busy_timeout = 30000')
     with open(os.path.join(HERE, '..', 'db', 'schema.sql')) as f:
         db.executescript(f.read())
-    if 'listed_approval_date' not in [c[1] for c in db.execute('PRAGMA table_info(drugs)')]:   # a database made before 2026 was added
-        db.execute('ALTER TABLE drugs ADD COLUMN listed_approval_date TEXT')
+    have = [c[1] for c in db.execute('PRAGMA table_info(drugs)')]
+    for col, kind in (('listed_approval_date', 'TEXT'), ('boxed_at_approval', 'INTEGER'), ('boxed_warning_about', 'TEXT')):
+        if col not in have:   # a database made before the column was added to schema.sql
+            db.execute(f'ALTER TABLE drugs ADD COLUMN {col} {kind}')
     return db
 
 

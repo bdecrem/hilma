@@ -33,7 +33,7 @@ CREATE TABLE IF NOT EXISTS drugs (
   sheet_approval_date TEXT,
   sheet_rows INTEGER,           -- how many sheet rows this drug has (a few drugs are listed twice)
   trials_in_approval INTEGER,   -- "Number of trials in approval"
-  boxed_warning INTEGER,        -- 0 / 1
+  boxed_warning INTEGER,        -- 0 / 1, as the sheet has it (it differs from the approved label for about one drug in seven)
   withdrawn INTEGER,            -- 0 / 1
   ac_vote TEXT,                 -- No AC meeting, Favor, Opposed, No vote taken
   ac_for INTEGER,               -- the committee's main vote, split (ingest/ac_votes.py): members on the drug's side,
@@ -70,6 +70,8 @@ CREATE TABLE IF NOT EXISTS drugs (
   prv_issued TEXT,              -- a priority review voucher was issued with this approval
   prv_redeemed TEXT,            -- a voucher was spent on this review
   fda_match TEXT,               -- how the application was found, or why it was not
+  boxed_at_approval INTEGER,    -- 0 / 1: the label FDA approved with the original application carries a boxed warning (ingest/boxed.py)
+  boxed_warning_about TEXT,     -- that warning's heading in the label
 
   -- from clinicaltrials.gov (ingest/trials.py)
   trial_search TEXT,            -- the search that was run
