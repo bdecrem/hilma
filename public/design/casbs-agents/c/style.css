@@ -54,7 +54,7 @@ svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width:
 
 .dock { position: fixed; left: 0; right: 0; bottom: 0; padding: 16px 24px 24px; background: #fff; border-top: 1px solid var(--rule); }
 .dock form { max-width: 712px; margin: 0 auto; display: flex; align-items: center; gap: 6px; border: 2px solid var(--ink); border-radius: 999px; padding: 6px; background: #fff; }
-.dock textarea { flex: 1; border: 0; outline: none; resize: none; height: 44px; padding: 10px 6px; }
+.dock textarea { flex: 1; border: 0; outline: none; resize: none; overflow: hidden; height: 44px; padding: 10px 6px; }
 .dock .b { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; border: 0; background: none; cursor: pointer; }
 .dock .send { background: var(--blue); color: #fff; }
 
