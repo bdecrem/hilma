@@ -1,0 +1,302 @@
+{
+ "name": "code-argentina-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families, approved by Law No. 26.202 (Ley Nº 26.202, 2006/2007), Article 21, and in the National Persons Registry Law (Ley Nº 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional), Article 33(c). Argentina ratified the Convention in 2007. Under Article 75(22) of the Constitution, approved treaties rank above statutes, and the Supreme Court treats operative treaty clauses as self-executing (Ekmekdjian). Article 21 is therefore directly applicable in Argentine law. It provides that \"no person, other than a public official duly authorized by law, may confiscate, destroy or attempt to destroy identity documents, documents authorizing entry to or stay, residence or establishment in the national territory or work permits.\" It also requires a detailed receipt where confiscation is authorized. The domestic criminal backing is Law 17.671, Article 33(c), as incorporated by Law 20.974. It punishes with one to four years' imprisonment anyone who \"unlawfully has in their possession national identity documents … authentic or false\". This covers an employer or other private person who keeps a migrant resident's DNI, since foreign residents hold the same DNI (Law 25.871, art. 30). Passports and residence certificates other than the DNI fall under the treaty rule. Retaining them to exploit a worker can also amount to trafficking or reduction to servitude under the Criminal Code and Law 26.364. Neither the Migration Law (Law 25.871) nor the Employment Contract Law contains a stand-alone civil prohibition. The protection applies to all migrant workers, regular or irregular.",
+   "sources": [
+    {
+     "instrument": "Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios y de sus Familiares, aprobada por Ley Nº 26.202 (International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families, approved by Law No. 26.202)",
+     "article": "Art. 21",
+     "url": "https://www.ohchr.org/es/instruments-mechanisms/instruments/international-convention-protection-rights-all-migrant-workers",
+     "quote": "No person, other than a public official duly authorized by law, may confiscate, destroy or attempt to destroy identity documents, authorizations of entry, stay, residence or permanence in the territory of a country, or work permits.",
+     "quote_original": "Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad, autorizaciones de entrada, estancia, residencia o permanencia en el territorio de un país ni permisos de trabajo."
+    },
+    {
+     "instrument": "Ley Nº 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional (National Persons Registry Law No. 17.671), as amended by Ley Nº 20.974",
+     "article": "Art. 33(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28130/texact.htm",
+     "quote": "Punished with one to four years' imprisonment: (c) whoever unlawfully has in their possession national identity documents, blank or wholly or partly filled in, authentic or false.",
+     "quote_original": "El que tuviere ilegítimamente en su poder documentos nacionales de identidad, en blanco o total o parcialmente llenados, auténticos o falsos"
+    }
+   ],
+   "international": "ICRMW (ratified 2007, approved by Law 26.202) art. 21 has supra-legal rank under Const. art. 75(22) and is directly applicable. The Palermo Trafficking Protocol is implemented by Law 26.364/26.842.",
+   "implementation": "Sometimes",
+   "evidence": "The US State Department's 2023 Trafficking in Persons Report on Argentina reports forced labour of migrants from Bolivia, Paraguay, Peru and elsewhere in garment workshops, agriculture, brick-making and domestic work, and debt bondage among Chinese supermarket workers. Retaining documents is a typical means of control in these settings. The same report records only nine convictions for labour trafficking in 2022, against 713 identified labour-trafficking victims, and notes official complicity at local level. I found no published inspection or prosecution data specific to document confiscation. The rating therefore rests on the general enforcement record for labour exploitation of migrant workers.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Trafficking in Persons Report: Argentina",
+     "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The 'Yes' relies mainly on the directly applicable ICRMW art. 21, plus the criminal offence in Law 17.671 art. 33(c), which covers only the DNI. No domestic statute says in terms that employers may not retain migrants' passports. The practice evidence is indirect (trafficking enforcement in general). Searches for documented document-retention cases failed."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Civil Status and Capacity of Persons Registry Law (Ley Nº 26.413, as amended by Ley Nº 27.611), Articles 27, 28 and 36(c), and in the Law on Comprehensive Protection of the Rights of Children and Adolescents (Ley Nº 26.061), Article 12. Article 27 requires that the birth registers record \"all [births] that occur in the territory of the Nation\", with no distinction by the parents' nationality or migration status. Article 28 requires registration within 40 days. After that period the birth must be registered ex officio within 20 more days. Article 29 sets out administrative and judicial late-registration procedures. Article 36(c) anticipates parents who lack identity documents: \"in case they lack the latter, their age and nationality shall be recorded\", attested by two witnesses. A parent's irregular status or lack of a DNI is therefore no bar to registration. Law 26.061, Article 12, obliges state bodies to guarantee free, compulsory, timely identification of newborns. It adds that, \"in the absence of a document proving the identity of the mother or father, State bodies shall arrange the necessary means\" to obtain that identification. Every child born in Argentina, including children of irregular migrants, is also an Argentine national by ius soli (Constitution art. 75(12); Law 346). Birth registration is the gateway to the child's DNI.",
+   "sources": [
+    {
+     "instrument": "Ley Nº 26.413 del Registro del Estado Civil y Capacidad de las Personas (Civil Status and Capacity of Persons Registry Law No. 26.413)",
+     "article": "Art. 27(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm",
+     "quote": "The following shall be registered in the birth registers: a. All births that occur in the territory of the Nation.",
+     "quote_original": "Todos los que ocurran en el territorio de la Nación"
+    },
+    {
+     "instrument": "Ley Nº 26.413 del Registro del Estado Civil y Capacidad de las Personas (Civil Status and Capacity of Persons Registry Law No. 26.413)",
+     "article": "Art. 28",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm",
+     "quote": "Once that period has expired, registration shall be made ex officio within a maximum of twenty (20) calendar days.",
+     "quote_original": "Vencido dicho plazo se inscribirá de oficio dentro del plazo máximo de VEINTE (20) días corridos."
+    },
+    {
+     "instrument": "Ley Nº 26.413 del Registro del Estado Civil y Capacidad de las Personas (Civil Status and Capacity of Persons Registry Law No. 26.413)",
+     "article": "Art. 36(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm",
+     "quote": "If they lack the latter [identity documents], their age and nationality shall be recorded.",
+     "quote_original": "En caso de que carecieren de estos últimos, se dejará constancia de edad y nacionalidad"
+    },
+    {
+     "instrument": "Ley Nº 26.061 de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes (Law No. 26.061 on Comprehensive Protection of the Rights of Children and Adolescents)",
+     "article": "Art. 12",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110778/norma.htm",
+     "quote": "In the absence of a document proving the identity of the mother or father, State bodies shall arrange the necessary means to obtain the compulsory identification.",
+     "quote_original": "Ante la falta de documento que acredite la identidad de la madre o del padre, los Organismos del Estado deberán arbitrar los medios necesarios para la obtención de la identificación obligatoria"
+    }
+   ],
+   "international": "CRC arts. 7–8 and ICCPR art. 24(2) have constitutional rank under Const. art. 75(22). ICRMW art. 29 (approved by Law 26.202) is supra-legal.",
+   "implementation": "Usually",
+   "evidence": "In its 2018 concluding observations, the UN Committee on the Rights of the Child acknowledged Argentina's efforts on birth registration. It remained concerned that registration is 'not homogenous across all provinces' and that some births stay unregistered, particularly among adolescent single mothers. It recommended more resources for civil registries, better coordination with health services and mobile units for remote and indigenous areas. The 2019 CMW concluding observations raise no concern about birth registration of migrants' children. The evidence covers children generally, not migrants' children specifically.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on the Rights of the Child, Concluding observations on Argentina (CRC/C/ARG/CO/5-6)",
+     "url": "https://documents.un.org/doc/undoc/gen/g18/291/45/pdf/g1829145.pdf",
+     "year": 2018
+    },
+    {
+     "title": "UN Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2020
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Articles 27 and 29 of Law 26.413 were substituted by Law 27.611 (2021), before the cut-off. I found no migrant-specific practice data. The CRC review (2018) falls just before the 2019–2023 window."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023), Articles 20, 30, 32, 33 and 51–52, and in the National Persons Registry Law (Ley Nº 17.671), Article 53. Article 30 provides that foreigners with permanent or temporary residence may obtain the National Identity Document (DNI). Law 17.671, Article 53, requires the foreigner, once residence is established, to apply for the DNI. Article 35 of the same law fines failure to do so. Under Article 33 of Law 25.871, the DNI must show \"expressly and visibly\" the holder's nationality, \"the permanent or temporary character of the residence\", the resolution granting it, and the term and expiry of the authorised residence. Article 32 ties the DNI's validity to the temporary-residence term. Work status follows from the residence category recorded on the document. Permanent residents may do any paid work, and temporary residents may work during their authorised stay (art. 51). Transitory residents may not work except as seasonal workers or where the National Migration Directorate (DNM) authorises it (art. 52). While an application is pending, the DNM may grant a 'precarious residence' certificate. Under Article 20, this certificate \"shall enable its holders to remain, leave and re-enter the national territory, work and study\" for up to 180 renewable days. Asylum seekers hold precarious residence and get a DNI once recognised (art. 31). The documentary mandate thus covers identity, residence status and, indirectly, work status for regular migrants and applicants. Irregular migrants receive no status document until they regularise.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), original text",
+     "article": "Art. 30",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners with permanent or temporary residence may obtain the National Identity Document.",
+     "quote_original": "Podrán obtener el Documento Nacional de Identidad, los extranjeros con residencia permanente o temporaria."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), original text",
+     "article": "Art. 33",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The identity document to be granted must record expressly and visibly: … b) the permanent or temporary character of the residence in the country.",
+     "quote_original": "b) El carácter permanente o temporario de la residencia en el país;"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), original text",
+     "article": "Art. 20",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "[Precarious residence] shall enable its holders to remain, leave and re-enter the national territory, work and study during its period of validity.",
+     "quote_original": "habilitará a sus titulares para permanecer, salir y reingresar al territorio nacional, trabajar y estudiar durante su período de vigencia"
+    },
+    {
+     "instrument": "Ley Nº 17.671 de Identificación, Registro y Clasificación del Potencial Humano Nacional (National Persons Registry Law No. 17.671)",
+     "article": "Art. 53",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28130/texact.htm",
+     "quote": "Once residence in the country is established, the foreigner shall report to the nearest local office to obtain the national identity document.",
+     "quote_original": "Fijada su residencia en el país, el extranjero se presentará a la oficina seccional más próxima a su domicilio para proceder a la obtención del documento nacional de identidad"
+    }
+   ],
+   "international": "ICRMW (approved by Law 26.202, supra-legal and directly applicable) and the MERCOSUR Residence Agreement (Laws 25.902/25.903) reinforce migrants' access to residence and identity documentation.",
+   "implementation": "Usually",
+   "evidence": "The UN Committee on Migrant Workers' 2019 concluding observations on Argentina (published 2020) note the online residence-application platform, RADEX. The Committee was concerned at technical barriers to using it, long waiting periods and the cost of immigration services, which made documentation less accessible to low-income migrant families and to forced migrants. It recommended lower fees and shorter processing times, and urged that the special measures for Venezuelans be extended to other nationalities. The system does issue residence and DNI documents at scale, but with documented access gaps for poorer and non-MERCOSUR migrants.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2020
+    }
+   ],
+   "confidence": "high",
+   "notes": "I used the original text of Law 25.871. The 'texto actualizado' includes DNU 366/2025 changes, which I ignored. Work authorisation is not a separate document: it follows from the residence category recorded on the DNI or on the precarious-residence certificate."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Criminal Code of the Argentine Nation (Código Penal de la Nación Argentina, Ley Nº 11.179), Articles 255, 292 and 294. It is reinforced by Article 21 of the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families, approved by Law No. 26.202. Article 294 makes it an offence for anyone who \"suppresses or destroys, in whole or in part, a document in a way that may cause harm\", with the penalties of the preceding forgery articles. Article 292 sets the highest of these penalties, three to eight years, for documents \"intended to prove the identity of persons\". It treats identity cards issued by competent public authority and passports as such documents. Destroying a migrant's DNI, passport or other public instrument certifying residence therefore falls within the offence. Article 255 separately punishes, with one month to four years, anyone who \"removes, alters, conceals, destroys or renders useless\" records or documents entrusted to a public official's custody. This covers migration files and documents held by the authorities. The ICRMW, which is directly applicable and above statutes (Const. art. 75(22)), states that no person other than a duly authorised official may destroy or attempt to destroy migrants' identity, residence or work documents. It adds that a migrant's passport may never be destroyed. The protection applies to every migrant, whatever their status, because the criminal provisions are general.",
+   "sources": [
+    {
+     "instrument": "Código Penal de la Nación Argentina (Criminal Code of the Argentine Nation)",
+     "article": "Art. 294",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+     "quote": "Whoever suppresses or destroys, in whole or in part, a document in a way that may cause harm shall incur the penalties set out in the preceding articles.",
+     "quote_original": "El que suprimiere o destruyere, en todo o en parte, un documento de modo que pueda resultar perjuicio, incurrirá en las penas señaladas en los artículos anteriores"
+    },
+    {
+     "instrument": "Código Penal de la Nación Argentina (Criminal Code of the Argentine Nation)",
+     "article": "Art. 292",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+     "quote": "If the document is one intended to prove the identity of persons … the penalty shall be three to eight years; identity cards issued by competent public authority and passports are equated.",
+     "quote_original": "Si el documento falsificado o adulterado fuere de los destinados a acreditar la identidad de las personas"
+    },
+    {
+     "instrument": "Código Penal de la Nación Argentina (Criminal Code of the Argentine Nation)",
+     "article": "Art. 255",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+     "quote": "Whoever removes, alters, conceals, destroys or renders useless … records or documents entrusted to the custody of a public official.",
+     "quote_original": "el que sustrajere, alterare, ocultare, destruyere o inutilizare en todo o en parte objetos destinados a servir de prueba ante la autoridad competente, registros o documentos confiados a la custodia de un funcionario público"
+    },
+    {
+     "instrument": "Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios y de sus Familiares, aprobada por Ley Nº 26.202 (ICRMW, approved by Law No. 26.202)",
+     "article": "Art. 21",
+     "url": "https://www.ohchr.org/es/instruments-mechanisms/instruments/international-convention-protection-rights-all-migrant-workers",
+     "quote": "In no case shall it be permitted to destroy the passport or equivalent document of a migrant worker or a member of his or her family.",
+     "quote_original": "En ningún caso estará permitido destruir el pasaporte o documento equivalente de un trabajador migratorio o de un familiar suyo."
+    }
+   ],
+   "international": "ICRMW art. 21 (ratified 2007, Law 26.202) has supra-legal rank under Const. art. 75(22) and is directly applicable.",
+   "implementation": "Usually",
+   "evidence": "I found no court, ombudsman or treaty-body report (2019–2023) on prosecutions for destroying migrants' documents, or on any pattern of such destruction. The 2019 CMW concluding observations on Argentina raise concerns about documentation access, fees and delays, but not about destruction of documents. Document offences are prosecuted routinely in Argentina. The 'Usually' rating is inferred from the absence of a documented pattern of breach, not from direct evidence of enforcement.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2020
+    }
+   ],
+   "confidence": "low",
+   "notes": "Arts. 292/294 are long-standing provisions, unchanged before 2024. Whether art. 294 carries the aggravated identity-document penalty of art. 292 is a matter of doctrine, but destroying a public instrument is punishable in any case. The implementation rating is inferred, as no migrant-specific practice evidence was found."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 28,
+  "searches": 6,
+  "reads": 22,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 420,
+  "out_tokens": 17062,
+  "tokens": {
+   "input": 1248,
+   "output": 17062,
+   "cache_read": 842136,
+   "cache_write": 60226
+  },
+  "cost_usd": 0.9913
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 9º | ARTICULO 20 | ARTICULO 30 | ARTICULO 31 | ARTICULO 51 | ARTICULO 53"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28130/texact.htm",
+   "find": "retuviere | retención | retener | extranjeros | ARTICULO 33 | ARTICULO 34"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=26202",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+   "find": "ARTICULO 294 | ARTICULO 255 | ARTICULO 292"
+  },
+  {
+   "url": "https://www.ohchr.org/es/instruments-mechanisms/instruments/international-convention-protection-rights-all-migrant-workers",
+   "find": "Artículo 21 | confisque"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/143414/texact.htm",
+   "find": "ARTICULO 27 | ARTICULO 28 | ARTICULO 29 | ARTICULO 30 | ARTICULO 31"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=26413",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/145000-149999/145345/texact.htm",
+   "find": "ARTICULO 27 | ARTICULO 28 | ARTICULO 29 | ARTICULO 30 | ARTICULO 31 | ARTICULO 32"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110778/norma.htm",
+   "find": "ARTICULO 11 | ARTICULO 12"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "identity document | birth | registration | confiscat | documentation | residence permit | delays | fees"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "identity document | birth | registration | confiscat | documentation | residence | fees"
+  },
+  {
+   "url": "https://digitallibrary.un.org/search?p=CMW%2FC%2FARG%2FCO%2F2",
+   "find": null
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+   "find": "document | Bolivia | textile | migrant | forced labor"
+  },
+  {
+   "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+   "find": "documents | textile | migrants | forced labor"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=retenci%C3%B3n+de+documentos+trata+laboral+migrantes+Argentina+fiscales.gob.ar",
+   "find": null
+  },
+  {
+   "url": "https://www.mpf.gob.ar/protex/files/2021/07/Guía-Trata-Laboral-.pdf",
+   "find": "retención de documentos | documentación | documentos de identidad | migrantes"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=Argentina+%22retenci%C3%B3n+de+documentaci%C3%B3n%22+trabajadores+migrantes+explotaci%C3%B3n+laboral+condena",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=UNICEF+Argentina+registro+de+nacimiento+porcentaje+inscripci%C3%B3n+nacimientos+99%25",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=%22CMW%2FC%2FARG%2FCO%2F2%22",
+   "find": null
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "identity documents | birth | registration | confiscat | documentation | residence permits | delays | fees | RADEX"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CRC/C/ARG/CO/5-6&l=en&t=pdf",
+   "find": "birth registration | Birth registration | identity documents | migrant"
+  },
+  {
+   "url": "https://www.fiscales.gob.ar/?s=retenci%C3%B3n+de+documentos",
+   "find": "document | DNI | migrante | Bolivia | Paraguay | textil"
+  }
+ ],
+ "searches": [
+  "Ley 17.671 \"retuviere\" documento nacional de identidad pena artículo",
+  "Ley 17.671 artículo 33 retención documento nacional de identidad sanción",
+  "Ley 26.202 infoleg Convención Internacional protección trabajadores migratorios artículo 21 confiscar documentos de identidad",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers 2019",
+  "Argentina Committee on Migrant Workers concluding observations second periodic report Argentina documentation",
+  "\"retención de documentos\" trata laboral migrantes talleres textiles Argentina PROTEX"
+ ]
+}

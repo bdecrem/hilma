@@ -1,0 +1,317 @@
+{
+ "name": "code-argentina-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "citation": "National law in Argentina restricts the effect of convictions on residence status in the Migration Law (Ley de Migraciones Nº 25.871), arts. 29(c), 62 and 63, in its original text. That text applied on 31 December 2023 because Decree 138/2021 repealed DNU 70/2017. Under art. 62(b), the National Migration Directorate (DNM) cancels a residence permit, whatever its age or category, and orders expulsion only when the resident \"has been judicially convicted in the Republic of an intentional crime carrying a custodial sentence of more than five (5) years\" or shows \"repeated conduct in the commission of crimes\". Even then, two years must pass after the sentence is served before the cancellation becomes final. If the administration stays silent for 30 days after that, the residence becomes firm. Under art. 29(c), it is an impediment to entry and stay to have been convicted, in Argentina or abroad, of arms, people or drug trafficking or money laundering, or of a crime carrying three years' imprisonment or more. This mainly affects admission and the granting or renewal of residence. Art. 62 also requires the Ministry of the Interior to waive cancellation when the foreigner is the parent, child or spouse of an Argentine, unless a reasoned decision says otherwise. A waiver may also be granted after at least two years of lawful residence. Cancellation is suspensive, and expulsion is subject to judicial review (arts. 61–63). Administrative or minor offences are not grounds for losing residence. Only serious criminal convictions, or repeated offending, can lead to cancellation. Other grounds are fraud, prolonged absence and national-security activities.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 62(b) and final paragraphs",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The resident has been judicially convicted in the Republic of an intentional crime carrying a custodial sentence of more than five (5) years or has a record of repeated conduct in the commission of crimes.",
+     "quote_original": "El residente hubiese sido condenado judicialmente\nen la República por delito doloso que merezca pena privativa de\nlibertad mayor de cinco (5) años o registrase una conducta reiterante\nen la comisión de delitos."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 29(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Impediments to entry and stay: having been convicted... for trafficking in arms, persons, drugs or money laundering... or a crime carrying under Argentine law a custodial sentence of three (3) years or more.",
+     "quote_original": "delito que merezca para la\nlegislación argentina pena privativa de la libertad de tres (3) años o\nmás;"
+    }
+   ],
+   "international": "The ICRMW (approved by Ley 26.202, supra-legal rank; art. 12 of Law 25.871 commits the state to comply with it) and ACHR art. 22(6) (constitutional rank under Const. art. 75(22)) require that expulsion follow a lawful, individualised decision.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "From 2019 to March 2021, DNU 70/2017 let the DNM cancel residence and expel people for any custodial sentence and restricted family-unity waivers. The UN Committee on Migrant Workers (CMW/C/ARG/CO/2, 2019) was 'seriously concerned' at its summary expulsion procedure and urged its repeal. The Public Defender's 2024 bulletin on expulsion case law (Ministerio Público de la Defensa) documents such cases. In 'Rojas' (CNACAF Sala II, 24/11/2023), a permanent resident since 1984 lost her residence over an 18-month sentence for fraud. In 'Romero' (Sala IV, 2023), residence was cancelled under the DNU version of art. 62. After the 2021 repeal, courts annulled such acts and sent cases back to the DNM to apply the original five-year threshold. The Supreme Court did the same in 'Kowashiro Inga' (2023). UNHCR, cited in the 2022 UPR compilation, welcomed the repeal. Since 2021 the statutory threshold has generally been applied, but only after litigation, so the rating is between Sometimes and Usually.",
+   "evidence_sources": [
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+     "year": 2019
+    },
+    {
+     "title": "Ministerio Público de la Defensa, Boletín sobre expulsión de personas migrantes (jurisprudencia 2019-2023)",
+     "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Boletín sobre expulsión de personas migrantes.pdf",
+     "year": 2024
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the UPR (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Coded on the original text of Law 25.871 (norma.htm). DNU 70/2017 (in force until March 2021) had widened the conviction grounds, and DNU 366/2025 changes are post-cut-off; both are ignored for the protection answer. Art. 62(b) also allows cancellation for 'repeated conduct in the commission of crimes', which can capture several lesser criminal convictions. That conduct is still criminal, so the middle option fits. Court decisions were read only through the Public Defender's case summaries, so they serve as practice evidence only."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165), arts. 2 and 7, and in the Law on International Cooperation in Criminal Matters (Ley de Cooperación Internacional en Materia Penal Nº 24.767), art. 8(e). The Constitution, art. 75(22), also gives constitutional rank to the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment, whose art. 3 bars return to a risk of torture. Art. 7 of Law 26.165 provides that no refugee may be \"expelled, returned or extradited to another State when there are well-founded reasons to believe that his right to life, liberty and security of person would be in danger, including the right not to be subjected to torture or other cruel, inhuman or degrading treatment or punishment\". It expressly includes asylum seekers whose cases are still pending. Art. 2 extends non-refoulement, including no rejection at the border, to both recognised refugees and applicants. Art. 8 allows a refugee to be expelled only exceptionally, and only to a state that guarantees the same protection. For any person, including non-refugees, Law 24.767 art. 8(e) bars extradition where there are well-founded reasons to believe the person may be subjected to torture or other cruel, inhuman or degrading treatment. The Migration Law 25.871 has no express torture-based bar on expulsion for other migrants. For them, protection depends on the directly applicable CAT art. 3 (constitutional rank) and on access to the asylum procedure.",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees No. 26.165)",
+     "article": "Art. 7",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "No refugee, including an asylum seeker whose procedure is still pending, may be expelled, returned or extradited... including the right not to be subjected to torture or other cruel, inhuman or degrading treatment or punishment.",
+     "quote_original": "incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165",
+     "article": "Art. 2",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Protection of refugees shall follow the principles of non-refoulement, including the prohibition of rejection at the border... applied both to the recognised refugee and to the applicant.",
+     "quote_original": "tales principios se aplicarán tanto al refugiado reconocido como al solicitante de dicho reconocimiento"
+    },
+    {
+     "instrument": "Ley de Cooperación Internacional en Materia Penal Nº 24.767 (Law on International Cooperation in Criminal Matters No. 24.767)",
+     "article": "Art. 8(e)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/41442/norma.htm",
+     "quote": "Extradition shall not proceed when there are well-founded reasons to believe that the requested person may be subjected to torture or other cruel, inhuman or degrading treatment or punishment.",
+     "quote_original": "Existan motivos fundados para suponer que el\nrequerido pueda ser sometido a tortura u otros tratos o penas crueles,\ninhumanos o degradantes"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 75(22)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "...the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment... have constitutional rank.",
+     "quote_original": "Convención contra la\nTortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes"
+    }
+   ],
+   "international": "The Convention against Torture (art. 3) and the ICCPR (art. 7) have constitutional rank under art. 75(22) and are directly applicable. The 1951 Refugee Convention and its 1967 Protocol are incorporated by Ley 26.165 art. 1.",
+   "implementation": "Usually",
+   "evidence": "The US State Department's 2023 Country Report says the government cooperated with UNHCR and had a functioning refugee-protection system. It reports no cases of refoulement. In the 2022 UPR compilation, UNHCR noted that the protection space had shrunk and the asylum system was deteriorating. It asked Argentina to apply the refugee law's safeguards at all border entry points and to train migration and border officers on non-refoulement, which points to gaps at the border. I found no documented case of return to a risk of torture between 2019 and 2023. The evidence covers asylum seekers and refugees. For other migrants facing expulsion or extradition, I found no specific practice evidence on torture-risk assessments.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the UPR (A/HRC/WG.6/42/ARG/2), paras. 85-86 (UNHCR)",
+     "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The statutory bar covers refugees and asylum seekers (Law 26.165) and anyone facing extradition (Law 24.767). For expulsion of other migrants, it rests on CAT art. 3, which has constitutional rank and is directly applicable. Law 25.871 contains no express non-refoulement clause. Practice evidence is thin and mostly concerns the asylum system."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165), arts. 1, 2, 4(a), 7 and 8. It is also protected in the American Convention on Human Rights, art. 22(8), which has constitutional rank under art. 75(22) of the Constitution. Law 26.165 incorporates the 1951 Convention and its 1967 Protocol (art. 1). Art. 4(a) defines a refugee as a person with a well-founded fear of persecution \"for reasons of race, religion, nationality, membership of a particular social group or political opinions\". Art. 2 makes non-refoulement, \"including the prohibition of rejection at the border\", a governing principle for both recognised refugees and applicants. Art. 7 bars expelling, returning or extraditing any refugee or pending asylum seeker where life, liberty or security would be in danger. Art. 8 allows a refugee to be expelled only exceptionally, on serious national-security or public-order grounds, and only to a state that guarantees the same protection. ACHR art. 22(8) reaches every alien, whatever their status: \"In no case may an alien be expelled or returned to another country, whether or not it is his country of origin, where his right to life or personal liberty is at risk of violation because of race, nationality, religion, social status or political opinions.\" For extradition, Law 24.767 art. 8(d) bars surrender where the proceedings show persecutory purposes based on political opinion, nationality, race, sex or religion.",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees No. 26.165)",
+     "article": "Arts. 2, 4(a), 7",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Protection of refugees in Argentina shall be carried out in accordance with the principles of non-refoulement, including the prohibition of rejection at the border...",
+     "quote_original": "La protección de los refugiados en la República Argentina se realizará con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165",
+     "article": "Art. 4(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinions...",
+     "quote_original": "Debido a fundados temores de ser perseguida por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas"
+    },
+    {
+     "instrument": "Convención Americana sobre Derechos Humanos, aprobada por Ley Nº 23.054 (American Convention on Human Rights, approved by Law No. 23.054)",
+     "article": "Art. 22(8)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28152/norma.htm",
+     "quote": "In no case may an alien be expelled or returned to another country... where his right to life or personal liberty is at risk of violation because of race, nationality, religion, social status or political opinions.",
+     "quote_original": "En ningún caso el extranjero puede ser expulsado o devuelto a otro\npaís, sea o no de origen donde su derecho a la vida o la libertad\npersonal está en riesgo de violación a causa de raza, nacionalidad,\nreligión, condición social o de sus opiniones políticas."
+    },
+    {
+     "instrument": "Ley de Cooperación Internacional en Materia Penal Nº 24.767",
+     "article": "Art. 8(d)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/41442/norma.htm",
+     "quote": "Extradition shall not proceed when the proceedings show persecutory purposes by reason of political opinions, nationality, race, sex or religion.",
+     "quote_original": "evidencie\npropósitos persecutorios por razón de las opiniones políticas, la\nnacionalidad, la raza"
+    }
+   ],
+   "international": "The ACHR (art. 22(8)) has constitutional rank under Const. art. 75(22) and is directly applicable to all aliens. The 1951 Refugee Convention (art. 33) and its 1967 Protocol have supra-legal rank and are incorporated by Ley 26.165 art. 1.",
+   "implementation": "Usually",
+   "evidence": "The US State Department's 2023 report states that the government cooperated with UNHCR and maintained a system for protecting refugees. It reports no refoulement. In the 2022 UPR compilation (paras. 85-86), UNHCR welcomed the 2021 repeal of DNU 70/2017. It also warned that protection space had shrunk and the asylum system was deteriorating, and it recommended full application of the refugee law's safeguards at all border points and non-refoulement training for border officers. The CMW (2019) praised the admission of Venezuelans and the Syria humanitarian programme. It also asked Argentina to respect due process at all border crossings. Overall the ban is generally honoured, with documented weaknesses at the border. The evidence concerns asylum seekers and refugees.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the UPR (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+     "year": 2022
+    },
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The ACHR text was read in the version published with its approval law, Ley 23.054, on InfoLEG. Practice evidence is second-hand and general. I found no detailed 2019-2023 case documentation of refoulement or of border rejections."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165), arts. 2, 4(b), 7 and 8. It is also protected in the American Convention on Human Rights, art. 22(8), which has constitutional rank under Const. art. 75(22). Art. 7 of Law 26.165 bars expelling, returning or extraditing any refugee, including an asylum seeker whose case is pending, \"when there are well-founded reasons to believe that his right to life, to liberty and to the security of his person would be in danger\". The ban is therefore framed around threats to fundamental rights, not only Convention persecution. Art. 4(b) adopts the broader Cartagena definition. It protects anyone who fled because their \"life, security or freedom\" was threatened by generalised violence, foreign aggression, internal conflicts, \"massive violation of human rights\" or other circumstances that have seriously disturbed public order. Art. 2 applies non-refoulement, including no rejection at the border, to applicants as well as recognised refugees. Art. 8 allows a refugee to be expelled only exceptionally, and only to a state that guarantees their life, liberty and security. ACHR art. 22(8) protects every alien from expulsion or return where their right to life or personal liberty is at risk, though only where the risk is linked to race, nationality, religion, social status or political opinion. The Migration Law 25.871 contains no general clause barring expulsion of other migrants to a risk to life. Outside the refugee framework, protection rests on these constitutional-rank treaties.",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees No. 26.165)",
+     "article": "Art. 7",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "...may not be expelled, returned or extradited to another State when there are well-founded reasons to believe that his right to life, to liberty and to the security of his person would be in danger",
+     "quote_original": "podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165",
+     "article": "Art. 4(b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "...because his life, security or freedom have been threatened by generalised violence, foreign aggression, internal conflicts, massive violation of human rights...",
+     "quote_original": "porque su vida, seguridad o libertad han sido amenazadas por la violencia generalizada, la agresión extranjera, los conflictos internos, la violación masiva de los derechos humanos"
+    },
+    {
+     "instrument": "Convención Americana sobre Derechos Humanos, aprobada por Ley Nº 23.054 (American Convention on Human Rights)",
+     "article": "Art. 22(8)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28152/norma.htm",
+     "quote": "In no case may an alien be expelled or returned to another country... where his right to life or personal liberty is at risk of violation...",
+     "quote_original": "En ningún caso el extranjero puede ser expulsado o devuelto a otro\npaís, sea o no de origen donde su derecho a la vida o la libertad\npersonal está en riesgo de violación"
+    }
+   ],
+   "international": "ACHR art. 22(8) and ICCPR arts. 6-7 have constitutional rank (Const. art. 75(22)) and are directly applicable. The 1951 Refugee Convention and its 1967 Protocol are incorporated by Ley 26.165 art. 1, and the Cartagena definition is codified in its art. 4(b).",
+   "implementation": "Usually",
+   "evidence": "Argentina has applied the extended Cartagena-based protection mainly through humanitarian and regularisation routes for Venezuelans, Haitians and Syrians, which the CMW (2019) welcomed. The US State Department (2023) reports a functioning refugee-protection system and cooperation with UNHCR, with no reported refoulement. In the 2022 UPR compilation, UNHCR reported a reduced protection space and a deteriorating asylum system. It asked that safeguards be applied at all border points and that officers be trained on non-refoulement. The evidence covers asylum seekers and refugees. It says little about non-asylum migrants facing expulsion to a risk to life.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the UPR (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+     "year": 2022
+    },
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The statutory ban (Law 26.165 art. 7) covers refugees and all pending asylum seekers. Unlike Chile's law, it is not limited to recognised refugees, which is why I coded Yes. For other migrants there is no statutory bar on return to serious human-rights deprivations. ACHR art. 22(8) has constitutional rank and is directly applicable, but it covers only risks linked to listed grounds. A reviewer applying a 'migrants generally' standard strictly could code No. Practice evidence is second-hand and general."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 26,
+  "searches": 6,
+  "reads": 20,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 219,
+  "out_tokens": 17412,
+  "tokens": {
+   "input": 1244,
+   "output": 17412,
+   "cache_read": 795112,
+   "cache_write": 64084
+  },
+  "cost_usd": 1.0197
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 2 | ARTICULO 4 | ARTICULO 7 | ARTICULO 8 | ARTICULO 9"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 29 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 61 | ARTICULO 70"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/41442/norma.htm",
+   "find": "ARTICULO 8 | tortura | persecutorios"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28152/norma.htm",
+   "find": "Ley 23.054 | En ningún caso el extranjero | expulsión colectiva"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+   "find": "refoulement | Refugee | asylum | expulsion | deport"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "expulsion | 70/2017 | criminal | refoulement"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW%2FC%2FARG%2FCO%2F2&Lang=en",
+   "find": "expulsion | 70/2017 | criminal | refoulement | asylum"
+  },
+  {
+   "url": "https://www.refworld.org/policy/polrec/cmw/2019/en/123456",
+   "find": "expulsion | criminal"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "expulsion | criminal | refoulement | asylum | detention"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "refugee | border | prior criminal | record | expelled"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CCPR/C/ARG/CO/6&l=en&t=pdf",
+   "find": "refoulement | asylum | migrant | expulsion | refugee"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+   "find": "refoulement | asylum | refugee | expulsion | migrant"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+   "find": "UNHCR recommended | Stateless | 70/2017"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=Migraciones+expuls%C3%B3+extranjeros+con+antecedentes+penales+2023+Argentina",
+   "find": null
+  },
+  {
+   "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Boletín sobre expulsión de personas migrantes.pdf",
+   "find": "antecedentes penales | dispensa | unidad familiar | 2022 | 2023 | artículo 62"
+  },
+  {
+   "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Boletín sobre expulsión de personas migrantes.pdf",
+   "find": "Este boletín complementa | Hechos | condenad"
+  },
+  {
+   "url": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5053/1/Boletín sobre expulsión de personas migrantes.pdf",
+   "find": "registraba una condena me | DECISIÓN Y FUNDAMENTOS"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=rechazo+en+frontera+solicitantes+de+refugio+Argentina+2021+no+devoluci%C3%B3n+CONARE+Defensor%C3%ADa",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "la Convención contra la Tortura | jerarquía superior a las leyes"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/41442/norma.htm",
+   "find": null
+  }
+ ],
+ "searches": [
+  "CMW/C/ARG/CO/2 concluding observations Argentina 2019 expulsion antecedentes penales non-refoulement",
+  "Comité trabajadores migratorios observaciones finales Argentina 2019 expulsión DNU 70/2017 antecedentes penales",
+  "Argentina expulsiones migrantes 2022 Dirección Nacional de Migraciones antecedentes penales informe CELS",
+  "Argentina refugees non-refoulement UNHCR 2022",
+  "\"CMW/C/ARG/CO/2\"",
+  "Migraciones expulsó extranjeros condenados 2023 cancelación residencia artículo 62 ley 25.871"
+ ]
+}

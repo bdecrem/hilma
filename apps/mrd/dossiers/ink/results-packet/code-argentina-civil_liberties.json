@@ -1,0 +1,247 @@
+{
+ "name": "code-argentina-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer": "Yes",
+   "implementation": "Usually; Effectively Always",
+   "reason": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14 and 20, and in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 13. Article 14 gives \"all inhabitants of the Nation\", citizen or not, the right \"to profess freely their religion\" (\"de profesar libremente su culto\"), subject to \"the laws that regulate its exercise\". Article 20 adds that \"foreigners enjoy in the territory of the Nation all the civil rights of the citizen\" and may \"freely exercise their religion\" (\"ejercer libremente su culto\"). Article 19 protects freedom of conscience: \"private actions ... that in no way offend public order and morals, nor harm a third party, are reserved only to God, and exempt from the authority of magistrates.\" Ley 25.871, Article 13, treats as discriminatory any act or omission based on \"religion\" or \"ideology\" that arbitrarily restricts the equal exercise of fundamental rights. These guarantees cover all foreigners, whatever their migration status, on the same terms as citizens. Implementation: no source in the packet documents state restrictions on migrants' worship or belief. However, the US State Department 2021 report and the Amnesty 2021/22 report were cited from memory and not opened, and neither is migrant-specific. The rating therefore rests on the lack of any documented breach, not on positive evidence.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Law is settled (Arts. 14, 19, 20 seen). Practice: would need to read the US State Department International Religious Freedom Report on Argentina (2019-2023) and the 2021 Human Rights Report text, plus any INADI or Defensoría del Pueblo findings on religious discrimination against migrants.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Todos los habitantes de la Nación gozan de los siguientes derechos conforme a las leyes que reglamenten su ejercicio; a saber: ... de profesar libremente su culto; de enseñar y aprender.",
+     "quote_original": "de profesar libremente su culto; de enseñar y aprender."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano; ... ejercer libremente su culto; testar y casarse conforme a las leyes.",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    },
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina, 2003)",
+     "article": "Arts. 4 and 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "El derecho a la migración es esencial e inalienable de la persona ... se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad ... que arbitrariamente impidan ... el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales",
+     "quote_original": "El derecho a la migración es esencial e inalienable de la persona"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14 and 20, and in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 13. Article 14 gives \"all inhabitants of the Nation\", citizen or not, the right \"to profess freely their religion\" (\"de profesar libremente su culto\"), subject to \"the laws that regulate its exercise\". Article 20 adds that \"foreigners enjoy in the territory of the Nation all the civil rights of the citizen\" and may \"freely exercise their religion\" (\"ejercer libremente su culto\"). Article 19 protects freedom of conscience: \"private actions ... that in no way offend public order and morals, nor harm a third party, are reserved only to God, and exempt from the authority of magistrates.\" Ley 25.871, Article 13, treats as discriminatory any act or omission based on \"religion\" or \"ideology\" that arbitrarily restricts the equal exercise of fundamental rights. These guarantees cover all foreigners, whatever their migration status, on the same terms as citizens. Implementation: no source in the packet documents state restrictions on migrants' worship or belief. However, the US State Department 2021 report and the Amnesty 2021/22 report were cited from memory and not opened, and neither is migrant-specific. The rating therefore rests on the lack of any documented breach, not on positive evidence."
+  },
+  "q83": {
+   "question_id": 83,
+   "answer": "Yes",
+   "implementation": "Usually; Effectively Always",
+   "reason": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14, 19 and 20, and in the Migration Policy Law (Ley 25.871), Article 13. Article 19 puts the inner sphere of thought beyond state reach: \"private actions of men that in no way offend public order and morals, nor harm a third party, are reserved only to God, and exempt from the authority of magistrates.\" Article 14 gives every inhabitant the right \"to publish their ideas through the press without prior censorship\". Article 20 extends to foreigners \"all the civil rights of the citizen\". Ley 25.871, Article 13, treats as discriminatory any act or omission based on \"ideology, political or trade-union opinion\" (\"ideología, opinión política o gremial\") or \"nationality\" that arbitrarily restricts the equal exercise of the rights recognised in the Constitution, treaties and laws. Holding opinions is thus protected for all migrants, regular or irregular, on the same footing as citizens. Implementation: the cited US State Department and Freedom House reports (not opened, cited from memory) describe a free environment. The attacks on journalists they note are not aimed at migrants' opinions. No source documents interference with migrants for the opinions they hold, but none of the evidence is migrant-specific.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Law is settled. Practice: would need to read the US State Department 2021-2022 Argentina reports (Section 2.a) and any migrant-specific source (CELS, Defensoría del Pueblo) on sanctions or expulsions tied to migrants' opinions.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de publicar sus ideas por la prensa sin censura previa",
+     "quote_original": "de publicar sus ideas por la prensa sin censura previa"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 16",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Todos sus habitantes son iguales ante la ley",
+     "quote_original": "Todos sus habitantes son iguales ante la ley"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial... que arbitrariamente impidan ... el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales",
+     "quote_original": "ideología, opinión política o gremial"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14, 19 and 20, and in the Migration Policy Law (Ley 25.871), Article 13. Article 19 puts the inner sphere of thought beyond state reach: \"private actions of men that in no way offend public order and morals, nor harm a third party, are reserved only to God, and exempt from the authority of magistrates.\" Article 14 gives every inhabitant the right \"to publish their ideas through the press without prior censorship\". Article 20 extends to foreigners \"all the civil rights of the citizen\". Ley 25.871, Article 13, treats as discriminatory any act or omission based on \"ideology, political or trade-union opinion\" (\"ideología, opinión política o gremial\") or \"nationality\" that arbitrarily restricts the equal exercise of the rights recognised in the Constitution, treaties and laws. Holding opinions is thus protected for all migrants, regular or irregular, on the same footing as citizens. Implementation: the cited US State Department and Freedom House reports (not opened, cited from memory) describe a free environment. The attacks on journalists they note are not aimed at migrants' opinions. No source documents interference with migrants for the opinions they hold, but none of the evidence is migrant-specific."
+  },
+  "q85": {
+   "question_id": 85,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14 and 20, and in the Migration Policy Law (Ley 25.871), Article 13. Article 14 gives \"all inhabitants of the Nation\" the right \"to publish their ideas through the press without prior censorship\" (\"de publicar sus ideas por la prensa sin censura previa\"), subject to the laws regulating its exercise. Article 20 grants foreigners \"all the civil rights of the citizen\". Ley 25.871, Article 13, treats as discriminatory any act or omission based on \"nationality, ideology, political or trade-union opinion\" that arbitrarily impairs \"the full exercise on an equal basis\" of constitutional rights. The guarantee belongs to every inhabitant, so it reaches regular and irregular migrants alike, on the same terms as citizens. Implementation: the cited US State Department 2021 report and Freedom House 2022 (both cited from memory, not opened) describe a free press. They also record a rising number of physical attacks on journalists (FOPEA: 14 in 2021) and the 2021 attack on a newspaper's offices. None of this is migrant-specific. With known gaps and no documented targeting of migrants' expression, \"Usually\" fits.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Law is settled. Practice: would need to open the US State Department 2021/2022 reports and Freedom House 2022, and find migrant-specific evidence, e.g. CELS or Defensoría del Pueblo reports on migrant journalists or activists facing state retaliation.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de publicar sus ideas por la prensa sin censura previa",
+     "quote_original": "de publicar sus ideas por la prensa sin censura previa"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial...",
+     "quote_original": "ideología, opinión política o gremial"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14 and 20, and in the Migration Policy Law (Ley 25.871), Article 13. Article 14 gives \"all inhabitants of the Nation\" the right \"to publish their ideas through the press without prior censorship\" (\"de publicar sus ideas por la prensa sin censura previa\"), subject to the laws regulating its exercise. Article 20 grants foreigners \"all the civil rights of the citizen\". Ley 25.871, Article 13, treats as discriminatory any act or omission based on \"nationality, ideology, political or trade-union opinion\" that arbitrarily impairs \"the full exercise on an equal basis\" of constitutional rights. The guarantee belongs to every inhabitant, so it reaches regular and irregular migrants alike, on the same terms as citizens. Implementation: the cited US State Department 2021 report and Freedom House 2022 (both cited from memory, not opened) describe a free press. They also record a rising number of physical attacks on journalists (FOPEA: 14 in 2021) and the 2021 attack on a newspaper's offices. None of this is migrant-specific. With known gaps and no documented targeting of migrants' expression, \"Usually\" fits."
+  },
+  "q87": {
+   "question_id": 87,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14, 14 bis and 20, and in the Migration Policy Law (Ley 25.871), Articles 13 and 16. Article 14 gives all inhabitants the right \"to associate for useful purposes\" (\"de asociarse con fines útiles\"). Article 14 bis guarantees to \"the worker\", without any nationality condition, \"free and democratic trade-union organisation, recognised by simple registration in a special register\", and guarantees unions the right to collective bargaining and the right to strike. Article 20 grants foreigners \"all the civil rights of the citizen\". Ley 25.871, Article 13, treats discrimination based on \"trade-union opinion\" or nationality as discriminatory. Article 16 provides that measures against hiring irregular migrants \"shall not impair the rights of immigrant workers vis-à-vis their employers in relation to their employment\", so irregular status does not strip labour rights. Unlike Chile, no barrier to irregular migrants joining unions appears in the texts read. A citizenship condition on holding union office in the Trade Union Associations Law (Ley 23.551 de Asociaciones Sindicales), raised by the ILO, would need checking; that statute was not in the packet. Implementation: the sources (CELS UPR submission, US State Department 2022 report) were not opened and the summary says they are citizen-focused. No documented denial of union membership to migrants.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Ley 23.551 de Asociaciones Sindicales (consolidated text as of 31/12/2023), especially its rules on requirements for union leadership posts and any nationality quota, plus ILO CEACR comments on Argentina (C87). Practice: migrant-specific evidence on union membership (CELS UPR submission, ILO/IOM studies on migrant workers in domestic work, construction and textiles).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de asociarse con fines útiles",
+     "quote_original": "de asociarse con fines útiles"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14bis",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial",
+     "quote_original": "organización sindical libre y democrática, reconocida por la simple inscripción en un registro especial"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 16",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "La adopción por el Estado de todas las medidas necesarias y efectivas para eliminar la contratación laboral en el territorio nacional de inmigrantes en situación irregular, incluyendo la imposición de sanciones a los empleadores, no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo.",
+     "quote_original": "no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo."
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14, 14 bis and 20, and in the Migration Policy Law (Ley 25.871), Articles 13 and 16. Article 14 gives all inhabitants the right \"to associate for useful purposes\" (\"de asociarse con fines útiles\"). Article 14 bis guarantees to \"the worker\", without any nationality condition, \"free and democratic trade-union organisation, recognised by simple registration in a special register\", and guarantees unions the right to collective bargaining and the right to strike. Article 20 grants foreigners \"all the civil rights of the citizen\". Ley 25.871, Article 13, treats discrimination based on \"trade-union opinion\" or nationality as discriminatory. Article 16 provides that measures against hiring irregular migrants \"shall not impair the rights of immigrant workers vis-à-vis their employers in relation to their employment\", so irregular status does not strip labour rights. Unlike Chile, no barrier to irregular migrants joining unions appears in the texts read. A citizenship condition on holding union office in the Trade Union Associations Law (Ley 23.551 de Asociaciones Sindicales), raised by the ILO, would need checking; that statute was not in the packet. Implementation: the sources (CELS UPR submission, US State Department 2022 report) were not opened and the summary says they are citizen-focused. No documented denial of union membership to migrants."
+  },
+  "q89": {
+   "question_id": 89,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14 and 20. Article 14 gives \"all inhabitants of the Nation\" the rights \"to petition the authorities\" (\"de peticionar a las autoridades\") and \"to associate for useful purposes\". Argentine doctrine and case law treat these as the textual roots of the right of peaceful assembly, which the 1853 text does not name separately. Article 20 grants foreigners \"all the civil rights of the citizen\", so whatever right of assembly citizens hold, foreigners hold on the same terms. The protection rests on an implicit right, and its fuller sources (the implied-rights clause and treaties with constitutional rank such as the International Covenant on Civil and Political Rights, Art. 21) are not reproduced in the packet. Ley 25.871 contains no restriction on migrants' participation in assemblies, and its Article 11 commits the State to facilitate foreigners' participation in public life. Implementation: the evidence (US State Department, Freedom House, not opened) is citizen-focused. It reports demonstrations generally allowed, with some police restrictions and assaults on journalists. No migrant-specific denial is documented for 2019-2023. The December 2023 security protocol on road blockades, with announced reporting of foreign protesters to migration authorities, falls at the very end of the period and is not verified here.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Constitution Arts. 33 and 75(22) (implied rights; constitutional rank of the ICCPR and the American Convention) and CSJN case law on the right of assembly. Ministry of Security Resolución 943/2023 and its provisions on foreign protesters. Migrant-specific practice evidence (CELS, Defensoría del Pueblo).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de peticionar a las autoridades",
+     "quote_original": "de peticionar a las autoridades"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 14",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "de asociarse con fines útiles",
+     "quote_original": "de asociarse con fines útiles"
+    },
+    {
+     "instrument": "Ley 25.871 (2003)",
+     "article": "Art. 11",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "La República Argentina facilitará ... la consulta o participación de los extranjeros en las decisiones relativas a la vida pública y a la administración de las comunidades locales donde residan.",
+     "quote_original": "la consulta o participación de los extranjeros en las decisiones relativas a la vida pública"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 14 and 20. Article 14 gives \"all inhabitants of the Nation\" the rights \"to petition the authorities\" (\"de peticionar a las autoridades\") and \"to associate for useful purposes\". Argentine doctrine and case law treat these as the textual roots of the right of peaceful assembly, which the 1853 text does not name separately. Article 20 grants foreigners \"all the civil rights of the citizen\", so whatever right of assembly citizens hold, foreigners hold on the same terms. The protection rests on an implicit right, and its fuller sources (the implied-rights clause and treaties with constitutional rank such as the International Covenant on Civil and Political Rights, Art. 21) are not reproduced in the packet. Ley 25.871 contains no restriction on migrants' participation in assemblies, and its Article 11 commits the State to facilitate foreigners' participation in public life. Implementation: the evidence (US State Department, Freedom House, not opened) is citizen-focused. It reports demonstrations generally allowed, with some police restrictions and assaults on journalists. No migrant-specific denial is documented for 2019-2023. The December 2023 security protocol on road blockades, with announced reporting of foreign protesters to migration authorities, falls at the very end of the period and is not verified here."
+  },
+  "q131": {
+   "question_id": 131,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "National law in Argentina protects this right in the Migration Policy Law (Ley 25.871), Articles 4, 5 and 13, and in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 16 and 20. Article 13 of Ley 25.871 defines as discriminatory \"all acts or omissions determined by reasons such as ethnicity, religion, nationality, ideology ... that arbitrarily prevent, obstruct, restrict or in any way impair the full exercise on an equal basis of the fundamental rights and guarantees\" in the Constitution, treaties and laws. The law states that the right to migrate is guaranteed \"on the basis of the principles of equality and universality\" (Art. 4). It also requires the State to ensure \"effective equality of treatment\" for foreigners (Art. 5); that duty is conditioned on meeting the conditions of entry and stay. The Constitution declares all inhabitants \"equal before the law\" (Art. 16) and gives foreigners all civil rights of citizens (Art. 20). Read together, these texts prohibit discrimination against migrants as foreigners, though \"migrant status\" is covered through \"nationality\" rather than named expressly. The Article 6 text in the packet is the 2025 version (Decreto 366/2025) and was not relied on. Implementation: the researcher's sources were not opened. They report persistent xenophobia and unequal treatment, especially of Venezuelans, flagged by CERD in 2023 and in the 2022 UPR. Much of this is societal rather than state conduct; the 2017 decree regime in force until 2021 is also relevant.",
+   "relied_on": [
+    "L1",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Ley 23.592 (Actos Discriminatorios) Art. 1; the pre-2025 texts of Ley 25.871 Arts. 6-8 in force on 31/12/2023; CSJN case law treating nationality as a suspect category. For practice: CERD concluding observations on Argentina (2023), the UPR 2022 documents, INADI and Defensoría del Pueblo reports, and CELS reporting on enforcement against discrimination toward migrants.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina, 2003)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial...",
+     "quote_original": "etnia, religión, nacionalidad, ideología, opinión política o gremial"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "article": "Art. 20",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-804/texto",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Ley 25.871), Articles 4, 5 and 13, and in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 16 and 20. Article 13 of Ley 25.871 defines as discriminatory \"all acts or omissions determined by reasons such as ethnicity, religion, nationality, ideology ... that arbitrarily prevent, obstruct, restrict or in any way impair the full exercise on an equal basis of the fundamental rights and guarantees\" in the Constitution, treaties and laws. The law states that the right to migrate is guaranteed \"on the basis of the principles of equality and universality\" (Art. 4). It also requires the State to ensure \"effective equality of treatment\" for foreigners (Art. 5); that duty is conditioned on meeting the conditions of entry and stay. The Constitution declares all inhabitants \"equal before the law\" (Art. 16) and gives foreigners all civil rights of citizens (Art. 20). Read together, these texts prohibit discrimination against migrants as foreigners, though \"migrant status\" is covered through \"nationality\" rather than named expressly. The Article 6 text in the packet is the 2025 version (Decreto 366/2025) and was not relied on. Implementation: the researcher's sources were not opened. They report persistent xenophobia and unequal treatment, especially of Venezuelans, flagged by CERD in 2023 and in the 2022 UPR. Much of this is societal rather than state conduct; the 2017 decree regime in force until 2021 is also relevant."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 63,
+  "out_tokens": 7277,
+  "tokens": {
+   "input": 1216,
+   "output": 7277,
+   "cache_read": 31415,
+   "cache_write": 36616
+  },
+  "cost_usd": 0.4444
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,91 @@
+{
+ "name": "code-argentina-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer": "Yes (including irregular migrants)",
+   "implementation": "Usually",
+   "reason": "Ley 25.871 art. 6 requires the State to ensure immigrants and their families 'equal access ... under the same conditions of protection, support and rights enjoyed by nationals, in particular regarding ... education'. Art. 7 adds that 'in no case shall a foreigner's irregular migration status prevent their admission as a student in an educational establishment, whether public or private; national, provincial or municipal; primary, secondary, tertiary or university'. Ley 26.206 (Ley de Educación Nacional) art. 143 requires the State to guarantee migrants without a national identity card (DNI) access to, continued enrolment in and completion of all levels using documents from their country of origin. Ley 26.061 art. 15 (quoted in the same report) gives all children the right to 'public and free education'. Taken together, these cover irregular migrant children on equal terms. On practice, the researcher's summary says that, according to CAREF, enrolment of migrant children grew sharply between 2014 and 2021, while there were also uneven provincial registration systems, a shortage of school places, problems getting earlier studies recognised and a lower school-attendance rate in the 2022 census. That pattern points to Usually.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The Ley 25.871 text in L1 is quoted inside the CAREF report, not taken from the law itself; the consolidated InfoLEG text of Ley 25.871 arts. 6–7 should be checked against it. The practice sources (the CAREF 2024 report and INDEC 2022 census data) were not opened, so the enrolment figures and the barriers they describe could not be checked.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "art. 6; art. 7",
+     "instrument": "Ley 25.871 — Ley Nacional de Migraciones / Política Migratoria Argentina (Migration Policy Law), 2003",
+     "quote": "No migratory irregularity of a foreigner shall prevent his admission as a student in an educational establishment, whether public or private; national, provincial or municipal; primary, secondary, tertiary or university. Authority of educational establishments must advise on procedures to remedy irregularity.",
+     "quote_original": "En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "art. 143; art. 46",
+     "instrument": "Ley 26.206 — Ley de Educación Nacional (National Education Law), 2006",
+     "quote": "State ensures conditions for migrants without a Documento Nacional de Identidad (DNI) to access, stay and graduate at all levels, presenting documents from their country of origin.",
+     "quote_original": "El Estado nacional, las provincias y la Ciudad Autónoma de Buenos Aires deberán garantizar a las personas migrantes sin Documento Nacional de Identidad (DNI), el acceso y las condiciones para la permanencia y el egreso de todos los niveles del sistema educativo, mediante la presentación de documentos emanados de su país de origen, conforme a lo establecido por el artículo 7º de la Ley Nº 25.871",
+     "url": "https://www.mendoza.gov.ar/wp-content/uploads/sites/77/2021/09/26206.pdf"
+    }
+   ],
+   "citation": "Ley 25.871 art. 6 requires the State to ensure immigrants and their families 'equal access ... under the same conditions of protection, support and rights enjoyed by nationals, in particular regarding ... education'. Art. 7 adds that 'in no case shall a foreigner's irregular migration status prevent their admission as a student in an educational establishment, whether public or private; national, provincial or municipal; primary, secondary, tertiary or university'. Ley 26.206 (Ley de Educación Nacional) art. 143 requires the State to guarantee migrants without a national identity card (DNI) access to, continued enrolment in and completion of all levels using documents from their country of origin. Ley 26.061 art. 15 (quoted in the same report) gives all children the right to 'public and free education'. Taken together, these cover irregular migrant children on equal terms. On practice, the researcher's summary says that, according to CAREF, enrolment of migrant children grew sharply between 2014 and 2021, while there were also uneven provincial registration systems, a shortage of school places, problems getting earlier studies recognised and a lower school-attendance rate in the 2022 census. That pattern points to Usually."
+  },
+  "q127": {
+   "question_id": 127,
+   "answer": "Yes (including irregular migrants)",
+   "implementation": "Usually",
+   "reason": "Ley 25.871 art. 6 guarantees immigrants equal access to education under the same conditions as nationals. Art. 7 says irregular status shall 'in no case' prevent admission to any public or private establishment, expressly including 'tertiary or university' level. Ley 26.206 art. 143 guarantees migrants without a DNI access to, continued enrolment in and completion of 'all levels of the education system', and that includes adult education. Because the protection explicitly reaches irregular migrants and higher education, the answer is the full Yes. The practice evidence covers only university students: the number of foreign students doubled by 2023, and public universities have admission rules for foreign applicants. That evidence is second-hand. There is no data on adult or vocational education for migrants, and paperwork barriers may also arise, so Usually is a low-confidence rating.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "Missing: (1) the InfoLEG text of Ley 25.871 arts. 6–7 and Ley 26.206 art. 46 on adult education (Educación Permanente de Jóvenes y Adultos); (2) the Ley de Educación Superior 24.521 as amended by Ley 27.204, art. 2 bis, on free undergraduate study and non-discrimination; (3) any 2019–2023 practice evidence on migrants' access to adult, vocational and university education, such as reports from CAREF, the Defensoría del Pueblo (national ombudsman) or CELS, including whether universities require a DNI to enrol.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "art. 6; art. 7",
+     "instrument": "Ley 25.871 — Ley Nacional de Migraciones / Política Migratoria Argentina (Migration Policy Law), 2003",
+     "quote": "Equal access for migrants and their families to the same conditions of protection and rights as nationals, including education; no irregularity impeding admission as student in primary, secondary, tertiary or university establishments.",
+     "quote_original": "En ningún caso la irregularidad migratoria de un extranjero impedirá su admisión como alumno en un establecimiento educativo, ya sea este público o privado; nacional, provincial o municipal; primario, secundario, terciario o universitario",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "art. 46; art. 143",
+     "instrument": "Ley 26.206 — Ley de Educación Nacional (National Education Law), 2006",
+     "quote": "State must guarantee migrants without DNI access and conditions for permanence and graduation at all levels, with documents from their country of origin.",
+     "quote_original": "El Estado nacional, las provincias y la Ciudad Autónoma de Buenos Aires deberán garantizar a las personas migrantes sin Documento Nacional de Identidad (DNI), el acceso y las condiciones para la permanencia y el egreso de todos los niveles del sistema educativo",
+     "url": "https://www.mendoza.gov.ar/wp-content/uploads/sites/77/2021/09/26206.pdf"
+    }
+   ],
+   "citation": "Ley 25.871 art. 6 guarantees immigrants equal access to education under the same conditions as nationals. Art. 7 says irregular status shall 'in no case' prevent admission to any public or private establishment, expressly including 'tertiary or university' level. Ley 26.206 art. 143 guarantees migrants without a DNI access to, continued enrolment in and completion of 'all levels of the education system', and that includes adult education. Because the protection explicitly reaches irregular migrants and higher education, the answer is the full Yes. The practice evidence covers only university students: the number of foreign students doubled by 2023, and public universities have admission rules for foreign applicants. That evidence is second-hand. There is no data on adult or vocational education for migrants, and paperwork barriers may also arise, so Usually is a low-confidence rating."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 23,
+  "out_tokens": 2246,
+  "tokens": {
+   "input": 1204,
+   "output": 2246,
+   "cache_read": 10939,
+   "cache_write": 13190
+  },
+  "cost_usd": 0.1524
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,384 @@
+{
+ "name": "code-argentina-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), Articles 16, 18 and 20, and in the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023), Articles 5 and 6. Article 16 declares that \"all its inhabitants are equal before the law\". Article 18 provides that no inhabitant may be punished without a prior trial based on a law enacted before the act, and that \"the defence in court of the person and of rights is inviolable\". Article 20 gives foreigners \"all the civil rights of the citizen\" on national territory. Article 6 of Law 25.871 requires the State, in all its jurisdictions, to ensure immigrants and their families \"equal access ... under the same conditions of protection, shelter and rights enjoyed by nationals\", and it names \"justice\" expressly alongside health, education and work. Article 5 commits the State to effective equality of treatment. The constitutional guarantees cover every \"inhabitant\" (habitante), and Article 6 of Law 25.871 does not depend on migratory status. Equal protection before the courts therefore reaches migrants generally, regular and irregular alike, in administrative, civil and criminal proceedings. Article 5, by contrast, is worded for foreigners who meet the conditions for entry and stay. Human-rights treaties with constitutional rank under Article 75(22) back up these guarantees, including ICCPR art. 14 and the American Convention art. 8. Article 86 of Law 25.871 adds specific procedural guarantees in migration proceedings (free legal aid and interpreters).",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 16",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "All its inhabitants are equal before the law",
+     "quote_original": "Todos sus habitantes son iguales ante la ley"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 18",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "The defence in court of the person and of rights is inviolable.",
+     "quote_original": "Es inviolable la defensa en juicio de la persona y de los derechos."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 20",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "Foreigners enjoy in the territory of the Nation all the civil rights of the citizen",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State in all its jurisdictions shall ensure equal access to immigrants and their families under the same conditions of protection, shelter and rights enjoyed by nationals, in particular regarding social services, public goods, health, education, justice",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia"
+    }
+   ],
+   "international": "ICCPR (art. 14) and the American Convention on Human Rights (art. 8) have constitutional rank under Const. art. 75(22) and are directly applicable. The ICRMW (approved by Ley 26.202) has supra-legal rank, and Law 25.871 art. 12 commits the State to comply with it.",
+   "implementation": "Usually",
+   "evidence": "In its 2019 concluding observations (CMW/C/ARG/CO/2), the UN Committee on Migrant Workers was deeply concerned that DNU 70/2017 rolled back due process, access to justice and equal treatment. It cited a summary expulsion procedure, three-day appeal limits and appeals confined to the migration authority, and urged equal due process with nationals in all proceedings. DNU 138/2021 repealed DNU 70/2017 in 2021. The UN compilation for Argentina's 2022 UPR (A/HRC/WG.6/42/ARG/2) records that UNHCR commended the repeal, while noting police harassment of migrant street vendors and administrative barriers. The ordinary courts are open to migrants, and the federal courts (Cámara Contencioso Administrativo Federal) struck down DNU 70/2017. The pattern is general compliance with documented gaps, so 'Usually'.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the 4th UPR cycle (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Relied on statutes and the Constitution, not court decisions. Practice evidence from 2021–2023 after the repeal of DNU 70/2017 is mostly second-hand (UNHCR as summarised in the UPR compilation). Law 25.871 art. 6 has been amended by DNU 366/2025; the original text in force in 2023 was used."
+  },
+  "q37": {
+   "question_id": 37,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023), Article 86, and its Implementing Regulation (Decreto Nº 616/2010), Article 86. Under Article 86 of the Law, foreigners in national territory \"who lack economic means shall have the right to free legal assistance in those administrative and judicial proceedings that may lead to the denial of their entry, return to their country of origin or expulsion from Argentine territory\". The same article gives them the right to interpreters and requires implementing rules to safeguard the constitutional right of defence. Article 86 of Decree 616/2010 puts this into practice. Once a foreigner raises the matter, the National Migration Directorate must \"give immediate intervention to the Public Defence Ministry\" (Ministerio Público de la Defensa, the state public defender service) and suspend all proceedings and running time limits until the Defence Ministry intervenes or the person receives legal assistance. Articles 87–88 add that inability to pay appeal fees cannot block access to remedies. The right covers all foreigners in the territory, regular or irregular, but depends on lack of economic means. Between 2017 and 2021, DNU 70/2017 tightened the means test, requiring proof beyond doubt of lack of means. DNU 138/2021 repealed it, so on 31 December 2023 the original Article 86 applied. Asylum seekers also have legal-defence guarantees under the Refugee Law (Ley 26.165).",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 86",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners in national territory who lack economic means shall have the right to free legal assistance in administrative and judicial proceedings that may lead to denial of entry, return to their country of origin or expulsion from Argentine territory.",
+     "quote_original": "Los extranjeros que se encuentren en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita en aquellos procedimientos administrativos y judiciales que puedan llevar a la denegación de su entrada, al retorno a su país de origen o a la expulsión del territorio argentino."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Implementing Regulation of the Migration Law)",
+     "article": "Annex I, Art. 86",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "shall give immediate intervention to the PUBLIC DEFENCE MINISTRY, ordering the suspension of any procedure and of running time limits in the administrative proceedings",
+     "quote_original": "dará inmediata intervención al MINISTERIO PUBLICO DE LA DEFENSA, disponiendo la suspensión de cualquier trámite y de los plazos en curso en las actuaciones administrativas"
+    }
+   ],
+   "international": "ICRMW (supra-legal, Ley 26.202) and the American Convention art. 8 (constitutional rank) reinforce the right to defence in expulsion proceedings.",
+   "implementation": "Usually",
+   "evidence": "In 2019 the UN Committee on Migrant Workers (CMW/C/ARG/CO/2, para. 10(f)) criticised DNU 70/2017 for requiring migrants facing expulsion to prove beyond doubt that they lacked means before getting free legal aid, and found the fast-track procedure left people unable to defend themselves. The decree was repealed in 2021. The 2022 UN compilation for Argentina's UPR records UNHCR commending the repeal for restoring procedural guarantees in deportation proceedings. The Public Defence Ministry (Defensoría General de la Nación, Comisión del Migrante) is the institutional channel for this aid. Its own reports could not be retrieved, so coverage figures were not verified.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the 4th UPR cycle (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The right is conditioned on lack of economic means, which MRD's binary option does not capture. Practice evidence after 2021 is limited, and the Defensoría General's own reports could not be accessed."
+  },
+  "q39": {
+   "question_id": 39,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the National Code of Criminal Procedure (Código Procesal Penal de la Nación, Ley Nº 23.984), Articles 114 and 268, read with treaties of constitutional rank. Article 114 requires procedural acts to use the national language \"on pain of nullity\". Article 268 obliges the judge to appoint an interpreter \"when it is necessary to translate documents or statements that ... are in, or must be produced in, a language other than the national one, even when [the judge] has personal knowledge of it\". The appointment is made by the court of its own motion, not at the defendant's request or expense. Under Article 269, court-appointed interpreters are governed by the rules on court experts. The right to free interpretation follows directly from ICCPR art. 14(3)(f) and American Convention art. 8(2)(a). Both have constitutional rank under Const. art. 75(22), apply directly, and guarantee an accused person who does not understand the language of the court an interpreter free of charge. Article 18 of the Constitution (inviolability of the defence) reinforces this. The guarantee applies to anyone accused, whatever their nationality or status. Separately, Law 25.871 Article 86 gives foreigners a right to interpreters in migration proceedings that can lead to refusal of entry or expulsion.",
+   "sources": [
+    {
+     "instrument": "Código Procesal Penal de la Nación, Ley Nº 23.984 (National Code of Criminal Procedure)",
+     "article": "Art. 268",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+     "quote": "The judge shall appoint an interpreter when it is necessary to translate documents or statements that are in, or must be produced in, a language other than the national one, even if the judge personally knows it.",
+     "quote_original": "El juez nombrará un intérprete cuando fuere necesario traducir documentos o declaraciones que, respectivamente, se encuentren o deban producirse en idioma distinto al nacional, aun cuando tenga conocimiento personal de aquél."
+    },
+    {
+     "instrument": "Código Procesal Penal de la Nación, Ley Nº 23.984 (National Code of Criminal Procedure)",
+     "article": "Art. 114",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+     "quote": "The national language shall be used in procedural acts on pain of nullity.",
+     "quote_original": "En los actos procesales deberá usarse el idioma nacional bajo pena de nulidad."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 86",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "They shall also have the right to the assistance of interpreter(s) if they do not understand or speak the official language.",
+     "quote_original": "Además tendrán derecho a la asistencia de intérprete/s si no comprenden o hablan el idioma oficial."
+    }
+   ],
+   "international": "ICCPR art. 14(3)(f) and American Convention art. 8(2)(a) guarantee free interpretation for the accused. Both have constitutional rank under Const. art. 75(22) and are directly applicable, which supplies the 'at government expense' element that the CPPN text leaves implicit.",
+   "implementation": "Usually",
+   "evidence": "No specific 2019–2023 report on interpretation in Argentine criminal courts was found. The UN Committee on Migrant Workers (2019) and the 2022 UPR compilation call generally for equal due process for migrants but report no systematic denial of interpreters in criminal trials. Most migrants in Argentina come from Spanish-speaking countries, so demand is concentrated among smaller groups (Brazilian, Haitian, Senegalese, Chinese). The rating rests on the absence of documented systematic failure and on the court-appointment mechanism.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "The CPPN does not say in terms that interpretation is free; the 'government expense' element rests on directly applicable treaties of constitutional rank, whose texts were not read in this pass. The accusatorial Federal Code of Criminal Procedure (Ley 27.063), being phased in by 2023 in some federal districts, was not read. Provincial criminal procedure codes govern most ordinary crimes. Practice evidence is thin."
+  },
+  "q41": {
+   "question_id": 41,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023) and the General Law on Recognition and Protection of Refugees (Ley Nº 26.165). Law 25.871 creates no criminal offence of unauthorised entry. Under Article 37, a foreigner who enters \"through a place not authorised for that purpose, or evading any form of migration control, shall be liable to expulsion\" under the law's terms, which is an administrative consequence subject to judicial review (arts. 61, 69 ff.). Article 61 requires the authority first to order the person to regularise their situation. The criminal provisions on the migratory order (arts. 116–121) target those who carry out, promote or facilitate illegal trafficking (smuggling) of persons or the illegal stay of foreigners for profit, not the migrants themselves. Ley 26.165 lists \"no penalty for illegal entry\" among the principles of refugee protection and applies it to applicants as well as recognised refugees (art. 2). Article 40 provides that \"no criminal or administrative sanctions shall be imposed\" on asylum applicants for illegal entry, provided they present themselves without delay. Under the Trafficking Law (Ley 26.364, art. 5), migration-law sanctions do not apply to trafficking victims for infractions resulting from the crime. Irregular entrants who are not asylum seekers or trafficking victims therefore face no criminal sanction but remain open to administrative expulsion.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 37",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "A foreigner who enters the Republic through a place not authorised for that purpose, or evading any form of migration control, shall be liable to expulsion under the terms and conditions of this law.",
+     "quote_original": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión en los términos y condiciones de la presente ley."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 116",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Whoever carries out, promotes or facilitates the illegal trafficking of persons from, through or to Argentina shall be punished with one to six years' imprisonment",
+     "quote_original": "Será reprimido con prisión o reclusión de uno (1) a seis (6) años el que realizare, promoviere o facilitare el tráfico ilegal de personas"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees)",
+     "article": "Art. 40 (and art. 2)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "No criminal or administrative sanctions shall be imposed on a refugee-status applicant on account of illegal entry into the country, provided they present themselves without delay to the authorities",
+     "quote_original": "No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades"
+    }
+   ],
+   "international": "The 1951 Refugee Convention art. 31 is incorporated by Ley 26.165 art. 1. The Protocol against the Smuggling of Migrants (art. 5, non-criminalisation of smuggled migrants) is implemented through Law 25.871 arts. 116–121.",
+   "implementation": "Usually",
+   "evidence": "No 2019–2023 source reports criminal prosecution of migrants for irregular entry as such. Practice consequences are administrative. In 2019 the UN Committee on Migrant Workers (CMW/C/ARG/CO/2, paras. 34–35) noted that migrants who enter without a record of admission at an authorised post later face obstacles to regularisation. It also criticised expulsions under the summary DNU 70/2017 procedure, which was repealed in 2021. UNHCR, as quoted in the 2022 UPR compilation, reported a shrinking protection space at borders and asked for full application of the refugee-law safeguards at entry points. Administrative expulsion remains available for irregular entrants other than asylum seekers.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "OHCHR, Compilation on Argentina for the 4th UPR cycle (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Criminal sanctions are absent for all migrants. Administrative sanctions (expulsion under art. 37) apply to irregular entrants other than asylum applicants (Ley 26.165 art. 40) and trafficking victims (Ley 26.364 art. 5). Implementation is rated on the absence of prosecutions plus the continued use of administrative expulsion."
+  },
+  "q43": {
+   "question_id": 43,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the National Code of Criminal Procedure (Código Procesal Penal de la Nación, Ley Nº 23.984), Articles 79–82, as amended by the Law on the Rights and Guarantees of Victims of Crime (Ley Nº 27.372, 2017). It is reinforced by the Constitution, Articles 18 and 20, and by the Migration Law (Ley 25.871), Article 6. Under Article 82 of the Code, \"every person with civil capacity who is particularly offended by a public-action offence shall have the right to become a complainant party [querellante] and as such drive the proceedings, provide evidence, argue on it and appeal\". Articles 79–81 guarantee victims and witnesses dignified treatment, protection and information, and the right to seek review of a dismissal \"even if they had not taken part as complainant\". They also incorporate the rights in Ley 27.372. None of these provisions requires nationality or lawful residence. Article 20 of the Constitution gives foreigners all the civil rights of citizens, and Article 6 of Law 25.871 guarantees immigrants equal access to justice. For trafficking victims, Article 6 of the Trafficking Law (Ley Nº 26.364, as amended by Ley 26.842) guarantees rights \"regardless of their status as complainant or querellante\". These include information in their own language, free legal representation in all instances, the right to be heard at every stage, and protected testimony. Migrant victims of crime, regular or irregular, therefore have the same access to criminal proceedings as citizens.",
+   "sources": [
+    {
+     "instrument": "Código Procesal Penal de la Nación, Ley Nº 23.984 (National Code of Criminal Procedure), as amended by Ley 27.372",
+     "article": "Art. 82",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+     "quote": "Every person with civil capacity particularly offended by a public-action offence shall have the right to become a complainant party and as such drive the proceedings",
+     "quote_original": "Toda persona con capacidad civil particularmente ofendida por un delito de acción pública tendrá derecho a constituirse en parte querellante y como tal impulsar el proceso"
+    },
+    {
+     "instrument": "Código Procesal Penal de la Nación, Ley Nº 23.984 (National Code of Criminal Procedure), as amended by Ley 27.372",
+     "article": "Art. 80(h)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+     "quote": "To request review of the dismissal or closure, even if they had not taken part in the proceedings as complainant.",
+     "quote_original": "A solicitar la revisión de la desestimación o el archivo, aún si no hubiera intervenido en el procedimiento como querellante."
+    },
+    {
+     "instrument": "Ley de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Nº 26.364 (mod. Ley 26.842) (Trafficking Law)",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+     "quote": "The national State guarantees victims of trafficking or exploitation the following rights, regardless of their status as complainant or querellante in the criminal proceedings",
+     "quote_original": "El Estado nacional garantiza a la víctima de los delitos de trata o explotación de personas los siguientes derechos, con prescindencia de su condición de denunciante o querellante en el proceso penal correspondiente"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "equal access to immigrants and their families under the same conditions of protection, shelter and rights enjoyed by nationals, in particular regarding ... justice",
+     "quote_original": "asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales"
+    }
+   ],
+   "international": "The American Convention arts. 8 and 25 (constitutional rank) guarantee judicial protection to every person. The Palermo Trafficking Protocol (supra-legal) is implemented by Ley 26.364.",
+   "implementation": "Usually",
+   "evidence": "The US State Department's 2023 Trafficking in Persons Report (Tier 1) records victim participation in trafficking trials with psychological and legal support, testimony by video or in writing, and foreign victims (from Bolivia, Paraguay, Venezuela and elsewhere) having \"the same access to care as Argentines\". It also notes that foreign victims were sometimes unaware of services and that the witness-protection programme was ill-suited to victims. The UN Committee on Migrant Workers (2019) reported police violence and harassment against migrant street vendors and urged investigation and prosecution, which points to gaps where the alleged offenders are state agents.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Trafficking in Persons Report: Argentina",
+     "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Practice evidence mostly concerns trafficking victims, with little on migrant victims of ordinary crimes. Provincial procedure codes govern most ordinary crimes; the national CPPN and Ley 27.372 (a federal law with general reach) were relied on."
+  },
+  "q45": {
+   "question_id": 45,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Implementing Regulation of the Migration Law (Decreto Nº 616/2010), Annex I, Article 23(m)(3), and in the Law on Prevention and Punishment of Trafficking in Persons and Assistance to its Victims (Ley Nº 26.364, as amended by Ley Nº 26.842), Articles 5 and 6(g). Article 23(m) of Decree 616/2010 regulates the 'humanitarian reasons' temporary residence subcategory of Law 25.871 art. 23(m). It directs the authorities to take especially into account \"persons who have been victims of trafficking in persons or other forms of slave exploitation and/or victims of illicit smuggling of migrants\". Under Article 5 of Ley 26.364, trafficking victims are not punishable for crimes resulting directly from the trafficking. Nor are \"the sanctions or impediments established in migration legislation\" applied to them when the infractions result from the crime committed against them. Article 6(g) guarantees the victim the right to \"remain in the country, if they so decide, receiving the necessary documentation\", and to be informed about applying for refugee status. These rights apply whether or not the victim files a complaint or becomes a complainant party (art. 6). The avenue is limited to victims of trafficking, slave-like exploitation and migrant smuggling. National law provides no general residence route or relief from expulsion for migrant victims of other crimes, such as domestic violence. Those victims depend on the general humanitarian and discretionary grounds (Law 25.871 art. 34 and art. 23(m)) or on family-unity waivers.",
+   "sources": [
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Implementing Regulation of the Migration Law)",
+     "article": "Annex I, Art. 23(m)(3)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Humanitarian reasons: the following situations shall be especially taken into account: ... 3. Persons who have been victims of trafficking in persons or other forms of slave exploitation and/or victims of illicit smuggling of migrants.",
+     "quote_original": "Personas que hayan sido víctimas de la trata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico ilícito de migrantes."
+    },
+    {
+     "instrument": "Ley de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Nº 26.364 (mod. Ley 26.842) (Trafficking Law)",
+     "article": "Art. 5",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+     "quote": "Nor shall the sanctions or impediments established in migration legislation apply to them when the infractions are a consequence of the activity carried out during the commission of the offence against them.",
+     "quote_original": "Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria cuando las infracciones sean consecuencia de la actividad desplegada durante la comisión del ilícito que las damnificara."
+    },
+    {
+     "instrument": "Ley de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Nº 26.364 (mod. Ley 26.842) (Trafficking Law)",
+     "article": "Art. 6(g)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+     "quote": "To remain in the country, if they so decide, receiving the necessary documentation for that purpose.",
+     "quote_original": "Permanecer en el país, si así lo decidiere, recibiendo la documentación necesaria a tal fin."
+    }
+   ],
+   "international": "The Palermo Trafficking Protocol (art. 7, residence for victims) and the Smuggling Protocol are supra-legal and implemented by Ley 26.364/26.842 and Decree 616/2010.",
+   "implementation": "Usually",
+   "evidence": "The US State Department's 2023 Trafficking in Persons Report rates Argentina Tier 1. It records 1,184 identified victims in 2022, more than 75% Argentine, with foreign victims from at least twelve countries receiving emergency assistance and \"the same access to care as Argentines\", though some were unaware of services. The section read does not report figures on residence permits granted under the humanitarian category, nor any cases of foreign victims being penalised or deported. The UN Committee on Migrant Workers (2019) welcomed the anti-trafficking framework but flagged underfunded victim assistance. Evidence covers trafficking victims only, not victims of other crimes.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Trafficking in Persons Report: Argentina",
+     "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "The protection is limited to victims of trafficking, slave-like exploitation and smuggling; there is no general route for victims of other crimes. No data on the number of humanitarian residence permits granted to victims was found, so the implementation rating is inferred from the absence of reported penalisation and from Tier 1 assessments. The Ley 26.364 text was read in the consolidated version (last amended by Ley 26.842, 2012)."
+  }
+ },
+ "meta": {
+  "turns": 28,
+  "calls": 26,
+  "searches": 7,
+  "reads": 19,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 303,
+  "out_tokens": 20105,
+  "tokens": {
+   "input": 1252,
+   "output": 20105,
+   "cache_read": 1016465,
+   "cache_write": 71588
+  },
+  "cost_usd": 1.178
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 5º | ARTICULO 6º | ARTICULO 17 | ARTICULO 37 | ARTICULO 61 | ARTICULO 86 | ARTICULO 116 | ARTICULO 23 | ARTICULO 34"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "igualdad de trato | acceso igualitario | ARTICULO 119 | ARTICULO 121 | ARTICULO 6"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 16 | Artículo 18 | Artículo 20"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 23 | trata de personas | ARTICULO 86 | Defensoría General"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+   "find": "ARTICULO 5 | ARTICULO 6 | permanecer en el país"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "Razones humanitarias | víctimas de la trata | violencia"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+   "find": "Art. 268 | Art. 114 | Art. 82 | Art. 79 | idioma nacional"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+   "find": "foreign victims | residency | immigration | penalized | legal alternatives"
+  },
+  {
+   "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+   "find": "foreign victims | residency | immigration | penalized | legal alternatives"
+  },
+  {
+   "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+   "find": "temporary or permanent | removal | restitution | humanitarian | visas"
+  },
+  {
+   "url": "https://2021-2025.state.gov/reports/2023-trafficking-in-persons-report/argentina/",
+   "find": "residence | deport | inappropriately | unlawful acts"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "legal aid | interpret | expulsion | Decree No. 70 | trafficking | access to justice | due process"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "legal aid | interpret | expulsion | Decree No. 70 | trafficking | access to justice | due process"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "legal aid | interpret | expulsion | 70/2017 | trafficking | access to justice | due process"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "34. | Trafficking in persons | victims of trafficking | criminal"
+  },
+  {
+   "url": "https://www.mpd.gov.ar/index.php/comision-del-migrante",
+   "find": "expulsión | asistencia | intervino | casos | Disposición"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+   "find": "migrant | 70/2017 | 138/2021 | interpret | legal aid"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+   "find": "Migrants, refugees | repeal | Decree No. 70 | asylum"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 40 | ingreso ilegal | sanciones penales"
+  }
+ ],
+ "searches": [
+  "Código Procesal Penal de la Nación Ley 23.984 artículo 268 intérprete idioma distinto al nacional infoleg",
+  "Comité Trabajadores Migratorios observaciones finales Argentina 2019 CMW/C/ARG/CO/2 asistencia jurídica gratuita expulsión",
+  "Argentina 2023 Trafficking in Persons Report victims foreign residency humanitarian visa",
+  "CMW concluding observations Argentina 2019 migrant workers",
+  "Argentina trafficking in persons report 2023 state.gov",
+  "Defensoría General de la Nación Comisión del Migrante expulsiones asistencia 2022",
+  "CELS migrantes expulsiones defensa pública DNU 138/2021 informe"
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "name": "code-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "No protection of this right in Argentina. Under Ley 26.165, Art. 39, officials who become aware that a foreigner wants (\"aspiración\") to seek refugee status must respect non-refoulement and notify the Secretaría Ejecutiva. That duty depends on the person raising the claim, so it is not a duty to tell the person about asylum. Art. 41 requires information on the procedure only \"once the applicant has appeared at the offices of the Executive Secretariat\". Neither Ley 25.871, Art. 35 (border rejection) nor Decreto 616/2010, Art. 61 (written notice of the consequences of irregular stay; consular information) mentions asylum. CITATION: No protection of this right in Argentina. The General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado, Ley 26.165), Art. 39, makes any police, border or migration official \"who becomes aware of the wish of a foreigner to access the procedure for recognition of refugee status\" responsible for respecting non-refoulement (Arts. 2 and 7) and for notifying the Executive Secretariat immediately. That protection is triggered only when the migrant asks; it does not require the authority to tell the person that asylum may be available. Art. 41 requires the person to be informed of the refugee procedure, their rights and their right to legal advice, but only \"once the applicant has appeared at the offices of the Executive Secretariat\", that is, after a claim has been lodged. The Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Art. 35, provides for \"immediate rejection at the border\" of persons with defective documents, appealable only from abroad, with no duty to inform about asylum. The implementing regulation (Decreto 616/2010), Art. 61, requires written notice, \"in an understandable way\", of the consequences of remaining irregular, and information on consular assistance before expulsion. It does not require any information about asylum. NGO reports (CELS/CAREF) that asylum requests at the border were treated as irregular-entry cases are evidence about practice; they do not create a legal duty.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina)",
+     "article": "Arts. 35, 41, 42",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "quote": "Sin perjuicio de los procedimientos previstos en el presente artículo, el Gobierno Nacional se reserva la facultad de denunciar el hecho ante la Justicia Federal...",
+     "quote_original": "Sin perjuicio de los procedimientos previstos en el presente artículo, el Gobierno Nacional se reserva la facultad de denunciar el hecho ante la Justicia Federal cuando se encuentren en juego cuestiones relativas a la seguridad del Estado, a la cooperación internacional, o resulte posible vincular al mismo o a los hechos que se le imputen, con otras investigaciones sustanciadas en el territorio nacional."
+    },
+    {
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado)",
+     "article": "Arts. 39, 40, 41",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "The authority... that has knowledge of an alien's aspiration to the refugee recognition procedure is responsible for guaranteeing respect for the non-refoulement principle... and for immediately notifying that request to the Executive Secretary.",
+     "quote_original": "La autoridad, ya sea central, regional o municipal, de policía, fronteras, migración judicial o cualquier otro funcionario habilitado que tuviera conocimiento de la aspiración de un extranjero de acceder al procedimiento para el reconocimiento de la condición de refugiado, es responsable de garantizar el respeto al principio de no devolución contenido en el artículo 2º y 7º de la presente ley y de notificar dicha solicitud inmediatamente a la Secretaría Ejecutiva."
+    },
+    {
+     "instrument": "Decreto 616/2010 (Reglamento de la Ley de Migraciones)",
+     "article": "Art. 61",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "The foreigner shall be notified in writing, comprehensibly informed of the consequences he will face by remaining in the irregular migratory situation.",
+     "quote_original": "A tal efecto, se lo notificará por escrito informándole, de un modo comprensible, las consecuencias que le deparará mantenerse en la situación migratoria advertida."
+    }
+   ],
+   "citation": "No protection of this right in Argentina. Under Ley 26.165, Art. 39, officials who become aware that a foreigner wants (\"aspiración\") to seek refugee status must respect non-refoulement and notify the Secretaría Ejecutiva. That duty depends on the person raising the claim, so it is not a duty to tell the person about asylum. Art. 41 requires information on the procedure only \"once the applicant has appeared at the offices of the Executive Secretariat\". Neither Ley 25.871, Art. 35 (border rejection) nor Decreto 616/2010, Art. 61 (written notice of the consequences of irregular stay; consular information) mentions asylum. CITATION: No protection of this right in Argentina. The General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado, Ley 26.165), Art. 39, makes any police, border or migration official \"who becomes aware of the wish of a foreigner to access the procedure for recognition of refugee status\" responsible for respecting non-refoulement (Arts. 2 and 7) and for notifying the Executive Secretariat immediately. That protection is triggered only when the migrant asks; it does not require the authority to tell the person that asylum may be available. Art. 41 requires the person to be informed of the refugee procedure, their rights and their right to legal advice, but only \"once the applicant has appeared at the offices of the Executive Secretariat\", that is, after a claim has been lodged. The Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Art. 35, provides for \"immediate rejection at the border\" of persons with defective documents, appealable only from abroad, with no duty to inform about asylum. The implementing regulation (Decreto 616/2010), Art. 61, requires written notice, \"in an understandable way\", of the consequences of remaining irregular, and information on consular assistance before expulsion. It does not require any information about asylum. NGO reports (CELS/CAREF) that asylum requests at the border were treated as irregular-entry cases are evidence about practice; they do not create a legal duty."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 26.165, Art. 8, third paragraph, states that the expulsion of a refugee may be carried out \"only to the territory of a State that guarantees ... his protection against expulsion, return or extradition in the same terms\" as Art. 7. That is an express ban on onward (chain) refoulement. Art. 7 also bars return to \"another State\", not only the country of origin, and counts pending asylum seekers as refugees. The ban covers refugees and asylum seekers only. On practice, the researcher found no documented chain-refoulement case. The border non-refoulement failures it reports come from sources it did not open, so this rating is inferred. CITATION: National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado, Ley 26.165), Arts. 7 and 8. Art. 7 provides that \"no refugee, this term being understood to include the asylum seeker whose refugee status determination procedure is still pending final resolution, may be expelled, returned or extradited to another State when there are well-founded reasons to believe that his right to life, liberty and security of person would be in danger\", including the right not to be tortured or subjected to cruel, inhuman or degrading treatment. Art. 8 allows a refugee to be expelled only exceptionally, on serious grounds of national security or public order, in a reasonable and proportionate way. Even then, after the refugee has been given a reasonable time to obtain admission to a third country, \"the measure may only be carried out to the territory of a State that guarantees his right to life, liberty and security of person as well as his protection against expulsion, return or extradition in the same terms as those established in the previous article\". This expressly forbids removal to a third country that would itself send the person on to danger. The protection is limited to recognised refugees and asylum seekers (through Art. 7's definition). The Migration Policy Law (Ley 25.871) has no equivalent rule for other migrants: Decreto 616/2010, Art. 61 sends expelled irregular migrants to their country of nationality or to another country that admits them.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence on how DNM and CONARE apply Art. 8 when removing refugees or asylum seekers to third countries; the CELS/CAREF EPU-2023 submission and the CAREF 2024 asylum report themselves, which the researcher did not open.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado)",
+     "article": "Arts. 2, 7, 8",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "If expulsion is resolved, after a reasonable period to seek admission in a third country, it may only be carried out towards a State that guarantees the right to life, freedom and security 'al igual que su protección contra la expulsión, devolución o extradición en iguales términos que los establecidos en el artículo anterior'.",
+     "quote_original": "En caso de prosperar la expulsión, luego de concederse al refugiado un plazo razonable para gestionar su admisión legal en un tercer país, la medida respectiva sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice su derecho a la vida, a la libertad y a la seguridad de su persona al igual que su protección contra la expulsión, devolución o extradición en iguales términos que los establecidos en el artículo anterior."
+    },
+    {
+     "instrument": "Ley 26.165",
+     "article": "Art. 7",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "No refugee (including an asylum seeker whose determination procedure is pending) may be expelled, returned or extradited to another State when there are reasonable grounds to believe his/her right to life, freedom and security would be endangered.",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona, incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes."
+    }
+   ],
+   "citation": "Ley 26.165, Art. 8, third paragraph, states that the expulsion of a refugee may be carried out \"only to the territory of a State that guarantees ... his protection against expulsion, return or extradition in the same terms\" as Art. 7. That is an express ban on onward (chain) refoulement. Art. 7 also bars return to \"another State\", not only the country of origin, and counts pending asylum seekers as refugees. The ban covers refugees and asylum seekers only. On practice, the researcher found no documented chain-refoulement case. The border non-refoulement failures it reports come from sources it did not open, so this rating is inferred. CITATION: National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado, Ley 26.165), Arts. 7 and 8. Art. 7 provides that \"no refugee, this term being understood to include the asylum seeker whose refugee status determination procedure is still pending final resolution, may be expelled, returned or extradited to another State when there are well-founded reasons to believe that his right to life, liberty and security of person would be in danger\", including the right not to be tortured or subjected to cruel, inhuman or degrading treatment. Art. 8 allows a refugee to be expelled only exceptionally, on serious grounds of national security or public order, in a reasonable and proportionate way. Even then, after the refugee has been given a reasonable time to obtain admission to a third country, \"the measure may only be carried out to the territory of a State that guarantees his right to life, liberty and security of person as well as his protection against expulsion, return or extradition in the same terms as those established in the previous article\". This expressly forbids removal to a third country that would itself send the person on to danger. The protection is limited to recognised refugees and asylum seekers (through Art. 7's definition). The Migration Policy Law (Ley 25.871) has no equivalent rule for other migrants: Decreto 616/2010, Art. 61 sends expelled irregular migrants to their country of nationality or to another country that admits them."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 25.871, Art. 66 bars collective expulsion: \"Each case of expulsion shall be examined and decided individually.\" Art. 61 requires the DNM to take into account the foreigner's \"profession, kinship with Argentine nationals, the length of stay and other personal and social conditions\", and to give a deadline to regularise before ordering expulsion. Art. 62 lists the legal grounds for cancelling residence. Expulsion therefore needs an individual decision based on statutory grounds. Practice evidence (the MPD jurisprudence bulletin, CELS/CAREF) is second-hand and mostly about irregular migrants and asylum seekers. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Arts. 61, 62 and 66, and its implementing regulation (Decreto 616/2010), Art. 61. Art. 66 provides that \"foreigners and their family members may not be subject to collective expulsion measures. Each case of expulsion shall be examined and decided individually.\" Art. 61 requires the National Migration Directorate (DNM), when it finds an irregular stay, to consider \"the circumstances of the foreigner's profession, his kinship with Argentine nationals, the length of stay accredited and other personal and social conditions\". It must first order the person to regularise within a set deadline, and only then \"decree his expulsion with suspensive effect\", with judicial review of that administrative decision. Art. 62 limits cancellation of residence followed by expulsion to grounds listed in the law, such as fraud or a conviction for an intentional offence carrying more than five years' imprisonment. Decreto 616/2010, Art. 61 adds a written notice of up to 30 days to regularise, extendable, and a formal act declaring the stay illegal before expulsion is ordered. The rules apply to all foreigners, regular and irregular. Decreto 70/2017, which had created a summary expulsion procedure, was repealed by Decreto 138/2021 before the coding date, so the coding rests on Ley 25.871 as in force on 31 December 2023. In practice, courts regularly review and suspend DNM expulsions. NGOs report gaps at the border and for asylum-seeking families.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1",
+    "E2"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina)",
+     "article": "Arts. 61, 62, 66",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "quote": "No migrant or family member may be subject to collective expulsion measures. Each case of expulsion will be examined and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectiva. Cada caso de expulsión será examinado y decidido individualmente."
+    },
+    {
+     "instrument": "Ley 25.871",
+     "article": "Art. 61",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "quote": "The DNM shall give notice to regularization under penalty of expulsion; forced expulsion shall be decreed only with suspensive effect, and the DNM shall intervene and act as a party before the competent judge or tribunal for review of the administrative expulsion decision.",
+     "quote_original": "Al constatar la irregularidad de la permanencia de un extranjero en el país, y atendiendo a las circunstancias de profesión del extranjero, su parentesco con nacionales argentinos, el plazo de permanencia acreditado y demás condiciones personales y sociales, la Dirección Nacional de Migraciones deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión. Vencido el plazo sin que se regularice la situación, la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal con competencia en la materia, a efectos de la revisión de la decisión administrativa de expulsión."
+    },
+    {
+     "instrument": "Decreto 616/2010 (Reglamento de la Ley de Migraciones)",
+     "article": "Art. 61",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "When the irregularity is found, the foreigner shall be notified in writing of the consequences of remaining in irregular situation, within no more than 30 days.",
+     "quote_original": "Cuando se verifique que un extranjero hubiere desnaturalizado los motivos que autorizaron su ingreso al territorio argentino o permaneciera en éste vencido el plazo de permanencia acordado, la DIRECCION NACIONAL DE MIGRACIONES lo intimará a fin de que, en un plazo que no exceda de TREINTA (30) días, se presente a regularizar su situación migratoria debiendo acompañar los documentos necesarios para ello. A tal efecto, se lo notificará por escrito informándole, de un modo comprensible, las consecuencias que le deparará mantenerse en la situación migratoria advertida."
+    }
+   ],
+   "citation": "Ley 25.871, Art. 66 bars collective expulsion: \"Each case of expulsion shall be examined and decided individually.\" Art. 61 requires the DNM to take into account the foreigner's \"profession, kinship with Argentine nationals, the length of stay and other personal and social conditions\", and to give a deadline to regularise before ordering expulsion. Art. 62 lists the legal grounds for cancelling residence. Expulsion therefore needs an individual decision based on statutory grounds. Practice evidence (the MPD jurisprudence bulletin, CELS/CAREF) is second-hand and mostly about irregular migrants and asylum seekers. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Arts. 61, 62 and 66, and its implementing regulation (Decreto 616/2010), Art. 61. Art. 66 provides that \"foreigners and their family members may not be subject to collective expulsion measures. Each case of expulsion shall be examined and decided individually.\" Art. 61 requires the National Migration Directorate (DNM), when it finds an irregular stay, to consider \"the circumstances of the foreigner's profession, his kinship with Argentine nationals, the length of stay accredited and other personal and social conditions\". It must first order the person to regularise within a set deadline, and only then \"decree his expulsion with suspensive effect\", with judicial review of that administrative decision. Art. 62 limits cancellation of residence followed by expulsion to grounds listed in the law, such as fraud or a conviction for an intentional offence carrying more than five years' imprisonment. Decreto 616/2010, Art. 61 adds a written notice of up to 30 days to regularise, extendable, and a formal act declaring the stay illegal before expulsion is ordered. The rules apply to all foreigners, regular and irregular. Decreto 70/2017, which had created a summary expulsion procedure, was repealed by Decreto 138/2021 before the coding date, so the coding rests on Ley 25.871 as in force on 31 December 2023. In practice, courts regularly review and suspend DNM expulsions. NGOs report gaps at the border and for asylum-seeking families."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 25.871, Art. 61 requires a prior order to regularise and an expulsion decree \"with suspensive effect\", reviewed by a judge \"for the purposes of review of the administrative decision of expulsion\". Decreto 616/2010, Art. 86 suspends procedures and time limits until the Public Defender's Office (Ministerio Público de la Defensa) intervenes. Ley 26.165, Art. 8 gives refugees the right to present exculpatory evidence and to appeal administratively and judicially. Practice evidence (MPD, CELS/CAREF) is second-hand. It shows that review works in court but not at the border. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Art. 61; its implementing regulation (Decreto 616/2010), Arts. 61 and 86; and the General Law on Recognition and Protection of Refugees (Ley 26.165), Art. 8. Under Art. 61 of Ley 25.871, the National Migration Directorate (DNM) must first order an irregular migrant to regularise within a set deadline. Only then may it decree expulsion \"with suspensive effect\", and it \"shall act as a party before the competent Judge or Tribunal for the purposes of review of the administrative decision of expulsion\". The migrant therefore cannot be removed before a court has reviewed the decision. Decreto 616/2010, Art. 61 requires written notice, \"in an understandable way\", of the consequences of staying irregular, with up to 30 days (extendable) to respond. Art. 86 obliges the DNM, \"upon the request made by a foreigner\", to involve the Public Defender's Office at once, \"suspending any procedure and the time limits running\" until the person has legal assistance. For refugees, Ley 26.165, Art. 8 adds that \"the refugee shall have the right to present all kinds of exculpatory evidence and to appeal the measure in administrative and judicial proceedings\". One limit: rejection at the border under Ley 25.871, Art. 35 is a denial of entry rather than an expulsion, and it can be appealed only from abroad.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1",
+    "E2"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (Política Migratoria Argentina)",
+     "article": "Art. 61",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto",
+     "quote": "Expulsion shall be decreed only with suspensive effect, and the DNM shall intervene and act as party before the competent judge or tribunal for review of the administrative expulsion decision.",
+     "quote_original": "Vencido el plazo sin que se regularice la situación, la Dirección Nacional de Migraciones decretará su expulsión con efecto suspensivo y dará intervención y actuará como parte ante el Juez o Tribunal con competencia en la materia, a efectos de la revisión de la decisión administrativa de expulsión."
+    },
+    {
+     "instrument": "Decreto 616/2010 (Reglamento de la Ley de Migraciones)",
+     "article": "Art. 86",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "Upon filing by a foreigner, the DNM will immediately intervene the Ministerio Público de la Defensa, suspending any procedure and ensuing deadlines until that Ministry intercedes or the person receives needed legal assistance.",
+     "quote_original": "La DIRECCION NACIONAL DE MIGRACIONES, ante el planteo que efectúe un extranjero, dará inmediata intervención al MINISTERIO PUBLICO DE LA DEFENSA, disponiendo la suspensión de cualquier trámite y de los plazos en curso en las actuaciones administrativas, hasta que el referido Ministerio tome intervención o el interesado reciba la asistencia jurídica necesaria para la salvaguarda de sus intereses."
+    },
+    {
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado)",
+     "article": "Art. 8",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "The refugee has the right to present all types of exculpatory evidence and to appeal the expulsion measure in administrative and judicial sede.",
+     "quote_original": "En cualquier caso, el refugiado tendrá derecho a presentar todo tipo de pruebas exculpatorias y recurrir la medida en sede administrativa y judicial."
+    }
+   ],
+   "citation": "Ley 25.871, Art. 61 requires a prior order to regularise and an expulsion decree \"with suspensive effect\", reviewed by a judge \"for the purposes of review of the administrative decision of expulsion\". Decreto 616/2010, Art. 86 suspends procedures and time limits until the Public Defender's Office (Ministerio Público de la Defensa) intervenes. Ley 26.165, Art. 8 gives refugees the right to present exculpatory evidence and to appeal administratively and judicially. Practice evidence (MPD, CELS/CAREF) is second-hand. It shows that review works in court but not at the border. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Art. 61; its implementing regulation (Decreto 616/2010), Arts. 61 and 86; and the General Law on Recognition and Protection of Refugees (Ley 26.165), Art. 8. Under Art. 61 of Ley 25.871, the National Migration Directorate (DNM) must first order an irregular migrant to regularise within a set deadline. Only then may it decree expulsion \"with suspensive effect\", and it \"shall act as a party before the competent Judge or Tribunal for the purposes of review of the administrative decision of expulsion\". The migrant therefore cannot be removed before a court has reviewed the decision. Decreto 616/2010, Art. 61 requires written notice, \"in an understandable way\", of the consequences of staying irregular, with up to 30 days (extendable) to respond. Art. 86 obliges the DNM, \"upon the request made by a foreigner\", to involve the Public Defender's Office at once, \"suspending any procedure and the time limits running\" until the person has legal assistance. For refugees, Ley 26.165, Art. 8 adds that \"the refugee shall have the right to present all kinds of exculpatory evidence and to appeal the measure in administrative and judicial proceedings\". One limit: rejection at the border under Ley 25.871, Art. 35 is a denial of entry rather than an expulsion, and it can be appealed only from abroad."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 45,
+  "out_tokens": 5037,
+  "tokens": {
+   "input": 1210,
+   "output": 5037,
+   "cache_read": 25458,
+   "cache_write": 28416
+  },
+  "cost_usd": 0.3328
+ },
+ "opened": [],
+ "searches": []
+}

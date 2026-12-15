@@ -1,0 +1,274 @@
+{
+ "name": "code-argentina-expulsion_b",
+ "output": {
+  "q55": {
+   "question_id": 55,
+   "answer": "No",
+   "citation": "No protection of this right in Argentina. Neither the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023) nor its Implementing Regulation (Decreto Nº 616/2010) nor the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165) requires officials to tell a person that asylum may be available before expelling them or refusing them entry. The closest provisions fall short. Law 25.871 art. 9 gives migrants a general right to information from the State about 'their rights and obligations' and the requirements for admission, stay and exit. It is not tied to expulsion or border refusal, and it does not mention asylum. Law 26.165 art. 39 makes any police, border or migration official 'who learns of a foreigner's wish' to seek refugee status responsible for respecting non-refoulement and for notifying the CONARE Executive Secretariat. That duty arises only once the person has expressed the wish. Art. 41 requires the person to be told about the procedure and their rights only once they appear before the Executive Secretariat, so after they have already applied. Decree 616/2010 art. 35(a) requires border rejections and the return of people caught entering irregularly to 'observe the obligations' of Law 26.165 arts. 39 and 40. Again, this protects people who ask for asylum but does not require officials to inform anyone that asylum exists. Decree 616/2010 art. 61 requires written notice explaining the consequences of irregular stay, and consular information, before expulsion, but says nothing about asylum. Non-refoulement (Law 26.165 arts. 2 and 7) applies to applicants and refugees but carries no duty to advise.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 9",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Migrants and their families shall have the right to have the State provide them with information about: a) their rights and obligations under the legislation in force; b) the requirements established for their admission, stay and exit",
+     "quote_original": "Los migrantes y sus familiares tendrán derecho a que el Estado les proporcione información acerca de:"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees No. 26.165)",
+     "article": "Arts. 39, 41",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Any authority ... of police, borders, migration ... that learns of a foreigner's wish to access the procedure for recognition of refugee status is responsible for guaranteeing respect for the principle of non-refoulement",
+     "quote_original": "que tuviera conocimiento de la aspiración de un extranjero de acceder al procedimiento para el reconocimiento de la condición de refugiado, es responsable de garantizar el respeto al principio de no devolución"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree No. 616/2010, Implementing Regulation of the Migration Law)",
+     "article": "Art. 35(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "In any case the obligations established regarding refugees by articles 39 and 40 of Law No. 26.165 must be observed.",
+     "quote_original": "En cualquier caso deberán observarse las obligaciones queen materia de\nrefugiados establecen los artículos 39 y 40 de la Ley Nº 26.165."
+    }
+   ],
+   "international": "The 1951 Refugee Convention and its 1967 Protocol (incorporated by Ley 26.165 art. 1), together with the American Convention (constitutional rank, art. 75(22)), require non-refoulement. None of them sets out an express treaty duty to advise people that asylum is available.",
+   "implementation": "Does Not Apply",
+   "evidence": "The protection answer is No, so implementation is not rated. For context: in the 2022 UPR compilation (A/HRC/WG.6/42/ARG/2, para. 86), UNHCR recommended that Argentina ensure the 'full and effective implementation' of refugee-law safeguards at all border entry points and train migration and border officers on non-refoulement. That recommendation points to gaps at the border.",
+   "evidence_sources": [
+    {
+     "title": "Compilation on Argentina, UPR fourth cycle (A/HRC/WG.6/42/ARG/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Relied on statutes and the regulation only; no court decision used. Law 26.165 has no general implementing decree, so I found no regulatory duty to inform. A reviewer could treat art. 9 of Law 25.871 (general right to information) together with art. 39 of Law 26.165 as enough, but neither requires that a person be told about asylum before being expelled or refused entry."
+  },
+  "q57": {
+   "question_id": 57,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165), arts. 2, 7 and 8. Art. 7 bars expelling, returning or extraditing a refugee 'to another State' (not only the country of origin) where there are well-founded reasons to believe their life, liberty or security would be in danger, including from torture or cruel, inhuman or degrading treatment. Asylum seekers whose cases are not yet finally decided are expressly included. Art. 8 deals directly with onward (chain) refoulement. Expelling a refugee is allowed only exceptionally, on serious national-security or public-order grounds. Even then the refugee must first be given a reasonable time to seek admission to a third country, and the expulsion 'may only be carried out to the territory of a State that guarantees' their life, liberty and security 'as well as their protection against expulsion, return or extradition on the same terms' as art. 7. Art. 2 extends non-refoulement, including the ban on rejection at the border, to both recognised refugees and applicants. Decree 616/2010 art. 62 adds that the National Migration Directorate (DNM) may not cancel a refugee's residence and expel them without a prior opinion from the National Commission for Refugees (CONARE). Scope: the ban protects recognised refugees and asylum seekers. The Migration Law (Ley 25.871) has no equivalent clause for other migrants, although Decree 616/2010 art. 23(m) gives humanitarian residence to people protected by non-refoulement who are not refugees.",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees No. 26.165)",
+     "article": "Art. 8",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "the measure may only be carried out to the territory of a State that guarantees their right to life, liberty and security of person as well as their protection against expulsion, return or extradition on the same terms as those established in the preceding article",
+     "quote_original": "la medida respectiva sólo podrá hacerse efectiva hacia el territorio de un Estado que garantice su derecho a la vida, a la libertad y a la seguridad de su persona al igual que su protección contra la expulsión, devolución o extradición en iguales términos que los establecidos en el artículo anterior"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees No. 26.165)",
+     "article": "Art. 7",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "No refugee, understood to include an asylum seeker whose procedure ... is still pending final resolution, may be expelled, returned or extradited to another State when there are well-founded reasons to believe that their right to life, liberty and security ... would be in danger",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165",
+     "article": "Art. 2",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "principles of non-refoulement, including the prohibition of rejection at the border ... shall apply both to the recognised refugee and to the applicant",
+     "quote_original": "tales principios se aplicarán tanto al refugiado reconocido como al solicitante de dicho reconocimiento"
+    }
+   ],
+   "international": "The 1951 Refugee Convention art. 33 and its 1967 Protocol are incorporated by Ley 26.165 art. 1. CAT art. 3 and ACHR art. 22(8) have constitutional rank under Const. art. 75(22) and are directly applicable.",
+   "implementation": "Usually",
+   "evidence": "I found no documented case from 2019–2023 of Argentina expelling a refugee or asylum seeker to a third country that then returned them; expelling refugees is exceptional and requires CONARE's opinion. UNHCR, however, said in the 2022 UPR compilation (para. 85) that the protection space for people in need of international protection had shrunk and the asylum system was deteriorating. It recommended full implementation of refugee-law safeguards at all border points and non-refoulement training for border officers (para. 86). This rating is about refugees and asylum seekers only, and rests on the absence of reported breaches plus UNHCR's general concerns, not on direct monitoring of onward removals.",
+   "evidence_sources": [
+    {
+     "title": "Compilation on Argentina, UPR fourth cycle (A/HRC/WG.6/42/ARG/2), paras. 85-86",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "low",
+   "notes": "Coded Yes because art. 8 of Law 26.165 expressly restricts expulsion to states that guarantee protection against further expulsion or return. This differs from the Brazil and Colombia examples, which have only a general non-refoulement clause. Coverage is limited to refugees and asylum seekers. Practice evidence is thin; web search was not working during the research, so implementation rests on UN sources only."
+  },
+  "q59": {
+   "question_id": 59,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871, original text restored when DNU 138/2021 repealed DNU 70/2017), arts. 29, 61, 62, 63, 66 and 74, and in Decree 616/2010 (Decreto Nº 616/2010), art. 61. Expulsion is possible only on grounds set out in the law. Under art. 61, an irregular stay leads to expulsion only after the National Migration Directorate (DNM), 'taking into account the foreigner's profession, kinship with Argentine nationals, the length of stay proven and other personal and social conditions', has ordered the person to regularise within a deadline. The DNM then issues the expulsion order 'with suspensive effect' and must take part as a party before a court that reviews the administrative decision. Art. 62 limits the cancellation of residence followed by expulsion to listed grounds, such as fraud or a criminal conviction for an intentional offence carrying more than five years, and provides family-based waivers. Art. 63(a) requires the person's 'factual and personal circumstances' to be considered. Art. 66 bans collective expulsion: 'Each case of expulsion shall be examined and decided individually.' Decree 616/2010 art. 61 requires written notice of the consequences of irregular stay, a 30-day period (extendable) to regularise, and a formal act declaring the stay illegal before expulsion. Refugees may be expelled only exceptionally, on serious security or public-order grounds and through the legal procedures in force (Law 26.165 art. 8). These guarantees cover all foreigners, whatever their residence status.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 61",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "taking into account the circumstances of the foreigner's profession, kinship with Argentine nationals, the length of stay proven and other personal and social conditions, the DNM shall order them to regularise their situation ... under warning of ordering their expulsion",
+     "quote_original": "atendiendo a las circunstancias de profesión del extranjero, su\nparentesco con nacionales argentinos, el plazo de permanencia\nacreditado y demás condiciones personales y sociales"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871, texto original",
+     "article": "Art. 66",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners and their families may not be subjected to collective expulsion measures. Each case of expulsion shall be examined and decided individually.",
+     "quote_original": "Cada\ncaso de expulsión será examinado y decidido individualmente."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree No. 616/2010)",
+     "article": "Art. 61",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "the DNM shall issue an act declaring the illegality of their stay and order their expulsion",
+     "quote_original": "la DIRECCION NACIONAL DE MIGRACIONES dictará un acto\ndeclarando la ilegalidad de su permanencia y dispondrá su expulsión"
+    }
+   ],
+   "international": "ICCPR art. 13 and ACHR art. 22(6) (both constitutional rank, Const. art. 75(22)) and ICRMW art. 22 (supra-legal, approved by Ley 26.202; Law 25.871 art. 12) require expulsion only under a decision reached in accordance with law, and are directly applicable.",
+   "implementation": "Usually",
+   "evidence": "The UN Committee on Migrant Workers (CMW/C/ARG/CO/2, 2019) was 'seriously concerned' about the summary expulsion procedure created by DNU 70/2017, which was applied until it was repealed in March 2021. It cited unreliable notification and enforcement of expulsion orders without human-rights protocols. UNHCR, in the 2022 UPR compilation, welcomed the 2021 repeal, which restored the procedural guarantees in deportation proceedings. Since then expulsions have again required an individual administrative act subject to judicial review. Taking 2019–2023 as a whole, individualised and lawful decisions were the norm, with a documented period of curtailed guarantees in 2019–2021. These sources cover irregular migrants and residents facing expulsion.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "Compilation on Argentina, UPR fourth cycle (A/HRC/WG.6/42/ARG/2), para. 85",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Law as of 31/12/2023 is the original text of Ley 25.871 (DNU 70/2017 repealed by DNU 138/2021). Statutes and regulation relied on; no court decision cited. Under art. 64, final expulsion orders against some convicted irregular migrants are carried out immediately. I could not find post-2021 NGO monitoring because web search failed during the research."
+  },
+  "q61": {
+   "question_id": 61,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023), arts. 61, 74–90 and 86, and in Decree 616/2010 (Decreto Nº 616/2010), arts. 61 and 86. Before any expulsion for irregular stay, the National Migration Directorate (DNM) must order the person to regularise within a deadline. Expulsion is then ordered 'with suspensive effect', and the DNM must take part as a party before the competent court 'for the purpose of reviewing the administrative decision of expulsion' (art. 61). Art. 74 provides administrative and judicial review where a foreigner is ordered to leave the country or expulsion is decreed. Arts. 75–81 set out reconsideration, hierarchical and alzada appeals, and art. 84 gives 30 working days to go to court. Under art. 82, filing an appeal 'shall suspend the execution of the measure' until it becomes final. Art. 86 guarantees free legal aid and an interpreter in proceedings that may lead to expulsion. Decree 616/2010 art. 86 requires the DNM to bring in the Public Defender's Office (Ministerio Público de la Defensa) and suspend proceedings and time limits until the person has legal assistance. Arts. 87–88 stop unpaid fees from blocking appeals. Refugees facing exceptional expulsion may 'present all kinds of exculpatory evidence and appeal the measure in administrative and judicial proceedings' (Law 26.165 art. 8). Limit: judicial review covers legality, due process and reasonableness (art. 89). These rights apply to all foreigners, regular and irregular.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 82",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The filing of administrative or judicial appeals, in the cases provided in article 74, shall suspend the execution of the measure until it becomes final.",
+     "quote_original": "La interposición de\nrecursos, administrativos o judiciales, en los casos previstos en el\nartículo 74, suspenderá la ejecución de la medida dictada hasta tanto\nla misma quede firme."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871, texto original",
+     "article": "Art. 74(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "review in administrative and judicial proceedings shall lie when ... a foreigner is ordered to leave the country or their expulsion is decreed",
+     "quote_original": "c) Se conmine a un extranjero a hacer abandono del país o se decrete su expulsión;"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871, texto original",
+     "article": "Art. 86",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners in national territory who lack economic means shall have the right to free legal assistance in administrative and judicial proceedings that may lead to ... expulsion",
+     "quote_original": "tendrán derecho a asistencia jurídica gratuita en aquellos\nprocedimientos administrativos y judiciales que puedan llevar a la\ndenegación de su entrada"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Decree No. 616/2010)",
+     "article": "Art. 86",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "The DNM shall immediately involve the Public Defender's Office, suspending any procedure and running time limits",
+     "quote_original": "dará inmediata intervención\nal MINISTERIO PUBLICO DE LA DEFENSA, disponiendo la suspensión de\ncualquier trámite y de los plazos en curso"
+    }
+   ],
+   "international": "ICCPR art. 13 and ACHR arts. 8 and 22(6) (constitutional rank, Const. art. 75(22)) and ICRMW art. 22(4) (supra-legal, Ley 26.202) guarantee the right to submit reasons against expulsion and to have the case reviewed. They are directly applicable.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "For 2019 to March 2021, the UN Committee on Migrant Workers (CMW/C/ARG/CO/2, 2019) documented that the summary procedure under DNU 70/2017 cut the deadline for seeking review to three working days and channelled it through the DNM. It also allowed notices to be served without the person's signature and required proof of lacking means before free legal aid. The Committee said the procedure left migrants 'unable to defend themselves'. The DNU was repealed in March 2021, and UNHCR (2022 UPR compilation, para. 85) welcomed the restoration of procedural guarantees in deportation proceedings. From then the full appeal regime with suspensive effect and Public Defender involvement applied again. The mixed rating reflects these two periods within 2019–2023. Sources cover migrants facing expulsion generally.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2), paras. 10-11, 30-31",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "Compilation on Argentina, UPR fourth cycle (A/HRC/WG.6/42/ARG/2), paras. 83, 85",
+     "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Law coded as of 31/12/2023: the original text of Ley 25.871 after DNU 138/2021. The 2025 amendments (DNU 366/2025) were ignored. Statutes relied on; no court decision cited. Rejection at the border (art. 35) is a separate, faster procedure, though it can still be appealed under art. 74(a). Web search failed during the research, so I found no post-2021 NGO or Public Defender monitoring of how expulsions actually work; if such evidence shows the restored regime working well, 'Usually' would also be defensible."
+  }
+ },
+ "meta": {
+  "turns": 25,
+  "calls": 23,
+  "searches": 8,
+  "reads": 15,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 170,
+  "out_tokens": 14440,
+  "tokens": {
+   "input": 1242,
+   "output": 14440,
+   "cache_read": 911116,
+   "cache_write": 60854
+  },
+  "cost_usd": 0.9576
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 2 | ARTICULO 7 | ARTICULO 8 | ARTICULO 32 | ARTICULO 40 | ARTICULO 41 | informad | frontera"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 61 | ARTICULO 62 | ARTICULO 63 | ARTICULO 64 | ARTICULO 69 | ARTICULO 74 | ARTICULO 82 | ARTICULO 84 | ARTICULO 86 | ARTICULO 89"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "protección contra la expulsión, devolución o extradición | ARTICULO 9"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 9º | ARTICULO 35 | ARTICULO 65 | ARTICULO 66 | ARTICULO 69 | ARTICULO 70"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 9 | ARTICULO 35 | ARTICULO 61 | ARTICULO 86 | refugiado | asilo"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 9 | información verídica"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "Rechazo en frontera | ARTICULO 61.- | ARTICULO 62.- | ARTICULO 86.- | ARTICULO 74.-"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "expulsion | asylum | refoulement | due process | border"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "expulsion | asylum | refoulement | due process | border | 70/2017"
+  },
+  {
+   "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/argentina/",
+   "find": "Refoulement | Access to Asylum | expel | deport | refugees"
+  },
+  {
+   "url": "https://www.cels.org.ar/web/2021/03/la-derogacion-del-dnu-70-2017-es-un-paso-fundamental-para-revertir-la-politica-migratoria-regresiva/",
+   "find": "expulsi | derog | debido proceso"
+  },
+  {
+   "url": "https://www.ohchr.org/en/documents/concluding-observations/cmwcargco2-concluding-observations-second-periodic-report-argentina",
+   "find": "expulsion | asylum | refoulement | border | 70/2017"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "expulsion | asylum | refoulement | border | 70/2017 | due process"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=A/HRC/WG.6/42/ARG/2&l=en&t=pdf",
+   "find": "migrant | expulsion | refugee | asylum | 70/2017"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g22/583/34/pdf/g2258334.pdf",
+   "find": "UNHCR recommended adopting | statelessness | protection space"
+  }
+ ],
+ "searches": [
+  "Comité de Trabajadores Migratorios observaciones finales Argentina 2019 CMW/C/ARG/CO/2 expulsión DNU 70/2017 debido proceso",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers 2019 expulsion",
+  "Argentina expulsiones migrantes 2022 2023 CELS informe debido proceso Dirección Nacional de Migraciones",
+  "CELS expulsiones migrantes Argentina 2021 derogación DNU 70/2017",
+  "Argentina migrants expulsion due process 2019 Committee on Migrant Workers concluding observations",
+  "Defensoría General de la Nación Comisión del Migrante expulsiones informe 2022",
+  "rechazo en frontera solicitantes de asilo Argentina 2022 CAREF CELS denuncia",
+  "Argentina 2023 expulsiones Migraciones juez revisión judicial extranjeros condenados"
+ ]
+}

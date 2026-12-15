@@ -1,0 +1,247 @@
+{
+ "name": "code-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), arts. 7, 10 and 23(h); its Implementing Regulation (Decreto Nº 616/2010), arts. 22(b) and 23; the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165), art. 31(f); and the Trafficking Law (Ley Nº 26.364, as amended by Ley Nº 26.842), art. 6(a) and (n). Art. 10 of Law 25.871 guarantees family reunification of immigrants with their 'unmarried minor children'. Decree 616/2010 arts. 22(b) and 23 grant permanent or temporary residence to the 'unmarried child under EIGHTEEN (18) years, not emancipated' of a resident. Art. 23(h) extends a medical-treatment permit to the relatives or legal representative of 'minors'. Art. 7 bars irregular status from preventing enrolment at any level of education. Under the Refugee Law, art. 31(f), the CONARE Executive Secretariat must arrange specialised psychological care during the procedure for 'women or minors who have been victims of violence'. Under the Trafficking Law, art. 6(a), information must be given in a form 'accessible to their age and maturity'. Art. 6(n) adds that for child victims the procedures must 'recognise their special needs' as persons in full development, and that protective measures may not 'imply deprivation of their liberty'. These protections reach migrant children of every status, including asylum-seeking and trafficked children. The Convention on the Rights of the Child, which has constitutional rank, and Ley 26.061 (comprehensive protection of children) add the best-interests principle for all children in the territory.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law), texto original",
+     "article": "Art. 10; Art. 23(h)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall guarantee the right to family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 22(b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Be the spouse, parent, unmarried child under eighteen (18) not emancipated or adult with a disability, of a permanent resident",
+     "quote_original": "Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees)",
+     "article": "Art. 31(f)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "To arrange, in the case of women or minors who have been victims of violence and other circumstances affecting them, specialised psychological care for these persons during the procedure",
+     "quote_original": "Procurar, cuando se trate de mujeres o menores que hubieran sido víctimas de violencia y de otras circunstancias que los hubiera afectado, la atención psicológica especializada de estas personas durante el procedimiento"
+    },
+    {
+     "instrument": "Ley Nº 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas (Trafficking Law), as amended by Ley Nº 26.842",
+     "article": "Art. 6(n)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+     "quote": "For a child victim, in addition to the rights listed, it shall be guaranteed that procedures recognise the special needs arising from being a person in full development of personality.",
+     "quote_original": "En caso de tratarse de víctima menor de edad, además de los derechos precedentemente enunciados, se garantizará que los procedimientos reconozcan sus necesidades especiales que implican la condición de ser un sujeto en pleno desarrollo de la personalidad."
+    }
+   ],
+   "international": "The Convention on the Rights of the Child has constitutional rank under Const. art. 75(22) and applies directly, implemented by Ley 26.061. The ICRMW (Ley 26.202) ranks above statutes, and Law 25.871 art. 12 commits the State to comply with it.",
+   "implementation": "Usually",
+   "evidence": "The UN Committee on Migrant Workers (CMW/C/ARG/CO/2, 2019) welcomed Argentina's overall framework. It raised concerns, however, that administrative migration decisions under DNU 70/2017 separated children from expelled parents. It recommended that best-interests assessments be done by independent child-protection professionals and that children be heard in their parents' immigration proceedings. It also noted a DNM order lifting a re-entry ban on humanitarian grounds for a mother of Argentine children. DNU 70/2017 was repealed in 2021, which removed the fast-track procedure the Committee criticised. Access to school regardless of status and family-based residence for minors are generally applied. The gaps concern best-interests assessment in expulsions rather than a systematic failure.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Relied on statutes and regulations only; no court decision relied on for the protection answer. The original text of Law 25.871 (norma.htm) was used because the consolidated text includes changes from DNU 366/2025. Ley 26.364 was read in its consolidated text; the 2012 amendment by Ley 26.842 is the operative wording and no post-2023 change was seen. Practice evidence comes mainly from 2019 and the DNU 70/2017 period; no 2021-2023 source on unaccompanied children could be retrieved because web search was unavailable."
+  },
+  "q5": {
+   "question_id": 5,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the General Law on Recognition and Protection of Refugees (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165), art. 31(f), backed by the Trafficking Law (Ley Nº 26.364, as amended by Ley Nº 26.842), arts. 5-6, and the Implementing Regulation of the Migration Law (Decreto Nº 616/2010), art. 23(m)(3). Art. 31(f) of Law 26.165 requires the CONARE Executive Secretariat to arrange 'specialised psychological care' during the asylum procedure for 'women or minors who have been victims of violence'. This is a gender-specific protection for vulnerable asylum-seeking women. Trafficking victims, mostly women in Argentine practice, are not punishable for offences that result from being trafficked. Migration sanctions do not apply to them (art. 5). They are entitled to free medical and psychological care, shelter and legal aid (art. 6). They qualify for temporary residence on humanitarian grounds (Decree 616/2010 art. 23(m)(3)). Those trafficking provisions are framed in gender-neutral terms. The Law on Comprehensive Protection of Women (Ley Nº 26.485), art. 3, guarantees all women a life free of violence and access to integral assistance. It makes no distinction by nationality, but it contains no migration-specific provisions such as residence for migrant victims of gender violence. Law 25.871 art. 13 lists sex and gender among prohibited grounds of discrimination. The protection that is specific to migrant women therefore lies mainly in the asylum procedure and the trafficking regime, not in the general migration statute.",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees)",
+     "article": "Art. 31(f)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "To arrange, in the case of women or minors who have been victims of violence and other circumstances affecting them, specialised psychological care for these persons during the procedure",
+     "quote_original": "Procurar, cuando se trate de mujeres o menores que hubieran sido víctimas de violencia y de otras circunstancias que los hubiera afectado, la atención psicológica especializada de estas personas durante el procedimiento"
+    },
+    {
+     "instrument": "Ley Nº 26.364 de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas (Trafficking Law), as amended by Ley Nº 26.842",
+     "article": "Art. 5",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+     "quote": "Nor shall the sanctions or impediments established in migration legislation apply to them when the infractions are a consequence of the activity carried out during the commission of the offence against them.",
+     "quote_original": "Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria cuando las infracciones sean consecuencia de la actividad desplegada durante la comisión del ilícito que las damnificara."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 23(m)(3)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Humanitarian reasons: ... Persons who have been victims of trafficking in persons or other forms of slave exploitation and/or victims of migrant smuggling.",
+     "quote_original": "Personas que hayan sido víctimas de la trata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico ilícito de migrantes."
+    },
+    {
+     "instrument": "Ley Nº 26.485 de Protección Integral a las Mujeres (Law on Comprehensive Protection of Women)",
+     "article": "Art. 3",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/150000-154999/152155/norma.htm",
+     "quote": "This law guarantees all the rights recognised by [CEDAW and Belém do Pará] ... and in particular: a) A life without violence and without discrimination",
+     "quote_original": "Esta ley garantiza todos los derechos reconocidos por la Convención para la Eliminación de todas las Formas de Discriminación contra la Mujer"
+    }
+   ],
+   "international": "CEDAW has constitutional rank under Const. art. 75(22). The Belém do Pará Convention (implemented by Ley 26.485) and the Palermo Trafficking Protocol (implemented by Ley 26.364/26.842) rank above statutes and apply directly.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The UN Committee on Migrant Workers (CMW/C/ARG/CO/2, 2019) was concerned that the gender perspective was not integrated into the work of the National Migration Directorate. It reported police violence and harassment against migrant women in prostitution and other vulnerable migrant groups, and widespread informality among migrant domestic workers, who are mostly women. The same Committee welcomed Argentina's anti-trafficking measures. No source was found on how CONARE applies art. 31(f) to women asylum seekers in practice. The rating rests on the trafficking and general migrant-women evidence, not on asylum-specific evidence.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "This is a borderline Yes. The only clearly gender-specific migration provision is Ley 26.165 art. 31(f), which covers asylum seekers only; trafficking protections are gender-neutral. That parallels the MRD's Australia example, where a refugee-only women-at-risk visa was coded Yes. Neither Ley 26.485 nor its Decree 1011/2010 mentions migrants or nationality; I checked the texts. I could not verify whether any DNM disposition before 2024 created residence for migrant victims of gender violence, because web search was unavailable. The CEDAW 2025/26 concluding observations post-date the window and were not used."
+  },
+  "q7": {
+   "question_id": 7,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), arts. 10 and 23(h), and in its Implementing Regulation (Decreto Nº 616/2010), arts. 22(b) and 23 (final paragraph). Art. 10 of Law 25.871 guarantees family reunification of immigrants with 'adult children with disabilities' ('hijos mayores con capacidades diferentes'). Disabled children of any age therefore count as family members, while non-disabled children count only while they are minors. Decree 616/2010 puts this into effect. Art. 22(b) grants permanent residence to the child of a permanent resident who is a minor 'or an adult with a disability'. The final paragraph of art. 23 requires the DNM to grant temporary residence to the unmarried child under eighteen 'or adult with disabilities' of a temporary resident. Art. 23(h) of the Law extends a medical-treatment residence permit to direct relatives, the legal representative or the guardian of 'minors, persons with disabilities or sick persons' who need to be accompanied. Decree 616/2010 art. 23(m)(4) also allows humanitarian residence for people whose health would be at risk of death without treatment if returned. These protections apply to migrants with disabilities and their families across the residence categories. They mirror the beneficiary-visa model that the MRD coded Yes for Colombia. The Convention on the Rights of Persons with Disabilities has constitutional rank (Ley 27.044) and reinforces them.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law), texto original",
+     "article": "Art. 10",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall guarantee the right to family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law), texto original",
+     "article": "Art. 23(h)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "In the case of minors, persons with disabilities or sick persons who, given the seriousness of their condition, must remain with companions, this authorisation shall extend to direct relatives, legal representative or guardian",
+     "quote_original": "discapacitados o enfermos que por la importancia de su patología"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 23 (final paragraph)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "the DNM shall grant temporary residence to whoever proves to be the spouse, parent or unmarried child under eighteen (18) not emancipated or adult with disabilities, of an immigrant with temporary residence",
+     "quote_original": "NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 22(b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Be the spouse, parent, unmarried child under eighteen (18) not emancipated or adult with a disability, of a permanent resident",
+     "quote_original": "Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    }
+   ],
+   "international": "The Convention on the Rights of Persons with Disabilities was given constitutional rank by Ley 27.044 (2014) and applies directly. The ICRMW (Ley 26.202) ranks above statutes.",
+   "implementation": "Usually",
+   "evidence": "The UN Committee on the Rights of Persons with Disabilities (CRPD/C/ARG/CO/2-3, 2023) asked Argentina to ensure that its anti-discrimination plan covers 'migrants with disabilities' among groups facing intersecting discrimination. That signals gaps but no documented systematic refusal of disability-based family residence. The Committee on Migrant Workers (2019) reported general problems with documentation and expulsion but none specific to disability. No source was found on DNM practice in granting residence to adult children with disabilities.",
+   "evidence_sources": [
+    {
+     "title": "UN Committee on the Rights of Persons with Disabilities, Concluding observations on the combined second and third periodic reports of Argentina (CRPD/C/ARG/CO/2-3)",
+     "url": "https://documents.un.org/doc/undoc/gen/g23/065/55/pdf/g2306555.pdf",
+     "year": 2023
+    },
+    {
+     "title": "UN Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "The protection answer rests on statutes and regulations only; no court decision was relied on. I did not read CSJN Reyes Aguilera (Fallos 330:3853, 2007), which struck down a 20-year residence requirement for a disabled migrant child's non-contributory pension. It is practice-relevant but unverified here. The implementation rating is largely inferred because there is little direct evidence on migrants with disabilities."
+  }
+ },
+ "meta": {
+  "turns": 26,
+  "calls": 24,
+  "searches": 8,
+  "reads": 16,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 254,
+  "out_tokens": 15667,
+  "tokens": {
+   "input": 1239,
+   "output": 15667,
+   "cache_read": 882012,
+   "cache_write": 63229
+  },
+  "cost_usd": 0.9954
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "menor | niño | niña | discapacidad | mujer | género | humanitarias | víctima"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "menor | niño | discapacidad | mujer | humanitarias | Artículo 29 | familiar"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "menor | niño | mujer | género | vulnerab | discapacidad | edad"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+   "find": "ARTICULO 6 | niñ | mujer | género | discapacidad"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 25 | ARTICULO 26 | ARTICULO 24"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 29 | ARTICULO 30 | ARTICULO 31"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/150000-154999/152155/norma.htm",
+   "find": "migra | nacionalidad | ARTICULO 3 | ARTICULO 7"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/169478/norma.htm",
+   "find": "migra | nacionalidad | extranjer"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW%2fC%2fARG%2fCO%2f2&Lang=en",
+   "find": "children | women | disabilit | unaccompanied | gender"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "children | women | disabilit | unaccompanied | gender"
+  },
+  {
+   "url": "https://www.refworld.org/policy/polrec/cmw/2019/en/123456",
+   "find": null
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "children | women | disabilit | unaccompanied | gender"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "best interests | migrant women | domestic work | trafficking | Expulsion"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "Violence against Women and for Assistance to Victims, | 30. | 33."
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CRPD/C/ARG/CO/2-3&l=en&t=pdf",
+   "find": "migrant | refugee | foreign | residence"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CEDAW/C/ARG/CO/8&l=en&t=pdf",
+   "find": "migrant | refugee | asylum"
+  }
+ ],
+ "searches": [
+  "Ley 26.485 \"mujeres migrantes\" artículo infoleg",
+  "Ley 26.485 violencia contra las mujeres migrantes artículo 9 \"mujeres migrantes\" Argentina",
+  "Dirección Nacional de Migraciones disposición residencia mujeres migrantes víctimas violencia de género razones humanitarias",
+  "migraciones Argentina violencia de género residencia precaria disposición mujeres migrantes",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers 2019 children",
+  "niñez migrante Argentina informe UNICEF 2021",
+  "CAREF niñas niños migrantes Argentina expulsión padres interés superior informe",
+  "\"niños no acompañados\" solicitantes de asilo Argentina CONARE protocolo 2022"
+ ]
+}

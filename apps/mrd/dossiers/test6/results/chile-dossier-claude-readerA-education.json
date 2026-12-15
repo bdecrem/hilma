@@ -1,0 +1,180 @@
+{
+ "name": "chile-dossier-claude-readerA-education",
+ "key": "education",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  125,
+  127
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:22:06.833Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 17 | Artículo 3 | educación superior | menores de edad establecidos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 17 | menores de edad establecidos | educación superior en igualdad | sin importar su condición migratoria",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Fecha Versión | versión | Ley 21.655 | Ley 21.",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/3064-ninos-migrantes-enrolamiento-escolar-pendiente/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2026/05/02/ley-de-migracion-socavando-la-inclusion-de-ninos-ninas-y-adolescentes-migrantes-en-la-escuela-chilena/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "17 bis | Artículo 17 bis | prioriza | Registro Social de Hogares",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991",
+    "find": "Artículo 103 | permanencia definitiva | extranjero con residencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "sistema gratuito | educación básica y la educación media son obligatorias",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1118991",
+    "find": "Artículo 103 | permanencia definitiva | extranjero con residencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991&idVersion=2023-12-31",
+    "find": "Artículo 103 | permanencia definitiva | extranjero con residencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 103.- | Artículo 104.- | instituciones de educación superior | estudiante",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2024/06/Acceso-gratuidad-estudiantes-extranjeros.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2024/04/04/error-excluyo-a-estudiantes-migrantes-del-proceso-de-matricula-las-propuestas-para-el-futuro",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 16.- | veinticuatro meses | Artículo 44.-",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica ley 21.325 educación migrantes irregulares 2026 proyecto ley matrícula escolar",
+   "boletín 17.474-06 ley migración publicada Diario Oficial priorizar nacionales educación salud",
+   "Senado proyecto restringe beneficios inmigrantes irregulares 17 bis aprobado ley 2026",
+   "ley 21.091 artículo 103 \"extranjero con permanencia definitiva\" gratuidad requisito enseñanza media completa en Chile",
+   "proyecto FES financiamiento educación superior 2026 Senado estado ley promulgada",
+   "estudiantes extranjeros gratuidad cédula vencida FUAS residencia en trámite pierden beneficio Mineduc"
+  ],
+  "cost_usd": 0.7554679999999999,
+  "error": null,
+  "limit": false,
+  "turns": 22,
+  "usage": {
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 55814,
+   "cache_read_input_tokens": 462179,
+   "output_tokens": 7234,
+   "output_tokens_details": {
+    "thinking_tokens": 2280
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 55814,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2008,
+     "cache_read_input_tokens": 52924,
+     "cache_creation_input_tokens": 2890,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2890
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.48
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 125,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes (including irregular migrants)",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated text of Ley 21.325 on LeyChile. Article 17(1) provides that the State \"garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales\" and that the right \"no podrá denegarse ni limitarse a causa de su condición migratoria irregular\". It also exempts school-student grants and bonuses from the 24-month residence requirement in Article 16(2), which I read as well. Article 3 (rights \"sin importar su condición migratoria\") and Constitution Art. 19 No. 10 (\"sistema único gratuito ... destinado a asegurar el acceso a ellas de toda la población\") are quoted correctly. I looked for anything that would overturn this. Boletín 17.474-06 would add an Article 17 bis letting the State give nationals priority over irregular migrants in education coverage. The Cámara passed it on 24-03-2026 and sent it to the Senate, but I found no report of enactment, and the current LeyChile text has no Article 17 bis. As of today the protection is therefore unchanged. Implementation: the coder's evidence (Mineduc IPE figures, the 2021 R4V study, UNICEF 2024) is about practice and about the same children. Newer evidence fits \"Usually\". Infomigra's 16-11-2026 report, based on a Mineduc access-to-information reply, gives 121,586 pupils enrolled with an IPE in 2026. It also documents a new Article 44 enrolment procedure (Ordinances 843 and 987 of 2026) with 3,064 applications pending at 31-10-2026, and schools asking families for self-reporting or a TUM. CIPER (May 2026) reports an 11% dropout rate among migrant pupils and exclusion of irregular pupils from the preferential school subsidy (SEP) through the Social Household Registry. Large-scale access with documented gaps supports \"Usually\".",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.infomigra.org/3064-ninos-migrantes-enrolamiento-escolar-pendiente/",
+     "https://www.ciperchile.cl/2026/05/02/ley-de-migracion-socavando-la-inclusion-de-ninos-ninas-y-adolescentes-migrantes-en-la-escuela-chilena/"
+    ]
+   },
+   {
+    "question_id": 127,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 Art. 17(2) in the current text: \"Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales. Asimismo, podrán optar a la gratuidad universitaria, conforme a ... la letra a) del artículo 103 de la ley Nº 21.091\". I also read Ley 21.091 Art. 103(a) on LeyChile (2023-12-31 version): \"Ser chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile.\" I could not load the newest version of Ley 21.091 directly. The bill that would reform this law (FES, Boletín 17169-04) was still in the Senate in early 2026, and I found nothing showing a change to Art. 103(a). Article 17(1) covers minors only, and I found no statute guaranteeing adult education (EPJA) or vocational training to all migrants on equal terms. Admission is formally open to all, but free access on the same terms as citizens depends on residence status, so the partial option is right. Ley 21.325 Art. 104 only requires institutions to report student-permit holders. Implementation: the coder's evidence (UNICEF 2024) is thin and mostly about undocumented youth. Better evidence on regular migrants: the 2024 El Desconcierto column documents a FUAS/SERMIG data error. It flagged thousands of foreign students who held temporary or definitive residence as ineligible for free tuition, and Mineduc offered them no remedy beyond paying and appealing. SERMIG's guidance confirms residents can apply while their permit is in process. Regular residents usually get access, with recurring administrative failures, which fits \"Sometimes; Usually\". Confidence is low-medium.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1118991&idVersion=2023-12-31",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1118991",
+     "https://serviciomigraciones.cl/wp-content/uploads/2024/06/Acceso-gratuidad-estudiantes-extranjeros.pdf",
+     "https://eldesconcierto.cl/2024/04/04/error-excluyo-a-estudiantes-migrantes-del-proceso-de-matricula-las-propuestas-para-el-futuro"
+    ]
+   }
+  ]
+ }
+}

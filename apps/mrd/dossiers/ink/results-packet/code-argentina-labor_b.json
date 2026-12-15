@@ -1,0 +1,139 @@
+{
+ "name": "code-argentina-labor_b",
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer": "Loss of employment does not affect immigration status",
+   "implementation": "Usually",
+   "reason": "Law 25.871 Art. 23(a) gives a 'trabajador migrante' a temporary residence 'for a maximum of three (3) years, renewable'. Nothing in the passages makes losing a job a ground for cancelling the residence or sets a deadline to find new work. Most migrants in Argentina hold residence on grounds that have nothing to do with a job, such as MERCOSUR nationality or family ties. The catch is that renewing the worker subcategory depends on the conditions still being met. The cancellation grounds in Art. 62 are not in the packet, so this answer is provisional. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Article 23(a). The law sets up a 'migrant worker' subcategory of temporary residence for 'whoever enters the country to engage in a lawful, paid activity, with authorisation to remain in the country for a maximum of three (3) years, renewable, with multiple entries and exits, with permission to work as an employee'. The passages contain no rule that makes losing a job cancel this residence while it is valid, and no rule that gives a set period to find new work. Most of Argentina's migrants hold temporary residence on grounds that do not depend on employment: MERCOSUR nationality, family, study or humanitarian grounds. For them, job loss has no effect on status. Article 22(c) of the regulation (Decreto 616/2010) also lets anyone who has held temporary residence for two continuous years (MERCOSUR and associated states) or three (other nationals) apply for permanent residence 'por arraigo'. Permanent residence does not depend on employment. There is one limit. A residence granted in the 'trabajador migrante' subcategory can only be renewed if the conditions that justified it, including the employment, still exist. A person who loses a job therefore has to change subcategory or find new work before the residence expires. The law sets no grace period for this.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "For the law: the text of Ley 25.871 Art. 62 (grounds for cancelling a residence, as in force on 31/12/2023 after Decreto 138/2021 repealed DNU 70/2017), and Decreto 616/2010 Art. 23(a) together with the DNM renewal and change-of-subcategory requirements for 'trabajador migrante'. For practice: documented DNM cancellations or non-renewals after job loss. The OIM, SRT and CONICET sources are about informality, were not opened, and say nothing direct on this point.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 25.871)",
+     "article": "Art. 23(a), 62(d), 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada, con autorización para permanecer en el país por un máximo de tres (3) años…",
+     "quote_original": "Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada"
+    },
+    {
+     "instrument": "Reglamento de la Ley de Migraciones (Decreto 616/2010, 616/2010)",
+     "article": "Art. 22-23",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar… c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más… y TRES (3) años continuos o más, en los demás casos.",
+     "quote_original": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más"
+    }
+   ],
+   "citation": "Law 25.871 Art. 23(a) gives a 'trabajador migrante' a temporary residence 'for a maximum of three (3) years, renewable'. Nothing in the passages makes losing a job a ground for cancelling the residence or sets a deadline to find new work. Most migrants in Argentina hold residence on grounds that have nothing to do with a job, such as MERCOSUR nationality or family ties. The catch is that renewing the worker subcategory depends on the conditions still being met. The cancellation grounds in Art. 62 are not in the packet, so this answer is provisional. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Article 23(a). The law sets up a 'migrant worker' subcategory of temporary residence for 'whoever enters the country to engage in a lawful, paid activity, with authorisation to remain in the country for a maximum of three (3) years, renewable, with multiple entries and exits, with permission to work as an employee'. The passages contain no rule that makes losing a job cancel this residence while it is valid, and no rule that gives a set period to find new work. Most of Argentina's migrants hold temporary residence on grounds that do not depend on employment: MERCOSUR nationality, family, study or humanitarian grounds. For them, job loss has no effect on status. Article 22(c) of the regulation (Decreto 616/2010) also lets anyone who has held temporary residence for two continuous years (MERCOSUR and associated states) or three (other nationals) apply for permanent residence 'por arraigo'. Permanent residence does not depend on employment. There is one limit. A residence granted in the 'trabajador migrante' subcategory can only be renewed if the conditions that justified it, including the employment, still exist. A person who loses a job therefore has to change subcategory or find new work before the residence expires. The law sets no grace period for this."
+  },
+  "q113": {
+   "question_id": 113,
+   "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "implementation": "Usually",
+   "reason": "Decreto 616/2010 Art. 22(c) lets a foreigner obtain permanent residence by 'having arraigo through having enjoyed temporary residence for TWO (2) continuous years or more' (MERCOSUR nationals) or 'THREE (3) continuous years or more, in the other cases'. Temporary migrant workers hold temporary residence under Ley 25.871 Art. 23(a), so this route is open to them. Art. 17 of the law commits the State to regularising migrants. No practice source was opened, so the implementation rating is inferred. CITATION: National law in Argentina protects this right in the Regulation of the Migration Law (Reglamento de la Ley de Migraciones, Decreto 616/2010), Article 22(c), read with the Migration Policy Law (Ley 25.871), Articles 17 and 23. Article 23 of the law defines 'residentes temporarios' to include the 'trabajador migrante' (Art. 23(a)) and scientists and specialised staff (Art. 23(e)). Article 22(c) of the regulation lets a foreigner applying for permanent residence qualify by showing 'arraigo through having enjoyed temporary residence for TWO (2) continuous years or more, if a national of the MERCOSUR countries or Associated States; and THREE (3) continuous years or more, in the other cases'. The applicant must also 'comply with the other conditions that the DIRECCIÓN NACIONAL DE MIGRACIONES determines according to the type of temporary residence concerned'. Article 17 of the law adds a general duty: 'The State shall provide what is conducive to the adoption and implementation of measures aimed at regularising the migratory situation of foreigners'. A temporary migrant worker can therefore become a permanent resident after two or three years of continuous temporary residence, subject to the conditions the Dirección Nacional de Migraciones (DNM) attaches to each subcategory. Family ties to Argentine citizens or to permanent residents (Art. 22(a)-(b)) are another route. The arraigo route counts only temporary residence. Transitory stays do not count.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence: DNM statistics on permanent residences granted by arraigo in 2019-2023, broken down by previous subcategory, and any ombudsman (Defensoría del Pueblo) or NGO (e.g. CELS) reports on delays or refusals. The DNM service page and the CONICET report were not opened.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Reglamento de la Ley de Migraciones (Decreto 616/2010, 616/2010)",
+     "article": "Art. 22(c)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más, si fuere nacional de los países del MERCADO COMUN DEL SUR (MERCOSUR) o Estados Asociados; y TRES (3) años continuos o más, en los demás casos. Asimismo, deberá dar cumplimiento a las demás condiciones que determine la DIRECCION NACIONAL DE MIGRACIONES según el tipo de residencia temporaria de que se trate.",
+     "quote_original": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más"
+    },
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros.",
+     "quote_original": "El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros"
+    }
+   ],
+   "citation": "Decreto 616/2010 Art. 22(c) lets a foreigner obtain permanent residence by 'having arraigo through having enjoyed temporary residence for TWO (2) continuous years or more' (MERCOSUR nationals) or 'THREE (3) continuous years or more, in the other cases'. Temporary migrant workers hold temporary residence under Ley 25.871 Art. 23(a), so this route is open to them. Art. 17 of the law commits the State to regularising migrants. No practice source was opened, so the implementation rating is inferred. CITATION: National law in Argentina protects this right in the Regulation of the Migration Law (Reglamento de la Ley de Migraciones, Decreto 616/2010), Article 22(c), read with the Migration Policy Law (Ley 25.871), Articles 17 and 23. Article 23 of the law defines 'residentes temporarios' to include the 'trabajador migrante' (Art. 23(a)) and scientists and specialised staff (Art. 23(e)). Article 22(c) of the regulation lets a foreigner applying for permanent residence qualify by showing 'arraigo through having enjoyed temporary residence for TWO (2) continuous years or more, if a national of the MERCOSUR countries or Associated States; and THREE (3) continuous years or more, in the other cases'. The applicant must also 'comply with the other conditions that the DIRECCIÓN NACIONAL DE MIGRACIONES determines according to the type of temporary residence concerned'. Article 17 of the law adds a general duty: 'The State shall provide what is conducive to the adoption and implementation of measures aimed at regularising the migratory situation of foreigners'. A temporary migrant worker can therefore become a permanent resident after two or three years of continuous temporary residence, subject to the conditions the Dirección Nacional de Migraciones (DNM) attaches to each subcategory. Family ties to Argentine citizens or to permanent residents (Art. 22(a)-(b)) are another route. The arraigo route counts only temporary residence. Transitory stays do not count."
+  },
+  "q115": {
+   "question_id": 115,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "Art. 22(c) counts only 'residencia temporaria', so time spent in transitory categories does not lead to permanence. It also makes the switch subject to 'the other conditions that the DNM determines according to the type of temporary residence concerned'. The route is therefore not unconditional on visa type. I believe seasonal migrant workers are admitted as transitory residents, but the article saying so is not in the packet. CITATION: No protection of this right in Argentina. The route to permanent residence for temporary migrant workers in the Regulation of the Migration Law (Decreto 616/2010), Article 22(c), depends on the type of status held. The provision allows permanent residence by 'arraigo through having enjoyed temporary residence for TWO (2) continuous years or more' (MERCOSUR and associated states) or 'THREE (3) continuous years or more, in the other cases'. It adds that the applicant 'shall also comply with the other conditions that the DIRECCIÓN NACIONAL DE MIGRACIONES determines according to the type of temporary residence concerned'. Two consequences follow. First, only time spent in the 'residente temporario' subcategories of the Migration Policy Law (Ley 25.871), Article 23, counts towards arraigo. Foreign workers admitted in the separate 'residentes transitorios' category, which as far as I understand includes seasonal migrant workers, do not build up time towards permanent residence. To do so they would first have to obtain a temporary residence. Second, even within temporary residence, the rule expressly lets the migration authority set extra conditions for each subcategory. The conditions for the 'trabajador migrante' under Art. 23(a) can therefore differ from those for scientists, students or other holders. Because both whether the route exists and what it requires depend on the permit class, the switch to permanent status is not unconditional on visa type.",
+   "relied_on": [
+    "L1"
+   ],
+   "packet": "thin",
+   "missing": "Ley 25.871 Art. 24 (the list of transitory residence subcategories, to confirm that seasonal migrant workers fall there), and the DNM dispositions setting arraigo conditions for each temporary subcategory (e.g. students, migrant workers).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Reglamento de la Ley de Migraciones (Decreto 616/2010, 616/2010)",
+     "article": "Art. 22(c)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar… c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más … y TRES (3) años continuos o más, en los demás casos.",
+     "quote_original": "c) Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más"
+    }
+   ],
+   "citation": "Art. 22(c) counts only 'residencia temporaria', so time spent in transitory categories does not lead to permanence. It also makes the switch subject to 'the other conditions that the DNM determines according to the type of temporary residence concerned'. The route is therefore not unconditional on visa type. I believe seasonal migrant workers are admitted as transitory residents, but the article saying so is not in the packet. CITATION: No protection of this right in Argentina. The route to permanent residence for temporary migrant workers in the Regulation of the Migration Law (Decreto 616/2010), Article 22(c), depends on the type of status held. The provision allows permanent residence by 'arraigo through having enjoyed temporary residence for TWO (2) continuous years or more' (MERCOSUR and associated states) or 'THREE (3) continuous years or more, in the other cases'. It adds that the applicant 'shall also comply with the other conditions that the DIRECCIÓN NACIONAL DE MIGRACIONES determines according to the type of temporary residence concerned'. Two consequences follow. First, only time spent in the 'residente temporario' subcategories of the Migration Policy Law (Ley 25.871), Article 23, counts towards arraigo. Foreign workers admitted in the separate 'residentes transitorios' category, which as far as I understand includes seasonal migrant workers, do not build up time towards permanent residence. To do so they would first have to obtain a temporary residence. Second, even within temporary residence, the rule expressly lets the migration authority set extra conditions for each subcategory. The conditions for the 'trabajador migrante' under Art. 23(a) can therefore differ from those for scientists, students or other holders. Because both whether the route exists and what it requires depend on the permit class, the switch to permanent status is not unconditional on visa type."
+  },
+  "q117": {
+   "question_id": 117,
+   "answer": "Yes, same as citizens",
+   "implementation": "Usually",
+   "reason": "Ley 25.871 Art. 56 says the migration law does not exempt the employer 'from complying with the obligations arising from labour legislation with respect to the foreigner, whatever their migratory status'. Rights acquired through work already performed are not affected. Art. 16 keeps workers' rights against employers intact even where they were employed irregularly. The Employment Contract Law (Ley 20.744) Arts. 1-2 apply to employment contracts with no distinction by nationality. The practice evidence was not opened and covers informality in general, not redress cases. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Articles 16 and 56, and the Employment Contract Regime (Régimen de Contrato de Trabajo, Ley 20.744), Articles 1 and 2. Article 56 of Ley 25.871 provides that 'the application of this law shall not exempt the employer or provider of work from complying with the obligations arising from labour legislation with respect to the foreigner, whatever their migratory status; furthermore, the rights acquired by foreigners as a consequence of work already performed shall in no way be affected, whatever their migratory status'. Article 16 adds that state measures against hiring irregular migrants, including employer sanctions, 'shall not impair the rights of immigrant workers against their employers in relation to their employment'. Under Ley 20.744, the employment contract and relationship are governed by that law, professional statutes, collective agreements, the will of the parties and custom (Art. 1). Article 2 sets its scope by type of activity and excludes some categories, such as public employees, domestic and agricultural workers, which have their own regimes. It does not distinguish by nationality. Migrant workers can therefore bring the same contractual and labour claims against an employer as Argentine workers, through the same labour courts and administrative channels. This holds for regular and irregular migrants alike, because Art. 56 protects acquired rights whatever the worker's migratory status.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "For practice: documented use of labour claims by migrant workers, or barriers to it, in 2019-2023, such as Ministry of Labour inspection data, ombudsman or CELS reports, or the OIM 2022 report's chapter on labour conditions (not opened). For the law: Ley 20.744 Art. 17 (ban on discrimination including by nationality) and Constitution Art. 20, to quote directly.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 25.871)",
+     "article": "Art. 56",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria…",
+     "quote_original": "La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero"
+    },
+    {
+     "instrument": "Régimen de Contrato de Trabajo (Ley 20.744, 20.744)",
+     "article": "Art. 1, 2",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-20744-25552/actualizacion",
+     "quote": "La vigencia de esta ley quedará condicionada a que la aplicación de sus disposiciones resulte compatible con la naturaleza y modalidades de la actividad de que se trate…",
+     "quote_original": "La vigencia de esta ley quedará condicionada a que la aplicación de sus disposiciones resulte compatible"
+    }
+   ],
+   "citation": "Ley 25.871 Art. 56 says the migration law does not exempt the employer 'from complying with the obligations arising from labour legislation with respect to the foreigner, whatever their migratory status'. Rights acquired through work already performed are not affected. Art. 16 keeps workers' rights against employers intact even where they were employed irregularly. The Employment Contract Law (Ley 20.744) Arts. 1-2 apply to employment contracts with no distinction by nationality. The practice evidence was not opened and covers informality in general, not redress cases. CITATION: National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina, Ley 25.871), Articles 16 and 56, and the Employment Contract Regime (Régimen de Contrato de Trabajo, Ley 20.744), Articles 1 and 2. Article 56 of Ley 25.871 provides that 'the application of this law shall not exempt the employer or provider of work from complying with the obligations arising from labour legislation with respect to the foreigner, whatever their migratory status; furthermore, the rights acquired by foreigners as a consequence of work already performed shall in no way be affected, whatever their migratory status'. Article 16 adds that state measures against hiring irregular migrants, including employer sanctions, 'shall not impair the rights of immigrant workers against their employers in relation to their employment'. Under Ley 20.744, the employment contract and relationship are governed by that law, professional statutes, collective agreements, the will of the parties and custom (Art. 1). Article 2 sets its scope by type of activity and excludes some categories, such as public employees, domestic and agricultural workers, which have their own regimes. It does not distinguish by nationality. Migrant workers can therefore bring the same contractual and labour claims against an employer as Argentine workers, through the same labour courts and administrative channels. This holds for regular and irregular migrants alike, because Art. 56 protects acquired rights whatever the worker's migratory status."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 61,
+  "out_tokens": 6502,
+  "tokens": {
+   "input": 1210,
+   "output": 6502,
+   "cache_read": 16943,
+   "cache_write": 23444
+  },
+  "cost_usd": 0.3206
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,188 @@
+{
+ "name": "code-argentina-due_process",
+ "output": {
+  "q35": {
+   "question_id": 35,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), Articles 16, 18 and 20, and in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 5. Article 16 says \"all its inhabitants are equal before the law\" (\"Todos sus habitantes son iguales ante la ley\"). Article 18 says no inhabitant may be punished \"without prior trial based on a law enacted before the act\" or judged by special commissions, and that \"the defence in court of the person and of rights is inviolable\". Article 20 says \"foreigners enjoy in the territory of the Nation all the civil rights of the citizen\". Together these give foreigners, as inhabitants, the same standing as nationals before administrative, civil and criminal courts. Ley 25.871 Article 5 requires the State to ensure \"effective equality of treatment\" so that foreigners can enjoy their rights. That article is conditioned on meeting entry and stay requirements, but the constitutional guarantees reach every inhabitant whatever their status. Ley 25.871 Article 6 also guarantees immigrants equal access to \"justice\" on the same terms as nationals. Caution: the Article 6 text in the packet is the version substituted by Decree 366/2025, which adds \"according to each migratory category\". That version must be set aside for 31 December 2023, and the 2023 wording should be checked. The constitutional articles settle the answer on their own. For implementation, the researcher says the Public Defence Ministry (Ministerio Público de la Defensa, MPD) regularly litigates for migrants before federal courts. That rests on an MPD bulletin the researcher did not open, so the 'Usually' rating is inferred.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence actually read: the MPD 2023 expulsion bulletin, PROCUVIN/CELS or UN treaty-body (CERD/CMW/HRC) observations on migrants' access to justice in Argentina 2019-2023; also the 2023 (pre-Decree 366/2025) text of Ley 25.871 Art. 6.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 16",
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "quote": "Todos sus habitantes son iguales ante la ley, y admisibles en los empleos sin otra condición que la idoneidad.",
+     "quote_original": "Todos sus habitantes son iguales ante la ley, y\nadmisibles en los empleos sin otra condición que la idoneidad.",
+     "url": "https://www.congreso.gob.ar/constitucionParte1Cap1.php"
+    },
+    {
+     "article": "Art. 20",
+     "instrument": "Constitución de la Nación Argentina (1994)",
+     "quote": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano…",
+     "quote_original": "Los extranjeros\ngozan en el territorio de la Nación de todos los derechos civiles\ndel ciudadano",
+     "url": "https://www.congreso.gob.ar/constitucionParte1Cap1.php"
+    },
+    {
+     "article": "Arts. 4-6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (25.871, 2003)",
+     "quote": "El Estado asegurará las condiciones que garanticen una efectiva igualdad de trato… arts. 4-6",
+     "quote_original": "El Estado\\nasegurará las condiciones que garanticen una efectiva igualdad de trato a fin de que los extranjeros puedan gozar de sus derechos",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), Articles 16, 18 and 20, and in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 5. Article 16 says \"all its inhabitants are equal before the law\" (\"Todos sus habitantes son iguales ante la ley\"). Article 18 says no inhabitant may be punished \"without prior trial based on a law enacted before the act\" or judged by special commissions, and that \"the defence in court of the person and of rights is inviolable\". Article 20 says \"foreigners enjoy in the territory of the Nation all the civil rights of the citizen\". Together these give foreigners, as inhabitants, the same standing as nationals before administrative, civil and criminal courts. Ley 25.871 Article 5 requires the State to ensure \"effective equality of treatment\" so that foreigners can enjoy their rights. That article is conditioned on meeting entry and stay requirements, but the constitutional guarantees reach every inhabitant whatever their status. Ley 25.871 Article 6 also guarantees immigrants equal access to \"justice\" on the same terms as nationals. Caution: the Article 6 text in the packet is the version substituted by Decree 366/2025, which adds \"according to each migratory category\". That version must be set aside for 31 December 2023, and the 2023 wording should be checked. The constitutional articles settle the answer on their own. For implementation, the researcher says the Public Defence Ministry (Ministerio Público de la Defensa, MPD) regularly litigates for migrants before federal courts. That rests on an MPD bulletin the researcher did not open, so the 'Usually' rating is inferred."
+  },
+  "q37": {
+   "question_id": 37,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 86. It says foreigners in the national territory \"who lack economic means shall have the right to free legal assistance in those administrative and judicial proceedings that may lead to the denial of their entry, return to their country of origin or expulsion from Argentine territory\". Decree of Necessity and Urgency 70/2017 (Decreto de Necesidad y Urgencia 70/2017) had altered this regime. Decree 138/2021 (Decreto 138/2021) repealed it, so the original Article 86 was in force on 31 December 2023. For asylum seekers, the General Law on Refugee Recognition and Protection (Ley 26.165 General de Reconocimiento y Protección al Refugiado), Article 32, gives the right \"to be assisted by a defender in all stages of the procedure\". It also requires the Commission to coordinate access to \"free and competent legal services\". The right is means-tested and covers all foreigners whatever their status, including irregular migrants facing expulsion. The packet's excerpt around the Article 86 quote shows Articles 38-43 instead, so the quote is accepted on the script's match. For implementation, the researcher says the Defensoría General de la Nación's Migrant Commission and service defend migrants in expulsion proceedings. The researcher also cites 2023 Supreme Court (Corte Suprema de Justicia de la Nación, CSJN) rulings holding that the migration authority need not personally tell the foreigner about Article 86 before ordering expulsion, which suggests gaps. Neither source was opened, so I rate 'Usually' with known gaps.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The Art. 86 text itself (2023 version) as displayed on InfoLEG, and practice sources actually read: the MPD 2023 expulsion bulletin, the MPD Comisión del Migrante annual reports, and the 2023 CSJN rulings on notification of Art. 86.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 86",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (25.871, 2003)",
+     "quote": "Los extranjeros que se encuentren en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita en aquellos procedimientos administrativos y judiciales que puedan llevar a la denegación de su entrada, al retorno a su país de origen o a la expulsión del territorio argentino.",
+     "quote_original": "Los extranjeros que se encuentro en territorio nacional y que carezcan de medios económicos, tendrán derecho a asistencia jurídica gratuita en aquellos procedimientos administrativos y judiciales que puedan llevar a la denegación de su entrada, al retorno a su país de origen o a la expulsión del territorio argentino.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "article": "Art. 32",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (26.165, 2006)",
+     "quote": "se reconoce al solicitante de estatuto de refugiado el derecho a ser asistido gratuitamente por un traductor o intérprete calificado si no comprende o no habla el idioma nacional… y tendrá derecho a ser asistido por un defensor en todas las instancias del procedimiento.",
+     "quote_original": "se reconoce al solicitante de estatuto de refugiado el derecho a ser\\nasistido gratuitamente por un traductor o intérprete calificado si no comprende o no habla el idioma nacional; debe concedérsele el tiempo y los medios adecuados para preparar la defensa de sus intereses y tendrá derecho a ser asistido por un defensor en todas las instancias del procedimiento.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 86. It says foreigners in the national territory \"who lack economic means shall have the right to free legal assistance in those administrative and judicial proceedings that may lead to the denial of their entry, return to their country of origin or expulsion from Argentine territory\". Decree of Necessity and Urgency 70/2017 (Decreto de Necesidad y Urgencia 70/2017) had altered this regime. Decree 138/2021 (Decreto 138/2021) repealed it, so the original Article 86 was in force on 31 December 2023. For asylum seekers, the General Law on Refugee Recognition and Protection (Ley 26.165 General de Reconocimiento y Protección al Refugiado), Article 32, gives the right \"to be assisted by a defender in all stages of the procedure\". It also requires the Commission to coordinate access to \"free and competent legal services\". The right is means-tested and covers all foreigners whatever their status, including irregular migrants facing expulsion. The packet's excerpt around the Article 86 quote shows Articles 38-43 instead, so the quote is accepted on the script's match. For implementation, the researcher says the Defensoría General de la Nación's Migrant Commission and service defend migrants in expulsion proceedings. The researcher also cites 2023 Supreme Court (Corte Suprema de Justicia de la Nación, CSJN) rulings holding that the migration authority need not personally tell the foreigner about Article 86 before ordering expulsion, which suggests gaps. Neither source was opened, so I rate 'Usually' with known gaps."
+  },
+  "q39": {
+   "question_id": 39,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Code of Criminal Procedure of the Nation (Código Procesal Penal de la Nación, Ley 23.984). According to the researcher, Article 9 gives the accused \"the right to request an interpreter to assist in his defence when he does not correctly understand or cannot express himself in the official language\". If the accused does not use this right, the judge must appoint one ex officio \"under the rules for public defence\", meaning at state expense. A script could not find this quote, so the article number and wording are unverified. They may come from the newer Federal Code of Criminal Procedure (Código Procesal Penal Federal) rather than Ley 23.984. Independently, the American Convention on Human Rights has constitutional hierarchy in Argentina and is directly applicable. It guarantees an accused person free assistance by a translator or interpreter. The right reaches every accused person whatever their nationality or migration status. I answer Yes because a free interpreter for criminal defendants is a well-established guarantee in Argentine law, but the decisive domestic provision was not verified. The researcher found no reports of systematic interpreter failures. That absence is not positive evidence of practice, so the 'Usually' rating is inferred.",
+   "relied_on": [
+    "L1"
+   ],
+   "packet": "thin",
+   "missing": "Verified text of the interpreter provision in force 31 Dec 2023 (CPPN Ley 23.984 provisions on interpreters and the Código Procesal Penal Federal Ley 27.063 t.o. 2019 equivalent), and practice evidence (MPD/Defensoría reports, PPN reports on foreign detainees, UN treaty-body observations).",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 9",
+     "instrument": "Código Procesal Penal de la Nación (Ley 23.984, 1991)",
+     "quote": "El imputado tiene derecho a solicitar un intérprete para que lo asista en su defensa cuando no comprenda correctamente o no pueda expresarse en el idioma oficial. Si no hace uso de este derecho, el juez deberá designarle uno de oficio.",
+     "quote_original": "ART. 9. INTERPRETE. El imputado tiene derecho a solicitar un intérprete para que\\nlo asista en su defensa cuando no comprenda correctamente o no pueda\\nexpresarse en el idioma oficial. Si no hace uso de este derecho, el juez deberá\\ndesignarle uno de oficio, según las reglas previstas para la defensa pública.",
+     "url": "https://ppn.gov.ar/pdf/legislacion/C%C3%B3digo%20Procesal%20Penal%20de%20la%20Naci%C3%B3n.pdf"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Code of Criminal Procedure of the Nation (Código Procesal Penal de la Nación, Ley 23.984). According to the researcher, Article 9 gives the accused \"the right to request an interpreter to assist in his defence when he does not correctly understand or cannot express himself in the official language\". If the accused does not use this right, the judge must appoint one ex officio \"under the rules for public defence\", meaning at state expense. A script could not find this quote, so the article number and wording are unverified. They may come from the newer Federal Code of Criminal Procedure (Código Procesal Penal Federal) rather than Ley 23.984. Independently, the American Convention on Human Rights has constitutional hierarchy in Argentina and is directly applicable. It guarantees an accused person free assistance by a translator or interpreter. The right reaches every accused person whatever their nationality or migration status. I answer Yes because a free interpreter for criminal defendants is a well-established guarantee in Argentine law, but the decisive domestic provision was not verified. The researcher found no reports of systematic interpreter failures. That absence is not positive evidence of practice, so the 'Usually' rating is inferred."
+  },
+  "q41": {
+   "question_id": 41,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the General Law on Refugee Recognition and Protection (Ley 26.165 General de Reconocimiento y Protección al Refugiado), Article 40. It provides that \"no criminal or administrative sanctions shall be imposed on the applicant for refugee status by reason of illegal entry into the country\", provided they present themselves to the authorities without delay and show good cause. Any criminal case or administrative file for illegal entry is suspended until the claim is finally decided, and \"shall be left without effect\" if refugee status is recognised. For other migrants, Argentine law creates no criminal offence of unauthorised entry. Under the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), irregular entry and stay are handled administratively, through orders to regularise or leave and through expulsion. The Law's criminal provisions target people who promote or facilitate illegal trafficking of migrants, not the migrants themselves. Without a criminal offence, no migrant can be prosecuted for irregular entry. The explicit statutory exemption, however, covers only asylum seekers, and administrative sanctions such as expulsion remain for others. Caution: the Ley 25.871 provisions on irregular entry and its criminal title are not in the packet. For implementation, the researcher reports that MPD material shows irregular migrants facing administrative expulsion, not prosecution, and no prosecutions for irregular entry were found. That evidence was not opened, so the rating is low-confidence.",
+   "relied_on": [
+    "L1",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Ley 25.871 provisions on irregular entry and the criminal title (to confirm no offence of unauthorised entry by the migrant) and the Penal Code; practice evidence on irregular migrants and asylum seekers (UNHCR Argentina reports, MPD bulletin, CELS).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 40",
+     "instrument": "Ley 26.165 — Ley General de Reconocimiento y Protección al Refugiado (26.165, 2006)",
+     "quote": "No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades y alegue causa justificada de su ingreso o permanencia ilegal.",
+     "quote_original": "ARTICULO 40. — No se impondrán sanciones penales o administrativas al solicitante de la condición de refugiado por motivo de ingreso ilegal al país, a condición de que se presente sin demora a las autoridades y alegue causa justificada de su ingreso o permanencia ilegal.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the General Law on Refugee Recognition and Protection (Ley 26.165 General de Reconocimiento y Protección al Refugiado), Article 40. It provides that \"no criminal or administrative sanctions shall be imposed on the applicant for refugee status by reason of illegal entry into the country\", provided they present themselves to the authorities without delay and show good cause. Any criminal case or administrative file for illegal entry is suspended until the claim is finally decided, and \"shall be left without effect\" if refugee status is recognised. For other migrants, Argentine law creates no criminal offence of unauthorised entry. Under the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), irregular entry and stay are handled administratively, through orders to regularise or leave and through expulsion. The Law's criminal provisions target people who promote or facilitate illegal trafficking of migrants, not the migrants themselves. Without a criminal offence, no migrant can be prosecuted for irregular entry. The explicit statutory exemption, however, covers only asylum seekers, and administrative sanctions such as expulsion remain for others. Caution: the Ley 25.871 provisions on irregular entry and its criminal title are not in the packet. For implementation, the researcher reports that MPD material shows irregular migrants facing administrative expulsion, not prosecution, and no prosecutions for irregular entry were found. That evidence was not opened, so the rating is low-confidence."
+  },
+  "q43": {
+   "question_id": 43,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Law on the Rights and Guarantees of Victims of Crime (Ley 27.372 de Derechos y Garantías de las Personas Víctimas de Delitos), Articles 2, 3 and 11. Article 2 defines a victim as \"the person directly offended by the crime\", plus close relatives where the offence caused death or incapacity. The definition makes no distinction by nationality or migration status. Article 3 says the law's purpose is to guarantee victims' rights, including \"access to justice\", \"fair treatment\" and \"representation\". Article 11 gives the victim the right \"to receive free of charge the legal sponsorship requested to exercise their rights, and where applicable to act as private prosecutor (querellar)\" if they cannot afford it. Article 1 declares the law's provisions to be of public order. Migrant victims, regular or irregular, can therefore file complaints and join criminal proceedings as private prosecutors on the same footing as nationals. Constitution Article 20 also gives foreigners all the civil rights of citizens. The Article 11 wording falls outside the excerpt shown, so it is accepted on the script's match. For implementation, the researcher's account of foreign victims acting as complainants and of a functioning victims' assistance centre is unsourced. I rate 'Usually' on inference, with low confidence.",
+   "relied_on": [
+    "L1"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence on migrant victims' access to criminal proceedings (Defensoría de Víctimas/MPD reports, PROTEX reports, CERD/CMW observations 2019-2023); the Ley 27.372 Art. 11 text and the Code of Criminal Procedure provisions on the querellante.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 2 and 11",
+     "instrument": "Ley 27.372 — Ley de Derechos y Garantías de las Personas Víctimas de Delitos (27.372, 2017)",
+     "quote": "Se considera víctima: a) A la persona ofendida directamente por el delito… y La víctima tiene derecho a recibir gratuitamente el patrocinio jurídico que solicite para ejercer sus derechos, y en su caso para querellar…",
+     "quote_original": "ARTÍCULO 2°- Se considera víctima:\\na) A la persona ofendida directamente por el delito; b) Al cónyuge, conviviente, padres, hijos, hermanos, tutores o guardadores en los delitos cuyo resultado sea … ARTÍCULO 11.- La víctima tiene derecho a recibir gratuitamente el patrocinio jurídico que solicite para ejercer sus derechos, y en su caso para querellar, si por sus circunstancias personales se encontrare imposibilitada de solventarlo.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/275000-279999/276819/norma.htm"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Law on the Rights and Guarantees of Victims of Crime (Ley 27.372 de Derechos y Garantías de las Personas Víctimas de Delitos), Articles 2, 3 and 11. Article 2 defines a victim as \"the person directly offended by the crime\", plus close relatives where the offence caused death or incapacity. The definition makes no distinction by nationality or migration status. Article 3 says the law's purpose is to guarantee victims' rights, including \"access to justice\", \"fair treatment\" and \"representation\". Article 11 gives the victim the right \"to receive free of charge the legal sponsorship requested to exercise their rights, and where applicable to act as private prosecutor (querellar)\" if they cannot afford it. Article 1 declares the law's provisions to be of public order. Migrant victims, regular or irregular, can therefore file complaints and join criminal proceedings as private prosecutors on the same footing as nationals. Constitution Article 20 also gives foreigners all the civil rights of citizens. The Article 11 wording falls outside the excerpt shown, so it is accepted on the script's match. For implementation, the researcher's account of foreign victims acting as complainants and of a functioning victims' assistance centre is unsourced. I rate 'Usually' on inference, with low confidence."
+  },
+  "q45": {
+   "question_id": 45,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 23(m), which creates temporary residence for humanitarian reasons. Its implementing decree, Decree 616/2010 (Decreto 616/2010), Article 23(m), reportedly names among the protected humanitarian situations \"persons who have been victims of trafficking in persons or other forms of slave exploitation and/or victims of illicit smuggling of migrants\". This gives these crime victims a route to lawful residence whatever their status on entry. A script could not find this quote, so the wording is unverified. The Anti-Trafficking Law (Ley 26.364 de Prevención y Sanción de la Trata de Personas), as amended, is also understood to give foreign victims a right to stay in the country and to be documented, but its text is not in the packet. The avenue is limited to victims of trafficking, exploitation and smuggling, not crime victims generally. The Refugee Law's non-refoulement article (Ley 26.165, Article 7) protects refugees and asylum seekers, not crime victims as such. For implementation, the researcher cites US State Department Trafficking in Persons Reports (2022-2024) showing several hundred foreign trafficking victims identified each year, and says those reports describe residency measures. Those reports were not opened, so 'Usually' is a low-confidence inference.",
+   "relied_on": [
+    "L1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "Verified text of Decreto 616/2010 Art. 23(m) and Ley 26.364 (as amended by Ley 26.842) on victims' right to remain and be documented; DNM data on humanitarian residences granted to trafficking victims; the 2022-2023 US TIP Report Argentina narrative and PROTEX reports.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 23 inciso m)",
+     "instrument": "Decreto 616/2010 — Reglamentación Ley 25.871 (616/2010, 2010)",
+     "quote": "Personas que hayan sido víctimas de la trata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico ilícito de migrantes.",
+     "quote_original": "Personas que hayan sido víctimas de la\\ntrata de personas u otras modalidades de explotación esclava y/o víctimas del tráfico\\nilícito de migrantes.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Ley 25.871 de Política Migratoria Argentina), Article 23(m), which creates temporary residence for humanitarian reasons. Its implementing decree, Decree 616/2010 (Decreto 616/2010), Article 23(m), reportedly names among the protected humanitarian situations \"persons who have been victims of trafficking in persons or other forms of slave exploitation and/or victims of illicit smuggling of migrants\". This gives these crime victims a route to lawful residence whatever their status on entry. A script could not find this quote, so the wording is unverified. The Anti-Trafficking Law (Ley 26.364 de Prevención y Sanción de la Trata de Personas), as amended, is also understood to give foreign victims a right to stay in the country and to be documented, but its text is not in the packet. The avenue is limited to victims of trafficking, exploitation and smuggling, not crime victims generally. The Refugee Law's non-refoulement article (Ley 26.165, Article 7) protects refugees and asylum seekers, not crime victims as such. For implementation, the researcher cites US State Department Trafficking in Persons Reports (2022-2024) showing several hundred foreign trafficking victims identified each year, and says those reports describe residency measures. Those reports were not opened, so 'Usually' is a low-confidence inference."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 74,
+  "out_tokens": 8224,
+  "tokens": {
+   "input": 1216,
+   "output": 8224,
+   "cache_read": 21900,
+   "cache_write": 28051
+  },
+  "cost_usd": 0.393
+ },
+ "opened": [],
+ "searches": []
+}

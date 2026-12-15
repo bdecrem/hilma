@@ -1,0 +1,317 @@
+{
+ "name": "chile-dossier-claude-readerA-due_process",
+ "key": "due_process",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  35,
+  37,
+  39,
+  41,
+  43,
+  45
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:11:44.273Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 9 | No criminalización | Artículo 21 | Artículo 141 | Artículo 71 | Artículo 134 | Artículo 13",
+    "ok": true
+   },
+   {
+    "url": "https://latendencia.cl/arrau-pide-cambiar-las-normas-migratorias-tras-26-detenidos-en-tarapaca-que-propone/",
+    "find": "delito | administrativ | 15261 | boletín",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "No criminalización | Debido proceso | Corporaciones de Asistencia Judicial | intérprete | 411 quáter | No se reembarcará | Igualdad de derechos | Fecha Versión",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+    "find": "Versión | Última modificación | Ley 21",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "141 | Corporaci | defensa | publicad | Diario Oficial | Ley N | cinco días",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "fecha_version | Ley 21.655 | LEY 21655 | 21.655 | derogado | Ley 21.7",
+    "ok": true
+   },
+   {
+    "url": "https://www.senado.cl/comunicaciones/noticias/en-condiciones-de-convertirse-en-ley-nuevas-reglas-para-expulsiones",
+    "find": "141 | defensa | Corporaci | reclamación | plazo",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595",
+    "find": "Artículo 108.- | Artículo 109.- | Artículo 111.- | Artículo 291.- | intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 3 | Artículo 6 | sanciones penales",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "igual protección de la ley | arbitrará los medios",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+    "find": "Artículo 108.- | Artículo 109.- | Artículo 111.- | Artículo 291.- | intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+    "find": "ofendido por el delito | asistido de un intérprete | interpuesta por la víctima | idioma castellano | Derechos de la víctima",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595",
+    "find": "ofendido por el delito | asistido de un intérprete | interpuesta por la víctima | idioma castellano",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595&idParte=&idVersion=",
+    "find": "ofendido | intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/cpp/291",
+    "find": "intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/cpp/108",
+    "find": "ofendido",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/cpp/111",
+    "find": "querella",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/cpp/109",
+    "find": "intervenir | querella",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
+    "find": "defensa | Corporación | descargos | Corte",
+    "ok": true
+   },
+   {
+    "url": "https://diarioconstitucional.cl/wp-content/uploads/2024/10/CA-73-2024.pdf",
+    "find": "Corporación de Asistencia Judicial | Migrantes",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/19/buscan-tipificarlo-como-delito-como-se-castiga-actualmente-el-ingreso-clandestino-a-chile.shtml",
+    "find": "no es delito | artículo 9 | 1.094 | administrativ",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 32.- | 3. Ingresen al país o intenten egresar | Artículo 132 bis | clandestin",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "trato especial | podrá entregar una visa | sin más trámite | Artículo 77.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/document/2130540.html",
+    "find": "visa | deport | interpret | foreign victims | identified",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/file/local/2066009/G2248672.pdf",
+    "find": "profiling | access to justice | expulsion | interpret | complaints",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "ley ingreso clandestino delito Chile 2026 publicada Diario Oficial modifica ley 21.325",
+   "ley expulsiones administrativas publicada Diario Oficial noviembre 2026 migración ley N° 21.",
+   "\"Ley 21.325\" modificación expulsión \"Diario Oficial\" diciembre 2026 publica ley",
+   "Código Procesal Penal Chile artículo 291 \"será asistido de un intérprete\" texto",
+   "Defensoría Penal Pública intérpretes imputados extranjeros creole 2024 2025 audiencias sin intérprete",
+   "Corporación de Asistencia Judicial migrantes expulsión defensa reclamación Corte de Apelaciones 2024 2025 informe",
+   "2025 Trafficking in Persons Report Chile victims visas foreign victims temporary residence",
+   "\"2026 Trafficking in Persons Report\" Chile",
+   "CERD observaciones finales Chile perfilamiento racial migrantes acceso a la justicia OR \"Comité de Derechos Humanos\" Chile 2024 2025 migrantes debido proceso expulsión",
+   "INDH informe anual 2024 OR 2025 expulsiones migrantes defensa jurídica Corporación de Asistencia Judicial acceso abogado"
+  ],
+  "cost_usd": 1.4334930000000004,
+  "error": null,
+  "limit": false,
+  "turns": 38,
+  "usage": {
+   "input_tokens": 42,
+   "cache_creation_input_tokens": 92640,
+   "cache_read_input_tokens": 1182359,
+   "output_tokens": 16784,
+   "output_tokens_details": {
+    "thinking_tokens": 3659
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 92640,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 4117,
+     "cache_read_input_tokens": 89255,
+     "cache_creation_input_tokens": 5040,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 5040
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 4.75
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 35,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated Ley 21.325 on LeyChile. Art. 21 ('Debido proceso') says: 'El Estado asegurará a los extranjeros la igual protección de los derechos establecidos en la ley, la Constitución…'. Art. 13 guarantees 'respecto de todo extranjero, la igualdad en el ejercicio de los derechos' and gives foreigners facing arbitrary discrimination 'las acciones que correspondan'. Constitution Art. 19 No. 3, which I also read, secures to all persons 'la igual protección de la ley en el ejercicio de sus derechos', the right to legal defence and free defence for those without means. Neither the enacted reform of 20 Oct 2026 nor the pending criminalisation bill touches these provisions, so the protection answer is Yes. On practice, I read CERD/C/CHL/CO/22-23 directly: para. 22 records reports that migrants are 'regularly subjected to racial profiling by the police'. Migrants of every status use the courts constantly; appeals courts heard and granted Art. 141 reclamaciones in 2024–2026, e.g. Valdivia, Aug 2026, via Diario Constitucional. The coder's 'Usually' therefore stands: the law is applied in the main, with documented discriminatory gaps.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.ecoi.net/en/file/local/2066009/G2248672.pdf",
+     "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/"
+    ]
+   },
+   {
+    "question_id": 37,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 21.325. Art. 141(3) provides: 'Los extranjeros afectados por una medida de expulsión tendrán derecho a la defensa jurídica a través de las Corporaciones de Asistencia Judicial, en igualdad de condiciones que los nacionales'. Art. 21 obliges the State to 'arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica a aquellos extranjeros que no puedan procurárselos'. Art. 134 No. 2 requires a CAJ contact list to be kept in view of detainees. State-funded counsel for expulsion is therefore express, so Yes. Bill 16.836-06 (dispatched by Congress on 20 Oct 2026) changes the Art. 141 appeal deadline in some cases. Per Infomigra and the Cámara, it was not yet published and does not remove the CAJ clause. On practice: the IACHR and UDP/UAH clinics documented absence of defence in the 2021 group expulsions. More recent court reports show CAJ migrant units filing reclamaciones (a Valparaíso CAJ migrant-line case in 2024, a CAJ appeal in Valdivia in 2026). No data on coverage were found, so 'Sometimes' (low confidence) is reasonable.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+     "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302"
+    ]
+   },
+   {
+    "question_id": 39,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Art. 291 of the Código Procesal Penal in its 2026 text on iura.cl, because LeyChile blocked access. It says: 'quienes no pudieren hablar o no lo supieren hacer en el idioma castellano, intervendrán por escrito o por medio de intérpretes. El acusado sordo o que no pudiere entender el idioma castellano será asistido de un intérprete'. I also read Ley 21.325 Art. 134 No. 5 ('Solicitar un intérprete') and Art. 131 (interpreter at reconducción). The Code is silent on cost. Free assistance rests on ACHR 8(2)(a) and ICCPR 14(3)(f), which apply through Constitution Art. 5(2), and on the interpreter service of the state-funded Defensoría Penal Pública. As in the MRD's Peru example, that justifies Yes. Practice evidence is thin and older: the Defensoría supplied a Creole interpreter in 2021, and the Supreme Court annulled a 2021 hearing held without one (both via press). The 2025 TIP report says the Prosecution's victims' unit (URAVIT) did not report using its video-interpretation service in 2024, but that concerns victims, not accused. 'Usually' is plausible, with low-to-medium confidence.",
+    "read": [
+     "https://iura.cl/cpp/291",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.ecoi.net/en/document/2130540.html"
+    ]
+   },
+   {
+    "question_id": 41,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually; Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 Art. 9 in the current text: 'No criminalización. La migración irregular no es constitutiva de delito.' Ley 20.430 Art. 6, as in force since 2024, says: 'No se impondrán a los refugiados sanciones penales ni administrativas con motivo de su ingreso o residencia irregular'. Art. 3 lists 'no sanción por ingreso ilegal'. Art. 132 bis makes clandestine entry trigger an administrative expulsion procedure only. Bill 15261-25, which would criminalise clandestine entry, was approved in general by the Senate in May 2026. BioBioChile (Mar 2026) and La Tendencia (Nov 2026) report it still pending, and I found no publication. So as of 15 Dec 2026, irregular entry is not a crime: Yes. On practice, no prosecutions for entry as such are reported. Enforcement runs through administrative expulsion and reconducción, which SERMIG still sometimes labels as following a PDI 'denuncia por ingreso clandestino' (Valdivia case, 2026). The coder's rating stands.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/19/buscan-tipificarlo-como-delito-como-se-castiga-actualmente-el-ingreso-clandestino-a-chile.shtml",
+     "https://latendencia.cl/arrau-pide-cambiar-las-normas-migratorias-tras-26-detenidos-en-tarapaca-que-propone/",
+     "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/"
+    ]
+   },
+   {
+    "question_id": 43,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the CPP on iura.cl (2026 text). Art. 108: 'se considera víctima al ofendido por el delito'. Art. 109: 'La víctima podrá intervenir en el procedimiento penal… b) Presentar querella'. Art. 111: 'La querella podrá ser interpuesta por la víctima'. None of these sets a nationality or status condition. Constitution Art. 19 No. 3 provides free legal aid for natural-person victims, and Ley 21.325 Arts. 13 and 71 reinforce the right. Protection is Yes for all migrants. On practice, the 2025 TIP report (read on ecoi.net) says 'Foreign victims received the same services and courtroom accommodations… as Chilean victims'. CERD 2022 (read directly, para. 22) documents racial profiling of migrants by police. The evidence covers trafficking victims and migrants generally, but not irregular migrants filing complaints specifically. 'Usually' stands.",
+    "read": [
+     "https://iura.cl/cpp/108",
+     "https://iura.cl/cpp/109",
+     "https://iura.cl/cpp/111",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.ecoi.net/en/document/2130540.html",
+     "https://www.ecoi.net/en/file/local/2066009/G2248672.pdf"
+    ]
+   },
+   {
+    "question_id": 45,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "I read the current Ley 21.325. Art. 71 gives trafficking victims the 'derecho a presentar una solicitud de autorización de una residencia temporal por un período mínimo de doce meses' and bars repatriation where there is grave danger. Art. 13 says the State 'podrá entregar una visa' to victims of trafficking, gender-based or domestic violence, or smuggling; this is discretionary. Art. 77 grants dependant temporary residents who are domestic-violence victims a principal-holder permit 'sin más trámite'. Art. 131 bars reembarco of persons with signs of being victims of trafficking or other crimes. Protection is Yes, limited to these victim groups. Implementation is wrong on newer evidence. The 2025 TIP report (read on ecoi.net) says the government issued 'visas to three trafficking victims in 2024, compared with issuing 18 victims visas in 2023', against 83 foreign victims identified in 2024. The coder's 2023 data (13 visas for 51 victims) is outdated. The prohibition on deporting identified victims is reported as respected, which pulls the rating up a little. I rate 'Rarely; Sometimes'. The evidence covers trafficking victims only; no data were found for the gender-violence or smuggling routes.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.ecoi.net/en/document/2130540.html"
+    ]
+   }
+  ]
+ }
+}

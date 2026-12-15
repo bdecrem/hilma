@@ -1,0 +1,81 @@
+{
+ "name": "code-argentina-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer": "Yes, for all visa types (including irregular migrants)",
+   "implementation": "Usually",
+   "reason": "Article 8 of the Migration Law (Ley de Política Migratoria Argentina, Ley 25.871), as quoted, says access to health and health care \"may not be denied or restricted in any case\" to \"all foreigners who require it\". The original text, in force in 2023, ends \"whatever their migratory status\", so it explicitly covers irregular migrants. Article 6 adds equal access to health \"in the same conditions … as nationals\". The 2025 amendments to Ley 25.871 (Decree 366/2025) came after the cut-off and are ignored. On practice, care was broadly given in 2019–2023, but there were known gaps: hospitals asking for a national ID (DNI), and a provincial push to charge foreigners (Jujuy). That supports Usually, not Effectively Always.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The script did not find the quoted words. I need the InfoLEG text of Ley 25.871, Articles 6 and 8, in the version in force on 31 Dec 2023, to confirm the wording 'cualquiera sea su situación migratoria'. For practice I need 2019–2023 sources: the National Ombudsman (Defensoría del Pueblo), CELS/CAREF, and the UN Committee on Migrant Workers (CMW) and Committee on Economic, Social and Cultural Rights (CESCR) observations on Argentina about irregular migrants being refused care. The Chequeado article was not opened, and it is mostly about 2024–25.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Artículo 8",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law), 25.871, 2003/2004",
+     "quote": "No one may be denied or restricted, in any case, the access to the right to health, social assistance or health care to all foreigners who require it, whatever their migratory situation.",
+     "quote_original": "No podrá negársele o restringírsele en ningún caso, el acceso al derecho a la salud, la asistencia social o atención sanitaria a todos los extranjeros que lo requieran",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "Artículo 6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law), 25.871, 2003/2004",
+     "quote": "The State, in all its jurisdictions, shall ensure equal access for inmigrants and their families to the same conditions of protection, protection and rights enjoyed by nationals, in particular regarding social services, public goods, health, education, justice, work, employment and social security.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    }
+   ],
+   "citation": "Article 8 of the Migration Law (Ley de Política Migratoria Argentina, Ley 25.871), as quoted, says access to health and health care \"may not be denied or restricted in any case\" to \"all foreigners who require it\". The original text, in force in 2023, ends \"whatever their migratory status\", so it explicitly covers irregular migrants. Article 6 adds equal access to health \"in the same conditions … as nationals\". The 2025 amendments to Ley 25.871 (Decree 366/2025) came after the cut-off and are ignored. On practice, care was broadly given in 2019–2023, but there were known gaps: hospitals asking for a national ID (DNI), and a provincial push to charge foreigners (Jujuy). That supports Usually, not Effectively Always."
+  },
+  "q123": {
+   "question_id": 123,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "implementation": "Sometimes",
+   "reason": "Article 6 of Ley 25.871 promises immigrants and their families equal access \"in the same conditions … as nationals\" to \"social services, public goods\" and other services, but it does not name housing. Unlike the health article, it has no 'whatever their migratory status' clause. National housing programmes are set up by separate regulations, and as far as I know they tie eligibility for foreigners to a DNI and residence. That supports the partial option rather than full coverage that includes irregular migrants. The 2022 IOM / Ministry of Social Development study on housing access for migrants in the informal neighbourhoods (barrios populares) of Greater Buenos Aires describes barriers and migrants being left out of programmes, which supports Sometimes.",
+   "relied_on": [
+    "L1",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "I need the verified text of Ley 25.871, Article 6, and its implementing Decree 616/2010, Article 6. I also need the eligibility rules of the national housing programmes in force in 2023 (for example Procrear and Casa Propia) to see what residence status they require of foreigners. For practice I need the IOM/Ministry of Social Development report itself (not opened) and any 2019–2023 Ombudsman or court decisions on whether migrants can get public housing.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Artículo 6",
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (Migration Law), 25.871, 2003/2004",
+     "quote": "The State, in all its jurisdictions, shall ensure equal access for inmigrants and their families to the same conditions of protection, protection and rights enjoyed by nationals, in particular regarding social services, public goods, health, education, justice, work, employment and social security.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    }
+   ],
+   "citation": "Article 6 of Ley 25.871 promises immigrants and their families equal access \"in the same conditions … as nationals\" to \"social services, public goods\" and other services, but it does not name housing. Unlike the health article, it has no 'whatever their migratory status' clause. National housing programmes are set up by separate regulations, and as far as I know they tie eligibility for foreigners to a DNI and residence. That supports the partial option rather than full coverage that includes irregular migrants. The 2022 IOM / Ministry of Social Development study on housing access for migrants in the informal neighbourhoods (barrios populares) of Greater Buenos Aires describes barriers and migrants being left out of programmes, which supports Sometimes."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 25,
+  "out_tokens": 2440,
+  "tokens": {
+   "input": 1204,
+   "output": 2440,
+   "cache_read": 7132,
+   "cache_write": 9577
+  },
+  "cost_usd": 0.1266
+ },
+ "opened": [],
+ "searches": []
+}

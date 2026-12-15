@@ -1,0 +1,262 @@
+{
+ "name": "chile-dossier-ink-readerA-expulsion_a",
+ "key": "expulsion_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  47,
+  49,
+  51,
+  53
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:12:42.225Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 32 | Artículo 33 | Artículo 89 | Artículo 90 | Artículo 128 | Artículo 10 | Artículo 97",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Se revocarán las residencias | Hayan sido condenados | Ningún extranjero titular de protección complementaria | asilado político no podrá",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Se revocarán las residencias | Hayan sido condenados | protección complementaria podrá | asilado político no podrá | Son causales de expulsión",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 88.- | Artículo 89.- | Artículo 90.- | Artículo 91.- | Artículo 10.- | Artículo 129.- | Fecha Versión",
+    "ok": true
+   },
+   {
+    "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+    "find": "Causales de rechazo | Pasajeros Infractores | Hayan sido condenados en Chile por crimen",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Pasajeros Infractores | podrá invocar los beneficios | 4. Realicen declaraciones, ejecuten actos | Ley 21 | fechaVersion",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 2.- | Artículo 3.- | Artículo 4.- | Artículo 5.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 2°.- | Artículo 3°.- | Artículo 4°.- | Artículo 5°.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Pasajeros | 18.287 | fechaVersion=",
+    "ok": true
+   },
+   {
+    "url": "https://www.13.cl/programas/noticias-13/servicios/nueva-ley-antievasion-estas-son-las-sanciones-para-quienes-no",
+    "find": "extranjeros | residencia | migra | Ley N",
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/2026/10/19/nuevas-reglas-para-expulsiones-administrativas-a-pasos-de-ser-ley/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.policinglaw.info/assets/downloads/Human_Rights Committee_Concluding_Observations_on_Chile_(2024).pdf",
+    "find": "refoulement | asylum | expulsion | reconduc",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "no devolución | refugio | reconducciones | ACNUR | Corte Suprema",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "protección internacional | reconducidas | solicitud de refugio | devolución",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.amnesty.org/en/location/americas/south-america/chile/report-chile/",
+    "find": "refugee | asylum | migrant | expul",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+    "find": "no devolución | reconducción | necesidades de protección internacional | formalizar",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+    "find": "tasa de reconocimiento | reconocidos como refugiados | Reconducciones materializadas | CONCLUSIONES",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+    "find": "DÉFICIT EN EL RECONOCIMIENTO Y APLICACIÓN | preadmisibilidad | no se identifican",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 131.- | Artículo 132.- | refugio | 20.430",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "\"Registro de Pasajeros Infractores\" ley 21.325 artículo 88 rechazo residencia ley modifica",
+   "ley evasión transporte público extranjeros Registro de Pasajeros Infractores rechazo permiso de residencia ley 21.325 modificación publicada",
+   "ley antievasión 2026 extranjeros evasores residencia migración \"21.325\" Diario Oficial número de ley",
+   "ley perfecciona expulsiones administrativas publicada Diario Oficial noviembre 2026 ley 21.325",
+   "\"Ley 21.8\" OR \"Ley N° 21.8\" expulsión administrativa migración promulgada 2026 Diario Oficial",
+   "ley \"paga tu pasaje\" evasión modifica ley 21.325 migración extranjeros registro pasajeros infractores residencia",
+   "Chile reconducción frontera norte no devolución solicitantes de refugio informe INDH 2024 2025 Corte Suprema",
+   "Human Rights Committee concluding observations Chile 2024 non-refoulement asylum reconducción pushbacks",
+   "Amnistía Internacional Chile 2025 informe solicitantes de asilo frontera no devolución expulsiones venezolanos acceso al procedimiento de refugio"
+  ],
+  "cost_usd": 1.4505173999999996,
+  "error": null,
+  "limit": false,
+  "turns": 32,
+  "usage": {
+   "input_tokens": 46,
+   "cache_creation_input_tokens": 99127,
+   "cache_read_input_tokens": 1231287,
+   "output_tokens": 15142,
+   "output_tokens_details": {
+    "thinking_tokens": 5766
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 99127,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 5130,
+     "cache_read_input_tokens": 94182,
+     "cache_creation_input_tokens": 6668,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 6668
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 3.14
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 47,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current consolidated Ley 21.325 on LeyChile (obtxml export) and compared it with the April 2021 text the coder used (OIG-CEPAL PDF). Criminal convictions do cost residence. Art. 89 No. 1 makes revocation mandatory ('Se revocarán las residencias o permanencias de quienes ... Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32'). Art. 32 No. 6 covers anyone 'condenados en Chile por crimen o simple delito, cuya pena no esté prescrita, o no haya sido efectivamente cumplida', meaning any felony or lesser crime with an unserved sentence, not only serious ones.\n\nNon-criminal, administrative offences can also end status. Under Art. 90 No. 4 permits may be revoked for those who 'No paguen las multas por infracciones graves impuestas por el Servicio' (unpaid fines for serious migration infractions). Art. 88 makes rejection of residence applications mandatory for persons 'sancionados reiteradamente por no haber cumplido sus obligaciones tributarias o previsionales' (No. 5, repeated tax or social-security sanctions). It does the same for those who 'Se encuentren en el Registro de Pasajeros Infractores de la ley N° 18.287' (No. 6, the public-transport fare-evasion register). No. 6 is not in the 2021 text; press reports link it to the 2026 anti-evasion reform.\n\nA rejected application or revoked permit leads to an order to leave (Art. 91), and failing to comply is a ground for expelling residents (Art. 128 No. 3). Under the MRD's own coding (Peru was coded 'any' because environmental infringements can cost status), Chile's answer is 'any conviction'. The coder's answer rested on the outdated 2021 text and overlooked Arts. 88 and 90.\n\nThe expulsion reform passed by Congress in October 2026 (boletín 16.836) was still under Constitutional Court review on 4 December 2026, so it is not in force and does not change this. Because the answer is the lowest option, implementation is 'Does Not Apply'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.13.cl/programas/noticias-13/servicios/nueva-ley-antievasion-estas-son-las-sanciones-para-quienes-no",
+     "https://www.camara.cl/cms/2026/10/19/nuevas-reglas-para-expulsiones-administrativas-a-pasos-de-ser-ley/",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/"
+    ]
+   },
+   {
+    "question_id": 49,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 20.430 on LeyChile (version of 20 February 2024; Art. 4 is unchanged since 2010). Art. 4 bars 'la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera' of an asylum seeker or refugee. The bar 'comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde ... existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes'. Art. 3 keeps 'no devolución, incluida la prohibición de rechazo en frontera'. This is an express statutory ban, so the answer is 'Yes'. It covers asylum seekers and refugees only. Ley 21.325 Art. 10 (complementary protection) is tied to persecution grounds rather than torture, and Art. 131 bars immediate border returns only for apparent victims of trafficking or crimes endangering life, 'teniendo siempre en cuenta' Ley 20.430.\n\nPractice evidence concerns asylum seekers and people at the border. The SJM 2023 monitoring report finds low recognition rates and problems with access to the asylum procedure through an informal 'admisibilidad' interview. It also says there is 'no evidencia del grado de cumplimiento' (no evidence of how far) the safeguard is respected in immediate border returns. The UDP 2025 human-rights report counts 13,733 immediate border returns in Arica and Tarapacá from February 2022 to February 2025. A February 2026 Supreme Court ruling, which I read only through a commentary, struck down SERMIG's declaration that an asylum claim was abandoned. Courts correct breaches, but screening gaps are systematic. I found no documented return to torture, which supports 'Sometimes'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf",
+     "https://www.amnesty.org/en/location/americas/south-america/chile/report-chile/"
+    ]
+   },
+   {
+    "question_id": 51,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current texts. Ley 20.430 Art. 2 No. 1 (amended 2024) defines a refugee by 'fundados temores de ser perseguidos por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas'. Art. 4 bars expulsion or any return, including at the border, of an asylum seeker or refugee 'al país donde su vida o libertad personal peligren'. Art. 3 keeps the ban on rejection at the border.\n\nLey 21.325 (current LeyChile text) adds two provisions. Art. 97 says 'Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas'. Art. 10 says no holder of complementary protection may be 'expulsado o devuelto' where life, physical integrity or liberty is at risk 'en razón de su raza o etnia, nacionalidad, religión o creencia, condición social, ideología u opinión política, orientación sexual o identidad de género'. It excludes persons convicted of any felony or lesser crime ('crimen o simple delito'). The answer is 'Yes' for asylum seekers, refugees, political asylees and complementary-protection holders.\n\nPractice evidence covers asylum seekers and people at the border: the SJM 2023 report, the UDP 2025 report (13,733 immediate returns in the north from 2022 to 2025) and the February 2026 Supreme Court ruling on the abandoned asylum claim, read through a commentary. It shows recurring barriers to access and immediate returns without protection screening, often corrected by the courts. 'Sometimes' stands.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf"
+    ]
+   },
+   {
+    "question_id": 53,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 20.430. Art. 4 bars any return 'al país donde su vida o libertad personal peligren'. It extends to return to any country 'donde estuviere en peligro la seguridad de la persona'. In assessing the risk it requires account to be taken of 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos'. Art. 2 No. 2 protects those whose 'vida, seguridad o libertad han sido amenazadas por la violencia generalizada, ... la violación masiva de los derechos humanos'. This is an express statutory ban tied to risks to life and security, so the answer is 'Yes' for asylum seekers and refugees.\n\nThe coder overstates Ley 21.325 Art. 10. It protects complementary-protection holders against risks to life, integrity or liberty only 'en razón de' listed persecution grounds, and it excludes anyone convicted of any felony or lesser crime ('crimen o simple delito'). It is not a general bar on return to deprivations of the right to life. The 'Yes' rests on Ley 20.430.\n\nThe practice evidence is the same as for q49 and q51 and concerns asylum seekers and people at the border: SJM 2023, UDP 2025 and the Supreme Court ruling of February 2026. It shows weak identification of protection needs in immediate border returns and asylum procedures, with courts correcting some breaches. 'Sometimes' stands.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+     "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf"
+    ]
+   }
+  ]
+ }
+}

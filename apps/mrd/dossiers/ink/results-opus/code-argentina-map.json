@@ -1,0 +1,510 @@
+{
+ "name": "code-argentina-map",
+ "output": {
+  "overview": "Argentina's migration framework rests on the 1853/1994 Constitution and the Migration Law (Ley de Migraciones Nº 25.871, 2004). Article 20 of the Constitution gives foreigners 'all the civil rights of the citizen'. Article 14 gives every 'inhabitant' rights including work, association, worship, petition and expression. Under Article 75(22), human-rights treaties rank above statutes, and eleven named instruments (later fourteen) have constitutional rank. Law 25.871, implemented by Decree 616/2010, declares migration 'an essential and inalienable right of the person' (art. 4). It grants health care, social assistance and education 'whatever their migratory status' (arts. 7–8), guarantees family reunification (art. 10) and equal access to public services (art. 6). It also requires judicial review of expulsions, judicial orders for detention ('retención', arts. 61, 70–72) and free legal aid with interpreters (art. 86). Asylum falls under the Refugee Law (Ley 26.165, 2006), which sets out non-refoulement, including no rejection at the border, and covers applicants as well as recognised refugees (arts. 2, 7, 32). Statelessness falls under Ley 27.512 (2019), trafficking under Ley 26.364 as amended by Ley 26.842, and nationality under Ley 346 (naturalisation after two years, Const. art. 20). Permits are permanent, temporary, transitory or 'precarious' (provisional) residence. Under the MERCOSUR nationality criterion (art. 23(l); Leyes 25.902/25.903), nationals of MERCOSUR and associated states can get residence by nationality alone. That is why regularisation is relatively easy for the bulk of the migrant population. The 2022 census counted about 1.9 million foreign-born people (around 4%), mostly from Paraguay, Bolivia, Venezuela, Peru and Chile, with large Venezuelan arrivals since 2017. The main reform was DNU 70/2017, which created a fast-track expulsion procedure and widened the grounds for refusing entry and expelling people. Courts challenged it (the CELS amparo), and DNU 138/2021 repealed it, restoring the 2004 text. So on 31 December 2023 the original text of Law 25.871 was in force. InfoLEG's 'texto actualizado' of Law 25.871 now shows changes from DNU 366/2025 (29 May 2025) to arts. 6, 7, 8, 20, 22 and others. Those post-date the cut-off and must be ignored; use the 'texto original' (norma.htm). Ley 26.206 art. 143 and the Labour Contract Law (amended by Ley 27.802, 2026) have the same problem. What is distinctive is a rights-based, regionally integrated statute that grants social rights regardless of status and puts migration detention and expulsion under judicial control. Political rights stay limited to citizens nationally, while some provinces allow foreigners to vote locally (Law 25.871 art. 11 refers to provincial law).",
+  "instruments": [
+   {
+    "name_official": "Constitución de la Nación Argentina",
+    "name_en": "Constitution of the Argentine Nation (as reformed 1994)",
+    "number": null,
+    "year": 1994,
+    "kind": "constitution",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+    "covers": "Art. 14 (work, petition, entry/stay/exit, press, association, worship, teach/learn for all inhabitants); 14 bis (labour, free unions, strike); 16 (equality); 18 (due process, no torture, prisons); 19; 20 (foreigners' civil rights, naturalisation after 2 years, no compulsory citizenship); 25 (immigration); 75(22) (treaty hierarchy, constitutional-rank HR treaties); 75(23) (positive measures)"
+   },
+   {
+    "name_official": "Ley de Migraciones Nº 25.871 (texto original, vigente al 31/12/2023 tras la derogación del DNU 70/2017 por DNU 138/2021)",
+    "name_en": "Migration Law No. 25.871",
+    "number": "25.871",
+    "year": 2004,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+    "covers": "Core statute for almost all categories: right to migrate (4); equal treatment (5–6); education regardless of status (7); health/social assistance regardless of status (8); information (9); family reunification (10); local participation (11); treaty compliance (12); discrimination definition (13); integration (14); labour rights of irregular workers (16); regularisation (17); permit categories (20–28, incl. MERCOSUR criterion 23 l); impediments (29); expulsion with judicial review (61–69); detention/retention by judicial order, release (70–72); appeals (74–90); free legal aid and interpreter (86). Do NOT use texact.htm (contains DNU 366/2025 changes, 2025)."
+   },
+   {
+    "name_official": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871",
+    "name_en": "Implementing Regulation of the Migration Law",
+    "number": "616/2010",
+    "year": 2010,
+    "kind": "regulation",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+    "covers": "Human-rights duty of DNM and auxiliary migration police (6); education access for irregular migrants (7); health access with home-country ID (8); precarious residence (69); retention limited to judicial order, 15-day terms and reporting (70); documents, due process, expulsion procedure details"
+   },
+   {
+    "name_official": "Decreto de Necesidad y Urgencia Nº 70/2017 (modificación de la Ley 25.871) y Decreto Nº 138/2021 (deroga el DNU 70/2017)",
+    "name_en": "Emergency Decree 70/2017 amending the Migration Law, repealed by Decree 138/2021",
+    "number": "70/2017; 138/2021",
+    "year": 2021,
+    "kind": "decree",
+    "url": null,
+    "covers": "History of reform: summary expulsion procedure and expanded criminal-record grounds (2017–2021); repealed March 2021, restoring the original text. Listed in InfoLEG 'normas que modifican' for Ley 25.871 (verVinculos id=92016); texts not read"
+   },
+   {
+    "name_official": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165",
+    "name_en": "General Law on Recognition and Protection of Refugees",
+    "number": "26.165",
+    "year": 2006,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+    "covers": "Asylum/non-refoulement incl. no rejection at border and no penalty for illegal entry, applied to applicants (2, 7); expulsion of refugees only exceptionally (8); family unity/derivative status (5); CONARE (18 ff.); provisional residence certificate for applicants (31 d); due process, free interpreter, defender (32); refugee identity documents"
+   },
+   {
+    "name_official": "Ley General de Reconocimiento y Protección de las Personas Apátridas Nº 27.512",
+    "name_en": "General Law on Recognition and Protection of Stateless Persons",
+    "number": "27.512",
+    "year": 2019,
+    "kind": "statute",
+    "url": null,
+    "covers": "Statelessness determination, protection, facilitated naturalisation (nationality; legal personhood/documents). Existence confirmed in InfoLEG search (B.O. 28-08-2019); consolidated text not read"
+   },
+   {
+    "name_official": "Ley Nº 346 de Ciudadanía (y Decreto reglamentario Nº 3213/1984)",
+    "name_en": "Citizenship Law No. 346 and its regulation",
+    "number": "346",
+    "year": 1869,
+    "kind": "statute",
+    "url": null,
+    "covers": "Nationality: ius soli, nationality by option, naturalisation after 2 years' residence (with Const. art. 20). Confirmed in InfoLEG search ('Ciudadanía – establece el régimen'); text not read; check amendments (Ley 16.569, Ley 24.533, Ley 16.801 etc.)"
+   },
+   {
+    "name_official": "Ley de Prevención y Sanción de la Trata de Personas y Asistencia a sus Víctimas Nº 26.364 (modificada por Ley Nº 26.842)",
+    "name_en": "Law on Prevention and Punishment of Trafficking in Persons and Assistance to Victims",
+    "number": "26.364",
+    "year": 2008,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+    "covers": "Vulnerable migrants/victims of crime: non-punishment of victims and no migration sanctions for infractions linked to trafficking (5); victims' rights to information in own language, free medical and psychological care, shelter, free legal aid, protection, voluntary return or stay (6)"
+   },
+   {
+    "name_official": "Ley de Derechos y Garantías de las Personas Víctimas de Delitos Nº 27.372",
+    "name_en": "Law on the Rights and Guarantees of Victims of Crime",
+    "number": "27.372",
+    "year": 2017,
+    "kind": "statute",
+    "url": null,
+    "covers": "Victims of crime: general victims' rights regardless of nationality (information, assistance, participation). Text not read in this pass"
+   },
+   {
+    "name_official": "Ley de Actos Discriminatorios Nº 23.592",
+    "name_en": "Anti-Discrimination Law",
+    "number": "23.592",
+    "year": 1988,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/texact.htm",
+    "covers": "Equal protection: civil remedy (annulment plus moral and material damages) for discrimination 'by reason of race, religion, nationality…' (1); aggravated penalties for hate crimes by nationality (2); propaganda/incitement offence (3)"
+   },
+   {
+    "name_official": "Ley de Contrato de Trabajo Nº 20.744 (t.o. 1976)",
+    "name_en": "Employment Contract Law",
+    "number": "20.744",
+    "year": 1974,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+    "covers": "Labour: prohibition of discrimination between workers 'by reason of … nationality' (17); prohibited/illicit work (38–40 ff.). Caution: texact includes 2026 changes by Ley 27.802, so use the pre-2024 version"
+   },
+   {
+    "name_official": "Ley de Educación Nacional Nº 26.206",
+    "name_en": "National Education Law",
+    "number": "26.206",
+    "year": 2006,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/123542/texact.htm",
+    "covers": "Education: art. 143 guarantees migrants without a national ID (DNI) access to education using home-country documents. The current wording (2025, DNU 366/2025) limits this to initial, primary and secondary levels. The wording in force in 2023 covered 'all levels' and must be taken from the original text (norma.htm)"
+   },
+   {
+    "name_official": "Ley de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes Nº 26.061",
+    "name_en": "Law on Comprehensive Protection of the Rights of Children and Adolescents",
+    "number": "26.061",
+    "year": 2005,
+    "kind": "statute",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110778/norma.htm",
+    "covers": "Vulnerable migrants (children): right to identity incl. nationality and to family life (11); birth registration, with the state obliged to obtain ID where parents lack documents (12); integrity (9); privacy (10); non-discrimination"
+   },
+   {
+    "name_official": "Ley Nº 26.202, aprobatoria de la Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios y de sus Familiares",
+    "name_en": "Law approving the International Convention on Migrant Workers (ICRMW)",
+    "number": "26.202",
+    "year": 2006,
+    "kind": "treaty",
+    "url": null,
+    "covers": "Treaty with supra-legal rank; directly applicable; reinforced by Law 25.871 art. 12. Text not read"
+   },
+   {
+    "name_official": "Leyes Nº 25.902 y 25.903, aprobatorias de los Acuerdos sobre Residencia para Nacionales de los Estados Partes del MERCOSUR, Bolivia y Chile",
+    "name_en": "Laws approving the MERCOSUR Residence Agreements",
+    "number": "25.902; 25.903",
+    "year": 2004,
+    "kind": "treaty",
+    "url": null,
+    "covers": "Legal status/permits: residence by nationality for MERCOSUR/associated-state nationals, with equal civil, social and labour rights and family reunification. Listed in InfoLEG 'normas que modifican' for Ley 25.871; text not read"
+   },
+   {
+    "name_official": "Ley de Protección Integral para Prevenir, Sancionar y Erradicar la Violencia contra las Mujeres Nº 26.485",
+    "name_en": "Law on Comprehensive Protection of Women against Violence",
+    "number": "26.485",
+    "year": 2009,
+    "kind": "statute",
+    "url": null,
+    "covers": "Vulnerable migrants (women), victims of crime; applies to all women. Text not read"
+   },
+   {
+    "name_official": "Ley de Asociaciones Sindicales Nº 23.551",
+    "name_en": "Trade Union Associations Law",
+    "number": "23.551",
+    "year": 1988,
+    "kind": "statute",
+    "url": null,
+    "covers": "Assembly/association: union membership for workers (no nationality bar to membership). Text not read"
+   },
+   {
+    "name_official": "Código Electoral Nacional (Ley Nº 19.945)",
+    "name_en": "National Electoral Code",
+    "number": "19.945",
+    "year": 1972,
+    "kind": "statute",
+    "url": null,
+    "covers": "Political participation: national suffrage reserved to citizens (native, by option, naturalised). Foreigners' local voting depends on provincial and municipal law (e.g. Buenos Aires Province Ley 11.700; CABA). Text not read"
+   },
+   {
+    "name_official": "CSJN, 'Reyes Aguilera, Daniela c/ Estado Nacional' (Fallos 330:3853, 2007)",
+    "name_en": "Supreme Court, Reyes Aguilera (residence requirement for disability pension)",
+    "number": "Fallos 330:3853",
+    "year": 2007,
+    "kind": "court_decision",
+    "url": null,
+    "covers": "Equal protection/social security: 20-year residence requirement for a foreign disabled child's non-contributory pension held unconstitutional. Decision not read; verify on sj.csjn.gov.ar"
+   },
+   {
+    "name_official": "CSJN, 'Apaza León, Pedro Roberto c/ EN-DNM s/ recurso directo' (Fallos 341:500, 2018)",
+    "name_en": "Supreme Court, Apaza León (expulsion and criminal records)",
+    "number": "Fallos 341:500",
+    "year": 2018,
+    "kind": "court_decision",
+    "url": null,
+    "covers": "Expulsion: interpretation of Law 25.871 art. 29(c) impediments (penalty threshold) and family-unity waiver. Decision not read; verify"
+   },
+   {
+    "name_official": "CSJN, 'Ekmekdjian, Miguel Ángel c/ Sofovich, Gerardo' (Fallos 315:1492, 1992)",
+    "name_en": "Supreme Court, Ekmekdjian v. Sofovich (direct applicability of treaties)",
+    "number": "Fallos 315:1492",
+    "year": 1992,
+    "kind": "court_decision",
+    "url": null,
+    "covers": "Treaty domestic effect: ratified treaties prevail over statutes and operative clauses are self-executing (basis of monist reading, later codified in art. 75(22)). Not read"
+   }
+  ],
+  "treaties": [
+   {
+    "name": "International Covenant on Civil and Political Rights (and First Optional Protocol)",
+    "status": "ratified",
+    "year": 1986,
+    "domestic_effect": "Constitutional rank (Const. art. 75(22)); directly applicable"
+   },
+   {
+    "name": "Second Optional Protocol to the ICCPR (death penalty)",
+    "status": "ratified",
+    "year": 2008,
+    "domestic_effect": "Supra-legal (above statutes), directly applicable"
+   },
+   {
+    "name": "International Covenant on Economic, Social and Cultural Rights",
+    "status": "ratified",
+    "year": 1986,
+    "domestic_effect": "Constitutional rank (art. 75(22)); directly applicable"
+   },
+   {
+    "name": "Optional Protocol to the ICESCR",
+    "status": "ratified",
+    "year": 2011,
+    "domestic_effect": "Supra-legal, directly applicable"
+   },
+   {
+    "name": "International Convention on the Elimination of All Forms of Racial Discrimination",
+    "status": "ratified",
+    "year": 1968,
+    "domestic_effect": "Constitutional rank (art. 75(22)); directly applicable"
+   },
+   {
+    "name": "Convention on the Elimination of All Forms of Discrimination against Women",
+    "status": "ratified",
+    "year": 1985,
+    "domestic_effect": "Constitutional rank (art. 75(22)); Optional Protocol ratified 2007 (supra-legal)"
+   },
+   {
+    "name": "Convention against Torture",
+    "status": "ratified",
+    "year": 1986,
+    "domestic_effect": "Constitutional rank (art. 75(22)); directly applicable"
+   },
+   {
+    "name": "Optional Protocol to the Convention against Torture",
+    "status": "ratified",
+    "year": 2004,
+    "domestic_effect": "Supra-legal; implemented by Ley 26.827 (national preventive mechanism)"
+   },
+   {
+    "name": "Convention on the Rights of the Child",
+    "status": "ratified",
+    "year": 1990,
+    "domestic_effect": "Constitutional rank (art. 75(22)); implemented by Ley 26.061"
+   },
+   {
+    "name": "International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families",
+    "status": "ratified",
+    "year": 2007,
+    "domestic_effect": "Supra-legal, directly applicable (approved by Ley 26.202); Law 25.871 art. 12 commits the state to comply"
+   },
+   {
+    "name": "Convention on the Rights of Persons with Disabilities",
+    "status": "ratified",
+    "year": 2008,
+    "domestic_effect": "Constitutional rank granted by Ley 27.044 (2014)"
+   },
+   {
+    "name": "International Convention for the Protection of All Persons from Enforced Disappearance",
+    "status": "ratified",
+    "year": 2007,
+    "domestic_effect": "Supra-legal, directly applicable"
+   },
+   {
+    "name": "1951 Convention relating to the Status of Refugees",
+    "status": "acceded",
+    "year": 1961,
+    "domestic_effect": "Supra-legal; incorporated by reference in Ley 26.165 art. 1"
+   },
+   {
+    "name": "1967 Protocol relating to the Status of Refugees",
+    "status": "acceded",
+    "year": 1967,
+    "domestic_effect": "Supra-legal; incorporated by Ley 26.165 art. 1"
+   },
+   {
+    "name": "1954 Convention relating to the Status of Stateless Persons",
+    "status": "acceded",
+    "year": 1972,
+    "domestic_effect": "Supra-legal; implemented by Ley 27.512"
+   },
+   {
+    "name": "1961 Convention on the Reduction of Statelessness",
+    "status": "acceded",
+    "year": 2014,
+    "domestic_effect": "Supra-legal; implemented by Ley 27.512"
+   },
+   {
+    "name": "American Convention on Human Rights",
+    "status": "ratified",
+    "year": 1984,
+    "domestic_effect": "Constitutional rank (art. 75(22)); Inter-American Court case law guides interpretation (CSJN Giroldi 1995)"
+   },
+   {
+    "name": "Inter-American Convention on the Prevention, Punishment and Eradication of Violence against Women (Belém do Pará)",
+    "status": "ratified",
+    "year": 1996,
+    "domestic_effect": "Supra-legal; implemented by Ley 26.485"
+   },
+   {
+    "name": "Protocol to Prevent, Suppress and Punish Trafficking in Persons (Palermo)",
+    "status": "ratified",
+    "year": 2002,
+    "domestic_effect": "Supra-legal; implemented by Ley 26.364/26.842"
+   },
+   {
+    "name": "Protocol against the Smuggling of Migrants by Land, Sea and Air",
+    "status": "ratified",
+    "year": 2002,
+    "domestic_effect": "Supra-legal; smuggling offences in Law 25.871 arts. 116–121"
+   },
+   {
+    "name": "MERCOSUR Residence Agreement (Nationals of States Parties, Bolivia and Chile)",
+    "status": "ratified",
+    "year": 2004,
+    "domestic_effect": "Approved by Leyes 25.902/25.903; integration treaty; applied through Law 25.871 art. 23(l) and art. 28"
+   },
+   {
+    "name": "ILO Migration for Employment Convention (Revised), 1949 (No. 97)",
+    "status": "not party",
+    "year": null,
+    "domestic_effect": "Not applicable"
+   },
+   {
+    "name": "ILO Migrant Workers (Supplementary Provisions) Convention, 1975 (No. 143)",
+    "status": "not party",
+    "year": null,
+    "domestic_effect": "Not applicable"
+   },
+   {
+    "name": "ILO Domestic Workers Convention (No. 189)",
+    "status": "ratified",
+    "year": 2014,
+    "domestic_effect": "Supra-legal; domestic regime Ley 26.844"
+   },
+   {
+    "name": "ILO Conventions Nos. 87 and 98 (freedom of association, collective bargaining)",
+    "status": "ratified",
+    "year": 1960,
+    "domestic_effect": "Supra-legal (C98 ratified 1956, C87 1960); directly applicable per CSJN ATE (2008)"
+   },
+   {
+    "name": "ILO Discrimination (Employment and Occupation) Convention (No. 111)",
+    "status": "ratified",
+    "year": 1968,
+    "domestic_effect": "Supra-legal"
+   }
+  ],
+  "portals": [
+   {
+    "name": "InfoLEG (Ministerio de Justicia)",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/",
+    "how": "Search by type and number at buscarNormas.do?tipoNorma=1&numero=N. Each record links 'texto original' (anexos/.../ID/norma.htm), 'texto actualizado' (texact.htm) and the list of amending norms (verVinculos.do?modo=2&id=ID). For 31/12/2023, check amendment dates."
+   },
+   {
+    "name": "SAIJ – Sistema Argentino de Información Jurídica",
+    "url": "https://www.saij.gob.ar",
+    "how": "Search the legislation tab by law number for an updated text with amendment notes; the case-law tab holds CSJN and federal court summaries and full texts"
+   },
+   {
+    "name": "Boletín Oficial de la República Argentina",
+    "url": "https://www.boletinoficial.gob.ar",
+    "how": "Search the first section by date or norm number for the official published text of laws, DNUs (e.g. 70/2017, 138/2021) and DNM dispositions; not consolidated"
+   },
+   {
+    "name": "Corte Suprema de Justicia de la Nación – Secretaría de Jurisprudencia",
+    "url": "https://sj.csjn.gov.ar",
+    "how": "Search by party name or Fallos volume:page to get the full text of rulings (e.g. Reyes Aguilera, Fallos 330:3853)"
+   },
+   {
+    "name": "Dirección Nacional de Migraciones",
+    "url": "https://www.argentina.gob.ar/interior/migraciones",
+    "how": "Normativa section lists Law 25.871, Decree 616/2010 and DNM dispositions (regularisation programmes, humanitarian visas), linking to InfoLEG/Boletín Oficial"
+   },
+   {
+    "name": "Argentina.gob.ar – Buscador de normativa",
+    "url": "https://www.argentina.gob.ar/normativa",
+    "how": "Updated texts of laws and decrees, mirroring InfoLEG; search by type and number via the web form"
+   }
+  ]
+ },
+ "meta": {
+  "turns": 32,
+  "calls": 30,
+  "searches": 7,
+  "reads": 23,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 322,
+  "out_tokens": 21817,
+  "tokens": {
+   "input": 1215,
+   "output": 21817,
+   "cache_read": 521262,
+   "cache_write": 63496
+  },
+  "cost_usd": 1.0485
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "find": "ARTICULO 4 | ARTICULO 6 | ARTICULO 8 | ARTICULO 70 | Decreto | 366/2025"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 14 | Artículo 20 | Artículo 25 | inciso 22 | jerarquía superior"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 6 | ARTICULO 8 | ARTICULO 17 | ARTICULO 70 | ARTICULO 86"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "22. Aprobar o desechar tratados | jerarquía superior a las leyes"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 7 | ARTICULO 8 | ARTICULO 86"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/123565/norma.htm",
+   "find": "ARTICULO 2 | ARTICULO 7 | ARTICULO 40"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 2 | ARTICULO 7 | ARTICULO 40 | ARTICULO 51"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/buscar?tipo=Ley&numero=27512",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/buscar?tipo=Ley&numero=346",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=27512",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/140000-144999/140100/texact.htm",
+   "find": "ARTICULO 5 | ARTICULO 6 | víctimas"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48064/texact.htm",
+   "find": "Art. 1 | Art. 2 | naturaliz"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/texact.htm",
+   "find": "ARTICULO 1 | nacionalidad"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=346",
+   "find": "verNorma | id= | CIUDADANIA"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/123542/texact.htm",
+   "find": "ARTICULO 143 | migrantes"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=2&id=92016",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+   "find": "ARTICULO 17 | ARTICULO 40"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=2&id=92016",
+   "find": "70/2017 | 138/2021 | 366/2025 | 616/2010 | 26202"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+   "find": "Art. 17. | Art. 40. | Art. 42."
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 10. | ARTICULO 13. | ARTICULO 70. | ARTICULO 86. | ARTICULO 29."
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110778/norma.htm",
+   "find": "ARTICULO 13 | nacionalidad | DNI"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "asistencia jurídica gratuita | intérprete | ARTICULO 72"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "intérprete | asistencia jurídica | documento de identidad | ARTICULO 40"
+  }
+ ],
+ "searches": [
+  "infoleg Ley 26.165 Ley General de Reconocimiento y Protección al Refugiado norma.htm",
+  "infoleg Ley 27.512 apátridas texact",
+  "Ley 27.512 Ley General de Reconocimiento y Protección de las Personas Apátridas infoleg",
+  "\"27512\" apátridas infoleg anexos",
+  "Ley 346 ciudadanía infoleg anexos texact",
+  "Ley 27512 apatridas Argentina texto",
+  "ley 346 ciudadanía naturalización argentina infoleg"
+ ]
+}

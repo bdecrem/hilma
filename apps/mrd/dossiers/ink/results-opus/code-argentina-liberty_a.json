@@ -1,0 +1,213 @@
+{
+ "name": "code-argentina-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right through the Vienna Convention on Consular Relations of 1963, approved by Law No. 17.081 (Ley Nº 17.081, published 12 January 1967). Treaties approved by Congress rank above statutes (Constitution, art. 75(22)) and are directly applicable. Article 36 of the Convention obliges the receiving State to allow consular officials and their detained nationals to communicate freely, and to inform detainees of that right without delay. Law No. 25.871 on Migration (Ley de Migraciones Nº 25.871), art. 12, binds the State to comply with 'everything established in the international conventions… that establish rights and obligations of migrants' that Argentina has ratified. National statute law also provides for consular communication in custody. The Law on the Execution of Custodial Sentences (Ley de Ejecución de la Pena Privativa de la Libertad Nº 24.660), art. 159, provides that 'inmates of foreign nationality shall enjoy facilities to communicate with their accredited diplomatic and consular representatives'. Nationals of states with no representation in Argentina, refugees and stateless persons have the same possibility of addressing the diplomatic representative of the state looking after their interests, or any national or international authority whose task is to protect them. Art. 160 adds that prison rules on visits and correspondence may not undermine art. 159. The treaty obligation covers every foreign national who is arrested or detained, including migrants held under a judicial 'retention' order for expulsion (Law 25.871, art. 70). Law 24.660 specifically covers persons in the penitentiary system. Neither Law 25.871 nor Decree 616/2010 sets out a separate procedure for consular notification of migrants held in immigration retention.",
+   "sources": [
+    {
+     "instrument": "Ley Nº 17.081 (Law No. 17.081 approving the Vienna Convention on Consular Relations of 1963)",
+     "article": "Art. 1 (approval of the Convention; Convention art. 36)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=17081",
+     "quote": "The Vienna Convention of 1963 on Consular Relations, signed by the Argentine Republic on 24 April..., is approved",
+     "quote_original": "APRUEBASE LA CONVENCION DE VIENA DE 1963 SOBRE RELACIONES CONSULARES"
+    },
+    {
+     "instrument": "Ley de Ejecución de la Pena Privativa de la Libertad Nº 24.660 (Law No. 24.660 on the Execution of Custodial Sentences)",
+     "article": "Art. 159",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/37872/texact.htm",
+     "quote": "Inmates of foreign nationality shall enjoy facilities to communicate with their accredited diplomatic and consular representatives.",
+     "quote_original": "Los internos de nacionalidad extranjera, gozarán de facilidades para comunicarse con sus representantes diplomáticos y consulares acreditados."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 12",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall comply with everything established in the international conventions and all others that establish rights and obligations of migrants, which have been duly ratified.",
+     "quote_original": "El Estado cumplimentará todo lo establecido en las convenciones internacionales y todas otras que establezcan derechos y obligaciones de los migrantes, que hubiesen sido debidamente ratificadas."
+    }
+   ],
+   "international": "Vienna Convention on Consular Relations (approved by Law 17.081; supra-legal and directly applicable under Const. art. 75(22)). ICRMW art. 16(7) (approved by Law 26.202) also requires consular notification and communication for detained migrant workers.",
+   "implementation": "Usually",
+   "evidence": "I found no documented systematic denial of consular communication in Argentina for 2019–2023. The Global Detention Project's Argentina profile (2020) and its later updates describe immigration detention as rarely used, subject to judicial control and monitored by the prison ombudsman (Procuración Penitenciaria de la Nación), the public defender's office and the national torture-prevention mechanism. They report no pattern of foreigners being cut off from their consulates. Repeated searches for treaty-body or ombudsman findings that address consular access specifically returned nothing. The rating therefore rests on the absence of reported breaches in general detention monitoring, not on positive evidence, and it covers foreign detainees in general (prisoners and people in immigration retention).",
+   "evidence_sources": [
+    {
+     "title": "Global Detention Project, Argentina Immigration Detention Profile (country page, profile last updated April 2020)",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020
+    }
+   ],
+   "confidence": "low",
+   "notes": "The protection answer relies on a directly applicable treaty (VCCR via Law 17.081) plus a statute (Law 24.660 art. 159). For Law 17.081 I read only the InfoLEG record of the approving law, not the treaty text on InfoLEG; VCCR art. 36 is cited from its standard content. No practice source dealing specifically with consular access was found (web search failed repeatedly), so the implementation rating is inferred."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "No",
+   "citation": "No protection of this right in Argentina. Law No. 25.871 on Migration (Ley de Migraciones Nº 25.871), original text in force on 31 December 2023 after DNU 138/2021 repealed DNU 70/2017, lets the Ministry of the Interior or the National Migration Directorate (DNM) ask a court to order the 'retention' of a 'foreigner' in order to carry out an expulsion (art. 70). Exceptionally, it may do so even before the expulsion order is final. Its implementing regulation, Decree No. 616/2010, art. 70, sets the retention period at up to 15 calendar days, extendable by up to 30 more. Neither the law nor the decree exempts children from retention or bars detaining them because of their migration status. Art. 72 of the decree requires only that people in retention be housed in suitable places, separate from criminal detainees, 'with particular regard to their family situation'. The Law on Comprehensive Protection of the Rights of Children and Adolescents (Ley Nº 26.061) gives children a right to personal liberty 'with no limits other than those established in the legal order in force' and forbids arbitrary or unlawful deprivation of liberty (art. 19). Art. 36 prohibits child-protection measures under art. 33 from ever consisting of deprivation of liberty. These are general guarantees: they do not expressly bar immigration retention of children under Law 25.871. The constitutional-rank Convention on the Rights of the Child (art. 37(b)) and Inter-American Court Advisory Opinion OC-21/14 point towards such a prohibition, but no statute or binding Supreme Court rule that I read applies it explicitly to migrant children.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "...shall request the competent judicial authority to order his retention, by reasoned decision, for the sole and only purpose of carrying out [the expulsion].",
+     "quote_original": "solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones (Decree No. 616/2010, Regulation of the Migration Law)",
+     "article": "Arts. 70, 72",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Retention may be requested for a period of up to fifteen (15) calendar days.",
+     "quote_original": "La retención podrá solicitarse por un plazo de hasta QUINCE (15) días corridos."
+    },
+    {
+     "instrument": "Ley de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes Nº 26.061 (Law No. 26.061 on Comprehensive Protection of the Rights of Children and Adolescents)",
+     "article": "Arts. 19, 36",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110778/norma.htm",
+     "quote": "In no case may the measures referred to in article 33 of this law consist of deprivation of liberty as established in article 19.",
+     "quote_original": "En ningún caso las medidas a que se refiere el artículo 33 de esta ley podrán consistir en privación de la libertad conforme lo establecido en el artículo 19."
+    }
+   ],
+   "international": "The Convention on the Rights of the Child (constitutional rank, Const. art. 75(22)), art. 37(b), and the American Convention on Human Rights (constitutional rank) as interpreted in IACtHR Advisory Opinion OC-21/14 (requested by Argentina with other MERCOSUR states) state that children should not be detained for migration reasons. No Argentine statute expressly incorporates that rule.",
+   "implementation": "Does Not Apply",
+   "evidence": "Not rated, because national law contains no express prohibition. For the reviewer's information: the Global Detention Project's Argentina profile (2020) reports that Argentina told the UN Committee on Migrant Workers that the DNM has no record of ever detaining minors for immigration reasons and has no instructions to do so. Immigration retention in general is rarely used.",
+   "evidence_sources": [
+    {
+     "title": "Global Detention Project, Argentina Immigration Detention Profile (section 2.4 Children)",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020
+    }
+   ],
+   "confidence": "medium",
+   "notes": "This is a borderline case. In practice Argentina does not detain migrant children, and a court could read CRC art. 37(b) and OC-21/14 (constitutional-rank and interpretive sources), together with Law 26.061 arts. 19 and 36, as barring it. Following the instruction that general principles do not create a specific protection unless courts have applied them, I coded No because Law 25.871 art. 70 allows retention of any foreigner and nothing in the law exempts children. I found no binding court ruling extending these principles to migrant children. The 2025 changes (DNU 366/2025) were ignored."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "No",
+   "citation": "No protection of this right in Argentina. National law limits migration-related detention but does not prohibit it. Law No. 25.871 on Migration (Ley de Migraciones Nº 25.871), original text in force on 31 December 2023 after DNU 138/2021 repealed DNU 70/2017, provides in art. 70 that once an expulsion order is final, the Ministry of the Interior or the National Migration Directorate (DNM) 'shall request the competent judicial authority to order his retention, by reasoned decision, for the sole and only purpose of carrying out' the expulsion. Exceptionally, it may also request retention before the order is final. Retention must not exceed 'what is strictly indispensable' to carry out the expulsion. It must be reported immediately to the court that ordered it and is ended at once if the person proves they are the parent, child or spouse of a native-born Argentine. Under art. 71 the authority may grant provisional release on bail, and under art. 72 the auxiliary migration police carry out the retention. Decree No. 616/2010, art. 70, sets the retention period at up to 15 calendar days, extendable by up to 30 more with a report to the court every 10 days. It allows retention before an order is final only where objective circumstances suggest the person will evade it. Detention therefore needs a judicial order and is tied to enforcing expulsion, an approach the law map calls rights-based. Law No. 26.165 on refugees also protects asylum seekers from penalties for irregular entry. Still, migrants can be deprived of liberty because of their irregular status and a resulting expulsion order, so the law does not prohibit detention on the basis of migrant status.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Arts. 70–72",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "...shall request the competent judicial authority to order his retention, by reasoned decision, for the sole and only purpose of carrying out [the expulsion].",
+     "quote_original": "solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 70 (4th para.)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "In all cases the period of retention may not exceed what is strictly indispensable to carry out the expulsion of the foreigner.",
+     "quote_original": "En todos los casos el tiempo de retención no podrá exceder el estrictamente indispensable para hacer efectiva la expulsión del extranjero."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones (Decree No. 616/2010, Regulation of the Migration Law)",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Retention may be requested for a period of up to fifteen (15) calendar days.",
+     "quote_original": "La retención podrá solicitarse por un plazo de hasta QUINCE (15) días corridos."
+    }
+   ],
+   "international": "ICCPR art. 9 and American Convention art. 7 (constitutional rank) and ICRMW art. 16–17 (supra-legal, Law 26.202) require that any deprivation of liberty be lawful, non-arbitrary and judicially reviewable. They do not prohibit migration detention outright.",
+   "implementation": "Does Not Apply",
+   "evidence": "Not rated, because the law permits migration-related retention. For context: the Global Detention Project (2020 profile) finds that immigration detention is 'rarely applied' in Argentina. The specialised detention centre announced in 2016 was never used. Some people were held beyond the legal time limits, particularly under DNU 70/2017, which was repealed in 2021.",
+   "evidence_sources": [
+    {
+     "title": "Global Detention Project, Argentina Immigration Detention Profile",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020
+    }
+   ],
+   "confidence": "high",
+   "notes": "Coded from the original text of Law 25.871 (norma.htm), which was in force on 31/12/2023. DNU 70/2017 (which widened retention, including preventive retention and suspension of time limits during appeals) was repealed by DNU 138/2021. Later amendments by DNU 366/2025 were ignored."
+  }
+ },
+ "meta": {
+  "turns": 24,
+  "calls": 22,
+  "searches": 8,
+  "reads": 14,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 224,
+  "out_tokens": 12403,
+  "tokens": {
+   "input": 1235,
+   "output": 12403,
+   "cache_read": 742873,
+   "cache_write": 55808
+  },
+  "cost_usd": 0.8429
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 70 | ARTICULO 71 | ARTICULO 72 | consul | ARTICULO 17 | ARTICULO 61"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 70 | consul | menor | niñ"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "retención | QUINCE (15) | representación consular | ARTICULO 72"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "estrictamente indispensable | ARTICULO 71 | ARTICULO 72 | ARTICULO 69"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "niñ | menores de edad | grupo familiar | Si la so"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/37872/texact.htm",
+   "find": "consular | diplomátic | extranjer"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=17081",
+   "find": null
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": "children | consular | retention | 2020 | 2021 | 2022"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": "minor | unaccompanied | consul | Procuración | Children"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/110000-114999/110778/norma.htm",
+   "find": "ARTICULO 19 | último recurso"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "consular | detention | children | retention | deprivation of liberty"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "consular | detention | children | retention | deprivation of liberty"
+  },
+  {
+   "url": "https://www.ohchr.org/en/documents/concluding-observations/cmwcargco2-concluding-observations-second-periodic-report-argentina",
+   "find": "consular | detention | retention | children"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": "exceeded these limits | Defensoría | 2.6 | 2.7 | number of"
+  }
+ ],
+ "searches": [
+  "Ley 24.660 internos extranjeros \"representantes diplomáticos y consulares\" comunicarse artículo",
+  "Ley 17.081 Convención de Viena sobre Relaciones Consulares aprobación infoleg",
+  "Global Detention Project Argentina immigration detention children retention",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers 2019 detention consular",
+  "Comité Trabajadores Migratorios observaciones finales Argentina 2019 asistencia consular retención",
+  "Procuración Penitenciaria extranjeros presos consulado comunicación informe anual",
+  "Argentina CMW concluding observations 2019 \"retention\" migrants Decree 70/2017",
+  "\"asistencia consular\" detenidos extranjeros Argentina Defensoría General de la Nación Comisión del Migrante"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "name": "chile-dossier-ink-readerA-expulsion_b",
+ "key": "expulsion_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  55,
+  57,
+  59,
+  61
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:14:15.021Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 131 | Artículo 132 | Artículo 130 | Artículo 141 | Artículo 10",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 131.- | Artículo 132.- | Artículo 132 bis | Artículo 130.- | Artículo 141.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "sus descargos res | situación de ser reconducido | Artículo 142.- | Artículo 126.- | Artículo 97.- | Artículo 10.- | Artículo 3.- | refugi",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Una vez que un extranjero se encuentra lícitam | Artículo 91.- | Artículo 5.- | Artículo 34.- | asilo",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 4.- | Artículo 5.- | Artículo 26.- | Artículo 27.- | Artículo 6.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "No Devolución | La Expulsión | informa | frontera | tercer país | país seguro",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&tipoVersion=0",
+    "find": "placeholder",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&tipoVersion=0",
+    "find": "x",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023156",
+    "find": "Artículo 36 | Artículo 37 | manifestación de intención",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/04/20/43232/01/2115891.pdf",
+    "find": "artículo 36 | 36 bis | información | frontera",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/04/20/43232/01/2115891.pdf",
+    "find": "Sustitúyese | intención | procedimiento",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/01/11/43149/01/2069782.pdf",
+    "find": "Artículo 36 | intención | información",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+    "find": "expulsi | reconducci | asilo | descargos",
+    "ok": true
+   },
+   {
+    "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+    "find": "devolviendo a las personas | Corte Suprema | recurso judicial efectivo",
+    "ok": true
+   },
+   {
+    "url": "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+    "find": "fundamentación | defensa técnica | fragmentaria | Resumen",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2021/03/02/reves-para-el-gobierno-suprema-declara-ilegal-expulsion-de-venezolanos-aludiendo-al-deber-de-proteccion-a-refugiados/amp",
+    "find": null,
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Decreto 837 reglamento ley 20.430 artículo 36 frontera \"informará\" solicitud refugio",
+   "ley modifica ley 21.325 expulsión 2025 publicada Diario Oficial reclamación Corte de Apelaciones",
+   "Corte Suprema amparo expulsión administrativa 2021 vuelos Fuerza Aérea migrantes venezolanos sin notificación sin posibilidad de reclamar acoge",
+   "INDH informe reconducción frontera Colchane solicitantes de refugio sin información derecho a solicitar asilo 2023 2024",
+   "Comité de Trabajadores Migratorios observaciones finales Chile 2021 expulsiones colectivas debido proceso CMW/C/CHL/CO/2"
+  ],
+  "cost_usd": 1.0611957,
+  "error": null,
+  "limit": false,
+  "turns": 25,
+  "usage": {
+   "input_tokens": 36,
+   "cache_creation_input_tokens": 79495,
+   "cache_read_input_tokens": 836249,
+   "output_tokens": 9835,
+   "output_tokens_details": {
+    "thinking_tokens": 3330
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 79495,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3676,
+     "cache_read_input_tokens": 76521,
+     "cache_creation_input_tokens": 4629,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4629
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.21
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 55,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current consolidated texts on LeyChile. Ley 21.325 Art. 131 (para. 4) gives a person facing reconducción the right 'a ser oído… a ser informado del procedimiento de reconducción o reembarco… y los recursos procedentes', and its only exceptions are for trafficking and crime victims. Art. 5 sets a general duty to inform about 'derechos y deberes, los requisitos y procedimientos para su admisión, estadía y egreso', but it never mentions asylum. The coder quoted an outdated, second-hand version of Ley 20.430 Art. 26. The current text (amended by Ley 21.655, version of 20-02-2024) says foreigners 'deberán informar a la autoridad contralora de frontera sobre su intención de solicitar refugio… y se les informará sobre los requisitos y plazos'. DS 837 Art. 36 (as replaced in Jan 2022) says the same: information is given only after the person states the wish to seek asylum. So no provision requires advising anyone that asylum may be available before expulsion or refusal of entry, and 'No' stands. For practice, Amnesty's 2023 submission to the UN Committee on Migrant Workers reports rejections at the border 'sin primero ofrecerles información' on refugee procedures.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2022/01/11/43149/01/2069782.pdf",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2022/04/20/43232/01/2115891.pdf",
+     "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf"
+    ]
+   },
+   {
+    "question_id": 57,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read Ley 20.430 Arts. 3–5 in the current version. Art. 4 has not changed since 2010; it bars expulsion or return 'al país donde su vida o libertad personal peligren' and 'cualquier forma de devolución hacia las fronteras de un país' where the person faces danger or torture. Art. 5 gives an expelled refugee 30 days to obtain 'admisión legal en otro país' and sets no condition that the third state will protect the person against onward return. Ley 21.325 Art. 97 (political asylees) and Art. 10 (complementary protection) are likewise direct non-refoulement rules ('al país donde…'). No provision bars removal to a third state likely to send the person onward, unlike the Argentine wording the MRD coded 'Yes'. The coder framed the law 'in force on 31 Dec 2023', but the provisions are unchanged today, so 'No' holds for the current date.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549"
+    ]
+   },
+   {
+    "question_id": 59,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current text of Ley 21.325. Art. 126 limits expulsion to a foreigner 'que incurriere en alguna de las causales previstas en la ley' and requires a 'resolución fundada' or a criminal-court order. Art. 129 lists individual circumstances the Service must weigh in its reasoning. Art. 130 bans collective expulsion: 'debiéndose analizar y decidir cada caso en forma individual'. Art. 132 gives the Director Nacional the power by 'resolución fundada'. Ley 20.430 Art. 5 adds that refugees may be expelled only for national security or public order 'conforme a los procedimientos legales vigentes'. Border reconducción (Art. 131) is the exception, with only written grounds required. On practice: Amnesty's 2023 submission to the UN Committee on Migrant Workers documents summary border returns. Press reports of 2026 appeals-court rulings (Valdivia Rol 58-2026, Copiapó Rol 66-2026; I read the reports, not the judgments) describe expulsions annulled for failing to weigh individual circumstances. The 2026 UCSC study of 2022–2025 Supreme Court rulings (abstract) finds 'insuficiente fundamentación individualizada'. Together this supports 'Sometimes; Usually' for migrants facing expulsion generally.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+     "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+     "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
+     "https://eldesconcierto.cl/2021/03/02/reves-para-el-gobierno-suprema-declara-ilegal-expulsion-de-venezolanos-aludiendo-al-deber-de-proteccion-a-refugiados/amp"
+    ]
+   },
+   {
+    "question_id": 61,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I checked the clause the coder could not verify in Ley 21.325 Art. 132. Before the expulsion order, the person 'deberá ser notificado… Efectuada dicha notificación tendrá un plazo de diez días para presentar sus descargos respecto de la causal de expulsión invocada'. Where the case arises from a refused or revoked permit, the same ten-day hearing applies under Art. 91. Art. 141 adds a judicial claim to the Corte de Apelaciones within ten days; 'Su interposición suspenderá la ejecución de la orden de expulsión', with free legal aid. Ley 20.430 Art. 5 lets refugees 'presentar todo tipo de pruebas exculpatorias y recurrir'. The limit is border reconducción: under Art. 131 it can be appealed only from abroad, without suspensive effect. A bill sent to the Constitutional Tribunal on 4 Dec 2026 would cut the claim period to five days; it is not yet law, and even if enacted the right would remain. On practice: a 2026 Valdivia appeals-court case annulled an expulsion because SERMIG ignored descargos filed on time (press report). Amnesty (2023) says appeals against reconducción are 'inaplicable en la práctica', and the UCSC study (2026) finds an 'ausencia de defensa técnica previa'. 'Sometimes; Usually' is supported for migrants facing expulsion generally.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
+     "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
+     "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+     "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836"
+    ]
+   }
+  ]
+ }
+}

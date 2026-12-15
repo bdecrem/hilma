@@ -1,0 +1,163 @@
+{
+ "name": "code-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer": "Conditional",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right, for listed immediate and dependent relatives, in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Article 10, and its Regulatory Decree (Decreto N° 616/2010), Article 22(a) and (b). Article 10 says: \"The State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.\" Article 22(b) of the Decree lets a person obtain permanent residence by showing that they are the \"spouse, parent, unmarried child under eighteen (18) years of age not emancipated or adult with a disability, of a permanent resident\". This is to be applied \"taking into account principles of unity, support [sostén] and with the scope of the right of family reunification\". Directorate-General for Migration Disposition 4880/2015 (Disposición DNM N° 4880/2015), Article 1, gives a registered cohabiting union (unión convivencial) the same legal effect as marriage for admission. This applies to unions with Argentine nationals and with foreigners holding permanent or temporary residence. Refugees fall under the General Law on Refugee Recognition and Protection (Ley General de Reconocimiento y Protección al Refugiado N° 26.165), Articles 5 and 6. These extend refugee status to the spouse or cohabiting partner. They also extend it to ascendants, descendants and first-degree collaterals, but only where those relatives \"depend on him economically\". The law therefore covers only a closed list of immediate relatives, plus dependent relatives for refugees. Adult children without a disability, siblings and other relatives who are not dependent have no route to reunification. Hence Conditional rather than Yes. Implementation: the researcher reports that the Directorate-General for Migration (DNM) runs ordinary residence procedures for family reunification and that UNHCR handles reunification for refugees. However, none of the practice sources (E1–E3) was actually opened. So the rating of Usually is inferred: there is no documented pattern of refusals for the covered relatives, but there are reported processing delays.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "packet": "thin",
+   "missing": "I would need to read the practice sources: the DNM service page on temporary residence for family reunification, UNHCR Argentina's family-reunification guidance and the CAF 36321/2015 decision. I would also want Ombudsman or CELS/CAREF reports for 2019–2023 on how long these procedures take and how often they are refused. Decree 616/2010 Article 23 (the temporary-resident route) should also be checked.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 2003)",
+     "article": "Art. 10",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes."
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (Reglamentación de la Ley de Migraciones)",
+     "article": "Art. 22, a) and b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Ser cónyuge, progenitor o hijo de argentino nativo... Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente...",
+     "quote_original": "a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción;... b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165, 2006)",
+     "article": "Arts. 5, 6 and 25(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "La unidad de la familia ... es un derecho esencial del refugiado y de los miembros de su familia... los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente.",
+     "quote_original": "La unidad de la familia, elemento natural y fundamental de la sociedad, es un derecho esencial del refugiado y de los miembros de su familia."
+    },
+    {
+     "instrument": "Disposición 4880/2015 de la Dirección Nacional de Migraciones",
+     "article": "Art. 1",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-253078/texto",
+     "quote": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión... a los extranjeros que acrediten unión convivencial... inscripta en el registro que corresponda a la jurisdicción local.",
+     "quote_original": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión, en los términos de los artículos 22 de la Ley N° 25.871, 22 incisos a) y b) y 23, última parte del Decreto N° 616/10"
+    }
+   ],
+   "citation": "National law in Argentina protects this right, for listed immediate and dependent relatives, in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Article 10, and its Regulatory Decree (Decreto N° 616/2010), Article 22(a) and (b). Article 10 says: \"The State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.\" Article 22(b) of the Decree lets a person obtain permanent residence by showing that they are the \"spouse, parent, unmarried child under eighteen (18) years of age not emancipated or adult with a disability, of a permanent resident\". This is to be applied \"taking into account principles of unity, support [sostén] and with the scope of the right of family reunification\". Directorate-General for Migration Disposition 4880/2015 (Disposición DNM N° 4880/2015), Article 1, gives a registered cohabiting union (unión convivencial) the same legal effect as marriage for admission. This applies to unions with Argentine nationals and with foreigners holding permanent or temporary residence. Refugees fall under the General Law on Refugee Recognition and Protection (Ley General de Reconocimiento y Protección al Refugiado N° 26.165), Articles 5 and 6. These extend refugee status to the spouse or cohabiting partner. They also extend it to ascendants, descendants and first-degree collaterals, but only where those relatives \"depend on him economically\". The law therefore covers only a closed list of immediate relatives, plus dependent relatives for refugees. Adult children without a disability, siblings and other relatives who are not dependent have no route to reunification. Hence Conditional rather than Yes. Implementation: the researcher reports that the Directorate-General for Migration (DNM) runs ordinary residence procedures for family reunification and that UNHCR handles reunification for refugees. However, none of the practice sources (E1–E3) was actually opened. So the rating of Usually is inferred: there is no documented pattern of refusals for the covered relatives, but there are reported processing delays."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Articles 79, 80, 82 and 84. Article 84 says: \"Once the administrative route has been exhausted through the appeals for reconsideration, hierarchical appeal or alzada, the judicial appeal route is open. The time limit for filing the respective appeal shall be thirty (30) working days from formal notification to the person concerned.\" For the decisions listed in Article 74, Article 79 lets the person choose either an administrative appeal (alzada) or a direct judicial appeal. Article 82 says that filing an administrative or judicial appeal in those cases suspends the measure \"until it becomes final\". Under Article 85, the person can also ask a court to order the authority to decide promptly (pronto despacho) when it misses deadlines. The Law on Administrative Procedures (Ley N° 19.549) applies to anything else not covered (Article 83). A DNM refusal of residence on family-reunification grounds is therefore an administrative act that can be challenged in court once administrative remedies are exhausted. For refugees, the General Law on Refugee Recognition and Protection (Ley N° 26.165), Article 50, provides a hierarchical appeal to the Minister of the Interior. It also refers to \"administrative or judicial appeals\", which suspend execution of the measure. The remedy is open to all migrants who receive a refusal; having to exhaust administrative remedies first is a procedural step, not a limit on who is covered. Implementation: the researcher points to federal administrative-law cases (CAF 36321/2015) and to the Public Defender's case-law bulletin (Boletín de Jurisprudencia) on reunification-based challenges. These suggest the remedy is used and sometimes succeeds, but it is slow. Those sources were not opened, so the rating of Usually is low-confidence.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "I would need the text of Article 74 of Law 25.871, which lists the decisions that can be challenged; it was not in the passage. I would also need to read the CAF 36321/2015 decision and the October 2022 Public Defender case-law bulletin (MPD Boletín de Jurisprudencia), plus any 2019–2023 data on judicial review of DNM residence refusals and its outcomes.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Ley 25.871, 2003)",
+     "article": "Art. 84",
+     "url": "https://oig.cepal.org/sites/default/files/2004_ley25.871_arg.pdf",
+     "quote": "Agotada la vía administrativa a través de los Recursos de Reconsideración, Jerárquico o Alzada, queda expedita la vía recursiva judicial. El plazo para la interposición del respectivo recurso, será de treinta (30) días hábiles...",
+     "quote_original": "Agotada la vía administrativa a través de los Recursos de Reconsideración, Jerárquico o Alzada, queda expedita la vía recursiva judicial. El plazo para la interposición del respectivo recurso, será de treinta (30) días hábiles"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165, 2006)",
+     "article": "Art. 50",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "...quien podrá interponer por escrito recurso jerárquico dentro de los diez días subsiguientes a la fecha de notificación... El recurso deberá ser fundado e interpuesto ante la Secretaría Ejecutiva de la Comisión Nacional y elevado al Ministro del Interior...",
+     "quote_original": "...quien podrá interponer por escrito recurso jerárquico dentro de los diez días subsiguientes a la fecha de notificación. El recurso deberá ser fundado e interpuesto ante la Secretaría Ejecutiva de la Comisión Nacional y elevado al Ministro del Interior, previa intervención de la Secretaría de Derechos Humanos de la Nación."
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Articles 79, 80, 82 and 84. Article 84 says: \"Once the administrative route has been exhausted through the appeals for reconsideration, hierarchical appeal or alzada, the judicial appeal route is open. The time limit for filing the respective appeal shall be thirty (30) working days from formal notification to the person concerned.\" For the decisions listed in Article 74, Article 79 lets the person choose either an administrative appeal (alzada) or a direct judicial appeal. Article 82 says that filing an administrative or judicial appeal in those cases suspends the measure \"until it becomes final\". Under Article 85, the person can also ask a court to order the authority to decide promptly (pronto despacho) when it misses deadlines. The Law on Administrative Procedures (Ley N° 19.549) applies to anything else not covered (Article 83). A DNM refusal of residence on family-reunification grounds is therefore an administrative act that can be challenged in court once administrative remedies are exhausted. For refugees, the General Law on Refugee Recognition and Protection (Ley N° 26.165), Article 50, provides a hierarchical appeal to the Minister of the Interior. It also refers to \"administrative or judicial appeals\", which suspend execution of the measure. The remedy is open to all migrants who receive a refusal; having to exhaust administrative remedies first is a procedural step, not a limit on who is covered. Implementation: the researcher points to federal administrative-law cases (CAF 36321/2015) and to the Public Defender's case-law bulletin (Boletín de Jurisprudencia) on reunification-based challenges. These suggest the remedy is used and sometimes succeeds, but it is slow. Those sources were not opened, so the rating of Usually is low-confidence."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer": "Yes",
+   "implementation": "Usually; Effectively Always",
+   "reason": "National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Article 10, read together with Regulatory Decree 616/2010, Article 22(a) and (b), and with the Equal Marriage Law (Ley de Matrimonio Igualitario N° 26.618). Article 10 guarantees reunification with \"spouses\". Article 22 of the Decree grants permanent residence to the \"spouse\" of an Argentine or of a permanent resident. Neither says anything about the sex of the spouses. Law 26.618 (2010) opened civil marriage to two people of the same sex and gave such marriages the same effects as other marriages. A same-sex spouse is therefore a \"spouse\" under the reunification framework. Directorate-General for Migration Disposition 4880/2015 (Disposición DNM N° 4880/2015), Article 1, adds that registered cohabiting unions are recognised \"with legal effects analogous to marriage, for the purposes of admission\". This covers unions with Argentine nationals and with foreigners holding permanent or temporary residence, and those unions do not depend on the partners' sex. For refugees, the General Law on Refugee Recognition and Protection (Ley N° 26.165), Article 6, extends status to the spouse or \"the person with whom the refugee is bound by affection and cohabitation\". It also bars refusals based on \"the lack of legal recognition of the relationships invoked\". The quote from Law 26.618 could not be verified against its text, so the marriage-equality basis comes from the statute's known content rather than a passage I read. Implementation: the researcher reports no documented pattern of excluding same-sex couples in 2019–2023 but found no statistics, and no practice source was opened.",
+   "relied_on": [
+    "L2",
+    "L1"
+   ],
+   "packet": "thin",
+   "missing": "I would need the verified text of Law 26.618 (its general clause equating same-sex and opposite-sex marriage) or Article 402 of the Civil and Commercial Code (CCCN). I would also need practice evidence on same-sex spouses' residence applications for 2019–2023, for example from the national anti-discrimination agency (INADI), the Ombudsman (Defensoría del Pueblo) or LGBT organisations.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Disposición 4880/2015 de la Dirección Nacional de Migraciones",
+     "article": "Art. 1",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-253078/texto",
+     "quote": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión... a los extranjeros que acrediten unión convivencial, con nacional argentino o con ciudadano extranjero radicado permanente o temporario en el país, inscripta en el registro que corresponda a la jurisdicción local.",
+     "quote_original": "Reconócese, con análogos efectos jurídicos al matrimonio, a los fines de su admisión, en los términos de los artículos 22 de la Ley N° 25.871, 22 incisos a) y b) y 23, última parte del Decreto N° 616/10"
+    },
+    {
+     "instrument": "Ley de Matrimonio Igualitario (Ley 26.618, 2010)",
+     "article": "Art. 1",
+     "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2017/10957.pdf",
+     "quote": "Los integrantes de las familias cuyo origen sea un matrimonio constituido por DOS (2) personas del mismo sexo, así como un matrimonio constituido... por personas de distinto sexo, tendrán...",
+     "quote_original": "Los integrantes de las familias cuyo origen sea un matrimonio constituido por DOS (2) personas del mismo sexo, así como un matrimonio constituido por personas de distinto sexo, tendrán"
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Article 10, read together with Regulatory Decree 616/2010, Article 22(a) and (b), and with the Equal Marriage Law (Ley de Matrimonio Igualitario N° 26.618). Article 10 guarantees reunification with \"spouses\". Article 22 of the Decree grants permanent residence to the \"spouse\" of an Argentine or of a permanent resident. Neither says anything about the sex of the spouses. Law 26.618 (2010) opened civil marriage to two people of the same sex and gave such marriages the same effects as other marriages. A same-sex spouse is therefore a \"spouse\" under the reunification framework. Directorate-General for Migration Disposition 4880/2015 (Disposición DNM N° 4880/2015), Article 1, adds that registered cohabiting unions are recognised \"with legal effects analogous to marriage, for the purposes of admission\". This covers unions with Argentine nationals and with foreigners holding permanent or temporary residence, and those unions do not depend on the partners' sex. For refugees, the General Law on Refugee Recognition and Protection (Ley N° 26.165), Article 6, extends status to the spouse or \"the person with whom the refugee is bound by affection and cohabitation\". It also bars refusals based on \"the lack of legal recognition of the relationships invoked\". The quote from Law 26.618 could not be verified against its text, so the marriage-equality basis comes from the statute's known content rather than a passage I read. Implementation: the researcher reports no documented pattern of excluding same-sex couples in 2019–2023 but found no statistics, and no practice source was opened."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Article 10, and Regulatory Decree 616/2010, Article 22(a) and (b). Article 10 states without qualification that \"The State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.\" Article 22(a) and (b) of the Decree grant permanent residence to the spouse, parent or child of an Argentine national or permanent resident. They require only proof of the family relationship, \"taking into account principles of unity, support [sostén] and with the scope of the right of family reunification\". Neither provision requires the sponsor to show income, housing or health insurance. The reference to \"sostén\" (support) is an interpretive principle, not a requirement to prove resources. For refugees, the General Law on Refugee Recognition and Protection (Ley N° 26.165), Article 6, extends status to the spouse or partner without economic conditions. Ascendants, descendants and first-degree collaterals must \"depend economically\" on the refugee. That is a dependency test for the relative, not a requirement that the refugee prove resources. Implementation: the researcher says the DNM procedure requires only proof of the relationship. That page and the UNHCR guidance were not opened, so the rating of Usually is inferred and confidence is low. Ordinary administrative fees and documents still apply, but they are not resource conditions.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "I would need to read the DNM requirements page for residence by family reunification (Argentina.gob.ar) and UNHCR Argentina's reunification guidance. I would also want 2019–2023 reports on whether fees or informal requirements limit access in practice, and whether fee waivers for people without means are applied.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (Reglamentación de la Ley de Migraciones)",
+     "article": "Art. 22, a) and b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "a) Ser cónyuge, progenitor o hijo de argentino nativo... b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente...",
+     "quote_original": "a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción; teniendo en cuenta principios de unidad, sostén y con el alcance del derecho de reunificación familiar establecido en la legislación pertinente y en el artículo 10 de la presente Reglamentación. b) Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado (Ley 26.165, 2006)",
+     "article": "Arts. 5 and 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "Los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente.",
+     "quote_original": "los efectos del reconocimiento de la condición de refugiado se aplicarán por extensión, a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente."
+    }
+   ],
+   "citation": "National law in Argentina protects this right in the Migration Policy Law (Ley de Política Migratoria Argentina N° 25.871), Article 10, and Regulatory Decree 616/2010, Article 22(a) and (b). Article 10 states without qualification that \"The State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.\" Article 22(a) and (b) of the Decree grant permanent residence to the spouse, parent or child of an Argentine national or permanent resident. They require only proof of the family relationship, \"taking into account principles of unity, support [sostén] and with the scope of the right of family reunification\". Neither provision requires the sponsor to show income, housing or health insurance. The reference to \"sostén\" (support) is an interpretive principle, not a requirement to prove resources. For refugees, the General Law on Refugee Recognition and Protection (Ley N° 26.165), Article 6, extends status to the spouse or partner without economic conditions. Ascendants, descendants and first-degree collaterals must \"depend economically\" on the refugee. That is a dependency test for the relative, not a requirement that the refugee prove resources. Implementation: the researcher says the DNM procedure requires only proof of the relationship. That page and the UNHCR guidance were not opened, so the rating of Usually is inferred and confidence is low. Ordinary administrative fees and documents still apply, but they are not resource conditions."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 73,
+  "out_tokens": 4689,
+  "tokens": {
+   "input": 1210,
+   "output": 4689,
+   "cache_read": 20609,
+   "cache_write": 25297
+  },
+  "cost_usd": 0.2999
+ },
+ "opened": [],
+ "searches": []
+}

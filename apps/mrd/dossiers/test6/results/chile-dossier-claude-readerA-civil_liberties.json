@@ -1,0 +1,270 @@
+{
+ "name": "chile-dossier-claude-readerA-civil_liberties",
+ "key": "civil_liberties",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  81,
+  83,
+  85,
+  87,
+  89,
+  131
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:16:53.666Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 1.- | Artículo 3.- | Artículo 13.- | Artículo 14.- | situación migratoria | ideología",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "Artículo 19.- | 6º.- | 12º.- | 13º.- | 15º.- | 19º.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Igualdad de derechos | todo extranjero | mismos derechos en materia laboral | Ley 21816 | LEY 21816",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "asegura a todas las personas | libertad de conciencia | sin censura previa | reunirse pacíficamente | asociarse sin permiso | derecho de sindicarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "asegura a todas las personas | libertad de conciencia | censura previa | reunirse pac | asociarse sin permiso | sindicarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Igualdad en el ejercicio | todo extranjero, la igualdad | materia laboral | Artículo 33 | Realicen declaraciones",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Prohibiciones imperativas | Artículo 127 | Artículo 128 | orden social | seguridad nacional",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "ascendencia nacional | Art. 212 | Artículo 212 | Art. 236 | Artículo 236 | nacionalidad chilena",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092",
+    "find": "Artículo 2º | Artículo 2.- | nacionalidad | situación migratoria",
+    "ok": true
+   },
+   {
+    "url": "https://radio.uchile.cl/2019/10/26/inmigrantes-sacan-la-voz-pese-a-amenazas-de-expulsion-por-parte-de-funcionarios-del-gobierno/",
+    "find": "expulsión | cabildos | marchas | asesor",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/05/08/gobierno-acelera-expulsion-de-extranjeros-detenidos-en-marchas-por-hechos-violentos.shtml",
+    "find": "expulsión | revocación | causal | marcha | detenidos",
+    "ok": true
+   },
+   {
+    "url": "https://www.cnnchile.com/pais/sermig-inicia-revocacion-de-residencia-y-expulsion-de-seis-extranjeros-detenidos-en-marcha-por-el-18-o/",
+    "find": "expulsión | revocación | causal | marcha | detenidos",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/sermig-expulsion-extranjeros-manifestaciones-conmemoracion-18-octubre/",
+    "find": "manifestación | causal | derecho de reunión | libertad de expresión | revocación",
+    "ok": true
+   },
+   {
+    "url": "https://www.t13.cl/noticia/politica/presidente-kast-instruye-expulsar-extranjeros-participaron-desmanes-19-10-2026",
+    "find": "expulsar | extranjeros | Kast",
+    "ok": true
+   },
+   {
+    "url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/chile/",
+    "find": "migrant | Haitian | Venezuelan | immigrant",
+    "ok": true
+   },
+   {
+    "url": "https://radio.uchile.cl/2026/07/15/encuesta-ipsos-60-cree-que-chile-se-beneficia-de-la-migracion-y-73-de-migrantes-declara-haber-sufrido-discriminacion/",
+    "find": "73% | discriminación | instituciones | carabineros | servicios públicos",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Chile migrantes 2026 discriminación INDH informe xenofobia Kast expulsiones",
+   "nueva ley migración 2026 Chile publicada Diario Oficial ingreso clandestino delito modifica ley 21.325",
+   "migrantes Chile 2025 protesta manifestación expulsión libertad de expresión extranjeros sindicato migrantes",
+   "expulsión extranjeros detenidos marchas 2026 críticas derecho a manifestación migrantes debido proceso Corte recurso amparo",
+   "proyecto ley agiliza expulsiones administrativas extranjeros 2026 aprobado Senado despachado ley publicada noviembre diciembre 2026"
+  ],
+  "cost_usd": 1.0363803999999999,
+  "error": null,
+  "limit": false,
+  "turns": 23,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 77707,
+   "cache_read_input_tokens": 638413,
+   "output_tokens": 11339,
+   "output_tokens_details": {
+    "thinking_tokens": 3718
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 77707,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 4559,
+     "cache_read_input_tokens": 75764,
+     "cache_creation_input_tokens": 3598,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3598
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.49
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 81,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated Constitution on LeyChile. Art. 19 No. 6 guarantees 'la libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden público', and Art. 39 confirms these are rights 'que la Constitución asegura a todas las personas'. I also read Ley 21.325 in its latest version (02-JUN-2026, last amended by Ley 21.816, a transport law that does not touch these articles). Art. 1 No. 7 names 'la religión o creencia' and 'situación migratoria' as grounds of arbitrary discrimination. Art. 3 protects foreigners' human rights 'sin importar su condición migratoria'. Art. 13 guarantees 'respecto de todo extranjero, la igualdad en el ejercicio de los derechos'. The answer is Yes for all migrants. On practice, the US State Department's 2023 religious freedom report on Chile, which I read, does not mention migrants at all and reports no state restriction on worship. I found no documented interference with migrants' religion, so Effectively Always stands. The evidence is general rather than migrant-specific, so confidence is medium-low.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/chile/"
+    ]
+   },
+   {
+    "question_id": 83,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually; Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Constitution Art. 19 No. 12: 'La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio'. No. 6 protects freedom of conscience, and both are guaranteed to all persons. Ley 21.325 Arts. 1 No. 7 ('la ideología u opinión política', 'situación migratoria'), 3 and 13 are in force unchanged. I checked the entry bans and expulsion grounds (Arts. 32, 33, 127, 128): none turns on opinions held. Unlike the old DL 1094, there is no ground for propagating doctrines. On practice, the coder's 2019 Radio UChile report is genuine. I read it: an Interior Ministry adviser warned migrant organisations that political involvement could lead to expulsion. However, it falls outside the five-year window. The 2026 expulsions after marches that I read (BioBio, CNN Chile, T13) are tied to alleged disorders and offences, not to opinions held. I found no case of a migrant sanctioned for an opinion. The coder's range is acceptable.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://radio.uchile.cl/2019/10/26/inmigrantes-sacan-la-voz-pese-a-amenazas-de-expulsion-por-parte-de-funcionarios-del-gobierno/",
+     "https://www.cnnchile.com/pais/sermig-inicia-revocacion-de-residencia-y-expulsion-de-seis-extranjeros-detenidos-en-marcha-por-el-18-o/"
+    ]
+   },
+   {
+    "question_id": 85,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Constitution Art. 19 No. 12 reads as the coder says. It guarantees freedom of opinion and information 'sin censura previa', subject to liability under a qualified-quorum law. It also gives 'toda persona natural o jurídica' the right to found newspapers and the right of reply. Ley 21.325 Arts. 3 and 13 extend equal exercise of rights to every foreigner regardless of status. I read Art. 33 No. 4 ('Realicen declaraciones, ejecuten actos o porten elementos que constituyan indicios de que se disponen a cometer un crimen o simple delito'). It is a discretionary entry bar tied to criminal intent, not to the content of speech, and Arts. 127-128 contain no speech-based expulsion ground. On practice, the 2019 intimidation of migrant organisations is documented but stale. In 2026 the Kast government expelled, or began revoking the residence of, foreigners detained at marches, on public-order and offence grounds rather than for speech. Usually is a fair rating for migrants generally.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://radio.uchile.cl/2019/10/26/inmigrantes-sacan-la-voz-pese-a-amenazas-de-expulsion-por-parte-de-funcionarios-del-gobierno/",
+     "https://www.t13.cl/noticia/politica/presidente-kast-instruye-expulsar-extranjeros-participaron-desmanes-19-10-2026"
+    ]
+   },
+   {
+    "question_id": 87,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the relevant provisions. Constitution Art. 19 No. 15 ('El derecho de asociarse sin permiso previo') and No. 19 ('El derecho de sindicarse en los casos y forma que señale la ley. La afiliación sindical será siempre voluntaria'). Labour Code Art. 212 recognises private-sector and state-enterprise workers' right 'de constituir, sin autorización previa, las organizaciones sindicales que estimen convenientes'. Art. 236 leaves eligibility for union director to the union's statutes, with no nationality requirement. Art. 2 bans discrimination based on 'sindicación' and 'nacionalidad'. Ley 21.325 Art. 14 provides that 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos' and binds employers even where the worker's status is irregular. Art. 1 No. 7 lists 'la sindicación o participación en organizaciones gremiales'. The Art. 19 quota limits hiring, not membership. Yes for all migrants. Practice evidence specific to migrants' union rights is thin: the coder relies on Dirección del Trabajo complaint data and general reports. Usually is reasonable, at low-to-medium confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549"
+    ]
+   },
+   {
+    "question_id": 89,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Constitution Art. 19 No. 13 guarantees to all persons 'El derecho a reunirse pacíficamente sin permiso previo y sin armas'. Meetings in public places are governed by 'las disposiciones generales de policía', which apply equally to everyone. Ley 21.325 Arts. 3 and 13 cover all foreigners, and Arts. 32, 127 and 128 make no ground of attending a meeting. Yes. On practice, the coder's evidence is mainly from 2019 and outside the window, but there is more recent evidence it missed. In 2026 SERMIG and the Interior Ministry expelled, or began revoking the residence of, foreigners detained at the 26 March, 1 May and 18 October marches (BioBio 8 May 2026; CNN Chile and T13, October 2026). President Kast ordered their expulsion. Some of those targeted held definitive residence and one was detained only for 'falta de respeto a la autoridad'. Infomigra's analysis notes that taking part in a march is not in itself a ground for expulsion. The measures target alleged offences rather than peaceful participation, but they create a chilling effect. Usually, at the lower edge.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/05/08/gobierno-acelera-expulsion-de-extranjeros-detenidos-en-marchas-por-hechos-violentos.shtml",
+     "https://www.cnnchile.com/pais/sermig-inicia-revocacion-de-residencia-y-expulsion-de-seis-extranjeros-detenidos-en-marcha-por-el-18-o/",
+     "https://www.infomigra.org/sermig-expulsion-extranjeros-manifestaciones-conmemoracion-18-octubre/",
+     "https://www.t13.cl/noticia/politica/presidente-kast-instruye-expulsar-extranjeros-participaron-desmanes-19-10-2026",
+     "https://radio.uchile.cl/2019/10/26/inmigrantes-sacan-la-voz-pese-a-amenazas-de-expulsion-por-parte-de-funcionarios-del-gobierno/"
+    ]
+   },
+   {
+    "question_id": 131,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Ley 21.325 Art. 1 No. 7 (current version) defines arbitrary discrimination by State agents or private persons as including distinctions based on 'la nacionalidad, situación migratoria'. Art. 13 guarantees every foreigner equal exercise of rights and gives those affected by arbitrary discrimination 'las acciones que correspondan'. Art. 3 states 'El Estado asegurará a los extranjeros la igualdad ante la ley y la no discriminación'. Ley 20.609 Art. 2 (2024 version) covers 'la nacionalidad' but not migration status as such. Labour Code Art. 2 covers 'nacionalidad, ascendencia nacional'. The explicit statutory ground makes this a Yes, subject to the 'sin perjuicio de los requisitos y sanciones que la ley establezca' carve-out. On practice, the coder cites CERD 2022, the US State Department and Amnesty. I add the July 2026 Ipsos survey (via Radio UChile), in which 73% of migrants reported discrimination or xenophobia, and the INDH 2025-2026 reports warning against criminalising rhetoric. These cover migrants generally. They show a persistent pattern of discrimination with weak enforcement, which supports Sometimes.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://radio.uchile.cl/2026/07/15/encuesta-ipsos-60-cree-que-chile-se-beneficia-de-la-migracion-y-73-de-migrantes-declara-haber-sufrido-discriminacion/"
+    ]
+   }
+  ]
+ }
+}

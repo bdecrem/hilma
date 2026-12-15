@@ -1,0 +1,272 @@
+{
+ "name": "chile-dossier-claude-readerA-family",
+ "key": "family",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  73,
+  75,
+  77,
+  79
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:16:29.306Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 19.- | Artículo 74.- | Artículo 139.- | Artículo 140.- | Artículo 88.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "reunificación familiar | en calidad de dependiente | sin perjuicio de los demás recursos | suspenderá los efectos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Versión | Artículo 88.- | Última modificación | fechaVersion",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "Artículo 5 | reunificación familiar | figura civilmente homologable | medios de subsistencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "Artículo 14.- | Artículo 15.- | Artículo 16.- | Artículo 72.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "Artículo 50 | reunificación familiar",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986",
+    "find": "Art. 102",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128",
+    "find": "Artículo 80",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "Artículo 20.- | 4º.- El respeto y protección a la vida privada",
+    "ok": true
+   },
+   {
+    "url": "https://actualidadjuridica.doe.cl/corte-suprema-ordeno-al-servicio-nacional-de-migraciones-emitir-un-nuevo-acto-administrativo-que-se-pronuncie-sobre-la-solicitud-de-residencia-temporal-por-reunificacion-familiar/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2026/08/03/1207474/matrimonios-auc-migracion.html",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://immichile.cl/corte-suprema-acoge-recurso-de-proteccion-interpuesto-por-la-demora-del-servicio-nacional-de-migraciones-en-resolver-una-solicitud-de-residencia-temporal-por-reunificacion-familiar-realizada-desde-fue/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/02/24/migraciones-niega-traspaso-de-crisis-a-kast-por-28-mil-casos-pendientes-la-gestion-esta-normalizada.shtml",
+    "find": "reunificación",
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2026/11/10/1216634/migraciones-reglamentos-pendientes-reunificacion-familiar.html",
+    "find": "reunificación",
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2026/11/10/1216634/migraciones-reglamentos-pendientes-reunificacion-familiar.html",
+    "find": "Contraloría | Diario Oficial | toma de razón | publicad | ingresos | vigencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/sermig-cambios-cinco-reglamentos-migratorios/",
+    "find": "reunificación | Contraloría | publica | ingresos | vigencia",
+    "ok": true
+   },
+   {
+    "url": "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+    "find": "reunificación familiar | días | promedio",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/09/25/corte-de-san-miguel-ordena-a-migraciones-resolver-solicitud-de-residencia-de-nino-que-permanece-en-el-extranjero/",
+    "find": "reunificación | Rol | plazo",
+    "ok": true
+   },
+   {
+    "url": "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+    "find": "2. Reunificación | Reunificación Familiar | fuera de Chile | Conclusiones",
+    "ok": true
+   },
+   {
+    "url": "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+    "find": "el promedio       adolescentes | de duración entre los años 2022 y 2024  ",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "No se admitirán a trámite las solicitudes de residencia",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+    "find": "spouse | requirements | income | civil union | Requisitos",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+    "find": "Certificado de cuidado y expensas | expenses | economic",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modificación ley 21.325 2025 2026 reunificación familiar migración proyecto ley",
+   "\"modifica la ley N° 21.325\" publicada Diario Oficial 2026",
+   "Servicio Nacional de Migraciones reunificación familiar solicitudes otorgadas demora 2025 residencia temporal",
+   "decreto modifica decreto 177 subcategorías residencia temporal 2026 reunificación familiar niños Diario Oficial",
+   "Movilh migraciones parejas del mismo sexo residencia reunificación familiar extranjero cónyuge matrimonio igualitario visa"
+  ],
+  "cost_usd": 1.2882155,
+  "error": null,
+  "limit": false,
+  "turns": 31,
+  "usage": {
+   "input_tokens": 44,
+   "cache_creation_input_tokens": 85743,
+   "cache_read_input_tokens": 1082650,
+   "output_tokens": 16285,
+   "output_tokens_details": {
+    "thinking_tokens": 4285
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 85743,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3713,
+     "cache_read_input_tokens": 81024,
+     "cache_creation_input_tokens": 4719,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4719
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 3.18
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 73,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated Ley 21.325. Art. 19 says \"Los residentes podrán solicitar la reunificación familiar\" with a spouse or equivalent partner, parents, minor or disabled children, unmarried student children under 24 and wards. Art. 74 covers dependants of temporary residents, subject to an income test. In Decreto 296, art. 50 limits the art. 19 route to definitive residents; temporary residents' relatives 'siempre podrán postular' under art. 74; and applicants in irregular status are not admitted. In Decreto 177, arts. 4 and 12-16 set out the reunification permit, which can be filed from inside Chile or abroad and allows the holder to work. Settled (definitive) residents can bring immediate family, and parents without any dependency test, but not adult non-student children or siblings. That matches the Argentina example, so 'Yes' stands. SERMIG's Nov 2026 announcement of amendments to Decreto 177 (tighter verification of children's ties) has no published text yet; LeyChile still shows the 2022 version. On implementation, the route is used at scale but slowly. The Defensoría de la Niñez (Feb 2026, from SERMIG data) found that children's reunification files averaged 299 days in 2022-2024, rising from 142 to 353 days, across 18,364 resolved cases. BioBioChile (Feb 2026) reported 28,584 reunification applications pending. Courts keep ordering SERMIG to decide (CS Rol 10.683-2024; CA San Miguel, Sept 2026). 'Sometimes; Usually' is supported.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+     "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/02/24/migraciones-niega-traspaso-de-crisis-a-kast-por-28-mil-casos-pendientes-la-gestion-esta-normalizada.shtml",
+     "https://www.diarioconstitucional.cl/2026/09/25/corte-de-san-miguel-ordena-a-migraciones-resolver-solicitud-de-residencia-de-nino-que-permanece-en-el-extranjero/",
+     "https://www.emol.com/noticias/Nacional/2026/11/10/1216634/migraciones-reglamentos-pendientes-reunificacion-familiar.html",
+     "https://www.infomigra.org/sermig-cambios-cinco-reglamentos-migratorios/",
+     "https://www.emol.com/noticias/Nacional/2026/08/03/1207474/matrimonios-auc-migracion.html"
+    ]
+   },
+   {
+    "question_id": 75,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325. Art. 139 lets foreigners affected by any act under the Act, except expulsion, file the Ley 19.880 appeals, \"sin perjuicio de los demás recursos y acciones judiciales que procedan\". Art. 140 makes those appeals suspensive. Art. 141 creates a specific judicial appeal for expulsion only. I also read Constitution art. 20: anyone suffering an arbitrary or illegal act affecting rights in art. 19, including Nos. 2 and 4, 'podrá ocurrir por sí o por cualquiera a su nombre, a la Corte de Apelaciones'. So reunification refusals are open to judicial review through the general protección and amparo actions. That fits the Peru example's 'Yes' for a general judicial review route. On practice, I read the Supreme Court's reasoning in Rol 10.683-2024, reproduced verbatim by ImmiChile: it held SERMIG's delay on a reunification file illegal and ordered a decision within 60 days. Rol 28.744-2024 (via DOE) upheld an order to re-decide an unreasoned inadmissibility ruling. The CA San Miguel (Sept 2026) ordered a decision within 90 days. Courts also decide against applicants on the merits, such as the CS in Dec 2026 on an irregular entrant. Remedies are mostly orders to re-decide. 'Usually' is supported.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://immichile.cl/corte-suprema-acoge-recurso-de-proteccion-interpuesto-por-la-demora-del-servicio-nacional-de-migraciones-en-resolver-una-solicitud-de-residencia-temporal-por-reunificacion-familiar-realizada-desde-fue/",
+     "https://actualidadjuridica.doe.cl/corte-suprema-ordeno-al-servicio-nacional-de-migraciones-emitir-un-nuevo-acto-administrativo-que-se-pronuncie-sobre-la-solicitud-de-residencia-temporal-por-reunificacion-familiar/",
+     "https://www.diarioconstitucional.cl/2026/09/25/corte-de-san-miguel-ordena-a-migraciones-resolver-solicitud-de-residencia-de-nino-que-permanece-en-el-extranjero/"
+    ]
+   },
+   {
+    "question_id": 77,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "I read the following provisions. Ley 21.325 art. 19 covers the 'cónyuge o ... persona que mantenga una relación que ... produzca efectos equivalentes al matrimonio'. Decreto 177 art. 12(a) uses the same wording, and art. 13 accepts a 'certificado de matrimonio o de la figura civilmente homologable'. Civil Code art. 102, in its 2021-12-10 version, defines marriage as a contract 'por el cual dos personas se unen'. Ley 19.947 art. 80 says a marriage celebrated abroad 'producirá en Chile los mismos efectos'. Same-sex spouses, and civil-union partners as an equivalent figure, are therefore covered, and 'Yes' stands. The coder's practice evidence does not support the rating. SERMIG's requirements page is a published rule, not evidence of practice. Rol 28.744-2024 involves an opposite-sex couple: the civil partner is described as the father of the applicant's daughter. So it says nothing about same-sex couples. I found no documented refusal or acceptance of same-sex spouses by SERMIG. 'Usually' is a reasonable default given no documented breach and the general delays, but confidence is low.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128",
+     "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+     "https://actualidadjuridica.doe.cl/corte-suprema-ordeno-al-servicio-nacional-de-migraciones-emitir-un-nuevo-acto-administrativo-que-se-pronuncie-sobre-la-solicitud-de-residencia-temporal-por-reunificacion-familiar/"
+    ]
+   },
+   {
+    "question_id": 79,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "In Decreto 177, art. 5 applies the means-of-subsistence test only 'en los casos que fuese exigido para la subcategoría'. Arts. 12-16, the reunification permit, require only documents proving the family tie, and art. 15 lets permit holders work. Ley 21.325 art. 19 sets no resource condition. The limit is that dependants of temporary residents must show the principal's 'actividad económica o ingresos estables' (Ley 21.325 art. 74; Decreto 177 art. 72). Art. 88 No. 4 (no trade and no means of support) does not fit reunification permit holders, who are allowed to work. So 'Yes', with the temporary-resident caveat, is consistent with the Argentina and Peru examples. On practice, SERMIG's requirements page lists identity, criminal-record and tie documents. For children it adds a notarised 'certificado de cuidado y expensas', a sworn undertaking rather than proof of income. I found no reports of income-based refusals; the documented problem is delay (Defensoría de la Niñez 2026). 'Usually' stands, with medium confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+     "https://serviciomigraciones.cl/en/residencia-temporal-permit/subcategories/family-reunification/",
+     "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf"
+    ]
+   }
+  ]
+ }
+}

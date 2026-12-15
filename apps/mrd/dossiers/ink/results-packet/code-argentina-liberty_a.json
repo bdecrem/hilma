@@ -1,0 +1,127 @@
+{
+ "name": "code-argentina-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "implementation": "Sometimes",
+   "reason": "Law No. 17,081, Art. 1 approves the Vienna Convention on Consular Relations. Under Constitution Art. 75(22), ratified treaties rank above statutes and apply directly. VCCR Art. 36(1)(a) says consular officials 'podrán comunicarse libremente con los nacionales del Estado que envía', and Art. 36(1)(b) requires the authorities to notify the consulate without delay when a national is detained, if the person asks. Decree 616/2010, Art. 61 adds that in expulsion cases 'se deberá resguardar el derecho de la persona a la información sobre la asistencia consular'. Citation: National law in Argentina protects this right in Law No. 17,081 (Ley N° 17.081, 1966), Art. 1, which approves the 1963 Vienna Convention on Consular Relations. Ratified treaties rank above statutes under the Constitution (Art. 75(22)) and courts apply them directly. Convention Art. 36(1)(a) provides that 'consular officials shall be free to communicate with nationals of the sending State and to have access to them', and that nationals have 'the same freedom' to communicate with and visit their consular officials. Under Art. 36(1)(b), if the person asks, the receiving State must inform the consulate 'without delay' of the arrest or detention of a national. The authorities must pass on the detainee's messages and tell the person about these rights. Under Art. 36(1)(c), consular officials may visit detained nationals and arrange their legal defence. Art. 36(2) says domestic rules may not stop these rights from having full effect. Decree No. 616/2010 (Decreto N° 616/2010), which regulates Migration Law No. 25,871, adds a migration-specific safeguard in Art. 61. When the National Migration Directorate (Dirección Nacional de Migraciones) declares a stay unlawful and orders expulsion, 'the person's right to information on consular assistance under the Vienna Convention on Consular Relations … approved by Law No. 17,081 must be safeguarded'. The protection covers all foreign nationals, whatever their migration status. Implementation evidence: The researcher reports, without having opened the reports, that the Public Prosecutor's office on institutional violence (PROCUVIN) found consular communication 'deficient' for foreign prisoners in federal prisons. It says only about 4 to 6 of every 10 interviewed prisoners had contacted their consulate. This evidence covers people in prison only, not people held for migration enforcement.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The legal side is settled. For practice, I would need to read the PROCUVIN report on foreign prisoners in federal prisons (2023/2025) and the PPN/CAREF report 'Familias migrantes y detención' to confirm the consular-contact figures. I would also need any evidence on consular notification for migrants held by the National Migration Directorate pending expulsion.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 1°",
+     "instrument": "Ley N° 17.081 (Ley de Relaciones Consulares, 1966)",
+     "quote": "['Apruébase la Convención de Viena de 1963, sobre Relaciones Consulares']",
+     "quote_original": "Apruébase la \"Convención de Viena de 1963, sobre Relaciones Consulares\"",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/202024/norma.htm"
+    },
+    {
+     "article": "Art. 36 (§§ 1, 1(b))",
+     "instrument": "Vienna Convention on Consular Relations, 1963",
+     "quote": "Consular officials may freely communicate with and visit the nationals of the sending State, and the nationals of the sending State must have the same freedom of communication with consular officials: 'los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía y visitarlos. Los nacionales del Estado que envía deberán tener la misma libertad de comunicarse con los funcionarios consulares de ese Estado y de visitarlos'; when a national of the sending State is arrested or put in prisión preventiva, host authorities must inform the consular office without delay.",
+     "quote_original": "los funcionarios consulares podrán comunicarse libremente con los nacionales del Estado que envía y visitarlos. Los nacionales del Estado que envía deberán tener la misma libertad de comunicarse con los funcionarios consulares de ese Estado y de visitarlos",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/200000-204999/202024/norma.htm"
+    },
+    {
+     "article": "Art. 61 (art. 61 in Decreto 616/2010)",
+     "instrument": "Decreto N° 616/2010 (Reglamentación de Ley 25.871)",
+     "quote": "In the event of refusal of regularization of stay, 'se deberá resguardar el derecho de la persona a la información sobre la asistencia consular' per the 1963 Vienna Convention as approved by Ley N° 17.081.",
+     "quote_original": "se deberá resguardar el derecho de la persona a la información sobre la asistencia consular conforme lo dispuesto por la Convención de Viena sobre Relaciones Consulares adoptada por la ORGANIZACION DE LAS NACIONES UNIDAS (ONU) el 24 de abril de 1963 y aprobada por Ley N° 17.081",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "citation": "Law No. 17,081, Art. 1 approves the Vienna Convention on Consular Relations. Under Constitution Art. 75(22), ratified treaties rank above statutes and apply directly. VCCR Art. 36(1)(a) says consular officials 'podrán comunicarse libremente con los nacionales del Estado que envía', and Art. 36(1)(b) requires the authorities to notify the consulate without delay when a national is detained, if the person asks. Decree 616/2010, Art. 61 adds that in expulsion cases 'se deberá resguardar el derecho de la persona a la información sobre la asistencia consular'. Citation: National law in Argentina protects this right in Law No. 17,081 (Ley N° 17.081, 1966), Art. 1, which approves the 1963 Vienna Convention on Consular Relations. Ratified treaties rank above statutes under the Constitution (Art. 75(22)) and courts apply them directly. Convention Art. 36(1)(a) provides that 'consular officials shall be free to communicate with nationals of the sending State and to have access to them', and that nationals have 'the same freedom' to communicate with and visit their consular officials. Under Art. 36(1)(b), if the person asks, the receiving State must inform the consulate 'without delay' of the arrest or detention of a national. The authorities must pass on the detainee's messages and tell the person about these rights. Under Art. 36(1)(c), consular officials may visit detained nationals and arrange their legal defence. Art. 36(2) says domestic rules may not stop these rights from having full effect. Decree No. 616/2010 (Decreto N° 616/2010), which regulates Migration Law No. 25,871, adds a migration-specific safeguard in Art. 61. When the National Migration Directorate (Dirección Nacional de Migraciones) declares a stay unlawful and orders expulsion, 'the person's right to information on consular assistance under the Vienna Convention on Consular Relations … approved by Law No. 17,081 must be safeguarded'. The protection covers all foreign nationals, whatever their migration status. Implementation evidence: The researcher reports, without having opened the reports, that the Public Prosecutor's office on institutional violence (PROCUVIN) found consular communication 'deficient' for foreign prisoners in federal prisons. It says only about 4 to 6 of every 10 interviewed prisoners had contacted their consulate. This evidence covers people in prison only, not people held for migration enforcement."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "None of the provisions in the packet prohibits detaining children on migration grounds. Decree 616/2010, Art. 70 lets the authorities ask a court to order the 'retención' (holding in custody) of any foreigner to carry out expulsion, for up to 15 days, extendable by up to 30 days. It sets no age exception. Refugee Law 26.165, Art. 53 only asks for psychological care and attention to UNHCR guidelines for children. Citation: No protection of this right in Argentina. Migration Law No. 25,871 (Ley N° 25.871) and its regulation, Decree No. 616/2010 (Decreto N° 616/2010), set out a general power to hold foreigners in custody ('retención') pending expulsion. Neither the passages of the law nor the regulation that I could check excludes children. Under Decree 616/2010, Art. 70, once an expulsion order is final, the Ministry of the Interior or the National Migration Directorate 'shall request the competent judicial authority to order their retention solely for the purpose of enforcing it'. The custody may last 'up to fifteen (15) calendar days' and may be extended by 'up to thirty (30) calendar days'. Where the order is not yet final, custody is allowed if 'objective circumstances' suggest the person will evade it. The rule is limited by purpose and requires a court order, but it applies to every 'extranjero', with no exception for children. The General Law on Refugee Recognition and Protection No. 26,165 (Ley General de Reconocimiento y Protección al Refugiado N° 26.165), Art. 53, only requires the Commission to 'procure' specialised psychological care for unaccompanied or victimised children and to follow UNHCR guidelines on their care. It does not bar their detention. The statute's guiding principle of non-criminalising migration, and general child-protection principles, do not amount to a specific statutory ban. No court ruling applying such a ban to migrant children appears in the material. Because the answer is the lowest option, the implementation rating is 'Does Not Apply'.",
+   "relied_on": [
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Three things: the consolidated text of Ley 25.871, Arts. 70-72 as in force on 31 Dec 2023 (the researcher's quote could not be verified); the rest of Decreto 616/2010, Art. 70 (the passage is cut off), in case it adds a child-specific limit; and Ley 26.061 (Comprehensive Protection of Children and Adolescents), Art. 19 or any other provision, plus any SENAF/DNM protocol on migrant children, to rule out an express prohibition.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 70-72",
+     "instrument": "Decreto N° 616/2010 (Reglamentación de Ley 25.871)",
+     "quote": "Retention can be requested by the migration authority only to effectuate expulsion; retention may last up to 15 days, extendable by a maximum of 30 days. No provision excludes children.",
+     "quote_original": "La retención podrá solicitarse por un plazo de hasta QUINCE (15) días corridos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "article": "Art. 53",
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006)",
+     "quote": "Special attention to women and unaccompanied minors who are victims of violence; no detention prohibition for asylum seekers.",
+     "quote_original": "La Comisión procurará cuando se tratare de mujeres o menores en especial si no están acompañados, que hubieren sido víctimas de violencia, la atención psicológica especializada",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ],
+   "citation": "None of the provisions in the packet prohibits detaining children on migration grounds. Decree 616/2010, Art. 70 lets the authorities ask a court to order the 'retención' (holding in custody) of any foreigner to carry out expulsion, for up to 15 days, extendable by up to 30 days. It sets no age exception. Refugee Law 26.165, Art. 53 only asks for psychological care and attention to UNHCR guidelines for children. Citation: No protection of this right in Argentina. Migration Law No. 25,871 (Ley N° 25.871) and its regulation, Decree No. 616/2010 (Decreto N° 616/2010), set out a general power to hold foreigners in custody ('retención') pending expulsion. Neither the passages of the law nor the regulation that I could check excludes children. Under Decree 616/2010, Art. 70, once an expulsion order is final, the Ministry of the Interior or the National Migration Directorate 'shall request the competent judicial authority to order their retention solely for the purpose of enforcing it'. The custody may last 'up to fifteen (15) calendar days' and may be extended by 'up to thirty (30) calendar days'. Where the order is not yet final, custody is allowed if 'objective circumstances' suggest the person will evade it. The rule is limited by purpose and requires a court order, but it applies to every 'extranjero', with no exception for children. The General Law on Refugee Recognition and Protection No. 26,165 (Ley General de Reconocimiento y Protección al Refugiado N° 26.165), Art. 53, only requires the Commission to 'procure' specialised psychological care for unaccompanied or victimised children and to follow UNHCR guidelines on their care. It does not bar their detention. The statute's guiding principle of non-criminalising migration, and general child-protection principles, do not amount to a specific statutory ban. No court ruling applying such a ban to migrant children appears in the material. Because the answer is the lowest option, the implementation rating is 'Does Not Apply'."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "Decree 616/2010, Art. 70 expressly allows 'retención' of foreigners on migration grounds. A court orders it 'al solo efecto de cumplir' (solely to enforce) a final expulsion order, for up to 15 days, extendable by up to 30 days. It can also be ordered before the order is final if there is a risk of evasion. Detention on the basis of migration status is therefore regulated and judicially limited, not prohibited. Citation: No protection of this right in Argentina. Argentine law does not prohibit detention on the basis of migration status. It limits that detention and requires a court to order it. Decree No. 616/2010 (Decreto N° 616/2010), which regulates Migration Law No. 25,871 (Ley de Migraciones N° 25.871), provides in Art. 70 that once an expulsion order is final, the Ministry of the Interior or the National Migration Directorate 'shall request the competent judicial authority to order their retention solely for the purpose of enforcing it'. The retention 'may be requested for a period of up to fifteen (15) calendar days'. If delays outside the migration authority's control make provisional release impossible, a court may extend it by 'a maximum additional period of up to thirty (30) calendar days'. In that case the migration authority must report to the court every ten days on its efforts to carry out the expulsion. The authorities may decide not to seek retention if the person shows they will leave within 72 hours. Where the expulsion order is not yet final, retention may be requested only if 'objective circumstances' suggest the person will evade the measure. Asylum seekers receive a provisional document allowing them to stay lawfully while their claim is pending (Law No. 26,165, Art. 51), which in practice shields them. Even so, Argentine law as a whole authorises administrative-purpose custody of foreigners whose stay has been declared unlawful, to enforce their removal. Because the answer is the lowest option, the implementation rating is 'Does Not Apply'.",
+   "relied_on": [
+    "L2",
+    "L3"
+   ],
+   "packet": "enough",
+   "missing": null,
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Art. 70",
+     "instrument": "Decreto N° 616/2010 (Reglamentación de Ley 25.871)",
+     "quote": "Only with a firm and consented expulsion order may the Migration Directorate request the judicial order of retention 'al solo efecto de cumplir con aquélla'.",
+     "quote_original": "La retención podrá solicitarse por un plazo de hasta QUINCE (15) días corridos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "article": "Arts. 58-59",
+     "instrument": "Ley 26.165 (Ley General de Reconocimiento y Protección al Refugiado, 2006)",
+     "quote": "Asylum-seekers' reception documents permit legal stay, work and basic services; no detention of asylum seekers by statute; only for expulsion of refugees under art. 7.",
+     "quote_original": "La autoridad receptora otorgará al solicitante y al grupo familiar que lo acompañe un documento provisorio que le permita permanecer legalmente en el territorio nacional y desempeñar tareas remuneradas y acceder a los servicios y beneficios básicos sociales, de salud y educación.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ],
+   "citation": "Decree 616/2010, Art. 70 expressly allows 'retención' of foreigners on migration grounds. A court orders it 'al solo efecto de cumplir' (solely to enforce) a final expulsion order, for up to 15 days, extendable by up to 30 days. It can also be ordered before the order is final if there is a risk of evasion. Detention on the basis of migration status is therefore regulated and judicially limited, not prohibited. Citation: No protection of this right in Argentina. Argentine law does not prohibit detention on the basis of migration status. It limits that detention and requires a court to order it. Decree No. 616/2010 (Decreto N° 616/2010), which regulates Migration Law No. 25,871 (Ley de Migraciones N° 25.871), provides in Art. 70 that once an expulsion order is final, the Ministry of the Interior or the National Migration Directorate 'shall request the competent judicial authority to order their retention solely for the purpose of enforcing it'. The retention 'may be requested for a period of up to fifteen (15) calendar days'. If delays outside the migration authority's control make provisional release impossible, a court may extend it by 'a maximum additional period of up to thirty (30) calendar days'. In that case the migration authority must report to the court every ten days on its efforts to carry out the expulsion. The authorities may decide not to seek retention if the person shows they will leave within 72 hours. Where the expulsion order is not yet final, retention may be requested only if 'objective circumstances' suggest the person will evade the measure. Asylum seekers receive a provisional document allowing them to stay lawfully while their claim is pending (Law No. 26,165, Art. 51), which in practice shields them. Even so, Argentine law as a whole authorises administrative-purpose custody of foreigners whose stay has been declared unlawful, to enforce their removal. Because the answer is the lowest option, the implementation rating is 'Does Not Apply'."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 33,
+  "out_tokens": 3542,
+  "tokens": {
+   "input": 1207,
+   "output": 3542,
+   "cache_read": 17649,
+   "cache_write": 19115
+  },
+  "cost_usd": 0.227
+ },
+ "opened": [],
+ "searches": []
+}

@@ -1,0 +1,262 @@
+{
+ "name": "chile-dossier-ink-readerA-personhood",
+ "key": "personhood",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  27,
+  29,
+  31,
+  33
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:09:14.053Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "retención | retener | documentos de identidad | Artículo 43 | Artículo 44 | Artículo 16",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549",
+    "find": "retenga | retener | Artículo 43 | Artículo 44 | documento de identidad | Artículo 70",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "Artículo 43.- | Artículo 44.- | retener | retención | Artículo 70.- | autoriza para desarrollar actividades remuneradas | Artículo 16.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "actividades remuneradas | Artículo 14.- | Artículo 36.- | Artículo 46.- | Artículo 13.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "actividad lícita | Artículo 68.- | Artículo 78.- | Artículo 165.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "retendrá | retenid | requis | incautac | Artículo 103.- | documentos de identidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984&idParte=",
+    "find": "Art. 242 | Art. 470 | destruyendo o inutilizando | Art. 193",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984&idParte=",
+    "find": "inutiliz | sustrajere o destruyere | destruyere",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/cp/470",
+    "find": "5° | inutilizando",
+    "ok": true
+   },
+   {
+    "url": "https://chile.justia.com/nacionales/codigos/codigo-penal/gdoc/",
+    "find": "Art. 242 | Art. 193 | inutilizando | Art. 487 | Art. 484",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1173643",
+    "find": "Artículo 26 | irregularidad migratoria | inscrito en el Servicio",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+    "find": "Art. 28 | Art. 29 | Artículo 28 | Artículo 29 | nacimiento",
+    "ok": true
+   },
+   {
+    "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf",
+    "find": "Artículo 26.- | irregularidad migratoria",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+    "find": "Art. 28. | Art. 29. | dentro del plazo | inscripción de un nacimiento",
+    "ok": true
+   },
+   {
+    "url": "https://www.chilevision.cl/noticias/nacional/hijo-de-extranjero-transeunte-defensoria-de-la-ninez-cuestiona-circular-del-registro-civil/",
+    "find": "inscripción | Circular | apatridia",
+    "ok": true
+   },
+   {
+    "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf",
+    "find": "procedimientos sencillos y rápidos",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+    "find": "atrasad | retrasad | pendientes | resueltas",
+    "ok": true
+   },
+   {
+    "url": "https://chile.justia.com/nacionales/decretos/d-s-n-84/gdoc",
+    "find": "Artículo 21 | confiscar | destruir o intentar destruir",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+    "find": "Trabajadores Migratorios | artículo 5 | tratados internacionales",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "Artículo 5º | Es deber de los órganos del Estado respetar y promover",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
+    "find": "pasaporte",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 retener documentos de identidad extranjero empleador prohibición artículo",
+   "Ley 21.325 versiones modificaciones 2025 2026 leychile \"Ley 21325\" modifica ley de migración",
+   "Chile retención de pasaporte trabajador extranjero empleador ilegal Dirección del Trabajo dictamen",
+   "Chile \"retención de documentos\" ley delito trata de personas código penal migrantes pasaporte",
+   "Decreto 296 2022 reglamento ley 21.325 \"documentos\" retención empleador pasaporte trabajador migrante prohibido retener",
+   "Código Penal Chile \"inutilizando en todo o en parte algún proceso, expediente, documento\" artículo 470",
+   "Código Penal Chile artículo 242 \"empleado público que sustrajere o destruyere documentos o papeles\"",
+   "Ley 4.808 registro civil artículo 28 \"deberá requerirse\" inscripción nacimiento plazo sesenta días",
+   "Ley 21.430 artículo 26 \"irregularidad migratoria de cualquiera de sus padres\" inscrito Registro Civil",
+   "Chile inscripción de nacimiento hijos de migrantes irregulares Registro Civil cifras 2025 nacimientos inscritos padres extranjeros",
+   "Servicio Nacional de Migraciones solicitudes de residencia pendientes atraso 2025 2026 Contraloría demora cédula extranjeros",
+   "Decreto 84 2005 promulga Convención Internacional protección derechos todos los trabajadores migratorios Chile leychile",
+   "Corte Suprema Chile aplica \"Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios\" artículo 22 expulsión amparo sentencia",
+   "Chile trata laboral \"retención de pasaportes\" OR \"retenían sus pasaportes\" OR \"les quitaban los pasaportes\" trabajadores extranjeros condena fiscalía"
+  ],
+  "cost_usd": 1.5098772000000005,
+  "error": null,
+  "limit": false,
+  "turns": 37,
+  "usage": {
+   "input_tokens": 48,
+   "cache_creation_input_tokens": 93041,
+   "cache_read_input_tokens": 1267760,
+   "output_tokens": 17139,
+   "output_tokens_details": {
+    "thinking_tokens": 8125
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 93041,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 4648,
+     "cache_read_input_tokens": 93504,
+     "cache_creation_input_tokens": 1192,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1192
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 5.02
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 27,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "National law in Chile protects this right in the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families. Chile promulgated it by Supreme Decree No. 84 of 2005 of the Ministry of Foreign Affairs (Decreto Supremo N° 84/2005), published in the Diario Oficial on 8 June 2005. Article 21 provides: 'No person, other than a public official duly authorized by law, may confiscate, destroy or attempt to destroy identity documents, documents authorizing entry to, stay, residence or establishment in the national territory, or work permits' ('Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad... ni permisos de trabajo'). Where confiscation is authorized, a detailed receipt must be given. The Constitution (Constitución Política), Art. 5, second paragraph, makes it 'the duty of State organs to respect and promote' the rights 'guaranteed... by the international treaties ratified by Chile and in force'. The Migration and Aliens Law (Ley N° 21.325 de Migración y Extranjería), Art. 11, requires the law to be read 'in harmony with' those treaties. Chilean courts apply promulgated human-rights treaties directly to migrants: in Rol 15.360-2025, which I read, the Supreme Court annulled an expulsion by applying Art. 3 of the Convention on the Rights of the Child, citing Decreto 830/1990. Art. 21 is a precise prohibition aimed at 'any person', so I treat it as directly applicable. No statute repeats it: Ley 21.325 contains no 'retener'/'retención' rule, and the only document-taking provision it has is the police power to 'retirar la documentación' of transit passengers against a special card, which is an authorized-official case. The coder's No rested only on Art. 137 and did not examine the treaty route. The Yes rests on a treaty, so confidence is medium-low. Implementation: an appeals-court press release (pjud.cl, Punta Arenas) reports a trafficking conviction, upheld on appeal, of an employer who 'retiene sus pasaportes' of eight migrant workers who had entered as tourists. The ban is enforced only when retention is part of trafficking, and I found no labour-inspection practice. This evidence concerns irregular or tourist-status workers. Rating: Sometimes, low confidence.",
+    "read": [
+     "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "https://chile.justia.com/nacionales/decretos/d-s-n-84/gdoc",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+     "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+     "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549"
+    ]
+   },
+   {
+    "question_id": 29,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "National law in Chile protects this right in two instruments. First, the Law on Guarantees and Comprehensive Protection of the Rights of Children and Adolescents (Ley N° 21.430 sobre Garantías y Protección Integral de los Derechos de la Niñez y Adolescencia), Art. 26. It gives every child the right 'from birth... to be registered in the Civil Registry and Identification Service without delay' ('a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación'). It adds that these rights 'shall not be affected or restricted in any way by the irregular migration status of either parent', of their representatives or of their carers. It also obliges the Registry to provide 'simple and rapid procedures' for registering newborns. Second, the Civil Registry Law (Ley N° 4.808 sobre Registro Civil), Art. 3, requires the births book to record 'the births that occur in the territory of each commune', with no condition on the parents' nationality or status. Registration therefore covers all children born in Chile, whatever the parents' status. I read both texts; Art. 26 is unchanged in the single version on LeyChile. Implementation: the live problem is nationality, not registration. Registry Circular No. 14 (April 2026) instructs that children of parents in an irregular situation be entered as 'hijo de extranjero transeúnte' (child of a foreigner in transit). The Defensoría de la Niñez (children's ombudsman) criticised this as creating a risk of statelessness (Chilevisión, 25 April 2026). That presupposes these births are being registered. I found no reports of refusals to register. 'Usually' reflects registration with a documented gap in how nationality is recorded. Confidence medium, because the practice sources are press reports of the ombudsman's statements rather than registration statistics.",
+    "read": [
+     "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1173643",
+     "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+     "https://www.chilevision.cl/noticias/nacional/hijo-de-extranjero-transeunte-defensoria-de-la-ninez-cuestiona-circular-del-registro-civil/"
+    ]
+   },
+   {
+    "question_id": 31,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "National law in Chile protects this right in Ley N° 21.325 (Migration and Aliens Law). Art. 43 requires temporary and permanent residents to apply to the Registro Civil (Civil Registry) for an identity card (cédula de identidad) within thirty days. The card 'shall be issued in accordance with the names and the period of validity recorded in the residence permit'. It keeps its validity while a renewal is pending, provided the holder shows a residence certificate in process ('certificado de residencia en trámite'). Under Art. 45, a valid card 'is sufficient to prove' regular residence status, and the permit can also be entered in the passport. Under Art. 44, any public body, education or health provider that needs to identify a foreigner must ask the Registry to assign a national identification number (Rol Único Nacional), which reaches irregular migrants too. Work status is also documented. Art. 78 says permanent residence 'authorizes the holder to carry out any lawful activity'. Art. 50 bars holders of short-term stay permits (permanencia transitoria) from paid work unless the Servicio Nacional de Migraciones (SERMIG, the migration service) authorizes it. Art. 49 entitles short-term entrants to a document proving their entry. I read Arts. 43, 44, 45, 49, 50 and 78. The mandate fully covers regular residents; irregular migrants receive only an identification number. Implementation: SERMIG's Cuenta Pública Participativa 2026 (public accounts report) reports large volumes issued in 2025: 102,850 temporary residences granted in Chile, 152,784 abroad and 66,834 permanent residences. It also reports 185,250 temporary or permanent residence applications delayed as of 11 March 2026. Press reports describe Contraloría (Comptroller General) disciplinary proceedings over the delays. 'Sometimes; Usually' fits: documents are issued, but with systemic backlogs. Confidence medium; the evidence comes from SERMIG's own data.",
+    "read": [
+     "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf"
+    ]
+   },
+   {
+    "question_id": 33,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "National law in Chile protects this right in the Penal Code (Código Penal) and in the Migrant Workers Convention as promulgated by Decreto Supremo N° 84/2005. The coder cited no Chilean source: its quote was from Colombia's code, and it named Chilean articles it had not read. I read them myself. Art. 242 punishes the public employee who 'substraiga o destruya documentos o papeles que le estuvieren confiados por razón de su cargo' (removes or destroys documents entrusted to them by reason of office). Art. 470 No. 5 punishes those who defraud 'by removing, hiding, destroying or rendering useless, in whole or in part, any proceeding, file, document or other paper of any kind'. Arts. 484–487 punish damage to another's property. These offences protect any person's documents, including migrants' identity cards and permits. They are general rules, like the Argentine and Colombian provisions in the MRD examples, and Art. 470 No. 5 requires a fraud. Convention Art. 21, which I read in DS 84/2005, forbids anyone but an authorized official to 'destruir o intentar destruir' identity, residence or work documents. It adds that 'in no case shall it be permitted to destroy the passport' of a migrant worker. Under Constitution Art. 5, second paragraph, it binds State organs. I read the Penal Code from the Justia/BCN compilation (an older consolidation) and iura.cl for Art. 470; the consolidated LeyChile text did not return the passages, so I cannot exclude a later amendment, but none affecting these offences turned up. Implementation: I found no documented reports, positive or negative, of migrants' documents being destroyed or of related prosecutions. 'Usually' is the MRD default for general penal provisions; confidence low.",
+    "read": [
+     "https://chile.justia.com/nacionales/codigos/codigo-penal/gdoc/",
+     "https://iura.cl/cp/470",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1984&idParte=",
+     "https://chile.justia.com/nacionales/decretos/d-s-n-84/gdoc",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    ]
+   }
+  ]
+ }
+}

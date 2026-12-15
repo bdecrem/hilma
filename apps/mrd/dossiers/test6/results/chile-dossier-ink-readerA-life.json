@@ -1,0 +1,210 @@
+{
+ "name": "chile-dossier-ink-readerA-life",
+ "key": "life",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  9,
+  11,
+  13
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:05:54.302Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "trata de personas | tráfico ilícito de migrantes | víctimas | uso de la fuerza | Artículo 13",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "frontera | arma de fuego | letal | migra | Artículo 1 | infraestructura crítica | resguardo",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Artículo 3.- | Artículo 4 | Artículo 5 | Artículo 13 | Artículo 14 | Artículo 15 | último recurso",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Las reglas para el uso de la | armamento letal | Deber de advertencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "trata de personas | tráfico de migrantes | tráfico ilícito | víctima | sanción penal | no podrán ser sancionad",
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15261-25",
+    "find": "Ley N | Publicada | Oficio | trámite | Cámara",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+    "find": "411 bis | 411 ter | 411 quáter | 411 quinquies | 411 sexies | 411 septies | 411 octies | víctima",
+    "ok": true
+   },
+   {
+    "url": "https://www.state.gov/reports/2025-trafficking-in-persons-report/chile",
+    "find": "penaliz | unlawful acts | compelled | immigration violation | deport | irregular",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/19/buscan-tipificarlo-como-delito-como-se-castiga-actualmente-el-ingreso-clandestino-a-chile.shtml",
+    "find": "artículo 9 | no es constitutiva de delito | expulsión | sanción",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/09/44420/01/2789754.pdf",
+    "find": "uso de la fuerza | zonas fronterizas | migra | artículo 32",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189483",
+    "find": "Artículo 7 | Artículo 10 | Artículo 11 | arma de fuego | letal | impedir el ingreso | fuerza",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483",
+    "find": "Artículo 10 | Artículo 11 | arma | letal | legítima defensa",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2024/02/01/enfrentamiento-a-disparos-se-habria-generado-en-frontera-de-chile-con-bolivia-por-furgon-con-migrantes.shtml",
+    "find": "disparos | lesionados | migrantes | Ejército",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "Artículo 9.- | Artículo 13.- | Artículo 71.- | fecha_version",
+    "ok": true
+   },
+   {
+    "url": "https://www.projurepucv.cl/index.php/rderecho/article/view/1537",
+    "find": "no penalización | norma expresa | carece | resumen",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "ley reglas del uso de la fuerza Chile 2025 publicada Diario Oficial arma de fuego",
+   "ingreso clandestino delito ley 2026 Chile migrantes publicada Diario Oficial modifica ley 21.325",
+   "\"ingreso clandestino\" delito Cámara de Diputados despacha ley promulgada noviembre 2026",
+   "delito de ingreso clandestino Chile ley publicada Diario Oficial 2026 \"Ley N°\"",
+   "ingreso clandestino proyecto Senado despacha particular tercer trámite octubre noviembre diciembre 2026",
+   "reglas de uso de la fuerza Fuerzas Armadas frontera norte migrantes decreto 2026 zonas fronterizas",
+   "decreto con fuerza de ley N° 1 de 2023 Interior resguardo de las áreas de zonas fronterizas Fuerzas Armadas facultades uso de la fuerza texto",
+   "migrante herido disparo militares frontera Colchane paso no habilitado Ejército INDH",
+   "frontera norte Chile 2026 militares disparos migrantes Escudo Fronterizo denuncia uso de la fuerza"
+  ],
+  "cost_usd": 1.4037483999999998,
+  "error": null,
+  "limit": false,
+  "turns": 27,
+  "usage": {
+   "input_tokens": 40,
+   "cache_creation_input_tokens": 89353,
+   "cache_read_input_tokens": 980134,
+   "output_tokens": 19219,
+   "output_tokens_details": {
+    "thinking_tokens": 8972
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 89353,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3126,
+     "cache_read_input_tokens": 87387,
+     "cache_creation_input_tokens": 1966,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1966
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 4.83
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 9,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I agree with the No, but on a fuller legal basis than the coder had, since the coder read only Arts. 24-25 of Ley 21.325. I read the norms that actually govern force at the border. DFL N° 1 (2023), Arts. 10-11, authorises force in guarding border zones 'only when strictly necessary to fulfil the duty' of guarding them. Its Art. 10(f) expressly contemplates force against aggression 'against the duty of guarding Border-Zone Areas'. Ley 21.849 (Diario Oficial, 16 Oct 2026), Arts. 1-3 and 7, defines use of force as a power to 'enforce the law' that 'may cause injury and even death'. Force at entry is regulated, not prohibited. Citation: No protection of this right in Chile. The Decree with Force of Law for the Guarding of Border-Zone Areas (Decreto con Fuerza de Ley N° 1, 2023, Ministry of the Interior) gives the armed forces and police deployed in border zones powers of identity check, search and arrest (Art. 1). People caught crossing at an unauthorised point are handed to the Policía de Investigaciones (Art. 7). Art. 10 permits force 'only when strictly necessary' to guard the border area, subject to legality, proportionality and graduated escalation. Art. 11 sets graded rules running from deterrent deployment through riot-control weapons to firearms. The general use-of-force law (Ley N° 21.849, 2026) sets principles of necessity and rationality for Carabineros, the PDI and, in certain cases, the armed forces. Ley 21.325, Arts. 24 and 131, requires entry through authorised crossings and orders immediate turn-back (reconducción) of people caught evading control. These norms limit force but do not prohibit it as a means of preventing entry. Implementation does not apply.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1189483",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+     "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/09/44420/01/2789754.pdf"
+    ]
+   },
+   {
+    "question_id": 11,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "The coder's No rested only on Ley 21.325, Arts. 24-25, and the coder flagged that firearm rules might change it; they do. DFL N° 1 (2023), Art. 11, Rule 8, governs the forces guarding border zones and limits firearms to life-threatening confrontations. The DFL's only version dates from 2023, and the April 2026 decree on border deployment cites it as in force. Ley 21.849 (2026), Art. 12, Rule 8, limits lethal weapons for the armed forces in the same way. I would code Yes, as the MRD did for Peru. Practice evidence (press only): in Feb 2024 soldiers fired two shots at a vehicle carrying 17 irregular migrants that failed to stop in Colchane; no one was hurt and the case went to the Fiscalía. I found no documented killings of migrants by Chilean border forces from 2021 to 2026. This supports Usually; confidence is medium because no INDH or UN source was found. Citation: National law in Chile protects this right in the Decree with Force of Law for the Guarding of Border-Zone Areas (Decreto con Fuerza de Ley N° 1, 2023, Ministry of the Interior), Arts. 7, 10 and 11. Art. 11, Rule 8, allows firearms only 'as a last resort, when the previous measures prove insufficient, and only in a confrontation with persons who use or are about to use firearms or other lethal weapons, or otherwise endanger the lives of other persons'. They must be avoided 'especially in the presence of minors'. Art. 7 requires people caught entering at an unauthorised point to be handed to the Policía de Investigaciones, not repelled. Art. 10 requires necessity, proportionality and graduated escalation, with firearms 'as a last resort'. The Law on Rules of Use of Force (Ley N° 21.849, 2026), Art. 12, Rule 8, likewise limits lethal weapons used by the armed forces to threats to life, refusal to give up a weapon, or attacks on critical infrastructure. Limit: for police acting under the general law, Ley 21.849, Art. 7 No. 5, also allows potentially lethal force to detain a person resisting authority or to prevent escape. That rule is broader than one confined to threats to life.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/09/44420/01/2789754.pdf",
+     "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2024/02/01/enfrentamiento-a-disparos-se-habria-generado-en-frontera-de-chile-con-bolivia-por-furgon-con-migrantes.shtml"
+    ]
+   },
+   {
+    "question_id": 13,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No, government may punish trafficked or smuggled migrants",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current consolidated Ley 21.325 (version in force from 2 Jun 2026), Arts. 7, 9, 13 and 71, and the index of Penal Code § V bis, Arts. 411 bis-411 octies; no article there is about victim non-punishment. Art. 9 decriminalises irregular migration as such. Nothing exempts trafficking victims from prosecution for offences they were compelled to commit. The Pro Jure (2025/26) abstract confirms that Chilean law 'lacks an express norm' on this. The bill to criminalise clandestine entry (Boletín 15.261-25) includes a dismissal clause for trafficking victims. It was approved by the Senate only in general in May 2026, and I found no later report of its enactment or publication, so it is not law. Citation: No protection of this right in Chile. The Law on Migration and Foreigners (Ley N° 21.325 de Migración y Extranjería), Art. 9, states that 'irregular migration does not constitute a crime'. That shields smuggled and trafficked migrants from prosecution for irregular entry or stay alone, which carry only administrative sanctions and expulsion (Arts. 127, 131). Art. 13 grants 'special treatment' and a possible visa to victims of trafficking or smuggling. Art. 71 gives trafficking victims the right to apply for at least 12 months' temporary residence and bars their repatriation where they face grave danger. Neither provides immunity from prosecution. The Penal Code (Código Penal), Arts. 411 bis-411 octies (inserted by Ley N° 20.507), punishes smugglers and traffickers but has no non-punishment clause for victims. Trafficked or smuggled migrants can therefore be prosecuted for offences such as document fraud or crimes compelled by traffickers. The bill to criminalise clandestine entry would add a dismissal for trafficking victims but has not been enacted.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+     "https://www.projurepucv.cl/index.php/rderecho/article/view/1537",
+     "https://www.state.gov/reports/2025-trafficking-in-persons-report/chile",
+     "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/19/buscan-tipificarlo-como-delito-como-se-castiga-actualmente-el-ingreso-clandestino-a-chile.shtml"
+    ]
+   }
+  ]
+ }
+}

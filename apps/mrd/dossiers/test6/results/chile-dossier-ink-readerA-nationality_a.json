@@ -1,0 +1,219 @@
+{
+ "name": "chile-dossier-ink-readerA-nationality_a",
+ "key": "nationality_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  63,
+  65,
+  67,
+  69
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:15:50.874Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+    "find": "Artículo 2 | Artículo 8 | cancel | refugiad | 12.927 | indigno",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 88 | Nacionalización calificada | refugiado",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | Artículo 79",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1012435",
+    "find": "residencia permanente | residencia definitiva | Artículo 13 | nacionaliza",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302",
+    "find": "Art. 11 | La nacionalidad chilena se pierde | cancelación de la carta | Art. 12",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+    "find": "nacionalización | cartas otorgadas | pendientes | refugiad",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/nacionalidad/perdida",
+    "find": "cancelación | indigno | 12.927 | condena",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+    "find": "3. Cartas de Nacionalización | cartas otorgadas | rechaz | stock",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+    "find": "calificada | en trámite al 31 | nacionalización en trámite | tiempos de tramitación de las cartas",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/07/13/suprema-ordena-resolver-solicitudes-de-nacionalizacion-pendientes/",
+    "find": "nacionalización | plazo | Rol",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/02/14/cuestionan-ante-el-tc-norma-que-permite-rechazar-la-carta-de-nacionalizacion-por-criterios-de-indignidad/",
+    "find": "indignidad | artículo 8 | rechaz | cancel",
+    "ok": true
+   },
+   {
+    "url": "https://www.doe.cl/alerta/10072023/202307104004",
+    "find": "cancelar la carta de nacionalización | Boletín | 5.142",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+    "find": "nacionalización | cartas | pendientes",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "cancelación carta de nacionalización Corte Suprema recurso artículo 12 indigno",
+   "cartas de nacionalización otorgadas 2024 2025 Servicio Nacional de Migraciones cifras",
+   "\"cancelación\" \"carta de nacionalización\" decreto 2025 OR 2026 condenado Consejo de Ministros",
+   "\"canceló la carta de nacionalización\" OR \"cancelar la carta de nacionalización\" Chile gobierno caso",
+   "refugiados reconocidos Chile nacionalización ACNUR carta de nacionalización refugiado obstáculos"
+  ],
+  "cost_usd": 0.9160218999999998,
+  "error": null,
+  "limit": false,
+  "turns": 20,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 69787,
+   "cache_read_input_tokens": 529139,
+   "output_tokens": 9577,
+   "output_tokens_details": {
+    "thinking_tokens": 3566
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 69787,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3614,
+     "cache_read_input_tokens": 68978,
+     "cache_creation_input_tokens": 2541,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2541
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.1
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 63,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Only major convictions (e.g., criminal offenses) can lead to loss of citizenship status",
+      "implementation": "Usually; Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Law: I read the consolidated texts on LeyChile. Constitution Art. 11 (current) lists loss of nationality \"3º.- Por cancelación de la carta de nacionalización\". The old conviction-based ground was removed in 2005, and Art. 12 allows an appeal to the full Supreme Court that suspends the measure. DS 5.142/1960 Art. 8 (latest version 12-Feb-2022, last amended by Ley 21.325) allows cancellation for grant in breach of Art. 3 (now repealed), \"ocurrencias que hagan indigno al poseedor\" (events making the holder unworthy), or a conviction \"por alguno de los delitos contemplados en la ley número 12,927\" (State Security Law). It needs the agreement of the Council of Ministers and a presidential decree. Ley 21.325 Arts. 84-87 (current, which already include 2026 amendments elsewhere) only add bars at the application stage (Art. 86). The 2023 government bill (Boletín 16072-06), which would have made any conviction for a crime grounds for cancellation through a new Art. 86 bis, has not been enacted. The conviction ground is therefore limited to serious criminal offences, so 50 stands. One caveat: the open-ended 'indignidad' clause is discretionary. The Interior Ministry has relied on it to deny applications over minor matters that never led to a conviction; this is the subject of a 2026 inaplicabilidad challenge at the Constitutional Court (TC), which I know only from a Diario Constitucional report. I found no case of it being used to cancel a carta. Implementation: my searches found no reported cancellation decrees and no Supreme Court Art. 12 cases on cancellation in recent years. The rating rests on that absence, so confidence is low.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.doe.cl/alerta/10072023/202307104004",
+     "https://www.diarioconstitucional.cl/2026/02/14/cuestionan-ante-el-tc-norma-que-permite-rechazar-la-carta-de-nacionalizacion-por-criterios-de-indignidad/",
+     "https://serviciomigraciones.cl/nacionalidad/perdida"
+    ]
+   },
+   {
+    "question_id": 65,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "Law: DS 5.142 Art. 2 (current) provides that a carta \"podrá otorgarse ... a los extranjeros que hayan cumplido 18 años ... más de cinco años de residencia ... y que sean titulares del permiso de permanencia definitiva\". Ley 21.325 Art. 79 (current) lets holders of a temporary residence permit that allows it, including work permits, obtain residencia definitiva after 24 months. Art. 84 refers back to DS 5.142, and Art. 86 sets the conviction bars. So a pathway exists: Yes. Implementation: more recent evidence than the coder's undercuts 'Sometimes; Usually'. SERMIG Reporte 5 (March 2026) records 49,114 applications in 2024 and 39,683 in 2025, but only 2,207 and 815 cartas granted in those years. The SERMIG Cuenta Pública 2026 reports 8,558 applications resolved in 2025 and about 120,000 pending. In July 2026 the Supreme Court held delays of more than three years illegal and arbitrary, and SERMIG argued the carta is a discretionary 'gracia' rather than a right; I know these from Diario Constitucional's report, not the ruling itself. This is a systematic bottleneck, not a pathway that works in the main with gaps. The data cover all applicants and are not broken down by permit class.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+     "https://www.diarioconstitucional.cl/2026/07/13/suprema-ordena-resolver-solicitudes-de-nacionalizacion-pendientes/"
+    ]
+   },
+   {
+    "question_id": 67,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "Law: Ley 20.430 Art. 45 (current) gives recognised refugees and their families \"derecho a que se les otorgue un permiso de residencia permanente\". DS 5.142 Art. 2 then opens the carta to any foreigner with five years' residence and residencia definitiva. The same article provides that minors whose parent \"tenga la calidad de refugiados reconocidos por Chile\" may naturalise once one parent has obtained a carta, \"sin necesidad de cumplir cualquier otro requisito legal\". So a pathway exists: Yes. Implementation: I found no data on naturalisation of refugees or holders of humanitarian residence specifically. The general SERMIG figures show 815 cartas granted in 2025 against 39,683 applications, about 120,000 applications pending, and multi-year delays the Supreme Court found arbitrary in 2026. That points to 'Rarely; Sometimes' rather than 'Sometimes'. Evidence covers all applicants, not refugees as such, and recognitions themselves are few (163 in 2025), so confidence is low.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1012435",
+     "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+     "https://www.diarioconstitucional.cl/2026/07/13/suprema-ordena-resolver-solicitudes-de-nacionalizacion-pendientes/"
+    ]
+   },
+   {
+    "question_id": 69,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "Law: I checked the consolidated text of Ley 21.325 on LeyChile, which already includes 2026 amendments elsewhere. Art. 85 'Nacionalización calificada' is unchanged: permanent residents with \"dos años de residencia continuada\" qualify if they have been the spouse of a Chilean for at least two years with the marriage registered in Chile, are relatives of Chileans up to the second degree, or were adopted by Chileans. DS 5.142 Art. 2 also lets children of foreigners aged 14 or over apply with five years' residence and permanent residence. The 2023 bill raising the qualified period to three years has not been enacted. So a pathway exists: Yes. Implementation: SERMIG Reporte 5 confirms the qualified route operates but does not break down outcomes by route. The overall picture for 2024-2026 is 2,207 grants in 2024 and 815 in 2025, against 40-49k applications a year and about 120,000 pending (Cuenta Pública 2026), plus Supreme Court orders in 2026 to resolve applications stuck for years. That supports 'Rarely; Sometimes', not 'Sometimes; Usually'. Evidence covers all applicants.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=19444",
+     "https://www.doe.cl/alerta/10072023/202307104004",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+     "https://www.diarioconstitucional.cl/2026/07/13/suprema-ordena-resolver-solicitudes-de-nacionalizacion-pendientes/"
+    ]
+   }
+  ]
+ }
+}

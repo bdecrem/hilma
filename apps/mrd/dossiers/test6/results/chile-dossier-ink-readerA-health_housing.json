@@ -1,0 +1,202 @@
+{
+ "name": "chile-dossier-ink-readerA-health_housing",
+ "key": "health_housing",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  119,
+  123
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:23:18.737Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 15 | Artículo 18 | vivienda | acceso a la salud",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "Artículo 15 | Artículo 16 | Artículo 17 | Artículo 18 | 21816",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "21.816 | 21816 | Ley 21.655 | 17 bis",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/10/14/proponen-suspender-derechos-y-beneficios-sociales-a-extranjeros-en-situacion-migratoria-irregular/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+    "find": "inmigrantes | carente | residencia",
+    "ok": true
+   },
+   {
+    "url": "https://gentium.org/wp-content/uploads/2025/01/Informe-juridico-barreras-de-acceso-salud-publica.-31.1.25-GENTIUM-1.pdf",
+    "find": "barrera | pago | Fonasa | rechaz | número provisorio | conclusi",
+    "ok": true
+   },
+   {
+    "url": "https://www.fastcheck.cl/2026/03/26/servicios-colapsados-los-datos-que-marcaron-el-debate-para-restringir-beneficios-a-migrantes-irregulares/",
+    "find": "Fonasa | salud | vivienda | subsidio",
+    "ok": true
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10513483",
+    "find": "irregular | FONASA | denied | barrier | discrimination",
+    "ok": true
+   },
+   {
+    "url": "https://digitallibrary.un.org/record/4091536/files/E_C.12_CHL_CO_5-EN.pdf",
+    "find": "migrant | housing | irregular | health",
+    "ok": true
+   },
+   {
+    "url": "https://docs.un.org/en/E/C.12/CHL/CO/5",
+    "find": "migrant | housing | irregular",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/document/2132275.html",
+    "find": "migrant | housing | irregular",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/file/local/2132275/G2516659.pdf",
+    "find": "migrant | housing | irregular | asylum",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/file/local/2132275/G2516659.pdf",
+    "find": "Right to health | health services | Fonasa | primary health",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/25/que-beneficios-tienen-los-inmigrantes-irregulares-en-chile-proyecto-de-ley-busca-restringirlos.shtml",
+    "find": "Fonasa | salud | vivienda | subsidio | Registro Social",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1039424",
+    "find": "Extranjeros | extranjero | residencia definitiva",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1056499",
+    "find": "extranjero | Extranjeros | residencia",
+    "ok": true
+   },
+   {
+    "url": "https://faro.udd.cl/files/2025/12/br57-migracion-y-vivienda.pdf",
+    "find": "DS49 | 4,1% | 8,8% | residencia definitiva | arriendo",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 modificación 2025 2026 artículo 15 salud extranjeros irregulares proyecto de ley",
+   "Ley 21.816 migración extranjeros irregulares beneficios salud vivienda",
+   "\"Ley 21.816\" OR \"ley N° 21.816\"",
+   "boletín 17474-06 Senado migrantes irregulares beneficios fiscales tramitación",
+   "migrantes irregulares acceso salud Fonasa barreras 2024 2025 informe INDH Defensoría número provisorio rechazo atención",
+   "CMW/C/CHL/CO/2 concluding observations Chile 2021 health care migrants irregular situation access",
+   "Comité DESC observaciones finales Chile E/C.12/CHL/CO/5 migrantes salud vivienda situación irregular",
+   "decreto supremo 52 2013 subsidio de arriendo requisitos extranjeros cédula de identidad residencia leychile artículo",
+   "decreto 49 2011 MINVU \"residencia definitiva\" extranjeros postulante requisitos fondo solidario elección vivienda",
+   "Minvu subsidios habitacionales extranjeros porcentaje beneficiarios migrantes arriendo DS49 cifras 2024 2025"
+  ],
+  "cost_usd": 0.9897087999999999,
+  "error": null,
+  "limit": false,
+  "turns": 29,
+  "usage": {
+   "input_tokens": 38,
+   "cache_creation_input_tokens": 66821,
+   "cache_read_input_tokens": 768578,
+   "output_tokens": 8468,
+   "output_tokens_details": {
+    "thinking_tokens": 2616
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 66821,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2532,
+     "cache_read_input_tokens": 66444,
+     "cache_creation_input_tokens": 2108,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2108
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 4
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 119,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, for all visa types (including irregular migrants)",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the consolidated LeyChile text of Ley 21.325 (latest version 02-JUN-2026; the most recent amendment, Ley 21.816, only touches art. 88). Art. 15 is unchanged: foreigners 'residentes o en condición migratoria irregular ... tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales'. MINSAL Decreto 67/2015 (read) puts this into effect by adding to DS 110/2004 the 'Circunstancia Nº 4' (an undocumented migrant who signs a declaration of lack of means), which gives free FONASA Tramo A coverage. Boletín 17.474-06, which would let nationals be prioritised, is still in the Senate, and the Kaiser constitutional reform (Oct 2026) is only a motion, so neither is law; the top option stands. On practice, I read the CESCR concluding observations E/C.12/CHL/CO/5 (Oct 2025, para. 44: 'limited access to adequate health services for... migrants') and the 2023 qualitative study PMC10513483 (barriers tied to migration status, lack of information and discrimination, and Decreto 67 'not fulfilled in practice' in some cases). The BioBio 2026 explainer confirms that irregular migrants are enrolled in FONASA Tramo A. Together these show access that works in the main with documented gaps, i.e. 'Usually'; the practice sources cover migrants generally, including irregular migrants.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10513483",
+     "https://www.ecoi.net/en/file/local/2132275/G2516659.pdf",
+     "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/25/que-beneficios-tienen-los-inmigrantes-irregulares-en-chile-proyecto-de-ley-busca-restringirlos.shtml",
+     "https://www.diarioconstitucional.cl/2026/10/14/proponen-suspender-derechos-y-beneficios-sociales-a-extranjeros-en-situacion-migratoria-irregular/"
+    ]
+   },
+   {
+    "question_id": 123,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "In the current LeyChile text, Ley 21.325 art. 18 is unchanged: 'Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales'. I read the subsidy regulations themselves on LeyChile rather than relying on secondary pages. DS 49/2011 (Fondo Solidario de Elección de Vivienda), art. 3(b), requires a foreign applicant to present a 'Cédula de Identidad para Extranjeros, en la que conste su permanencia definitiva' together with the permanent-residence certificate. DS 52/2013 (rental subsidy), art. 16(b), requires a 'Cédula de Identidad para Extranjeros vigente', which a temporary resident can hold but an irregular migrant cannot. Regular migrants therefore have access (home-purchase subsidies only with permanent residence) and irregular migrants are excluded, so the conditional option is right. Boletín 17.474-06, which would require permanent residence for rental subsidies too, has not been enacted. On practice, CESCR E/C.12/CHL/CO/5 (2025, para. 40) notes 'the lack of specific measures to provide access to housing for refugees and migrants, including undocumented migrants, who face high levels of exclusion'. Faro UDD (Dec 2025, MINVU data) shows foreigners received 4.6% of DS1 subsidies in 2014-2024, against 8.8% of the population in 2024, with the share rising. Eligible regular migrants do obtain subsidies, but they are under-represented and widely excluded, which supports 'Sometimes' (arguably 'Sometimes; Usually'). Confidence is medium-low: no source documents eligible regular migrants being refused.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1039424",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1056499",
+     "https://www.ecoi.net/en/file/local/2132275/G2516659.pdf",
+     "https://faro.udd.cl/files/2025/12/br57-migracion-y-vivienda.pdf",
+     "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/03/25/que-beneficios-tienen-los-inmigrantes-irregulares-en-chile-proyecto-de-ley-busca-restringirlos.shtml"
+    ]
+   }
+  ]
+ }
+}

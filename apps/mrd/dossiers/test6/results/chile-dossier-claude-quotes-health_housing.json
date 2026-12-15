@@ -1,0 +1,137 @@
+{
+ "name": "chile-dossier-claude-quotes-health_housing",
+ "key": "health_housing",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  119,
+  123
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:08:45.268Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Artículo 15 | Artículo 16 | Artículo 18 | sin importar su condición migratoria | vivienda propia",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+    "find": "Circunstancia Nº 4 | carece de documentos",
+    "ok": true
+   },
+   {
+    "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS-49_FSEV-texto-DS-105_2014_23jul20.pdf",
+    "find": "nacionalidad extranjera | permanencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_52_2013_ACT_21_06_2017_Subsidio-Arriendo.pdf",
+    "find": "nacionalidad extranjera",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.08479289999999999,
+  "error": null,
+  "limit": false,
+  "turns": 7,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 15108,
+   "cache_read_input_tokens": 24004,
+   "output_tokens": 2182,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 15108,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 779,
+     "cache_read_input_tokens": 15377,
+     "cache_creation_input_tokens": 842,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 842
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.35
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 119,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 15 and Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts. 3 and 15 text match the original quotes."
+     },
+     {
+      "ref": "Decreto 67 de 2015 MINSAL",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Circunstancia Nº 4 text matches; published 10-MAR-2016."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 123,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts. 16 and 18",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 18 and Art. 16 text match."
+     },
+     {
+      "ref": "DS 49 de 2011 Art. 3(b)",
+      "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS-49_FSEV-texto-DS-105_2014_23jul20.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 3 b) requires foreigner ID showing permanencia definitiva."
+     },
+     {
+      "ref": "DS 52 de 2013 Art. 16(b)",
+      "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_52_2013_ACT_21_06_2017_Subsidio-Arriendo.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 16 b) matches."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

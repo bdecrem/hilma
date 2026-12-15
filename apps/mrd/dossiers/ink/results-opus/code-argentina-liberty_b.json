@@ -1,0 +1,277 @@
+{
+ "name": "code-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects migrants' right to challenge the legality, conditions and length of detention in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), arts. 18, 20 and 43, and in the Migration Law (Ley de Migraciones Nº 25.871), art. 70, with its Implementing Regulation (Decreto Nº 616/2010), arts. 70–72. Under Constitution art. 43, habeas corpus is available 'when the right harmed, restricted, altered or threatened is physical liberty, or in case of unlawful aggravation of the form or conditions of detention'. Anyone may file it on the detainee's behalf, and 'the judge shall decide immediately'. Art. 20 gives foreigners all the civil rights of citizens. Under the original text of Law 25.871 (in force on 31 December 2023 after DNU 138/2021 repealed DNU 70/2017), migration 'retention' can only be ordered by a competent judge 'by a reasoned decision', solely to carry out an expulsion. The court must be told immediately when the retention takes place. 'In all cases the time of retention may not exceed what is strictly indispensable to carry out the expulsion' (art. 70). Decree 616/2010 art. 70 limits retention to 15 calendar days, with one judicial extension of up to 30 days. During that time the migration authority must report to the court every 10 days on the reasons the measure should continue. Art. 72 of the Decree requires that retainees be held 'in adequate settings, separated from those detained for criminal causes'. Law 25.871 art. 71 allows provisional release on bail. Arts. 74–86 of the Law allow administrative and judicial review of expulsion decisions, with free legal aid and interpreters (art. 86). Taken together, these provisions give every migrant held under the Migration Law a judicial route to contest the lawfulness of detention, its conditions (habeas corpus for aggravated conditions) and its length (statutory limits under court supervision).",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 43 (last paragraph)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "When the right harmed, restricted, altered or threatened is physical liberty, or in case of unlawful aggravation of the form or conditions of detention ... habeas corpus may be filed by the affected person or anyone on their behalf and the judge shall decide immediately",
+     "quote_original": "agravamiento ilegítimo en la forma o condiciones de detención"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "In all cases the time of retention may not exceed what is strictly indispensable to carry out the expulsion of the foreigner.",
+     "quote_original": "En todos los casos el tiempo de retención no podrá exceder el estrictamente indispensable para hacer efectiva la expulsión del extranjero."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010, Implementing Regulation of the Migration Law)",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "The judicial authority may be asked to extend the retention for an additional maximum period of up to thirty (30) calendar days",
+     "quote_original": "podrá requerirse a la autoridad judicial que prolongue la retención por un plazo adicional máximo de hasta TREINTA (30) días corridos"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Decree 616/2010, Implementing Regulation of the Migration Law)",
+     "article": "Art. 72",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Retained foreigners must be housed in adequate settings, separated from those detained for criminal causes",
+     "quote_original": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales"
+    }
+   ],
+   "international": "ICCPR art. 9(4) and ACHR art. 7(6) have constitutional rank under Const. art. 75(22) and apply directly. The ICRMW (approved by Ley 26.202, supra-legal; art. 16(8)) applies as well.",
+   "implementation": "Usually",
+   "evidence": "The Global Detention Project's Argentina profile (2020) finds that migration-related detention is rarely used, that every retention requires a court order, and that the Public Defender's Office (Defensoría General de la Nación) has a specialised migration unit offering free legal aid. It also reports cases in which detention pending deportation went beyond the 45-day regulatory limit. The US State Department's 2023 human rights report says the law lets any person challenge the lawfulness of detention in court and that 'the government generally observed these requirements', though it notes delays and harsh conditions in places of detention generally. Overall, judicial control is the norm, with documented gaps on length and conditions.",
+   "evidence_sources": [
+    {
+     "title": "Global Detention Project, Argentina Immigration Detention Profile",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020
+    },
+    {
+     "title": "US Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "I could not open the Habeas Corpus Procedure Law (Ley 23.098), whose art. 3 covers aggravated conditions, so the answer rests on Constitution art. 43, which I did read. The GDP profile was written while DNU 70/2017 was in force (it was repealed in 2021). The practice evidence is partly general rather than migrant-specific, and there is little 2021–2023 data on migration retention itself."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), arts. 70–71 (original text, in force on 31 December 2023), and in its Implementing Regulation (Decreto Nº 616/2010), arts. 70–71. Detention ('retention') is not automatic. The Dirección Nacional de Migraciones must ask a competent judge, who orders retention 'by a reasoned decision' and solely to carry out an expulsion (Law art. 70). Before the expulsion order is final, retention is allowed only 'exceptionally and when the characteristics of the case justify it'. Decree 616/2010 art. 70 adds that in that situation the authorities 'may only request retention if there are objective circumstances that suggest the person will evade the measure'. The request must describe precisely the factors showing this, attach supporting documents and state the duration sought. The court must weigh individual criteria: roots in the country (home, habitual residence, family, business or work), the circumstances of the act that led to the expulsion, and the person's conduct during the proceedings. Even after a final order, the authorities may decide not to seek retention when the person shows they will leave within 72 hours. Law art. 70 requires release within 48 hours where a family tie to a native Argentine is shown, and art. 71 allows provisional release on bail. The bail may not be impossible to meet and must reflect 'personal situation' (Decree art. 71). Law art. 66 also forbids collective expulsion and requires each case to be decided individually. Together these provisions require a case-by-case judicial decision on every migration detention.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "shall request the competent judicial authority to order the person's retention, by a reasoned decision, for the sole and exclusive purpose of carrying it out",
+     "quote_original": "solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010, Implementing Regulation of the Migration Law)",
+     "article": "Art. 70",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "may only request retention if there are objective circumstances that suggest the person will evade the measure",
+     "quote_original": "sólo podrán solicitar su retención si existen circunstancias objetivas que hagan presumir que eludirá la medida"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Decree 616/2010)",
+     "article": "Art. 70 (criteria)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Roots, determined by domicile, habitual residence, seat of the family and of business or work.",
+     "quote_original": "Arraigo, determinado por el domicilio, residencia habitual, asiento de la familia y de sus negocios o trabajo."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871)",
+     "article": "Art. 66",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Each case of expulsion shall be examined and decided individually.",
+     "quote_original": "Cada caso de expulsión será examinado y decidido individualmente."
+    }
+   ],
+   "international": "ICCPR art. 9 and ACHR art. 7 (constitutional rank, Const. art. 75(22)) and the ICRMW (Ley 26.202, supra-legal) prohibit arbitrary detention and apply directly.",
+   "implementation": "Usually",
+   "evidence": "The Global Detention Project (2020) reports that migration detention is rarely used in Argentina, that it requires a court order on the migration authority's request, and that minors are not detained. It also notes that the law does not expressly require alternatives to detention to be considered, and that detention has sometimes run past the time limits. The US State Department's 2023 report says detention safeguards are generally observed. Neither source gives a systematic account of how individualised the 2021–2023 retention orders were.",
+   "evidence_sources": [
+    {
+     "title": "Global Detention Project, Argentina Immigration Detention Profile",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020
+    },
+    {
+     "title": "US Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The protection rests on the statute and the regulation, not on case law. Migrant-specific practice evidence for 2019–2023 is thin, and the GDP profile describes the DNU 70/2017 period. The detention criteria apply in full where the expulsion order is not yet final. For final orders the decree requires a reasoned judicial order and allows retention to be waived case by case."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right for everyone, including migrants, in the Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994), arts. 18, 20 and 75(22), and in the Criminal Code (Código Penal de la Nación, Ley Nº 11.179), arts. 144 bis–144 quinto. Art. 18 abolishes 'forever ... every kind of torment and flogging'. It requires prisons to be 'healthy and clean, for security and not for punishment', and makes the judge who authorises any measure that 'mortifies' detainees beyond what security requires responsible for it. Art. 20 gives foreigners all the civil rights of citizens. Under art. 75(22), the Convention against Torture, ICCPR art. 7 and American Convention art. 5 have constitutional rank. All three prohibit torture and cruel, inhuman or degrading treatment, and they apply directly. The Criminal Code punishes officials who torture persons 'legitimately or illegitimately deprived of their liberty', with 8 to 25 years' imprisonment. Torture includes severe psychological suffering, and private individuals who commit it are punished too (art. 144 ter). Officials who inflict 'vejaciones' (humiliating ill-treatment) or 'apremios ilegales' (unlawful coercion) on any person, or 'severities, humiliations or unlawful coercion' on prisoners, are also punished (art. 144 bis). So are failures to prevent or report torture (arts. 144 quater–quinto). The protection applies regardless of nationality or migration status. Decree 616/2010 art. 72 also requires that migrants held in migration retention be housed in adequate settings, separate from criminal detainees. Both torture and cruel, inhuman or degrading treatment are therefore covered.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 18",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "Abolished forever are the death penalty for political causes, every kind of torment and flogging.",
+     "quote_original": "Quedan abolidos para siempre la pena de muerte por causas políticas, toda especie de tormento y los azotes."
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 20",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "Foreigners enjoy in the territory of the Nation all the civil rights of the citizen",
+     "quote_original": "Los extranjeros gozan en el territorio de la Nación de todos los derechos civiles del ciudadano"
+    },
+    {
+     "instrument": "Código Penal de la Nación Argentina, Ley Nº 11.179 (Criminal Code)",
+     "article": "Art. 144 ter",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+     "quote": "the public official who imposes on persons, legitimately or illegitimately deprived of their liberty, any kind of torture",
+     "quote_original": "el funcionario público que impusiere a personas, legítima o ilegítimamente privadas de su libertad, cualquier clase de tortura."
+    },
+    {
+     "instrument": "Código Penal de la Nación Argentina, Ley Nº 11.179 (Criminal Code)",
+     "article": "Art. 144 bis",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+     "quote": "The public official who imposes on the prisoners in their custody severities, humiliations, or unlawful coercion.",
+     "quote_original": "El funcionario público que impusiere a los presos que guarde, severidades, vejaciones, o apremios ilegales."
+    }
+   ],
+   "international": "The Convention against Torture, ICCPR (art. 7) and American Convention (art. 5) have constitutional rank under Const. art. 75(22) and apply directly. OPCAT (supra-legal) is implemented through the National Preventive Mechanism (Ley 26.827).",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The US State Department's 2023 report records credible reports of 'torture or cruel, inhuman, or degrading treatment or punishment by federal and provincial officials'. The Prison Ombudsman (PPN) logged 117 cases of abuse in January–June 2023, prisons are overcrowded and harsh, and impunity remains a significant problem. The Global Detention Project cites the UN Subcommittee on Prevention of Torture's finding that ill-treatment is structural in Argentine places of detention, and its 2020 visit was suspended. Foreigners made up about 19% of federal prisoners in 2019 and are exposed to the same conditions. CELS has documented institutional and police violence against Senegalese street vendors in Buenos Aires. Migration retention itself is rare, and I found no specific reports of ill-treatment in it.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    },
+    {
+     "title": "Global Detention Project, Argentina Immigration Detention Profile",
+     "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+     "year": 2020
+    },
+    {
+     "title": "CELS, search results on violence against the Senegalese community in CABA",
+     "url": "https://www.cels.org.ar/web/?s=senegaleses",
+     "year": null
+    }
+   ],
+   "confidence": "medium",
+   "notes": "I read Criminal Code arts. 144 bis–ter from InfoLEG's consolidated text. These articles date from Ley 23.097 (1984) and were unchanged on 31 December 2023. Most practice evidence covers detainees generally rather than migrants. The migrant-specific evidence (CELS on Senegalese vendors) comes only from search-page snippets I saw; I did not read the full reports."
+  }
+ },
+ "meta": {
+  "turns": 29,
+  "calls": 27,
+  "searches": 7,
+  "reads": 20,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 346,
+  "out_tokens": 13404,
+  "tokens": {
+   "input": 1243,
+   "output": 13404,
+   "cache_read": 804509,
+   "cache_write": 60079
+  },
+  "cost_usd": 0.9063
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 70 | ARTICULO 71 | ARTICULO 72 | ARTICULO 61 | ARTICULO 86 | ARTICULO 69 | ARTICULO 74"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 18 | Artículo 43 | Artículo 20"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "hábeas corpus | agravamiento ilegítimo"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 70 | ARTICULO 71 | ARTICULO 72"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "prolongue la retenci | excepcional | cada DIEZ"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/24/texact.htm",
+   "find": "Artículo 3 | agravación ilegítima | ARTICULO 3"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=23098",
+   "find": null
+  },
+  {
+   "url": "https://www.saij.gob.ar/23098-nacional-habeas-corpus-lns0002911-1984-09-28/123456789-0abc-defg-g11-92000scanyel",
+   "find": "Artículo 3 | agravación"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=16340",
+   "find": "hábeas corpus | Habeas Corpus | agravación"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=23098&anio=1984",
+   "find": "id= | verNorma"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-16340",
+   "find": "Agravación | Artículo 3"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+   "find": "ARTICULO 144 bis | ARTICULO 144 ter | ARTICULO 144 quater"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": null
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": "2.5 | Length of detention | Procedural standards | habeas corpus | Procuración Penitenciaria | conditions of detention"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "detention | retention | torture | ill-treatment | expulsion"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW%2FC%2FARG%2FCO%2F2&Lang=en",
+   "find": "detention | retention | torture | ill-treatment | deprivation of liberty"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+   "find": "Torture and Other Cruel | Prison and Detention Center Conditions | Arbitrary Arrest | migrants | Procuración Penitenciaria"
+  },
+  {
+   "url": "https://www.cels.org.ar/web/?s=senegaleses",
+   "find": null
+  },
+  {
+   "url": "https://www.cels.org.ar/web/?s=Comit%C3%A9+para+la+Eliminaci%C3%B3n+de+la+Discriminaci%C3%B3n+Racial",
+   "find": "href | CERD | migrantes"
+  },
+  {
+   "url": "https://www.globaldetentionproject.org/countries/americas/argentina",
+   "find": "exceeded these limits | ill-treatment | Senegal | Committee against Torture | abuse | habeas"
+  }
+ ],
+ "searches": [
+  "Ley 23.098 hábeas corpus artículo 3 agravación ilegítima de la forma y condiciones infoleg",
+  "Ley 23.098 procedimiento de hábeas corpus texto infoleg \"agravación ilegítima de la forma y condiciones\"",
+  "Ley 23098 habeas corpus infoleg norma.htm",
+  "\"23.098\" hábeas corpus \"Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad\"",
+  "retención migrantes Dirección Nacional de Migraciones expulsión detención informe CELS PPN 2022",
+  "Argentina migrant detention retention expulsion human rights report 2022",
+  "CELS violencia policial migrantes senegaleses manteros Buenos Aires 2021 2022"
+ ]
+}

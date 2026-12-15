@@ -1,0 +1,270 @@
+{
+ "name": "chile-dossier-ink-readerA-nationality_b",
+ "key": "nationality_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  71,
+  133,
+  137
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:16:27.455Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "nacionalización | apátrida | regularización | Artículo 155",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "Artículo 10 | Artículo 11 | transeúntes | carta de nacionalización",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 84 | Artículo 85 | Artículo 86 | Artículo 87 | regularización de extranjeros | apatridia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Versión | Última modificación | Ley 21.655 | Artículo 155.- | 8. Disponer",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444",
+    "find": "renuncia | Artículo 2 | Artículo 3 | Artículo 12 | juramento | nacionalidad anterior",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/09/09/suprema-reconoce-nacionalidad-chilena-a-nino-inscrito-como-hijo-de-extranjero-transeunte/",
+    "find": "Rol | transeúnte | 173 | apátrida",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2025/10/25/un-reglamento-que-no-se-dicta-una-ley-que-no-se-aplica-y-ninos-y-ninas-que-sufren-las-consecuencias-por-no-existir-ante-la-ley-por-macarena-rodriguez/",
+    "find": "173 | apatridia | reglamento | Registro Civil",
+    "ok": true
+   },
+   {
+    "url": "https://www.chileatiende.gob.cl/fichas/2410",
+    "find": "renunciar | renuncia | nacionalidad de origen | doble nacionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/fade9597-d4a6-4f93-bc37-8429ff02c816/content",
+    "find": "renuncia | 5142 | doble nacionalidad | Circular",
+    "ok": true
+   },
+   {
+    "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/fade9597-d4a6-4f93-bc37-8429ff02c816/content",
+    "find": "renunciando expresamente | nacionalidad anterior | carta de nacionalización en conformidad | tratado internacional",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/nacionalidad/",
+    "find": "renuncia | doble | nacionalidad de origen | requisitos",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/ActosTerceros/215/199019.pdf",
+    "find": "renuncia | 5142 | nacionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.chileatiende.gob.cl/fichas/3811-solicitud-de-carta-de-nacionalizacion",
+    "find": "renuncia | nacionalidad de origen | doble",
+    "ok": true
+   },
+   {
+    "url": "https://www.malaespinacheck.cl/pais/2026/12/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/",
+    "find": "regularización | arraigo | ley | 155",
+    "ok": true
+   },
+   {
+    "url": "https://es.euronews.com/2026/04/16/chile-deportaciones-masivas-kast-regularizacion-inmigrantes",
+    "find": "regularización | 182 | Sauerbaum | Boric",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/132984",
+    "find": "Rol | regularización | resolvió | Servicio",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+    "find": "regularización | octavo transitorio | empadronamiento | 155",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+    "find": "empadronadas | arraigo | vínculo | residencia temporal a | Apatridia",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+    "find": "c.​ Apatridia | apátridas | solicitudes de apatridia",
+    "ok": true
+   },
+   {
+    "url": "https://ogmdh-chile.org/la-circular-n-016-y-la-rectificacion-parcial-del-ius-soli/",
+    "find": "173 | apátrida | Contraloría | dictamen | transeúnte",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2026/07/13/migraciones-pide-al-registro-civil-revisar-nacionalidad-chilena-de-24-ninos-sus-padres-son-rusos-y-tenian-calidad-de-extranjeros-transeuntes/",
+    "find": "173 | apátrida | Corte | rectific",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/nueva-circular-instruye-que-hijos-as-de-extranjeros-en-situacion-irregular-vuelvan-a-ser-inscritos-como-chilenos/",
+    "find": "173 | apátrida | apatridia | transeúnte",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/opinion/cartas-al-director/2026/04/29/el-error-de-permitir-que-la-apatridia-eche-raices-en-chile.shtml",
+    "find": "173 | apátrida | apatridia | 21.325",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/cuanto-demora-en-ser-respondida-una-solicitud-de-regularizacion-ante-el-subsecretario-del-interior/",
+    "find": "demora | meses | rechaz | otorg",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "Artículo 10.- Son chilenos | Artículo 11.- La nacionalidad chilena se pierde",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "ley modifica ley 21.325 2026 publicada Diario Oficial migración",
+   "decreto 5142 1960 nacionalización de extranjeros leychile idNorma texto refundido renuncia nacionalidad anterior",
+   "artículo 173 ley 21.325 apátrida \"será considerada como chilena por nacimiento\" Registro Civil aplicación",
+   "decreto 5142 artículo 2 renuncia nacionalidad de origen reforma constitucional 2005 derogación tácita carta de nacionalización no exige renuncia",
+   "serviciomigraciones.cl carta de nacionalización renuncia a la nacionalidad de origen requisito",
+   "\"nacionalidad de origen\" nacionalizarse chileno no requiere renunciar SERMIG \"doble nacionalidad\" carta de nacionalización",
+   "Circular 100 2006 Subsecretaría del Interior renuncia nacionalidad anterior tácitamente derogado artículo 2 decreto 5142",
+   "mecanismo de regularización artículo 155 numeral 8 ley 21.325 resolución subsecretaría 2025 empadronados regularización padres niños",
+   "Kast gobierno 2026 regularización migrantes irregulares descarta empadronamiento biométrico expulsiones ley",
+   "proceso regularización artículo octavo transitorio ley 21.325 cifras solicitudes aprobadas rechazadas Servicio Jesuita a Migrantes",
+   "hijo de extranjero transeúnte 2026 Registro Civil circular nueva interpretación nacionalidad niños migrantes irregulares apatridia Kast",
+   "Sauerbaum regularización empadronados descartada 2026 Servicio Nacional de Migraciones solicitudes artículo 155 residencia humanitaria"
+  ],
+  "cost_usd": 1.708843,
+  "error": null,
+  "limit": false,
+  "turns": 39,
+  "usage": {
+   "input_tokens": 42,
+   "cache_creation_input_tokens": 108547,
+   "cache_read_input_tokens": 1273632,
+   "output_tokens": 22015,
+   "output_tokens_details": {
+    "thinking_tokens": 10528
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 108547,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 5690,
+     "cache_read_input_tokens": 107913,
+     "cache_creation_input_tokens": 2417,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2417
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 5.32
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 71,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+      "implementation": "Usually; Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the consolidated Constitution (LeyChile XML). Art. 10 No. 3 now reads only 'foreigners who obtain a naturalization certificate in accordance with the law'; Ley 20.050 (2005) deleted the former 'expressly renouncing their previous nationality'. Art. 11 No. 1 also makes loss of Chilean nationality depend only on voluntary renunciation. Ley 21.325, Arts. 84, 85 and 87 (read), refer naturalization to DS 5.142/1960 and set no renunciation requirement. The coder is wrong that DS 5.142 contains none: the consolidated DS 5.142, Art. 2(2), still says 'It shall be a requirement for the grant of the naturalization certificate that the foreigner renounce his or her nationality of origin'. However, the Ribera article hosted by the INDH records that Interior Ministry Circular 100 (2006) treats this clause as tacitly repealed by the 2005 reform, while Ribera himself disputes that. In practice the current SERMIG and ChileAtiende requirement lists for the carta de nacionalización ask for no renunciation, and Interior grant decrees I read recite DS 5.142 without any renunciation. So the option stands, resting on the Constitution plus the administration's binding reading, and the dormant decree text is a caveat. On practice I found no reports of renunciation being demanded, but no independent monitoring source either, so confidence is medium.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/fade9597-d4a6-4f93-bc37-8429ff02c816/content",
+     "https://serviciomigraciones.cl/nacionalidad/",
+     "https://www.chileatiende.gob.cl/fichas/3811-solicitud-de-carta-de-nacionalizacion",
+     "https://www.interior.gob.cl/transparencia/doc/ActosTerceros/215/199019.pdf"
+    ]
+   },
+   {
+    "question_id": 133,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "In the current consolidated Ley 21.325 (LeyChile XML) I read the following, none of it repealed by any law I could find through Dec 2026. Art. 155 No. 8 empowers the Undersecretary to establish 'mechanisms for the regularization of foreigners who are in an irregular migratory condition... in order to facilitate and promote migratory regularity'. Art. 69(2) repeats that power. Art. 155 No. 9 allows temporary residence permits 'in qualified cases or on humanitarian grounds, regardless of the beneficiary's migratory condition'. The bills listed on LeyChile, including Boletín 16815-06 on regularization, are still pending. The Eighth Transitory Article window (2021) has closed; the SERMIG Informe Final de Gestión 2022-2026 reports that all 14,276 pending cases of the 'Regularización 2021' were resolved. Practice evidence on irregular migrants: an SERMIG transparency response reported by Infomigra shows only 32% of Art. 155 regularization requests were approved in 2022-2024, with an average of 611 days to resolve. The planned regularization of about 180,000 biometrically registered irregular migrants was never adopted, and the Kast government halted it in 2026 (Euronews, CNN Chile). The Corte Suprema had to order SERMIG to reopen residence procedures for undocumented migrant children (Poder Judicial press release, Sept 2025). The route exists but is narrow and slow, so 'Sometimes' stands; a strict reader could go down to 'Rarely; Sometimes'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "https://www.infomigra.org/cuanto-demora-en-ser-respondida-una-solicitud-de-regularizacion-ante-el-subsecretario-del-interior/",
+     "https://es.euronews.com/2026/04/16/chile-deportaciones-masivas-kast-regularizacion-inmigrantes",
+     "https://www.malaespinacheck.cl/pais/2026/12/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/",
+     "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/132984"
+    ]
+   },
+   {
+    "question_id": 137,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "The coder missed Ley 21.325, Art. 173, 'Prevention of statelessness', which I read in the current consolidated text. It provides that 'Any person born in the national territory who falls within any of the exceptions of numeral 1 of article 10 of the Constitution and who would otherwise be stateless shall be considered Chilean by birth'. It also defines the transient foreigner narrowly as a holder of a transitory-stay permit and presumes that foundlings are Chilean. This is an automatic statutory guarantee of nationality for children of migrants born in Chile who would otherwise be stateless, so the answer is 'Yes'. The guarantee does not reach stateless adults born abroad, who get only the determination procedure in Art. 155 No. 10. The coder also confused the decrees: the 1961 Convention is Decreto 111/2018, not 112. On practice: the SERMIG Informe Final de Gestión (2026) states that the statelessness-determination regulation was still awaiting toma de razón at the CGR and that there were no active applications. In April 2026 Registro Civil Circular 014 ordered children of irregular migrants to be registered as 'children of transient foreigners', and the Defensoría de la Niñez and NGOs warned of a statelessness risk. Circular 016 of 4 May 2026 reversed this so that these children are registered as Chilean (OGMDH-Chile, Infomigra). I found no documented instance of Art. 173 itself being applied. I relied on the statute, not on court rulings; the Corte Suprema ruling Rol 4764-2026, known to me only from a press report, is practice evidence. Confidence low to medium.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+     "https://ogmdh-chile.org/la-circular-n-016-y-la-rectificacion-parcial-del-ius-soli/",
+     "https://www.infomigra.org/nueva-circular-instruye-que-hijos-as-de-extranjeros-en-situacion-irregular-vuelvan-a-ser-inscritos-como-chilenos/",
+     "https://www.biobiochile.cl/noticias/opinion/cartas-al-director/2026/04/29/el-error-de-permitir-que-la-apatridia-eche-raices-en-chile.shtml",
+     "https://www.ciperchile.cl/2026/07/13/migraciones-pide-al-registro-civil-revisar-nacionalidad-chilena-de-24-ninos-sus-padres-son-rusos-y-tenian-calidad-de-extranjeros-transeuntes/",
+     "https://www.diarioconstitucional.cl/2026/09/09/suprema-reconoce-nacionalidad-chilena-a-nino-inscrito-como-hijo-de-extranjero-transeunte/",
+     "https://www.diarioconstitucional.cl/2025/10/25/un-reglamento-que-no-se-dicta-una-ley-que-no-se-aplica-y-ninos-y-ninas-que-sufren-las-consecuencias-por-no-existir-ante-la-ley-por-macarena-rodriguez/"
+    ]
+   }
+  ]
+ }
+}

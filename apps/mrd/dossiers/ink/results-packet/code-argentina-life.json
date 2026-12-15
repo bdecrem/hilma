@@ -1,0 +1,111 @@
+{
+ "name": "code-argentina-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "Ley 25.871 (Ley de Migraciones) governs entry and border control administratively: under Art. 37, a person who enters 'por lugar no habilitado… o eludiendo cualquier forma de contralor migratorio' can be expelled. Arts. 113-114 make the Prefectura Naval, Gendarmería Nacional, Policía Aeronáutica and Policía Federal the 'Policía Migratoria Auxiliar'. None of these provisions bans border agents from using force to stop people entering. Nothing in the packet does either, so the answer is No.",
+   "relied_on": [
+    "L1"
+   ],
+   "packet": "thin",
+   "missing": "The use-of-force rules for federal forces in force on 31 Dec 2023: the Gendarmería organic law (Ley 19.349), the Prefectura law (Ley 18.398), the Ministry of Security resolutions on use of force (Res. 956/2018, repealed by Res. 1231/2019, and any 2019-2023 replacement), and the Ley 25.871 regulation (Decreto 616/2010) on border rejection procedures. These would show whether any rule specifically bars force to prevent entry.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Artículo 37 (Texto original)",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión... No se prohíbe el uso de fuerza para impedir el ingreso.",
+     "quote_original": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión en los términos y condiciones de la presente ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    }
+   ],
+   "citation": "Ley 25.871 (Ley de Migraciones) governs entry and border control administratively: under Art. 37, a person who enters 'por lugar no habilitado… o eludiendo cualquier forma de contralor migratorio' can be expelled. Arts. 113-114 make the Prefectura Naval, Gendarmería Nacional, Policía Aeronáutica and Policía Federal the 'Policía Migratoria Auxiliar'. None of these provisions bans border agents from using force to stop people entering. Nothing in the packet does either, so the answer is No."
+  },
+  "q11": {
+   "question_id": 11,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "The migration law's provisions on the auxiliary migration police (Ley 25.871, Arts. 113-114) only assign the federal forces to work with the Dirección Nacional de Migraciones. They say nothing about lethal force. No statute or regulation in the packet bars lethal force as a way to stop migrants entering. General right-to-life guarantees (treaties with constitutional rank under Art. 75(22)) are not a specific protection under MRD rules unless a court has applied them to this situation, and none is cited.",
+   "relied_on": [
+    "L1"
+   ],
+   "packet": "thin",
+   "missing": "The firearms and lethal-force rules for Gendarmería, Prefectura and Policía Federal in force on 31 Dec 2023 (the organic laws, Ministry of Security resolutions after the repeal of Res. 956/2018, any protocol adopting the UN Basic Principles on Use of Force and Firearms), and any CSJN case law applying the right to life to border enforcement.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Artículo 113-114 (Texto original)",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "Policía Migratoria Auxiliar — Prefectura Naval Argentina, Gendarmería Nacional, Policía Aeronáutica Nacional y Policía Federal; no corporal-force rules are imposed.",
+     "quote_original": "La Policía Migratoria Auxiliar quedará integrada por la Prefectura Naval Argentina, la Gendarmería Nacional, la Policía Aeronáutica Nacional y la Policía Federal",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    }
+   ],
+   "citation": "The migration law's provisions on the auxiliary migration police (Ley 25.871, Arts. 113-114) only assign the federal forces to work with the Dirección Nacional de Migraciones. They say nothing about lethal force. No statute or regulation in the packet bars lethal force as a way to stop migrants entering. General right-to-life guarantees (treaties with constitutional rank under Art. 75(22)) are not a specific protection under MRD rules unless a court has applied them to this situation, and none is cited."
+  },
+  "q13": {
+   "question_id": 13,
+   "answer": "Yes, the national law provides exemption",
+   "implementation": "Usually",
+   "reason": "Ley 26.364 (as amended by Ley 26.842) Art. 5, headed 'No punibilidad', provides that trafficking victims 'no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata', and that migration-law sanctions 'no les serán aplicables' where the breaches result from the trafficking. Smuggled migrants are not criminalised: Ley 25.871 Art. 116 punishes only whoever 'realizare, promoviere o facilitare' smuggling, and irregular entry under Art. 37 leads only to administrative expulsion, not criminal prosecution. The 'Usually' rating rests on thin evidence. The researcher's sources were never opened, and the Programa Nacional de Rescate (PNR) figures show victims receiving assistance, not how often non-punishment is honoured. Reported problems such as trafficked people prosecuted for drug couriering are not documented here.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The 2023 US TIP report section on Argentina (whether victims were penalised for unlawful acts they were forced to commit, e.g. drug couriering), reports from PROTEX (the federal prosecutors' trafficking unit) and the Procuración General on applying Art. 5, CEDAW/CMW concluding observations on Argentina, and the current consolidated text of Ley 26.364 Art. 5 confirming its wording on 31 Dec 2023. The Ley 26.165 Art. 40 non-penalisation quote for asylum seekers could not be verified and was not relied on.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "Artículo 5",
+     "instrument": "Ley 26.364 - Prevención y sanción de la trata de personas y asistencia a sus víctimas (Prevention and Punishment of Trafficking in Persons and Assistance to its Victims Law, Ley 26.364)",
+     "quote": "Trafficking victims are not punishable for any crime that is the direct result of being victims of trafficking, nor are they subject to the sanctions or impediments of the migratory legislation when the violation is the consequence of the act that harmed them.",
+     "quote_original": "Las víctimas de la trata de personas no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata. Tampoco les serán aplicables las sanciones o impedimentos establecidos en la legislación migratoria cuando las infracciones sean consecuencia de la actividad desplegada durante la comisión del ilícito que las damnificara.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26364-140100/texto"
+    },
+    {
+     "article": "Artículo 37 (Texto original)",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "An irregular entrant (entered by an unauthorized place or eluding any control) shall be subject to expulsion — an administrative sanction, not a criminal penalty.",
+     "quote_original": "El extranjero que ingrese a la República por lugar no habilitado a tal efecto, o eludiendo cualquier forma de contralor migratorio, será pasible de expulsión en los términos y condiciones de la presente ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "article": "Artículo 116",
+     "instrument": "Ley 25.871 - Política Migratoria Argentina (Migrations Policy Law, Ley 25.871)",
+     "quote": "He who realizes, promotes or facilitates illegal traffic of persons from, in transit or with destination to the Argentine Republic shall be punished with imprisonment of one to six years.",
+     "quote_original": "Será reprimido con prisión o reclusión de uno (1) a seis (6) años el que realizare, promoviere o facilitare el tráfico ilegal de personas desde, en tránsito o con destino a la República Argentina.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    }
+   ],
+   "citation": "Ley 26.364 (as amended by Ley 26.842) Art. 5, headed 'No punibilidad', provides that trafficking victims 'no son punibles por la comisión de cualquier delito que sea el resultado directo de haber sido objeto de trata', and that migration-law sanctions 'no les serán aplicables' where the breaches result from the trafficking. Smuggled migrants are not criminalised: Ley 25.871 Art. 116 punishes only whoever 'realizare, promoviere o facilitare' smuggling, and irregular entry under Art. 37 leads only to administrative expulsion, not criminal prosecution. The 'Usually' rating rests on thin evidence. The researcher's sources were never opened, and the Programa Nacional de Rescate (PNR) figures show victims receiving assistance, not how often non-punishment is honoured. Reported problems such as trafficked people prosecuted for drug couriering are not documented here."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 86,
+  "out_tokens": 2552,
+  "tokens": {
+   "input": 1207,
+   "output": 2552,
+   "cache_read": 13691,
+   "cache_write": 16245
+  },
+  "cost_usd": 0.1834
+ },
+ "opened": [],
+ "searches": []
+}

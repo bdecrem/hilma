@@ -1,0 +1,73 @@
+{
+ "name": "code-argentina-labor_c",
+ "output": {
+  "q109": {
+   "question_id": 109,
+   "answer": "Equal access to all types of social security protections after some period of time",
+   "implementation": "Usually",
+   "reason": "Contributory social security has no nationality condition. Ley 25.871 Art. 6 promises immigrants equal access 'en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales... trabajo, empleo y seguridad social', but no script found that quote, so it is unverified. The researcher's own summary says the non-contributory programmes are more restricted for migrants. From memory (not in the packet), those programmes require a minimum period of legal residence, such as 20 years for the PUAM and a few years for the AUH. Following the MRD's Chile example, where non-contributory benefits are open only after a set period of residence, this is coded 75.",
+   "relied_on": [
+    "L1",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Text of Ley 25.871 Art. 6 checked on InfoLEG; Ley 27.260 (PUAM) on foreigners' residence requirement; Ley 24.714 Art. 14 bis as amended (AUH residence requirement) and any 2020 changes; Decreto 432/97 and the CSJN ruling Reyes Aguilera (2007) on non-contributory pensions; Ley 24.241 (SIPA) to confirm no nationality condition. For implementation: documented 2019-2023 practice from CELS, the UN Committee on Migrant Workers (CMW) concluding observations, or the Defensoría del Pueblo on migrants' access to ANSES benefits.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 6",
+     "instrument": "Política Migratoria Argentina (Ley 25.871, Política Migratoria Argentina, 25.871, 2003)",
+     "quote": "The State in all its jurisdictions shall ensure equal access for inmigrants and their families to the same conditions of protection, shelter and rights as Argentine nationals, particularly with respect to social services, public goods, health, education, justice, work, employment and social security.",
+     "quote_original": "El Estado en todas sus jurisdicciones, asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social.",
+     "url": "https://www.mpf.gob.ar/fiscalia-general-de-politica-criminal-derechos-humanos-y-servicios-comunitarios/files/2025/09/Ley-Nacional-de-Migraciones.pdf"
+    }
+   ],
+   "citation": "Contributory social security has no nationality condition. Ley 25.871 Art. 6 promises immigrants equal access 'en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales... trabajo, empleo y seguridad social', but no script found that quote, so it is unverified. The researcher's own summary says the non-contributory programmes are more restricted for migrants. From memory (not in the packet), those programmes require a minimum period of legal residence, such as 20 years for the PUAM and a few years for the AUH. Following the MRD's Chile example, where non-contributory benefits are open only after a set period of residence, this is coded 75."
+  },
+  "q111": {
+   "question_id": 111,
+   "answer": "Yes, immediate equal access to all types of unemployment benefits",
+   "implementation": "Usually",
+   "reason": "Unemployment insurance under Ley 24.013 Title IV is contributory and funded from payroll contributions (Arts. 144-145, referenced in Art. 152). As far as is known, it sets no nationality or residence-length condition, so a migrant registered in formal employment who has paid the required contributions qualifies like a national. The packet shows only Art. 152, which created the transitional benefit, and Art. 153, which deals with severance pay. It does not show the Title IV eligibility articles, so this answer rests on the unopened secondary source E1 ('Foreigners with legal residency and national identification documents have equal access as resident nationals').",
+   "relied_on": [
+    "L1",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "Ley 24.013 Title IV, Arts. 111-113 (who is covered and the eligibility requirements, to confirm there is no nationality or residence condition), and its implementing regulation (Resolución MTSS 7/92 or its successors). Also the requirements of the Seguro de Capacitación y Empleo (Decreto 336/2006) for foreigners, and 2019-2023 practice evidence on migrants' access to unemployment insurance through ANSES.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "Art. 152",
+     "instrument": "Ley de Empleo (Ley 24.013, Ley de Empleo, 24.013, 1991)",
+     "quote": "An unemployment benefit is established on a transitory basis until the benefit set out in Title IV of this law comes into effect. The requirements, periods, amounts and other conditions shall be established by the regulation to be issued and implemented within sixty (60) days of the enactment of this law.",
+     "quote_original": "ARTICULO 152.- Institúyese una prestación por desempleo con carácter transitorio hasta tanto comience a efectivizarse el beneficio establecido en el título IV de esta ley. Los requisitos, plazos, montos y demás condiciones serán establecidos por la reglamentación que se dictará e implementará dentro de los sesenta (60) días de sancionada la presente.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/norma.htm"
+    }
+   ],
+   "citation": "Unemployment insurance under Ley 24.013 Title IV is contributory and funded from payroll contributions (Arts. 144-145, referenced in Art. 152). As far as is known, it sets no nationality or residence-length condition, so a migrant registered in formal employment who has paid the required contributions qualifies like a national. The packet shows only Art. 152, which created the transitional benefit, and Art. 153, which deals with severance pay. It does not show the Title IV eligibility articles, so this answer rests on the unopened secondary source E1 ('Foreigners with legal residency and national identification documents have equal access as resident nationals')."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 21,
+  "out_tokens": 2020,
+  "tokens": {
+   "input": 1204,
+   "output": 2020,
+   "cache_read": 11047,
+   "cache_write": 13072
+  },
+  "cost_usd": 0.1469
+ },
+ "opened": [],
+ "searches": []
+}

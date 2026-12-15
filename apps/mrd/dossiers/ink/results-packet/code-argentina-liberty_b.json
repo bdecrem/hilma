@@ -1,0 +1,144 @@
+{
+ "name": "code-argentina-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Habeas Corpus Law 23.098 Art. 3 lets anyone challenge a deprivation of liberty 'sin orden escrita de autoridad competente' (legality) and the 'agravación ilegítima de la forma y condiciones' of detention (conditions). The length component rests on Law 25.871 Art. 70 (original text, in force on 31 Dec 2023), under which retention 'no podrá exceder el estrictamente indispensable', and on Art. 71's provisional release where expulsion cannot happen 'en un plazo prudencial'. Detention that runs past that limit loses its legal basis and can be challenged by habeas corpus, so all three components are covered. However, no provision expressly sets out a challenge to length alone.\n\nCitation: National law in Argentina protects this right in the Habeas Corpus Law (Ley N° 23.098 de Hábeas Corpus), Arts. 3, 5 and 11, read with the Migration Policy Law (Ley N° 25.871 de Política Migratoria Argentina), Arts. 70-71, and Regulatory Decree 616/2010 (Decreto N° 616/2010), Arts. 71-72. Under Art. 3 of Law 23.098, habeas corpus is available against any act or omission of public authority that involves a '[l]imitation or current threat to freedom of movement without a written order from a competent authority' or the 'illegitimate aggravation of the form and conditions in which the deprivation of liberty is carried out'. Art. 5 lets the detained person or anyone else on their behalf file it, and Art. 11 obliges the authority to present the detainee with a report on 'the reason for the measure, the form and conditions in which it is carried out'. Migration detention ('retención') can only be ordered by a judge at the request of the National Migration Directorate (Dirección Nacional de Migraciones), and 'in all cases the time of retention may not exceed what is strictly indispensable to carry out the expulsion' (Law 25.871, Art. 70). Provisional release must be granted when expulsion cannot happen 'within a prudent period' (Art. 71). Decree 616/2010 applies the National Criminal Procedure Code (Código Procesal Penal de la Nación) 'insofar as relevant', prohibits bail that cannot be met (Art. 71) and requires adequate housing separate from criminal detainees (Art. 72). These remedies reach all migrants held in retention, whether regular or irregular. Length is protected by the statutory limit, which can be enforced through habeas corpus and judicial control, rather than by a separate remedy for length alone.",
+   "relied_on": [
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "packet": "thin",
+   "missing": "Constitution Art. 43 (constitutional habeas corpus) and Art. 18 as verified text; Decree 616/2010 Art. 70 (any maximum retention period). For practice: PPN and CAREF reports opened and read on migration retention and habeas corpus outcomes in 2019-2023. The Habbal v. Argentina judgment needs to be read: as I recall, the Inter-American Court did not find Argentina responsible for liberty violations there, which contradicts the researcher's summary.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley N° 23.098 - Ley de Hábeas Corpus (1984)",
+     "article": "Arts. 3-4, 19",
+     "quote": "Corresponderá el procedimiento de hábeas corpus cuando se denuncie un acto u omisión de autoridad pública que implique: 1° Limitación o amenaza actual de la libertad ambulatoria sin orden escrita de autoridad competente. 2° Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad",
+     "quote_original": "Corresponderá el procedimiento de hábeas corpus cuando se denuncie un acto u omisión de autoridad pública que implique: 1° Limitación o amenaza actual de la libertad ambulatoria sin orden escrita de autoridad competente. 2° Agravación ilegítima de la forma y condiciones en que se cumple la privación de la libertad",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto"
+    },
+    {
+     "instrument": "Ley 25.871 (2003) - Política Migratoria Argentina",
+     "article": "Arts. 70-72, 71, 82",
+     "quote": "la Dirección Nacional de Migraciones solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada... el tiempo de retención no podrá exceder el estrictamente indispensable para hacer efectiva la expulsión del extranjero... La Dirección Nacional de Migraciones podrá disponer su libertad provisoria bajo caución real o juratoria",
+     "quote_original": "la Dirección Nacional de Migraciones solicitará a la autoridad judicial competente que ordene la retención, mediante resolución fundada... el tiempo de retención no podrá exceder el estrictamente indispensable para hacer efectiva la expulsión del extranjero",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (2010)",
+     "article": "Arts. 71-72",
+     "quote": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "quote_original": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    }
+   ],
+   "citation": "Habeas Corpus Law 23.098 Art. 3 lets anyone challenge a deprivation of liberty 'sin orden escrita de autoridad competente' (legality) and the 'agravación ilegítima de la forma y condiciones' of detention (conditions). The length component rests on Law 25.871 Art. 70 (original text, in force on 31 Dec 2023), under which retention 'no podrá exceder el estrictamente indispensable', and on Art. 71's provisional release where expulsion cannot happen 'en un plazo prudencial'. Detention that runs past that limit loses its legal basis and can be challenged by habeas corpus, so all three components are covered. However, no provision expressly sets out a challenge to length alone.\n\nCitation: National law in Argentina protects this right in the Habeas Corpus Law (Ley N° 23.098 de Hábeas Corpus), Arts. 3, 5 and 11, read with the Migration Policy Law (Ley N° 25.871 de Política Migratoria Argentina), Arts. 70-71, and Regulatory Decree 616/2010 (Decreto N° 616/2010), Arts. 71-72. Under Art. 3 of Law 23.098, habeas corpus is available against any act or omission of public authority that involves a '[l]imitation or current threat to freedom of movement without a written order from a competent authority' or the 'illegitimate aggravation of the form and conditions in which the deprivation of liberty is carried out'. Art. 5 lets the detained person or anyone else on their behalf file it, and Art. 11 obliges the authority to present the detainee with a report on 'the reason for the measure, the form and conditions in which it is carried out'. Migration detention ('retención') can only be ordered by a judge at the request of the National Migration Directorate (Dirección Nacional de Migraciones), and 'in all cases the time of retention may not exceed what is strictly indispensable to carry out the expulsion' (Law 25.871, Art. 70). Provisional release must be granted when expulsion cannot happen 'within a prudent period' (Art. 71). Decree 616/2010 applies the National Criminal Procedure Code (Código Procesal Penal de la Nación) 'insofar as relevant', prohibits bail that cannot be met (Art. 71) and requires adequate housing separate from criminal detainees (Art. 72). These remedies reach all migrants held in retention, whether regular or irregular. Length is protected by the statutory limit, which can be enforced through habeas corpus and judicial control, rather than by a separate remedy for length alone."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Law 25.871 Art. 70 (original text in force in 2023) allows retention only by order of a competent judge, at the request of the Migration Directorate made 'mediante resolución fundada' (by reasoned resolution). Retention before the expulsion order is final is allowed only 'cuando las características del caso lo justificare'. Art. 71 and Decree 616/2010 Art. 71 require a case-by-case assessment of provisional release and bail, 'debiéndose tener en cuenta su situación personal' (taking into account the person's personal situation). Practice evidence was not opened, so the rating is inferred.\n\nCitation: National law in Argentina protects this right in the Migration Policy Law (Ley N° 25.871 de Política Migratoria Argentina), Arts. 70-72, and Regulatory Decree 616/2010 (Decreto N° 616/2010), Arts. 71-72. Detention of a migrant ('retención') is not an administrative measure. Once an expulsion is final, the Ministry of the Interior or the National Migration Directorate 'shall request the competent judicial authority to order the retention, by means of a reasoned resolution, for the sole and only purpose of carrying out the expulsion' (Art. 70). Retention before the expulsion order is final is allowed only 'exceptionally and when the characteristics of the case justify it'. If the person claims to be the parent, child or spouse of a native Argentine, expulsion must be suspended and the family tie checked within 48 working hours, with immediate release if it is proven. The authority may grant provisional release 'under real or sworn bail that it sets in each case' (Art. 71). The decree adds that bail must take into account 'the person's personal situation and the reasons for the expulsion' and may never be impossible to meet. It also requires detainees to be housed with particular regard to 'their family situation' and health needs (Art. 72). Every retention therefore requires a reasoned, case-specific judicial order and an individual assessment of release conditions. This applies to all foreigners subject to expulsion. Habeas Corpus Law 23.098 (Art. 11) also obliges the detaining authority to justify each detention before a judge.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Decree 616/2010 Art. 70 (regulation of the retention request). Practice sources opened and read: PPN reports on migrant retention, CAREF expulsion reports 2019-2021 on whether judges examine individual circumstances or rubber-stamp requests. The Habbal judgment needs to be read to check the researcher's description of it, which appears inaccurate.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 (2003) - Política Migratoria Argentina",
+     "article": "Arts. 70-72",
+     "quote": "el Ministerio del Interior o la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla... El tiempo de retención no podrá exceder el estrictamente indispensable... la autoridad de aplicación, podrá disponer su libertad provisoria bajo caución real o juratoria",
+     "quote_original": "la Dirección Nacional de Migraciones, solicitarán a la autoridad judicial competente que ordene su retención, mediante resolución fundada, al solo y único efecto de cumplir aquélla... El tiempo de retención no podrá exceder el estrictamente indispensable... la autoridad de aplicación, podrá disponer su libertad provisoria bajo caución real o juratoria",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25871-92016/texto"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010 (2010)",
+     "article": "Art. 72",
+     "quote": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "quote_original": "El alojamiento de los extranjeros retenidos deberá hacerse en ámbitos adecuados, separados de los detenidos por causas penales",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2010-167004/texto"
+    },
+    {
+     "instrument": "Ley N° 23.098 - Ley de Hábeas Corpus (1984)",
+     "article": "Arts. 11-19",
+     "quote": "cuando se tratare de la privación de la libertad de una persona, formulada la denuncia el juez ordenará inmediatamente que la autoridad requerida... presente ante él al detenido",
+     "quote_original": "cuando se tratare de la privación de la libertad de una persona, formulada la denuncia el juez ordenará inmediatamente que la autoridad requerida",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-23098-48612/texto"
+    }
+   ],
+   "citation": "Law 25.871 Art. 70 (original text in force in 2023) allows retention only by order of a competent judge, at the request of the Migration Directorate made 'mediante resolución fundada' (by reasoned resolution). Retention before the expulsion order is final is allowed only 'cuando las características del caso lo justificare'. Art. 71 and Decree 616/2010 Art. 71 require a case-by-case assessment of provisional release and bail, 'debiéndose tener en cuenta su situación personal' (taking into account the person's personal situation). Practice evidence was not opened, so the rating is inferred.\n\nCitation: National law in Argentina protects this right in the Migration Policy Law (Ley N° 25.871 de Política Migratoria Argentina), Arts. 70-72, and Regulatory Decree 616/2010 (Decreto N° 616/2010), Arts. 71-72. Detention of a migrant ('retención') is not an administrative measure. Once an expulsion is final, the Ministry of the Interior or the National Migration Directorate 'shall request the competent judicial authority to order the retention, by means of a reasoned resolution, for the sole and only purpose of carrying out the expulsion' (Art. 70). Retention before the expulsion order is final is allowed only 'exceptionally and when the characteristics of the case justify it'. If the person claims to be the parent, child or spouse of a native Argentine, expulsion must be suspended and the family tie checked within 48 working hours, with immediate release if it is proven. The authority may grant provisional release 'under real or sworn bail that it sets in each case' (Art. 71). The decree adds that bail must take into account 'the person's personal situation and the reasons for the expulsion' and may never be impossible to meet. It also requires detainees to be housed with particular regard to 'their family situation' and health needs (Art. 72). Every retention therefore requires a reasoned, case-specific judicial order and an individual assessment of release conditions. This applies to all foreigners subject to expulsion. Habeas Corpus Law 23.098 (Art. 11) also obliges the detaining authority to justify each detention before a judge."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "implementation": "Sometimes; Usually",
+   "reason": "Argentina's Constitution gives constitutional rank to human-rights treaties, including the American Convention (Art. 5.2), the International Covenant on Civil and Political Rights (Art. 7) and the Convention against Torture (CAT), all of which bar torture and cruel, inhuman or degrading treatment for every person, migrants included. This rests on Art. 75 inc. 22, whose quoted wording was not verified. Penal Code Art. 144 ter, which was verified, makes torture of anyone deprived of liberty a crime punishable by 8-25 years. Practice evidence on torture in detention is described only second-hand and is not specific to migrants.\n\nCitation: National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), Art. 75 inc. 22, and the Penal Code (Código Penal de la Nación), Art. 144 ter. Art. 75 inc. 22 grants constitutional hierarchy to listed human-rights treaties, which are directly applicable in the domestic legal order. They include the American Convention on Human Rights, whose Art. 5.2 provides that 'no one shall be subjected to torture or to cruel, inhuman, or degrading punishment or treatment', as well as the ICCPR (Art. 7) and the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment. These protections belong to every person under Argentine jurisdiction regardless of nationality or migration status. Art. 18 of the Constitution also abolishes 'toda especie de tormento' (every kind of torment). Penal Code Art. 144 ter punishes with 8 to 25 years' imprisonment and perpetual disqualification 'the public official who imposes on persons, legitimately or illegitimately deprived of their liberty, any kind of torture'. The same penalty applies to private individuals, and torture expressly includes 'the imposition of psychological suffering when sufficiently serious'. Lesser ill-treatment by officials ('vejaciones', 'apremios ilegales') is criminalised in Art. 144 bis. The protection covers all migrants, including those held in migration retention, regardless of status.",
+   "relied_on": [
+    "L2",
+    "L3",
+    "L1",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "packet": "thin",
+   "missing": "The verified text of Constitution Art. 75 inc. 22 and Art. 18, ACHR Art. 5, and Penal Code Art. 144 bis (the passage shows only Art. 144 ter). For practice: PPN's 2023 Torture Register, Amnesty and US State Department reports opened and read, plus any migrant-specific evidence (PPN or ombudsman findings on treatment in migration retention or at border posts). The available evidence covers detained persons generally, not migrants.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Código Penal de la Nación Argentina",
+     "article": "Arts. 144 bis, 144 ter",
+     "quote": "Será reprimido con reclusión o prisión de ocho a veinticinco años e inhabilitación absoluta y perpetua — tortura; 144 bis: vejaciones, apremios ilegales",
+     "quote_original": "Por tortura se entenderá no solamente los tormentos físicos, sino también la imposición de sufrimientos psíquicos, cuando éstos tengan gravedad suficiente",
+     "url": "https://stabogados.com.ar/penal/codigo-penal/parte-especial/arts-143-144-144bis-144ter-144quater-144quinquies"
+    },
+    {
+     "instrument": "Constitución Nacional Argentina, Constitución de la Nación Argentina (1994)",
+     "article": "Art. 75 inc. 22",
+     "quote": "Los tratados y concordatos con las naciones extranjeras que versen sobre derechos humanos tienen jerarquía constitucional",
+     "quote_original": "Los tratados y concordatos con las naciones extranjeras que versen sobre derechos humanos tienen jerarquía constitucional",
+     "url": "https://www.congreso.gob.ar/constitucionSeccion1Cap4.php"
+    },
+    {
+     "instrument": "American Convention on Human Rights (1969)",
+     "article": "Art. 5",
+     "quote": "Nadie puede ser sometido a tortura o a tratos o penas crueles, inhumanos o degradantes... Tortura o trato cruel, inhumano o degradante no puede ser impuesto por agentes del Estado ni por ninguna otra autoridad, ni con su autorización o consentimiento",
+     "quote_original": "Nadie puede ser sometido a tortura o a tratos o penas crueles, inhumanos o degradantes",
+     "url": "https://www.oas.org/dil/esp/tratado_americano_derechos_humanos.pdf"
+    }
+   ],
+   "citation": "Argentina's Constitution gives constitutional rank to human-rights treaties, including the American Convention (Art. 5.2), the International Covenant on Civil and Political Rights (Art. 7) and the Convention against Torture (CAT), all of which bar torture and cruel, inhuman or degrading treatment for every person, migrants included. This rests on Art. 75 inc. 22, whose quoted wording was not verified. Penal Code Art. 144 ter, which was verified, makes torture of anyone deprived of liberty a crime punishable by 8-25 years. Practice evidence on torture in detention is described only second-hand and is not specific to migrants.\n\nCitation: National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), Art. 75 inc. 22, and the Penal Code (Código Penal de la Nación), Art. 144 ter. Art. 75 inc. 22 grants constitutional hierarchy to listed human-rights treaties, which are directly applicable in the domestic legal order. They include the American Convention on Human Rights, whose Art. 5.2 provides that 'no one shall be subjected to torture or to cruel, inhuman, or degrading punishment or treatment', as well as the ICCPR (Art. 7) and the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment. These protections belong to every person under Argentine jurisdiction regardless of nationality or migration status. Art. 18 of the Constitution also abolishes 'toda especie de tormento' (every kind of torment). Penal Code Art. 144 ter punishes with 8 to 25 years' imprisonment and perpetual disqualification 'the public official who imposes on persons, legitimately or illegitimately deprived of their liberty, any kind of torture'. The same penalty applies to private individuals, and torture expressly includes 'the imposition of psychological suffering when sufficiently serious'. Lesser ill-treatment by officials ('vejaciones', 'apremios ilegales') is criminalised in Art. 144 bis. The protection covers all migrants, including those held in migration retention, regardless of status."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 45,
+  "out_tokens": 5185,
+  "tokens": {
+   "input": 1207,
+   "output": 5185,
+   "cache_read": 17690,
+   "cache_write": 22637
+  },
+  "cost_usd": 0.2833
+ },
+ "opened": [],
+ "searches": []
+}

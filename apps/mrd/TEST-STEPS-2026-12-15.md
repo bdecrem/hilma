@@ -6,6 +6,28 @@ prices (research + checks).
 
 6 versions × 3 jobs × 2 countries = 36 runs.
 
+<!-- progress -->
+## Progress at 1:27PM
+
+Plan usage: 67% used · 2h 37m of 5h · resets Dec 15 at 3:50pm (America/Los_Angeles)
+
+```
+chile     dossier   ink    research 18/18 · quotes 18 · readerA 17 · readerB 0 · redo 0
+chile     dossier   claude research 18/18 · quotes 18 · readerA 18 · readerB 0 · redo 0
+chile     update    ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+chile     update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+chile     backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+chile     backcheck claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina dossier   ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina dossier   claude research  8/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina update    ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina backcheck claude research 17/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+```
+Checks run so far: 71 sessions, $40.62 at API prices.
+<!-- /progress -->
+
 ## The six versions
 
 | # | Version | Research | Checks |

@@ -1,0 +1,156 @@
+{
+ "name": "chile-dossier-claude-readerA-political",
+ "key": "political",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  91,
+  93
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:19:22.869Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "Artículo 13 | Artículo 14 | avecindados | optar a cargos",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272",
+    "find": "Artículo 14 | avecindados | diez años | residencia definitiva | transitorio",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302&idParte=8424969",
+    "find": "Artículo 14 | diez años | Artículo 13 | optar a cargos",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1107717",
+    "find": "Artículo 3 | Artículo 6 | avecindamiento | extranjeros",
+    "ok": true
+   },
+   {
+    "url": "https://www.senado.cl/comunicaciones/noticias/unanime-apoyo-reforma-que-aumenta-requisitos-para-el-voto-de-extranjeros",
+    "find": "municipal | diez años | multa | extranjeros",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/11/13/cuales-son-los-requisitos-para-que-un-extranjero-vote-en-chile-y-cuantos-podran-hacerlo-este-domingo.shtml",
+    "find": "extranjeros | cinco años | 21.773 | multa",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "Son ciudadanos | Los extranjeros avecindados | Para ser elegido diputado | nacionalizados en conformidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=251693",
+    "find": "Para ser elegido concejal | Para ser elegido alcalde | ciudadano con derecho a sufragio",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "Son ciudadanos | avecindados en Chile | Para ser elegido diputado | Para ser elegido senador",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=251693",
+    "find": "Para ser elegido concejal | Artículo 57",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "reforma constitucional voto extranjeros avecindados 2025 artículo 14 aprobada",
+   "voto extranjeros 2026 diez años residencia definitiva Servel padrón extranjeros excluidos",
+   "Servel extranjeros padrón electoral 2026 Ley 21.773 aplicación cancelación inscripción extranjeros",
+   "voto de extranjeros Chile 2026 proyecto limitar elecciones municipales Congreso aprobado",
+   "Servel extranjeros registro electoral diez años avecindamiento 2026 Servicio Nacional de Migraciones"
+  ],
+  "cost_usd": 0.6052991000000001,
+  "error": null,
+  "limit": false,
+  "turns": 17,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 47860,
+   "cache_read_input_tokens": 207821,
+   "output_tokens": 6044,
+   "output_tokens_details": {
+    "thinking_tokens": 2228
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 47860,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2049,
+     "cache_read_input_tokens": 42454,
+     "cache_creation_input_tokens": 5406,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 5406
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.73
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 91,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Right to vote in national elections",
+      "implementation": "Usually; Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated Constitution on LeyChile. Foreigners can still vote in every election, so the option is right. The coder's citation and notes, however, describe the 2023 text and are out of date. Ley N° 21.773, published 7 October 2025 and in force from 2026 under the 54th transitory provision, replaced Article 14(1). It now reads: 'Foreigners settled in Chile for more than ten uninterrupted years, and who meet the requirements of the first paragraph of article 13, may exercise the right of suffrage in the cases and forms determined by law. For these purposes, foreigners shall be considered settled only from the moment they obtain a permanent residence permit. However, during the settlement period, they must not record departures from the country of more than ninety days in any twelve-month period.' The citation must therefore say ten years counted from permanent residence, with the absence limit, not 'five years'. The coder's note that the 2024-2025 reforms 'are outside the cut-off' is wrong, because the coding date is today. The reform does not confine the vote to local elections: the Senate committee rejected an amendment to limit it to municipal and regional elections. DFL 5/2017 Article 3, which I read, still puts qualifying foreigners on the single Electoral Register 'que servirá de base' for the roll of every election and plebiscite. Qualifying foreigners therefore vote in presidential, parliamentary, regional and municipal elections and in national plebiscites. The coder's statement that foreigners are under the compulsory-vote duty is doubtful: SERVEL guidance reported by BioBioChile in November 2025 says foreign voters are not obliged and are not fined. On implementation: SERVEL rolls show automatic enrolment (676,028 foreigners in 2023 per the coder's press sources; 885,940 for the November 2025 presidential and parliamentary elections per BioBioChile citing SERVEL), and I found no pattern of qualifying foreigners being kept off the roll. No election has yet been held under the ten-year rule, and how SERVEL will screen the roll is not yet documented; La Tercera reported in 2025 that SERVEL called mid-cycle roll changes 'impossible'. Confidence is medium.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1217272",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1107717",
+     "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/11/13/cuales-son-los-requisitos-para-que-un-extranjero-vote-en-chile-y-cuantos-podran-hacerlo-este-domingo.shtml"
+    ]
+   },
+   {
+    "question_id": 93,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No right to run for public office in any election",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current Constitution on LeyChile. Article 13 limits citizenship to Chileans and says 'La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular' (citizenship grants the rights of suffrage and to stand for popularly elected office). Article 14 as amended by Ley 21.773 gives settled foreigners only the vote. Its second paragraph still lets naturalised Chileans stand only 'después de cinco años de estar en posesión de sus cartas de nacionalización' (five years after receiving their naturalisation papers). Every office the coder cites requires citizenship: Article 48 (deputies) and Article 50 (senators) require being 'ciudadano con derecho a sufragio' (a citizen with the right of suffrage). In Ley 18.695, Article 73(a) requires councillors to be 'Ser ciudadano con derecho a sufragio', and Article 57 applies the Article 73 requirements to mayoral candidates. I found no amendment opening any office to non-citizens. The protection is the lowest option, so implementation does not apply.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=251693",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1217272"
+    ]
+   }
+  ]
+ }
+}

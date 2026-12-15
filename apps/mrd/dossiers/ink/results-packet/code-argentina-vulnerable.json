@@ -1,0 +1,125 @@
+{
+ "name": "code-argentina-vulnerable",
+ "output": {
+  "q3": {
+   "question_id": 3,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Migration Policy Law (Ley 25.871) Art. 10 guarantees family reunification with \"hijos solteros menores\" (unmarried minor children), and Decree 616/2010 Art. 22(b) grants permanent residence to an \"hijo soltero menor de DIECIOCHO (18) años no emancipado\" of a permanent resident. Art. 121 of the same law increases smuggling penalties to 5–15 years \"cuando la víctima sea menor de edad\" (when the victim is a minor). Together these treat child status as a basis for protection beyond what adults get. The implementation rating of Usually is inferred: the UNHCR good-practice note on unaccompanied minors (2014, outside 2019–2023 and about refugees only) and the DNM rules on children's entry and exit were cited but not opened, and are a regulation rather than evidence of practice. There is nothing documented on labour or irregular child migrants.",
+   "relied_on": [
+    "L1",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence from 2019–2023 on migrant children, covering more than refugees: the UN Committee on the Rights of the Child concluding observations on Argentina, the UPR, findings of the Defensoría/Ministerio Público de la Defensa on expulsions affecting children, and IOM/UNICEF reports. Also the unaccompanied-minor provisions of Ley 26.165, which were not shown.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Arts. 7 and 10 (pre-2025 version in force on 31 December 2023)",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Decreto 616/2010 reglamentario — migraciones",
+     "article": "Art. 22 (residencia para cónyuges, padres/hijos; reunificación familiar)",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción...",
+     "quote_original": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "citation": "Migration Policy Law (Ley 25.871) Art. 10 guarantees family reunification with \"hijos solteros menores\" (unmarried minor children), and Decree 616/2010 Art. 22(b) grants permanent residence to an \"hijo soltero menor de DIECIOCHO (18) años no emancipado\" of a permanent resident. Art. 121 of the same law increases smuggling penalties to 5–15 years \"cuando la víctima sea menor de edad\" (when the victim is a minor). Together these treat child status as a basis for protection beyond what adults get. The implementation rating of Usually is inferred: the UNHCR good-practice note on unaccompanied minors (2014, outside 2019–2023 and about refugees only) and the DNM rules on children's entry and exit were cited but not opened, and are a regulation rather than evidence of practice. There is nothing documented on labour or irregular child migrants."
+  },
+  "q5": {
+   "question_id": 5,
+   "answer": "No",
+   "implementation": "Does Not Apply",
+   "reason": "The only migration-law provision on women is Ley 25.871 Art. 13, which lists \"sexo, género\" among prohibited grounds of discrimination. It is a general equality clause and gives no specific protection to vulnerable migrant women. The smuggling offences (Arts. 116–121) do not depend on sex. Ley 26.485 protects all women against violence, with no migration-specific rule such as a residence permit for migrant victims of gender violence. The Supreme Court (CSJN) expulsion rulings were seen only through a 2024 MPD press note and a supplement, and they rule on their own facts, so they cannot establish a general rule.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Decreto 616/2010 Art. 23 (humanitarian-reasons residence, inc. m) and any DNM disposición giving residence or regularisation to migrant women who are victims of gender violence or trafficking; Ley 26.364 on trafficking victims; and the CSJN decisions themselves rather than press summaries.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Art. 13",
+     "quote": "Se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos...",
+     "quote_original": "A los efectos de la presente ley se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos, que arbitrariamente impidan, obstruyan, restrinjan o de algún modo menoscaben el pleno ejercicio sobre bases igualitarias de los derechos y garantías fundamentales reconocidos en la Constitución Nacional, los Tratados Internacionales y las leyes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Ley 25.871 — arts. 115-122",
+     "article": "Arts. 115-122 (delitos migratorios)",
+     "quote": "Será reprimido con prisión o reclusión... el que realizare, promoviere o facilitare el tráfico ilegal de personas...",
+     "quote_original": "Será reprimido con prisión o reclusión de uno (1) a seis (6) años el que realizare, promoviere o facilitare el tráfico ilegal de personas desde, en tránsito o con destino a la República Argentina.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Ley 26.485 — Ley de Protección Integral a las Mujeres (2009)",
+     "article": "General application",
+     "quote": "Aplicable a toda mujer en los ámbitos en que desarrollen sus relaciones interpersonales.",
+     "quote_original": "LEY DE PROTECCION INTEGRAL PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES EN LOS AMBITOS EN QUE DESARROLLEN SUS RELACIONES INTERPERSONALES",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26485-152155/actualizacion"
+    }
+   ],
+   "citation": "The only migration-law provision on women is Ley 25.871 Art. 13, which lists \"sexo, género\" among prohibited grounds of discrimination. It is a general equality clause and gives no specific protection to vulnerable migrant women. The smuggling offences (Arts. 116–121) do not depend on sex. Ley 26.485 protects all women against violence, with no migration-specific rule such as a residence permit for migrant victims of gender violence. The Supreme Court (CSJN) expulsion rulings were seen only through a 2024 MPD press note and a supplement, and they rule on their own facts, so they cannot establish a general rule."
+  },
+  "q7": {
+   "question_id": 7,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 25.871 Art. 10 guarantees family reunification with \"hijos mayores con capacidades diferentes\", meaning adult children with disabilities, so the usual age cut-off does not apply to them. Decree 616/2010 Art. 22(b) grants permanent residence to a permanent resident's child who is an adult \"con capacidad diferente\". This matches the Colombian example of beneficiary status for persons with disabilities regardless of age. The implementation rating of Usually is an inference only: no practice source on how this provision is applied was found or read.",
+   "relied_on": [
+    "L1",
+    "L3"
+   ],
+   "packet": "thin",
+   "missing": "Practice evidence from 2019–2023 on how the DNM processes reunification and residence for adult children with disabilities, and on migrants with disabilities generally: the UN CRPD Committee review of Argentina, Defensoría del Pueblo reports, and CELS/CAREF reports.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley 25.871 — Política Migratoria Argentina (2003)",
+     "article": "Art. 10",
+     "quote": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "quote_original": "El Estado garantizará el derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm"
+    },
+    {
+     "instrument": "Decreto 616/2010 reglamentario — migraciones",
+     "article": "Art. 22 (reunificación familiar; residencia permanente)",
+     "quote": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción...",
+     "quote_original": "El extranjero que solicite su residencia permanente deberá acreditar: a) Ser cónyuge, progenitor o hijo de argentino nativo, naturalizado o por opción.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "citation": "Ley 25.871 Art. 10 guarantees family reunification with \"hijos mayores con capacidades diferentes\", meaning adult children with disabilities, so the usual age cut-off does not apply to them. Decree 616/2010 Art. 22(b) grants permanent residence to a permanent resident's child who is an adult \"con capacidad diferente\". This matches the Colombian example of beneficiary status for persons with disabilities regardless of age. The implementation rating of Usually is an inference only: no practice source on how this provision is applied was found or read."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 28,
+  "out_tokens": 2863,
+  "tokens": {
+   "input": 1207,
+   "output": 2863,
+   "cache_read": 18500,
+   "cache_write": 21365
+  },
+  "cost_usd": 0.2315
+ },
+ "opened": [],
+ "searches": []
+}

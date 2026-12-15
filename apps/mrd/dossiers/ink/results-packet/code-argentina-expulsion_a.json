@@ -1,0 +1,168 @@
+{
+ "name": "code-argentina-expulsion_a",
+ "output": {
+  "q47": {
+   "question_id": 47,
+   "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+   "implementation": "Usually",
+   "reason": "The decisive text is Ley 25.871, art. 29(c), as it stood after Decreto 138/2021 repealed DNU 70/2017. It makes only a conviction for arms, people or drug trafficking, money laundering, or an offence that \"merezca ... pena privativa de la libertad de tres (3) años o más\" an impediment. Decreto 616/2010, art. 29 (verified) narrows \"condenado\" to a \"sentencia condenatoria firme\", lets foreign convictions count only if the act is a crime under Argentine law, and makes the record expire under art. 51 of the Criminal Code. The researcher's quote of art. 62(b) (cancellation of residence for an intentional offence punishable by more than 5 years, or repeated offending) could not be verified, and no source shows minor administrative offences ending residence. For implementation, CAREF and Chequeado (both unopened) report steady expulsions of convicted persons, mostly for drug offences, and some for minor matters ended with probation, probably under the 2017–2021 DNU regime; I could not find documented practice for 2021–2023 itself.",
+   "relied_on": [
+    "L1",
+    "L3",
+    "L2",
+    "E1",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "I need the infoleg consolidated text of Ley 25.871, arts. 29 and 62, in the version in force on 31 Dec 2023 (after Decreto 138/2021, before DNU 366/2025), to confirm art. 62(b). I also need to read the CAREF 2019–2021 expulsions report and DNM statistics for 2021–2023 on which offences led to cancellation or expulsion.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "art. 29(c)",
+     "instrument": "Migrations Policy Law (Ley de Migraciones / Ley 25.871, 25.871, 2003)",
+     "quote": "Conviction or having been convicted or currently serving a prison sentence, in Argentina or abroad, or having antecedents for trafficking of weapons, persons, narcotics or money laundering or investment in illicit activities, or for a felony punishable under Argentine law by a prison term of three (3) years or more.",
+     "quote_original": "Haber sido condenado o estar cumpliendo condena, en la Argentina o en el exterior, o tener antecedentes por tráfico de armas, de personas, de estupefacientes o por lavado de dinero o inversiones en actividades ilícitas o delito que merezca para la legislación argentina pena privativa de la libertad de tres (3) años o más;",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    },
+    {
+     "article": "art. 29",
+     "instrument": "Regulation of the Migrations Law (Decreto Reglamentario 616/2010, 616/2010, 2010)",
+     "quote": "'Condenado' means a foreigner with a final conviction sentence; an antecedent or non-final conviction or final processing also counts as an impediment; extraterritorial sentences count only if the underlying fact is a crime under Argentine law.",
+     "quote_original": "A los fines previstos en el artículo 29, incisos c), e), f), g) y h) de la Ley Nº 25.871, se entenderá por \"condenado\" a aquel extranjero que registre una sentencia condenatoria firme y por \"antecedente\", la condena no firme o el procesamiento firme dictados en su contra.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "article": "art. 62(b)",
+     "instrument": "Migrations Policy Law (Ley 25.871, 25.871, 2003)",
+     "quote": "The resident has been sentenced to a felony punishable by more than five (5) years of imprisonment, or has a pattern of repeated offences; in the first case, after the sentence is served, a two-year waiting period must pass before the final cancellation is issued on the basis of art. 29 impediments.",
+     "quote_original": "b) El residente hubiese sido condenado judicialmente en la República por delito doloso que merezca pena privativa de libertad mayor de cinco (5) años o registrase una conducta reiterante en la comisión de delitos. En el primer supuesto cumplida la condena, deberá transcurrir un plazo de dos (2) años para que se dicte la resolución definitiva de cancelación de residencia",
+     "url": "https://www.oas.org/dil/esp/ley_de_migraciones_argentina.pdf"
+    }
+   ],
+   "citation": "The decisive text is Ley 25.871, art. 29(c), as it stood after Decreto 138/2021 repealed DNU 70/2017. It makes only a conviction for arms, people or drug trafficking, money laundering, or an offence that \"merezca ... pena privativa de la libertad de tres (3) años o más\" an impediment. Decreto 616/2010, art. 29 (verified) narrows \"condenado\" to a \"sentencia condenatoria firme\", lets foreign convictions count only if the act is a crime under Argentine law, and makes the record expire under art. 51 of the Criminal Code. The researcher's quote of art. 62(b) (cancellation of residence for an intentional offence punishable by more than 5 years, or repeated offending) could not be verified, and no source shows minor administrative offences ending residence. For implementation, CAREF and Chequeado (both unopened) report steady expulsions of convicted persons, mostly for drug offences, and some for minor matters ended with probation, probably under the 2017–2021 DNU regime; I could not find documented practice for 2021–2023 itself."
+  },
+  "q49": {
+   "question_id": 49,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 26.165, art. 7 (verified) bars expelling, returning or extraditing any refugee, \"entendiéndose como incluido ... al solicitante de asilo\", where there are grounds to believe they would be at risk, \"incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes\". So the bar on return to torture or cruel, inhuman or degrading treatment covers both recognised refugees and pending asylum seekers. The packet does not show the constitutional text, but under Constitution art. 75(22) the Convention against Torture has constitutional rank, which makes its art. 3 ban on returning a person to torture (verified) directly applicable to all persons. For implementation, the CERD 2023 review (summary not opened) found the guarantee exists, but also reports that asylum seekers were not registered at borders and were refouled there, plus a large backlog. Under the MRD's convention that points to Usually, with gaps.",
+   "relied_on": [
+    "L2",
+    "L1",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "I need Constitution art. 75(22), which gives the Convention against Torture constitutional rank, and Ley 24.767 (international cooperation in criminal matters) art. 8 on refusing extradition where torture is a risk. I also need the CERD concluding observations on Argentina (CERD/C/ARG/CO/24-26, 2023) and the UNHCR and Defensoría del Pueblo reports on border refoulement for 2019–2023.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "art. 7",
+     "instrument": "General Law on Recognition and Protection of the Refugee (Ley General de Reconocimiento y Protección al Refugiado, 26.165, 2006)",
+     "quote": "No refugee — asylum seekers whose determination procedure is still pending — may be expelled, returned or extradited to another State when there are grounds to believe that his right to life, freedom and security would be endangered there, including the right not to be subjected to torture or other cruel, inhuman or degrading treatment or punishment.",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona, incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "article": "art. 3(1)",
+     "instrument": "Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (1984)",
+     "quote": "No State Party shall expel, return (refouler) or extradite a person to another State where there are substantial grounds for believing that he would be in danger of being subjected to torture.",
+     "quote_original": "No State Party shall expel, return (refouler) or extradite a person to another State where there are substantial grounds for believing that he would be in danger of being subjected to torture.",
+     "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-against-torture-and-other-cruel-inhuman-or-degrading"
+    }
+   ],
+   "citation": "Ley 26.165, art. 7 (verified) bars expelling, returning or extraditing any refugee, \"entendiéndose como incluido ... al solicitante de asilo\", where there are grounds to believe they would be at risk, \"incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes\". So the bar on return to torture or cruel, inhuman or degrading treatment covers both recognised refugees and pending asylum seekers. The packet does not show the constitutional text, but under Constitution art. 75(22) the Convention against Torture has constitutional rank, which makes its art. 3 ban on returning a person to torture (verified) directly applicable to all persons. For implementation, the CERD 2023 review (summary not opened) found the guarantee exists, but also reports that asylum seekers were not registered at borders and were refouled there, plus a large backlog. Under the MRD's convention that points to Usually, with gaps."
+  },
+  "q51": {
+   "question_id": 51,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 26.165, art. 2 (verified) protects refugees \"con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera\". It applies these principles \"tanto al refugiado reconocido como al solicitante\". Art. 4(a) defines the refugee by well-founded fear of persecution \"por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas\", and art. 7 bars expulsion, return or extradition. Art. 1 also incorporates the 1951 Convention. For implementation, the CERD 2023 review (summary not opened) confirms the legal guarantee, but reports failures to register asylum seekers at borders, some border refoulement and a backlog of more than 6,000 claims. I read that as the law being honoured in the main, with gaps.",
+   "relied_on": [
+    "L1",
+    "L3",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "The legal side is enough. For practice I need the CERD 2023 concluding observations on Argentina, UNHCR or CONARE reports, and Defensoría or CAREF documentation of border rejections of asylum seekers in 2019–2023.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "article": "art. 2",
+     "instrument": "General Law on Recognition and Protection of the Refugee (Ley 26.165, 26.165, 2006)",
+     "quote": "The protection of refugees in the Argentine Republic shall be carried out according to the principles of no devolución, including the prohibition of rejection at the border, non-discrimination, non-penalization for irregular entry, unity of the family, confidentiality, more favorable treatment and the principle pro homine.",
+     "quote_original": "La protección de los refugiados en la República Argentina se realizará con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera, no discriminación, no sanción por ingreso ilegal, unidad de la familia, confidencialidad, trato más favorable y de interpretación más favorable a la persona humana o principio pro homine.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "article": "art. 4",
+     "instrument": "General Law on Recognition and Protection of the Refugee (Ley 26.165, 26.165, 2006)",
+     "quote": "Refugee means any person who, for well-founded fears of being persecuted on account of race, religion, nationality, membership of a particular social group or political opinions, is outside his country of nationality and cannot or does not want to avail himself of its protection.",
+     "quote_original": "A los efectos de la presente ley, el término refugiado se aplicará a toda persona que: a) Debido a fundados temores de ser perseguida por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas, se encuentre fuera del país de su nacionalidad y no pueda o no quiera acogerse a la protección de tal país",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "article": "art. 7",
+     "instrument": "General Law on Recognition and Protection of the Refugee (Ley 26.165, 26.165, 2006)",
+     "quote": "No refugee — asylum seekers pending determination — may be expelled, returned or extradited to another State when there are grounds for believing that his life, freedom and personal security would be at risk there, including the right not to be subjected to torture.",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona, incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ],
+   "citation": "Ley 26.165, art. 2 (verified) protects refugees \"con arreglo a los principios de no devolución, incluyendo la prohibición de rechazo en frontera\". It applies these principles \"tanto al refugiado reconocido como al solicitante\". Art. 4(a) defines the refugee by well-founded fear of persecution \"por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas\", and art. 7 bars expulsion, return or extradition. Art. 1 also incorporates the 1951 Convention. For implementation, the CERD 2023 review (summary not opened) confirms the legal guarantee, but reports failures to register asylum seekers at borders, some border refoulement and a backlog of more than 6,000 claims. I read that as the law being honoured in the main, with gaps."
+  },
+  "q53": {
+   "question_id": 53,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 26.165, art. 7 (verified) bars expelling, returning or extraditing refugees and pending asylum seekers where there are grounds to believe \"estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona\". That is a ban framed on serious deprivation of fundamental rights, starting with the right to life. Art. 8 allows a refugee to be expelled only exceptionally, and only to a State guaranteeing those same rights. Art. 4(b) extends refugee status to people fleeing generalised violence or massive human-rights violations. Decreto 616/2010, art. 24(h) (verified) also considers people who cannot return because of humanitarian conditions, but that provision sets a residence category, not a bar on return. For implementation, the CERD 2023 review (summary not opened) records reports of refoulement at borders and registration gaps; I found no case documentation tied specifically to the right to life.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E1"
+   ],
+   "packet": "thin",
+   "missing": "I need Ley 25.871 and Decreto 616/2010 to check for any bar on returning non-refugee migrants to a risk to life. For practice I need the CERD 2023 concluding observations and UNHCR or Defensoría reports on removals and border rejections in 2019–2023.",
+   "confidence": "low",
+   "sources": [
+    {
+     "article": "art. 7",
+     "instrument": "General Law on Recognition and Protection of the Refugee (Ley 26.165, 26.165, 2006)",
+     "quote": "No refugee — asylum seekers pending determination — may be expelled, returned or extradited to another State when there are grounds for believing that his right to life, freedom and personal security would be at risk there.",
+     "quote_original": "Ningún refugiado, entendiéndose como incluido en este término al solicitante de asilo cuyo procedimiento de determinación de la condición de refugiado esté todavía pendiente de resolución firme, podrá ser expulsado, devuelto o extraditado a otro Estado cuando haya razones fundadas para creer que estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona, incluido el derecho a no ser sometido a tortura ni a otros tratos o penas crueles, inhumanos o degradantes.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    },
+    {
+     "article": "art. 8",
+     "instrument": "General Law on Recognition and Protection of the Refugee (Ley 26.165, 26.165, 2006)",
+     "quote": "Expulsion of a refugee may only be resolved exceptionally, when grave reasons of national security or public order justify it; after granting reasonable time to prepare admission in a third country, expulsion may only proceed where that country guarantees the same life/freedom/security protection.",
+     "quote_original": "La expulsión de un refugiado no puede resolverse sino de manera excepcional, cuando razones graves de seguridad nacional o de orden público lo justifiquen.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm"
+    }
+   ],
+   "citation": "Ley 26.165, art. 7 (verified) bars expelling, returning or extraditing refugees and pending asylum seekers where there are grounds to believe \"estaría en peligro su derecho a la vida, a la libertad y a la seguridad de su persona\". That is a ban framed on serious deprivation of fundamental rights, starting with the right to life. Art. 8 allows a refugee to be expelled only exceptionally, and only to a State guaranteeing those same rights. Art. 4(b) extends refugee status to people fleeing generalised violence or massive human-rights violations. Decreto 616/2010, art. 24(h) (verified) also considers people who cannot return because of humanitarian conditions, but that provision sets a residence category, not a bar on return. For implementation, the CERD 2023 review (summary not opened) records reports of refoulement at borders and registration gaps; I found no case documentation tied specifically to the right to life."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 35,
+  "out_tokens": 3699,
+  "tokens": {
+   "input": 1210,
+   "output": 3699,
+   "cache_read": 21081,
+   "cache_write": 24779
+  },
+  "cost_usd": 0.276
+ },
+ "opened": [],
+ "searches": []
+}

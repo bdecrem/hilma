@@ -1,0 +1,172 @@
+{
+ "name": "chile-dossier-claude-readerA-health_housing",
+ "key": "health_housing",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  119,
+  123
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:21:40.455Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 15 | Artículo 16 | Artículo 18 | acceso a la salud | vivienda propia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 15.- | Artículo 16.- | Artículo 18.- | Artículo 17.- | 21816",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "21816 | 21.816 | Ley 21816",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+    "find": "Circunstancia | inmigrante | carece de documentos",
+    "ok": true
+   },
+   {
+    "url": "https://www.chileatiende.gob.cl/fichas/37960-subsidio-para-comprar-una-vivienda-de-hasta-950-uf-llamado-individual-ds-n-49",
+    "find": "extranjer | residencia definitiva | permanencia definitiva",
+    "ok": true
+   },
+   {
+    "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS-49_FSEV-texto-DS-105_2014_23jul20.pdf",
+    "find": "nacionalidad extranjera | permanencia definitiva",
+    "ok": true
+   },
+   {
+    "url": "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_52_2013_ACT_21_06_2017_Subsidio-Arriendo.pdf",
+    "find": "nacionalidad extranjera | Artículo 16",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2024/01/CASEN-Y-SALUD-III-_compressed.pdf",
+    "find": "11% | 16% | 13% | NIP | sin previsión",
+    "ok": true
+   },
+   {
+    "url": "https://faro.udd.cl/files/2026/01/br-59.pdf",
+    "find": "4,1% | 1,1% | tasa | postulantes | razón",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1223072",
+    "find": "extranjer | cédula | arriendo",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/06/05/44467/01/2818625.pdf",
+    "find": "extranjer | cédula | residencia",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.816 migración modifica ley 21.325",
+   "2026 proyecto ley restringir acceso salud migrantes irregulares FONASA artículo 15 ley 21.325",
+   "boletín 17474-06 beneficios migrantes irregulares Senado ley publicada",
+   "\"Ley 21.816\" Chile",
+   "DS 49 Fondo Solidario Elección de Vivienda requisitos extranjeros residencia definitiva cédula 2025 minvu",
+   "leychile decreto 49 2011 vivienda y urbanismo reglamento programa fondo solidario de elección de vivienda texto actualizado",
+   "chileatiende subsidio de arriendo DS 52 requisitos persona extranjera cédula de identidad para extranjeros vigente",
+   "Fonasa migrantes irregulares número identificador provisorio 2026 atención salud barreras informe",
+   "subsidio de arriendo extranjeros porcentaje beneficiarios migrantes Minvu DS52"
+  ],
+  "cost_usd": 0.8114041999999999,
+  "error": null,
+  "limit": false,
+  "turns": 22,
+  "usage": {
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 55168,
+   "cache_read_input_tokens": 456462,
+   "output_tokens": 8488,
+   "output_tokens_details": {
+    "thinking_tokens": 3539
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 55168,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3621,
+     "cache_read_input_tokens": 51111,
+     "cache_creation_input_tokens": 4057,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4057
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.49
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 119,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, for all visa types (including irregular migrants)",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 on LeyChile. The latest version is dated 02-Jun-2026; its last amendment, Ley 21.816 from the Ministry of Transport, does not touch Arts. 3 or 15. Art. 15 still says that \"los extranjeros residentes o en condición migratoria irregular... tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales.\" I also read Decreto 67/2015 (MINSAL, published 10-Mar-2016). It adds Circumstance No. 4 to Decreto 110/2004, which treats as lacking resources (indigent) an \"inmigrante que carece de documentos o permisos de residencia\" who signs a declaration of lack of means. That wording covers anyone without a residence permit, including transitory-stay holders, so the top option is right. The bill that would restrict fiscal benefits for irregular migrants (Boletín 17.474-06, which COLMED warns would block NIP renewal and so FONASA membership) passed the Chamber in March 2026, but I found no sign that it has been enacted; it does not change the answer today. I did not re-read Constitution Art. 19 No. 9 and do not rely on it. On practice, I checked SJM's CASEN y Salud III (2020 data). It confirms 11% of migrants without health coverage against 4% of Chileans, and 16% in the far north. It also finds that effective non-access, meaning people who could not get care because of barriers, is similar for migrants and Chileans (around 4-5%), and equal once people are in a health insurance scheme. This evidence covers migrants generally, including irregular migrants through the NIP. It supports 'Usually': the law is honoured in the main, with documented administrative gaps.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1088253",
+     "https://sjmchile.org/wp-content/uploads/2024/01/CASEN-Y-SALUD-III-_compressed.pdf",
+     "https://www.cnnchile.com/pais/colmed-advierte-riesgos-sanitarios-por-proyecto-que-busca-limitar-acceso-de-migrantes-irregulares-a-la-salud/",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2026/03/24/camara-baja-aprueba-proyecto-que-restringe-el-acceso-de-inmigrantes-irregulares-a-beneficios-fiscales.shtml"
+    ]
+   },
+   {
+    "question_id": 123,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "In the current (02-Jun-2026) LeyChile text of Ley 21.325, I read Art. 18: \"Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales\". I also read Art. 16, which grants equal access to fiscal benefits subject to the requirements of the laws governing each benefit. In the MINVU consolidated texts I read DS 49/2011 Art. 3(b), which requires a foreign applicant to show an identity card recording permanent (\"definitive\") residence plus a certificate of permanent residence. I read DS 52/2013 Art. 16(b), which requires only a valid foreigner identity card. The current ChileAtiende pages and the 2026 DS 52 call (Res. Ex. 809, Diario Oficial 5-Jun-2026) set no further conditions for foreigners. Irregular migrants have no identity card and are excluded, so the 50-point option is right. On implementation, the coder's 'Sometimes' rests largely on the TECHO informal-settlement census, which describes mostly irregular migrants. They fall outside the protection, so that is the wrong group. The coder also uses Faro UDD's DS49 data. I read that bulletin: the foreign share of awards rose from 1.1% to 4.2% (66 to 1,205 a year), against an 8.8% population share, and the award ratio to Chileans rose from 0.42 to 0.49. That comparison uses the whole foreign population, much of which lacks permanent residence and so is ineligible. The bulletin itself links rising uptake to Peruvians and Bolivians who have regularised. I found no documented pattern of eligible permanent residents or cardholders being refused, so 'Usually' fits better. Confidence is low, because no source measures uptake against the eligible migrant population.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS-49_FSEV-texto-DS-105_2014_23jul20.pdf",
+     "https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_52_2013_ACT_21_06_2017_Subsidio-Arriendo.pdf",
+     "https://www.chileatiende.gob.cl/fichas/37960-subsidio-para-comprar-una-vivienda-de-hasta-950-uf-llamado-individual-ds-n-49",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2026/06/05/44467/01/2818625.pdf",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1223072",
+     "https://faro.udd.cl/files/2026/01/br-59.pdf"
+    ]
+   }
+  ]
+ }
+}

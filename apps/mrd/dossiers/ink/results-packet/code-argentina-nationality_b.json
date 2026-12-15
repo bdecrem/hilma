@@ -1,0 +1,129 @@
+{
+ "name": "code-argentina-nationality_b",
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "implementation": "Effectively Always",
+   "reason": "Ley 346 sets the conditions for naturalization (age, residence, a declaration of the wish to become a citizen) and nowhere requires the applicant to renounce or lose their nationality of origin. Art. 6 grants the naturalization certificate to anyone who meets 'the conditions laid down in the preceding articles'. The text in the packet, however, is the version after Decreto 366/2025, not the one in force on 31 December 2023. No source documents a refusal or a demand for renunciation, but the practice evidence is second-hand.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "E2"
+   ],
+   "packet": "thin",
+   "missing": "The text of Ley 346 Arts. 2-6 in force on 31 December 2023, before Decreto 366/2025: the 'texto original' or a pre-May-2025 consolidated text, under which the request was made before federal judges. Also its regulatory Decreto 3213/84, to confirm that no oath of renunciation was required. Finally, actual DNM, judicial or RENAPER practice evidence on naturalized persons keeping their origin nationality.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía (Citizenship Law) 346",
+     "article": "Art. 2 as in force at 31 December 2023",
+     "quote": "Foreigners over 18 who have resided continuously and legally in the Argentine Republic during the two years prior to the application and manifest their wish to become Argentine citizens before the Dirección Nacional de Migraciones shall obtain the naturalization certificate.",
+     "quote_original": "Los extranjeros mayores de DIECIOCHO (18) años que acrediten haber residido en la REPÚBLICA ARGENTINA en forma continua y legal durante los DOS (2) años anteriores a la solicitud y manifiesten su voluntad de serlo ante la DIRECCIÓN NACIONAL DE MIGRACIONES",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/actualizacion"
+    },
+    {
+     "instrument": "Ley de Ciudadanía (Citizenship Law) 346",
+     "article": "Arts. 1-6",
+     "quote": "Título 2: naturalization conferred by the judge/DNM without renunciation of origin nationality",
+     "quote_original": "Art. 6° Los extranjeros que hubiesen cumplido las condiciones dispuestas por los artículos anteriores, obtendrán la carta de naturalización",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48854/texto"
+    }
+   ],
+   "citation": "Ley 346 sets the conditions for naturalization (age, residence, a declaration of the wish to become a citizen) and nowhere requires the applicant to renounce or lose their nationality of origin. Art. 6 grants the naturalization certificate to anyone who meets 'the conditions laid down in the preceding articles'. The text in the packet, however, is the version after Decreto 366/2025, not the one in force on 31 December 2023. No source documents a refusal or a demand for renunciation, but the practice evidence is second-hand."
+  },
+  "q133": {
+   "question_id": 133,
+   "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "implementation": "Usually",
+   "reason": "Ley 25.871 Art. 61 says that when an irregular stay is found, the DNM 'shall order [the foreigner] to regularize their situation within the peremptory period it sets', weighing occupation, family ties and length of stay, before any expulsion. Decreto 616/2010 Art. 61 sets a period of up to 30 days, extendable, to 'present themselves to regularize their migratory situation'. Decree Art. 17 empowers the DNM to simplify procedures, run regularization programmes and waive fees in cases of poverty. DNU 70/2017 was repealed by Decreto 138/2021, so this original text was in force in 2023. For practice, the researcher's sources (CAREF, MPD, CELS) were not opened. They are said to show that regularization works in the main but with gaps: fees, documentation, short deadlines and continuing expulsions.",
+   "relied_on": [
+    "L1",
+    "L2",
+    "L3",
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "packet": "thin",
+   "missing": "Ley 25.871 Art. 17 (the State's duty to adopt regularization measures) as in force in 2023. The actual contents of the CAREF expulsions report, the MPD bulletin and the CELS UPR submission. DNM statistics on residences granted to people already in the country in 2019-2023, and any special regularization regimes (e.g. for Senegalese, Dominican or Venezuelan nationals).",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Política Migratoria Argentina (Migration Policy Law) 25.871",
+     "article": "Art. 17 and art. 61",
+     "quote": "Upon detecting irregular permanence, the Direction Nacional de Migraciones must invite the foreigner to regularize his/her situation within the short deadline it sets, with expulsion threatened.",
+     "quote_original": "Al constatar la irregularidad de la permanencia de un extranjero en el país, y atendiendo a las circunstancias de profesión del extranjero, su parentesco con nacionales argentinos, el plazo de permanencia acreditado y demás condiciones personales y sociales, la Dirección Nacional de Migraciones deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/norma-92016/texto"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010",
+     "article": "Art. 61",
+     "quote": "Upon verifying a foreigner who has lost the purposes that authorized his/her entry or who remains past the permitted deadline, the DNM will summon him/her so that within a period not exceeding THIRTY (30) days, he/she applies for regularization.",
+     "quote_original": "La DIRECCION NACIONAL DE MIGRACIONES lo intimará a fin de que, en un plazo que no exceda de TREINTA (30) días, se presente a regularizar su situación migratoria",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    },
+    {
+     "instrument": "Decreto Reglamentario 616/2010",
+     "article": "Art. 17",
+     "quote": "With the aim of regulating the migratory situation of foreigners, the DNM may: (a) issue regulations simplifying and speeding up the relevant administrative procedures... (e) set criteria for exemptions from the migratory fee in cases of poverty or when humanitarian reasons justify it.",
+     "quote_original": "Con el fin de regularizar la situación migratoria de los extranjeros, la DIRECCION NACIONAL DE MIGRACIONES podrá: a) Dictar disposiciones que simplifiquen y agilicen los trámites administrativos respectivos.",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm"
+    }
+   ],
+   "citation": "Ley 25.871 Art. 61 says that when an irregular stay is found, the DNM 'shall order [the foreigner] to regularize their situation within the peremptory period it sets', weighing occupation, family ties and length of stay, before any expulsion. Decreto 616/2010 Art. 61 sets a period of up to 30 days, extendable, to 'present themselves to regularize their migratory situation'. Decree Art. 17 empowers the DNM to simplify procedures, run regularization programmes and waive fees in cases of poverty. DNU 70/2017 was repealed by Decreto 138/2021, so this original text was in force in 2023. For practice, the researcher's sources (CAREF, MPD, CELS) were not opened. They are said to show that regularization works in the main but with gaps: fees, documentation, short deadlines and continuing expulsions."
+  },
+  "q137": {
+   "question_id": 137,
+   "answer": "Yes",
+   "implementation": "Usually",
+   "reason": "Ley 346 Art. 1 inc. 1 makes Argentine 'all individuals born... in the territory of the Argentine Republic, whatever the nationality of their parents', apart from the children of foreign diplomats. This covers migrants' children born in the country, who would otherwise be stateless. Ley 27.512 Art. 17 says 'every stateless person has the right to naturalize'. Art. 25 makes the naturalization procedure free, and Art. 27 tells CONARE to 'facilitate the naturalization of stateless persons'. The practice side has no monitoring evidence for 2019-2023, so the rating is inferred.",
+   "relied_on": [
+    "L1",
+    "L2"
+   ],
+   "packet": "thin",
+   "missing": "Ley 27.512 Arts. 1-3 and any regulatory decree. CONARE or UNHCR data for 2019-2023 on statelessness determinations and on naturalizations of stateless persons. Evidence on birth-registration gaps affecting migrants' children born in Argentina, for example from the ombudsman or UNICEF.",
+   "confidence": "low",
+   "sources": [
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas 27.512",
+     "article": "Arts. 3, 17 and 27",
+     "quote": "Every stateless person has the right to naturalize in accordance with Ley 346, its implementing regulations, and the facilitations granted by this law [and CONARE must facilitate naturalisation].",
+     "quote_original": "Toda persona apátrida tiene derecho a naturalizarse, de conformidad con la ley 346, sus normas reglamentarias y complementarias, y las facilidades otorgadas en la presente ley.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas 27.512",
+     "article": "Art. 25",
+     "quote": "Determination of statelessness, migration procedures and naturalization procedures are gratuitous for the stateless person and the applicant for recognition.",
+     "quote_original": "Los procedimientos de determinación de la apatridia, los trámites migratorios y el trámite de naturalización serán gratuitos para la persona apátrida y para el solicitante de reconocimiento de tal condición.",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto"
+    }
+   ],
+   "citation": "Ley 346 Art. 1 inc. 1 makes Argentine 'all individuals born... in the territory of the Argentine Republic, whatever the nationality of their parents', apart from the children of foreign diplomats. This covers migrants' children born in the country, who would otherwise be stateless. Ley 27.512 Art. 17 says 'every stateless person has the right to naturalize'. Art. 25 makes the naturalization procedure free, and Art. 27 tells CONARE to 'facilitate the naturalization of stateless persons'. The practice side has no monitoring evidence for 2019-2023, so the rating is inferred."
+  }
+ },
+ "meta": {
+  "turns": 2,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "packet",
+  "seconds": 39,
+  "out_tokens": 3953,
+  "tokens": {
+   "input": 1207,
+   "output": 3953,
+   "cache_read": 16910,
+   "cache_write": 20865
+  },
+  "cost_usd": 0.249
+ },
+ "opened": [],
+ "searches": []
+}

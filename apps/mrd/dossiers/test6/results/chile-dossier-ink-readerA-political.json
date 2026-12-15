@@ -1,0 +1,175 @@
+{
+ "name": "chile-dossier-ink-readerA-political",
+ "key": "political",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  91,
+  93
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:20:32.874Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "Artículo 13 | Artículo 14 | avecindados",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 174 | sufragio",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+    "find": "174 | sufragio | avecindamiento",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302&idParte=8577547",
+    "find": "ciudadanos | avecindados | nacionalizados",
+    "ok": true
+   },
+   {
+    "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+    "find": "Artículo 13 | Artículo 14 | avecindados",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1217272",
+    "find": "artículo 14 | avecindados | diez años | transitoria | 2026",
+    "ok": true
+   },
+   {
+    "url": "https://immichile.cl/se-publica-ley-que-aumenta-los-requisitos-para-el-sufragio-de-personas-extranjeras/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=251693",
+    "find": "Artículo 73 | ciudadano con derecho a sufragio | concejal",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2025/10/12/congreso-aprueba-nuevas-reglas-para-el-voto-obligatorio-y-sufragio-de-extranjeros/",
+    "find": "extranjeros | multa | voluntario",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/18695/73",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-v/",
+    "find": "Artículo 48 | Artículo 50 | ciudadanos con derecho a sufragio",
+    "ok": true
+   },
+   {
+    "url": "https://www.cnnchile.com/pais/elecciones-2025-puedo-votar-en-las-presidenciales-si-soy-extranjero-en-chile/",
+    "find": "2026 | cinco años | padrón | 886",
+    "ok": true
+   },
+   {
+    "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+    "find": "padrón | votaron | 2024 | 2025",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "reforma constitucional voto extranjeros avecindados Chile 2026 aprobada artículo 14",
+   "Servel padrón extranjeros 2026 reforma diez años residencia definitiva aplicación Ley 21.773",
+   "Servel extranjeros padrón electoral 2026 nuevo requisito diez años habilitados votar",
+   "\"Para ser elegido concejal se requerirá\" \"Ser ciudadano con derecho a sufragio\" ley 18.695 artículo 73",
+   "extranjeros ya inscritos registro electoral reforma 21.773 Servel 2026 exclusión padrón ley adecuación 18.556"
+  ],
+  "cost_usd": 0.5895908,
+  "error": null,
+  "limit": false,
+  "turns": 20,
+  "usage": {
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 42890,
+   "cache_read_input_tokens": 275702,
+   "output_tokens": 6528,
+   "output_tokens_details": {
+    "thinking_tokens": 2388
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 42890,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2139,
+     "cache_read_input_tokens": 41778,
+     "cache_creation_input_tokens": 2835,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2835
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.86
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 91,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Right to vote in national elections",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "The option is right, but the coder's legal basis is out of date and the citation must be rewritten. The coder quoted Art. 14 from Justia, which still shows the pre-2025 text. Ley N° 21.773 (published 7 Oct 2025, read on LeyChile) replaced Art. 14, first paragraph. Foreigners may now vote only if 'avecindados en Chile por más de diez años ininterrumpidos' (resident in Chile for more than ten uninterrupted years). They 'sólo se considerarán avecindados a partir del momento en que obtengan un permiso de residencia definitiva' (count as resident only from the time they obtain a permanent residence permit). They must also have 'no ... salidas del país por más de noventa días en cualquier período de doce meses' (no absences from the country of more than 90 days in any 12-month period). The new 54th transitory provision applies this 'desde el año 2026' (from 2026). Ley 21.325 Art. 174 still reads 'desde que el extranjero obtiene un permiso de residencia temporal' (counted from when the foreigner obtains a temporary residence permit), in the 02-JUN-2026 version; the constitutional rule now overrides it. Art. 14 still grants suffrage without limiting it to local elections, so the answer remains 'national elections', but only for permanent residents who meet the 10-year rule. Implementation: I read DecideChile, built on Servel data, which shows foreigners automatically enrolled and voting (66,710 in 2021 and 315,537 in 2022). CNN Chile, citing Servel, reports 886,190 foreigners on the 2025 roll. This evidence covers lawfully resident foreigners and comes from the 5-year regime. No election has yet been held under the 10-year rule, and how foreigners already on the roll will be treated is unclear. 'Usually' holds, with medium confidence.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1217272",
+     "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+     "https://immichile.cl/se-publica-ley-que-aumenta-los-requisitos-para-el-sufragio-de-personas-extranjeras/",
+     "https://www.cnnchile.com/pais/elecciones-2025-puedo-votar-en-las-presidenciales-si-soy-extranjero-en-chile/",
+     "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero"
+    ]
+   },
+   {
+    "question_id": 93,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No right to run for public office in any election",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "Constitution Art. 13 grants 'optar a cargos de elección popular' (the right to stand for popular elective office) only to citizens, defined as 'los chilenos que hayan cumplido dieciocho años' (Chileans aged 18 or over). Art. 14, second paragraph, lets naturalized persons stand only five years after receiving their naturalization papers. Ley 21.773 changed only the first paragraph of Art. 14 (suffrage), not this one. At national level, Art. 48 (deputies) and Art. 50 (senators) require being a 'ciudadano con derecho a sufragio' (citizen entitled to vote). At local level, Ley 18.695 Art. 73(a) requires councillor candidates to be 'ser ciudadano con derecho a sufragio' (a citizen entitled to vote). Foreign residents therefore cannot stand at any level, so 'No right' is correct and implementation does not apply. I did not separately read the regional-office rules in Ley 19.175, but nothing suggests an exception for foreigners.",
+    "read": [
+     "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-v/",
+     "https://iura.cl/18695/73",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1217272"
+    ]
+   }
+  ]
+ }
+}

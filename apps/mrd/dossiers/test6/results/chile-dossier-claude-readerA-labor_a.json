@@ -1,0 +1,226 @@
+{
+ "name": "chile-dossier-claude-readerA-labor_a",
+ "key": "labor_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  95,
+  97,
+  99,
+  103,
+  135
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:19:31.159Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 13 | Artículo 14 | Artículo 73 | Artículo 74 | Artículo 78 | Artículo 1.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 13.- | Artículo 14.- | Artículo 73.- | Artículo 74.- | Artículo 78.- | Discriminación arbitraria | Dependiente:",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Ley 21816 | LEY 21816 | Ley 21.816 | Artículo 70.- | Artículo 50.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1224632",
+    "find": "21.325 | Artículo 1",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "cambiar de empleador | Artículo 19 | Artículo 21 | sesenta por ciento",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "Artículo 56 | habilitados para realizar actividades remuneradas",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "Los actos de discriminación son | Art. 19. | Art. 20. | Art. 62 bis",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092",
+    "find": "Artículo 2º | raza o etnia",
+    "ok": true
+   },
+   {
+    "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+    "find": "migrant | informal | inspectors | did not enforce",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/file/local/2066009/G2248672.pdf",
+    "find": "migrant | profiling | arbitrary | 20.609 | xenophob",
+    "ok": true
+   },
+   {
+    "url": "https://digitallibrary.un.org/record/4027590/files/CMW_C_CHL_FCO_2-EN.pdf",
+    "find": "labour | employment | wage | inspect",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2023/08/03/sobre-empleo-y-migracion/",
+    "find": "salario | 30% | sobrecalific | sindical | informal",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.816 modifica ley 21.325 migración 2026",
+   "\"Ley 21.816\" OR \"ley 21816\" Chile",
+   "CERD/C/CHL/CO/22-23 concluding observations Chile migrants racial profiling Law 20609",
+   "Dirección del Trabajo fiscalización trabajadores migrantes vulneración derechos laborales 2024 2025 Chile informe"
+  ],
+  "cost_usd": 0.7142721999999999,
+  "error": null,
+  "limit": false,
+  "turns": 18,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 56891,
+   "cache_read_input_tokens": 316860,
+   "output_tokens": 7398,
+   "output_tokens_details": {
+    "thinking_tokens": 1938
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 56891,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3627,
+     "cache_read_input_tokens": 52093,
+     "cache_creation_input_tokens": 4798,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4798
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.15
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 95,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated text of Ley 21.325 on LeyChile (last version 02-JUN-2026). Art. 14 says: 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos.' It adds that every employer must meet its labour obligations 'sin perjuicio de la condición migratoria irregular del extranjero contratado.' Labour Code Art. 2 lists race, colour, nationality and national extraction among the forbidden grounds of discrimination that 'anular o alterar la igualdad de oportunidades o de trato en el empleo.' Together these give equal pay for the same work regardless of nationality, even though no clause names nationality-based equal pay. I found no amendment that limits this. On practice, the Fundación SOL/CIPER piece I read reports that migrants with 17-18 years of schooling earn 30.2% less than Chileans with the same schooling, along with precarious work and over-qualification. The State Department 2023 report says anti-discrimination law is not enforced effectively in employment. Search results also show the Dirección del Trabajo receives thousands of complaints from foreign workers and runs an inspection programme for sectors with many migrants, but I saw these only in search snippets. 'Sometimes; Usually' fits this evidence, which covers regular and irregular labour migrants.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://www.ciperchile.cl/2023/08/03/sobre-empleo-y-migracion/",
+     "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/"
+    ]
+   },
+   {
+    "question_id": 97,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Migrant workers have completely free choice of employment",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325. Art. 73 says 'Los residentes temporales podrán desarrollar actividades remuneradas' and requires immediate interim work authorisation for applicants who file inside Chile. Art. 78 says definitive residence 'autoriza a desarrollar cualquier actividad lícita.' Art. 50 bars transitory-stay holders from working, with exceptions. I also read Decreto 177. Art. 19 says the end of the contract 'no será por sí solo motivo para su revocación' and the holder 'podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones.' Art. 27(3) gives the same rule to seasonal workers, with a six-month-a-year limit. Art. 21 requires proof of lawful paid work for 60% of the permit period to renew it. The Labour Code Arts. 19-20 85% quota, which I read, limits hiring by large employers but does not tie a worker to an employer, so the top option holds. Practice evidence specific to changing employers is thin. The coder relied on processing delays and occupational segregation, which I did not re-verify. I keep 'Usually' at low-to-medium confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://www.ciperchile.cl/2023/08/03/sobre-empleo-y-migracion/"
+    ]
+   },
+   {
+    "question_id": 99,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, unrestricted right to work",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 Art. 74. It lists 'El cónyuge o conviviente del residente temporal' as a dependant and states 'Los dependientes estarán habilitados para realizar actividades remuneradas.' Only for dependent children can the regulation set conditions. Art. 1(6) ties the dependant's permit to the validity of the principal's permit. Decreto 296 Art. 56, which I also read, repeats the work authorisation and adds rules only for minors. The spouse needs no separate work permission and faces no sector limit, so 'Yes, unrestricted' is right. No source I found covers dependant spouses in practice. 'Usually' is an inference from general residence-processing practice and has low confidence. I found nothing that would justify a different level.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573"
+    ]
+   },
+   {
+    "question_id": 103,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, migrants have a right to the same employment conditions and protections",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 Art. 13, under which the State guarantees every foreigner 'la igualdad en el ejercicio de los derechos.' I also read Art. 14 (same labour rights as Chileans, and the employer's duties apply regardless of irregular status) and Labour Code Art. 2 (nationality and race as forbidden grounds affecting 'igualdad de oportunidades o de trato en el empleo'). The Code's rules on hours, rest and dismissal draw no nationality distinction. The only nationality rule I found, the Arts. 19-20 hiring quota, concerns access to jobs, not working conditions. On practice, CIPER/Fundación SOL documents more precarious work, under-employment and lower union membership among migrants. The State Department 2023 report notes weak enforcement against discrimination in employment. Search results show the Dirección del Trabajo has a large caseload of complaints from foreign workers and a targeted inspection programme. 'Sometimes; Usually' is consistent with this evidence, which covers labour migrants.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://www.ciperchile.cl/2023/08/03/sobre-empleo-y-migracion/",
+     "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/"
+    ]
+   },
+   {
+    "question_id": 135,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the consolidated Ley 20.609 Art. 2 (version of 2024-06-14). It defines arbitrary discrimination by state agents or private persons, 'en particular cuando se funden en motivos tales como la raza o etnia, la nacionalidad.' Ley 21.325 Art. 1(7) adds 'situación migratoria' to the same definition. Art. 13 tells the State to protect against discrimination 'cualquiera que sea su etnia, nacionalidad o idioma' and lets foreigners bring the corresponding actions. Labour Code Art. 2 lists race and colour as forbidden grounds. All of this covers migrants regardless of status, so 'Yes' holds. I read the CERD 2022 concluding observations (CERD/C/CHL/CO/22-23) directly. Paras. 10-11 criticise the 'arbitrary' limitation. Para. 12 notes multiple discrimination against migrants in employment, education and health. Para. 18 notes rising hate speech and xenophobic violence, including excessive police force. Para. 22 reports that migrant and Afro-descendant communities are regularly subjected to racial profiling. The State Department 2023 report says 'The government did not enforce the law effectively' and records the February 2023 Iquique attacks, but also training and interpreters. 'Sometimes' fits.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://www.ecoi.net/en/file/local/2066009/G2248672.pdf",
+     "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/"
+    ]
+   }
+  ]
+ }
+}

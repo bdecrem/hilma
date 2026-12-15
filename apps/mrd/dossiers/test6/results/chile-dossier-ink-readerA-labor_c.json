@@ -1,0 +1,185 @@
+{
+ "name": "chile-dossier-ink-readerA-labor_c",
+ "key": "labor_c",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  109,
+  111
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:22:24.694Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 14 | Artículo 16 | seguridad social | veinticuatro meses",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+    "find": "Artículo 1 | Artículo 2 | extranjero | Artículo 12 | Artículo 24",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "Artículo 14.- | Artículo 16.- | veinticuatro meses | seguridad social",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=184979",
+    "find": "Artículo 1º | Artículo 2º | Artículo 12 | Artículo 24",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "fecha_version | Ultima Modificación | vigencia | Ley 21655 | Ley 21",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idLey=21806",
+    "find": "21.325 | artículo 16 | seguridad social",
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/2026/03/24/restringen-acceso-de-inmigrantes-en-situacion-irregular-a-beneficios-fiscales/",
+    "find": "artículo 16 | seguridad social | Registro Social | Senado",
+    "ok": true
+   },
+   {
+    "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio/10221/37545/1/BCN_Beneficios_Sociales_Extranjeros_ag2025_def.pdf",
+    "find": "seguro de cesantía | PGU | Pensión Garantizada | veinticuatro meses | 24 meses | nacionalidad | Subsidio Único Familiar",
+    "ok": true
+   },
+   {
+    "url": "https://previsionsocial.gob.cl/wp-content/uploads/2026/03/VF-Nota-tecnica-Migracion-y-Pilar-Solidario.pdf",
+    "find": "PGU | residencia | afiliación | 20 años | requisito | conclusi",
+    "ok": true
+   },
+   {
+    "url": "https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf",
+    "find": "informalidad previsional | seguro de cesantía | cotiza | barreras | RUT",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1171923",
+    "find": "Artículo 10.- | residencia en el territorio | veinte años",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=184979",
+    "find": "extranjer | nacionalidad | Artículo 24.- ",
+    "ok": true
+   },
+   {
+    "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+    "find": "extranjero | mismos derechos | NIC | RUT",
+    "ok": true
+   },
+   {
+    "url": "https://www.chileatiende.gob.cl/fichas/36642",
+    "find": "extranjer | visa | cédula",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica ley 21.325 artículo 16 seguridad social extranjeros 2026 proyecto ley migración",
+   "boletín 17474 beneficios fiscales extranjeros residencia definitiva Senado ley publicada",
+   "ley expulsiones administrativas publicada Diario Oficial 2026 modifica ley 21.325",
+   "trabajadores extranjeros cotizantes sistema de pensiones seguro de cesantía Chile informalidad migrantes acceso seguridad social estudio 2024",
+   "Committee on Migrant Workers concluding observations Chile 2021 social security access migrant workers",
+   "Ley 21.419 Pensión Garantizada Universal requisitos residencia veinte años extranjeros artículo 10",
+   "extranjeros beneficiarios seguro de cesantía AFC solicitudes trabajadores extranjeros cobro estadísticas"
+  ],
+  "cost_usd": 0.9010287,
+  "error": null,
+  "limit": false,
+  "turns": 23,
+  "usage": {
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 64347,
+   "cache_read_input_tokens": 528059,
+   "output_tokens": 9812,
+   "output_tokens_details": {
+    "thinking_tokens": 4259
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 64347,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3571,
+     "cache_read_input_tokens": 64119,
+     "cache_creation_input_tokens": 2092,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2092
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.53
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 109,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Equal access to all types of social security protections after some period of time",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "National law in Chile protects this right in the Law on Migration and Foreigners (Ley de Migración y Extranjería, Ley N° 21.325), Art. 16. I read the current consolidated text on LeyChile (JSON service, which already includes Ley 21.730 of Feb 2025). Art. 16(1) gives foreigners access to social security benefits and state-funded benefits \"on equal terms with nationals, provided they meet the requirements established by the laws governing those matters\". Under Art. 16(2), non-contributory benefits that are fully state-funded, paid as direct cash transfers and set no minimum-stay rule of their own go only to \"Residents ... who have remained in Chile, in that capacity, for a minimum period of twenty-four months\". The period can be waived for well-founded humanitarian reasons or health alerts (Art. 16(3)) and does not apply to children (Art. 16(5)). Contributory schemes (AFP pensions, unemployment insurance, Ley 19.728 Arts. 1-2) apply from the first employment contract, so full equality comes only after a period of residence: the 75 option. I found no amendment to Art. 16. Bill 17474-06 (Boletín 17474-06), which would require permanent residence for direct cash transfers, passed the Chamber in March 2026 but is still in the Senate, so it is not law. The expulsion reform passed in October 2026 does not touch Art. 16 as far as I found. Implementation: the coder relied only on AFC guidance. I read practice evidence on regular migrant workers' pensions: the Subsecretaría de Previsión Social's Technical Note 17 (Nota Técnica N°17, Feb 2026) and its Dec 2025 Qualimet study. They record 1,464,190 foreign AFP members (Sept 2025); 78.8% of migrants reported contributing the previous month, against 59.3% of Chileans (CASEN 2024). They also record about 33% pension-contribution informality among migrants, and they show the NIC (temporary contribution number) used for workers without a RUT (tax ID). Some 11,041 migrants received the Universal Guaranteed Pension (PGU), although residence requirements limit access to it. This shows the law is honoured in the main with gaps, so 'Usually'. Confidence: medium-high. The evidence concerns migrant workers generally and says little about specific permit classes.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=184979",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1171923",
+     "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio/10221/37545/1/BCN_Beneficios_Sociales_Extranjeros_ag2025_def.pdf",
+     "https://previsionsocial.gob.cl/wp-content/uploads/2026/03/VF-Nota-tecnica-Migracion-y-Pilar-Solidario.pdf",
+     "https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf",
+     "https://www.camara.cl/cms/2026/03/24/restringen-acceso-de-inmigrantes-en-situacion-irregular-a-beneficios-fiscales/",
+     "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/"
+    ]
+   },
+   {
+    "question_id": 111,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, immediate equal access to all types of unemployment benefits",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "National law in Chile protects this right in the Law establishing Unemployment Insurance (Ley que establece un Seguro de Desempleo, Ley N° 19.728), together with Ley 21.325, Arts. 14 and 16. I read the current consolidated Ley 19.728 on LeyChile (last amended 2025). Art. 1 creates \"a compulsory unemployment insurance ... in favour of dependent workers governed by the Labour Code\". Art. 2 makes affiliation automatic when any employment relationship starts and excludes only apprentices, people under 18 and most pensioners. Neither the individual-account benefit (Art. 12) nor the Solidarity Unemployment Fund (Fondo de Cesantía Solidario, Art. 24: 10 contributions in 24 months) imposes any nationality or residence condition; a word search for 'extranjer' in the law found only the administrator provisions. Ley 21.325, Art. 14 (read) states: \"Foreigners shall enjoy the same labour rights as Chileans.\" Art. 16(1) gives equal access to social security. The 24-month rule in Art. 16(2) covers only non-contributory, fully state-funded cash transfers, so it does not reach this contributory insurance. Implementation: AFC's page (read) says foreign workers on a Labour Code contract have \"exactly the same rights to the Insurance as any national worker\" and opens their account under a NIC (temporary contribution number) until they receive a RUT (tax ID). That is agency guidance, not practice evidence. The Subsecretaría de Previsión Social's 2025-26 studies on regular migrant workers (high contribution rates, about 33% pension-contribution informality) give indirect practice evidence. Claiming requires a valid identity card (ChileAtiende), and renewal delays can get in the way. I found no documented denials of benefits to foreign workers. Rated 'Usually' with low-to-medium confidence, because I found no statistics on claims paid to foreigners.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=184979",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+     "https://www.chileatiende.gob.cl/fichas/36642",
+     "https://previsionsocial.gob.cl/wp-content/uploads/2026/03/VF-Nota-tecnica-Migracion-y-Pilar-Solidario.pdf",
+     "https://previsionsocial.gob.cl/wp-content/uploads/2025/12/Estudio-Analisis-de-la-migracion-en-Chile.pdf"
+    ]
+   }
+  ]
+ }
+}

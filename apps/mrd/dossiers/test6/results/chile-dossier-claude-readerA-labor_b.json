@@ -1,0 +1,194 @@
+{
+ "name": "chile-dossier-claude-readerA-labor_b",
+ "key": "labor_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  101,
+  113,
+  115,
+  117
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:19:40.141Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "Artículo 10 | Artículo 19 | Artículo 21 | Artículo 27 | Artículo 18 | residencia definitiva",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "3) | fechaVersion=\"202 | Artículo 28 | Artículo 29",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 14.- | Artículo 78.- | Artículo 79.- | Artículo 90.- | normaId",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/sermig-cambios-cinco-reglamentos-migratorios/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "Art. 420. | Art. 168. | nacionalidad, ascendencia nacional",
+    "ok": true
+   },
+   {
+    "url": "https://dt.gob.cl/portal/1629/w3-article-128091.html",
+    "find": "denuncias | extranjer | fiscalizaci",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/cuenta-publica-2026-servicio-nacional-de-migraciones/",
+    "find": "definitiva | atras | pendiente",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/cuenta-publica-2026-servicio-nacional-de-migraciones/",
+    "find": "Decreto N°177",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+    "find": "definitiva | otorgad | tiempo",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+    "find": "2. Residencias Definitivas (RD) | Tiempos de tramitación | días hábiles | otorgaron",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica ley 21.325 migración 2026 publicada Diario Oficial residencia definitiva",
+   "Servicio Nacional de Migraciones residencias definitivas otorgadas 2025 solicitudes pendientes demora",
+   "trabajadores migrantes Dirección del Trabajo denuncias extranjeros 2024 2025 Defensoría laboral migrantes",
+   "prórroga residencia temporal trabajo rechazada 60% periodo contrato vigente SERMIG trabajador perdió empleo"
+  ],
+  "cost_usd": 0.7418279000000001,
+  "error": null,
+  "limit": false,
+  "turns": 16,
+  "usage": {
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 56534,
+   "cache_read_input_tokens": 360800,
+   "output_tokens": 8453,
+   "output_tokens_details": {
+    "thinking_tokens": 2616
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 56534,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 4134,
+     "cache_read_input_tokens": 53357,
+     "cache_creation_input_tokens": 3177,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3177
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.69
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 101,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "I read Decreto 177/2022 on LeyChile (still the original 14-05-2022 version, with no published amendment). Art. 19 says the end of the contract 'no será por sí solo motivo para su revocación' and lets the worker change employer without informing SERMIG; art. 27(3) gives seasonal workers the same rule. But extending the work permit (art. 21(a)) requires 'una relación laboral vigente al momento de la postulación' and paid work for at least 60% of the permit period. Ley 21.325 art. 90(2), which I read, allows revocation of those who no longer meet the requirements to 'conservar' the permit, and the 90-day job-offer permit is cancelled with an order to leave (art. 18). Status therefore survives job loss only until renewal, and only if the person is working again by then. That matches the MRD's Peru coding ('new job found before the initial residence permit expires'), so the intermediate option fits. Definitive residence (art. 78) and non-labour permits are not tied to employment. On implementation, the coder's evidence (Labour Directorate complaint numbers, audit findings on processing delays) does not show how SERMIG treats job loss or applies the 60% test. My own search found nothing direct, so the 'Usually' rating rests on the absence of reported revocations and is low confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.infomigra.org/sermig-cambios-cinco-reglamentos-migratorios/",
+     "https://serviciomigraciones.cl/cuenta-publica-2026-servicio-nacional-de-migraciones/"
+    ]
+   },
+   {
+    "question_id": 113,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 arts. 78-79 in the current LeyChile text. Definitive residence goes to holders of a temporary permit 'que expresamente admita postular a ella' after at least 24 months, which a regulation may raise to 48. Decreto 177 art. 10 (unamended) makes most subcategories eligible, including the general paid-work permit (b) and the job-opportunities permit (e). Only (d) seasonal workers, (f), (g) and (k) are excluded. That is a route to permanence after conditions are met. For implementation, SERMIG's Reporte 5 (March 2026) shows the route used at scale: 66,834 definitive residences granted in 2025. Delays remain large: 58.7% of 2025 decisions took 1-2 years and 30.6% took two years or more. The 2026 public account (Cuenta Pública) reports 185,250 temporary and definitive applications delayed. This evidence covers regular temporary residents, work-permit holders among them, and supports 'Sometimes; Usually'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Reporte-5-Estadisticas-SERMIG.pdf",
+     "https://serviciomigraciones.cl/cuenta-publica-2026-servicio-nacional-de-migraciones/"
+    ]
+   },
+   {
+    "question_id": 115,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Under Ley 21.325 art. 78, eligibility depends on the permit: definitive residence is available only from a temporary permit 'que expresamente admita postular a ella'. Decreto 177 art. 10, final paragraph, which I read in the current unamended version, excludes holders of the seasonal workers' permit (letter d) along with letters f, g and k. Art. 27(3) adds that if a seasonal worker moves to the general work permit, the time spent on the seasonal permit 'no podrá computarse' towards definitive residence. Access to permanence is therefore conditional on visa type, so the answer is 'No' and implementation does not apply. SERMIG has announced changes to the seasonal permit (6 to 10 months), but I found no published text, and LeyChile shows no amendment.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.infomigra.org/sermig-cambios-cinco-reglamentos-migratorios/"
+    ]
+   },
+   {
+    "question_id": 117,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, same as citizens",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 art. 14: 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos'. Every employer must also meet its labour obligations 'sin perjuicio de la condición migratoria irregular del extranjero contratado'. In the Labour Code I read art. 2 (nationality and national ancestry are prohibited grounds of discrimination), art. 168 (dismissal claim within 60 working days, with surcharged severance) and art. 420(a) (Labour Courts hear disputes over employment contracts). The remedies are the same as for nationals and reach irregular workers. The coder's practice evidence fits migrant workers. It includes the Labour Directorate's 2022 data on 7,264 complaints and 22,304 claims by foreign workers, which leads to inspections and sanctions. It also includes the UN Committee on Migrant Workers' 2021 concerns about domestic workers and reparations data. The Labour Directorate also publishes annual reports on complaints by foreign workers (2025 edition, March 2026). High informality limits effective redress, so 'Sometimes; Usually' is reasonable.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://dt.gob.cl/portal/1629/w3-article-128091.html"
+    ]
+   }
+  ]
+ }
+}

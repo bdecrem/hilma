@@ -1,0 +1,215 @@
+{
+ "name": "chile-dossier-claude-readerA-expulsion_a",
+ "key": "expulsion_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  47,
+  49,
+  51,
+  53
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:12:02.748Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 89 | Artículo 90 | Artículo 128 | Artículo 129 | Artículo 10 | Revocación imperativa",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Revocación imperativa | Revocación facultativa | Artículo 128 | Artículo 129 | Artículo 10.- | Artículo 32.- | Artículo 33.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "fechaVersion | Versión | Ley 21655 | LEY 21.655 | 132 bis | Artículo 132 bis",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 2º | Artículo 3º | Artículo 4º | Artículo 5º | No devolución | Prohibición de devolución",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Aquellos solicitantes de la condición de refugiado que no hubieran | Artículo 5°.- | Artículo 2°.- | fundados temores",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "No paguen las multas por infracciones graves | Artículo 91.- | Artículo 131.- | no devolución",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "contraviniendo la prohibición de ingreso del número 3 | 20.430",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.udp.cl/cms/wp-content/uploads/2024/03/BJDM-SJM-AnTHo-IV-N%C2%B08-octubre-2023.pdf",
+    "find": "condena | arraigo | 129 | revoca | expulsión",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/02/26/corte-suprema-anula-expulsion-de-extranjero-condenado-por-trafico-al-no-considerar-que-es-padre-de-dos-ninas-chilenas/",
+    "find": "129 | Rol | ilegal",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/07/22/corte-suprema-valida-expulsion-de-mujer-peruana-que-alego-cuidado-de-sus-nietos-en-chile/",
+    "find": "129 | Rol | condena | delito",
+    "ok": true
+   },
+   {
+    "url": "https://www.amnesty.org/en/location/americas/south-america/chile/report-chile/",
+    "find": "refugee | asylum | migrant | expul",
+    "ok": true
+   },
+   {
+    "url": "https://www.amnesty.org/zh-hant/wp-content/uploads/2023/03/AMR2264372023ENGLISH.pdf",
+    "find": "non-refoulement | pre-admissibility | rejected at the border | self-report",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf",
+    "find": "no devolución | Corte Suprema | Rol | reconducción | ilegal",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "ley modifica ley 21.325 migración 2025 2026 publicada Diario Oficial expulsión",
+   "\"21.325\" migración \"última modificación\" OR \"modifica\" ley 2026 Kast migración ingreso clandestino delito ley publicada",
+   "ingreso clandestino delito ley promulgada Diario Oficial 2026 boletín 15261",
+   "Corte Suprema 2025 expulsión extranjero condenado arraigo familiar residencia definitiva revoca amparo artículo 129",
+   "Servicio Nacional de Migraciones 2026 expulsiones extranjeros condenados vuelos récord revocación residencia",
+   "Chile 2026 reconducciones frontera solicitantes de refugio no devolución INDH ACNUR Escudo Fronterizo",
+   "Amnesty International Chile 2025 report reconducción refugees non-refoulement asylum access Venezuelans",
+   "Chile solicitudes de refugio 2025 2026 admisibilidad rechazo frontera Colchane SJM informe acceso al refugio no devolución"
+  ],
+  "cost_usd": 1.0940307999999999,
+  "error": null,
+  "limit": false,
+  "turns": 23,
+  "usage": {
+   "input_tokens": 36,
+   "cache_creation_input_tokens": 77495,
+   "cache_read_input_tokens": 806819,
+   "output_tokens": 10801,
+   "output_tokens_details": {
+    "thinking_tokens": 3932
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 77495,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 4201,
+     "cache_read_input_tokens": 74790,
+     "cache_creation_input_tokens": 2705,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2705
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.66
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 47,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "only major convictions (e.g., criminal offenses) can lead to loss of residence status",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "Current Ley 21.325 text on LeyChile, unchanged since the coder's 2023 version, confirms the provisions cited. Art. 89 No.1 makes revocation mandatory for anyone within art. 32 (except No.2), including No.6 'condenados en Chile por crimen o simple delito, cuya pena no esté prescrita, o no haya sido efectivamente cumplida'. Art. 90 allows discretionary revocation for art. 33 foreign convictions. Art. 128 allows expelling residents only for art. 32 Nos. 1, 5 and 8, and art. 129 requires weighing 'la gravedad de los hechos', criminal record, length of residence and family. Petty offences (faltas) are not a ground. The only administrative trigger is non-payment of fines for serious migration infractions (art. 90 No.4), so the middle option stands. On implementation, I would rate 'Sometimes' rather than 'Sometimes; Usually'. The migration service systematically pursues expulsion of convicted residents and the Supreme Court mostly upholds it (Boletín Oct 2023: Roles 124622-23, 236700-2023, 231170-2023), and expulsions rose sharply in 2026. Annulments happen case by case where the service failed to weigh art. 129 (CS Rol 22.950-2025, Feb 2026, by a split vote; known from the Diario Constitucional report, not the ruling itself). Evidence covers convicted residents; confidence medium.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2024/03/BJDM-SJM-AnTHo-IV-N%C2%B08-octubre-2023.pdf",
+     "https://www.diarioconstitucional.cl/2026/02/26/corte-suprema-anula-expulsion-de-extranjero-condenado-por-trafico-al-no-considerar-que-es-padre-de-dos-ninas-chilenas/",
+     "https://www.diarioconstitucional.cl/2026/07/22/corte-suprema-valida-expulsion-de-mujer-peruana-que-alego-cuidado-de-sus-nietos-en-chile/"
+    ]
+   },
+   {
+    "question_id": 49,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 20.430 on LeyChile. Art. 4 (version of 2010-04-15, still in force) extends non-return to 'cualquier forma de devolución hacia las fronteras de un país donde ... existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes'. Art. 3 (amended 2024-02-20) keeps 'no devolución, incluida la prohibición de rechazo en frontera'. Art. 28 bis requires non-return during the admissibility stage. Under art. 1 this covers asylum seekers and refugees from the moment they are in the territory. Implementation 'Sometimes' holds. Amnesty (2023) documents summary border refusals and a 'pre-admissibility' screening it calls a breach of non-refoulement. A Feb 2026 Supreme Court ruling, known to me through the El Mercurio column reproduced by UDP, confirmed that the migration service unlawfully added extra-legal requirements that exposed an asylum seeker to return. Large-scale border returns continued in 2025-26. Evidence concerns asylum seekers.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.amnesty.org/zh-hant/wp-content/uploads/2023/03/AMR2264372023ENGLISH.pdf",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf"
+    ]
+   },
+   {
+    "question_id": 51,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 20.430. Art. 4: 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren'. Art. 2 No.1 lists the Convention grounds (race, religion, nationality, particular social group, political opinion), and art. 5 allows expulsion only exceptionally on national-security or public-order grounds. Ley 21.325 art. 10, current text, bars returning complementary-protection holders on race, nationality, religion, ideology or political opinion and other grounds, but excludes anyone convicted of a crimen or simple delito. Protection 'Yes' confirmed. Implementation 'Sometimes' holds. Amnesty (2023) documents border refusals without access to asylum. Officials report that only about 1.9% of claims were accepted in 2022-2026, a figure I saw only in a search-result summary of an Emol article that I did not open. Large-scale border returns continued in 2025-26, and courts correct unlawful barriers case by case (Supreme Court, Feb 2026, per the UDP commentary).",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.amnesty.org/zh-hant/wp-content/uploads/2023/03/AMR2264372023ENGLISH.pdf",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf"
+    ]
+   },
+   {
+    "question_id": 53,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Ley 20.430 art. 4 bars return of asylum seekers and refugees to a country where their 'vida o libertad personal peligren' or 'estuviere en peligro la seguridad de la persona'. The risk assessment must consider 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos'. Art. 2 No.2 (Cartagena definition) covers people whose 'vida, seguridad o libertad han sido amenazadas por la violencia generalizada ... la violación masiva de los derechos humanos'. Ley 21.325 art. 10, current text, protects complementary-protection holders whose 'derecho a la vida, integridad física o la libertad personal' is at risk, but excludes anyone with a criminal conviction. Protection confirmed for asylum seekers, refugees and complementary-protection holders. Implementation 'Sometimes' holds on the same evidence as q49 and q51: Amnesty 2023, the Feb 2026 Supreme Court case reported in the UDP commentary, and border returns in 2025-26. Nothing specific was found on complementary-protection holders.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.amnesty.org/zh-hant/wp-content/uploads/2023/03/AMR2264372023ENGLISH.pdf",
+     "https://derecho.udp.cl/cms/wp-content/uploads/2026/04/Cuando-el-derecho-prevalece_-refugio-legalidad-y-limites-a-la-autoridad-administrativa.pdf"
+    ]
+   }
+  ]
+ }
+}

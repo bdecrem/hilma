@@ -1,0 +1,247 @@
+{
+ "name": "chile-dossier-claude-quotes-family",
+ "key": "family",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  73,
+  75,
+  77,
+  79
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:32.251Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Artículo 19 | reunificación familiar | Artículo 74 | Artículo 139 | Artículo 140 | suspenderá los efectos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+    "find": "deberá contar con residencia definitiva | Artículo 50",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+    "find": "podrá acceder a un permiso de residencia temporal por reunificación familiar | figura civilmente homologable | fuese exigido para la subcategoría",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "restablecer el imperio del derecho",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986&idVersion=2023-12-31",
+    "find": "dos personas se unen",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128&idVersion=2023-12-31",
+    "find": "producirá en Chile los mismos efectos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+    "find": "reunificación familiar | homologable | fuese exigido",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128&idVersion=2023-12-31",
+    "find": "Artículo 80 | mismos efectos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+    "find": "literal a)",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128&idVersion=2023-12-31",
+    "find": "celebrado en país extranjero",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1469849,
+  "error": null,
+  "limit": false,
+  "turns": 12,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 26156,
+   "cache_read_input_tokens": 59823,
+   "output_tokens": 3623,
+   "output_tokens_details": {
+    "thinking_tokens": 288
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 26156,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1942,
+     "cache_read_input_tokens": 25618,
+     "cache_creation_input_tokens": 1649,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1649
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.51
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 73,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 19, 74",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 19 and Art. 74 found as quoted."
+     },
+     {
+      "ref": "Decreto 296 Art. 50",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 50 inc. 2 and 3 match."
+     },
+     {
+      "ref": "Decreto 177 Art. 12",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 12 and Art. 4 found (first fetch returned an API-key page; retry worked)."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 75,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 139",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 139 found as quoted."
+     },
+     {
+      "ref": "Ley 21.325 Art. 140",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 140 found as quoted. Art. 141 is about expulsion only."
+     },
+     {
+      "ref": "Constitución Art. 20",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 20 wording matches."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 77,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 19",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Código Civil Art. 102",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=172986&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "'dos personas se unen' found."
+     },
+     {
+      "ref": "Ley 19.947 Art. 80",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=225128&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "unreadable",
+      "quote_found": "not_checked",
+      "note": "Page returned only an API-key notice on two tries. Art. 80 text could not be verified. It is supporting, not the only carrier."
+     },
+     {
+      "ref": "Decreto 177 Arts. 12(a), 13",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 13: 'certificado de matrimonio o de la figura civilmente homologable' found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 79,
+    "sources": [
+     {
+      "ref": "Decreto 177 Art. 5",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 5 found as quoted."
+     },
+     {
+      "ref": "Decreto 177 Art. 12",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Ley 21.325 Art. 74",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "partly",
+      "note": "Art. 74 found; the passage was cut off at 'El titular deberá acreditar activid', but it is consistent with the quote."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "name": "chile-dossier-claude-readerA-liberty_b",
+ "key": "liberty_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  21,
+  23,
+  25
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:08:48.520Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 134 | Artículo 141 | Artículo 130 | Artículo 129 | Artículo 3",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "garantizándose la privacidad | Artículo 141 | eludiendo el control migratorio | amparo | Artículo 132 bis",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Versiones | Última modificación | Ley 21.",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "interrumpiéndose en tal caso | cinco días | días corridos | Ley 21816 | 21.816",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Solicitar un intérprete | privado de libertad únicamente | Reconducción o devolución inmediata",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "Artículo 21 | apremio ilegítimo | Nadie puede ser privado de su libertad | expulsión",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "corrigiendo por sí esos defectos | El mismo recurso, y en igual forma",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "Art. 150 A | Art. 150 D | tratos crueles, inhumanos o degradantes",
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/2026/07/13/a-mixta-perfeccionamiento-del-sistema-de-expulsion-administrativa/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16836-06",
+    "find": "Ley | Estado | promulgación | Diario Oficial",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595",
+    "find": "Artículo 95",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2023/11/27/amp/gobierno-confirma-que-4-migrantes-que-debian-ser-expulsados-quedaron-libres-tras-presentar-un-recurso.shtml",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "previa acreditación de su identidad | reconducido | 132 bis",
+    "ok": true
+   },
+   {
+    "url": "https://reliefweb.int/report/chile/un-committee-migrant-workers-issues-findings-chile",
+    "find": "expulsion | individual | detention",
+    "ok": true
+   },
+   {
+    "url": "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+    "find": null,
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.816 migración modifica ley 21.325",
+   "boletín 16836 expulsión administrativa ley publicada Diario Oficial 2026",
+   "Corte Suprema amparo condiciones de detención migrantes expulsión PDI cuartel acoge 2024",
+   "Chile 2026 expulsiones migrantes detención PDI INDH amparo Kast frontera",
+   "Human Rights Watch World Report 2026 Chile migrants police abuses"
+  ],
+  "cost_usd": 1.0062886,
+  "error": null,
+  "limit": false,
+  "turns": 25,
+  "usage": {
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 70610,
+   "cache_read_input_tokens": 647239,
+   "output_tokens": 12614,
+   "output_tokens_details": {
+    "thinking_tokens": 3342
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 70610,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2877,
+     "cache_read_input_tokens": 70713,
+     "cache_creation_input_tokens": 1627,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1627
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.93
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 21,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Protection: I read the current consolidated texts on LeyChile (Ley 21.325, last modified 02-JUN-2026; current Constitution). Constitution art. 21 gives amparo to anyone 'arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes', so the court can order release or the correction of 'defectos legales'. Its third paragraph extends amparo to 'cualquiera otra privación, perturbación o amenaza' to personal liberty and security. Ley 21.325 art. 134 allows detention 'únicamente para hacer efectiva la expulsión por un plazo máximo de cinco días corridos', only in specially equipped premises that meet health and hygiene standards, and lists the detainee's rights. Constitution art. 19 No. 7(c) also caps detention for administrative expulsions at five days. So detention that is too long or in non-compliant conditions breaches the law and can be challenged by amparo. Conditions can also be challenged through protección (art. 20, covering art. 19 No. 1). Art. 141 adds a court appeal against expulsion that suspends it and comes with legal aid. All three aspects are covered for all migrants. Bill Boletín 16836, approved by Congress on 20 Oct 2026, would amend art. 141; I could not confirm it has been published, and it does not affect amparo. Implementation: in Nov 2023 courts issued no-innovar orders on amparo and the PDI had to release four detained Venezuelans (BioBio). In 2025 the Corte Suprema granted amparos against expulsion and entry-ban decisions (Diario Constitucional). The CPT's 2023-24 monitoring of expulsion custody recommended better information on rights, interpreters and access to legal aid, so access to these remedies is uneven. 'Usually' fits. Confidence medium: the court evidence is from press reports, not decisions I read.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.camara.cl/cms/2026/07/13/a-mixta-perfeccionamiento-del-sistema-de-expulsion-administrativa/",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+     "https://www.biobiochile.cl/noticias/nacional/chile/2023/11/27/amp/gobierno-confirma-que-4-migrantes-que-debian-ser-expulsados-quedaron-libres-tras-presentar-un-recurso.shtml",
+     "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+     "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/"
+    ]
+   },
+   {
+    "question_id": 23,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Protection: I read Ley 21.325 in its current version. Art. 134 allows detention ('se podrá someter al afectado a restricciones y privaciones de libertad') only once a specific expulsion resolution is 'firme y ejecutoriada', and the power is discretionary. Art. 132 requires each expulsion to be imposed by 'resolución fundada'. Art. 129 makes the Service weigh the individual's circumstances first: seriousness of the facts, record, length of residence, family ties and children's best interests. Art. 130 bans collective expulsions, 'debiéndose analizar y decidir cada caso en forma individual'. Constitution art. 19 No. 7(b)-(c) requires a legal basis and an order from an authorised official. This mirrors the MRD's Argentina coding, which rested on individual examination of each expulsion, so 'Yes' stands. The caveat the coder noted remains: there is no separate necessity test for detention itself. Reconducción under art. 131 does not authorise detention, and I found no amendment that changes this. Implementation: CMW (April 2021) criticised the February 2021 mass expulsion flights and stressed individual examination. Courts keep annulling expulsion and entry-ban orders that fail to weigh family ties or give reasons (2025 reports). The CPT's 2023-24 expulsion monitoring urged protocols so custody 'no dependa[n] de la voluntad de una/un funcionaria/o'. Large-scale expulsion flights continued in 2026, but I found no finding that they were collective. 'Sometimes; Usually' is supported, with medium confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://reliefweb.int/report/chile/un-committee-migrant-workers-issues-findings-chile",
+     "https://mnpt.cl/informe2025/files/basic-html/page142.html",
+     "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/"
+    ]
+   },
+   {
+    "question_id": 25,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Protection: I read Constitution art. 19 No. 1. It assures 'a todas las personas' the right to physical and mental integrity and provides 'Se prohíbe la aplicación de todo apremio ilegítimo'. I also read the current Penal Code. Art. 150 A makes it a crime for an official to apply, order or consent to torture, and defines torture. Art. 150 C aggravates the penalty when the victim is deprived of liberty. Art. 150 D expressly makes it a crime to apply 'apremios ilegítimos u otros tratos crueles, inhumanos o degradantes, que no alcancen por su gravedad a constituir tortura'. Art. 150 F extends liability to private persons acting with official acquiescence. These rules apply to everyone, whatever their nationality. Ley 21.325 art. 3 obliges the State to protect foreigners' human rights 'sin importar su condición migratoria', and art. 134 adds dignified-custody safeguards for expulsion detainees. Both torture and CIDT are covered for all migrants, so 'Yes' stands. Implementation: the CPT (the national preventive mechanism under OPCAT) visited PDI premises holding people for expulsion between Nov 2023 and Oct 2024. It identified practices that 'podrían constituir tratos crueles e inhumanos' and recommended a complaints mechanism, video recording of clothing searches and a victim-care protocol. Earlier, the SJM filed complaints in Arica and Iquique (2021). There is no documented systematic torture. 'Usually' is the right reading, with medium confidence, because the evidence is monitoring and NGO reports rather than court findings.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+     "https://mnpt.cl/informe2025/files/basic-html/page142.html"
+    ]
+   }
+  ]
+ }
+}

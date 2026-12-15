@@ -1,0 +1,201 @@
+{
+ "name": "chile-dossier-ink-readerA-labor_b",
+ "key": "labor_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  101,
+  113,
+  115,
+  117
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:21:46.603Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+    "find": "Artículo 10 | Artículo 18 | Artículo 19 | Artículo 21 | residencia definitiva | término del contrato",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1176043",
+    "find": "Artículo 10 | Artículo 18 | Artículo 19 | Artículo 21 | término del contrato | trabajadores de temporada | Artículo 28",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1176043",
+    "find": "habilitados para postular | Artículo 22 | Artículo 30 | Artículo 11 | fecha_version | Modifica | versión",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "Artículo 14.- | Artículo 75.- | Artículo 78.- | Artículo 79.- | Artículo 88.- | Artículo 90.- | Artículo 70.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&tipoVersion=0",
+    "find": "Versión | Última modificación | Modificaciones | Fecha",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/actividades-remuneradas/",
+    "find": "contrato | término | prórroga | residencia definitiva | empleador",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+    "find": "definitiva | retrasad | pendientes | tiempo de respuesta | rechaz",
+    "ok": true
+   },
+   {
+    "url": "https://dt.gob.cl/portal/1629/w3-article-126319.html",
+    "find": "denuncias | conciliaciones | reclamos | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.dt.gob.cl/portal/1629/articles-126319_recurso_1.pdf",
+    "find": "denuncias | reclamos | conciliación | montos | infracción | multas",
+    "ok": true
+   },
+   {
+    "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
+    "find": "laboral | condiciones de trabajo | inspección | explotación | residencia definitiva | contrato",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "artículo 14 | empleador | laboral | residencia definitiva | publicada | Diario Oficial",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica decreto supremo 177 2022 subcategorías migratorias residencia temporal",
+   "Servicio Nacional de Migraciones residencias definitivas otorgadas 2024 2025 cifras demora solicitudes",
+   "Dirección del Trabajo denuncias trabajadores extranjeros migrantes 2024 fiscalizaciones informe",
+   "prórroga residencia temporal actividades lícitas remuneradas rechazo sin contrato vigente 60% periodo cesantía migrante",
+   "Comité de Trabajadores Migratorios observaciones finales Chile CMW/C/CHL acceso justicia laboral trabajadores migrantes irregulares",
+   "trabajadores migrantes irregulares Chile temor denunciar Inspección del Trabajo expulsión informe INDH 2023 2024",
+   "ley modifica ley 21.325 migración publicada Diario Oficial 2026 Kast"
+  ],
+  "cost_usd": 0.9024464999999999,
+  "error": null,
+  "limit": false,
+  "turns": 20,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 65367,
+   "cache_read_input_tokens": 503850,
+   "output_tokens": 9710,
+   "output_tokens_details": {
+    "thinking_tokens": 3503
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 65367,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 4785,
+     "cache_read_input_tokens": 65251,
+     "cache_creation_input_tokens": 1907,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1907
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.28
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 101,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "Read Decreto 177 (LeyChile: 'Versión: Única - 14-MAY-2022', so unamended). Art. 19: apart from the 90-day permit of art. 18, 'el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación', and the holder 'podrá cambiar de empleador sin necesidad de informarlo'. Art. 21(a): to renew, dependent workers 'deberán tener una relación laboral vigente al momento de la postulación' and have worked at least 60% of the permit period. Art. 18: the holder of the 90-day job-offer permit loses it, and is ordered to leave, if no contract is filed within 45 days. So status survives until the permit (up to 2 years, per SERMIG) expires, but renewal on this basis needs a job by then: the Peru-style 50 option. Ley 21.325 art. 90(2) (current through Ley 21.816 of 2026) makes revocation discretionary. Permits not tied to work are unaffected. Implementation: neither the coder nor I found practice evidence on refused renewals or revocations after job loss. 'Usually' is a low-confidence default, not an evidence-based rating.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1176043",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://serviciomigraciones.cl/residencia-temporal/subcategorias/actividades-remuneradas/"
+    ]
+   },
+   {
+    "question_id": 113,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Ley 21.325 art. 75: temporary residents may apply for definitive residence 'sólo si la subcategoría migratoria de la cual son titulares lo admite'. Art. 79: after 'a lo menos veinticuatro meses', extendable by regulation to 48 months for insufficient means or job instability. Decreto 177 art. 10 makes holders of the listed permits eligible except letters d (seasonal workers), f, g and k, so the paid-activities work permit (letter b) qualifies. Art. 27(3) adds that time spent on a seasonal permit does not count. Practice: SERMIG's Cuenta Pública Participativa 2026 reports 93,818 (2022), 114,467 (2023), 133,685 (2024) and 66,834 (2025) definitive residences granted, with pending applications rising to 33,922 in 2025 and 185,250 delayed temporary or definitive residences overall. The figures cover all permit classes, not only workers. Large-scale grants with a growing backlog fit 'Usually'.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1176043",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf"
+    ]
+   },
+   {
+    "question_id": 115,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "Ley 21.325 arts. 75 and 78 limit definitive residence to holders of a temporary permit 'que expresamente admita postular a ella'. Decreto 177 art. 10 excludes the permits in letters d), f), g) and k); letter d) is the 'Permiso para trabajadores de temporada'. Art. 27(3) adds that after a change to the work permit, time spent as a seasonal worker cannot count toward the residence period needed for definitive residence. The route therefore depends on visa type, so the answer is 'No', the lowest option, and implementation does not apply. Decreto 177 is unamended, per its LeyChile version note.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1176043"
+    ]
+   },
+   {
+    "question_id": 117,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, same as citizens",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Ley 21.325 art. 14 (current consolidated text, unchanged by amendments through Ley 21.816 of 2026): 'Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos' and 'Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado'. Migrant workers therefore have the same remedies as nationals (Inspección del Trabajo, labour courts) whatever their status. Practice: the Dirección del Trabajo's 2024 annual report on foreign workers records 7,524 inspections triggered by foreign workers' complaints (13% of all complaints), and foreigners filed 33.6% of individual claims (finiquito, holiday pay, pension contributions), showing heavy use of the mechanism. The UN Committee on Migrant Workers (CMW/C/CHL/CO/2, 2021) was concerned about weak oversight and irregular migrant domestic workers' effective access to complaint mechanisms. No outcome data were found. 'Sometimes; Usually' is defensible; I would lean to 'Usually'.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://dt.gob.cl/portal/1629/w3-article-126319.html",
+     "https://www.dt.gob.cl/portal/1629/articles-126319_recurso_1.pdf",
+     "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf"
+    ]
+   }
+  ]
+ }
+}
