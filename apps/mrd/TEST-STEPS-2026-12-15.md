@@ -7,10 +7,11 @@ prices (research + checks).
 6 versions × 3 jobs × 2 countries = 36 runs.
 
 
-<!-- progress -->
-## Progress at 1:33PM
 
-Plan usage: 100% used · 2h 43m of 5h · resets Dec 15 at 3:50pm (America/Los_Angeles)
+<!-- progress -->
+## Progress at 1:38PM
+
+Plan usage: 100% used · 2h 48m of 5h · resets Dec 15 at 3:50pm (America/Los_Angeles)
 
 ```
 chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 3 · redo 1
