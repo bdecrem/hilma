@@ -1,5 +1,5 @@
 """FDA's documents on each drug's original approval, page by page, into study.db (documents, pages, full-text index).
-  python ingest/documents.py [--only <drug id>] [--all] [--keep] [--limit n]
+  python ingest/documents.py [--only <drug id>] [--year <approval year>] [--all] [--keep] [--limit n]
 For each drug with an application: the approval letter, the label as approved, and the review package FDA posted
 (drugs@FDA "Review": a contents page that lists one PDF per kind of review). Taken by default: summary review,
 clinical, statistical, multi-discipline and integrated reviews, cross-discipline team leader review, office director
@@ -17,6 +17,7 @@ from common import CACHE, DATA, connect, fetch, now, source
 args = sys.argv[1:]
 only = args[args.index('--only') + 1] if '--only' in args else None
 limit = int(args[args.index('--limit') + 1]) if '--limit' in args else None
+year = int(args[args.index('--year') + 1]) if '--year' in args else None
 take_all, keep = '--all' in args, '--keep' in args
 os.environ['PATH'] = '/opt/homebrew/bin:/usr/local/bin:' + os.environ.get('PATH', '')
 OCR = shutil.which('tesseract') and shutil.which('pdftoppm')
@@ -136,7 +137,7 @@ going, n = True, 0
 for d in drugs:
     if not going or (limit and n >= limit):
         break
-    if only and d['id'] != only:
+    if (only and d['id'] != only) or (year and d['approval_year'] != year):
         continue
     docs = db.execute('''SELECT doc_type, url, doc_date FROM application_docs WHERE application_number = ?
       AND submission_type = 'ORIG' ORDER BY doc_type''', (d['application_number'],)).fetchall()

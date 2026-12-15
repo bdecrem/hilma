@@ -52,7 +52,7 @@ One SQLite file. The schema file is the reference, with a comment on every colum
 ## The loaders (`ingest/`, Python, run on the mini)
 
 Run in this order; each is safe to run again and says what it did. `sheet.py` and `fda.py` need `openpyxl`
-(`python3 -m venv ~/fda-study/venv && ~/fda-study/venv/bin/pip install openpyxl`); the other three use only
+(`python3 -m venv ~/fda-study/venv && ~/fda-study/venv/bin/pip install openpyxl`); the others use only
 what Python ships with, plus `curl`, `pdftotext` and (for scanned pages) `tesseract`.
 
 1. `sheet.py`: the spreadsheet into `sheet_rows` and `drugs`. Cleans names (no-break spaces, "External Link
@@ -96,12 +96,22 @@ page and its spreadsheet are files in `~/fda-study/reports/2026/` on the mini, s
 - The search is by condition, so it leaves out a drug's trials in other diseases and most healthy-volunteer trials.
   That is the 2016-2024 sheet's method. `trials.py` (name only, any condition) was not run for the 2026 drugs: their
   `trial_search` column says which search they got.
-- The 2026 drugs have no rows in the sheet's columns, no FDA application, documents, boxed warning or committee vote
-  yet. To add the FDA records, `fda.py` needs a date to match on (it reads `sheet_approval_date`).
+- **FDA's own records for the 2026 drugs were added on 2026-12-15** with the same loaders as the other years:
+  `fda.py` (58 of 59 matched to an application; Kindosys, approved Dec 11, was not in drugs@FDA yet), `documents.py`
+  (approval letter, label, and the review package where FDA has posted it: it posts reviews weeks to months after an
+  approval, so the latest drugs have a letter and a label only) and `boxed.py`. A drug that is not in the sheet is
+  matched on `listed_approval_date`, the date on FDA's Novel Drug Approvals page, which `load.py` writes. To pick up
+  what FDA has posted since: delete `~/fda-study/cache/openfda-drugsfda.json.zip`, then `fda.py`, `documents.py
+  --year 2026` (without `--year` it first asks FDA for every older drug's review page again, over an hour) and
+  `boxed.py` again (`fda.py` runs with `~/fda-study/venv/bin/python`).
+- The 2026 drugs have no rows in the sheet's columns: no committee vote, withdrawal or "trials in approval".
 - Run order, from `ingest/year2026/`: `search.py`, `download.py`, `~/fda-study-2026/venv/bin/python report.py`
   (openpyxl), copy the dossier to the mini, then there `FDA_2026_WORK=~/fda-study/2026 python3 ingest/year2026/load.py`
   and copy `dossier/report/index.html` and the `.xlsx` into `~/fda-study/reports/2026/`. `work.py` holds the paths and
   writes the progress page's `status.json` (a throwaway page served from the iMac while the run was watched).
+
+6. `boxed.py`: `boxed_at_approval` and `boxed_warning_about`, read from each drug's approved label in the library.
+   Run it after `documents.py`.
 
 ## What the first load found (2026-12-11)
 
@@ -113,6 +123,11 @@ page and its spreadsheet are files in `~/fda-study/reports/2026/` on the mini, s
   from sheet row 159 down it sits one row above the drug it belongs to. Read across the row, 59 drugs get the
   wrong boxed warning or withdrawal. `sheet.py` takes the two values by the block's own name; the eight withdrawn
   drugs then come out as Zinbryta, Lartruvo, Oxbryta, Ukoniq, Pepaxto, Aduhelm, Exkivity and Relyvrio.
+- **The sheet's boxed warning column is not the label at approval** (found 2026-12-15). Against the 406 approved
+  labels in the library it says no for 50 drugs whose label has one (Hemlibra, Enhertu, Kisunla, Zurzuvae) and yes
+  for 7 whose warning FDA added later (Zepatier, Epclusa, Ocaliva, Padcev). By year the gap grows: 2023 has 18 labels
+  with a boxed warning and the sheet says 8; 2024 has 13 and the sheet says 2. `boxed_at_approval` is from the label;
+  the sheet's `boxed_warning` is kept as it came.
 - **The sheet's trial per drug is often not a trial behind the approval**: it is the first search result on
   clinicaltrials.gov, and many started after the drug was approved (Spinraza, approved 2016, has a 2023 trial).
   The sheet's before / after counts are kept as `sheet_*` columns; the trials table is built fresh.
