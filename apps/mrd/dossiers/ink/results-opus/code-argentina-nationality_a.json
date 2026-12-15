@@ -1,0 +1,317 @@
+{
+ "name": "code-argentina-nationality_a",
+ "output": {
+  "q63": {
+   "question_id": 63,
+   "answer": "Convictions do not affect citizenship status",
+   "citation": "National law in Argentina protects this right in the Citizenship Law (Ley de Ciudadanía Nº 346, 1869, restored in full by Ley Nº 23.059 of 1984), article 8, and its implementing regulation, Decree No. 3213/1984 (Decreto Reglamentario Nº 3213/1984), articles 15, 16 and 18. Under article 8 of Law 346, a person who has 'a conviction imposing an infamous penalty or death' cannot exercise political rights. Article 16 of Decree 3213/84 makes clear that this suspension 'does not deprive [the person] of the rights nor exempt [them] from the obligations inherent to Argentine nationality, whether native or acquired'. The person can later be rehabilitated through the electoral courts (Law 346, art. 9; Decree 3213/84, art. 14). The only way the regime lets a naturalisation be undone is annulment by a court where the citizenship was obtained 'through fraud because the facts invoked to obtain it were false' (Decree 3213/84, arts. 10, 15 and 18). That falls outside this indicator. The decree gives the person a 15-day hearing and a mandatory public defender. Neither Law 346 nor its regulation lists any criminal or administrative conviction as a ground for losing nationality. The earlier loss-of-nationality regime of de facto Law 21.795 was repealed by Law 23.059. Convictions matter only at the application stage. A person being prosecuted, or convicted of an intentional offence with a prison sentence over three years, cannot naturalise until the sentence has been served and five years have passed (Decree 3213/84, art. 3). After naturalisation, a conviction can at most suspend the exercise of political rights. It never affects citizenship status itself, and this applies equally to naturalised and native-born Argentines.",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346)",
+     "article": "Art. 8",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "Political rights may not be exercised in the Republic ... by those who have against them a conviction imposing an infamous penalty or death.",
+     "quote_original": "ni por los que tengan sobre sí sentencia condenatoria que imponga pena infamante o de muerte"
+    },
+    {
+     "instrument": "Decreto Reglamentario Nº 3213/1984 (Regulation of the Citizenship Law)",
+     "article": "Art. 16",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/texact.htm",
+     "quote": "The suspension of the exercise of political rights under art. 8 of Law 346 ... does not deprive of the rights nor exempt from the obligations inherent to Argentine nationality, whether native or acquired.",
+     "quote_original": "no priva de los derechos ni exime de las obligaciones inherentes a la nacionalidad argentina, sea ésta nativa o adquirida"
+    },
+    {
+     "instrument": "Decreto Reglamentario Nº 3213/1984 (Regulation of the Citizenship Law)",
+     "article": "Art. 15",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/texact.htm",
+     "quote": "...or where fraud was involved in obtaining citizenship by option, naturalisation or under Law 16.569 because the facts invoked to obtain it were false, in order to proceed to its annulment",
+     "quote_original": "hubiere mediado fraude por ser falsos los hechos invocados para su obtención, a efectos de proceder a su anulación"
+    }
+   ],
+   "international": "The American Convention on Human Rights (constitutional rank under Const. art. 75(22)) protects the right to a nationality and bars its arbitrary deprivation (art. 20). The 1961 Convention on the Reduction of Statelessness (acceded 2014, supra-legal) limits deprivation of nationality. Both reinforce the absence of conviction-based loss.",
+   "implementation": "Effectively Always",
+   "evidence": "Neither the regulation nor the federal case law I reviewed shows any procedure for, or instance of, withdrawing a naturalised person's Argentine nationality because of a criminal conviction. The only withdrawal channel is annulment for fraud through the electoral courts (Decree 3213/84, arts. 15 and 18), with a public defender assigned. The 2022–2023 federal appellate decisions I read (Cámara Federal de Córdoba, Sala A, 'N., M.' 2022; Cámara Civil y Comercial Federal, Sala III, 'Chen' 2023) deal with criminal records and residence only at the application stage. I found no reports from NGOs, ombudsman bodies or UN bodies alleging conviction-based denationalisation in 2019–2023. Under the MRD's guidance, no documented pattern of breach supports 'Effectively Always'. Because the conclusion rests partly on the absence of evidence, confidence is medium.",
+   "evidence_sources": [
+    {
+     "title": "Cámara Federal de Córdoba, Sala A, 'N., M. s/ solicitud carta de ciudadanía' (Expte. 765/2018), 24/02/2022",
+     "url": "https://repositorio.mpd.gov.ar/documentos/NM (Causa Nº 765).pdf",
+     "year": 2022
+    },
+    {
+     "title": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala III, 'Chen, Ailan s/ solicitud de carta de ciudadanía', 05/04/2023",
+     "url": "https://www.cij.gov.ar/es/d/sentencia-SGU-c98090c2-5730-4194-be8a-2524035384a5.pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The protection answer rests on the statute and regulation (Law 346 art. 8; Decree 3213/84 arts. 15, 16, 18). Annulment for fraud is excluded by the indicator's wording. Law 23.059 (which repealed Law 21.795's loss provisions) was not read directly; I relied on the recitals and references in Decree 3213/84. A conviction can suspend the exercise of political rights (voting), but that is not loss of citizenship. DNU 366/2025 (May 2025) later amended Law 346 and moved naturalisation to the DNM. That post-dates the cut-off and was ignored; it did not touch arts. 8–9."
+  },
+  "q65": {
+   "question_id": 65,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), article 20, and the Citizenship Law (Ley de Ciudadanía Nº 346), article 2(1). It is regulated by Decree No. 3213/1984 (Decreto Reglamentario Nº 3213/1984), article 3. Article 20 of the Constitution provides that foreigners 'obtain nationalisation by residing two continuous years in the Nation'. Law 346 art. 2(1), as in force on 31 December 2023 (the original wording, restored by Decree 138/2021 after DNU 70/2017 was repealed), makes citizens by naturalisation 'foreigners over 18 years of age who have resided in the Republic for two continuous years and declare before the federal judges their wish to become so'. Decree 3213/84 art. 3 repeats these conditions: age 18, two years' continuous residence and a declaration before a federal judge. Naturalisation is barred for applicants with no honest occupation or means of subsistence, applicants under criminal prosecution, and applicants convicted of an intentional offence carrying more than three years' imprisonment (until five years after the sentence is served). It cannot be refused on political, ideological, trade-union, religious or racial grounds. The route is open to every foreign resident, whatever the residence category. That includes migrant workers admitted as temporary residents under the Migration Law (Ley de Migraciones Nº 25.871), art. 23(a), and MERCOSUR nationals under art. 23(l). Federal appellate courts, following the Supreme Court's ruling in 'Ni, I-Hsing' (Fallos 332:1466, 2009), hold that the Migration Law's residence categories do not decide whether the two-year residence requirement is met. The procedure is judicial and free of charge (Law 346, art. 10).",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346), original text restored by Decreto 138/2021",
+     "article": "Art. 2(1)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "Citizens by naturalisation are: 1. Foreigners over 18 years of age who have resided in the Republic two continuous years and declare before the federal judges their wish to become so.",
+     "quote_original": "Los estranjeros mayores de 18 años, que residiesen en la República dos años continuos y manifestasen ante los jueces federales de sección su voluntad de serlo"
+    },
+    {
+     "instrument": "Decreto Reglamentario Nº 3213/1984 (Regulation of the Citizenship Law)",
+     "article": "Art. 3",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/texact.htm",
+     "quote": "b) reside in the Republic for two (2) continuous years",
+     "quote_original": "b) residir en la República dos (2) años continuos"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), original text",
+     "article": "Art. 23(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Migrant worker: whoever enters the country to engage in a lawful, remunerated activity",
+     "quote_original": "Trabajador migrante: quien ingrese al país para dedicarse al ejercicio de alguna actividad lícita, remunerada"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 20 (as quoted in CNCCF Sala III, 'Chen', 2023)",
+     "url": "https://www.cij.gov.ar/es/d/sentencia-SGU-c98090c2-5730-4194-be8a-2524035384a5.pdf",
+     "quote": "[Foreigners] obtain nationalisation by residing two continuous years in the Nation",
+     "quote_original": "Obtienen nacionalización residiendo dos años continuos en la Nación"
+    }
+   ],
+   "international": "The American Convention on Human Rights (art. 20) and the ICCPR have constitutional rank under Const. art. 75(22). The ICRMW (Ley 26.202) is supra-legal and directly applicable. None of them creates a right to naturalise; the domestic route rests on the Constitution and Law 346.",
+   "implementation": "Usually",
+   "evidence": "Federal civil and commercial courts process naturalisation applications routinely. In the 2023 'Chen' decision, Sala III of the Cámara Civil y Comercial Federal applied the Supreme Court's 'Ni, I-Hsing' rule that migration categories are not decisive. It nevertheless upheld the refusal on the facts, after a case that began in 2014 and was decided only in 2023. That shows strict scrutiny of proof of residence and long delays. The Cámara Federal de Córdoba (2022) reversed a first-instance refusal that had wrongly applied stricter criteria. Practitioner accounts put a typical court case at about 12–14 months, with complicated cases taking 2–3 years or more. The pathway works in the main, with documented delays and uneven first-instance practice, so 'Usually'. The evidence covers foreign residents generally (including irregular entrants). None of it is specific to labour-permit holders.",
+   "evidence_sources": [
+    {
+     "title": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala III, 'Chen, Ailan s/ solicitud de carta de ciudadanía', 05/04/2023",
+     "url": "https://www.cij.gov.ar/es/d/sentencia-SGU-c98090c2-5730-4194-be8a-2524035384a5.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Cámara Federal de Córdoba, Sala A, 'N., M. s/ solicitud carta de ciudadanía', 24/02/2022",
+     "url": "https://repositorio.mpd.gov.ar/documentos/NM (Causa Nº 765).pdf",
+     "year": 2022
+    },
+    {
+     "title": "O. Shcherbakov, 'Cuánto tarda la ciudadanía argentina: plazos reales y tres casos de la práctica' (practitioner blog)",
+     "url": "https://olegabogado.com.ar/blog/cuanto-tarda-ciudadania-argentina",
+     "year": 2026
+    }
+   ],
+   "confidence": "high",
+   "notes": "I used the original text of Law 346 art. 2(1) because DNU 70/2017 (which required 'legal' residence) was repealed by Decree 138/2021, and InfoLEG records that 138/2021 restored the original inciso. I ignored DNU 366/2025, which moved naturalisation to the DNM, required 'continuous and legal' residence with no trips abroad and added citizenship by investment. Per the 2026 practitioner source, that decree was later struck down by the Cámara Nacional Electoral. I read 'Ni, I-Hsing' only through the 2023 Sala III decision that cites it, not the ruling itself. The statutory answer does not depend on it."
+  },
+  "q67": {
+   "question_id": 67,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), article 20, the Citizenship Law (Ley de Ciudadanía Nº 346), article 2(1), and Decree No. 3213/1984 (Decreto Reglamentario Nº 3213/1984), article 3. Together with the Migration Law (Ley de Migraciones Nº 25.871), article 23(k) and (m), these give humanitarian migrants the same naturalisation route as other foreigners. Any foreigner over 18 who 'resided in the Republic two continuous years' and declares the wish to become Argentine before a federal judge may naturalise (Law 346, art. 2(1); Decree 3213/84, art. 3(a)–(c)). This is subject to the impediments in art. 3: no honest means of subsistence, a pending prosecution, or a conviction carrying more than three years. Recognised refugees and asylees receive two-year renewable temporary residence (Law 25.871, art. 23(k)). Foreigners invoking humanitarian reasons can receive temporary residence 'for humanitarian reasons' (art. 23(m)). Both categories count as residence for the two-year requirement. The Refugee Law (Ley General de Reconocimiento y Protección al Refugiado Nº 26.165) incorporates the 1951 Convention (art. 1). It guarantees refugees 'most favourable treatment' and never less favourable treatment than other foreigners in the same circumstances (art. 3). It contains no separate naturalisation provision, so refugees use the ordinary two-year route, one of the shortest in the region. Asylum seekers holding provisional ('precaria') residence may also apply. Federal appellate courts have held that a pending refugee claim is not a requirement or bar under Law 346.",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346)",
+     "article": "Art. 2(1)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "Foreigners over 18 years of age who have resided in the Republic two continuous years and declare before the federal judges their wish to become so.",
+     "quote_original": "Los estranjeros mayores de 18 años, que residiesen en la República dos años continuos y manifestasen ante los jueces federales de sección su voluntad de serlo"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), original text",
+     "article": "Art. 23(k) and (m)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "m) Humanitarian reasons: Foreigners who invoke humanitarian reasons that justify, in the judgment of the National Directorate of Migration, special treatment",
+     "quote_original": "Extranjeros que invoquen razones humanitarias que justifiquen a juicio de la Dirección Nacional de Migraciones un tratamiento especial"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Recognition and Protection of Refugees)",
+     "article": "Art. 3",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "The principle of most favourable treatment shall also apply, and in no case the less favourable than that granted to foreigners in the same circumstances.",
+     "quote_original": "Asimismo se le aplicará el principio del trato más favorable, y en ningún caso, el menos favorable que el concedido a los extranjeros en las mismas circunstancias"
+    },
+    {
+     "instrument": "Decreto Reglamentario Nº 3213/1984 (Regulation of the Citizenship Law)",
+     "article": "Art. 3",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/texact.htm",
+     "quote": "b) reside in the Republic for two (2) continuous years",
+     "quote_original": "b) residir en la República dos (2) años continuos"
+    }
+   ],
+   "international": "The 1951 Refugee Convention (art. 34, facilitate naturalisation) and its 1967 Protocol are supra-legal and incorporated by Ley 26.165 art. 1. The 1954 Statelessness Convention is implemented by Ley 27.512, which provides facilitated naturalisation for stateless persons; I did not read that text.",
+   "implementation": "Usually",
+   "evidence": "The Cámara Federal de Córdoba, Sala A (24 February 2022, 'N., M.') heard the appeal of a man whose application was refused at first instance because his refugee claim before CONARE was still pending. The public defender argued that the refugee procedure has nothing to do with Law 346 and that the applicant had lived in Argentina since 2015. The chamber revoked the refusal, so the error was corrected on appeal. This shows the pathway is available in practice but that first-instance courts have sometimes blocked asylum seekers. I found no UNHCR, ombudsman or NGO data for 2019–2023 on refugee naturalisation numbers. The evidence is limited to asylum seekers and refugees in individual court cases, so the rating is tentative.",
+   "evidence_sources": [
+    {
+     "title": "Cámara Federal de Córdoba, Sala A, 'N., M. s/ solicitud carta de ciudadanía' (Expte. 765/2018), 24/02/2022",
+     "url": "https://repositorio.mpd.gov.ar/documentos/NM (Causa Nº 765).pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "There is no refugee-specific naturalisation provision in Ley 26.165 (I searched the text for 'naturaliz' and 'ciudadanía' with no hits), so the answer rests on the general route of Law 346/Decree 3213. Ley 27.512 (statelessness, 2019) reportedly provides facilitated naturalisation, but I did not read it and cite no article. On the Córdoba case, I read the parties' arguments in the decision and confirmed the outcome (revocation of the refusal) from the case-law summary. DNU 366/2025 changes (no trips abroad, DNM competence) post-date the cut-off and were ignored."
+  },
+  "q69": {
+   "question_id": 69,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Citizenship Law (Ley de Ciudadanía Nº 346), article 2, and Decree No. 3213/1984 (Decreto Reglamentario Nº 3213/1984), article 3, together with the Migration Law (Ley de Migraciones Nº 25.871), article 22. Decree 3213/84 art. 3 sets the ordinary route (age 18, 'two (2) continuous years' of residence, a declaration before a federal judge). It adds that foreigners may obtain naturalisation 'whatever the length of their residence' if they prove certain circumstances, including '(f) having a native Argentine spouse or child'. Family migrants of Argentines therefore have a privileged route with no minimum residence period. They remain subject to the same impediments as other applicants: no honest means of subsistence, a pending prosecution, or a conviction carrying more than three years. Family members of non-citizen migrants use the ordinary two-year route like any other resident. On admission, Law 25.871 art. 22 provides that the 'immigrant relatives of Argentine citizens, native or by option', meaning the spouse, children and parents, are considered permanent residents. This gives them secure residence on which to build the naturalisation requirement. Law 25.871 art. 29 also lets the DNM admit people who face impediments 'for reasons of family reunification'. Naturalisation is decided by federal judges and is free of charge (Law 346, art. 10).",
+   "sources": [
+    {
+     "instrument": "Decreto Reglamentario Nº 3213/1984 (Regulation of the Citizenship Law)",
+     "article": "Art. 3, second paragraph, (f)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/texact.htm",
+     "quote": "Foreigners may also obtain naturalisation, whatever the length of their residence, if they prove ... f) having a native Argentine spouse or child.",
+     "quote_original": "tener cónyuge o hijo argentino nativo"
+    },
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346)",
+     "article": "Art. 2(1)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "Foreigners over 18 years of age who have resided in the Republic two continuous years and declare before the federal judges their wish to become so.",
+     "quote_original": "Los estranjeros mayores de 18 años, que residiesen en la República dos años continuos y manifestasen ante los jueces federales de sección su voluntad de serlo"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), original text",
+     "article": "Art. 22",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Immigrant relatives of Argentine citizens, native or by option, shall also be considered permanent residents, meaning the spouse, children and parents.",
+     "quote_original": "considerarán residentes permanentes los inmigrantes parientes de"
+    }
+   ],
+   "international": "The American Convention on Human Rights (arts. 17, 20) and the Convention on the Rights of the Child have constitutional rank (Const. art. 75(22)) and protect family unity and nationality. The MERCOSUR Residence Agreement (Leyes 25.902/25.903) extends residence to family members of MERCOSUR nationals.",
+   "implementation": "Usually",
+   "evidence": "Federal courts process naturalisation applications from family migrants within the general judicial procedure. In the 2023 'Chen' decision, Sala III of the Cámara Civil y Comercial Federal weighed the applicant's family ties in the country (as the Supreme Court did in 'Ni, I-Hsing', where a family formed in Argentina was relevant). It still refused on lack of proof of residence after a nine-year procedure. Practitioner accounts describe typical durations of about a year, with complicated cases running 2–3 years. I found no 2019–2023 report specific to spouses or parents of Argentines using the art. 3(f) route. The rating extrapolates from general naturalisation practice: the route works in the main, with delays and uneven first-instance scrutiny.",
+   "evidence_sources": [
+    {
+     "title": "Cámara Nacional de Apelaciones en lo Civil y Comercial Federal, Sala III, 'Chen, Ailan s/ solicitud de carta de ciudadanía', 05/04/2023",
+     "url": "https://www.cij.gov.ar/es/d/sentencia-SGU-c98090c2-5730-4194-be8a-2524035384a5.pdf",
+     "year": 2023
+    },
+    {
+     "title": "O. Shcherbakov, 'Cuánto tarda la ciudadanía argentina: plazos reales y tres casos de la práctica' (practitioner blog)",
+     "url": "https://olegabogado.com.ar/blog/cuanto-tarda-ciudadania-argentina",
+     "year": 2026
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Decree 3213/84 art. 3(f) (spouse or child native Argentine, no minimum residence) widens the 1869 Law 346 art. 2(2), which originally covered only marriage to an Argentine woman. The regulation as amended by Decrees 231/1995 and 1601/2004 was in force on 31/12/2023; Decree 1601/2004 changed art. 2, not art. 3. In some federal courts this privileged route has reportedly been applied with residence expectations anyway; I did not verify that. The practice evidence is general, not specific to family migrants."
+  }
+ },
+ "meta": {
+  "turns": 30,
+  "calls": 28,
+  "searches": 6,
+  "reads": 22,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 401,
+  "out_tokens": 18464,
+  "tokens": {
+   "input": 1248,
+   "output": 18464,
+   "cache_read": 704570,
+   "cache_write": 72175
+  },
+  "cost_usd": 1.0874
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=346",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48923/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48990/actualizacion",
+   "find": null
+  },
+  {
+   "url": "https://www.saij.gob.ar/346-nacional-ley-ciudadania-lns0000164-1869-10-01/123456789-0abc-defg-461-0000scanyel",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/buscar?tipo_norma=1&numero=346",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=346",
+   "find": "verNorma | id= | href"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48444/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://es.wikisource.org/wiki/Ley_346_de_Ciudadanía_(Argentina)",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/obtener-la-ciudadania-argentina",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=ley+346+ciudadania+infoleg+texto+actualizado",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=decreto+3213%2F84+reglamentacion+ley+346+infoleg+nulidad+carta+de+ciudadania",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25471/texact.htm",
+   "find": "Art. 3 | condenado | nulidad | Art. 15 | refugiado | Art. 11 | sustituido"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "naturaliz | ciudadanía"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 22 | ARTICULO 23 | humanitarias"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=carta+de+ciudadan%C3%ADa+naturalizaci%C3%B3n+juzgados+federales+demoras+migrantes+Argentina+2022",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=globalcit+Argentina+citizenship+report+loss+of+nationality+naturalisation+Ni+I-Hsing",
+   "find": null
+  },
+  {
+   "url": "https://repositorio.mpd.gov.ar/documentos/NM (Causa Nº 765).pdf",
+   "find": "refugiado | revoca | residencia | Ni, I-Hsing | dos años"
+  },
+  {
+   "url": "https://olegabogado.com.ar/blog/cuanto-tarda-ciudadania-argentina",
+   "find": "meses | años | juzgado | demora"
+  },
+  {
+   "url": "https://www.cij.gov.ar/es/d/sentencia-SGU-c98090c2-5730-4194-be8a-2524035384a5.pdf",
+   "find": "Ni, I-Hsing | I-Hsing | residencia legal | revoca | Fecha de firma | condenado"
+  }
+ ],
+ "searches": [
+  "Ley 346 ciudadanía infoleg texto actualizado artículo 8 derechos políticos naturalización",
+  "\"Ley 346\" ciudadanía infoleg anexos texact",
+  "Ley 346 de ciudadanía Argentina texto \"dos años continuos\" naturalización",
+  "ley 346 ciudadanía argentina infoleg",
+  "Argentina naturalization Law 346 two years residence citizenship requirements",
+  "\"ley 346\" ciudadanía"
+ ]
+}

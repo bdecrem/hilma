@@ -1,0 +1,59 @@
+{
+ "name": "code-argentina-civil_liberties",
+ "output": null,
+ "meta": {
+  "turns": 11,
+  "calls": 10,
+  "searches": 3,
+  "reads": 7,
+  "rejected": 0,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 40,
+  "out_tokens": 3865,
+  "tokens": {
+   "input": 1216,
+   "output": 3865,
+   "cache_read": 122969,
+   "cache_write": 31231
+  },
+  "cost_usd": 0.3467
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 14 | Artículo 14 bis | Artículo 19 | Artículo 20 | Artículo 32 | Artículo 33 | Artículo 16"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 5º | ARTICULO 6º | ARTICULO 13 | ARTICULO 14 | ARTICULO 3º"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 3 | ARTICULO 5 | ARTICULO 6 | discriminación"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/texact.htm",
+   "find": "ARTICULO 1 | nacionalidad"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Pacto Internacional de Derechos Civiles y Políticos | jerarquía constitucional"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20993/texact.htm",
+   "find": "ARTICULO 1 | ARTICULO 4 | ARTICULO 18 | ciudadanos argentinos"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20993/texact.htm",
+   "find": "deberán ser desempeñad | Ley N° 27.802 | sustituido por"
+  }
+ ],
+ "searches": [
+  "Ley 23.551 asociaciones sindicales artículo 18 \"ciudadanos argentinos\" 75% cargos directivos extranjeros",
+  "Resolución 943/2023 protocolo antipiquetes extranjeros Dirección Nacional de Migraciones",
+  "Comité Trabajadores Migratorios observaciones finales Argentina 2019 CMW/C/ARG/CO/2 discriminación"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "name": "code-argentina-political",
+ "output": null,
+ "meta": {
+  "turns": 9,
+  "calls": 8,
+  "searches": 2,
+  "reads": 6,
+  "rejected": 0,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 25,
+  "out_tokens": 2503,
+  "tokens": {
+   "input": 1200,
+   "output": 2503,
+   "cache_read": 50895,
+   "cache_write": 23047
+  },
+  "cost_usd": 0.2444
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 11 | vida pública"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 37 | Artículo 48 | Artículo 55 | Artículo 89 | Artículo 20"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Para ser elegido senador | Para ser elegido presidente"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 55 | Artículo 89 | seis años de ciudadanía | nacido en el territorio"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm",
+   "find": "Artículo 1 | Electores | argentinos nativos"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "nacido en territorio argentino | Para ser elegido"
+  }
+ ],
+ "searches": [
+  "Código Electoral Nacional Ley 19.945 artículo 1 \"Son electores los argentinos nativos y por opción\"",
+  "voto de extranjeros elecciones provinciales municipales Argentina registro electoral extranjeros participación 2023"
+ ]
+}

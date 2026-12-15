@@ -1,0 +1,300 @@
+{
+ "name": "code-argentina-family",
+ "output": {
+  "q73": {
+   "question_id": 73,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), article 10, and its Implementing Regulation (Decreto Nº 616/2010), articles 10, 22(b) and 23 (final paragraph). Article 10 of the Law provides that \"the State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities\". Article 10 of the Decree directs the Ministry of the Interior and the National Migration Directorate (DNM) to adopt the measures needed to ensure this right as provided in Law art. 10 and art. 44 of the Migrant Workers Convention (approved by Ley 26.202). The Decree then gives the right effect through residence categories. Under art. 22(b) the spouse, parent, or unmarried non-emancipated child under 18 (or adult child with a disability) of a permanent resident may obtain permanent residence. Under the final paragraph of art. 23, the DNM \"shall grant temporary residence\" to the spouse, parent or such child of an immigrant with temporary residence. DNM Disposición 4880/2015 (text per Disposición 6206/2017) treats a registered cohabiting partnership (unión convivencial) with a permanent or temporary resident as equivalent to marriage for admission. For refugees, the General Law on Refugees (Ley Nº 26.165), arts. 5–6, extends refugee status to the spouse or cohabiting partner and to economically dependent ascendants, descendants and first-degree collaterals. Scope: the avenue is open to permanent and temporary residents (and refugees), not to transitory residents. The ordinary migration route covers the nuclear family and parents. Parents need not be dependent, but adult non-disabled children and siblings are not covered outside the refugee regime.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871), texto original",
+     "article": "Art. 10",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.",
+     "quote_original": "derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010, Implementing Regulation of the Migration Law)",
+     "article": "Art. 23 (final paragraph)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "the DNM shall grant temporary residence to whoever proves to be the spouse, parent or unmarried non-emancipated child under 18, or adult child with disabilities, of an immigrant with temporary residence",
+     "quote_original": "NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Decree 616/2010)",
+     "article": "Art. 22(b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Be the spouse, parent, unmarried non-emancipated child under 18 or adult child with disability of a permanent resident",
+     "quote_original": "Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección al Refugiado Nº 26.165 (General Law on Refugees No. 26,165)",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+     "quote": "to his/her spouse or the person with whom the refugee is linked by affection and cohabitation, ascendants, descendants and first-degree collaterals who depend on him/her economically",
+     "quote_original": "a su cónyuge o a la persona con la cual el refugiado se halle ligado en razón de afectividad y de convivencia, ascendientes, descendientes y colaterales en primer grado que de él dependan económicamente"
+    }
+   ],
+   "international": "Argentina ratified the ICRMW (Ley 26.202; supra-legal rank, directly applicable). Decree 616/2010 art. 10 expressly ties the reunification right to ICRMW art. 44. The ACHR, ICCPR and CRC (constitutional rank, Const. art. 75(22)) protect family life.",
+   "implementation": "Usually",
+   "evidence": "The CMW's concluding observations on Argentina's second report (CMW/C/ARG/CO/2, adopted 2019) did not single out family-reunification residence permits as a problem. Its family-related concerns were about Decree 70/2017 (repealed in 2021), which made family unity in expulsion cases depend on proof of cohabitation and of 'economic and emotional ties'. MIPEX 2020 (2019 data) rates Argentina's family-reunion policy 'slightly favourable' and notes that only permanent residents get favourable access and a secure status. MIPEX is a policy assessment, not evidence on practice. I could not retrieve 2019–2023 practice data (DNM statistics, ombudsman or NGO reports) on processing times or refusal rates for family-based residence: the search tool failed and DNM procedure pages had moved. The rating rests on the absence of documented systematic failure, plus the general practice under Law 25.871 of granting residence on family criteria.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "MIPEX 2020 – Argentina country profile",
+     "url": "https://www.mipex.eu/argentina",
+     "year": 2020
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Coded 'Yes', in line with the MRD's Chile coding (Law 21.325 art. 19 has a near-identical list: spouse/partner, parents, minor children, children with disabilities). Note that Argentina does not cover non-dependent adult children or siblings outside the refugee regime, so a reviewer preferring Colombia's logic could code 'Conditional'. Transitory residents have no reunification avenue. I read the provisions in the texto original of Law 25.871 (in force on 31/12/2023 after DNU 138/2021 repealed DNU 70/2017) and in the original Decree 616/2010. Disposición 4880/2015 was seen only as the InfoLEG note embedded in the Decree text. Implementation evidence is thin; the web search tool failed repeatedly."
+  },
+  "q75": {
+   "question_id": 75,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), articles 74, 79, 80, 82, 84, 86, 87, 89 and 98. Article 74 provides that against final decisions of the National Migration Directorate (DNM) 'administrative and judicial review shall proceed when: a) the admission or permanence of a foreigner is denied'. A refusal of residence on family-reunification grounds (Law art. 10; Decree 616/2010 arts. 22–23) is such a denial. Under art. 79 the person concerned may choose between the administrative appeal (alzada) and 'the relevant judicial appeal'. Under art. 84, once administrative remedies are exhausted the judicial route is open within 30 working days. Art. 82 suspends enforcement of the measure while an administrative or judicial appeal is pending. Art. 86 grants free legal aid and an interpreter to migrants without means in proceedings that may lead to denial of entry, return or expulsion. Art. 87 provides that inability to pay fees shall not block access to appeals. Art. 98 gives jurisdiction to the federal administrative courts (Contencioso Administrativo Federal) and federal courts in the provinces. The limit is art. 89: judicial review is confined to the 'legality, due process and reasonableness' of the contested act. Constitutional amparo (Const. art. 43) is also available against arbitrary acts of public authorities. Between 2017 and March 2021, DNU 70/2017 curtailed these appeals in expulsion cases. DNU 138/2021 repealed it, so the original regime was in force on 31 December 2023.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871), texto original",
+     "article": "Art. 74(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "administrative and judicial review shall proceed when: a) the admission or permanence of a foreigner is denied",
+     "quote_original": "procederá la revisión en sede administrativa y judicial, cuando:"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871)",
+     "article": "Art. 79",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "at the option of the person concerned, the administrative appeal (alzada) or the relevant judicial appeal shall proceed",
+     "quote_original": "procederá a opción del interesado, el recurso administrativo de alzada o el recurso judicial pertinente"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871)",
+     "article": "Art. 89",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "shall be limited to review of the legality, due process and reasonableness of the contested act",
+     "quote_original": "se limitarán al control de legalidad, debido proceso y de razonabilidad del acto motivo de impugnación"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871)",
+     "article": "Art. 87",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Inability to pay the fees set for lodging appeals may not obstruct access to the appeals regime",
+     "quote_original": "La imposibilidad de pago de las tasas establecidas para la interposición de recursos no podrán obstaculizar el acceso al régimen de recursos"
+    }
+   ],
+   "international": "ACHR arts. 8 and 25 and ICCPR art. 2(3) (constitutional rank under Const. art. 75(22)) require an effective judicial remedy. ICRMW (Ley 26.202, supra-legal) also applies.",
+   "implementation": "Usually",
+   "evidence": "In its 2019 concluding observations (CMW/C/ARG/CO/2) the CMW criticised DNU 70/2017 for confining appeals to the DNM, cutting the time to seek judicial review to three working days and making family unity depend on administratively assessed 'economic and emotional ties'. That regime was repealed by DNU 138/2021, which restored the full judicial review of Law 25.871. CELS, CAREF, Amnesty International and CEJIL used litigation and precautionary-measure requests in family-separation expulsion cases such as that of Vanessa Gómez Cueva. CELS describes the outcome as restoring the children's violated rights, which shows that remedies were used and could succeed, though in a constrained setting. I found no 2021–2023 report of migrants being denied access to the federal courts. I could not retrieve specific case law on refusals of family-reunification residence.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "CELS – Vanessa Gómez Cueva (case page)",
+     "url": "https://www.cels.org.ar/web/?s=Vanessa+G%C3%B3mez+Cueva",
+     "year": null
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Relied on statute only, not on court decisions. Art. 74 covers refusals of admission/permanence by the DNM. Visa refusals at consulates abroad are not expressly listed but fall under general administrative-law review (Ley 19.549, made supplementary by art. 83) and amparo. Implementation evidence relates mainly to expulsion and family unity rather than to refusals of reunification permits; the search tool failed repeatedly."
+  },
+  "q77": {
+   "question_id": 77,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right through the Migration Law (Ley de Migraciones Nº 25.871), article 10, read with the Civil and Commercial Code (Código Civil y Comercial de la Nación, Ley Nº 26.994), articles 402 and 2622. Article 10 of the Migration Law guarantees reunification of immigrants with their 'spouses' (cónyuges), and Decree 616/2010, arts. 22–23, grants residence to the 'spouse' of a citizen or of a permanent or temporary resident. Since Ley 26.618 (2010), marriage in Argentina is open to same-sex couples. Article 402 of the Civil and Commercial Code provides that 'no norm may be interpreted or applied so as to limit, restrict, exclude or suppress the equality of rights and obligations of the members of the marriage, and the effects it produces, whether constituted by two persons of different or the same sex'. 'Spouse' in the migration rules therefore necessarily includes same-sex spouses. Under art. 2622, the existence and validity of a marriage celebrated abroad are governed by the law of the place of celebration, so foreign same-sex marriages are recognised. DNM Disposición 4880/2015 (text per Disposición 6206/2017), noted in InfoLEG's text of Decree 616/2010, also recognises a registered cohabiting partnership (unión convivencial), which is open to couples of any sex. Such a partnership with an Argentine national or a permanent or temporary resident has effects analogous to marriage for admission and family-unity purposes. For refugees, Ley 26.165 art. 6 extends status to the spouse or the person linked to the refugee 'by affection and cohabitation'.",
+   "sources": [
+    {
+     "instrument": "Código Civil y Comercial de la Nación, Ley Nº 26.994 (Civil and Commercial Code)",
+     "article": "Art. 402",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm",
+     "quote": "No norm may be interpreted or applied so as to limit, restrict, exclude or suppress the equality of rights and obligations of the spouses and the effects of marriage, whether constituted by two persons of different or the same sex.",
+     "quote_original": "sea constituido por dos personas de distinto o igual sexo"
+    },
+    {
+     "instrument": "Código Civil y Comercial de la Nación, Ley Nº 26.994 (Civil and Commercial Code)",
+     "article": "Art. 2622",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm",
+     "quote": "the form of the act, its existence and validity, are governed by the law of the place of celebration",
+     "quote_original": "se rigen por el derecho del lugar de la celebración"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871), texto original",
+     "article": "Art. 10",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "family reunification of immigrants with their parents, spouses, unmarried minor children",
+     "quote_original": "derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores"
+    },
+    {
+     "instrument": "Disposición DNM Nº 4880/2015 (texto según Disposición Nº 6206/2017), as noted in Decreto Nº 616/2010 (National Migration Directorate Order 4880/2015)",
+     "article": "Art. 1 (InfoLEG note to Decree 616/2010 art. 22)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "recognised with legal effects analogous to marriage … foreigners who prove a cohabiting partnership with an Argentine national or with a foreign citizen settled as permanent or temporary resident",
+     "quote_original": "a los extranjeros que acrediten unión convivencial, con nacional argentino o con ciudadano extranjero radicado permanente o temporario en el país"
+    }
+   ],
+   "international": "ACHR (constitutional rank) as interpreted by the Inter-American Court in Advisory Opinion OC-24/17 requires equal protection of same-sex couples' family ties.",
+   "implementation": "Usually; Effectively Always",
+   "evidence": "Same-sex marriage has been legal in Argentina since 2010, and the Civil and Commercial Code forbids applying any norm unequally to same-sex marriages. I found no documented 2019–2023 report (CMW 2019 observations, MIPEX 2020, CELS) of the DNM refusing family-based residence to same-sex spouses or partners. I also found no practice source that affirmatively documents such grants. The rating therefore rests on the absence of reported breaches rather than on positive practice evidence.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "MIPEX 2020 – Argentina country profile",
+     "url": "https://www.mipex.eu/argentina",
+     "year": 2020
+    }
+   ],
+   "confidence": "low",
+   "notes": "The Code was read in its original-text version on InfoLEG; arts. 402 and 2622 were not amended before 2024. Ley 26.618 itself was not read; its effect is carried by CCyC art. 402. Disposición 4880/2015 was read only via the InfoLEG note embedded in Decree 616/2010. There is no direct practice evidence; the search tool failed."
+  },
+  "q79": {
+   "question_id": 79,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), article 10, and Decree 616/2010, articles 10, 22(a)–(b) and 23 (final paragraph). Article 10 of the Law states that 'the State shall guarantee the right of family reunification' with parents, spouses, unmarried minor children and adult children with disabilities, and sets no income, housing or insurance condition. The Decree grants permanent residence to the spouse, parent or qualifying child of a permanent resident (art. 22(b)). It also provides that the DNM 'shall grant temporary residence' to the spouse, parent or qualifying child of a temporary resident (art. 23, final paragraph). The only condition is proof of the family link, read 'taking into account principles of unity, support (sostén)' and family reunification. No minimum income, accommodation or health-insurance requirement appears in these provisions. Contrast the rentista category (art. 23(b)), where the Decree does demand proof of sufficient income for the family. Two qualifications apply. First, Decree art. 73 requires persons who request the entry or regularisation of a foreigner to post a caution (real or 'juratoria', i.e. a sworn undertaking) set by the DNM in the light of the requester's 'solvency', and administrative fees (tasas) are charged. Second, under the Refugee Law (Ley 26.165, art. 6), extension of status to ascendants, descendants and siblings depends on their economic dependence on the refugee. These are not income tests on the sponsor, so the general rule remains reunification without resource conditions.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25,871), texto original",
+     "article": "Art. 10",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall guarantee the right of family reunification of immigrants with their parents, spouses, unmarried minor children or adult children with disabilities.",
+     "quote_original": "derecho de reunificación familiar de los inmigrantes con sus padres, cónyuges, hijos solteros menores o hijos mayores con capacidades diferentes"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Decree 616/2010, Implementing Regulation of the Migration Law)",
+     "article": "Art. 23 (final paragraph)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "the DNM shall grant temporary residence to whoever proves to be the spouse, parent or unmarried non-emancipated child under 18 … of an immigrant with temporary residence",
+     "quote_original": "NACIONAL DE MIGRACIONES otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Decree 616/2010)",
+     "article": "Art. 73",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "they must satisfy the real or sworn caution determined by the DNM; for this purpose the record and solvency of the requester shall be taken into account",
+     "quote_original": "deberán satisfacer la caución, real o juratoria, que determine la DIRECCION NACIONAL DE MIGRACIONES. A esos efectos se tendrán en cuenta los antecedentes y la solvencia del requirente"
+    }
+   ],
+   "international": "ICRMW art. 44 (Ley 26.202, supra-legal, referenced in Decree 616/2010 art. 10) obliges the state to facilitate reunification of migrant workers with spouses and minor dependent children.",
+   "implementation": "Usually",
+   "evidence": "The 2019 CMW concluding observations (CMW/C/ARG/CO/2) mentioned no income or resource requirements for family reunification. The resource-type condition they criticised, proof of 'economic and emotional ties' for family unity in expulsion cases under DNU 70/2017, was repealed in 2021. MIPEX 2020 rates Argentina's family-reunion policy 'slightly favourable' (a policy assessment, not practice evidence). I could not retrieve DNM practice data on whether officials informally require proof of means, or on how the art. 73 caution and residence fees affect low-income families. The rating reflects the absence of documented resource barriers, with low certainty.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "MIPEX 2020 – Argentina country profile",
+     "url": "https://www.mipex.eu/argentina",
+     "year": 2020
+    }
+   ],
+   "confidence": "low",
+   "notes": "The words 'sostén' (support) in Decree art. 22 and the art. 73 caution (which may be merely a sworn undertaking and is calibrated to the sponsor's solvency) could be read as soft resource elements. I treated them as not amounting to an income or insurance condition. Residence fees are charged. Implementation evidence is second-hand and thin; the search tool failed throughout."
+  }
+ },
+ "meta": {
+  "turns": 27,
+  "calls": 25,
+  "searches": 10,
+  "reads": 15,
+  "rejected": 0,
+  "error": null,
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 311,
+  "out_tokens": 17137,
+  "tokens": {
+   "input": 1248,
+   "output": 17137,
+   "cache_read": 881866,
+   "cache_write": 58306
+  },
+  "cost_usd": 0.9854
+ },
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 10 | ARTICULO 22 | ARTICULO 23 | ARTICULO 74 | ARTICULO 79 | ARTICULO 84 | ARTICULO 89 | ARTICULO 98"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 10 | ARTICULO 22 | ARTICULO 23 | ARTICULO 74 | ARTICULO 84"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm",
+   "find": "ARTICULO 402 | Artículo 402 | ARTICULO 2622 | Artículo 2622 | igual sexo"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/radicacion-por-reunificacion-familiar",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/migraciones/radicaciones/familiar-de-residente",
+   "find": null
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "family reunification | reunification | fees | Decree No. 70/2017 | judicial"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "family reunification | reunification | fees | family unity | judicial"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "family reunification | reunification | fees | family unity | judicial"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "regulariz | cost | RADEX | digital | family"
+  },
+  {
+   "url": "https://www.mipex.eu/argentina",
+   "find": "family | Family reunion | reunification"
+  },
+  {
+   "url": "https://www.saij.gob.ar/busqueda?q=%22reunificacion+familiar%22+%22Direccion+Nacional+de+Migraciones%22&o=0&p=25&v=colapsada",
+   "find": null
+  },
+  {
+   "url": "https://www.cels.org.ar/web/tag/migrantes/",
+   "find": "reunificación | familia | Migraciones | radicación"
+  },
+  {
+   "url": "https://www.cels.org.ar/web/?s=Vanessa+G%C3%B3mez+Cueva",
+   "find": "Vanessa | reencontr | regres | CIDH"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/migraciones/radicaciones",
+   "find": "familiar | Familiar | cónyuge | unión convivencial | requisitos"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122609/norma.htm",
+   "find": "ARTICULO 5"
+  }
+ ],
+ "searches": [
+  "Migraciones residencia temporaria reunificación familiar requisitos argentina.gob.ar trámite",
+  "Dirección Nacional de Migraciones reunificación familiar residencia requisitos \"unión convivencial\" \"cónyuge\" trámite",
+  "migraciones argentina residencia \"reunificación familiar\" requisitos extranjero familiar de residente",
+  "reunificación familiar Argentina migrantes demoras Migraciones informe",
+  "CMW concluding observations Argentina 2019 family reunification",
+  "CAREF reunificación familiar migrantes Argentina",
+  "\"reunificación familiar\" Migraciones Argentina residencias otorgadas 2022",
+  "Argentina family reunification migrants National Migration Directorate delays appointments 2022",
+  "Vanessa Gómez Cueva CELS regreso Argentina hijos",
+  "Gómez Cueva expulsión Argentina decisión restituye derechos niños"
+ ]
+}
