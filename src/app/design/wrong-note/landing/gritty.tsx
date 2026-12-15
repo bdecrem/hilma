@@ -74,7 +74,9 @@ function Tape({ cx, cy, rot, label, peel, id }: { cx: number; cy: number; rot: n
   )
 }
 
-export function GrittyKeys() {
+// eflat: 'hole' is the landing page's (since Dec 14): 
+// 'lit' is the earlier one (an outlined key in a blue halo over a see-through slot), kept for /design/wrong-note/eflat. 'hole' is a real empty socket with the light inside it, and a plain black key with a side and a shadow.
+export function GrittyKeys({ eflat = 'hole', view, className = 'wl-keys' }: { eflat?: 'lit' | 'hole'; view?: string; className?: string } = {}) {
   const r = rng(1729)
   const top = FELT_Y + H * 0.006
   const len = H - top + 20
@@ -93,7 +95,7 @@ export function GrittyKeys() {
   })
 
   return (
-    <svg className="wl-keys" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <svg className={className} viewBox={view ?? `0 0 ${W} ${H}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <defs>
         {ivories.map((c, i) => (
           <linearGradient key={i} id={`gk-iv-${i}`} x1="0" y1="0" x2="0" y2="1">
@@ -109,6 +111,22 @@ export function GrittyKeys() {
         <linearGradient id="gk-tape" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#e6dcb6" />
           <stop offset="1" stopColor="#dccfa2" />
+        </linearGradient>
+        {/* The socket, lit from inside: blue at the bottom of the hole, dark at its mouth. */}
+        <linearGradient id="gk-sock" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#020309" />
+          <stop offset="0.55" stopColor="#050a22" />
+          <stop offset="0.88" stopColor="#1d3290" />
+          <stop offset="1" stopColor="#4566e6" />
+        </linearGradient>
+        <linearGradient id="gk-spill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0.45" stopColor="#3f62e8" stopOpacity="0" />
+          <stop offset="1" stopColor="#3f62e8" stopOpacity="0.3" />
+        </linearGradient>
+        <linearGradient id="gk-wood" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#14151c" />
+          <stop offset="0.5" stopColor="#0c0d13" />
+          <stop offset="1" stopColor="#08090d" />
         </linearGradient>
         <radialGradient id="gk-burn">
           <stop offset="0" stopColor="#2a1608" stopOpacity="0.95" />
@@ -152,15 +170,49 @@ export function GrittyKeys() {
         )
       })}
 
-      {/* Where E flat sat, and E flat itself, knocked out and lit. */}
-      <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#05060c" opacity="0.55" />
-      <g transform={`translate(0 24) rotate(11 ${pivotX} ${top})`}>
-        <g className="gk-eb">
-        {/* The blue light: the same box as GLOW in the bake script. */}
-        <image href={glow.src} x={Math.round(bx - 34)} y={Math.round(top - 50)} width="108" height="336" preserveAspectRatio="none" opacity="0.95" />
-        <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} />
+      {eflat === 'lit' ? (
+        <>
+        {/* Where E flat sat, and E flat itself, knocked out and lit. */}
+        <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="#05060c" opacity="0.55" />
+        <g transform={`translate(0 24) rotate(11 ${pivotX} ${top})`}>
+          <g className="gk-eb">
+          {/* The blue light: the same box as GLOW in the bake script. */}
+          <image href={glow.src} x={Math.round(bx - 34)} y={Math.round(top - 50)} width="108" height="336" preserveAspectRatio="none" opacity="0.95" />
+          <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-ebony)" stroke="#7d9dff" strokeWidth={KEY_W * 0.03} />
+          </g>
         </g>
-      </g>
+        </>
+      ) : (
+        <>
+          {/* Where E flat sat: an empty socket. The red felt it rested on at the back, the guide pin at the front,
+              and the light down in the hole, spilling onto the ivories on either side. */}
+          <rect x={bx - 3} y={top} width={3} height={BLACK_H - 2} fill="url(#gk-spill)" />
+          <rect x={bx + blackW} y={top} width={3} height={BLACK_H - 2} fill="url(#gk-spill)" />
+          <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="url(#gk-sock)" />
+          <rect x={bx + 2} y={top - 1} width={blackW - 4} height={12} fill="#4a1a24" />
+          <rect x={bx + 2} y={top + 10} width={blackW - 4} height={4} fill="#000" opacity="0.6" />
+          <rect x={pivotX - 2} y={top + BLACK_H - 28} width={4} height={10} rx={2} fill="#5d6478" opacity="0.6" />
+          <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.08} fill="none" stroke="#000" strokeOpacity="0.7" strokeWidth={3} />
+
+          <g transform={`translate(0 24) rotate(11 ${pivotX} ${top})`}>
+            <g className="gk-eb">
+              {/* Its shadow on the keys under it, soft at the edge (three steps, no blur filter). */}
+              {[14, 10, 6].map((d, k) => (
+                <rect key={k} x={bx + 8 - d / 2} y={top + 6 - d / 2} width={blackW + d} height={BLACK_H + d} rx={blackW * 0.2} fill="#000" opacity={0.12 + k * 0.08} />
+              ))}
+              {/* The side of the key, toward the hole, catching the blue. */}
+              <path d={`M ${bx + blackW} ${top + 2} l 7 3 v ${BLACK_H - 4} l -7 -2 z`} fill="#1e2c6e" />
+              {/* The front end, the wood showing where the finish wore off. */}
+              <path d={`M ${bx} ${top + BLACK_H - 2} h ${blackW} l 7 1 v 6 h -${blackW} z`} fill="#2a1f16" />
+              {/* The top: plain black, worn smooth at the front where it gets played. */}
+              <rect x={bx} y={top - 1} width={blackW} height={BLACK_H} rx={blackW * 0.06} fill="url(#gk-wood)" />
+              <rect x={bx + 3} y={top + BLACK_H - 34} width={blackW - 6} height={26} rx="3" fill="#2a2d44" opacity="0.16" />
+              <line x1={bx + 1.5} y1={top + 4} x2={bx + 1.5} y2={top + BLACK_H - 6} stroke="#3a3f55" strokeWidth="1.2" opacity="0.7" />
+              <line x1={bx + blackW - 1} y1={top + 4} x2={bx + blackW - 1} y2={top + BLACK_H - 6} stroke="#7d9dff" strokeWidth="1" opacity="0.5" />
+            </g>
+          </g>
+        </>
+      )}
 
       {/* Tape, put on by a beginner. */}
       {Object.entries(TAPED).map(([k, t]) => (
