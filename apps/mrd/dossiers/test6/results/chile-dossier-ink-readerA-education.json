@@ -1,0 +1,180 @@
+{
+ "name": "chile-dossier-ink-readerA-education",
+ "key": "education",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  125,
+  127
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:24:03.355Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 17 | enseñanza preescolar | educación superior",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+    "find": "Artículo 4 | gratuito | Artículo 11",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/21325/17",
+    "find": "enseñanza | educación superior | gratuidad",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/21091/103",
+    "find": "extranjero | permanencia definitiva",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "enseñanza preescolar | educación superior en igualdad",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "Artículo 13.- | Artículo 16.- | Artículo 103.- | Artículo 104.- | instituciones de educación superior",
+    "ok": true
+   },
+   {
+    "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2024/01/23.01.23-Documento-Poli%CC%81tica-Estudiantes-extranjeros-digital.pdf",
+    "find": "IPE | matrícula | estudiantes extranjeros matriculados | Identificador Provisorio | jóvenes y adultos",
+    "ok": false
+   },
+   {
+    "url": "https://www.ciperchile.cl/?p=165755",
+    "find": "IPE | matrícula | rechaz | cupos | sin RUN",
+    "ok": true
+   },
+   {
+    "url": "https://politicaspublicas.udp.cl/cms/wp-content/uploads/2026/03/Palanca4_Educar-en-la-diversidad_migracion.pdf",
+    "find": "IPE | matrícula | barreras | irregular | extranjeros",
+    "ok": true
+   },
+   {
+    "url": "https://www.unicef.org/chile/historias/ninez-migrante-en-el-norte-de-chile-y-acceso-educacion",
+    "find": "matrícula | IPE | cupos | fuera del sistema | escuela",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2024/04/04/error-excluyo-a-estudiantes-migrantes-del-proceso-de-matricula-las-propuestas-para-el-futuro",
+    "find": "IPE | error | excluy | matrícula",
+    "ok": true
+   },
+   {
+    "url": "https://www.chileatiende.gob.cl/fichas/49443",
+    "find": "2026 | adultos | mayores de 18 | enrolamiento",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/07/Guia-8-Acceso-NNA-educacion.pdf",
+    "find": "IPE | irregular | Ley 21.325 | matrícula | gratuita",
+    "ok": true
+   },
+   {
+    "url": "https://radio.uchile.cl/2023/12/18/realidad-critica-del-sistema-educativo-estudio-revela-brechas-de-genero-y-discontinuidad-escolar-en-estudiantes-migrantes/",
+    "find": "matrícula | IPE | discontinuidad | deserción | fuera",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 \"Artículo 17\" \"El Estado garantizará el acceso a la enseñanza preescolar, básica y media\"",
+   "estudiantes migrantes Chile matrícula barreras IPE informe 2024 2025 Defensoría de la Niñez educación",
+   "educación de personas jóvenes y adultas EPJA migrantes sin RUN matrícula IPE adultos extranjeros requisitos"
+  ],
+  "cost_usd": 0.6226667,
+  "error": null,
+  "limit": false,
+  "turns": 19,
+  "usage": {
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 46951,
+   "cache_read_input_tokens": 305211,
+   "output_tokens": 7484,
+   "output_tokens_details": {
+    "thinking_tokens": 2784
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 46951,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2247,
+     "cache_read_input_tokens": 45997,
+     "cache_creation_input_tokens": 2665,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2665
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 3.95
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 125,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes (including irregular migrants)",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Law: I read the current consolidated text of Ley 21.325 on LeyChile (JSON service, idNorma 1158549). Art. 17 reads: \"The State shall guarantee access to preschool, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals. Such right may not be denied or limited because of their irregular migratory status or that of either parent.\" Art. 4 of Ley 20.370 (Ley General de Educación, also read on LeyChile) says basic and secondary education are compulsory and the State must \"finance a free system intended to ensure access to them for the whole population\". I found no amendment or exception that changes this, so access is free and on equal terms whatever the child's status. The protection answer is therefore the top option. Practice: ChileAtiende (Mineduc ficha 49443) and SERMIG Guía 8 (updated July 2025) show that Mineduc issues children without a RUN a provisional school identifier (Identificador Provisorio Escolar, IPE). The IPE gives them access to school admission (SAE), enrolment, certification of studies, textbooks, school meals and school insurance while their status is regularised. I found documented gaps. A 2022 CIPER column describes schools turning away a migrant pupil and notes that pupils without a RUN do not qualify for the preferential school subsidy (SEP). A UNICEF Chile interview on the north reports gaps in schooling and children placed in lower grades. A Fundación Gesta study (reported by Radio U. de Chile, December 2023) found that about 38% of migrant pupils enrolled in 1st grade in 2019 no longer appeared in the records by 2022. The law is applied in the main with known gaps, so Usually stands. Confidence is medium: these sources cover migrant children generally, including irregular ones, and they are press reports and NGO or UN-agency accounts rather than official audits.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+     "https://www.chileatiende.gob.cl/fichas/49443",
+     "https://serviciomigraciones.cl/wp-content/uploads/2025/07/Guia-8-Acceso-NNA-educacion.pdf",
+     "https://www.ciperchile.cl/?p=165755",
+     "https://www.unicef.org/chile/historias/ninez-migrante-en-el-norte-de-chile-y-acceso-educacion",
+     "https://radio.uchile.cl/2023/12/18/realidad-critica-del-sistema-educativo-estudio-revela-brechas-de-genero-y-discontinuidad-escolar-en-estudiantes-migrantes/",
+     "https://politicaspublicas.udp.cl/cms/wp-content/uploads/2026/03/Palanca4_Educar-en-la-diversidad_migracion.pdf"
+    ]
+   },
+   {
+    "question_id": 127,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Law: Art. 17(2) of Ley 21.325 (current LeyChile text, read) says foreigners \"may access higher education institutions on equal conditions with nationals\". It then sends free tuition to \"letter a) of article 103 of Law No. 21.091 ... and meeting the other legal requirements\". I read Art. 103(a) of Ley 21.091 (current consolidation on iura.cl). It limits gratuidad to applicants who are \"Chilean, a foreigner with permanent residence, or a foreigner with residence, and in the latter case, who has completed secondary education in Chile\". Art. 16 of Ley 21.325 also makes benefits paid from public funds subject to the requirements of the sectoral laws. The publicly funded terms citizens receive are therefore closed to irregular migrants and non-residents, and temporary residents face an extra condition. The intermediate option is correct. Art. 4 of Ley 20.370 makes basic and secondary education free for \"the whole population\", which arguably reaches adult basic and secondary schooling, but it does not cover degree-level or vocational study. Practice: an El Desconcierto column (April 2024) reports three things: the FUAS student-aid form accepts only a RUN, not an IPE, so applicants effectively need a residence permit; in 2024 an error in migration data wrongly told thousands of resident foreign applicants they did not qualify for gratuidad; and some scholarships still require being \"Chilean\". ChileAtiende states that from 2026 Mineduc no longer issues the provisional identifier (IPE) to adults (18 or over), so adults without a RUN must first enrol with the Registro Civil. That change affects irregular adults, who fall outside the protected group. For regular migrants, access works in the main with documented gaps, so Usually is acceptable. I did not open the coder's FUAS statistics release or SERMIG's 2024 gratuidad guidance. Confidence is medium-low.",
+    "read": [
+     "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+     "https://iura.cl/21091/103",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1006043",
+     "https://eldesconcierto.cl/2024/04/04/error-excluyo-a-estudiantes-migrantes-del-proceso-de-matricula-las-propuestas-para-el-futuro",
+     "https://www.chileatiende.gob.cl/fichas/49443"
+    ]
+   }
+  ]
+ }
+}
