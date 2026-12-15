@@ -200,6 +200,20 @@ const nextConfig: NextConfig = {
           has: [{ type: 'host', value: 'www.onething.ink' }],
           destination: '/onething',
         },
+        // casbs.ola.cx is CASBS Agents (own repo, bdecrem/Casbs-agents), which runs on the Mac
+        // Studio behind casbs-agents.tunn3l.sh. Every address on this host is forwarded there,
+        // cookies included (Bart, 2026-12-14: "it's all one system, casbs is just a different
+        // door into it"). It moves to ola.cx itself once the other pages have left (OLA-108).
+        {
+          source: '/',
+          has: [{ type: 'host', value: 'casbs.ola.cx' }],
+          destination: 'https://casbs-agents.tunn3l.sh/',
+        },
+        {
+          source: '/:path*',
+          has: [{ type: 'host', value: 'casbs.ola.cx' }],
+          destination: 'https://casbs-agents.tunn3l.sh/:path*',
+        },
         // casbs.quest root → /semibart (CASBS Quest, the game, on its own domain since 2026-12-03)
         {
           source: '/',
