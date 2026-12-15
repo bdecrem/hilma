@@ -100,7 +100,7 @@ function top(active) {
   const ch = state.chapter ? `/${state.chapter}` : ''
   return `<header class="top"><a class="name word" href="#/">Hannelore</a>
     <button type="button" class="menu-btn" data-act="menu" aria-expanded="false" aria-controls="topnav">Menu</button>
-    <nav id="topnav">${link('#/list', 'chats', 'Conversations')}${link(`#/library${ch}`, 'library', 'Library')}${link(`#/sources${ch}`, 'sources', 'Sources')}${link(`#/leads${ch}`, 'leads', 'Leads')}
+    <nav id="topnav">${link('#/list', 'chats', 'Conversations')}${link(`#/library${ch}`, 'library', 'Library')}${link(`#/sources${ch}`, 'sources', 'Sources')}${link(`#/leads${ch}`, 'leads', 'Leads')}${link('#/how', 'how', 'How it works')}
     <span class="acct"><span class="me">${esc(state.me)}</span><button type="button" data-act="logout">Sign out</button></span></nav></header>`
 }
 // the phone menu: open and close it; a tap anywhere else, a link or Escape closes it
@@ -176,7 +176,7 @@ async function renderMain(id, list = false) {
     steps: new Map(), jobs: new Map(), jobTimer: null, teardown() { this.alive = false; clearTimeout(this.streamTimer); clearTimeout(this.jobTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
-    <aside class="side"><a class="new" href="#/new">New conversation</a><ul id="side-list"></ul><a class="how" href="#/how">How it works</a><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
+    <aside class="side"><a class="new" href="#/new">New conversation</a><ul id="side-list"></ul><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
     <div class="convo"><div class="thread" id="thread"><div id="turns"></div><p class="working" hidden>Working on an answer…</p></div>
     <div class="composer"><form><textarea rows="1" placeholder="${id ? 'Ask a follow-up' : 'Ask about the sources'}" aria-label="Your question"></textarea><button class="btn" type="submit">Ask</button></form><p class="err" role="alert"></p></div></div></div>`
   loadSide(id)
@@ -515,7 +515,7 @@ async function renderSources(chapterId = '') {
 // ---------- how it works: public/how-it-works.md, its counts filled in by the server ----------
 async function renderHow() {
   document.title = 'How it works · Hannelore'
-  app.innerHTML = top('') + '<main class="page how-page"><div class="md"></div></main>'
+  app.innerHTML = top('how') + '<main class="page how-page"><div class="md"></div></main>'
   try { $('.how-page .md').innerHTML = md((await api('/api/how')).text) }
   catch (e) { $('.how-page .md').innerHTML = `<p class="note-err">${esc(e.message)}</p>` }
 }

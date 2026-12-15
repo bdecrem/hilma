@@ -146,7 +146,7 @@ fetches by the model; everything else was scripts. 1.3 million tokens written, 4
 
 ## How it works (`#/how`)
 
-A page for the people who use it, linked at the foot of the conversation list (2026-12-15): where answers come from,
+A page for the people who use it, in the top menu (2026-12-15): where answers come from,
 what the search finds and misses, and questions to ask. The text is `public/how-it-works.md`; `/api/how` fills in the
 counts from the library. Change the text when the agent's tools, its rules (`lib/prompt.mjs`) or the models change.
 
