@@ -1,0 +1,163 @@
+{
+ "name": "chile-dossier-ink-quotes-health_housing",
+ "key": "health_housing",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  119,
+  123
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:49.000Z",
+  "pages": [
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "Artículo 15 | Artículo 18 | residencia definitiva gozarán | acceso a la salud",
+    "ok": true
+   },
+   {
+    "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+    "find": "residencia definitiva | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/las-personas-extranjeras-pueden-postular-al-subsidio-de-arriendo/",
+    "find": "cédula",
+    "ok": true
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465819",
+    "find": "FONASA | 72 | 1.7",
+    "ok": true
+   },
+   {
+    "url": "https://www.mdpi.com/2411-5118/6/3/47/pdf",
+    "find": "16.4 | uninsured | insurance",
+    "ok": true
+   },
+   {
+    "url": "https://www.mdpi.com/2076-0760/15/10/653",
+    "find": "campamento | informal settlement | odds",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.0827104,
+  "error": null,
+  "limit": false,
+  "turns": 8,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 15360,
+   "cache_read_input_tokens": 20899,
+   "output_tokens": 1904,
+   "output_tokens_details": {
+    "thinking_tokens": 132
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 15360,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 877,
+     "cache_read_input_tokens": 12759,
+     "cache_creation_input_tokens": 3712,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3712
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.34
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 119,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 15 text matches verbatim (2021 LeyChile print)."
+     },
+     {
+      "ref": "E1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465819",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "72% FONASA, 16% no coverage found."
+     },
+     {
+      "ref": "E4",
+      "url": "https://www.mdpi.com/2411-5118/6/3/47/pdf",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "16.4% uninsured vs 1.7% found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 123,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 18 verbatim."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+      "opened": true,
+      "page_is": "official_summary",
+      "quote_found": "yes",
+      "note": "Official MINVU page; residencia definitiva requirement present."
+     },
+     {
+      "ref": "L3",
+      "url": "https://www.infomigra.org/las-personas-extranjeras-pueden-postular-al-subsidio-de-arriendo/",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "Infomigra summary; cédula requirement present, cites MINVU as source. Answer itself labels it a summary."
+     },
+     {
+      "ref": "E1",
+      "url": "https://www.mdpi.com/2076-0760/15/10/653",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "Odds about twice (OR 2.06/2.09); links to subsidies conditioning on income and legal residency."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

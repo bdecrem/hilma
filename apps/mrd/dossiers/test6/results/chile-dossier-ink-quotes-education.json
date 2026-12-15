@@ -1,0 +1,139 @@
+{
+ "name": "chile-dossier-ink-quotes-education",
+ "key": "education",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  125,
+  127
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:57.534Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 17 | enseñanza preescolar | gratuidad universitaria",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/20370/4",
+    "find": "derecho de todas las personas | gratuito | toda la población",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/21091/103",
+    "find": "permanencia definitiva | enseñanza media completa",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/21325/17",
+    "find": "preescolar | gratuidad universitaria",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10341083",
+    "find": "preescolar | gratuidad universitaria",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "preescolar | gratuidad universitaria",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.0700964,
+  "error": null,
+  "limit": false,
+  "turns": 8,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 12999,
+   "cache_read_input_tokens": 42919,
+   "output_tokens": 1366,
+   "output_tokens_details": {
+    "thinking_tokens": 26
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 12999,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 518,
+     "cache_read_input_tokens": 13082,
+     "cache_creation_input_tokens": 1028,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1028
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.83
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 125,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Navigate page showed no article text; BCN XML export of the same norm has Art. 17 with the exact quote."
+     },
+     {
+      "ref": "L2",
+      "url": "https://iura.cl/20370/4",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 4 has 'La educación es un derecho de todas las personas' and the free-system wording for basic and secondary education. The page is a 2026 consolidation."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 127,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "BCN XML export of Law 21.325 has Art. 17 inc. 2 with the quoted words."
+     },
+     {
+      "ref": "L2",
+      "url": "https://iura.cl/21091/103",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 103 letter a matches the quote. The page is a 2026 consolidation."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

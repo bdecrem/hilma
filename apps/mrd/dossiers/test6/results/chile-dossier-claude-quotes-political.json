@@ -1,0 +1,148 @@
+{
+ "name": "chile-dossier-claude-quotes-political",
+ "key": "political",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  91,
+  93
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:43.071Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "avecindados en Chile por más de cinco | optar a cargos de elección popular | ser ciudadano con derecho a sufragio | después de cinco años",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+    "find": "extranjeros mayores de 17 | forma automática",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=251693&idVersion=2023-12-31",
+    "find": "Para ser elegido concejal | Artículo 57",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.06596450000000001,
+  "error": null,
+  "limit": false,
+  "turns": 5,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 12750,
+   "cache_read_input_tokens": 7580,
+   "output_tokens": 1407,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 12750,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 905,
+     "cache_read_input_tokens": 6469,
+     "cache_creation_input_tokens": 7392,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 7392
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.3
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 91,
+    "sources": [
+     {
+      "ref": "Constitución Art. 14",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 14 text found (avecindados más de cinco años). Art. 15 obligatory vote also present."
+     },
+     {
+      "ref": "DFL 5 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 3 quote found."
+     },
+     {
+      "ref": "DFL 5 Art. 6",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107717&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 6 automatic registration found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 93,
+    "sources": [
+     {
+      "ref": "Constitución Art. 13",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Constitución Art. 14",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Naturalised: opción a cargos de elección popular sólo después de cinco años."
+     },
+     {
+      "ref": "Constitución Art. 48",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Ley 18.695 Arts. 57, 73",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=251693&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 73(a) and Art. 57 found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

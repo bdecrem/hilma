@@ -1,0 +1,195 @@
+{
+ "name": "chile-dossier-ink-quotes-expulsion_b",
+ "key": "expulsion_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  55,
+  57,
+  59,
+  61
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:06:15.808Z",
+  "pages": [
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "Artículo 131 | Artículo 97 | Artículo 130 | Artículo 132 | Artículo 141 | descargos",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+    "find": "Artículo 4 | Artículo 5 | devolución | exculpatorias",
+    "ok": true
+   },
+   {
+    "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502023000100137&lng=en&nrm=iso&tlng=en",
+    "find": "artículo 26 | acerca del procedimiento",
+    "ok": true
+   },
+   {
+    "url": "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+    "find": "fundamentación | defensa técnica",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1344193,
+  "error": null,
+  "limit": false,
+  "turns": 7,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 25366,
+   "cache_read_input_tokens": 38007,
+   "output_tokens": 2901,
+   "output_tokens_details": {
+    "thinking_tokens": 286
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 25366,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1485,
+     "cache_read_input_tokens": 25648,
+     "cache_creation_input_tokens": 829,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 829
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.59
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 55,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 131 found, with the interpreter and written-grounds passages. The 'a ser oído' sentence itself fell in a gap between the excerpts."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502023000100137&lng=en&nrm=iso&tlng=en",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "The quoted words are in a journal article's description of Art. 26. This is not the text of Ley 20.430."
+     }
+    ],
+    "verdict": "fail",
+    "failures": [
+     "The Art. 26 claim of Ley 20.430 rests on a journal article's paraphrase (scielo, Rev. Derecho Valdivia), not on the law's text, and nothing else cited carries it."
+    ]
+   },
+   {
+    "question_id": 57,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 4 text found as quoted. Art. 5 also found."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 97 found as quoted."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 59,
+    "sources": [
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 130 found as quoted. Art. 126, 129 and 132 also found."
+     },
+     {
+      "ref": "L3",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435&idParte=8909260&idVersion=2024-02-20",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 5 found as quoted, including the 30-day period."
+     },
+     {
+      "ref": "E2",
+      "url": "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "The abstract matches the 'insuficiente fundamentación individualizada' finding. It is used only as practice evidence."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 61,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 132 is in the text, including the ten-day descargos clause. The answer's note that it is unverified is wrong."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 141 found as quoted."
+     },
+     {
+      "ref": "E1",
+      "url": "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "The abstract has 'ausencia de defensa técnica previa' and 'fragmentaria'. It is used only as practice evidence."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

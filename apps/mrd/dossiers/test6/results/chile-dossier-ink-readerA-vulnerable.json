@@ -1,0 +1,171 @@
+{
+ "name": "chile-dossier-ink-readerA-vulnerable",
+ "key": "vulnerable",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "readerA",
+ "qids": [
+  3,
+  5,
+  7
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:05:54.296Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 13 | Artículo 16 | Artículo 41 | Artículo 42 | discapacidad | Artículo 19",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+    "find": "Artículo 13.- | Artículo 16.- | Artículo 41.- | Artículo 42.- | Artículo 4.- | Artículo 19.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+    "find": "mujeres embarazadas | interés superior | Artículo 22.- | no acompañados | Artículo 132 | género",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/03/PMG-Genero-Informe-anual-2024.pdf",
+    "find": "violencia intrafamiliar | VIF | trata | embarazada | otorgad",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "no acompañad | protocolo | reconducción | niños, niñas | interés superior",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "implementación del Protocolo | entrevista | Mejor Niñez | Defensoría de la Niñez | brecha | RECOMENDACIONES",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "3.2 | entrevistada | no se ha | falta de | Recomendaciones",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "CONCLUSIONES | Colchane | curador | residencias | no cuenta con",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/sermig-ministerio-mujer-jornada-migracion-equidad-genero/",
+    "find": "baja cobertura | violencia | permisos",
+    "ok": true
+   },
+   {
+    "url": "https://cil.sofofa.cl/wp-content/uploads/2023/06/Informe-Chile-Incluyeme.com-comprimido.pdf",
+    "find": "residencia | permiso | facilidades | visa | migratori",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "niños niñas adolescentes migrantes no acompañados Chile frontera informe 2024 2025 Defensoría de la Niñez reconducción",
+   "visa humanitaria violencia intrafamiliar género mujeres migrantes Chile artículo 13 Ley 21.325 cifras otorgadas",
+   "personas migrantes con discapacidad Chile permiso de residencia artículo 42 informe barreras"
+  ],
+  "cost_usd": 0.6995060000000001,
+  "error": null,
+  "limit": false,
+  "turns": 15,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 58653,
+   "cache_read_input_tokens": 298110,
+   "output_tokens": 6722,
+   "output_tokens_details": {
+    "thinking_tokens": 2742
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 58653,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3333,
+     "cache_read_input_tokens": 53883,
+     "cache_creation_input_tokens": 4770,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4770
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.78
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 3,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated Ley 21.325 on LeyChile, which already includes the 2025 amendments by Ley 21.730. Art. 41 says children 'que soliciten permiso de residencia temporal se les otorgará la misma de forma inmediata y con plena vigencia, independientemente de la situación migratoria del padre, madre' and refers unaccompanied children to the child-protection authority 'con el objeto de resguardar sus derechos'. Art. 19 says children's family-reunification requests 'se tramitarán de manera prioritaria'. Art. 28 applies the best-interest principle to unaccompanied or undocumented children at the border. That is special protection compared with adults, so Yes stands; I did not verify the coder's description of Art. 16 or Art. 19 of Ley 21.430. On practice: SERMIG's PMG Género 2024 report shows the children's humanitarian permit is among the most granted humanitarian permits. But the UDP 2025 Human Rights Report chapter, citing a 2024 Defensoría de la Niñez inspection, finds 'un retroceso significativo' in the reception of children at Colchane, and says protection under the Supreme Court's 2021 protocol depends on officials' goodwill. Together these support Sometimes; Usually.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+     "https://serviciomigraciones.cl/wp-content/uploads/2025/03/PMG-Genero-Informe-anual-2024.pdf",
+     "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf"
+    ]
+   },
+   {
+    "question_id": 5,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "In the current Ley 21.325, Art. 13 reads: 'El Estado promoverá el respeto y protección hacia la mujer extranjera, cualquiera que sea su situación migratoria'. It adds that pregnant women, victims of trafficking and victims of gender or domestic violence 'tendrán un trato especial por el Estado' and that SERMIG 'podrá entregar una visa que regule su permanencia'. Art. 22.2 lists women among the vulnerable groups. This is specific special protection, so Yes. On practice, SERMIG's PMG Género 2024 report gives 37 domestic-violence permits in 2024 and about 970 pregnancy permits; the pregnancy permit goes only to women already holding a transitory or temporary permit, which leaves out irregular women. SERMIG itself, at a joint session with the Ministry of Women, noted 'la baja cobertura en permisos otorgados a mujeres extranjeras afectadas por violencia intrafamiliar o de género'. The coder's 2022 figures are outdated, but Rarely; Sometimes remains defensible.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+     "https://serviciomigraciones.cl/wp-content/uploads/2025/03/PMG-Genero-Informe-anual-2024.pdf",
+     "https://serviciomigraciones.cl/sermig-ministerio-mujer-jornada-migracion-equidad-genero/"
+    ]
+   },
+   {
+    "question_id": 7,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "In the current Ley 21.325, Art. 42 ('Personas con discapacidad') says the State 'propenderá a crear todas las condiciones necesarias' so that persons with disabilities can apply for residence permits. It allows them to apply through a carer, guardian, legal representative or specially appointed agent, and where they are abandoned or have no representative the State 'procurará una ayuda prioritaria'. Art. 19 allows reunification with 'hijos con discapacidad' of any age, and Art. 22.2 names persons with disabilities as a vulnerable group. That is specific special protection, so Yes. The coder cited no practice evidence. The only source I found, the Incluyeme.com/SOFOFA study of Venezuelan migrants with disabilities (2022–23), reports 'No hay facilidades para personas migrantes con discapacidad' in obtaining residence permits. But its interviewees arrived between 2016 and 2020, before Art. 42 took effect, so it does not show how Art. 42 is applied. My Sometimes is a low-confidence inference, not a documented finding.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221326",
+     "https://cil.sofofa.cl/wp-content/uploads/2023/06/Informe-Chile-Incluyeme.com-comprimido.pdf"
+    ]
+   }
+  ]
+ }
+}

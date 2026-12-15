@@ -1,0 +1,249 @@
+{
+ "name": "chile-dossier-claude-quotes-personhood",
+ "key": "personhood",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  27,
+  29,
+  31,
+  33
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:06:18.025Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "cédula de identidad vigente será suficiente | Artículo 43 | Los residentes temporales podrán desarrollar actividades remuneradas | dentro del plazo de treinta días",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+    "find": "depósito, comisión o administración | sustrayendo, ocultando, destruyendo | sustraiga o destruya documentos | Ocultando en perjuicio del Estado",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+    "find": "ocurran en el territorio | sesenta días | omitido la inscripción",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+    "find": "certificado de residencia en trámite",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "será suficiente para acreditar | Artículo 73 | inmediatamente",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+    "find": "ART. 470 | ART. 242 | destruyendo | recibido en depósito",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+    "find": "ocurran en el territorio | sesenta días | omitido la inscripción",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+    "find": "inutilizando | ART. 242 | ART. 470 | obligación de entregarla",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Artículo 73.- | Artículo 49.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928&idVersion=2023-12-31",
+    "find": "Art. 25 | Art. 28 | sesenta días | omitido",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+    "find": "ART. 470 | ART. 242 | inutilizando | obligación de entregarla",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1493964,
+  "error": null,
+  "limit": false,
+  "turns": 13,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24663,
+   "cache_read_input_tokens": 72918,
+   "output_tokens": 4330,
+   "output_tokens_details": {
+    "thinking_tokens": 648
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 24663,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2065,
+     "cache_read_input_tokens": 24982,
+     "cache_creation_input_tokens": 792,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 792
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 1.26
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 27,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 45",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 45 text found verbatim."
+     },
+     {
+      "ref": "Código Penal Art. 470 No. 1",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "no",
+      "note": "Page opened (Penal Code) but the search for 'depósito, comisión o administración' found nothing. Later reads were blocked. The text may be split by line breaks, so this is unverified."
+     }
+    ],
+    "verdict": "fail",
+    "failures": [
+     "Penal Code Art. 470 No. 1 quote not found on the cited page; could not be confirmed."
+    ]
+   },
+   {
+    "question_id": 29,
+    "sources": [
+     {
+      "ref": "Ley 4.808 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "The cited URL returned only an API-key notice. The same text on bcn.cl (idNorma=24928) shows Art. 3 with 'Los nacimientos que ocurran en el territorio de cada comuna'."
+     },
+     {
+      "ref": "Ley 4.808 Art. 28",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "not_checked",
+      "note": "The bcn.cl page was truncated at about 17k characters, so Art. 28 was not seen."
+     },
+     {
+      "ref": "Ley 4.808 Art. 25",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "not_checked",
+      "note": "Not seen, same truncation as Art. 28."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 31,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 43",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 43 found, including the 30-day period and the 'certificado de residencia en trámite' validity rule."
+     },
+     {
+      "ref": "Ley 21.325 Art. 45",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found; it also covers the passport incorporation."
+     },
+     {
+      "ref": "Ley 21.325 Art. 73",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "'Los residentes temporales podrán desarrollar actividades remuneradas... de forma inmediata' found."
+     },
+     {
+      "ref": "Decreto 296 Art. 45",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found verbatim."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 33,
+    "sources": [
+     {
+      "ref": "Código Penal Art. 470 No. 5",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "no",
+      "note": "'sustrayendo, ocultando, destruyendo' not found. Later reads were blocked, so this is unverified."
+     },
+     {
+      "ref": "Código Penal Art. 242",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "no",
+      "note": "'sustraiga o destruya documentos' not found, and the page could not be re-read."
+     },
+     {
+      "ref": "Código Penal Art. 193 No. 8",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "'8.° Ocultando en perjuicio del Estado o de un particular cualquier documento oficial' found."
+     }
+    ],
+    "verdict": "fail",
+    "failures": [
+     "Art. 470 No. 5 quote not found on the cited page.",
+     "Art. 242 quote not found on the cited page. Both are the decisive sources."
+    ]
+   }
+  ]
+ }
+}

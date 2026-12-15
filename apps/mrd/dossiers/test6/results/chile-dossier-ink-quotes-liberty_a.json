@@ -1,0 +1,137 @@
+{
+ "name": "chile-dossier-ink-quotes-liberty_a",
+ "key": "liberty_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  15,
+  17,
+  19
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:05:54.294Z",
+  "pages": [
+   {
+    "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+    "find": "Comunicarse con su representante consular | no estarán sujetos a las sanciones | Tomar la declaración pertinente | cuarenta y ocho horas",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+    "find": "En ningún caso se aplicará esta medida | cinco días corridos | cuarenta y ocho horas",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.061068199999999996,
+  "error": null,
+  "limit": false,
+  "turns": 4,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 12176,
+   "cache_read_input_tokens": 9759,
+   "output_tokens": 1125,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 12176,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 759,
+     "cache_read_input_tokens": 8648,
+     "cache_creation_input_tokens": 4639,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4639
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.23
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 15,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 134 no. 4 found (2021 version)."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 17,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 134 exclusion of children found (2021 text)."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 4 second paragraph found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 19,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "no",
+      "note": "Document is the 2021 version (generated 02-Ago-2021) and says 'cuarenta y ocho horas'; 'cinco días corridos' is not there."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 137 measures found."
+     }
+    ],
+    "verdict": "fail",
+    "failures": [
+     "The quoted 'cinco días corridos' (Ley 21.590 amendment) is not in the cited document. The cited PDF is the 2021 text and says forty-eight hours."
+    ]
+   }
+  ]
+ }
+}

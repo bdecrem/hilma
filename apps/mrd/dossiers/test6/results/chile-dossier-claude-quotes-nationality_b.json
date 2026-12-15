@@ -1,0 +1,158 @@
+{
+ "name": "chile-dossier-claude-quotes-nationality_b",
+ "key": "nationality_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  71,
+  133,
+  137
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:29.715Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "Esta renuncia sólo producirá | extranjeros transeúntes",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "decreto supremo Nº 5.142 | mecanismos de regularización | motivos humanitarios | ciento ochenta días | Consejo para la determinación de la Apatridia | de otro modo fuese apátrida",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+    "find": "renuncie a su nacionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Artículo 155 | Artículo 173 | Artículo octavo | apátrida, será",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "prudencialmente | con independencia de la condición migratoria | condición de apátrida",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1068687,
+  "error": null,
+  "limit": false,
+  "turns": 7,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 20987,
+   "cache_read_input_tokens": 48944,
+   "output_tokens": 1788,
+   "output_tokens_details": {
+    "thinking_tokens": 98
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 20987,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 821,
+     "cache_read_input_tokens": 20815,
+     "cache_creation_input_tokens": 1283,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1283
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.22
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 71,
+    "sources": [
+     {
+      "ref": "Constitución Art. 11(1)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 11 N°1 text found."
+     },
+     {
+      "ref": "Ley 21.325 Art. 84",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts. 84-87 match."
+     },
+     {
+      "ref": "DS 5142 Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=19444&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Renunciation requirement present (line-broken text)."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 133,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts. 155(8),(9), 69, Eighth Transitional",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "All quoted passages found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 137,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 173 and 155(10)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Both found."
+     },
+     {
+      "ref": "Constitución Art. 10(1)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Text found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

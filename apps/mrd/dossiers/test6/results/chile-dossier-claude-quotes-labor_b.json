@@ -1,0 +1,231 @@
+{
+ "name": "chile-dossier-claude-quotes-labor_b",
+ "key": "labor_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  101,
+  113,
+  115,
+  117
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:08:07.170Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+    "find": "Artículo 19 | no será por sí solo | Artículo 21 | 60% | habilitados para postular | Artículo 27 | no podrá computarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Residencia definitiva es el permiso | expresamente admita | veinticuatro meses | conservar los permisos | irregular del extranjero contratado",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+    "find": "sesenta días hábiles, contado desde la separación | derivadas de la interpretación y aplicación | ascendencia nacional",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+    "find": "no será por sí solo | 60% | habilitados para postular | no podrá computarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10338405",
+    "find": "no será por sí solo | 60% | estarán habilitados para postular | no podrá computarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Navegar?idNorma=1176043",
+    "find": "no será por sí solo | 60% | estarán habilitados para postular | no podrá computarse",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.156169,
+  "error": null,
+  "limit": false,
+  "turns": 9,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24564,
+   "cache_read_input_tokens": 73704,
+   "output_tokens": 5039,
+   "output_tokens_details": {
+    "thinking_tokens": 207
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 24564,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1941,
+     "cache_read_input_tokens": 23505,
+     "cache_creation_input_tokens": 2170,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2170
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.75
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 101,
+    "sources": [
+     {
+      "ref": "Decreto 177 arts. 19, 21",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "unreadable",
+      "quote_found": "not_checked",
+      "note": "Returned only an API-key notice. The BCN navigation page showed only the table of contents (Arts. 19 and 21 exist) with no article text."
+     },
+     {
+      "ref": "Ley 21.325 art. 78",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 78 is as quoted."
+     },
+     {
+      "ref": "Ley 21.325 art. 90(2)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 90 no. 2 is as quoted."
+     }
+    ],
+    "verdict": "fail",
+    "failures": [
+     "Decisive source Decreto 177 (arts. 19 and 21, the job-loss rule and the 60% rule) could not be read. Nothing else cited carries the answer."
+    ]
+   },
+   {
+    "question_id": 113,
+    "sources": [
+     {
+      "ref": "Ley 21.325 art. 78",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 78 is as quoted."
+     },
+     {
+      "ref": "Ley 21.325 art. 79",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 79 has the 24 months and the extension to 48 months."
+     },
+     {
+      "ref": "Decreto 177 art. 10",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "unreadable",
+      "quote_found": "not_checked",
+      "note": "Only an API-key notice was returned. The decree adds detail, but the Yes answer rests on Act arts. 78 and 79."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 115,
+    "sources": [
+     {
+      "ref": "Decreto 177 art. 10",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "unreadable",
+      "quote_found": "not_checked",
+      "note": "API-key notice only."
+     },
+     {
+      "ref": "Decreto 177 art. 27(3)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "unreadable",
+      "quote_found": "not_checked",
+      "note": "API-key notice only."
+     },
+     {
+      "ref": "Ley 21.325 art. 78",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 78 is as quoted. It does not itself name the seasonal exclusion."
+     }
+    ],
+    "verdict": "fail",
+    "failures": [
+     "The seasonal-worker exclusion in Decreto 177 arts. 10 and 27(3) is the decisive basis for the 'No'. The decree text could not be read."
+    ]
+   },
+   {
+    "question_id": 117,
+    "sources": [
+     {
+      "ref": "Ley 21.325 art. 14",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 14 has both the equal-rights sentence and the employer-duty sentence, regardless of irregular status."
+     },
+     {
+      "ref": "Código del Trabajo art. 420(a)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 420(a) is as quoted."
+     },
+     {
+      "ref": "Código del Trabajo art. 168",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 168 has the sixty working days."
+     },
+     {
+      "ref": "Código del Trabajo art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 2 lists nacionalidad and ascendencia nacional."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

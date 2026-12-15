@@ -1,0 +1,164 @@
+{
+ "name": "chile-dossier-claude-quotes-expulsion_a",
+ "key": "expulsion_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  47,
+  49,
+  51,
+  53
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:06:59.371Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Revocación imperativa | cuya pena no esté prescrita | Artículo 128 | La gravedad de los hechos | Ningún extranjero titular de protección complementaria",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=29636&idVersion=2023-12-31",
+    "find": "arraigo en el país aconseje",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+    "find": "no devolución | cualquier forma de devolución | No procederá la expulsión | fundados temores | violencia generalizada | situación persistente",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.0955406,
+  "error": null,
+  "limit": false,
+  "turns": 5,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 19525,
+   "cache_read_input_tokens": 13400,
+   "output_tokens": 1596,
+   "output_tokens_details": {
+    "thinking_tokens": 58
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 19525,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1063,
+     "cache_read_input_tokens": 12289,
+     "cache_creation_input_tokens": 8347,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 8347
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.29
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 47,
+    "sources": [
+     {
+      "ref": "Ley 21.325 arts 32, 89, 128, 129",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts 32 No.6, 89, 128, 129 found with the quoted wording."
+     },
+     {
+      "ref": "Ley 18.216 art 34",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=29636&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 34 contains the quoted words."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 49,
+    "sources": [
+     {
+      "ref": "Ley 20.430 arts 3, 4",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts 3 and 4 wording found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 51,
+    "sources": [
+     {
+      "ref": "Ley 20.430 arts 2, 4",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 2 No.1 and art. 4 found."
+     },
+     {
+      "ref": "Ley 21.325 art 10",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 10 found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 53,
+    "sources": [
+     {
+      "ref": "Ley 20.430 arts 2 No.2, 4",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 2 No.2 and art. 4 risk-assessment sentence found."
+     },
+     {
+      "ref": "Ley 21.325 art 10",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 10 found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "name": "chile-dossier-ink-quotes-vulnerable",
+ "key": "vulnerable",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  3,
+  5,
+  7
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:04:41.596Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+    "find": "plena vigencia | propenderá a crear | un trato especial | cualquiera que sea su situación migratoria | hijos con discapacidad | grupos vulnerables | resguardar sus derechos",
+    "ok": true
+   },
+   {
+    "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf",
+    "find": "con independencia de su situación administrativa",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.0680766,
+  "error": null,
+  "limit": false,
+  "turns": 4,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 13552,
+   "cache_read_input_tokens": 8613,
+   "output_tokens": 1287,
+   "output_tokens_details": {
+    "thinking_tokens": 42
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 13552,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 907,
+     "cache_read_input_tokens": 8613,
+     "cache_creation_input_tokens": 4939,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4939
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.46
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 3,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 41 quote and 'resguardar sus derechos' found; Art. 19 priority for child reunification found. Art. 16 not checked."
+     },
+     {
+      "ref": "L2",
+      "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 19 of Ley 21.430 contains the quoted sentence."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 5,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 13 found, including 'cualquiera que sea su situación migratoria' and the visa power."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 22.2 quote found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 7,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 42 found, including caregiver/representative and 'ayuda prioritaria'."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.leychile.cl/leychile/navegar?idNorma=1158549&idVersion=2024-02-20&idParte=10221326",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 19 quote found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

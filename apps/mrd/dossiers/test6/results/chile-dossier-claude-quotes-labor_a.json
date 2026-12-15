@@ -1,0 +1,235 @@
+{
+ "name": "chile-dossier-claude-quotes-labor_a",
+ "key": "labor_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  95,
+  97,
+  99,
+  103,
+  135
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:08:01.200Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Los extranjeros gozarán de los mismos derechos | Todo empleador deberá | Los dependientes estarán habilitados | Los residentes temporales podrán desarrollar | cualquiera que sea su etnia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+    "find": "ascendencia nacional | veinticinco trabajadores",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+    "find": "cambiar de empleador",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+    "find": "habilitados para realizar actividades remuneradas",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092&idVersion=2023-12-31",
+    "find": "raza o etnia",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "igualdad ante la ley",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1223951,
+  "error": null,
+  "limit": false,
+  "turns": 8,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 23169,
+   "cache_read_input_tokens": 13662,
+   "output_tokens": 2821,
+   "output_tokens_details": {
+    "thinking_tokens": 154
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 23169,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1855,
+     "cache_read_input_tokens": 12551,
+     "cache_creation_input_tokens": 11729,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 11729
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.38
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 95,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 14",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 14 text matches."
+     },
+     {
+      "ref": "Código del Trabajo Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Grounds list incl. nacionalidad, ascendencia nacional present."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 97,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts. 73, 78",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 73 confirmed; Art. 78 not searched."
+     },
+     {
+      "ref": "Decreto 177 Art. 19",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 19 and seasonal para 3 confirmed."
+     },
+     {
+      "ref": "Código del Trabajo Arts. 19-20",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "85% and 25-worker exemption confirmed."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 99,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 74",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 74 matches."
+     },
+     {
+      "ref": "Decreto 296 Art. 56",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 56 matches."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 103,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts. 13-14",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts. 13 and 14 confirmed."
+     },
+     {
+      "ref": "Código del Trabajo Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Matches."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 135,
+    "sources": [
+     {
+      "ref": "Ley 20.609 Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 2 matches."
+     },
+     {
+      "ref": "Ley 21.325 Arts. 1(7), 13",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "partly",
+      "note": "Art. 13 confirmed; Art. 1(7) not searched."
+     },
+     {
+      "ref": "Código del Trabajo Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Matches."
+     },
+     {
+      "ref": "Constitución Art. 19 No. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 19 No. 2 present."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

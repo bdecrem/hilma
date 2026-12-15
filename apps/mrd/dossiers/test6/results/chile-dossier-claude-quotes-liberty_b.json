@@ -1,0 +1,214 @@
+{
+ "name": "chile-dossier-claude-quotes-liberty_b",
+ "key": "liberty_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  21,
+  23,
+  25
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:06:10.611Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Artículo 134 | Artículo 141 | Artículo 129 | Artículo 130 | sin importar su condición migratoria",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "apremio ilegítimo | restablecer el imperio del derecho | cualquiera otra privación | sino en los casos y en la forma",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+    "find": "150 A | 150 D | apremios ilegítimos u otros tratos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+    "find": "Artículo 143 | indemnidad física",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "cinco días corridos | únicamente para hacer efectiva",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1298598,
+  "error": null,
+  "limit": false,
+  "turns": 7,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 25009,
+   "cache_read_input_tokens": 36715,
+   "output_tokens": 2601,
+   "output_tokens_details": {
+    "thinking_tokens": 203
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 25009,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1553,
+     "cache_read_input_tokens": 24809,
+     "cache_creation_input_tokens": 1311,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1311
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.53
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 21,
+    "sources": [
+     {
+      "ref": "Constitución Art. 21",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 21 incl. third paragraph found verbatim."
+     },
+     {
+      "ref": "Ley 21.325 Art. 134",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Five-day cap sentence found at end of art. 134."
+     },
+     {
+      "ref": "Ley 21.325 Art. 141",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Su interposición suspenderá la ejecución found."
+     },
+     {
+      "ref": "Ley 21.325 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 23,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 130",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Ley 21.325 Art. 129",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Ley 21.325 Art. 134",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Constitución Art. 19 No. 7(b)",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found; 48-hour exception for expulsions also present."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 25,
+    "sources": [
+     {
+      "ref": "Constitución Art. 19 No. 1",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Código Penal Art. 150 D",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Código Penal Art. 150 A",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found; 150 C also present."
+     },
+     {
+      "ref": "Ley 21.325 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     },
+     {
+      "ref": "Decreto 296 Art. 143",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

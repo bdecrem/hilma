@@ -1,0 +1,214 @@
+{
+ "name": "chile-dossier-claude-readerA-vulnerable",
+ "key": "vulnerable",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerA",
+ "qids": [
+  3,
+  5,
+  7
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-15T21:05:54.291Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 4.- | Artículo 13.- | Artículo 41.- | Artículo 42.- | Artículo 19.- | Artículo 28.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 13.- | Artículo 41.- | Artículo 42.- | reunificación familiar de niños | Artículo 28.- | Artículo 22.- | interés superior",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "mujer extranjera | mujeres embarazadas | sus permisos de residencia o sus prórrogas | Ley 21.655 | Fecha Versión | Última modificación",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Versión | 21816 | Última modificación | Modificaciones",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "21816 | 21.816 | Ley 21655 | 2026",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+    "find": "Artículo 41.- | Artículo 42.- | mujeres embarazadas | hijos con discapacidad | no estarán\nsujetos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+    "find": "Interés superior del niño | Artículo 129.- | Artículo 22.- Fijación",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "niños | interés superior | artículo 4 | publicación | mujeres",
+    "ok": true
+   },
+   {
+    "url": "https://observatorio.defensorianinez.cl/wp-content/uploads/2025/06/G2238666-1.pdf",
+    "find": "Venezuelan | pushbacks | Colchane | migrant children | asylum",
+    "ok": true
+   },
+   {
+    "url": "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+    "find": "artículo 41 | inmediata | días | conclusiones | demora",
+    "ok": true
+   },
+   {
+    "url": "https://www.defensorianinez.cl/informe-anual-2025/wp-content/uploads/2025/11/IA2025_Parte2_02__representacion_juridica.pdf",
+    "find": "migrat | Servicio Nacional de Migraciones | interés superior",
+    "ok": true
+   },
+   {
+    "url": "https://www.defensorianinez.cl/informe-anual-2025/wp-content/uploads/2025/11/IA2025_Parte2_02__representacion_juridica.pdf",
+    "find": "rechaz | no acompañados | Mejor Niñez | hallazgos | recomendaciones | reconducc",
+    "ok": true
+   },
+   {
+    "url": "https://www.magistradaschilenas.cl/2024/07/24/visa-humanitaria-para-victimas-de-violencia-intrafamiliar-o-de-genero/",
+    "find": "2022 | 2023 | visa | otorg",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "Artículo 38 | Artículo 39 | violencia intrafamiliar | embarazada | discapacidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "situación de embarazo | § 5.- Situación de niños | Artículo 42 | Artículo 43",
+    "ok": true
+   },
+   {
+    "url": "https://cil.sofofa.cl/wp-content/uploads/2023/06/Informe-Chile-Incluyeme.com-comprimido.pdf",
+    "find": "residencia | trámites | Servicio Nacional de Migraciones | visa",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica ley 21.325 migración 2026 publicada Diario Oficial",
+   "Ley 21.816 ingreso clandestino reunificación familiar artículo 19 ley 21.325",
+   "\"21.816\" ley migración reunificación familiar ingreso ilegal",
+   "ley expulsiones administrativas boletín 16836 publicada ley noviembre diciembre 2026",
+   "Defensoría de la Niñez niños migrantes no acompañados frontera 2025 informe expulsión reconducción vulneración",
+   "Decreto 177 2022 subcategorías residencia temporal víctimas violencia intrafamiliar o de género mujeres leychile",
+   "Sermig permisos residencia víctimas violencia intrafamiliar o de género otorgados 2024 2025 mujeres migrantes cifras",
+   "migrantes con discapacidad Chile barreras residencia credencial discapacidad RUN extranjeros estudio informe"
+  ],
+  "cost_usd": 1.0525079000000002,
+  "error": null,
+  "limit": false,
+  "turns": 26,
+  "usage": {
+   "input_tokens": 40,
+   "cache_creation_input_tokens": 73491,
+   "cache_read_input_tokens": 785059,
+   "output_tokens": 10572,
+   "output_tokens_details": {
+    "thinking_tokens": 3495
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 73491,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3892,
+     "cache_read_input_tokens": 71163,
+     "cache_creation_input_tokens": 2328,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2328
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 2.9
+ },
+ "output": {
+  "reviews": [
+   {
+    "question_id": 3,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "I read the current consolidated text of Ley 21.325 (LeyChile version of 02-JUN-2026; the last change is Ley 21.816, and these articles carry fechaVersion 2021-04-20, so they are unamended). Art. 4 sets the best-interests principle and says children 'no estarán sujetos a las sanciones previstas en esta ley'. Art. 41 grants temporary residence 'de forma inmediata y con plena vigencia' whatever the parents' status. Art. 28 sends unaccompanied children to the competent authority's care. Art. 19 gives children's reunification priority, art. 22(2) names children as a vulnerable group and art. 129(6) applies the best interests in expulsions. DS 177 art. 10(h) §5 adds a humanitarian subcategory for children. Protection is 'Yes', as the coder said. On implementation, CRC/C/CHL/CO/6-7 paras. 34-35 (read) document pushbacks and exclusion from benefits. However, the Defensoría de la Niñez working paper no. 10 (2026, SERMIG data) shows 94,426 children's humanitarian residences resolved in 2022-24, with an average of 126 days rather than 'immediate'. The Defensoría 2025 annual report documents no specialised legal representation, document barriers and fewer approvals in 2024. The law is applied at scale with significant gaps, so I rate 'Sometimes; Usually' rather than 'Sometimes'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://observatorio.defensorianinez.cl/wp-content/uploads/2025/06/G2238666-1.pdf",
+     "https://observatorio.defensorianinez.cl/wp-content/uploads/2026/02/Documento-de-trabajo-10-Duracion-de-procesos-administrativos-de-migracion-de-ninos-ninas-y-adolescentes.pdf",
+     "https://www.defensorianinez.cl/informe-anual-2025/wp-content/uploads/2025/11/IA2025_Parte2_02__representacion_juridica.pdf",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/"
+    ]
+   },
+   {
+    "question_id": 5,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read art. 13 (final paragraph) of Ley 21.325 in the 02-JUN-2026 version, unamended. The State 'promoverá el respeto y protección hacia la mujer extranjera, cualquiera que sea su situación migratoria'. Pregnant women and victims of trafficking, gender or intra-family violence or smuggling 'tendrán un trato especial', and SERMIG 'podrá entregar una visa'. Art. 22(2) names women as a vulnerable group. I read DS 177 directly. Art. 10(h) §2 and §4 create humanitarian permits for victims of intra-family or gender violence and for pregnant women. Art. 38 makes the violence permit available to foreign women 'cuando así lo haya calificado un Tribunal de Familia' (or the Ministerio Público or the criminal court). Art. 43 limits the pregnancy permit to women already holding transitory permanence or temporary residence, so it does not reach irregular women; the citation should note this. Protection 'Yes' is confirmed. For implementation, I read the Magistradas Chilenas presentation, which reports 1 violence visa granted in 2022 and 1 in 2023 because of access barriers. I found no 2024-25 figures, so 'Rarely; Sometimes' stands at medium-low confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.magistradaschilenas.cl/2024/07/24/visa-humanitaria-para-victimas-de-violencia-intrafamiliar-o-de-genero/"
+    ]
+   },
+   {
+    "question_id": 7,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Rarely; Sometimes"
+     }
+    ],
+    "implementation_verdict": "wrong",
+    "reason": "I read art. 42 of Ley 21.325 (02-JUN-2026 version, unamended), headed 'Personas con discapacidad'. The State 'propenderá a crear todas las condiciones necesarias' for persons with disabilities to apply for residence, through a carer, guardian or agent if needed. In cases of abandonment it 'procurará una ayuda prioritaria y establecerá los mecanismos para auxiliar y apoyar' them. I also read art. 19 (no age limit on reunification for 'hijos con discapacidad'), art. 22(2) and art. 1(7). DS 177 art. 12(d) and art. 13 implement reunification for children with disabilities of Chileans or permanent residents. I did not re-read the coder's Decreto 296 art. 50 point. Protection 'Yes' is confirmed. Practice evidence is thin. The Incluyeme.com study on Venezuelan migrants with disabilities in Chile (published via Sofofa, 2023, read) reports 'no hay facilidades para personas migrantes con discapacidad' in obtaining residence permits, and El Mostrador notes there are no official data. This points slightly below the coder's 'Sometimes'. I rate 'Rarely; Sometimes' with low confidence, as the evidence is a small exploratory sample.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-06-02",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://cil.sofofa.cl/wp-content/uploads/2023/06/Informe-Chile-Incluyeme.com-comprimido.pdf"
+    ]
+   }
+  ]
+ }
+}

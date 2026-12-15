@@ -1,0 +1,140 @@
+{
+ "name": "chile-dossier-ink-quotes-liberty_b",
+ "key": "liberty_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  21,
+  23,
+  25
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:05:54.300Z",
+  "pages": [
+   {
+    "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+    "find": "apremio ilegítimo | con infracción de lo dispuesto | cualquiera otra privación | Nadie puede ser privado de su libertad personal",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "cuarenta y ocho horas | expulsiones colectivas | resolución fundada | diez días corridos | sin importar su condición migratoria | restricciones y privaciones",
+    "ok": true
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "Artículo 126.- | Artículo 134.- | Artículo 141.- | máximo de cuarenta",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1310311,
+  "error": null,
+  "limit": false,
+  "turns": 6,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 24802,
+   "cache_read_input_tokens": 60378,
+   "output_tokens": 2564,
+   "output_tokens_details": {
+    "thinking_tokens": 130
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 24802,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 918,
+     "cache_read_input_tokens": 24813,
+     "cache_creation_input_tokens": 1100,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1100
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.36
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 21,
+    "sources": [
+     {
+      "ref": "L1/L2",
+      "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 21 and Art. 19 N°7 b) found; the phrase 'con infracción' split across a line break but the rest of the clause is there."
+     },
+     {
+      "ref": "L3/L4",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts. 134 (48 hours) and 141 (10 days, suspensive, legal aid) found. The PDF is the leychile text generated in Aug 2021."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 23,
+    "sources": [
+     {
+      "ref": "L1/L3/L4",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts. 130, 126 and 134 found with the quoted wording."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 25,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 19 N°1 found, including 'Se prohíbe la aplicación de todo apremio ilegítimo'."
+     },
+     {
+      "ref": "L3",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 3 found with 'sin importar su condición migratoria'."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

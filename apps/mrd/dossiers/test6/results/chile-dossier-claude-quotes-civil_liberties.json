@@ -1,0 +1,283 @@
+{
+ "name": "chile-dossier-claude-quotes-civil_liberties",
+ "key": "civil_liberties",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  81,
+  83,
+  85,
+  87,
+  89,
+  131
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:33.525Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "La Constitución asegura a todas las personas | libertad de conciencia | sin censura previa | derecho de asociarse | derecho a reunirse | derecho de sindicarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "sin importar su condición migratoria | igualdad en el ejercicio | mismos derechos en materia laboral | situación migratoria, la situación | Realicen declaraciones",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+    "find": "sin autorización previa, las organizaciones | ascendencia nacional",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092&idVersion=2023-12-31",
+    "find": "la nacionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Realicen declaraciones | ejecuten actos",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "asociarse sin permiso | sindicarse en los",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1446407,
+  "error": null,
+  "limit": false,
+  "turns": 8,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 26637,
+   "cache_read_input_tokens": 41135,
+   "output_tokens": 3383,
+   "output_tokens_details": {
+    "thinking_tokens": 193
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 26637,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 2192,
+     "cache_read_input_tokens": 25070,
+     "cache_creation_input_tokens": 2678,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2678
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.56
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 81,
+    "sources": [
+     {
+      "ref": "Constitución Art. 19 chapeau and No. 6",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Chapeau and No. 6 found."
+     },
+     {
+      "ref": "Ley 21.325 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 21.325 Art. 13",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 83,
+    "sources": [
+     {
+      "ref": "Constitución Art. 19 No. 12 and chapeau",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 21.325 Art. 1 No. 7",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "'la ideología u opinión política' present."
+     },
+     {
+      "ref": "Ley 21.325 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 85,
+    "sources": [
+     {
+      "ref": "Constitución Art. 19 No. 12 and chapeau",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 21.325 Art. 13",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 21.325 Art. 33 No. 4",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 87,
+    "sources": [
+     {
+      "ref": "Constitución Art. 19 No. 15 and 19",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "No. 19 confirmed; No. 15 not located by search because of text spacing, but within the same article."
+     },
+     {
+      "ref": "Código del Trabajo Art. 212",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 21.325 Art. 14",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 89,
+    "sources": [
+     {
+      "ref": "Constitución Art. 19 No. 13 and chapeau",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "No. 13 begins 'El derecho a reunirse pacíficamente sin...'."
+     },
+     {
+      "ref": "Ley 21.325 Art. 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 131,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art. 1 No. 7",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 21.325 Art. 13",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 20.609 Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1042092&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Código del Trabajo Art. 2",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

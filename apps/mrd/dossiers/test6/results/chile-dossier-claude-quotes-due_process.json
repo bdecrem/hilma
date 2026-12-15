@@ -1,0 +1,227 @@
+{
+ "name": "chile-dossier-claude-quotes-due_process",
+ "key": "due_process",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "quotes",
+ "qids": [
+  35,
+  37,
+  39,
+  41,
+  43,
+  45
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:06:42.313Z",
+  "pages": [
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "igual protección de los derechos | igualdad ante la ley y la no discriminación | discriminación arbitraria podrán | Corporaciones de Asistencia Judicial | arbitrar los medios | intérprete | no es constitutiva de delito | doce meses | sin más trámite | No se reembarcará | servicio nacional de migraciones podrá entregar",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+    "find": "asesoramiento y defensa jurídica",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595&idVersion=2023-12-31",
+    "find": "no pudiere entender el idioma castellano | intervendrán por escrito | se considera víctima al ofendido | La víctima podrá intervenir | La querella podrá ser interpuesta",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+    "find": "no sanción por ingreso ilegal | sanciones penales ni administrativas",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+    "find": "Artículo 141 | Artículo 134 | Solicitar un intérprete | listado actualizado",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595&idVersion=2023-12-31",
+    "find": "Artículo 291 | Artículo 111.- | intérprete que le comunicará | idioma castellano",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.16209479999999998,
+  "error": null,
+  "limit": false,
+  "turns": 8,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 32933,
+   "cache_read_input_tokens": 43061,
+   "output_tokens": 2591,
+   "output_tokens_details": {
+    "thinking_tokens": 41
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32933,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1424,
+     "cache_read_input_tokens": 26505,
+     "cache_creation_input_tokens": 7539,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 7539
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.43
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 35,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts 3,13,21",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts 3, 13, 21 wording found."
+     },
+     {
+      "ref": "Constitución Art 19 No 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Quote found."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 37,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts 141, 21, 134",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art 141, 21, 134 No 2 all found."
+     },
+     {
+      "ref": "Constitución Art 19 No 3",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 39,
+    "sources": [
+     {
+      "ref": "CPP Art 291",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Both quoted sentences found."
+     },
+     {
+      "ref": "Ley 21.325 Art 134 No 5",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 41,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Art 9",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     },
+     {
+      "ref": "Ley 20.430 Arts 3, 6",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 43,
+    "sources": [
+     {
+      "ref": "CPP Arts 108, 109, 111",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595&idVersion=2023-12-31",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts 108, 109, 111 found."
+     },
+     {
+      "ref": "Ley 21.325 Art 71",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": null
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 45,
+    "sources": [
+     {
+      "ref": "Ley 21.325 Arts 71, 13, 77, 131",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2023-09-22",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "All four articles found with matching wording."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "name": "chile-dossier-ink-quotes-political",
+ "key": "political",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  91,
+  93
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:02.894Z",
+  "pages": [
+   {
+    "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+    "find": "avecindados | cartas de nacionalización",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+    "find": "avecindamiento | Artículo 174",
+    "ok": true
+   },
+   {
+    "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+    "find": "2,8 | 3,4 | 66.710 | 315.537",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.057467199999999996,
+  "error": null,
+  "limit": false,
+  "turns": 6,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 10165,
+   "cache_read_input_tokens": 17167,
+   "output_tokens": 1495,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 10165,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 538,
+     "cache_read_input_tokens": 10675,
+     "cache_creation_input_tokens": 601,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 601
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.31
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 91,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 14 text matches."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 174 matches."
+     },
+     {
+      "ref": "E1",
+      "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "Figures 2.8%, 3.4%, 66,710, 315,537 present. It is used only for practice, not as a law."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 93,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 14 para 2 and Art. 13 match."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

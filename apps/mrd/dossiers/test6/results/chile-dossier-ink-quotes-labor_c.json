@@ -1,0 +1,140 @@
+{
+ "name": "chile-dossier-ink-quotes-labor_c",
+ "key": "labor_c",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  109,
+  111
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:07:40.634Z",
+  "pages": [
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "Artículo 14 | Artículo 16 | igualdad de condiciones que los nacionales | veinticuatro meses | mismos derechos en materia laboral",
+    "ok": true
+   },
+   {
+    "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+    "find": "exactamente los mismos derechos | NIC | RUT",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+    "find": "Establécese un seguro obligatorio | Artículo 2",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.0737833,
+  "error": null,
+  "limit": false,
+  "turns": 5,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 14658,
+   "cache_read_input_tokens": 8748,
+   "output_tokens": 1414,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 14658,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 904,
+     "cache_read_input_tokens": 7637,
+     "cache_creation_input_tokens": 8132,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 8132
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.32
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 109,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 16 inc.1 and 2 quotes found verbatim; 24 months, humanitarian waiver and children exemption also present. Text generated 02-Aug-2021 version."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 16 second paragraph found verbatim."
+     },
+     {
+      "ref": "E1",
+      "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+      "opened": true,
+      "page_is": "official_summary",
+      "quote_found": "yes",
+      "note": "Redirected to AFC 'Qué es el Seguro de Cesantía' page; foreign workers section and NIC/RUT text present."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 111,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 14 quote found verbatim."
+     },
+     {
+      "ref": "L2/E1",
+      "url": "https://www.afc.cl/afiliados/es-trabajador/es-extranjero/tengo-derecho-al-seguro-de-cesantia/",
+      "opened": true,
+      "page_is": "official_summary",
+      "quote_found": "yes",
+      "note": "Redirected to AFC page; quote 'exactamente los mismos derechos al Seguro que cualquier trabajador nacional' found."
+     },
+     {
+      "ref": "L3",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 1 and Art. 2 (automatic incorporation) found; this is the latest version (2026), not the 2023 one."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}

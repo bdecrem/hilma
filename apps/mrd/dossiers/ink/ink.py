@@ -811,6 +811,8 @@ def _reads(slug, key, prefix="code"):
     """What Inkmini was shown for each page it read in that job: url -> the tool results, in order."""
     f = os.path.join(INK, f"{prefix}-{slug}-{key}.transcript.json")
     by_id, out = {}, {}
+    if not os.path.exists(f):          # the transcript lives on the machine that ran Inkmini (Argentina's, Dec 3): no pages shown
+        return out
     for m in json.load(open(f, encoding="utf-8")):
         for tc in m.get("tool_calls") or []:
             fx = tc.get("function") or {}

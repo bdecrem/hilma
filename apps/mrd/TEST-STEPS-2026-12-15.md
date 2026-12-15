@@ -1,6 +1,8 @@
 # MRD test: 36 runs
 
-December 15, 2026. **Status: on hold. Nothing has been started.**
+December 15, 2026. **Status: running since 1:05pm, until the plan's 5-hour limit resets at 3:50pm.** Each line below fills
+in as its checks finish: groups of questions done (of 18), answers the same as the key, answers that go to people, cost at API
+prices (research + checks).
 
 6 versions × 3 jobs × 2 countries = 36 runs.
 
@@ -77,3 +79,18 @@ December 15, 2026. **Status: on hold. Nothing has been started.**
 
 - [ ] Grade all 36 and put them side by side: quality, cost, time.
 - [ ] Pick the version for the full project.
+
+## How it is run
+
+- **The research is reused.** Every "with Inkling" version starts from Opus deciding on Inkling's research; every "Claude only"
+  version from Opus alone (Dec 3 to 8, and Nov 20 for updates and backchecks). New research today: Argentina's dossier, both
+  ways. Its Inkling version is weaker than Chile's: Inkling's reading transcripts for Argentina are not on this Mac, so Opus saw
+  the legal quotes but not the practice pages.
+- **One set of checks serves all three plans.** Quotes: Sonnet 5.5 low. Reader A and reader B: Opus 5.5 high, each on its own.
+  Redo: Fable 5.2 high. Cheap counts only the quote check and reader A on the answers that change (dossier: low-confidence ones),
+  no redo. Medium adds reader A on everything and the redo. Expensive adds reader B. Costs are counted that way.
+- **Today's shortcut:** in Expensive, an answer only reader B disputes goes to people instead of a redo (the redo runs at the
+  same time as reader B to save time). No lawyer is available, so "to a lawyer" is a count.
+- **The keys:** dossier against Cornell's 2023 answers; update and backcheck against Opus alone's earlier run, which makes
+  the "Claude only" versions partly graded against themselves.
+- Files: `dossiers/test6/` (`test6.py` builds the checks and grades, `results/` one file per check, `go.sh` the run).

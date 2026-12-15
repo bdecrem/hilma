@@ -1,0 +1,188 @@
+{
+ "name": "chile-dossier-ink-quotes-due_process",
+ "key": "due_process",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  35,
+  37,
+  39,
+  41,
+  43,
+  45
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-15T21:06:08.353Z",
+  "pages": [
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "Artículo 13 | Artículo 21 | Artículo 9 | Artículo 71 | arbitrar los medios | no es constitutiva de delito | quáter",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/docs/download/628",
+    "find": "Artículo 291 | intérpretes | Artículo 108 | Artículo 109 | Artículo 111 | Artículo 325",
+    "ok": true
+   },
+   {
+    "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+    "find": "migrantes | discriminatoria",
+    "ok": true
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.1252261,
+  "error": null,
+  "limit": false,
+  "turns": 5,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 25796,
+   "cache_read_input_tokens": 14394,
+   "output_tokens": 2046,
+   "output_tokens_details": {
+    "thinking_tokens": 185
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 25796,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1550,
+     "cache_read_input_tokens": 13283,
+     "cache_creation_input_tokens": 13624,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 13624
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.3
+ },
+ "output": {
+  "checks": [
+   {
+    "question_id": 35,
+    "sources": [
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Arts 13 and 21 found with the quoted wording. The PDF is the 2021 version."
+     },
+     {
+      "ref": "E1",
+      "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+      "opened": true,
+      "page_is": "secondary_account",
+      "quote_found": "yes",
+      "note": "Says Carabineros used detention powers in a discriminatory way, particularly against migrants. It is practice evidence, not a legal source."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 37,
+    "sources": [
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 21 has 'deberá arbitrar los medios necesarios para otorgar asesoramiento y defensa jurídica...'. The answer does not rely on art. 141."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 39,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.pjud.cl/docs/download/628",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 291 has both quoted sentences, and art. 325 mentions interpreters. The PDF is the 2009 version."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 41,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 9 'No criminalización. La migración irregular no es constitutiva de delito.' (the earlier 'not found' was a line-break artifact)."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 43,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.pjud.cl/docs/download/628",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 111 (querella by the victim) and the art. 109 rights list (querella, civil actions, being heard, challenging dismissal) were seen. Art. 108 was only seen as a cross-reference."
+     },
+     {
+      "ref": "L2",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 13 opens with 'El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos'. The passage on women victims was cut off in the excerpt."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   },
+   {
+    "question_id": 45,
+    "sources": [
+     {
+      "ref": "L1",
+      "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+      "opened": true,
+      "page_is": "the_text_itself",
+      "quote_found": "yes",
+      "note": "Art. 71 matches (12 months temporary residence, no repatriation). Art. 7 on regularising trafficking victims was seen. The art. 13 visa wording was not seen in the excerpt."
+     }
+    ],
+    "verdict": "pass",
+    "failures": []
+   }
+  ]
+ }
+}
