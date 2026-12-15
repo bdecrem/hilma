@@ -139,7 +139,9 @@ page and its spreadsheet are files in `~/fda-study/reports/2026/` on the mini, s
 - **Until 2026-12-15 the library held FDA's reviews for one drug a year from 2021 on.** FDA's Drug Approval Package
   page changed format about then (it builds its links in the browser) and `documents.py` read the link templates as
   file names, got 404s and recorded the reviews as not on FDA's site. Fixed, the wrong marks removed, and the
-  reviews for 2021-2024 and 2026 loaded.
+  reviews for 2021-2024 and 2026 loaded: the library went from 1,774 documents to 2,782 (202,643 pages), with
+  reviews for every matched drug of 2016-2024 but four (Xenleta, Rozlytrek and Vyndaqel of 2019, Ojemda of 2024)
+  and for 49 of the 58 of 2026.
 - **FDA's list of designations ends in 2022**, so orphan / accelerated approval / breakthrough / fast track are
   empty for 2023 and 2024 approvals; priority review (from openFDA) covers every year.
 - **Advisory committees**: 45 of 419 drugs went to one; 39 Favor, 5 Opposed (Exondys 51, Xpovio, Olinvyk,
