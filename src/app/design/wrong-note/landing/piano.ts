@@ -10,6 +10,30 @@ const SAMPLES = [
 const OFF_CENTS = -35 // how far the E flat is out
 
 let files: Promise<ArrayBuffer>[] | null = null
+let silence: HTMLAudioElement | null = null
+
+/**
+ * Most iPhones sit on silent, and Safari mutes Web Audio when they do. Telling it this is playback (Safari 16.4 and
+ * later) makes the piano sound anyway, as a music player would. Older iPhones and iPads get the same switch from a
+ * looping silent audio element started in the tap; it pauses while the page is hidden so nothing lingers in
+ * Now Playing. Other browsers have no such switch and ignore both.
+ */
+function playThroughSilentSwitch() {
+  const nav = navigator as Navigator & { audioSession?: { type: string } }
+  if (nav.audioSession) {
+    if (nav.audioSession.type !== 'playback') nav.audioSession.type = 'playback'
+    return
+  }
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)
+  if (!ios) return
+  if (!silence) {
+    silence = new Audio('/design/wrong-note/silence.mp3')
+    silence.loop = true
+    silence.setAttribute('playsinline', '')
+    document.addEventListener('visibilitychange', () => { if (document.hidden) silence?.pause() })
+  }
+  if (silence.paused) silence.play().catch(() => {})
+}
 let audio: { ctx: AudioContext; buffers: Promise<AudioBuffer>[] } | null = null
 
 /** Fetch the samples ahead of the first tap, so it is not silent. */
@@ -19,6 +43,7 @@ export function preload() {
 
 /** Call from inside a tap: the browser only lets sound start from one. */
 export function play(midi: number) {
+  playThroughSilentSwitch()
   if (!audio) {
     preload()
     const ctx = new AudioContext()
