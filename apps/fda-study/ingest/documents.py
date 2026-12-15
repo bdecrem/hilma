@@ -34,6 +34,7 @@ KINDS = {
     'chemr': ('product quality review', False), 'pharmr': ('non-clinical review', False),
     'namer': ('proprietary name review', False), 'oelist': ('officer and employee list', False),
     'admincorres': ('administrative correspondence', False), 'rems': ('REMS', False), 'remsr': ('REMS review', False),
+    'rems1': ('REMS program', False),
 }
 words = lambda t: len(re.findall(r'[A-Za-z]{3,}', t))
 tidy = lambda t: re.sub(r'\n{3,}', '\n\n', re.sub(r'[ \t]+$', '', t, flags=re.M)).strip()
@@ -68,6 +69,19 @@ def pdf_pages(pdf):
 
 def package_files(html, base):
     """The PDFs a review package's contents page lists: [(url, kind key)]."""
+    here = base.rsplit('/', 1)[0] + '/'
+    name = re.search(r'var pdfBaseName\s*=\s*"([^"]+)"', html)
+    if name:
+        # the page FDA has used since about 2021 builds its links in the browser: one file name stem, a table of
+        # which files exist (pdfFiles = { approv: 1, clinPharmR: 0, ... }) and a link template for each
+        folder = re.search(r'var pdfBaseUrl\s*=\s*"([^"]*)"', html)
+        table = re.search(r'pdfFiles\s*=\s*\{(.*?)\}', html, flags=re.S)
+        there = {k.lower() for k, v in re.findall(r'(\w+)\s*:\s*(\d)', table.group(1) if table else '') if v == '1'}
+        stem = ((folder.group(1) if folder else '') or here) + name.group(1)
+        if not stem.startswith('http'):
+            stem = here + stem.lstrip('./')
+        return [(f'{stem}{suffix}.pdf'.replace('http://', 'https://'), suffix.lower())
+                for suffix in dict.fromkeys(re.findall(r"pdfBaseName \+ '(\w+)\.pdf", html)) if suffix.lower() in there]
     names = set(re.findall(r'["\'>]([^"\'<>\s]+\.pdf)', html, flags=re.I))
     out = []
     for n in sorted(names):
