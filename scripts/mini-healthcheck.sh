@@ -87,6 +87,15 @@ run_checks() {
   else
     note fail "feynd.cc" "unexpected status $PRODCODE"
   fi
+
+  # 5. the nightly backups on the Studio's drive: each folder has a copy from the last two days
+  #    (2026-12-15: two of them had waited two weeks for a click on the Studio's screen, unnoticed)
+  local FRESH b
+  FRESH=$(ssh -o ConnectTimeout=10 -o BatchMode=yes ola@100.100.60.59 'cd /Volumes/OlaBackup1 && for b in ola-backups casbs-agents-backups project-backups/gami project-backups/hannelore project-backups/fda-study project-backups/mrd; do [ -n "$(find $b -name "*.tar.age" -mtime -2 2>/dev/null | head -1)" ] && echo "$b"; done' 2>/dev/null)
+  for b in ola-backups casbs-agents-backups project-backups/gami project-backups/hannelore project-backups/fda-study project-backups/mrd; do
+    if echo "$FRESH" | grep -qx "$b"; then note pass "backup $b" "copied in the last two days"
+    else note fail "backup $b" "no copy in the last two days"; fi
+  done
 }
 
 send_imessage() { # $1 = text
@@ -130,7 +139,7 @@ FIX_PROMPT="The weekly Mac-mini health check (scripts/mini-healthcheck.sh) found
 
 $FIRST_REPORT
 
-Diagnose and FIX each failed item. Context: the mini is admin@192.168.7.50 (ssh key auth works). Its services are launchd agents (sh.f2.youtube-proxy on port 3000, sh.f2.bridge, sh.tunn3l.f2-mini exposing f2-mini.tunn3l.sh); restart with launchctl kickstart -k gui/501/<label>. BlueBubbles is a login app on port 1234. The proxy secret lives in the mini's ~/Documents/code/hilma/.env.local. Deploy path for mini code: ssh in and run bash ~/hilma-deploy/apps/macplus/backend/update.sh — never rsync or hand-start. Do not reboot the mini. When done, summarize in 3 lines or fewer what you fixed and what (if anything) you could not fix."
+Diagnose and FIX each failed item. Context: the mini is admin@192.168.7.50 (ssh key auth works). Its services are launchd agents (sh.f2.youtube-proxy on port 3000, sh.f2.bridge, sh.tunn3l.f2-mini exposing f2-mini.tunn3l.sh); restart with launchctl kickstart -k gui/501/<label>. BlueBubbles is a login app on port 1234. The proxy secret lives in the mini's ~/Documents/code/hilma/.env.local. Deploy path for mini code: ssh in and run bash ~/hilma-deploy/apps/macplus/backend/update.sh — never rsync or hand-start. Backups: scripts/backup/projects.sh (log ~/Library/Logs/project-backups.log) for project-backups; launchd cx.ola.backup and cx.casbs-agents.backup on the Studio (ola@100.100.60.59) for the other two. A backup job there that has run for hours is waiting for someone to click Allow on the Studio screen: you cannot fix that, say so. Never delete a copy. Do not reboot the mini. When done, summarize in 3 lines or fewer what you fixed and what (if anything) you could not fix."
 
 FIX_LOG=$(cd "$REPO" && /opt/homebrew/bin/timeout 1500 "$CLAUDE_BIN" -p "$FIX_PROMPT" \
   --dangerously-skip-permissions 2>&1 | tail -c 1500)
