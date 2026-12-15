@@ -7,6 +7,8 @@ h1 { font-size: 48px; letter-spacing: -0.04em; line-height: 1; }
 header p { color: #6e6e6e; margin-top: 12px; }
 section { max-width: 1360px; margin: 0 auto; padding: 56px 48px; border-top: 1px solid #e8e8e8; }
 h2 { font-size: 32px; letter-spacing: -0.03em; }
+h3 { font-size: 22px; letter-spacing: -0.02em; margin-top: 48px; }
+.pick .line a { margin-left: 12px; }
 .line { color: #6e6e6e; margin-top: 4px; }
 .screens { display: flex; gap: 16px; margin-top: 12px; }
 .row { display: flex; gap: 32px; margin-top: 32px; align-items: flex-start; flex-wrap: wrap; }
