@@ -65,7 +65,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .files span { font-size: 13px; color: var(--soft); border: 1px solid var(--rule); padding: 3px 10px; border-radius: 6px; }
 .compose { padding: 16px 32px 24px; }
 .compose form { max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 4px; background: var(--raise); border-radius: 12px; padding: 6px; }
-.compose textarea { flex: 1; background: none; border: 0; outline: none; resize: none; height: 40px; padding: 10px 8px; }
+.compose textarea { flex: 1; background: none; border: 0; outline: none; resize: none; overflow: hidden; height: 40px; padding: 10px 8px; }
 .compose .icon { width: 36px; height: 36px; display: grid; place-items: center; border: 0; background: none; border-radius: 8px; cursor: pointer; color: var(--soft); }
 .compose .go { background: var(--ink); color: var(--bg); }
 
