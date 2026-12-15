@@ -34,6 +34,10 @@ Q = C.Q
 CHUNKS = C.CODEBOOK["chunks"]
 RESULTS = os.path.join(HERE, "results")
 JOBS = ["dossier", "update", "backcheck"]
+# codebook.py's SHIFT (importing it rebuilds the codebook): the MRD's stored question ids from 73 on hold another question's text
+SHIFT = {73: 137, 75: 73, 77: 75, 79: 77, 81: 79, 83: 81, 85: 83, 87: 85, 89: 87, 91: 89, 93: 91, 95: 93,
+         97: 131, 99: 135, 101: 95, 103: 97, 105: 99, 107: 101, 109: 103, 113: 109, 115: 111, 117: 113,
+         119: 115, 121: 133, 123: 117, 125: 119, 127: 123, 129: 125, 131: 127}
 RESEARCH = ["ink", "claude"]
 CHECKS = {"quotes": ("claude-sonnet-5-5", "low"), "readerA": ("claude-opus-5-5", "high"), "readerB": ("claude-opus-5-5", "high"),
           "redo": ("claude-fable-5-2", "high")}
@@ -311,7 +315,9 @@ def cornell(country):
     out = {}
     for r in csv.DictReader(open(os.path.join(D, "..", "data", "answers.csv"), encoding="utf-8")):
         if r["country_iso"] == iso and r["year"] == "2023" and r["question_type"] == "Protection":
-            out[int(r["question_id"])] = H.to_option(int(r["question_id"]), r["answer_text_en"], r["subscore"]) if hasattr(H, "to_option") else r["answer_text_en"]
+            q = SHIFT.get(int(r["question_id"]), int(r["question_id"]))     # the MRD's stored ids are shifted from 73 on (codebook.py)
+            if str(q) in Q:
+                out[q] = H.to_option(q, r["answer_text_en"], float(r["subscore"]) if r["subscore"] else None)
     return out
 
 

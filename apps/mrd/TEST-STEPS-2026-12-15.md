@@ -48,10 +48,10 @@ Checks run so far: 71 sessions, $40.62 at API prices.
 ## Country 1: Chile
 
 ### Dossier
-- [ ] 1 Cheap, with Inkling
-- [ ] 2 Cheap, Claude only
-- [ ] 3 Medium, with Inkling
-- [ ] 4 Medium, Claude only
+- [x] 1 Cheap, with Inkling · 18 of 18 groups · same as Cornell: 50 of 64 · to people: 15 · $15 (checks $10)
+- [x] 2 Cheap, Claude only · 18 of 18 groups · same as Cornell: 50 of 64 · to people: 4 · $22 (checks $4)
+- [~] 3 Medium, with Inkling · 11 of 18 groups · same as Cornell: 33 of 37 · to people: 0 · $17 (checks $12)
+- [~] 4 Medium, Claude only · 15 of 18 groups · same as Cornell: 43 of 53 · to people: 0 · $34 (checks $16)
 - [ ] 5 Expensive, with Inkling
 - [ ] 6 Expensive, Claude only
 
