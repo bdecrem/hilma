@@ -1,6 +1,6 @@
 // Hannelore (named Sorge until 2026-12-08): the web app. Hash routes: #/ a new conversation, #/list the conversations (a view of its own on a phone),
 // #/c/<id> a conversation, #/library[/<chapter>[/<repository>[/offline]]], #/sources[/<chapter>], #/leads[/<chapter>],
-// #/d/<id>[/<page>] one document in the reader. The Library, Sources and Leads show one chapter of the book at a time.
+// #/how how it works, #/d/<id>[/<page>] one document in the reader. The Library, Sources and Leads show one chapter of the book at a time.
 const BASE = document.documentElement.dataset.base   // filled in by the server from lib/config.mjs
 const app = document.getElementById('app')
 const state = { me: null, approver: false, view: null, stats: null, chapters: null }
@@ -131,6 +131,7 @@ function route() {
   if ((m = h.match(/^\/library(?:\/([\w.-]+))?(?:\/([\w.-]+))?(\/offline)?$/))) return renderLibrary(m[1] || '', m[2] || '', !!m[3])
   if ((m = h.match(/^\/sources(?:\/([\w.-]+))?$/))) return renderSources(m[1] || '')
   if ((m = h.match(/^\/leads(?:\/([\w.-]+))?$/))) return renderLeads(m[1] || '')
+  if (h === '/how') return renderHow()
   if ((m = h.match(/^\/d\/([\w.-]+)(?:\/(\d+))?$/))) return renderReader(m[1], m[2] ? +m[2] : null)
   return renderMain(null)
 }
@@ -175,7 +176,7 @@ async function renderMain(id, list = false) {
     steps: new Map(), jobs: new Map(), jobTimer: null, teardown() { this.alive = false; clearTimeout(this.streamTimer); clearTimeout(this.jobTimer) } }
   state.view = view
   app.innerHTML = top(list ? 'chats' : '') + `<div class="chat${list ? ' list' : ''}">
-    <aside class="side"><a class="new" href="#/new">New conversation</a><ul id="side-list"></ul><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
+    <aside class="side"><a class="new" href="#/new">New conversation</a><ul id="side-list"></ul><a class="how" href="#/how">How it works</a><a class="namesake" href="${BASE}/static/hannelore.html">Hannelore Kohl</a><button type="button" class="link out" data-act="logout">Sign out</button></aside>
     <div class="convo"><div class="thread" id="thread"><div id="turns"></div><p class="working" hidden>Working on an answer…</p></div>
     <div class="composer"><form><textarea rows="1" placeholder="${id ? 'Ask a follow-up' : 'Ask about the sources'}" aria-label="Your question"></textarea><button class="btn" type="submit">Ask</button></form><p class="err" role="alert"></p></div></div></div>`
   loadSide(id)
@@ -509,6 +510,14 @@ async function renderSources(chapterId = '') {
     e.preventDefault()
     $('.page').scrollTop = $(`#src-${a.dataset.go}`).offsetTop - 24
   })
+}
+
+// ---------- how it works: public/how-it-works.md, its counts filled in by the server ----------
+async function renderHow() {
+  document.title = 'How it works · Hannelore'
+  app.innerHTML = top('') + '<main class="page how-page"><div class="md"></div></main>'
+  try { $('.how-page .md').innerHTML = md((await api('/api/how')).text) }
+  catch (e) { $('.how-page .md').innerHTML = `<p class="note-err">${esc(e.message)}</p>` }
 }
 
 // ---------- leads: sources and documents that are not in the library yet, per chapter ----------

@@ -136,7 +136,7 @@ const ops = {
     const repositories = db.prepare(`SELECT r.id, r.chapter_id, r.name, r.holder, r.access,
       (SELECT count(*) FROM documents d WHERE d.repository_id = r.id) AS documents FROM repositories r ORDER BY r.rowid`).all()
     const totals = db.prepare(`SELECT count(*) AS documents, min(doc_date) AS first, max(doc_date) AS last,
-      (SELECT count(*) FROM pages) AS pages FROM documents`).get()
+      (SELECT count(*) FROM pages) AS pages, (SELECT count(*) FROM summaries) AS summaries FROM documents`).get()
     const types = db.prepare(`SELECT doc_type AS value, count(*) AS n FROM documents GROUP BY doc_type ORDER BY n DESC`).all()
     const withText = db.prepare('SELECT count(DISTINCT document_id) AS n FROM pages').get().n
     const offline = db.prepare(`SELECT id, chapter_id, place, collection, location_in_collection, description, status FROM offline_materials ORDER BY rowid`).all()

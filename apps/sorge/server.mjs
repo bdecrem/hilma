@@ -106,6 +106,15 @@ route('POST', '/api/login', async (req, res) => {
 route('POST', '/api/logout', (req, res) => send(res, 200, { ok: true }, { 'Set-Cookie': `${COOKIE}=; Path=${BASE}; Max-Age=0` }), true)
 route('GET', '/api/me', (req, res) => { const who = whoIs(req); send(res, who ? 200 : 401, who ? { name: who, approver: who === APPROVER } : { error: 'signed out' }) }, true)
 
+// the page "How it works": its text is public/how-it-works.md, the counts are the library's of the moment
+route('GET', '/api/how', async (req, res) => {
+  const s = await libraryStats(), n = x => Number(x).toLocaleString('en-US')
+  const per = s.chapters.filter(c => c.documents).map(c => `${n(c.documents)} on ${c.title}`)
+  const fill = { documents: n(s.totals.documents), pages: n(s.totals.pages), summaries: n(s.totals.summaries),
+    chapters: per.length > 1 ? `${per.slice(0, -1).join(', ')} and ${per.at(-1)}` : per.join('') }
+  const text = await fsp.readFile(path.join(PUBLIC, 'how-it-works.md'), 'utf8')
+  send(res, 200, { text: text.replace(/\{\{(\w+)\}\}/g, (m, k) => fill[k] ?? m) })
+})
 route('GET', '/api/stats', async (req, res) => send(res, 200, await libraryStats()))
 const chapterParam = url => {
   const c = url.searchParams.get('chapter')
