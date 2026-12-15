@@ -136,6 +136,10 @@ page and its spreadsheet are files in `~/fda-study/reports/2026/` on the mini, s
 - **410 of 419 drugs matched to an FDA application.** Not matched: Epidioloex (spelled Epidiolex at FDA), the two
   gallium imaging agents (no brand name), Blenrep (withdrawn, re-approved 2025 under a new application), Amondys
   46 and 47, Pepaxto (withdrawn), Krazati (sheet date 2022-01-12, FDA 2022-12-12), Nemluvio (no date in the sheet).
+- **Until 2026-12-15 the library held FDA's reviews for one drug a year from 2021 on.** FDA's Drug Approval Package
+  page changed format about then (it builds its links in the browser) and `documents.py` read the link templates as
+  file names, got 404s and recorded the reviews as not on FDA's site. Fixed, the wrong marks removed, and the
+  reviews for 2021-2024 and 2026 loaded.
 - **FDA's list of designations ends in 2022**, so orphan / accelerated approval / breakthrough / fast track are
   empty for 2023 and 2024 approvals; priority review (from openFDA) covers every year.
 - **Advisory committees**: 45 of 419 drugs went to one; 39 Favor, 5 Opposed (Exondys 51, Xpovio, Olinvyk,

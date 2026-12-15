@@ -83,6 +83,8 @@ def package_files(html, base):
         return [(f'{stem}{suffix}.pdf'.replace('http://', 'https://'), suffix.lower())
                 for suffix in dict.fromkeys(re.findall(r"pdfBaseName \+ '(\w+)\.pdf", html)) if suffix.lower() in there]
     names = set(re.findall(r'["\'>]([^"\'<>\s]+\.pdf)', html, flags=re.I))
+    if 'pdfFiles' in html:   # a page that names its files in a table also carries bare link templates (SumR.pdf): not files
+        names = {n for n in names if not re.fullmatch(r'[A-Za-z]+\d?\.pdf', n)}
     out = []
     for n in sorted(names):
         file = n.split('/')[-1]
