@@ -39,5 +39,9 @@ if lim:
     sys.exit(0)
 print(json.dumps({"hookSpecificOutput": {
     "hookEventName": "PreToolUse",
-    "additionalContext": "Plan usage before this agent starts: " + data.get("line", ""),
+    "additionalContext": "Plan usage before this agent starts: " + data.get("line", "")
+        # Dec 14, 2026 (Bart: "the plan section should be named Docs and be just a set of links"): a brief had
+        # turned "a place to link the plan's versions" into a milestone tracker with its own file and rule.
+        + "\nThe brief just sent: hold it against Bart's own words. Anything in it he did not name (a feature, a file, "
+          "a rule, a state to keep up to date) is your addition: take it out with a follow-up message now, or it gets built.",
 }}))
