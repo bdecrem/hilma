@@ -24,8 +24,9 @@
   --paper: #f5f2ec; --paper-ink: #1d1b18; --paper-rule: #e3ded4; --paper-soft: #7a756c;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { -webkit-text-size-adjust: 100%; background: #1b1c1e; }
-[data-theme="light"] { background: #f4f4f2; }
+html { -webkit-text-size-adjust: 100%; background: #1b1c1e; color-scheme: dark; }
+.scroll { scrollbar-color: var(--rule) transparent; }
+[data-theme="light"] { background: #f4f4f2; color-scheme: light; }
 [data-theme="house"] { background: #151618; }
 body { font-family: "Instrument Sans", system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--ink); background: var(--body); background-attachment: fixed; min-height: 100dvh; }
 a { color: inherit; text-decoration: none; }
