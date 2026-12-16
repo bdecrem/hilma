@@ -1,0 +1,138 @@
+{
+ "name": "code-chile-education",
+ "output": {
+  "q125": {
+   "question_id": 125,
+   "answer": "Yes (including irregular migrants)",
+   "citation": "National law in Chile guarantees free primary education to migrant children, including those in an irregular migratory situation. The Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325), article 17, provides that \"the State shall guarantee access to preschool, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals\", and adds that \"this right may not be denied or restricted on account of their irregular migratory status or that of either parent, or of the person having care of the child or adolescent\". The same article exempts pupils from the residence requirement of article 16 when applying for State-funded scholarships or grants for basic and secondary education, and requires educational establishments receiving State contributions to make information on these rights available to those interested. The Ley General de Educación (General Education Act, Ley N° 20.370), article 4, states that \"education is a right of all persons\" and that \"basic and secondary education are compulsory, the State being obliged to finance a free system intended to ensure access to them for the whole population\". The guarantee therefore reaches all migrant children regardless of their own or their parents' status; free provision operates through the State-financed school system and no proof of regular status may be demanded for enrolment. Coverage rests on the child being a foreign minor \"established in Chile\".",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 17, inciso primero, primera oración",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "The State shall guarantee access to preschool, basic and secondary education to foreign minors established in Chile, under the same conditions as nationals.",
+     "quote_original": "El Estado garantizará el acceso a la enseñanza preescolar, básica y media a los extranjeros menores de edad establecidos en Chile, en las mismas condiciones que los nacionales."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 17, inciso primero, segunda oración",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "This right may not be denied or restricted on account of their irregular migratory status or that of either parent, or of the person having care of the child or adolescent.",
+     "quote_original": "Tal derecho no podrá denegarse ni limitarse a causa de su condición migratoria irregular o la de cualquiera de los padres, o la de quien tenga el cuidado del niño, niña o adolescente."
+    },
+    {
+     "instrument": "Ley General de Educación (Ley N° 20.370) (General Education Act)",
+     "article": "Art. 4, inciso tercero",
+     "url": "https://iura.cl/20370/4",
+     "quote": "Basic and secondary education are compulsory, the State being obliged to finance a free system intended to ensure access to them for the whole population.",
+     "quote_original": "La educación básica y la educación media son obligatorias, debiendo el Estado financiar un sistema gratuito destinado a asegurar el acceso a ellas de toda la población"
+    }
+   ],
+   "international": "Chile ratified the Convention on the Rights of the Child (1990) and the ICESCR (1972), which require free and compulsory primary education and equal access for all children; under article 5 of the Constitution ratified human-rights treaties are directly applicable and prevail over ordinary statutes. Article 30 of the Migrant Workers Convention (1990, ratified 2005 by Decreto 84) likewise guarantees migrant children equal access to education vis-à-vis nationals.",
+   "implementation": "Usually",
+   "evidence": "Practice evidence indicates the guarantee is generally honoured, with continuity gaps. Mineduc enrolment data and its Política de Estudiantes Extranjeros 2023–2026 (2024) record large numbers of foreign-born pupils matriculated in basic and secondary schools and instruct establishments to enrol children irrespective of their parents' migratory status; UNICEF Chile's 2022 nota técnica and the Defensoría de la Niñez's 2022 cartilla on migrant children describe free access as operating in practice, while noting supervision gaps for children in irregular situations. A 2023 Fundación Gesta / Universidad de Chile study reported in Radio Universidad de Chile documents school discontinuity and dropout among migrant students despite the right of access. All four sources were second-hand for this coding (policy documents and reports not directly opened) and do not allow verification of individual enrolments of irregular-status children.",
+   "evidence_sources": [
+    {
+     "title": "Política de Estudiantes Extranjeros 2023–2026 (Ministerio de Educación)",
+     "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2024/01/23.01.23-Documento-Poli%CC%81tica-Estudiantes-extranjeros-digital.pdf",
+     "year": 2024
+    },
+    {
+     "title": "Nota Técnica: Inclusión educativa de estudiantes refugiados y migrantes (UNICEF Chile)",
+     "url": "https://www.unicef.org/chile/media/13401/file/Nota%20Tecnica%20Refugiados%20y%20Migrantes.pdf.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Cartilla Derechos NNA Migrantes (Defensoría de la Niñez)",
+     "url": "https://www.defensorianinez.cl/wp-content/uploads/2022/07/Cartilla-Derechos-NNA-Migrantes-versi%C3%B3n-legibilidad.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Realidad crítica del sistema educativo: estudio de Fundación Gesta (Radio Universidad de Chile)",
+     "url": "https://radio.uchile.cl/2023/12/18/realidad-critica-del-sistema-educativo-estudio-revela-brechas-de-genero-y-discontinuidad-escolar-en-estudiantes-migrantes/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The LeyChile excerpt supplied is the consolidated page text generated 2 August 2021 (original text of Ley 21.325); the version history was not compared with the text in force on 31 December 2023, so a reviewer should confirm that article 17 was not altered by later amendments to the migration law. 'Establecidos en Chile' is read, consistently with the following sentence's express reference to irregular status, as covering all foreign minors in the country. The full English translation of the non-denial sentence is a shortened rendering within the 300-character limit; the Spanish quote is complete as to that sentence."
+  },
+  "q127": {
+   "question_id": 127,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile opens adult education to migrants generally, but free-of-charge access to tertiary and vocational study is conditioned on residence status. The Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325), article 17, provides that \"foreigners may access higher education institutions on equal terms with nationals\" and that they \"may also apply for university gratuity, pursuant to letter a) of article 103 of Law No. 21.091 on Higher Education, and complying with the other legal requirements\". The Ley de Educación Superior (Higher Education Law, Ley N° 21.091), article 103(a), restricts gratuity to students who are \"Chilean, a foreigner with permanent residence, or a foreigner with residence and, in the latter case, who has completed secondary education in Chile\". Adult basic and secondary education falls under the Ley General de Educación (General Education Act, Ley N° 20.370), article 4, under which the State must finance \"a free system destined to ensure access to [basic and secondary education] for the whole population\", a guarantee not limited to minors or to regular status. Irregular and non-resident migrants may therefore enrol in public adult basic/secondary programmes and, in principle, in higher-education institutions, but they cannot obtain gratuity or the State subsidies attached to it; commensurate free access exists only for permanent residents and for resident foreigners who completed secondary school in Chile.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 17, inciso segundo, primera oración",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "Foreigners may access higher education institutions on equal terms with nationals.",
+     "quote_original": "Los extranjeros podrán acceder a las instituciones de educación superior en igualdad de condiciones que los nacionales."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 17, inciso segundo, segunda oración",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "quote": "They may also apply for university gratuity, pursuant to letter a) of article 103 of Law No. 21.091 on Higher Education, and complying with the other legal requirements.",
+     "quote_original": "Asimismo, podrán optar a la gratuidad universitaria, conforme a lo dispuesto en la letra a) del artículo 103 de la ley Nº 21.091, sobre Educación Superior, y cumpliendo los demás requisitos legales."
+    },
+    {
+     "instrument": "Ley de Educación Superior (Ley N° 21.091) (Higher Education Law)",
+     "article": "Art. 103, letra a)",
+     "url": "https://iura.cl/21091/103",
+     "quote": "Be Chilean, a foreigner with permanent residence, or a foreigner with residence and, in the latter case, who has completed secondary education in Chile.",
+     "quote_original": "Ser chileno, extranjero con permanencia definitiva, o extranjero con residencia, y respecto a éste último caso, que haya cursado la enseñanza media completa en Chile."
+    },
+    {
+     "instrument": "Ley General de Educación (Ley N° 20.370) (General Education Act)",
+     "article": "Art. 4, inciso tercero",
+     "url": "https://iura.cl/20370/4",
+     "quote": "Basic and secondary education are compulsory, the State being obliged to finance a free system intended to ensure access to them for the whole population.",
+     "quote_original": "La educación básica y la educación media son obligatorias, debiendo el Estado financiar un sistema gratuito destinado a asegurar el acceso a ellas de toda la población"
+    }
+   ],
+   "international": "ICESCR article 13(2)(c) (higher education equally accessible on the basis of capacity) and article 43(1)(a) of the Migrant Workers Convention (1990, ratified 2005 by Decreto 84: equal treatment with nationals in access to educational institutions and services, subject to admission requirements) apply in Chile with force above statutes; neither instrument guarantees free tuition to non-residents, so the statutory residence condition for gratuity is not displaced.",
+   "implementation": "Usually",
+   "evidence": "Practice is broadly consistent with the law but the evidence is thin and largely concerns regular migrants. Mineduc's adult-education (EPJA) portal reports open enrolment of Chileans and foreigners without regard to migratory status (second-hand), and 2023 FUAS results published by the Subsecretaría de Educación Superior show 11,517 foreign students receiving State student benefits, mostly residence holders (second-hand). SERMIG's guidance on access to gratuity for foreign students confirms that applicants must hold permanent or temporary residence (with Chilean secondary schooling for temporary residents) and that pending applications may be considered, i.e. irregular or non-resident foreigners are excluded from the benefit. No source reported a general refusal to enrol adult migrants in public adult education or vocational training, but nothing before the coder documents access for irregular-status adults, so the rating relies on the regular-migrant and student-benefit evidence.",
+   "evidence_sources": [
+    {
+     "title": "Mineduc EPJA portal — Educación para Jóvenes y Adultos",
+     "url": "https://escolar.mineduc.cl/educacion-jovenes-adultos/",
+     "year": 2023
+    },
+    {
+     "title": "FUAS 2023: gratuidad alcanza el 78% de los beneficios estudiantiles (Subsecretaría de Educación Superior)",
+     "url": "https://educacionsuperior.mineduc.cl/2023/10/11/fuas-2023-gratuidad-alcanza-el-78-de-los-beneficios-estudiantiles-de-la-educacion-superior-superando-por-primera-vez-el-medio-millon/",
+     "year": 2023
+    },
+    {
+     "title": "Acceso a gratuidad para estudiantes de nacionalidad extranjera (Servicio Nacional de Migraciones)",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2024/06/Acceso-gratuidad-estudiantes-extranjeros.pdf",
+     "year": 2024
+    }
+   ],
+   "confidence": "low",
+   "notes": "The MRD option fits imperfectly: Ley 21.325 art. 17 grants access to higher-education institutions 'in equal conditions as nationals' with no express status condition, but the commensurate free access (gratuidad, per Ley 21.091 art. 103(a), and Mineduc student benefits) requires permanent or temporary residence (plus Chilean secondary schooling for temporary residents); hence the 'only for certain statuses' option. Ley 21.091 art. 103(a) was read from a derived site (iura.cl) rather than LeyChile; the LeyChile version in force on 31 Dec 2023 should be confirmed. The SERMIG gratuity guidance is dated 2024 and is used only as evidence of how the 2019 Decree 333 regime is administered, not as law. Practice sources were second-hand and silent on irregular-status adults, hence low confidence."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 10257,
+  "cached_tokens": 3456,
+  "out_tokens": 11743,
+  "cost_usd": 0.01373,
+  "error": null,
+  "seconds": 54
+ },
+ "passages": {
+  "125": [
+   true,
+   true
+  ],
+  "127": [
+   true,
+   true
+  ]
+ }
+}

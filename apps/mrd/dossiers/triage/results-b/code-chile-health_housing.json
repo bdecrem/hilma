@@ -1,0 +1,137 @@
+{
+ "name": "code-chile-health_housing",
+ "output": {
+  "q119": {
+   "question_id": 119,
+   "answer": "Yes, for all visa types (including irregular migrants)",
+   "citation": "National law in Chile protects this right in Article 15 of the Ley de Migración y Extranjería (Migration and Foreigners Law, Law 21.325), which provides that foreign nationals who are residents or in an irregular migratory situation, whether as holders of a permit or as dependants, \"shall have access to health in accordance with the requirements established by the health authority, on equal terms with nationals.\" The same article places all foreign nationals under the public-health measures of the Código Sanitario on the same footing as nationals. Article 16 extends social-security health benefits to foreign nationals on equal terms with nationals provided they meet the statutory requirements, imposing a 24-month residence period only on non-contributory monetary transfers, and expressly disapplying that period for children and adolescents in the care of an adult, who receive the same benefits from entry regardless of the adults' migratory status. Health care is organised through the public FONASA system and the Ley de Garantías Explícitas en Salud (Law 19.966). Because Article 15 expressly names migrants \"en condición migratoria irregular,\" the guarantee reaches every visa type and status, qualified only by the administrative requirements that the health authority may set. Treaty obligations under the ICESCR (art. 12) and the Migrant Workers Convention (art. 28), ratified by Chile and directly applicable with force above ordinary statute under Article 5 of the Constitution, reinforce the same standard.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 15",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreign nationals who are residents or in an irregular migratory situation, whether as holders or dependants, shall have access to health in accordance with the requirements established by the health authority, on equal terms with nationals.",
+     "quote_original": "Los extranjeros residentes o en condición migratoria irregular, ya sea en su calidad de titulares o dependientes, tendrán acceso a la salud conforme a los requisitos que la autoridad de salud establezca, en igualdad de condiciones que los nacionales."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 16 (and final paragraph)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreign nationals may access social security benefits on equal terms with nationals, provided they meet the requirements established by the laws governing those matters.",
+     "quote_original": "los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 16 final paragraph (children exception)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The restrictions established in this article do not apply to children and adolescents in the care of a parent, guardian or person responsible for their personal care, who shall have access to the same benefits from their entry into the country, on equal terms with nationals, whatever the migratory situation of the adults on whom they depend.",
+     "quote_original": "Las restricciones establecidas en este artículo no aplican respecto de los niños, niñas y adolescentes que se encuentren al cuidado de su padre, madre, guardador o persona encargada del cuidado personal del menor de 18 años, los que tendrán acceso a las mismas prestaciones, desde su ingreso al país, en igualdad de condiciones que los nacionales"
+    }
+   ],
+   "international": "ICESCR art. 12 (right to health) and ICRMW art. 28 (equal treatment in health care for migrant workers and their families), both ratified by Chile, apply directly with force above ordinary statutes under Article 5 of the Constitution; CRC art. 24 adds a child-specific guarantee.",
+   "implementation": "Usually",
+   "evidence": "Enrolment in the public system is broad: about 72% of the migrant population were FONASA users, but 16% of migrants had no health coverage at all against roughly 1.7% of Chileans (2022 data reported in the studies in PMC12465819 and the MDPI 2411-5118/6/3/47 baseline study). Emergency and maternal care is generally provided regardless of status, while routine and non-emergency care is under-used by irregular migrants, and qualitative studies document status-linked barriers, limited knowledge of entitlements and discriminatory treatment, sharpened during the 2022-2023 border-closure period (PMC10513483; PMC10515012). Children enrolled in FONASA Tramo A and covered by art. 16's express carve-out have closer to equal access. The evidence covers the adult migrant population generally and children; it does not break out access by visa class for regular migrants.",
+   "evidence_sources": [
+    {
+     "title": "Addressing health inequalities and barriers to access among adolescent migrants in Chile (PMC12465819)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465819",
+     "year": 2025
+    },
+    {
+     "title": "Access to health services for international migrants during the COVID-19 pandemic: a qualitative study (PMC10513483)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10513483",
+     "year": 2023
+    },
+    {
+     "title": "Border closure only increased precariousness: qualitative analysis (PMC10515012)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10515012",
+     "year": 2023
+    },
+    {
+     "title": "Pre-implementation evaluation of community-based surveillance for migrants' sexual health (16.4% uninsured migrants), MDPI",
+     "url": "https://www.mdpi.com/2411-5118/6/3/47/pdf",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Art. 15 conditions access on 'the requirements that the health authority establishes', which in practice is implemented through FONASA enrolment; Ley 19.966 (GES) guarantees are read against that enrolment. The practice figures are taken from the researcher's summary of studies the researcher did not open in this job, hence medium confidence. Implementation rated 'Usually' rather than 'Effectively Always' because of the 16% uninsured migrant rate and documented status-linked barriers to non-emergency care."
+  },
+  "q123": {
+   "question_id": 123,
+   "answer": "Yes, but only for certain visa types and migrant statuses (e.g., economic, family, humanitarian, temporary or regular migrants)",
+   "citation": "National law in Chile protects this right only for the most secure status. Article 18 of the Ley de Migración y Extranjería (Migration and Foreigners Law, Law 21.325) provides that \"foreign nationals who hold permanent residence shall enjoy the same rights in matters of own housing as nationals, subject to the other legal requirements.\" Temporary residents, applicants and irregular migrants are not covered. The Ministry of Housing (MINVU) subsidy rules implement that distinction: the D.S. 1 purchase subsidy (up to 1,100 UF) requires foreign applicants to hold a Chilean identity card for foreigners \"and in it their permanent residence must appear,\" verified against the Servicio Nacional de Migraciones; the 2023 rental subsidy (Subsidio de Arriendo Regular) requires a valid Chilean identity card for foreigners, enrolment in the Registro Social de Hogares and family income between 7 and 25 UF. The Article 16 rule on non-contributory benefits, requiring 24 months of residence for direct monetary transfers, further conditions welfare-type housing support. The housing right is read with ICESCR art. 11 and the American Convention (art. 26), ratified and directly applicable with force above ordinary statutes under Article 5 of the Constitution. In short, the law grants parity in public housing programmes to permanent residents only.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 18",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreign nationals who hold permanent residence shall enjoy the same rights in matters of own housing as nationals, subject to the other legal requirements.",
+     "quote_original": "Los extranjeros titulares de residencia definitiva gozarán de los mismos derechos en materia de vivienda propia que los nacionales, cumpliendo los demás requisitos legales."
+    },
+    {
+     "instrument": "Ministerio de Vivienda y Urbanismo, D.S. 1 — Subsidio habitacional para comprar una vivienda de hasta 1.100 UF (housing purchase subsidy)",
+     "article": "Requisitos generales (general requirements for applicants)",
+     "url": "https://www.minvu.gob.cl/beneficio/vivienda/subsidio-habitacional-comprar-una-vivienda-de-hasta-1100-uf-ds1/",
+     "quote": "Foreign applicants must hold a valid Chilean identity card for foreigners at the time of application and their permanent residence must appear on it.",
+     "quote_original": "Las personas postulantes extranjeras deberán contar con su Cédula de Identidad para extranjeros vigente al momento de la postulación y en ella deberá constar su residencia definitiva"
+    },
+    {
+     "instrument": "Ministerio de Vivienda y Urbanismo, Subsidio de Arriendo Regular 2023 (rental subsidy), eligibility as described by Infomigra",
+     "article": "Requisitos",
+     "url": "https://www.infomigra.org/las-personas-extranjeras-pueden-postular-al-subsidio-de-arriendo/",
+     "quote": "To hold a valid national identity card; in the case of foreign persons, a valid Chilean identity card for foreigners.",
+     "quote_original": "Tener cédula nacional de identidad vigente,  en el caso de las personas extranjeras la cédula chilena para personas extranjeras vigente."
+    }
+   ],
+   "international": "ICESCR art. 11 (adequate housing) and the American Convention on Human Rights art. 26 apply directly with force above ordinary statute under Article 5 of the Constitution, but Chile's ordinary-law provision (art. 18) nevertheless reserves equal housing rights to permanent residents.",
+   "implementation": "Sometimes",
+   "evidence": "Access is structurally exclusionary. Analysis of the 2022 CASEN survey finds international migrants have roughly twice the odds of Chilean nationals of living in informal settlements (OR = 2.06 Latin American, 2.09 other foreign nationals), with 39.3% of the families in campamentos being international migrants, attributed to a demand-side subsidy model conditioning housing access on documented income and legal residency (Soc. Sci. 2026, 15(10), 653). The Special Rapporteur on adequate housing reported in 2017 that migrants could not avail themselves of housing subsidies until they had several years of residence and permanent residence, and in 2023 the purchase subsidy documentation still requires a permanent-residence certificate (MINVU D.S. 1 rules); reports also indicate irregular migrants lost access to social assistance during 2023. The evidence covers migrants generally and recent/irregular migrants; no independent state monitoring of subsidy delivery to permanent residents was found.",
+   "evidence_sources": [
+    {
+     "title": "Excluded Before Arrival: Labour Informality, Foreign Nationality, and Housing as a Barrier to Immigrant Integration in Chile (Soc. Sci. 15(10), 653)",
+     "url": "https://www.mdpi.com/2076-0760/15/10/653",
+     "year": 2026
+    },
+    {
+     "title": "End-of-mission Statement, Special Rapporteur on adequate housing, Santiago, Chile (2017)",
+     "url": "https://www.ohchr.org/en/statements-and-speeches/2017/04/end-mission-statement-special-rapporteur-adequate-housing?LangID=S&NewsID=21544",
+     "year": 2017
+    },
+    {
+     "title": "Chile approved the cancellation of social assistance for irregular immigrants (housing subsidies now require permanent residence)",
+     "url": "https://derechadiario.com.ar/us/argentina/Chile-approve-cancellation-social-aid-undocumented-immigrants",
+     "year": 2023
+    },
+    {
+     "title": "Chilean rental-subsidy eligibility for migrants (Infomigra, on MINVU Subsidio de Arriendo Regular 2023)",
+     "url": "https://www.infomigra.org/las-personas-extranjeras-pueden-postular-al-subsidio-de-arriendo/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The protection answer covers only holders of permanent residence (residencia definitiva); the practice evidence located speaks mainly to migrants generally, recent arrivals and irregular migrants rather than to permanent residents' actual uptake of MINVU subsidies, hence low confidence and a rating inferred from what there is (documented exclusionary outcomes, informality and residency filters). The dissertation-style 2026 journal article and the 2017 Special Rapporteur statement were not read directly in this job. If the reviewer treats the legal guarantee for permanent residents as honoured in form, 'Sometimes' is the middle position between that formal access and the documented exclusion. No post-2023 amendments (e.g., any 2024-2025 MINVU programme rules) were considered, as coding is as of 31 December 2023."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 12604,
+  "cached_tokens": 3456,
+  "out_tokens": 5957,
+  "cost_usd": 0.00874,
+  "error": null,
+  "seconds": 30
+ },
+ "passages": {
+  "119": [
+   true,
+   true
+  ],
+  "123": [
+   true,
+   true,
+   true
+  ]
+ }
+}

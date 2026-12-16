@@ -1,0 +1,288 @@
+{
+ "name": "code-chile-labor_a",
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in: 1) The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 14 ('Derechos laborales'): \"Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos\" — foreigners enjoy the same labour rights as Chileans, subject only to the requirements and sanctions the law sets for particular cases. The same article obliges every employer to meet its labour obligations \"sin perjuicio de la condición migratoria irregular del extranjero contratado\", so the equal-treatment baseline reaches irregularly present workers too. 2) Article 13 of the same law, which guarantees every foreigner equality in the exercise of rights and allows any foreigner affected by arbitrary discrimination to bring the corresponding action. 3) Article 2 of the Labour Code (Código del Trabajo), which treats distinctions based on \"raza, color, ... nacionalidad, ascendencia nacional, ... origen social o cualquier otro motivo\" that nullify or alter equality of opportunity or treatment in employment and occupation as acts of discrimination, so unequal pay for the same work on those grounds is unlawful. Chile has no migrant-specific equal-pay clause; the entitlement runs through the general equality-of-labour-rights rule, and a migrant may complain to the Dirección del Trabajo (labour inspectorate) or use the non-discrimination action of Ley N° 20.609. It covers migrants generally, whatever their migration status.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 14",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreigners shall enjoy the same labour rights as Chileans, without prejudice to the requirements and sanctions that the law establishes for particular cases.",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos."
+    },
+    {
+     "instrument": "Código del Trabajo (Labour Code)",
+     "article": "Article 2",
+     "url": "https://www.dt.gob.cl/portal/1626/articles-95516_recurso_1.pdf",
+     "quote": "Acts of discrimination are distinctions, exclusions or preferences based on grounds of race, colour, sex, gender, maternity, breastfeeding, age, marital status, union membership, religion, political opinion, nationality, national ancestry",
+     "quote_original": "Los actos de discriminación son las distinciones, exclusiones o preferencias basadas en motivos de raza, color, sexo, género, maternidad, lactancia materna, amamantamiento, edad, estado civil, sindicación, religión, opinión política, nacionalidad, ascendencia nacional"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 13",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The State shall guarantee, with respect to every foreigner, equality in the exercise of rights, without prejudice to the requirements and sanctions that the law establishes for particular cases.",
+     "quote_original": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos."
+    }
+   ],
+   "international": "The International Covenant on Economic, Social and Cultural Rights (ratified 1972) guarantees equal remuneration for work of equal value without distinction of any kind (art. 7), and the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (ratified 2005, Decreto 84) requires treatment no less favourable than nationals in respect of remuneration (art. 25). Both are directly applicable in Chile with force above ordinary statutes (Constitution art. 5).",
+   "implementation": "Sometimes",
+   "evidence": "The Dirección del Trabajo's annual report on foreign workers (2022) reportedly records that migrants account for 12.9% of labour complaints filed (2,395 Venezuelan, 939 Haitian, 783 Peruvian, 764 Colombian — reported second-hand, not opened), showing access to the complaint mechanism but publishing no equal-pay filings or outcomes. The 2022 Encuesta de Migración (Banco Mundial, SERMIG, Centro UC) shows large shares of migrants reporting discrimination (over 40% for some nationalities), and migrants are concentrated in low-wage and often informal work where the inspectorate can act only on complaint. No source addresses pay differentials specifically or covers irregular workers; evidence is thin and mostly second-hand.",
+   "evidence_sources": [
+    {
+     "title": "Dirección del Trabajo, Informe anual trabajadores extranjeros 2022",
+     "url": "https://www.dt.gob.cl/portal/1629/articles-123791_archivo_01.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Encuesta de Migración 2022 – Banco Mundial, SERMIG, Centro UC",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/06/Resultados-Encuesta-Migrantes-2022.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "No migrant-specific equal-pay provision exists; the answer rests on the general equality-of-labour-rights clause (art. 14) plus the Labour Code anti-discrimination rule. The researcher's CMW art. 25 quote was flagged unverified and was not used as a source; only the treaty's ratification is noted. Enforcement data for equal pay specifically is absent."
+  },
+  "q97": {
+   "question_id": 97,
+   "answer": "Migrant workers have completely free choice of employment",
+   "citation": "National law in Chile protects this right in: 1) Ley N° 21.325 (Ley de Migración y Extranjería), Article 73: \"Los residentes temporales podrán desarrollar actividades remuneradas\" — temporary residents may carry out remunerated activities — and the Servicio Nacional de Migraciones must grant immediately, on request, work permits to foreigners who have started in-country an application for a residence permit that entitles them to work, valid while the application is decided. Article 74 adds that dependants \"estarán habilitados para realizar actividades remuneradas\". 2) Decreto N° 177 of 2022 (Ministerio del Interior y Seguridad Pública), Article 19: \"el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones\" — the end of the sponsoring contract is not by itself grounds for revocation, and a temporary resident may change employer without a new application or notice to the Service. Limits: the remunerated-activities permit is initially issued against a formal job offer from a named employer, the 90-day 'oportunidades laborales' permit lapses if that contract does not materialise, seasonal workers are tied to seasonal activity, and the work must be lawful. Irregularly present migrants hold no permit and cannot invoke the right.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 73",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Temporary residents may carry out remunerated activities. The Service shall grant, when requested and immediately, permits to carry out remunerated activities to foreigners who have initiated within the country the processing of a residence permit that entitles them to work.",
+     "quote_original": "Los residentes temporales podrán desarrollar actividades remuneradas. El Servicio otorgará cuando lo soliciten, y de forma inmediata, permisos para desarrollar actividades remuneradas a los extranjeros que hayan iniciado dentro del país la tramitación de un permiso de residencia que los habilite a trabajar."
+    },
+    {
+     "instrument": "Decreto N° 177, Ministerio del Interior y Seguridad Pública (Supreme Decree 177 on migratory subcategories)",
+     "article": "Article 19",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733",
+     "quote": "the termination of the contract that served as the basis for granting the permit shall not by itself be grounds for its revocation; therefore a foreigner who is already the holder of a temporary residence permit may change employer without needing to inform the National Migration Service",
+     "quote_original": "el término del contrato que sirvió de fundamento al otorgamiento del permiso, no será por sí solo motivo para su revocación; por lo que un extranjero que ya sea titular del permiso de residencia temporal podrá cambiar de empleador sin necesidad de informarlo al Servicio Nacional de Migraciones"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 74",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Dependants shall be entitled to carry out remunerated activities. The regulation shall establish the conditions and restrictions to which dependants under number 2 of the preceding paragraph shall be subject.",
+     "quote_original": "Los dependientes estarán habilitados para realizar actividades remuneradas. El reglamento establecerá las condiciones y restricciones a las que estarán sujetos los dependientes del número 2 del inciso anterior."
+    }
+   ],
+   "international": "The Migrant Workers Convention (ratified 2005, Decreto 84) art. 52 provides that migrant workers in a regular situation shall have the right to free choice of remunerated activity, subject to conditions; ICESCR art. 6 (ratified 1972) recognizes the right to work. Both are directly applicable in Chile with force above ordinary statutes.",
+   "implementation": "Usually",
+   "evidence": "No published series of changes of employer, permit refusals or revocations by SERMIG was found in the sources reviewed, and no court, ombudsman or audit finding of the art. 19 Decreto 177 rule being disregarded was located. The rule that a temporary resident may change employer without notice is clear on its face and there is no documented pattern of breach; the researcher's summary describes the evidence as limited and second-hand. Nothing in the sources covers irregular migrants, who work without a permit and are outside the protection.",
+   "evidence_sources": [
+    {
+     "title": "Decreto N° 177 (2022), Subcategorías migratorias (consolidated text, LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733",
+     "year": 2022
+    },
+    {
+     "title": "Ley N° 21.325 de Migración y Extranjería (consolidated text)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "year": 2021
+    }
+   ],
+   "confidence": "low",
+   "notes": "The answer is rated at the highest option because the permit is not tied to the employer once granted; however, initial access to the remunerated-activities permit (Decreto 177 arts. 17-18) requires a job offer from a named employer, the 90-day labour-opportunities permit (arts. 28-30) is employer-linked, and the seasonal workers' permit (arts. 26-27) is sector-limited. Those subcategory texts were only seen as headings, not read in full. Implementation evidence is essentially absent (inferred from the legal rule), hence low confidence."
+  },
+  "q99": {
+   "question_id": 99,
+   "answer": "Yes, unrestricted right to work",
+   "citation": "National law in Chile protects this right in Ley N° 21.325 (Ley de Migración y Extranjería), Article 74 ('Calidad de otorgamiento'): the spouse or cohabiting partner of a temporary resident may apply for temporary residence as a dependant, and \"Los dependientes estarán habilitados para realizar actividades remuneradas. El reglamento establecerá las condiciones y restricciones a las que estarán sujetos los dependientes del número 2 del inciso anterior\". The regulation-making power to impose conditions and restrictions is expressly confined to dependants under No. 2 — children — so the spouse or partner is enabled to work by virtue of the residence permit, with no separate work permit and no sectoral or occupational limit in the statutory text. Decreto N° 177 of 2022 lists the 'Permiso de reunificación familiar' among the temporary residence subcategories and, in Article 9, allows temporary residents to change subcategory where they meet the requirements. Conditions: the titular must prove stable economic activity or income sufficient to support the dependants, and a dependant's permit is tied to the validity of the titular's permit (Article 1 No. 6). The right covers spouses and cohabitants of lawful temporary or permanent residents; irregular migrants and partners of temporary visitors are outside it, and a dependant who loses the titular link may apply for a permit as a titular (Article 77).",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 74",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Dependants shall be entitled to carry out remunerated activities. The regulation shall establish the conditions and restrictions to which dependants under number 2 of the preceding paragraph shall be subject.",
+     "quote_original": "Los dependientes estarán habilitados para realizar actividades remuneradas. El reglamento establecerá las condiciones y restricciones a las que estarán sujetos los dependientes del número 2 del inciso anterior."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 1 No. 6",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Residence permits obtained as a dependant shall be subject to the validity and duration of the titular's residence permit.",
+     "quote_original": "Los permisos de residencia obtenidos en calidad de dependientes estarán sujetos a la vigencia y validez del permiso de residencia del titular."
+    },
+    {
+     "instrument": "Decreto N° 177, Ministerio del Interior y Seguridad Pública (Supreme Decree 177 on migratory subcategories)",
+     "article": "Article 10(a)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733",
+     "quote": "The temporary residence subcategories regulated in this decree are the following: a) Family reunification permit.",
+     "quote_original": "Las subcategorías de residencia temporal que se regulan en el presente decreto son las siguientes: a) Permiso de reunificación familiar."
+    }
+   ],
+   "international": "The Migrant Workers Convention (ratified 2005, Decreto 84) requires equality of treatment for family members of migrant workers in access to employment-related entitlements (arts. 44 and 53), and ICESCR art. 6 (ratified 1972) recognizes the right to work; both are directly applicable in Chile.",
+   "implementation": "Usually",
+   "evidence": "No source reviewed reports refusal of work to spouses holding a family-reunification permit, nor publishes statistics on dependants' employment; the 2022 Encuesta de Migración and the Dirección del Trabajo's foreign-worker report do not disaggregate dependants. With no documented pattern of breach the law appears to be honoured, but the evidence is essentially absent and inferred from the legal design.",
+   "evidence_sources": [
+    {
+     "title": "Ley N° 21.325 de Migración y Extranjería (consolidated text)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "year": 2021
+    },
+    {
+     "title": "Decreto N° 177 (2022), Subcategorías migratorias (LeyChile)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043&idParte=10333733",
+     "year": 2022
+    }
+   ],
+   "confidence": "low",
+   "notes": "The statutory text attaches the 'conditions and restrictions' power only to child dependants; the actual text of Decreto 177 arts. 12-16 (family reunification permit) was not read and could in principle add requirements, hence low confidence on the 'unrestricted' rating. No practice evidence specific to spouses' work exists in the material."
+  },
+  "q103": {
+   "question_id": 103,
+   "answer": "Yes, migrants have a right to the same employment conditions and protections",
+   "citation": "National law in Chile protects this right in: 1) Ley N° 21.325 (Ley de Migración y Extranjería), Article 14: \"Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos\", reinforced by the duty that \"Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado\". Because the Labour Code (Código del Trabajo) governs every contract of work in Chile, a migrant holding a permit enjoys the same rules on working hours, overtime, weekly rest, holidays, occupational safety and dismissal protection as nationals; Article 2 of the Code outlaws discrimination on \"nacionalidad\", \"ascendencia nacional\" and \"origen social\" in employment and occupation. 2) Article 13 of Ley N° 21.325 (equality in the exercise of rights) and Article 16 (access to social security and fiscally funded benefits on equal terms) complete the framework. Limits: Article 19 of the Labour Code requires that at least 85% of the workers of an employer with more than 25 workers be Chilean nationals, with exceptions in Article 20 — a quota on the composition of the workforce, not on the conditions of migrant workers. Irregularly present migrants hold the same statutory labour rights but face fines and expulsion, which in practice restricts their ability to claim them.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 14",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreigners shall enjoy the same labour rights as Chileans, without prejudice to the requirements and sanctions the law establishes for particular cases. Every employer shall comply with its legal obligations in labour matters",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos. Todo empleador deberá cumplir con sus obligaciones legales en materia laboral"
+    },
+    {
+     "instrument": "Código del Trabajo (Labour Code)",
+     "article": "Article 2",
+     "url": "https://www.dt.gob.cl/portal/1626/articles-95516_recurso_1.pdf",
+     "quote": "Acts of discrimination are distinctions, exclusions or preferences based on grounds of race, colour, sex, gender, maternity, breastfeeding, age, marital status, union membership, religion, political opinion, nationality, national ancestry",
+     "quote_original": "Los actos de discriminación son las distinciones, exclusiones o preferencias basadas en motivos de raza, color, sexo, género, maternidad, lactancia materna, amamantamiento, edad, estado civil, sindicación, religión, opinión política, nacionalidad, ascendencia nacional"
+    },
+    {
+     "instrument": "Código del Trabajo (Labour Code)",
+     "article": "Article 19",
+     "url": "https://www.dt.gob.cl/portal/1626/articles-95516_recurso_1.pdf",
+     "quote": "At least eighty-five per cent of the workers serving the same employer shall be of Chilean nationality.",
+     "quote_original": "El ochenta y cinco por ciento, a lo menos, de los trabajadores que sirvan a un mismo empleador será de nacionalidad chilena."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 16",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "In the case of social security benefits and access to benefits charged to the public purse, foreigners may access them on equal conditions with nationals, provided they meet the requirements established by the laws governing such matters",
+     "quote_original": "Para el caso de las prestaciones de seguridad social y acceso a beneficios de cargo fiscal, los extranjeros podrán acceder a éstos, en igualdad de condiciones que los nacionales, siempre y cuando cumplan con los requisitos que establezcan las leyes que regulen dichas materias"
+    }
+   ],
+   "international": "ICESCR art. 7 (ratified 1972) guarantees just and favourable conditions of work — hours, rest, holidays, safe conditions and remuneration — without distinction of any kind, and the Migrant Workers Convention (ratified 2005, Decreto 84) art. 25 requires treatment no less favourable than nationals in remuneration and other conditions of work. Both are directly applicable in Chile with force above ordinary statutes.",
+   "implementation": "Sometimes",
+   "evidence": "The Dirección del Trabajo's 2022 report on foreign workers (reported second-hand, not opened) records migrants filing 12.9% of labour complaints (2,395 Venezuelan, 939 Haitian, 783 Peruvian, 764 Colombian), which shows the inspection system is used by migrant workers but also points to widespread workplace grievances. The 2022 Encuesta de Migración (Banco Mundial, SERMIG, Centro UC) finds large shares of migrants reporting discrimination (over 40% for some nationalities), and ACNUDH (2022, reported second-hand) received information on racial discrimination and violence against Afro-descendant migrants. Informality and the Labour Code art. 19 nationality quota limit effective enjoyment, and no source covers conditions for irregular workers.",
+   "evidence_sources": [
+    {
+     "title": "Dirección del Trabajo, Informe anual trabajadores extranjeros 2022",
+     "url": "https://www.dt.gob.cl/portal/1629/articles-123791_archivo_01.pdf",
+     "year": 2022
+    },
+    {
+     "title": "Encuesta de Migración 2022 – Banco Mundial, SERMIG, Centro UC",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/06/Resultados-Encuesta-Migrantes-2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "ACNUDH – antecedentes sobre discriminación racial y violencia contra migrantes afrodescendientes",
+     "url": "https://acnudh.org/chile-oficina-recibio-antecedentes-sobre-casos-de-discriminacion-racial-y-violencia-contra-migrantes-afrodescendientes/",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The legal provision (art. 14) is explicit and covers regular and irregular workers; practice evidence is second-hand and does not report migrant-specific inspection outcomes. Art. 19 of the Labour Code (85% national quota for employers of more than 25 workers) restricts hiring, not conditions, and is noted but does not change the answer."
+  },
+  "q135": {
+   "question_id": 135,
+   "answer": "Yes",
+   "citation": "National law in Chile prohibits discrimination against migrants on grounds of race or ethnicity in: 1) Ley N° 20.609 (Ley que Establece Medidas contra la Discriminación, Law establishing measures against discrimination), Article 2, defining arbitrary discrimination as any distinction, exclusion or restriction lacking reasonable justification, by state agents or private persons, that deprives, disturbs or threatens the lawful exercise of fundamental rights, \"en particular cuando se funden en motivos tales como la raza o etnia, la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia\"; Article 3 creates the \"acción de no discriminación arbitraria\" before the civil judge, open to \"[l]os directamente afectados\". 2) Ley N° 21.325 (Ley de Migración y Extranjería), Article 1 No. 7, whose definition of \"discriminación arbitraria\" expressly lists \"la raza o etnia, la nacionalidad, situación migratoria\", and Article 13, under which the State \"promoverá la debida protección contra la discriminación\" whatever the person's ethnicity, nationality or language and any foreigner affected may bring the corresponding action. 3) Article 2 of the Labour Code for the employment setting (\"raza\", \"nacionalidad\", \"origen social\"). Protection covers all migrants, including those in irregular status, and Ley 20.609 permits distinctions justified by the legitimate exercise of another fundamental right or a constitutionally legitimate cause.",
+   "sources": [
+    {
+     "instrument": "Ley N° 20.609, Ley que Establece Medidas contra la Discriminación (Law Establishing Measures against Discrimination)",
+     "article": "Article 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+     "quote": "in particular when they are based on grounds such as race or ethnicity, nationality, socio-economic situation, language, ideology or political opinion, religion or belief",
+     "quote_original": "en particular cuando se funden en motivos tales como la raza o etnia, la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia"
+    },
+    {
+     "instrument": "Ley N° 20.609, Ley que Establece Medidas contra la Discriminación (Law Establishing Measures against Discrimination)",
+     "article": "Article 3",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+     "quote": "Those directly affected by an action or omission amounting to arbitrary discrimination may bring the action against arbitrary discrimination, at their choice, before the civil judge of their domicile or that of the person responsible",
+     "quote_original": "Los directamente afectados por una acción u omisión que importe discriminación arbitraria podrán interponer la acción de no discriminación arbitraria, a su elección, ante el juez de letras de su domicilio o ante el del domicilio del responsable de dicha acción u omisión."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 1 No. 7",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "when they are based on grounds such as race or ethnicity, nationality, migratory situation, socio-economic situation, language, ideology or political opinion, religion or belief, union membership or participation in trade organisations or the lack thereof",
+     "quote_original": "cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia, la sindicación o participación en organizaciones gremiales o la falta de ellas"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Article 13",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "the State shall promote due protection against discrimination and shall ensure compliance with the obligations enshrined in the Constitution of the Republic, in the human rights treaties ratified by Chile that are in force and in the laws",
+     "quote_original": "el Estado promoverá la debida protección contra la discriminación y velará por el cumplimiento de las obligaciones consagradas en la Constitución Política de la República, en los Tratados de Derechos Humanos ratificados por Chile que se encuentren vigentes y en las leyes"
+    }
+   ],
+   "international": "The International Covenant on Civil and Political Rights (ratified 1972) art. 26 and the American Convention on Human Rights (ratified 1991) art. 24 guarantee equality before the law and non-discrimination, and ICESCR art. 2(2) (ratified 1972) prohibits discrimination on grounds of race, colour, national or social origin; all are directly applicable in Chile with force above ordinary statutes (Constitution art. 5).",
+   "implementation": "Sometimes",
+   "evidence": "The 2022 Encuesta de Migración (Banco Mundial, SERMIG, Centro UC) reports that large shares of migrants say they have suffered discrimination on grounds of nationality or another motive — 44% and 42% in the nationality breakdown shown in the report and up to 48% among women — documenting widespread discrimination against migrants, including racial/ethnic discrimination. ACNUDH (2022, reported second-hand) received information on racial discrimination and violence against Afro-descendant migrants in Chile, and the Dirección del Trabajo's 2022 foreign-worker report (not opened) records 12.9% of labour complaints coming from migrants. The Ley 20.609 action is rarely used and few published decisions involving migrants on racial grounds were located. Nothing found measures whether courts or the INDH effectively sanction race/ethnicity discrimination against irregular migrants.",
+   "evidence_sources": [
+    {
+     "title": "Encuesta de Migración 2022 – Banco Mundial, SERMIG, Centro UC",
+     "url": "https://serviciomigraciones.cl/wp-content/uploads/2023/06/Resultados-Encuesta-Migrantes-2022.pdf",
+     "year": 2022
+    },
+    {
+     "title": "ACNUDH – antecedentes sobre discriminación racial y violencia contra migrantes afrodescendientes",
+     "url": "https://acnudh.org/chile-oficina-recibio-antecedentes-sobre-casos-de-discriminacion-racial-y-violencia-contra-migrantes-afrodescendientes/",
+     "year": 2022
+    },
+    {
+     "title": "Dirección del Trabajo, Informe anual trabajadores extranjeros 2022",
+     "url": "https://www.dt.gob.cl/portal/1629/articles-123791_archivo_01.pdf",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Ley 20.609 art. 2 has since been amended (Ley 21.675, D.O. 14.06.2024), after the 31 Dec 2023 cut-off; the quoted grounds (race/ethnicity, nationality) predate and are unaffected by that amendment. The Constitution's equality clause (art. 19 No. 2) was not quoted because its text was not read in this job. Practice evidence does not allow distinguishing ethnic from nationality-based discrimination in the survey figures."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 23303,
+  "cached_tokens": 3456,
+  "out_tokens": 23650,
+  "cost_usd": 0.0283,
+  "error": null,
+  "seconds": 104
+ },
+ "passages": {
+  "95": [
+   true,
+   true,
+   false
+  ],
+  "97": [
+   true,
+   true
+  ],
+  "99": [
+   true,
+   true
+  ],
+  "103": [
+   true,
+   true
+  ],
+  "135": [
+   true,
+   true
+  ]
+ }
+}

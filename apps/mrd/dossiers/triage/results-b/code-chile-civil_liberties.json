@@ -1,0 +1,308 @@
+{
+ "name": "code-chile-civil_liberties",
+ "output": {
+  "q81": {
+   "question_id": 81,
+   "answer": "Yes",
+   "citation": "National law in Chile protects migrants' freedom of thought, conscience and religion or belief commensurately with citizens. The Constitution of the Republic of Chile (Constitución Política de la República de Chile, 1980), art. 19 N° 6, guarantees “la libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos” to all persons, subject only to morality, good customs and public order. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021) art. 13 states that “El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos”, and art. 11 requires the law to be interpreted in harmony with the Constitution and ratified human-rights treaties, with art. 12 applying the pro homine principle. Art. 1 N° 7 defines arbitrary discrimination as any unjustified distinction that impairs fundamental rights, expressly including grounds of “la religión o creencia” and “la situación migratoria”; Ley 20.609 (Ley que Establece Medidas contra la Discriminación) arts. 2–3 give any directly affected person the action of non-discrimination. Coverage follows art. 1 N° 11, which defines “migrante” independently of “su situación jurídica”, so regular, irregular and asylum-seeking migrants are all covered. Limits: the constitutional proviso on morality, good customs and public order, and the requirement that the exercise be lawful. Internationally, ICCPR art. 18, ACHR art. 12 and ICRMW art. 12 apply directly with force above statutes (Constitution art. 5.2).",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "art. 19 N° 6",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "Freedom of conscience, the manifestation of all beliefs and the free exercise of all forms of worship that do not oppose morality, good customs or public order.",
+     "quote_original": "La libertad de conciencia, la manifestación de todas las creencias y el ejercicio libre de todos los cultos que no se opongan a la moral, a las buenas costumbres o al orden"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325, 2021)",
+     "article": "art. 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "The State shall guarantee, with respect to every foreigner, equality in the exercise of rights, without prejudice to the requirements and sanctions that the law establishes for specific cases.",
+     "quote_original": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 1 N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "in particular, when they are founded on grounds such as race or ethnicity, nationality, migratory situation, socioeconomic situation, language, ideology or political opinion, religion or belief,",
+     "quote_original": "cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia,"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 11",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "The provisions of this law and its regulations shall always be interpreted in harmony with the values, principles, rights and freedoms contained in the Constitution and in the human rights treaties ratified by Chile and in force.",
+     "quote_original": "Las disposiciones de esta ley y sus reglamentos deberán ser interpretadas siempre en armonía con los valores, principios, derechos y libertades contenidos en la Constitución Política de la República y en los tratados internacionales sobre derechos humanos ratificados por Chile y que se encuentren vigentes."
+    }
+   ],
+   "international": "ICCPR art. 18 (ratified 1972), ACHR art. 12 (ratified 1991) and ICRMW art. 12 (ratified 2005, Decreto 84) are directly applicable in Chile with force above ordinary statutes under Constitution art. 5.2 and art. 11 of Ley 21.325.",
+   "implementation": "Usually",
+   "evidence": "The U.S. Department of State's 2023 Country Reports on Human Rights Practices: Chile records that the constitution provides for freedom of religion and that this freedom is generally respected, and notes no pattern of religious persecution; it does not disaggregate by migratory status. The only migrant-related incident in the sources is the February 2023 anti-immigrant demonstration in Iquique, which concerns xenophobic sentiment rather than state interference with religious belief. No court, ombudsman or UN finding of migrants being denied freedom of conscience or worship in 2019-2023 was located; evidence covers the population generally, so the rating is inferred for migrants.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The constitutional quote was taken from the researcher's OAS-hosted text of the Constitution and was not re-verified by the page-text script; the Ley 21.325 arts. 1 N° 7, 11 and 13 quotes are verbatim from the consolidated LeyChile/CEPAL text of Ley 21.325. Practice sources do not single out migrants' religious freedom, hence low confidence; 'Usually' reflects general respect with no migrant-specific breach documented."
+  },
+  "q83": {
+   "question_id": 83,
+   "answer": "Yes",
+   "citation": "National law in Chile provides migrants full freedom to hold opinions. The Constitution of the Republic of Chile (Constitución Política de la República de Chile, 1980), art. 19 N° 12, guarantees to all persons, without distinction of nationality, “La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio”, subject only to liability for crimes and abuses committed in its exercise. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021) art. 13 secures “igualdad en el ejercicio de los derechos” for “todo extranjero”, and art. 11 requires all provisions to be read in harmony with the Constitution and ratified human-rights treaties; art. 12 applies the pro homine rule. Art. 1 N° 7 defines arbitrary discrimination to include distinctions founded on “la ideología u opinión política” and on “la situación migratoria”, and Ley que Establece Medidas contra la Discriminación (Ley N° 20.609) arts. 2–3 make the action of non-discrimination available to anyone directly affected. Coverage extends to all migrants: art. 1 N° 11 of Ley 21.325 defines “migrante” “independientemente de su situación jurídica”, so regular, irregular, temporary and asylum-seeking migrants are included, and no residence or permit condition attaches to holding opinions. Limits: the constitutional clause on responsibility for crimes and abuses committed in the exercise of the freedom; general public-order and defamation rules apply equally to nationals. Internationally, ICCPR art. 19 and ACHR art. 13 apply directly with force above statutes (Constitution art. 5.2).",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "art. 19 N° 12",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "Freedom to express opinions and to inform, without prior censorship, in any form and by any means",
+     "quote_original": "La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "The State shall guarantee, with respect to every foreigner, equality in the exercise of rights, without prejudice to the requirements and sanctions that the law establishes for specific cases.",
+     "quote_original": "El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 1 N° 11 and N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Migrant: a person who moves or has moved across an international border, outside their place of habitual residence, regardless of their legal situation",
+     "quote_original": "Migrante: Persona que se desplaza o se ha desplazado a través de una frontera internacional, fuera de su lugar habitual de residencia, independientemente de su situación jurídica,"
+    }
+   ],
+   "international": "ICCPR art. 19 (ratified 1972), ACHR art. 13 (ratified 1991) and ICRMW art. 13 (ratified 2005, Decreto 84) are directly applicable and rank above ordinary statutes (Constitution art. 5.2).",
+   "implementation": "Usually",
+   "evidence": "The U.S. Department of State's 2023 Country Reports on Human Rights Practices: Chile states that the constitution provides for freedom of expression including for media, that the government generally respected this right, and that the government did not restrict or censor the internet; it records the killing of journalist Francisca Sandoval (May 2022, arrests reported February 2023), an incident not involving migrants. No reported instances of migrants being prosecuted, censored or punished for holding opinions in 2019-2023 were located. The evidence concerns the population generally and does not single out migrants, so confidence is low.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The researcher also cited Freedom House 2023 but did not open it in this job, so it is not relied on. Constitutional wording taken from the OAS text quoted by the researcher and not re-verified by the page-text script. Practice sources are not migrant-specific; low confidence."
+  },
+  "q85": {
+   "question_id": 85,
+   "answer": "Yes",
+   "citation": "National law in Chile protects migrants' right to freedom of expression commensurate with citizens. The Constitution of the Republic of Chile (Constitución Política de la República de Chile, 1980), art. 19 N° 12, guarantees “La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio” of liability for crimes and abuses committed in the exercise of these freedoms; the guarantee is framed for all persons and contains no nationality condition. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021) art. 13 provides that “El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos”, and further obliges the State to promote protection against discrimination and to respect the Constitution and ratified human-rights treaties “cualquiera que sea su etnia, nacionalidad o idioma”; art. 11 requires harmonious interpretation with those treaties and art. 12 the pro homine rule. Art. 1 N° 7 lists “la ideología u opinión política” and “la situación migratoria” among prohibited grounds of arbitrary discrimination, and Ley que Establece Medidas contra la Discriminación (Ley N° 20.609) arts. 2–3 provide the action of non-discrimination. Coverage is all migrants irrespective of status (art. 1 N° 11: “independientemente de su situación jurídica”), including irregular and temporary migrants. Limits: ordinary criminal and civil liability for defamation, incitement and abuses; no prior censorship may be imposed. Internationally, ICCPR art. 19, ACHR art. 13 and ICRMW art. 13 apply directly with force above statutes (Constitution art. 5.2).",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "art. 19 N° 12",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "Freedom to express opinions and to inform, without prior censorship, in any form and by any means, without prejudice to",
+     "quote_original": "La libertad de emitir opinión y la de informar, sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "the State shall promote due protection against discrimination and shall ensure compliance with the obligations enshrined in the Constitution and in the human rights treaties ratified by Chile, whatever their ethnicity, nationality or language",
+     "quote_original": "Asimismo, el Estado promoverá la debida protección contra la discriminación y velará por el cumplimiento de las obligaciones consagradas en la Constitución Política de la República, en los Tratados de Derechos Humanos ratificados por Chile que se encuentren vigentes y en las leyes, cualquiera que sea su etnia, nacionalidad o idioma"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 12",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "The rights recognized in this law shall be interpreted according to the broadest or most extensive norm.",
+     "quote_original": "Los derechos reconocidos en esta ley serán interpretados según la norma más amplia o extensiva."
+    }
+   ],
+   "international": "ICCPR art. 19 (ratified 1972), ACHR art. 13 (ratified 1991) and ICRMW art. 13 (ratified 2005, Decreto 84) are directly applicable with force above ordinary statutes under Constitution art. 5.2.",
+   "implementation": "Usually",
+   "evidence": "The U.S. Department of State's 2023 Country Reports on Human Rights Practices: Chile records that the constitution provides for freedom of expression including for media, that the government generally respected this right, that an independent media and effective judiciary exist, and that online content was not censored. The only incident recorded is violence against a journalist (Francisca Sandoval, 2022, with an arrest reported February 2023), which does not involve migrants. No 2019-2023 finding of migrants being punished or silenced for expression was located; because the evidence is general and not migrant-specific, confidence is low.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "Constitutional wording taken from the researcher's OAS-hosted text and not re-verified by the page-text script; Ley 21.325 quotes are verbatim. No migrant-specific practice evidence was available, so implementation is inferred from country-wide reporting."
+  },
+  "q87": {
+   "question_id": 87,
+   "answer": "Yes",
+   "citation": "National law in Chile recognises migrants' freedom of association, including union membership, on the same terms as citizens. The Constitution of the Republic of Chile (Constitución Política de la República de Chile, 1980), art. 19 N° 15, guarantees “El derecho de asociarse sin permiso previo” for all persons. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021) art. 14 provides that “Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos”, and adds that every employer must comply with its labour obligations “sin perjuicio de la condición migratoria irregular del extranjero contratado”, so irregular migrant workers also retain labour-law rights. Art. 13 guarantees equality in the exercise of rights for “todo extranjero”; art. 1 N° 7 lists “la sindicación o participación en organizaciones gremiales o la falta de ellas” as a prohibited ground of arbitrary discrimination; arts. 11 and 12 require interpretation in harmony with ratified human-rights treaties and under the pro homine rule. The action of non-discrimination is available under Ley que Establece Medidas contra la Discriminación (Ley N° 20.609) arts. 2–3. Coverage: all migrants regardless of migratory status (art. 1 N° 11). Limits: “los requisitos y sanciones que la ley establezca para determinados casos”, and general labour-law formalities; statutory union rules apply equally. Internationally, ICCPR art. 22, ACHR art. 16 and ICRMW arts. 26 and 40 apply directly with force above statutes (Constitution art. 5.2).",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "art. 19 N° 15",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "The right to associate without prior permission.",
+     "quote_original": "El derecho de asociarse sin permiso previo."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 14",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Foreigners shall enjoy the same labour rights as Chileans, without prejudice to the requirements and sanctions established by law for specific cases.",
+     "quote_original": "Los extranjeros gozarán de los mismos derechos en materia laboral que los chilenos, sin perjuicio de los requisitos y sanciones que la ley establezca para determinados casos."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 14, second paragraph",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Every employer must comply with its legal labour obligations, without prejudice to the irregular migratory status of the foreigner hired.",
+     "quote_original": "Todo empleador deberá cumplir con sus obligaciones legales en materia laboral, sin perjuicio de la condición migratoria irregular del extranjero contratado."
+    },
+    {
+     "instrument": "Ley que Establece Medidas contra la Discriminación (Ley N° 20.609, 2012)",
+     "article": "art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+     "quote": "in particular when they are founded on grounds such as ... union membership or participation in occupational organisations or the lack thereof",
+     "quote_original": "la sindicación o participación en organizaciones gremiales o la falta de ellas"
+    }
+   ],
+   "international": "ICCPR art. 22 (ratified 1972), ACHR art. 16 (ratified 1991), ILO Convention 87 and ICRMW arts. 26 and 40 (ratified 2005, Decreto 84) apply directly with force above statutes (Constitution art. 5.2).",
+   "implementation": "Usually",
+   "evidence": "The U.S. Department of State's 2023 Country Reports on Human Rights Practices: Chile records that the law provides for freedom of association and that the government generally respected these rights, while noting that employers sometimes did not respect collective bargaining. The researcher also identified ILO monitoring of migrant workers' freedom of association and collective bargaining, but that source was not opened in this job. No migrant-specific unionisation data or findings of refusal of association rights to migrants were located in 2019-2023; evidence covers the general population and workers, hence low confidence.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "Constitutional text of art. 19 N° 15 from the researcher's OAS text, not re-verified by the page-text script; Ley 21.325 and Ley 20.609 quotes are verbatim. The researcher's reference to art. 19 N° 19 (union rights) was not quoted in any verified text and is therefore not cited by number. ILO source not opened, so not relied upon."
+  },
+  "q89": {
+   "question_id": 89,
+   "answer": "Yes",
+   "citation": "National law in Chile recognises migrants' right of peaceful assembly commensurate with citizens. The Constitution of the Republic of Chile (Constitución Política de la República de Chile, 1980), art. 19 N° 13, guarantees to all persons “El derecho a reunirse pacíficamente sin permiso previo y sin armas”, without any nationality requirement. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021) art. 13 provides that “El Estado garantizará, respecto de todo extranjero, la igualdad en el ejercicio de los derechos”, obliges the State to protect against discrimination with the Constitution and ratified treaties as the yardstick “cualquiera que sea su etnia, nacionalidad o idioma”, and allows any foreigner affected by arbitrary discrimination to “interponer las acciones que correspondan”; arts. 11 and 12 require treaty-harmonious and pro homine interpretation. Art. 1 N° 7 defines arbitrary discrimination to include distinctions based on “la situación migratoria”, and Ley que Establece Medidas contra la Discriminación (Ley N° 20.609) arts. 2–3 provide the action of non-discrimination. Coverage: all migrants, since art. 1 N° 11 defines “migrante” “independientemente de su situación jurídica”, including irregular, temporary and asylum-seeking migrants. Limits: the assembly must be peaceful and unarmed, no prior permission is required, and the ordinary statutory regime on public demonstrations applies equally to nationals. Internationally, ICCPR art. 21, ACHR art. 15 and ICRMW art. 26 apply directly with force above statutes (Constitution art. 5.2).",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "art. 19 N° 13",
+     "url": "https://www.oas.org/dil/esp/constitucion_chile.pdf",
+     "quote": "The right to assemble peacefully without prior permission and without arms.",
+     "quote_original": "El derecho a reunirse pacíficamente sin permiso previo y sin armas."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Foreigners affected by an action or omission involving arbitrary discrimination may bring the actions that correspond, according to the nature of the right affected.",
+     "quote_original": "Los extranjeros que se vean afectados por una acción u omisión que importe una discriminación arbitraria podrán interponer las acciones que correspondan, según la naturaleza del derecho afectado."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 1 N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "in particular, when they are founded on grounds such as race or ethnicity, nationality, migratory situation,",
+     "quote_original": "cuando se funden en motivos como la raza o etnia, la nacionalidad, situación migratoria,"
+    }
+   ],
+   "international": "ICCPR art. 21 (ratified 1972), ACHR art. 15 (ratified 1991) and ICRMW art. 26 (ratified 2005, Decreto 84) apply directly with force above ordinary statutes under Constitution art. 5.2.",
+   "implementation": "Usually",
+   "evidence": "The U.S. Department of State's 2023 Country Reports on Human Rights Practices: Chile records that the law provides for freedoms of peaceful assembly and association and that the government generally respected these rights. The February 2023 anti-immigrant demonstration in Iquique (some 4,000 participants, with an attack on a Venezuelan immigrant reported) is evidence of xenophobic mobilisation against migrants, not of state restriction of migrants' own right to assemble. The researcher notes Freedom House 2023 likewise reports that peaceful assembly has traditionally been respected, but that source was not opened here. No 2019-2023 finding of migrants being denied permits or dispersed for assembling was located; evidence concerns the general population, hence low confidence.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "Constitutional text from the researcher's OAS text, not re-verified by the page-text script; Ley 21.325 quotes are verbatim. Freedom House 2023 was cited by the researcher but not opened, so it is not relied on."
+  },
+  "q131": {
+   "question_id": 131,
+   "answer": "Yes",
+   "citation": "National law in Chile prohibits discrimination against migrants on the basis of migrant status. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021) art. 1 N° 7 defines arbitrary discrimination as “Toda distinción, exclusión o restricción que carezca de justificación razonable, efectuada por agentes del Estado o particulares” impairing fundamental rights, expressly listing “la nacionalidad, situación migratoria, la situación socioeconómica, el idioma” among prohibited grounds. Art. 13 assures “igualdad en el ejercicio de los derechos” to “todo extranjero”, requires “criterios de admisión no discriminatoria” in admission and residence procedures, and lets affected foreigners bring the corresponding actions; art. 14 guarantees equal labour rights; art. 15 equal access to health “en igualdad de condiciones que los nacionales”. Ley que Establece Medidas contra la Discriminación (Ley N° 20.609) art. 2 outlaws arbitrary discrimination based on “la nacionalidad” and “la situación socioeconómica”, and art. 3 provides the acción de no discriminación arbitraria before a civil judge. The Constitution of the Republic of Chile (1980) art. 19 N° 2 guarantees equality before the law and bans arbitrary differences. Coverage: all migrants, including irregular ones (art. 1 N° 11 defines “migrante” “independientemente de su situación jurídica”). Limits: distinctions justified by a legitimate constitutional right are deemed reasonable (Ley 20.609 art. 2 in fine), and residency, expulsion and penalty rules still differentiate by status. Internationally, ICCPR arts. 2(1) and 26, ACHR art. 24 and ICRMW arts. 5 and 7 apply directly.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 1 N° 7",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Any distinction, exclusion or restriction that lacks reasonable justification, made by State agents or private persons, and that causes deprivation, disturbance or threat in the legitimate exercise of fundamental rights",
+     "quote_original": "Toda distinción, exclusión o restricción que carezca de justificación razonable, efectuada por agentes del Estado o particulares, y que cause privación, perturbación o amenaza en el ejercicio legítimo de los derechos fundamentales"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021)",
+     "article": "art. 13",
+     "url": "https://oig.cepal.org/sites/default/files/2021_ley21325_chl.pdf",
+     "quote": "Every foreigner who applies for entry or a residence permit in the country shall be assured a rational and fair procedure, conducted under non-discriminatory admission criteria.",
+     "quote_original": "A todo extranjero que solicite el ingreso o un permiso de residencia en el país se le asegurará la aplicación de un procedimiento racional y justo para la aprobación o rechazo de su solicitud, el que se efectuará bajo criterios de admisión no discriminatoria."
+    },
+    {
+     "instrument": "Ley que Establece Medidas contra la Discriminación (Ley N° 20.609, 2012)",
+     "article": "arts. 2 and 3",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+     "quote": "Those directly affected by an action or omission involving arbitrary discrimination may bring the action of non-discrimination",
+     "quote_original": "Los directamente afectados por una acción u omisión que importe discriminación arbitraria podrán interponer la acción de no discriminación arbitraria"
+    },
+    {
+     "instrument": "Ley que Establece Medidas contra la Discriminación (Ley N° 20.609, 2012)",
+     "article": "art. 2",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1042092",
+     "quote": "grounds such as race or ethnicity, nationality, socioeconomic situation, language, ideology or political opinion, religion or belief,",
+     "quote_original": "la raza o etnia, la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia,"
+    }
+   ],
+   "international": "ICCPR arts. 2(1) and 26 (ratified 1972), ACHR art. 24 (ratified 1991) and ICRMW arts. 5 and 7 (ratified 2005, Decreto 84) are directly applicable with force above statutes under Constitution art. 5.2.",
+   "implementation": "Sometimes",
+   "evidence": "The U.S. Department of State's 2023 Country Reports on Human Rights Practices: Chile records that although the constitution and labour code prohibit discrimination, the government did not enforce the law effectively, with reports of discrimination against immigrants and racial minorities in public health, employment and education; Haitian and Venezuelan migrants reported xenophobia, and on 1 February 2023 about 4,000 people demonstrated against immigration in Iquique, with an attack on a Venezuelan immigrant. The Ombudsman's 2023 annual report (as summarised by the researcher) records compounded gender-and-migration discrimination against migrant women. Countervailing state measures noted include interpreter services and training programmes for foreigners. Evidence covers immigrants generally without disaggregating migratory status; confidence medium.",
+   "evidence_sources": [
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Chile",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "year": 2023
+    },
+    {
+     "title": "Defensor del Pueblo (Ombudsman) 2023 – Informe anual",
+     "url": "https://infoextranjeria.org/2024/04/01/informe-anual-recomendaciones-y-sugerencias-defensor-del-pueblo-2023/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The Ley 20.609 text is the consolidated version on LeyChile showing later amendments (e.g., Ley 21.675, D.O. 14.06.2024); the grounds relied on (nacionalidad, situación socioeconómica, idioma, religión o creencia) were already in the 2012 original and in force on 31 December 2023, and Ley 21.325's own art. 1 N° 7 expressly adds 'situación migratoria'. The Ombudsman report was not opened in this job and is used only as second-hand corroboration. Practice evidence does not distinguish regular from irregular migrants."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 19682,
+  "cached_tokens": 3456,
+  "out_tokens": 14045,
+  "cost_usd": 0.01821,
+  "error": null,
+  "seconds": 67
+ },
+ "passages": {
+  "81": [
+   false,
+   true
+  ],
+  "83": [
+   false,
+   true
+  ],
+  "85": [
+   false,
+   true
+  ],
+  "87": [
+   false,
+   true
+  ],
+  "89": [
+   false,
+   true
+  ],
+  "131": [
+   true,
+   true
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "name": "code-chile-political",
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "Right to vote in national elections",
+   "citation": "National law in Chile gives regular migrants the right to vote, in national as well as local and regional elections. Article 14 of the Constitution of the Republic (Constitución Política de la República de Chile, 1980) provides that those \"avecindados en Chile por más de cinco años\" who meet the requirements of article 13 (eighteen years of age and not sentenced to an afflictive penalty) \"podrán ejercer el derecho de sufragio en los casos y formas que determine la ley\". The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), article 174, fixes the start of that period: \"el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal\". The protection is therefore conditional: it covers lawful residents who have held a residence permit for more than five years, and excludes irregular migrants and recent arrivals. Suffrage is personal, equal and secret (art. 15), and under the constitutional automatic-registration rules the Electoral Service (Servicio Electoral) enters eligible resident foreigners on the electoral roll. A 2023 reform (Ley 21.524) restored compulsory voting in all popular elections, which opened a dispute over whether resident foreigners, who \"may\" vote, are subject to the fine for not voting.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980, as amended)",
+     "article": "Art. 14",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Foreigners resident in Chile for more than five years, who meet the requirements of the first paragraph of article 13, may exercise the right of suffrage in the cases and in the manner determined by law.",
+     "quote_original": "Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 174",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "quote": "For the purposes of exercising the right of suffrage under article 14 of the Constitution, residence shall be counted from the time the foreigner obtains a temporary residence permit.",
+     "quote_original": "Para efectos de ejercer el derecho de sufragio de acuerdo a lo señalado por el artículo 14 de la Constitución Política de la República, el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980, as amended)",
+     "article": "Art. 13",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Citizens are Chileans who have reached eighteen years of age and have not been sentenced to an afflictive penalty. The status of citizen confers the rights of suffrage and to stand for popularly elected office.",
+     "quote_original": "Son ciudadanos los chilenos que hayan cumplido dieciocho años de edad y que no hayan sido condenados a pena aflictiva. La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran."
+    }
+   ],
+   "international": "Chile has ratified the ICCPR (1972) and the American Convention on Human Rights (1991), both directly applicable with force above ordinary statutes; however ICCPR art. 25 confines the right to vote to citizens and ACHR art. 23(2) allows political rights to be regulated on the basis of nationality, so no ratified treaty obliges Chile to grant the vote to non-citizens. The Migrant Workers Convention (ratified 2005) addresses participation in the State of origin and does not require electoral rights in the State of employment.",
+   "implementation": "Usually",
+   "evidence": "Documented practice shows the right operating for regular migrants with more than five years' residence: DecideChile reports that foreigners made up 2.8% of the electoral roll in the 2021 municipal/constituent elections and 3.4% in 2023, with 66,710 foreigners voting in 2021 and 315,537 in the 2022 constitutional plebiscite, both under the automatic-registration system. A constitutional-law commentary in CIPER (2024) confirms that resident foreigners have been inscribed and voting, while showing a 2023-2024 dispute about whether the compulsory-voting fine applies to them, which left a margin of legal uncertainty. The evidence covers national and municipal elections for eligible regular residents; no source in this chunk reports on regional elections specifically, and none documents systematic exclusion from the roll. Rated Usually rather than Effectively Always because of the contested enforcement of compulsory voting and the absence of independent audit data.",
+   "evidence_sources": [
+    {
+     "title": "Voto extranjero en Chile: evolución, participación y cifras clave — DecideChile",
+     "url": "https://www.decidechile.cl/chile-en-30-anos/politica/voto-extranjero",
+     "year": 2025
+    },
+    {
+     "title": "Sufragio, extranjeros y sanciones — CIPER Chile",
+     "url": "https://www.ciperchile.cl/2024/07/15/sufragio-extranjeros-y-sanciones/",
+     "year": 2024
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The legal text was read directly (Constitution arts. 13-15; Ley 21.325 art. 174). Practice evidence is secondary (an electoral-analysis portal and an opinion column) and the CIPER piece is dated 2024, outside the 2019-2023 practice window, though it describes the 2023 reform (Ley 21.524) and the resulting dispute. The five-year period runs from the grant of a temporary residence permit, so holders of any temporary subcategory count; irregular migrants and permit holders below five years are outside the right. Electoral implementing statutes (Ley 18.700; Ley 18.695) were not among the passages read, so the statement that the right extends to all popular elections rests on the Constitution's open-textured art. 14 plus reported practice. No data specific to regional elections was found; confidence on that point is low."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "No right to run for public office in any election",
+   "citation": "No protection of this right in Chile: regular migrants cannot stand for election at any level. Article 13 of the Constitution of the Republic (Constitución Política de la República de Chile, 1980) confines to citizens the rights of suffrage and \"de optar a cargos de elección popular\", while article 14 gives resident foreigners only the \"derecho de sufragio\" after five years' residence, on the conditions set by law. Article 174 of the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), which fixes the start of the residence period \"[p]ara efectos de ejercer el derecho de sufragio\", regulates voting alone and says nothing of candidacy. Naturalized migrants are addressed as a separate case: article 14, second paragraph, provides that \"los nacionalizados ... tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización\". A naturalized migrant may therefore compete only after five years as a citizen, and not as a regular migrant. No statute, regulation or binding court decision read for this coding extends eligibility to foreign residents, including the long-term residents who hold the voting right coded under q91.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980, as amended)",
+     "article": "Art. 13",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "The status of citizen confers the rights of suffrage, to stand for popularly elected office, and the others that the Constitution or the law grant.",
+     "quote_original": "La calidad de ciudadano otorga los derechos de sufragio, de optar a cargos de elección popular y los demás que la Constitución o la ley confieran."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980, as amended)",
+     "article": "Art. 14",
+     "url": "https://chile.justia.com/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-ii/",
+     "quote": "Foreigners resident in Chile for more than five years ... may exercise the right of suffrage in the cases and in the manner determined by law. Naturalized persons under No. 3 of article 10 may stand for popularly elected public office only after five years of possessing their letters of naturalization.",
+     "quote_original": "Los extranjeros avecindados en Chile por más de cinco años, y que cumplan con los requisitos señalados en el inciso primero del artículo 13, podrán ejercer el derecho de sufragio en los casos y formas que determine la ley. Los nacionalizados en conformidad al No 3o del artículo 10, tendrán opción a cargos públicos de elección popular sólo después de cinco años de estar en posesión de sus cartas de nacionalización."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 174",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221475",
+     "quote": "For the purposes of exercising the right of suffrage under article 14 of the Constitution, residence shall be counted from the time the foreigner obtains a temporary residence permit.",
+     "quote_original": "Para efectos de ejercer el derecho de sufragio de acuerdo a lo señalado por el artículo 14 de la Constitución Política de la República, el avecindamiento se contabilizará desde que el extranjero obtiene un permiso de residencia temporal."
+    }
+   ],
+   "international": "The ICCPR (ratified 1972) reserves the right to vote and be elected to citizens (art. 25), and ACHR art. 23(2) permits the exercise of political rights to be regulated on the basis of nationality; both treaties are directly applicable in Chile with force above statutes, but neither requires that non-citizens be allowed to stand for office.",
+   "implementation": "Does Not Apply",
+   "evidence": "Rated Does Not Apply because the protection answer is the lowest option. No practice source reviewed (DecideChile on the foreign vote; CIPER on the suffrage debate) records any authority admitting a foreign resident as a candidate; those sources concern voting only. The only route to candidacy for a migrant is naturalization followed by five years in possession of the carta de nacionalización, after which the person competes as a Chilean citizen, which is not implementation of a migrant right.",
+   "evidence_sources": [],
+   "confidence": "high",
+   "notes": "Answer rests on the constitutional allocation of the right: art. 13 grants \"optar a cargos de elección popular\" to citizens, art. 14 grants resident foreigners only \"derecho de sufragio\". The implementing electoral statutes (Ley 18.700 on popular votes; Ley 18.695 on municipal offices) were not among the passages read and should be checked to confirm the citizenship requirement for each office; no court decision on foreign candidacy was found. Naturalization requirements (art. 10 N° 3 of the Constitution) were not read, so the access route for naturalized migrants is described only as the five-year wait in art. 14. Amendments after 31 December 2023 were disregarded."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 11708,
+  "cached_tokens": 3456,
+  "out_tokens": 9849,
+  "cost_usd": 0.01226,
+  "error": null,
+  "seconds": 48
+ },
+ "passages": {
+  "91": [
+   true,
+   true
+  ],
+  "93": [
+   true,
+   false
+  ]
+ }
+}

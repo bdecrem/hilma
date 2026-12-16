@@ -1,0 +1,161 @@
+{
+ "name": "code-chile-life",
+ "output": {
+  "q9": {
+   "question_id": 9,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021), Título III, regulates entry only as a formal matter: art. 24 states that entry \"deberá efectuarse por pasos habilitados, con documentos de viaje y siempre que no existan prohibiciones legales a su respecto\" ('must be made through authorized passes, with travel documents and provided there are no legal prohibitions in that regard'), art. 25 lets the President close authorized passes by supreme decree \"cuando sea necesario para la seguridad interior y exterior, la salud pública o la seguridad de las personas\", and art. 33 sets out facultative entry prohibitions. These provisions govern where and how entry may occur and empower the authorities to bar persons, but they contain no rule on the means used to prevent entry and no prohibition of force by officers or agents; the law is silent, leaving the matter to general police powers. Neither the constitutional guarantees of personal liberty and physical integrity (Constitución Política, art. 19) nor art. 5 of the American Convention on Human Rights (ratified 1991, directly applicable with force above statutes) has been applied by the courts to establish a specific non-use-of-force rule at the border. Reports from 2022–2023 describe armed forces and Carabineros deployed in the northern border zone and allegations of force used to turn back irregular entrants, but that is practice evidence against the absent protection, not evidence of an applied right.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 24",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Entry of persons into national territory and exit from it must be made through authorized passes, with travel documents and provided there are no legal prohibitions in that regard.",
+     "quote_original": "La entrada de personas al territorio nacional y salida de él deberá efectuarse por pasos habilitados, con documentos de viaje y siempre que no existan prohibiciones legales a su respecto."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 25",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Authorized passes may be closed to the transit of persons and goods, temporarily or permanently, by supreme decree ... when necessary for internal security",
+     "quote_original": "Los pasos habilitados podrán ser cerrados al tránsito de personas y mercancías, en forma temporal o definitiva, por decreto supremo dictado en la forma establecida en el inciso precedente, cuando sea necesario para la seguridad interior"
+    }
+   ],
+   "international": "Chile has ratified the American Convention on Human Rights (1991) and the ICCPR (1972), both directly applicable with force above ordinary statutes, and art. 5.2 of the Constitution gives ratified human-rights treaties constitutional rank; courts have not, however, derived from them a specific rule prohibiting force to prevent entry.",
+   "implementation": "Does Not Apply",
+   "evidence": "No protection exists, so implementation does not apply. Practice notes for context only: HRW's World Report 2023 on Chile records discriminatory and forceful Carabineros practice against migrants, and press reporting (El País Chile, 30 March 2023) described the military deployment in the northern border zone and a 55% fall in irregular arrivals in three months; these accounts were known to the researcher only from search results and were not opened in this job, and they document the absence rather than the application of a right.",
+   "evidence_sources": [
+    {
+     "title": "HRW, World Report 2023: Chile",
+     "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "El País Chile, 'El despliegue militar en el norte de Chile...'",
+     "url": "https://elpais.com/chile/2023-03-30/el-despliegue-militar-en-el-norte-de-chile-mitiga-la-llegada-de-inmigrantes-sin-papeles-que-cae-un-55-en-tres-meses.html",
+     "year": 2023
+    },
+    {
+     "title": "Resumen Latinoamericano, militarización de fronteras y actuar de Carabineros",
+     "url": "https://www.resumenlatinoamericano.org/2023/03/14/chile-frente-a-la-militarizacion-de-los-territorios-y-el-actuar-de-carabineros-respeto-a-los-derechos-fundamentales-de-pueblos-indigenas-y-poblacion-migrante/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The Ley 21.325 text quoted is the official PDF generated 2 August 2021 (original 2021 text), not the consolidated version in force on 31 December 2023; arts. 24–25 were not verified against the later consolidated text. Art. 33 was cited by the researcher but I did not see its text and do not quote it. I could not verify Chile's general police use-of-force instruments (Carabineros manuals/protocols or any statute on police use of force): they address policing generally and, as far as the record shows, contain no prohibition specific to preventing migrant entry. If such a norm expressly barred force at the border, the answer could change."
+  },
+  "q11": {
+   "question_id": 11,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. The Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325, 2021), Título III, deals only with the formalities of entry: art. 24 requires that entry \"deberá efectuarse por pasos habilitados, con documentos de viaje\" ('must be made through authorized passes, with travel documents'), art. 25 authorizes the President to close passes by supreme decree \"cuando sea necesario para la seguridad interior y exterior, la salud pública o la seguridad de las personas\", and art. 33 lists facultative entry prohibitions. No provision of the migration law mentions force, let alone lethal force, in preventing entry, and the record contains no regulation of police or military use of force applicable to migration control. The Criminal Code's general excuse of legitimate defence concerns the agent's individual criminal liability rather than a prohibition on using lethal force against entrants. General guarantees of the right to life in art. 19 of the Constitution and art. 4 of the American Convention on Human Rights (ratified 1991, directly applicable above statutes) have not been applied by the courts to establish a specific rule on lethal force at the border. Reports from 2022–2023 of armed forces and Carabineros deployed in the northern border zone (reported under Decreto 265/2023) concern the absence of protection, not the implementation of an existing right.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 24",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Entry of persons into national territory and exit from it must be made through authorized passes, with travel documents and provided there are no legal prohibitions in that regard.",
+     "quote_original": "La entrada de personas al territorio nacional y salida de él deberá efectuarse por pasos habilitados, con documentos de viaje y siempre que no existan prohibiciones legales a su respecto."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Art. 25",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Authorized passes may be closed to the transit of persons and goods, temporarily or permanently, by supreme decree ... when necessary for internal security",
+     "quote_original": "Los pasos habilitados podrán ser cerrados al tránsito de personas y mercancías, en forma temporal o definitiva, por decreto supremo dictado en la forma establecida en el inciso precedente, cuando sea necesario para la seguridad interior"
+    }
+   ],
+   "international": "The ICCPR (1972) and American Convention on Human Rights (1991) are directly applicable with force above statutes in Chile, and the Convention's art. 4 protects life; no court decision in the record applies them to lethal force in entry prevention.",
+   "implementation": "Does Not Apply",
+   "evidence": "No protection exists, so implementation does not apply. Practice notes for context only: press reporting (El País Chile, 30 March 2023) on the military deployment at the northern border and HRW World Report 2023 on forceful and discriminatory Carabineros practice against migrants were known to the researcher from search results only and were not opened in this job; none of them concerns a legal standard limiting lethal force in entry prevention.",
+   "evidence_sources": [
+    {
+     "title": "HRW, World Report 2023: Chile",
+     "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+     "year": 2023
+    },
+    {
+     "title": "El País Chile, 'El despliegue militar en el norte de Chile...'",
+     "url": "https://elpais.com/chile/2023-03-30/el-despliegue-militar-en-el-norte-de-chile-mitiga-la-llegada-de-inmigrantes-sin-papeles-que-cae-un-55-en-tres-meses.html",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Same version limitation as q9: arts. 24–25 read from the 2 August 2021 official text of Ley 21.325, not the consolidated 31 December 2023 version. A general statute or Carabineros protocol on the use of force was not in the record and could not be checked; if it contains a general rule that officers may use firearms only when strictly necessary to protect life, a reviewer might argue for 'Yes', as the MRD did for Colombia and Peru, but no such text is verified here."
+  },
+  "q13": {
+   "question_id": 13,
+   "answer": "No, government may punish trafficked or smuggled migrants",
+   "citation": "No exemption from criminal prosecution for trafficked or smuggled migrants in Chile. Ley N° 20.507 (2011) added to the Penal Code (Código Penal) art. 411 bis on migrant smuggling — \"El que con ánimo de lucro facilite o promueva la entrada ilegal al país de una persona que no sea nacional o residente, será castigado con reclusión menor en su grado medio a máximo\" — and art. 411 quáter on trafficking, which punishes whoever, by violence, intimidation, coercion, deceit, abuse of power or exploitation of the victim's vulnerability, \"capte, traslade, acoja o reciba personas para que sean objeto de alguna forma de explotación sexual, incluyendo la pornografía, trabajos o servicios forzados, servidumbre o esclavitud\". Both offences target the smuggler or trafficker, not the migrant, but neither statute nor any other provision in the record exempts victims or smuggled migrants from prosecution for offences they were compelled to commit. The nearest protective provision, art. 33 bis of Decreto Ley N° 1.094 (also inserted by Ley 20.507), gives non-national or non-permanent victims of art. 411 quáter a right to apply for temporary residence of at least six months and bars repatriation where there is grave danger, but says nothing about criminal liability. Chilean academic commentary confirms that the legal order \"carece de una norma expresa\" (lacks an express rule) of non-punishment. Irregular entry is not itself treated as a crime in the migration statute, so smuggled migrants are not punished for entry as such, but no statutory exemption exists.",
+   "sources": [
+    {
+     "instrument": "Código Penal (Penal Code), art. 411 bis, as introduced by Ley N° 20.507 (Ley que Tipifica los Delitos de Tráfico Ilícito de Migrantes y Trata de Personas)",
+     "article": "Art. 411 bis",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319",
+     "quote": "Whoever, for profit, facilitates or promotes the illegal entry into the country of a person who is not a national or resident shall be punished with imprisonment ... and a fine",
+     "quote_original": "El que con ánimo de lucro facilite o promueva la entrada ilegal al país de una persona que no sea nacional o residente, será castigado con reclusión menor en su grado medio a máximo y multa de cincuenta a cien unidades tributarias mensuales."
+    },
+    {
+     "instrument": "Código Penal (Penal Code), art. 411 quáter, as introduced by Ley N° 20.507",
+     "article": "Art. 411 quáter",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319",
+     "quote": "recruits, transports, harbours or receives persons so that they are subjected to some form of sexual exploitation, including pornography, forced labour or services, servitude or slavery",
+     "quote_original": "capte, traslade, acoja o reciba personas para que sean objeto de alguna forma de explotación sexual, incluyendo la pornografía, trabajos o servicios forzados, servidumbre o esclavitud"
+    },
+    {
+     "instrument": "Decreto Ley N° 1.094 (1975), art. 33 bis, as introduced by Ley N° 20.507",
+     "article": "Art. 33 bis",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1024319",
+     "quote": "Victims of the offence in article 411 quáter of the Penal Code who are not nationals or permanent residents shall have the right to apply for authorization of a temporary residence for a minimum period of six months",
+     "quote_original": "Las víctimas del delito previsto en el artículo 411 quáter del Código Penal, que no sean nacionales o residentes permanentes en el país, tendrán derecho a presentar una solicitud de autorización de una residencia temporal por un período mínimo de seis meses"
+    },
+    {
+     "instrument": "Navarro-Dolmestch & Dufraix-Tapia, 'El principio (regla) de no penalización de víctimas de trata de personas en Chile', Pro Jure Revista de Derecho, vol. 65 (2025) (academic commentary)",
+     "article": "Abstract",
+     "url": "https://www.projurepucv.cl/index.php/rderecho/article/view/1537",
+     "quote": "the domestic or supranational legal order lacks an express rule to that effect, as is the case in Chilean law",
+     "quote_original": "el ordenamiento jurídico interno o supranacional carece de una norma expresa en ese sentido, como es el caso del derecho chileno"
+    }
+   ],
+   "international": "Chile ratified the Protocol to Prevent, Suppress and Punish Trafficking in Persons (2003) and the Protocol against the Smuggling of Migrants (2003), both of which recommend non-punishment of smuggled persons and protection of trafficking victims; they apply with force above statutes but contain no self-executing non-punishment rule that Chilean law has implemented.",
+   "implementation": "Does Not Apply",
+   "evidence": "No exemption exists, so implementation does not apply. For context only, the researcher points to the US State Department's 2023 Trafficking in Persons Report (Chile) reporting weak victim protection — 51 victims in specialised care, few prosecutions — and to press reporting on criticism of Chilean courts' leniency toward traffickers, but these sources were not opened in this job and none documents any systematic exemption of trafficked or smuggled migrants from prosecution.",
+   "evidence_sources": [
+    {
+     "title": "US Department of State, 2023 Trafficking in Persons Report: Chile",
+     "url": "https://www.state.gov/reports/2023-trafficking-in-persons-report/chile",
+     "year": 2023
+    },
+    {
+     "title": "El Mostrador, 'EE.UU. fustiga a tribunales chilenos por su mano blanda contra traficantes de personas'",
+     "url": "https://www.elmostrador.cl/noticias/pais/2023/06/22/ee-uu-fustiga-a-tribunales-chilenos-por-su-mano-blanda-contra-traficantes-de-personas",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Ley 21.325 (2021) replaced Decreto Ley 1.094, so the trafficking-victim residence right in DL 1.094 art. 33 bis now sits in the Ley 21.325 humanitarian-residence categories, which I did not read; nothing in the record suggests Ley 21.325 added a non-punishment clause. The Pro Jure commentary was published after the 31 December 2023 cutoff (dated 2025/2026), so it is used only as confirmation that no express non-punishment rule existed, not as law. Note the possible reading that, because smuggling/irregular entry is an administrative infraction rather than a crime in Chile, smuggled migrants are largely not prosecuted for entry as such; however, no statutory exemption exists and migrants may still be prosecuted for related offences (e.g. document offences), so the 'No' option was chosen."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 11540,
+  "cached_tokens": 3456,
+  "out_tokens": 10273,
+  "cost_usd": 0.01263,
+  "error": null,
+  "seconds": 47
+ },
+ "passages": {
+  "9": [
+   true
+  ],
+  "11": [
+   true
+  ],
+  "13": [
+   true,
+   true
+  ]
+ }
+}

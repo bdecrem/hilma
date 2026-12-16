@@ -1,0 +1,153 @@
+{
+ "name": "code-chile-personhood",
+ "output": {
+  "q27": {
+   "question_id": 27,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right through the directly applicable treaty rule of the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios y de sus Familiares, 1990), ratified by Chile by Decreto N° 84 (12 April 2005): article 21 provides that no migrant worker or member of his or her family may be required to surrender identity documents and prohibits anyone from confiscating them. Under articles 5(2) and 6 of the Constitución Política de la República (1980) ratified human-rights treaties are directly applicable with force above ordinary statutes, so the prohibition binds Carabineros, PDI, Servicio Nacional de Migraciones officials and private employers (the usual setting for retention of passports and cédulas). The domestic migration statute contains no express confirmation and, importantly, no contrary authorisation: Ley de Migración y Extranjería (Ley N° 21.325, 2021), article 137, enumerates exhaustively the administrative control measures available against a foreigner in breach of the law — 'alguna de las siguientes medidas de control administrativo respecto de los extranjeros infractores', namely taking a statement, fixing a domicile and periodic reporting — and does not authorise seizure or retention of identity documents. Scope: all migrant workers and members of their families, irrespective of migratory status. There is no specific statutory penalty for confiscation; affected migrants can use the administrative remedies of articles 139-141 and the amparo action.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) (Migration and Foreigners Law)",
+     "article": "art. 137",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "the authorities referred to in article 166 may adopt any of the following administrative control measures in respect of foreign nationals in breach of the law (taking a statement, fixing a domicile, periodic reporting) — no seizure of identity documents is listed",
+     "quote_original": "alguna de las siguientes medidas de control administrativo respecto de los extranjeros infractores"
+    },
+    {
+     "instrument": "Decreto N° 84 (2005), promulgating the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (1990)",
+     "article": "ICMW art. 21",
+     "url": null,
+     "quote": "No migrant worker or member of his or her family shall be required to surrender identity documents; confiscation of such documents is prohibited",
+     "quote_original": ""
+    }
+   ],
+   "international": "The ICMW (ratified 2005, Decreto N° 84) art. 21 supplies the prohibition on surrender/confiscation of identity documents; under art. 5(2) of the 1980 Constitution ratified human-rights treaties are directly applicable and rank above ordinary statutes, so the prohibition is operative domestic law in Chile.",
+   "implementation": "Usually",
+   "evidence": "No practice source was reviewed for this indicator in this coding pass. The protection rests on a ratified treaty (ICMW art. 21) that has no specific domestic implementing statute or criminal penalty, and no documented enforcement action, complaint statistics or ombudsman finding on document confiscation was found in the materials examined. Rated 'Usually' by inference only, from the absence of any documented pattern of confiscation by Chilean authorities and the routine issuing/recognition of cédulas and travel documents by SERMIG, PDI and the Registro Civil; confidence low. If labour-trafficking or employer-retention cases in northern Chile were documented, the rating would fall to 'Sometimes' or 'Rarely'.",
+   "evidence_sources": [],
+   "confidence": "low",
+   "notes": "The statutory search of Ley 21.325 found no confiscation prohibition (no hits for 'confisca', 'decomiso'); the answer therefore rests on the directly applicable ICMW art. 21. The ICMW text was not re-read from its page in this job (quotes left blank); the wording should be verified against the Decreto 84 / dt.gob.cl text. If the MRD requires a domestic statutory provision, the answer would be 'No'."
+  },
+  "q29": {
+   "question_id": 29,
+   "answer": "Yes",
+   "citation": "National law in Chile requires birth registration of every child and expressly excludes the migratory status of the parents as an obstacle. Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes (Ley N° 21.430, 2023), article 26 (Derecho a la identidad), states: 'Todo niño, niña o adolescente tiene derecho, desde su nacimiento, a tener un nombre, una nacionalidad, una lengua de origen y a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación', and adds: 'Estos derechos no se verán afectados ni serán restringidos de manera alguna por la irregularidad migratoria de cualquiera de sus padres y/o madres, sus representantes o de quienes los tuvieren bajo su cuidado.' Irregular status of parents, representatives or caregivers is thus expressly barred as a ground for refusal or delay, and public and private institutions are obliged to recognise and respect the child's identity; the article also provides for assistance to restore identity elements unlawfully deprived. Ley de Migración y Extranjería (Ley N° 21.325, 2021), article 28, deals with the entry of foreign children and requires the procedure to pursue their best interests where they arrive without travel documents. Chilean nationality is not automatic for children of foreigners (ordinary rules apply), but the registration duty itself is unconditional and status-blind. Scope: all children born in Chile or requiring registration, whatever the migratory status of their parents or caregivers.",
+   "sources": [
+    {
+     "instrument": "Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes (Ley N° 21.430, 2023) (Children's Code)",
+     "article": "art. 26",
+     "url": "https://facso.uchile.cl/dam/jcr:604b0b3a-0fa5-4171-bcbb-87f791d5b12d/Ley-21430_15-MAR-2022.pdf",
+     "quote": "Every child has the right, from birth, to a name, a nationality, a language of origin and to be registered in the Servicio de Registro Civil e Identificación, without delay",
+     "quote_original": "Todo niño, niña o adolescente tiene derecho, desde su nacimiento, a tener un nombre, una nacionalidad, una lengua de origen y a ser inscrito en el Servicio de Registro Civil e Identificación, sin dilación."
+    },
+    {
+     "instrument": "Ley de Protección Integral de los Derechos de los Niños, Niñas y Adolescentes (Ley N° 21.430, 2023) (Children's Code)",
+     "article": "art. 26 (final paragraph)",
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1173643",
+     "quote": "These rights shall not be affected or restricted in any way by the migratory irregularity of either parent, their representatives or those having them in their care",
+     "quote_original": "Estos derechos no se verán afectados ni serán restringidos de manera alguna"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) (Migration and Foreigners Law)",
+     "article": "art. 28",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreign children and adolescents entering without travel documents shall be dealt with under the procedure described, always seeking the child's best interests and placement in the care of the competent authority",
+     "quote_original": "o no cuenten con documentos de viaje, deberá darse lugar al procedimiento descrito, procurando en todo momento el interés superior del niño, niña o adolescente"
+    }
+   ],
+   "international": "Convention on the Rights of the Child (ratified 1990), art. 7(1) (registration immediately after birth) and art. 24, and the American Convention on Human Rights art. 18 (right to a name), are directly applicable in Chile under art. 5(2) of the Constitution and reinforce the statutory duty.",
+   "implementation": "Usually",
+   "evidence": "No practice source (registro civil statistics, Defensoría de la Niñez or INDH reports) was read for this indicator; the rating is inferred. Chilean civil registration of births is administered by the Servicio de Registro Civil e Identificación and the statutory rule is unconditional, with the Children's Code in force during 2023, so in the main children born in Chile to migrant parents are registered. It is not rated 'Effectively Always' because no compliance or complaint data were examined and the situation of children of irregular parents specifically was not documented in the materials available; confidence low.",
+   "evidence_sources": [],
+   "confidence": "low",
+   "notes": "Statute verified (Ley 21.430 art. 26, text generated 26-Jul-2023, in force on 31 Dec 2023). No practice evidence was reviewed; the researcher's summary also flagged this as inference. The general registration duty in the civil-registration statute (Ley 4.808) was not read in this job and is not relied on."
+  },
+  "q31": {
+   "question_id": 31,
+   "answer": "Yes",
+   "citation": "National law in Chile mandates the issuing of documents evidencing migrants' identity and residence status. Ley de Migración y Extranjería (Ley N° 21.325, 2021), article 43 (Cédula de identidad): 'Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días', counted from the residence permit taking effect. The cédula must be issued 'de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso de residencia respectivo' — so it reflects the holder's identity and the status/validity recorded in the residence permit — and the Servicio Nacional de Migraciones has access to the cédula data (identity, nationality, date of birth, number and validity). The cédula remains valid while the foreigner proves a residence certificate is pending. Article 44 requires every State body, health or pension institution and public or private educational establishment to request the Registro Civil to assign a Rol Único Nacional to any foreigner requesting its services, the RUN being valid for all purposes; in urgent cases assignment may not obstruct the service and registry officials must travel to enrol the person — this reaches migrants holding no residence permit at all, including irregular ones. Work authorisation is not recorded on the cédula itself but flows from the class of residence permit. Scope: temporary and definitive residents for the cédula; all foreigners, regardless of status, for the RUN.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) (Migration and Foreigners Law)",
+     "article": "art. 43",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Temporary and permanent residents must apply for an identity card from the Servicio de Registro Civil e Identificación within thirty days of the residence permit taking effect",
+     "quote_original": "Los residentes temporales y definitivos deberán solicitar cédula de identidad ante el Servicio de Registro Civil e Identificación, dentro del plazo de treinta días"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) (Migration and Foreigners Law)",
+     "article": "art. 44",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Any State body, pension or private health institution, or public or private educational establishment that needs to assign an identifying number to a foreigner must ask the Registro Civil to assign a Rol Único Nacional",
+     "quote_original": "que requiera asignar un número identificatorio a un extranjero"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) (Migration and Foreigners Law)",
+     "article": "art. 43",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The card shall be issued in accordance with the names and the period of validity recorded in the respective residence permit",
+     "quote_original": "expedirse de conformidad con los nombres y apellidos y plazo de vigencia que registre"
+    }
+   ],
+   "international": "ICMW art. 33(2) (written information on conditions of admission and residence) and ICCPR art. 24(3) / ACHR art. 18 (name and nationality) bear on the duty to document; ratified treaties are directly applicable under art. 5(2) of the Constitution.",
+   "implementation": "Usually",
+   "evidence": "No practice source was read directly in this job. Recurring administrative delays in issuing cédulas and in resolving residence applications (Servicio Nacional de Migraciones backlogs and Registro Civil waiting times during 2022-2023), including individual court orders, are referred to in the research leads but were not verified here. The statutory duty is honoured in the main for regular residents with known administrative gaps, hence 'Usually' rather than 'Effectively Always'; confidence low. Irregular migrants lack residence documents by design, though the RUN mechanism of art. 44 applies to them.",
+   "evidence_sources": [],
+   "confidence": "low",
+   "notes": "Protection answer is based on the verified texts of arts. 43 and 44 of Ley 21.325 (Aug-2021 consolidated text). No practice evidence was available: a reviewer should verify SERMIG/Registro Civil delay data and any 2023-2024 appeals-court rulings ordering issuance. The cédula does not itself record the work-permit class; that is on the residence permit."
+  },
+  "q33": {
+   "question_id": 33,
+   "answer": "Yes",
+   "citation": "National law in Chile makes it unlawful for anyone to destroy documents evidencing a migrant's identity, residence or work status, through the general offence of the Código Penal (Ley N° 1.874, 1874) on the destruction, suppression or concealment, in whole or in part, of a public or private document that may serve as evidence or be detrimental to another (the provisions identified in the research materials as arts. 292-293; their wording could not be verified against LeyChile in this coding pass). A cédula de identidad issued by the Servicio de Registro Civil e Identificación under Ley de Migración y Extranjería (Ley N° 21.325, 2021), article 43, which must be issued 'de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso de residencia respectivo', is a public document, so its destruction or concealment falls under the public-document offence; residence certificates, permits and the Rol Único Nacional assigned under article 44 are likewise protected as documents whose destruction may be punished under the same or the private-document provision. The offence is general in scope: it binds any perpetrator — employers, intermediaries, officials or private persons — and its object is the document and the evidentiary interest it serves, not the holder's migratory status, so regular and irregular migrants alike are covered. Chile has no offence specific to migrant documents; the general criminal rule is the operative protection, supplemented by the anti-trafficking regime where documents are withheld to exploit a worker.",
+   "sources": [
+    {
+     "instrument": "Código Penal (Ley N° 1.874, 1874) (Penal Code)",
+     "article": "provisions on destruction/suppression of documents (research materials cite arts. 292-293; text unverified)",
+     "url": "https://www.luquelaw.co/clkr/norms/codigo-penal/libro-segundo/titulo-vii-3/cap-ii-de-los-atentados-informaticos-y-otras-infraccion/art-293",
+     "quote": null,
+     "quote_original": ""
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325, 2021) (Migration and Foreigners Law)",
+     "article": "art. 43",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The identity card shall be issued in accordance with the names and the period of validity recorded in the respective residence permit",
+     "quote_original": "expedirse de conformidad con los nombres y apellidos y plazo de vigencia que registre"
+    }
+   ],
+   "international": "ICMW art. 21, directly applicable in Chile (Decreto N° 84, 2005; art. 5(2) of the Constitution), prohibits the destruction of migrant workers' identity documents and so reinforces the penal protection.",
+   "implementation": "Usually",
+   "evidence": "No practice source was reviewed for this indicator. No prosecution, complaint or ombudsman finding concerning destruction of a migrant's cédula, residence certificate or permit was identified in the materials examined; the protection is a general criminal provision of long standing, applied in practice through ordinary criminal complaints. Rated 'Usually' by inference only (law honoured in the main, no documented pattern of breach); confidence low. Documented cases of employers retaining or destroying documents in trafficking or labour-exploitation proceedings would move the rating to 'Sometimes'.",
+   "evidence_sources": [],
+   "confidence": "low",
+   "notes": "The researcher's cited text for the Penal Code (a 32-to-144-month sentence) is not Chilean Penal Code wording and the script could not find it on the page; that source should be treated as unreliable and the article numbers/text re-checked against LeyChile (bcn.cl/leychile, Código Penal, version in force 31 Dec 2023) before publication. Quote fields left blank for the Penal Code deliberately rather than reproduce unverified text."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 14773,
+  "cached_tokens": 3456,
+  "out_tokens": 21636,
+  "cost_usd": 0.02432,
+  "error": null,
+  "seconds": 115
+ },
+ "passages": {
+  "27": [
+   true
+  ],
+  "29": [
+   true
+  ],
+  "31": [
+   true,
+   true
+  ],
+  "33": [
+   false
+  ]
+ }
+}

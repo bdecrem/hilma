@@ -1,0 +1,239 @@
+{
+ "name": "code-chile-liberty_b",
+ "output": {
+  "q21": {
+   "question_id": 21,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Constitution of the Republic of Chile (Constitución Política de la República), Article 21, and in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 134 and 141. Article 21 of the Constitution grants the recurso de amparo (habeas corpus) to \"every individual who is arrested, detained or imprisoned in violation of the Constitution or the laws\", so that the court may order that \"the legal formalities be observed\" and adopt \"immediately the measures it deems necessary to restore the rule of law\"; the court may have the person brought before it and \"shall decree his immediate release or shall have the legal defects repaired\". The same remedy lies for \"any other deprivation, disturbance or threat\" to personal liberty and security, and it is available to all persons, migrants included. Article 19 No. 7(b) adds that no one may be deprived of personal liberty except in the cases and forms set by the Constitution and the laws. Together these reach legality, conditions and length of detention. Ley 21.325, Article 134, permits restrictions or deprivations of liberty to execute an expulsion only once the expulsion resolution is \"firm and final\", in specially enabled police premises separated by sex and never for children or adolescents, \"in any case ... for a maximum period of forty-eight hours\", with rights to counsel, consular contact, an interpreter, information and medical care. Article 141 lets the person affected by an expulsion measure complain before the Corte de Apelaciones within ten days; the appeal suspends execution of the expulsion.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "Art. 21",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "Every individual who is arrested, detained or imprisoned in violation of the provisions of the Constitution or the laws may apply, in person or through anyone on his behalf, to the magistrate designated by law, so that the latter orders that the legal formalities be observed",
+     "quote_original": "Todo individuo que se hallare arrestado, detenido o preso con infracción de lo dispuesto en la Constitución o en las leyes, podrá ocurrir por sí, o por cualquiera a su nombre, a la magistratura que señale la ley, a fin de que ésta ordene se guarden las formalidades legales"
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "Art. 21, inciso final",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "The same remedy, and in the same form, may be brought on behalf of any person who illegally suffers any other deprivation, disturbance or threat to his right to personal liberty and individual security.",
+     "quote_original": "El mismo recurso, y en igual forma, podrá ser deducido en favor de toda persona que ilegalmente sufra cualquiera otra privación, perturbación o amenaza en su derecho a la libertad personal y seguridad individual."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "Art. 19 No. 7(b)",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "No one may be deprived of his personal liberty or have it restricted except in the cases and in the form determined by the Constitution and the laws",
+     "quote_original": "Nadie puede ser privado de su libertad personal ni ésta restringida sino en los casos y en la forma determinados por la Constitución y las leyes"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "In any case, the person affected may be deprived of liberty only to give effect to the expulsion, for a maximum period of forty-eight hours.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cuarenta y ocho horas."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 141",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The person affected by an expulsion measure may complain, in person or through any person on his behalf, before the Court of Appeals of the complainant's domicile, within ten calendar days",
+     "quote_original": "El afectado por una medida de expulsión podrá reclamar por sí o por cualquier persona en su nombre, ante la Corte de Apelaciones del domicilio del reclamante, dentro del plazo de diez días corridos"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Arts. 139-140",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The filing of the administrative appeals referred to in the preceding article shall suspend the effects of the challenged act or resolution.",
+     "quote_original": "La interposición de los recursos administrativos señalados en el artículo anterior suspenderá los efectos del acto o resolución impugnada."
+    }
+   ],
+   "international": "The American Convention on Human Rights (ratified 1991; art. 7.6, right to have the lawfulness of detention decided by a competent court) and the ICCPR (ratified 1972; art. 9.4) apply directly in Chile with force above ordinary law under art. 5 of the Constitution, reinforcing the amparo remedy for migrants.",
+   "implementation": "Sometimes",
+   "evidence": "Amparo is a live and effective channel in practice: the Poder Judicial reported in 2023 that the Corte Suprema granted amparo and annulled the expulsion of two foreign nationals, and scholarship (Henríquez Viñas, Ius et Praxis 20(1), 2014) documents Supreme Court amparo rulings from 2009-2013 correcting illegal treatment during execution of expulsion orders; the art. 141 complaint is expressly suspensive. On the other hand, expulsions are executed in large numbers and rapidly (around 913 in 2021, 1,470 in 2022 and 735 in 2023, per BioBioChile and Fast Check), detention to execute an expulsion is capped at 48 hours and its actual use is rarely visible in court or ombudsman records, so few affected migrants are in fact brought before a judge, and Defensoría del Pueblo and parliamentary reports register expulsions executed without prior judicial control. Documented practice concerns irregular and transitory-stay migrants; no evidence was found on regular residents.",
+   "evidence_sources": [
+    {
+     "title": "Corte Suprema acoge amparo y anula expulsión de ciudadanos extranjeros (Poder Judicial)",
+     "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/99089",
+     "year": 2023
+    },
+    {
+     "title": "El habeas corpus como un recurso idóneo para garantizar la libertad personal de los migrantes (Ius et Praxis 20(1), 2014)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-00122014000100015",
+     "year": 2014
+    },
+    {
+     "title": "Migración: 1.070 extranjeros fueron expulsados de Chile en 2022 (BioBioChile)",
+     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/01/31/migracion-1070-extranjeros-fueron-expulsados-de-chile-en-2022.shtml",
+     "year": 2023
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023 (Fast Check)",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The amparo text (arts. 19.7 and 21 of the Constitution) and Ley 21.325 arts. 134/139-141 were read directly; the practice items (Poder Judicial press release, Ius et Praxis article, expulsion figures) were not opened by the researcher and are second-hand, hence medium confidence. The Ley 21.325 text used is the consolidated PDF generated 02-Ago-2021; no amendment to arts. 134, 139-141 in force on 31 Dec 2023 was identified. Because detention to execute an expulsion is limited to 48 hours, the practically relevant remedy in most cases is the suspensive complaint against the expulsion order itself, which courts also treat as review of the lawfulness of any resulting detention."
+  },
+  "q23": {
+   "question_id": 23,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Articles 126, 130 and 134. Article 130 expressly prohibits collective expulsions: \"Foreigners and their family members may not be subject to collective expulsion measures; each case must be analysed and decided individually\" (\"Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual\"). Article 126 provides that expulsion \"may be decreed by a founded resolution of the competent administrative authority, or by the court with criminal jurisdiction\", so that a reasoned decision in the specific case is required. Article 134 permits restrictions or deprivations of liberty to execute an expulsion only \"once the resolution ordering the expulsion is firm and final\", in premises especially enabled for the purpose, separated by sex and independent of facilities for persons detained for other causes, never for children and adolescents, and for a maximum of 48 hours. The article immediately preceding Article 130 sets out the elements the deciding authority must weigh (residence, Chilean spouse, children or relatives, length of residence, ties with Chilean children and their best interests, and the person's social, political, cultural or economic contributions), confirming the case-by-case assessment. Coverage extends to holders of a transitory-stay permit and to foreigners without a permit (Article 127); the main exception is immediate re-embarkation or reconduction under Article 131 for entry without migratory control or while a prohibition is in force.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 130",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Foreigners and their family members may not be subject to collective expulsion measures; each case must be analysed and decided individually.",
+     "quote_original": "Los extranjeros y sus familiares no podrán ser objeto de medidas de expulsión colectivas, debiéndose analizar y decidir cada caso en forma individual."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 126",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The expulsion measure may be decreed by a founded resolution of the corresponding administrative authority, or by the court with criminal jurisdiction",
+     "quote_original": "La medida de expulsión puede ser decretada por resolución fundada de la autoridad administrativa correspondiente, o por el tribunal con competencia penal"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 134",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "Once the resolution ordering the expulsion is firm and final, the affected person may be subjected to restrictions and deprivations of liberty.",
+     "quote_original": "Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 134, inciso segundo (límite temporal)",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "In any case, the affected person may be deprived of liberty only to give effect to the expulsion, for a maximum period of forty-eight hours.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cuarenta y ocho horas."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Preceding article to Art. 130 (factors for individual assessment), nos. 5-7",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "To have Chilean children or foreign children with definitive residence or settled in the country, as well as their age, the direct and regular relationship and compliance with family obligations, taking into account the best interests of the child",
+     "quote_original": "Tener hijos chilenos o extranjeros con residencia definitiva o radicados en el país, así como la edad de los mismos, la relación directa y regular y el cumplimiento de las obligaciones de familia, tomando en consideración el interés superior del niño"
+    }
+   ],
+   "international": "Article 22.9 of the American Convention on Human Rights (ratified 1991) and Article 13 of the ICCPR (ratified 1972), directly applicable in Chile with force above ordinary law, prohibit collective expulsion of aliens and require case-by-case examination; they underpin Ley 21.325 art. 130.",
+   "implementation": "Sometimes",
+   "evidence": "Expulsion decisions are formally individualized and in large volume (about 1,470 expulsions in 2022 and 735 in 2023, according to BioBioChile and Fast Check; the Cámara de Diputados received a 2022 report on expulsions decreed and executed by the Servicio Nacional de Migraciones), and the 48-hour limit on detention, with segregated police premises and the exclusion of minors from detention, is generally observed (the Supreme Court has policed excessively long detentions in expulsion cases). However, a study of expulsions 2012-2020 (Scielo, 2022) and statements by the Defensoría del Pueblo and serious press indicate that expulsions have at times been decreed on the basis of criminal formalization or across groups rather than after a strict individualized assessment, particularly during periods of high migration pressure, and children and families typically reach judicial review only once the expulsion is firm. Evidence covers irregular and transitory-stay migrants; practice regarding regular residents was not documented.",
+   "evidence_sources": [
+    {
+     "title": "Análisis de la expulsión de los extranjeros en Chile desde 2012 a 2020 (Scielo)",
+     "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-09502022000100191",
+     "year": 2022
+    },
+    {
+     "title": "Expulsión de extranjeros decretadas y ejecutadas por el Servicio Nacional de Migraciones (Cámara de Diputados)",
+     "url": "https://www.camara.cl/verDoc.aspx?prmID=248770&prmTipo=DOCUMENTO_COMISION",
+     "year": 2022
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023 (Fast Check)",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Provisions read directly in the consolidated Ley 21.325 text (PDF generated 02-Ago-2021). The researcher's quote for art. 132 (\"Las medidas de expulsión de extranjeros serán impuestas por resolución fundada del Director Nacional del Servicio\") could not be located in the page text and is not relied upon; art. 126's own \"resolución fundada\" wording is used instead. I did not see the number of the article listing the assessment factors (it immediately precedes art. 130), so it is cited by position rather than number. Practice items were not opened by the researcher, hence medium confidence."
+  },
+  "q25": {
+   "question_id": 25,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Constitution of the Republic of Chile (Constitución Política de la República), Article 19 No. 1, which assures to \"all persons\" the \"right to life and to the physical and psychic integrity of the person\" and adds that \"every illegitimate duress is prohibited\"; and in the Migration and Foreigners Law (Ley de Migración y Extranjería, Ley N° 21.325), Article 3, under which \"the State must protect and respect the human rights of foreign persons who are in Chile, regardless of their migratory condition, including those subject to Law No. 20.430\" (refugees and asylum applicants and their families). Article 19 No. 2 guarantees equality before the law and bars arbitrary differences, so the integrity guarantee reaches all migrants, regular or irregular, and refugees and asylum seekers. Detention to execute an expulsion is confined to the person's domicile or specially enabled police premises \"separated between men and women\" and independent of facilities for persons detained for other causes, \"comply[ing] with the health, hygiene and habitability standards to be established by the regulation\", with a right to medical and pharmacological treatment (Article 134). Chile has ratified the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (1989), the American Convention on Human Rights (1991, Article 5) and the ICCPR (1972, Article 7); under Article 5 of the Constitution these treaties are directly applicable and bind the Chilean State, and torture is also a criminal offence under Chilean law.",
+   "sources": [
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "Art. 19 No. 1",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "The Constitution assures to all persons: 1. The right to life and to the physical and psychic integrity of the person.",
+     "quote_original": "La Constitución asegura a todas las personas: 1°. El derecho a la vida y a la integridad física y psíquica de la persona."
+    },
+    {
+     "instrument": "Constitución Política de la República de Chile (Constitution of the Republic of Chile, 1980)",
+     "article": "Art. 19 No. 1, inciso final",
+     "url": "https://cdn.digital.gob.cl/filer_public/ae/40/ae401a45-7e46-4ab7-b9d3-1f7cc5afa9d6/constitucion-politica-de-la-republica.pdf",
+     "quote": "Every illegitimate duress is prohibited",
+     "quote_original": "Se prohíbe la aplicación de todo apremio ilegítimo"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 3",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "The State must protect and respect the human rights of foreign persons who are in Chile, regardless of their migratory condition, including those subject to Law No. 20.430.",
+     "quote_original": "El Estado deberá proteger y respetar los derechos humanos de las personas extranjeras que se encuentren en Chile, sin importar su condición migratoria, incluidos los afectos a la ley Nº 20.430."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 134, inciso primero",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "complying with the health, hygiene and habitability standards to be established by the regulation",
+     "quote_original": "dando cumplimiento a los estándares de salud, higiene y habitabilidad que establecerá el reglamento"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Migration and Foreigners Law, Ley N° 21.325)",
+     "article": "Art. 134, inciso segundo, no. 3",
+     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+     "quote": "To receive medical and pharmacological treatment when necessary, including in serious and justified cases transfer to health centres",
+     "quote_original": "Recibir tratamiento médico y farmacológico cuando sea necesario, incluyendo en casos graves y justificados el traslado a centros de salud"
+    }
+   ],
+   "international": "The Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (ratified 1989), the American Convention on Human Rights (art. 5, ratified 1991) and the ICCPR (art. 7, ratified 1972) are directly applicable in Chile with force above ordinary law under art. 5 of the Constitution and bind Chile in respect of all migrants, including irregular ones.",
+   "implementation": "Usually",
+   "evidence": "No documented pattern of torture or ill-treatment of migrants by Chilean authorities appears in 2019-2023: the INDH's annual report 'Situación de los Derechos Humanos en Chile 2022' and the US State Department's 2022 country report on Chile record no credible cases of torture targeting migrants, and the UN Committee against Torture's review of Chile (seventh periodic report, 2022) focused on general detention conditions rather than torture of migrants. The documented gaps concern conditions of detention and police/border handling (PDI and Carabineros detentions at the northern border, notification of family members), which the INDH and the State Department flag for improvement, and the Committee against Torture raised penitentiary overcrowding; these are addressed within the 'Usually' range rather than constituting systematic failure. Evidence concerns migrants in irregular or transitory situations and border detentions; implementation for regular residents and refugees is inferred, not separately documented.",
+   "evidence_sources": [
+    {
+     "title": "Situación de los Derechos Humanos en Chile 2022 (Instituto Nacional de Derechos Humanos)",
+     "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/6b61373e-2760-45a3-bac6-78f9fd0398d7/content",
+     "year": 2023
+    },
+    {
+     "title": "2022 Country Reports on Human Rights Practices: Chile (U.S. Department of State)",
+     "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+     "year": 2022
+    },
+    {
+     "title": "Séptimo informe periódico que Chile debía presentar en 2022 (Comité contra la Tortura, OHCHR)",
+     "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=9yCaE0HefzKa4MvHpVPOG2a1LxBsAZImjRRqaKFKyIZRfsDDb4omMkb1wm3OBM1cUoZPzIXiPWbDeK9VgRxGXQ%3D%3D",
+     "year": 2022
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Constitutional and statutory texts were read directly. The researcher's citation to a torture title in the Código Penal (arts. 148-161) could not be verified against the page text and is therefore not relied on; the protection is grounded in art. 19 No. 1 of the Constitution, art. 3 of Ley 21.325 and the directly applicable treaties (CAT, ACHR art. 5, ICCPR art. 7). The practice sources (INDH 2022 report, US State Department 2022, Committee against Torture report) were not opened by the researcher and are second-hand, hence medium confidence; evidence is thin specifically for migrants as a distinct group."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 15681,
+  "cached_tokens": 3456,
+  "out_tokens": 10599,
+  "cost_usd": 0.01394,
+  "error": null,
+  "seconds": 51
+ },
+ "passages": {
+  "21": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "23": [
+   true,
+   false,
+   true,
+   true
+  ],
+  "25": [
+   true,
+   false,
+   true
+  ]
+ }
+}

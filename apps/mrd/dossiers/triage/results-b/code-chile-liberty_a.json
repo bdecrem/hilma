@@ -1,0 +1,176 @@
+{
+ "name": "code-chile-liberty_a",
+ "output": {
+  "q15": {
+   "question_id": 15,
+   "answer": "Yes",
+   "citation": "National law in Chile protects this right in the Ley de Migración y Extranjería (Migration and Foreigners Law, Law 21.325 of 2021), article 134. Article 134 permits deprivation of liberty only once the resolution ordering expulsion is final ('Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad') and lists the rights of the person so held: contacting family, legal representatives and lawyers and receiving their visits (no. 1); being informed in writing within the first two hours of the measure of the rights and obligations they hold under the law, the Constitution and ratified human-rights treaties (no. 2); medical treatment (no. 3); 'Comunicarse con su representante consular' (no. 4); an interpreter (no. 5); and a written copy of the information provided (no. 6). Chile is also party to the Vienna Convention on Consular Relations (1963), in force for Chile since 1965 and part of domestic law. The protection is narrow: the express statutory consular right attaches only to the short custody used to execute a final expulsion order (48 hours in the consolidated text consulted, reportedly extended to five calendar days by Law 21.590 of August 2023); article 5 obliges the State to provide migrants 'información íntegra, oportuna y eficaz' about their rights but does not mention consular offices, and no general duty to notify consular authorities of other detentions was located in the excerpts read.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 134, numeral 4",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "4. To communicate with their consular representative.",
+     "quote_original": "Comunicarse con su representante consular."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 134, numeral 2",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "To be informed in writing within the first two hours of the start of the measure of the rights and obligations that assist them under the law and the Constitution of the Republic",
+     "quote_original": "Ser informado dentro de las primeras dos horas del inicio de la medida y por escrito de los derechos y obligaciones que le asisten de conformidad a la ley, la Constitución Política de la República"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 134, inciso primero",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Once the resolution ordering expulsion is final and enforceable, the person concerned may be subjected to restrictions and deprivations of liberty; this measure may only be practised at the person's domicile or in police premises.",
+     "quote_original": "Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 5",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "It is the duty of the State to provide foreigners with complete, timely and effective information about their rights and duties (no mention of consular offices).",
+     "quote_original": "Es deber del Estado proporcionar a los extranjeros información íntegra, oportuna y eficaz acerca de sus derechos"
+    }
+   ],
+   "international": "Chile acceded to the Vienna Convention on Consular Relations (1963), in force for Chile since 1965, whose article 36 duty to inform a detained foreign national of the right to consular communication therefore operates in domestic law; under article 5.2 of the 1980 Constitution ratified treaties are directly applicable and rank above ordinary statutes. The American Convention on Human Rights (ratified 1991) is likewise directly applicable.",
+   "implementation": "Rarely",
+   "evidence": "The protection covers only foreigners held to execute a final expulsion order, and documented practice on consular communication in that narrow group is essentially absent. SJM's Anuario Estadístico de Movilidad Humana en Chile 2023 and a Fast Check report (17 November 2023) record about 735 expulsions in 2023, the lowest figure in five years, with many executed at the border or on release from prison, so article 134 custody is infrequent. No SERMIG, INDH, Ombudsman or NGO monitoring, protocol or complaint data on consular notification during those detentions was found, and no case allowing or denying consular contact was located. The low rating rests on this absence of documented application rather than on a documented pattern of failure, and the sources cover expulsions generally, not consular contact specifically; confidence is low.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 — Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023 (Fast Check)",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The art. 134 excerpt read is from a Ley 21.325 text generated 2 August 2021 (page footer), which caps custody at 48 hours; the researcher's excerpt from a later consolidated text records Ley 21.590 (7 August 2023) substituting 'un plazo máximo de cinco días corridos'. Either version preserves the consular right, but the wording in force on 31 December 2023 should be confirmed on LeyChile. The SJM and Fast Check items were not opened by the researcher in this job, so the expulsion figures are second-hand. A broader consular-notification duty for any arrest or detention comes from the Vienna Convention rather than from the statute; no Chilean court decision on consular communication was located."
+  },
+  "q17": {
+   "question_id": 17,
+   "answer": "Yes",
+   "citation": "National law in Chile prohibits the detention of children on the basis of their migrant status. The Ley de Migración y Extranjería (Migration and Foreigners Law, Law 21.325 of 2021), article 4, on the best interests of the child, guarantees children's rights 'desde su ingreso al país y cualquiera sea la situación migratoria de sus padres o de los adultos que los tengan a su cuidado' and adds that 'Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley'. Article 134, which governs deprivation of liberty to execute an expulsion ('Ejecución de la medida de expulsión'), states that 'En ningún caso se aplicará esta medida a niños, niñas o adolescentes', so custody in police premises or at the domicile for expulsion purposes cannot be applied to children at all. Chile has ratified the Convention on the Rights of the Child (1990), applicable with force above statutes under article 5.2 of the Constitution, and the Children's Code (Ley 21.430 of 2023) places migrant children within the child-protection system. The prohibition is specific: children may still be taken into protective care by the child-protection authority for reasons of protection, and an expulsion order may be issued, but neither amounts to detention on the basis of migrant status.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 4, inciso segundo",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Foreign children and adolescents who commit any migration infraction shall not be subject to the sanctions provided for in this law.",
+     "quote_original": "Los niños, niñas y adolescentes extranjeros que incurrieren en alguna infracción migratoria no estarán sujetos a las sanciones previstas en esta ley."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 4, inciso primero",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "The State shall adopt all administrative, legislative and judicial measures necessary to ensure children's rights from their entry into the country and whatever the migration situation of their parents or of the adults caring for them.",
+     "quote_original": "desde su ingreso al país y cualquiera sea la situación migratoria de sus padres o de los adultos que los tengan a su cuidado"
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 134, inciso primero",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "In no case shall this measure be applied to children or adolescents.",
+     "quote_original": "En ningún caso se aplicará esta medida a niños, niñas o adolescentes."
+    }
+   ],
+   "international": "The Convention on the Rights of the Child (ratified 1990) and the American Convention on Human Rights (ratified 1991) are directly applicable under article 5.2 of the Constitution with force above statutes, and support the statutory bar; article 4 of Ley 21.325 expressly frames the prohibition as giving effect to the child's best interests.",
+   "implementation": "Usually",
+   "evidence": "Practice evidence for the group covered (migrant children facing expulsion) is indirect. SJM's Anuario Estadístico de Movilidad Humana en Chile 2023 and the INDH Informe Nacional de Derechos Humanos 2023 (as summarised by the researcher; neither opened in this job) indicate that the roughly 735 expulsions executed in 2023 targeted adults and that unaccompanied migrant children are referred to the competent child-protection authority (the Tutelar service) under the Children's Code rather than held for migration purposes. No 2023 finding by SERMIG, the INDH or migrant-rights organisations of a child detained on the basis of migrant status was located; press coverage mentions children with expulsion orders or in irregular status, not custodial detention to execute expulsion. The rating is therefore based on the absence of documented breach plus indirect confirmation of the standard; confidence medium.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 — Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Informe Nacional de Derechos Humanos — Instituto Nacional de Derechos Humanos (INDH)",
+     "url": "https://www.indh.cl",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The prohibition read is limited to migration-law sanctions and to custody for executing an expulsion; the Children's Code (Ley 21.430) and the CRC were not read here. Residential protection measures for children taken by the child-protection authority are not detention on the basis of migrant status. Practice evidence is second-hand (the researcher did not open the SJM or INDH documents), hence medium rather than high confidence."
+  },
+  "q19": {
+   "question_id": 19,
+   "answer": "No",
+   "citation": "No protection of this right in Chile. The Ley de Migración y Extranjería (Migration and Foreigners Law, Law 21.325 of 2021), article 134 ('Ejecución de la medida de expulsión'), expressly authorises custody: 'Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad', to be carried out only at the person's domicile or in police premises specially enabled for the purpose, separating men and women and independent of facilities for criminal detainees. The same article adds that 'En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cuarenta y ocho horas' (the consolidated text consulted, generated in 2021; Law 21.590 of 7 August 2023 reportedly replaced this cap with five calendar days). Article 137 provides non-custodial administrative control measures only (taking the relevant statement, fixing a domicile, periodic appearance), but because custody to enforce expulsion is expressly authorised, migration status is in law a ground of deprivation of liberty. The law regulates rather than prohibits it: article 134 grants those held rights to information within two hours, contact with family and lawyers, medical care, consular communication and an interpreter, and article 141 allows the expulsion to be challenged before the Corte de Apelaciones.",
+   "sources": [
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 134, inciso primero",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "Once the resolution ordering expulsion is final and enforceable, the person concerned may be subjected to restrictions and deprivations of liberty.",
+     "quote_original": "Una vez que se encuentre firme y ejecutoriada la resolución que ordena la expulsión, se podrá someter al afectado a restricciones y privaciones de libertad."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 134, inciso final",
+     "url": "https://www.interior.gob.cl/transparencia/doc/MarcoNormativoAplicable/200/8088676.pdf",
+     "quote": "In any case, the person concerned may be deprived of liberty only to give effect to the expulsion, for a maximum period of forty-eight hours.",
+     "quote_original": "En todo caso, el afectado podrá ser privado de libertad únicamente para hacer efectiva la expulsión por un plazo máximo de cuarenta y ocho horas."
+    },
+    {
+     "instrument": "Ley de Migración y Extranjería (Ley N° 21.325) (Migration and Foreigners Law)",
+     "article": "Artículo 137",
+     "url": "https://www.interior.gob.cl/transparenciaactiva/doc/MarcoNormativoAplicable/200/8088476.pdf",
+     "quote": "Administrative control measures, all non-custodial: taking the relevant statement; fixing of domicile; periodic appearance at their offices.",
+     "quote_original": "Tomar la declaración pertinente."
+    }
+   ],
+   "international": "The International Covenant on Civil and Political Rights (ratified 1972) and the American Convention on Human Rights (ratified 1991) are directly applicable under article 5.2 of the Constitution and restrict arbitrary detention, but they do not prohibit short administrative custody for expulsion; they operate as limits on and grounds of review of the power that article 134 confers, not as a prohibition.",
+   "implementation": "Does Not Apply",
+   "evidence": "Does Not Apply: the protection answer is 'No', so no implementation rating is made. For context only, SJM's Anuario Estadístico de Movilidad Humana en Chile 2023 and Fast Check (17 November 2023) record about 735 expulsions in 2023, the lowest in five years, and Human Rights Watch's World Report 2023 criticised the reliance on expulsion while noting that expulsion was concentrated on adults; none of these documents monitors the frequency of article 134 custody or compliance with its time cap.",
+   "evidence_sources": [
+    {
+     "title": "Anuario Estadístico de Movilidad Humana en Chile 2023 — Servicio Jesuita a Migrantes",
+     "url": "https://sjmchile.org/wp-content/uploads/2024/06/Anuario-2023.pdf",
+     "year": 2023
+    },
+    {
+     "title": "Chile ha expulsado 735 extranjeros durante 2023 (Fast Check)",
+     "url": "https://www.fastcheck.cl/2023/11/17/chile-ha-expulsado-735-extranjeros-durante-2023-hasta-ahora-la-menor-cifra-de-los-ultimos-5-anos/",
+     "year": 2023
+    },
+    {
+     "title": "Informe Mundial 2023: Tendencias de los derechos en Chile — Human Rights Watch",
+     "url": "https://www.hrw.org/es/world-report/2023/country-chapters/chile",
+     "year": 2023
+    }
+   ],
+   "confidence": "high",
+   "notes": "The text read (page generated 2 August 2021) contains the 48-hour cap; the researcher's excerpt from a later consolidated text records 'un plazo máximo de cinco días corridos' introduced by Ley 21.590 (7 August 2023). Either wording authorises custody, so the answer is unaffected, but the exact cap in force on 31 December 2023 should be verified on LeyChile. Detention for identity checks by police under other norms was not documented in the material provided; the answer rests on article 134's express authorisation of custody to enforce expulsion."
+  }
+ },
+ "meta": {
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "turns": 1,
+  "rejected": 0,
+  "in_tokens": 10926,
+  "cached_tokens": 0,
+  "out_tokens": 17556,
+  "cost_usd": 0.01948,
+  "error": null,
+  "seconds": 81
+ },
+ "passages": {
+  "15": [
+   true
+  ],
+  "17": [
+   true,
+   true
+  ],
+  "19": [
+   true,
+   true
+  ]
+ }
+}

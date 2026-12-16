@@ -1,0 +1,36 @@
+{
+ "n": 64,
+ "A": 48,
+ "B": 51,
+ "opus": 50,
+ "hybrid": 50,
+ "easy": 45,
+ "easy_right": 35,
+ "slipped": 10,
+ "slipped_opus_right": 1,
+ "iffy": 19,
+ "iffy_opus_right": 15,
+ "iffy_A_right": 13,
+ "why": {
+  "A quote": 7,
+  "disagree": 3,
+  "B quote": 9,
+  "no passage": 1
+ },
+ "why_sets": {
+  "A quote": 6,
+  "disagree": 3,
+  "B quote": 9,
+  "A quote; no passage": 1
+ },
+ "agree": 61,
+ "agree_right": 48,
+ "cost": {
+  "in_tokens": 294927,
+  "cached_tokens": 55296,
+  "out_tokens": 258941,
+  "cost_usd": 0.3194,
+  "seconds": 1224,
+  "opus_usd": 18.1532
+ }
+}
