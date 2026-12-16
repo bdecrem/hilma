@@ -26,8 +26,9 @@ prices (research + checks).
 
 
 
+
 <!-- progress -->
-## Progress at 6:28PM
+## Progress at 6:43PM
 
 Plan usage: 
 
@@ -45,7 +46,7 @@ argentina update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 
 argentina backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina backcheck claude research 17/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 ```
-Checks run so far: 95 sessions, $71.19 at API prices.
+Checks run so far: 547 sessions, $71.01 at API prices.
 <!-- /progress -->
 
 ## The six versions

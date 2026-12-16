@@ -1,0 +1,26 @@
+{
+ "name": "code-argentina-labor_a",
+ "output": null,
+ "meta": {
+  "turns": 1,
+  "calls": 0,
+  "searches": 0,
+  "reads": 0,
+  "rejected": 0,
+  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "mode": "scratch",
+  "seconds": 931,
+  "out_tokens": 0,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "cost_usd": 0
+ },
+ "opened": [],
+ "searches": []
+}
