@@ -1,0 +1,49 @@
+{
+ "name": "argentina-update-ink-quotes-labor_b",
+ "key": "labor_b",
+ "country": "argentina",
+ "job": "update",
+ "research": "ink",
+ "check": "quotes",
+ "qids": [
+  101,
+  113,
+  115,
+  117
+ ],
+ "meta": {
+  "model": "claude-sonnet-5-5",
+  "effort": "low",
+  "started": "2026-12-16T02:38:01.162Z",
+  "pages": [],
+  "searches": [],
+  "cost_usd": 0,
+  "error": "Claude Code returned an error result: Failed to authenticate: OAuth session expired and could not be refreshed",
+  "limit": false,
+  "turns": 1,
+  "usage": {
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "input_tokens": 0,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "output_tokens": 0,
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "",
+   "iterations": [],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 0.02
+ },
+ "output": null
+}
