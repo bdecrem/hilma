@@ -32,10 +32,11 @@ prices (research + checks).
 
 
 
-<!-- progress -->
-## Progress at 7:09PM
 
-Plan usage: 
+<!-- progress -->
+## Progress at 7:14PM
+
+Plan usage: 38% used · 3h 14m of 5h · resets Dec 15 at 9pm (America/Los_Angeles)
 
 ```
 chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 4 · redo 2
