@@ -16,36 +16,155 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-15T21:30:58.014Z",
-  "pages": [],
-  "searches": [],
-  "cost_usd": 0,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
-  "limit": true,
-  "turns": 1,
-  "usage": {
-   "output_tokens_details": {
-    "thinking_tokens": 0
+  "started": "2026-12-16T00:01:01.596Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 9 | Artículo 21 | Artículo 141 | Artículo 134 | Artículo 71 | Artículo 13",
+    "ok": true
    },
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "no es constitutiva de delito | igual protección de los derechos | Corporaciones de Asistencia Judicial | intérprete | 411 quáter | fechaVersion | Promulgacion",
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15261-25",
+    "find": "Estado | Ley N | Oficio | Cámara | 2026",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Ley 21.655 | Ley 21.589 | 119 bis | Ley 21.7 | presidio",
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/2026/10/19/nuevas-reglas-para-expulsiones-administrativas-a-pasos-de-ser-ley/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.senado.cl/comunicaciones/noticias/persisten-dudas-sobre-calificacion-juridica-del-proyecto-que-tipifica-el",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 3.- | Artículo 13.- | Artículo 77.- | Artículo 5.- | Artículo 32.- ",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Los extranjeros que se vean afectados | trato especial | Los residentes temporales e",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595",
+    "find": "Artículo 291 | Artículo 108.- | Artículo 109.- | Artículo 111.- | intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595",
+    "find": "Artículo 291 | Artículo 108.- | Artículo 109.- | Artículo 111.- | intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=176595&idVersion=2026-01-01",
+    "find": "Artículo 291 | se considera víctima | La querella podrá ser interpuesta | sordo",
+    "ok": true
+   },
+   {
+    "url": "https://enestrado.com/estaba-imposibilitado-de-entender-imputaciones-al-no-hablar-espanol-corte-suprema-anula-formalizacion-contra-ciudadano-haitiano-porque-en-la-audiencia-no-habia-traductor/",
+    "find": "Rol | intérprete | 8 | gratuit",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "La igual protección de la ley | La ley arbitrará los medios | Toda persona imputada de delito | Es deber de los órganos del Estado respetar",
+    "ok": true
+   },
+   {
+    "url": "https://www.policinglaw.info/assets/downloads/Human_Rights Committee_Concluding_Observations_on_Chile_(2024).pdf",
+    "find": "migrant | expulsion | legal assistance | interpret",
+    "ok": true
+   },
+   {
+    "url": "https://digitallibrary.un.org/record/4047370/files/CCPR_C_CHL_CO_7-ES.pdf",
+    "find": "migrantes | expulsi | asistencia letrada | asistencia jurídica | perfil",
+    "ok": true
+   },
+   {
+    "url": "https://docs.un.org/es/CCPR/C/CHL/CO/7",
+    "find": "migrantes | expulsi | asistencia jurídica | intérprete",
+    "ok": false
+   },
+   {
+    "url": "https://media-front.elmostrador.cl/2024/04/CCPR_C_CHL_CO_7_57816_S-1.pdf",
+    "find": "migrant | expuls | asistencia | intérprete | perfil racial",
+    "ok": true
+   },
+   {
+    "url": "https://media-front.elmostrador.cl/2024/04/CCPR_C_CHL_CO_7_57816_S-1.pdf",
+    "find": "refugiad | solicitantes de asilo | no devolución | reconducci | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 132 bis | pasos no habilitados | reclusión | Código Penal",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 119 | Artículo 105.- | Artículo 125 | Ley de Migración y Extranjería será",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "ley delito ingreso clandestino Chile publicada Diario Oficial 2026 modifica ley 21.325",
+   "\"ingreso clandestino\" delito ley promulgada Kast Diario Oficial",
+   "delito ingreso clandestino Cámara despacha ley Chile junio julio agosto septiembre 2026",
+   "\"ley 21.325\" modificación 2026 \"ingreso clandestino\" publicada ley número",
+   "ley expulsiones administrativas boletín 16836 publicada Diario Oficial promulga ley noviembre 2026",
+   "Tribunal Constitucional control proyecto expulsión administrativa ley 21.325 diciembre 2026 publicada nueva ley migración",
+   "Corte Suprema amparo haitiano audiencia sin intérprete anula formalización 2021 rol \"8.2\" \"gratuitamente por el traductor\"",
+   "Defensoría Penal Pública intérpretes imputados extranjeros creole audiencias 2024 2025",
+   "Corporación de Asistencia Judicial migrantes expulsión reclamación defensa jurídica gratuita oficina migrantes 2024 2025",
+   "INDH informe anual 2024 2025 expulsiones migrantes defensa jurídica asistencia letrada vuelos expulsión",
+   "CCPR/C/CHL/CO/7 concluding observations Chile migrants expulsion legal assistance",
+   "Comité de Derechos Humanos 2024 Chile observaciones finales migrantes expulsiones colectivas \"asistencia jurídica\" reconducción"
+  ],
+  "cost_usd": 1.4024479,
+  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "limit": false,
+  "turns": 34,
+  "usage": {
+   "input_tokens": 64,
+   "cache_creation_input_tokens": 91255,
+   "cache_read_input_tokens": 1843116,
+   "output_tokens": 8591,
+   "output_tokens_details": {
+    "thinking_tokens": 3409
+   },
    "server_tool_use": {
     "web_search_requests": 0,
     "web_fetch_requests": 0
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 91255,
     "ephemeral_5m_input_tokens": 0
    },
-   "inference_geo": "",
+   "inference_geo": "global",
    "iterations": [],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 0.03
+  "minutes": 138.4
  },
  "output": null
 }

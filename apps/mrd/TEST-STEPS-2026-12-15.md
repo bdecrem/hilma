@@ -24,10 +24,11 @@ prices (research + checks).
 
 
 
-<!-- progress -->
-## Progress at 4:38PM
 
-Plan usage: 9% used · 38m of 5h · resets Dec 15 at 9pm (America/Los_Angeles)
+<!-- progress -->
+## Progress at 6:22PM
+
+Plan usage: 
 
 ```
 chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 4 · redo 2
@@ -43,7 +44,7 @@ argentina update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 
 argentina backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina backcheck claude research 17/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 ```
-Checks run so far: 90 sessions, $65.78 at API prices.
+Checks run so far: 95 sessions, $71.19 at API prices.
 <!-- /progress -->
 
 ## The six versions

@@ -1,0 +1,89 @@
+{
+ "name": "chile-dossier-ink-redo-expulsion_b",
+ "key": "expulsion_b",
+ "country": "chile",
+ "job": "dossier",
+ "research": "ink",
+ "check": "redo",
+ "qids": [
+  55
+ ],
+ "meta": {
+  "model": "claude-fable-5-2",
+  "effort": "high",
+  "started": "2026-12-16T00:13:37.386Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+    "find": "Artículo 26 | Artículo 27 | Artículo 28 | informar | frontera | manifiestamente",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 131 | refugio | asilo | Artículo 5 | reconducido | Artículo 10",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1022906",
+    "find": "Artículo 36 | Artículo 37 | informar | frontera | Artículo 35",
+    "ok": false
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 26 | Artículo 27 | Artículo 28 | informar | información | manifiestamente",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 131 | refugio | refugiado | Artículo 5°.- | ser informado | Artículo 132",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1022906",
+    "find": "Artículo 36 | Artículo 37 | informar | información | frontera",
+    "ok": false
+   }
+  ],
+  "searches": [],
+  "cost_usd": 0.22002699999999997,
+  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "limit": false,
+  "turns": 7,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 10554,
+   "cache_read_input_tokens": 8821,
+   "output_tokens": 1229,
+   "output_tokens_details": {
+    "thinking_tokens": 282
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 10554,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 683,
+     "cache_read_input_tokens": 7209,
+     "cache_creation_input_tokens": 4957,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4957
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 126.79
+ },
+ "output": null
+}

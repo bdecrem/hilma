@@ -11,130 +11,134 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-15T21:28:01.217Z",
+  "started": "2026-12-16T00:01:01.622Z",
   "pages": [
    {
-    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
-    "find": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189483",
+    "find": "Artículo 7 | Artículo 10 | Artículo 11 | armas de fuego | último recurso | Artículo 2",
     "ok": true
    },
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
-    "find": null,
+    "find": "Artículo 7 | Artículo 12 | potencialmente letal | arma letal | fuga | frontera | fronteriz",
     "ok": true
    },
    {
-    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Artículo 7 | Artículo 12 | potencialmente letal | armas letales | fuga | fronter | Artículo 11 | Artículo 1",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189483&idParte=10406867",
     "find": "Artículo 10 | Artículo 11 | armas de fuego | último recurso | Regla",
     "ok": true
    },
    {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
-    "find": "Artículo 8 | Artículo 11 | Artículo 12 | Regla Nº 8 | armamento letal | fronter | Artículo 15 | Artículo 18",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Regla Nº 8 | Regla Nº 1 | Artículo 13 | Artículo 16 | Artículo 17 | Artículo 18 | Artículo 19 | decreto con fuerza de ley | Artículo transitorio",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483&idVersion=2023-02-20&idLey=&tipoVersion=&cve=&agr=",
+    "find": "Artículo 10 | Artículo 11 | armas de fuego | último recurso | Regla",
     "ok": true
    },
    {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": null,
+    "find": "poner en peligro la vida del personal | Artículo 3.- Principios | Artículo 4 | Artículo 5 | Prohibi",
     "ok": true
    },
    {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1189483",
-    "find": null,
-    "ok": true
-   },
-   {
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "Regla Nº 5 | Regla Nº 8 | Artículo 13 | Artículo 14 | Artículo 15 | Artículo 16 | Artículo 17 | Artículo 18 | Artículo 19 | Artículo transitorio",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/05/44517/01/2850608.pdf",
+    "find": "decreto con fuerza de ley | quincuagésima tercera | prorróg | Prorróg | uso de la fuerza",
     "ok": true
    },
    {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "poner en peligro la vida | se niegue a desprenderse",
-    "ok": true
-   },
-   {
-    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483&idVersion=2023-02-20&idLey=&tipoVersion=&cve=&agr=&subagr=&comp=&tipCat=&npagina=&tipoParte=0&idParte=&buscar=",
-    "find": "Artículo 10 | Artículo 11 | armas de fuego | último recurso",
-    "ok": true
-   },
-   {
-    "url": "https://vlex.cl/vid/regula-facultad-resguardo-areas-940407578",
-    "find": "Artículo 10 | Artículo 11 | armas de fuego | último recurso",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229756",
-    "find": "decreto con fuerza de ley | uso de la fuerza | prorróga | Prorrógase | ley Nº 21.849",
+    "find": "Página 5 de 6 | conminado",
     "ok": true
    },
    {
     "url": "https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/",
-    "find": "disparos | heridos | Fiscalía | Ministerio Público | reglas",
+    "find": "disparos | Fiscalía | lesionad | heridos | reglas de uso de la fuerza",
     "ok": true
    },
    {
-    "url": "https://www.theclinic.cl/2024/02/03/pdi-balazos-colchane-migrantes-ilegales/",
-    "find": null,
+    "url": "https://www.elmostrador.cl/aqui-arica/2026/08/25/escudo-fronterizo-de-kast-contrabandistas-atacan-a-balazos-a-patrulla-del-ejercito/",
+    "find": "disparos | reglas de uso de la fuerza | heridos | Fiscalía | migrantes",
     "ok": true
    },
    {
-    "url": "https://www.cnnchile.com/pais/militares-chilenos-detenidos-incidente-migrante-colchane/",
-    "find": null,
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189669&idVersion=&idLey=&tipoVersion=&cve=&agr=",
+    "find": "uso de la fuerza | modificaciones | 2026 | Artículo quinto | Artículo sexto",
     "ok": true
    },
    {
-    "url": "https://www.emol.com/noticias/Nacional/2025/10/30/1181934/militar-escopeta-atacado-bolivianos-colchane.html",
-    "find": null,
+    "url": "https://www.elmostrador.cl/aqui-arica/2026/08/25/escudo-fronterizo-de-kast-contrabandistas-atacan-a-balazos-a-patrulla-del-ejercito/",
+    "find": "segundo incidente de gravedad | personal militar desplegado | primer incidente | Reglas de Uso | falleci",
     "ok": true
    },
    {
-    "url": "https://www.policinglaw.info/assets/downloads/Human_Rights Committee_Concluding_Observations_on_Chile_(2024).pdf",
-    "find": "border | migrants | armed forces | use of force | firearms",
+    "url": "https://radiopaulina.cl/wp-content/uploads/2023/09/672992758-Indh-en-Terreno-Frontera-Norte.pdf",
+    "find": "uso de la fuerza | Fuerzas Armadas | militar | armas | DFL",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=&idLey=&tipoVersion=&cve=&agr=&subagr=&comp=&tipCat=&npagina=&tipoParte=0&idParte=&buscar=",
-    "find": "zonas fronterizas | reglas de uso de la fuerza",
+    "url": "https://www.hrw.org/es/world-report/2026/country-chapters/chile",
+    "find": "migrantes | frontera | militar | uso de la fuerza",
     "ok": true
    },
    {
-    "url": "https://eldesconcierto.cl/2024/12/05/discriminacion-y-violencia-policial-contra-migrantes-en-colchane",
-    "find": "disparo | arma | militar | fuerza | violencia",
+    "url": "https://www.amnesty.org/es/location/americas/south-america/chile/report-chile/",
+    "find": "migrantes | frontera | militar | uso de la fuerza | refugiad",
     "ok": true
    },
    {
-    "url": "https://digitallibrary.un.org/record/4047370/files/CCPR_C_CHL_CO_7-EN.pdf",
-    "find": "border | migrants | armed forces | firearms | critical infrastructure",
+    "url": "https://www.t13.cl/noticia/nacional/militares-disparan-contra-van-17-migrantes-intentaban-ingresar-forma-irregular-1-2-2024",
+    "find": "disparos | Fiscalía | Ministerio Público | heridos | lesionad",
     "ok": true
    },
    {
-    "url": "https://www.hrw.org/world-report/2025/country-chapters/chile",
-    "find": "border | migrants | military | force",
+    "url": "https://bibliotecadigital.indh.cl/items/a60af447-fa6b-4444-872c-572a23495ac6",
+    "find": "uso de la fuerza | Fuerzas Armadas | militar | resumen",
+    "ok": true
+   },
+   {
+    "url": "https://www.cnnchile.com/pais/cierre-fronterizo-auditoria-total-y-destrabar-inversion-los-primeros-decretos-e-instrucciones-firmados-por-kast_20260311/",
+    "find": "Uso de la Fuerza | DFL | zona militar | Zona Militar",
+    "ok": true
+   },
+   {
+    "url": "https://www.timeline.cl/indh-manifesto-preocupacion-por-presencia-de-militares-en-las-fronteras-del-norte-del-chile/",
+    "find": "INDH | armas | orden público | protocolos",
     "ok": true
    }
   ],
   "searches": [
-   "DFL 1 2023 Ministerio del Interior resguardo áreas zonas fronterizas reglas uso de la fuerza Fuerzas Armadas bcn.cl leychile",
-   "Ley 21.849 reglas de uso de la fuerza RUF publicada Diario Oficial bcn.cl",
-   "militares disparos migrantes frontera Colchane uso de la fuerza INDH 2024 2025 2026",
-   "\"decreto con fuerza de ley\" \"resguardo de las áreas de zonas fronterizas\" \"Artículo 11\" \"Regla Nº 8\" armas de fuego último recurso diariooficial 20 febrero 2023",
-   "migrante muerto disparo militares frontera norte Chile Colchane baleado Ejército 2026",
-   "INDH informe frontera norte militarización uso de la fuerza personas migrantes misión de observación Colchane 2024 2025",
-   "Human Rights Committee OR \"Committee on Migrant Workers\" concluding observations Chile armed forces border use of force migrants 2024 2025",
-   "Plan Escudo Fronterizo militares disparos migrantes frontera 2026 herido baleado paso no habilitado Ejército \"reglas de uso de la fuerza\""
+   "DFL 1 2023 Ministerio del Interior resguardo áreas zonas fronterizas Fuerzas Armadas reglas uso de la fuerza bcn.cl leychile",
+   "Ley 21.849 reglas de uso de la fuerza RUF Chile 2026 bcn.cl leychile",
+   "militares disparan migrantes frontera Colchane muerto herido disparo Ejército migrante 2025 2026",
+   "INDH informe frontera norte Colchane Fuerzas Armadas uso de la fuerza migrantes resguardo zonas fronterizas observación",
+   "prorroga vigencia decreto supremo N° 78 de 2023 resguardo áreas zonas fronterizas noviembre 2026 Diario Oficial",
+   "Escudo Fronterizo Kast militares frontera norte disparos migrante muerto herido Fiscalía investigación 2026",
+   "Kast modifica reglas de uso de la fuerza frontera decreto zonas fronterizas militares \"uso de la fuerza\" ingresos clandestinos marzo 2026",
+   "\"zona militar\" frontera Bolivia decreto Kast 2026 Diario Oficial recinto militar Colchane reglas uso de la fuerza DFL 1 2023 modificación proyecto de ley",
+   "Human Rights Watch World Report 2026 Chile migrantes frontera militares uso de la fuerza",
+   "INDH Informe Anual 2025 OR 2026 frontera norte militares migrantes uso de la fuerza disparos Escudo Fronterizo observación INDH",
+   "Chile frontera norte 2026 militares \"disparos\" migrantes zanja Colchane Chacalluta herido OR fallecido \"migrante\" Ejército investigación Fiscalía INDH querella",
+   "decreto \"zona militar\" frontera Bolivia Ministerio de Defensa 2026 Diario Oficial declaración zona militar Tarapacá Escudo Fronterizo publicado"
   ],
-  "cost_usd": 1.6230774000000003,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
-  "limit": true,
-  "turns": 29,
+  "cost_usd": 1.9996985,
+  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "limit": false,
+  "turns": 34,
   "usage": {
-   "input_tokens": 18,
-   "cache_creation_input_tokens": 74007,
-   "cache_read_input_tokens": 267116,
-   "output_tokens": 7225,
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 85656,
+   "cache_read_input_tokens": 597415,
+   "output_tokens": 9133,
    "output_tokens_details": {
-    "thinking_tokens": 3064
+    "thinking_tokens": 4409
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -142,27 +146,15 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 74007,
+    "ephemeral_1h_input_tokens": 85656,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
-   "iterations": [
-    {
-     "input_tokens": 2,
-     "output_tokens": 885,
-     "cache_read_input_tokens": 61831,
-     "cache_creation_input_tokens": 12176,
-     "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 12176
-     },
-     "type": "message"
-    }
-   ],
+   "iterations": [],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 3.51
+  "minutes": 139.55
  },
  "output": null
 }

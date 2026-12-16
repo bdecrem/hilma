@@ -14,33 +14,111 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-15T21:30:45.082Z",
+  "started": "2026-12-16T00:01:01.590Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "retener | retención | documentos de identidad | Artículo 43 | Artículo 44 | cédula de identidad",
+    "find": "retener | retención | documentos de identidad | pasaporte | cédula de identidad | Artículo 43 | Artículo 44",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2021/04/20/42934/01/1930044.pdf",
+    "find": "retener | retenga | retención | documento | Artículo 43 | Artículo 44 | cédula",
+    "ok": false
+   },
+   {
+    "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
+    "find": "retener | retenga | retención | documentos | Artículo 43 | Artículo 44 | cédula de identidad",
     "ok": true
    },
    {
     "url": "https://www.interior.gob.cl/transparencia/doc/new2021//01A652956BB6B3BD1A9/2023/11/LEY/21325-6E9D.pdf",
-    "find": "retención | retener | Artículo 43 | Artículo 44 | Artículo 17 | inscri | documento",
+    "find": "Artículo 3.- | Artículo 13.- | Artículo 14.- | actividades remuneradas | Artículo 9.- | Artículo 16.-",
     "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/wp-content/uploads/2022/07/5.2.-ICA-SAN-MIGUEL-ROL-N°433-–-2022.pdf",
+    "find": "retención | documentos de identidad | Convención | resuelve | acoge | rechaza",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
+    "find": "Art. 193 | Art. 194 | Art. 242 | Art. 470 | destruyere | ocultare | inutilizare",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1984&idVersion=2025-01-01",
+    "find": "destruyere u ocultare | inutilizando | Art. 470 | Art. 242",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1984&idVersion=2025-01-01",
+    "find": "algún proceso, expediente | ART. 193 | ART. 194 | ART. 484 | ART. 487",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1984&idVersion=2025-01-01",
+    "find": "ART. 470 | ART. 411 quáter",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1173643",
+    "find": "Artículo 26.- | irregularidad migratoria",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1173643",
+    "find": "procedimientos sencillos y rápidos",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=24639",
+    "find": "Art. 28 | Art. 29 | sesenta días | nacimiento",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/?p=198161",
+    "find": "circular | inscripción | transeúnte | irregular",
+    "ok": true
+   },
+   {
+    "url": "https://www.chilevision.cl/noticias/nacional/hijo-de-extranjero-transeunte-defensoria-de-la-ninez-cuestiona-circular-del-registro-civil/amp/",
+    "find": "Defensoría | circular | inscripción | irregular",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549",
+    "find": "Artículo 43.- | Artículo 44.- | Artículo 70.- | Última modificación | Versión",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549&idVersion=2026-12-01",
+    "find": "Artículo 43.- | Artículo 44.- | Artículo 70.- | Ley 21730 | Ley 21655",
+    "ok": false
    }
   ],
   "searches": [
-   "Chile ley prohíbe retener documentos de identidad trabajador extranjero empleador"
+   "Chile ley prohíbe retener documentos de identidad trabajador extranjero empleador pasaporte",
+   "\"retención de documentos\" trabajadores migrantes Chile Dirección del Trabajo dictamen pasaporte",
+   "recurso de protección retención pasaporte extranjero empleador Corte de Apelaciones Chile \"pasaporte\" retenido ilegal arbitrario",
+   "Convención trabajadores migratorios artículo 21 Chile decreto 84 2005 aplicación directa tribunales confiscar documentos identidad",
+   "Código Penal Chile artículo 470 N° 5 \"destruyendo o inutilizando en todo o en parte algún proceso, expediente, documento\"",
+   "Ley 4.808 Registro Civil artículo 28 \"dentro del plazo de sesenta días\" nacimiento inscripción",
+   "Chile inscripción de nacimiento hijos de migrantes irregulares Registro Civil \"extranjero transeúnte\" 2023 2024 informe apatridia",
+   "CMW/C/CHL/CO/2 concluding observations Chile birth registration children of migrants irregular",
+   "ley modifica ley 21.325 migración publicada Diario Oficial 2026"
   ],
-  "cost_usd": 0.1641317,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
-  "limit": true,
-  "turns": 4,
+  "cost_usd": 0.9871262000000001,
+  "error": "Claude Code returned an error result: Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.",
+  "limit": false,
+  "turns": 27,
   "usage": {
-   "input_tokens": 4,
-   "cache_creation_input_tokens": 15715,
-   "cache_read_input_tokens": 14668,
-   "output_tokens": 1175,
+   "input_tokens": 38,
+   "cache_creation_input_tokens": 66929,
+   "cache_read_input_tokens": 749440,
+   "output_tokens": 9628,
    "output_tokens_details": {
-    "thinking_tokens": 723
+    "thinking_tokens": 5794
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -48,19 +126,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 15715,
+    "ephemeral_1h_input_tokens": 66929,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 280,
-     "cache_read_input_tokens": 13013,
-     "cache_creation_input_tokens": 4357,
+     "output_tokens": 203,
+     "cache_read_input_tokens": 67957,
+     "cache_creation_input_tokens": 627,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 4357
+      "ephemeral_1h_input_tokens": 627
      },
      "type": "message"
     }
@@ -68,7 +146,7 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 0.32
+  "minutes": 139.89
  },
  "output": null
 }

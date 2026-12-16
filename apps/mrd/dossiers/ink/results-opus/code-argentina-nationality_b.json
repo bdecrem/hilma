@@ -2,29 +2,37 @@
  "name": "code-argentina-nationality_b",
  "output": null,
  "meta": {
-  "turns": 30,
-  "calls": 29,
-  "searches": 5,
-  "reads": 24,
+  "turns": 28,
+  "calls": 27,
+  "searches": 8,
+  "reads": 19,
   "rejected": 0,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 456,
-  "out_tokens": 6280,
+  "seconds": 8466,
+  "out_tokens": 6086,
   "tokens": {
-   "input": 1239,
-   "output": 6280,
-   "cache_read": 734268,
-   "cache_write": 59053
+   "input": 1225,
+   "output": 6086,
+   "cache_read": 373161,
+   "cache_write": 38615
   },
-  "cost_usd": 0.7447
+  "cost_usd": 0.5022
  },
  "opened": [
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
-   "find": "ARTICULO 17 | ARTICULO 20 | ARTICULO 61"
+   "find": "ARTICULO 17 | ARTICULO 61 | ARTICULO 23 | ARTICULO 34"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "Nacionales de los Estados Parte del MERCOSUR | Razones humanitarias"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 17.- | ARTICULO 61.-"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=346",
@@ -35,95 +43,70 @@
    "find": null
   },
   {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48487/texact.htm",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48444/texact.htm",
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48487/actualizacion",
+   "url": "https://www.argentina.gob.ar/normativa/buscar?tipo_norma=1&numero=27512",
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/buscar?tipo=Ley&numero=27512",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48444",
    "find": null
   },
   {
-   "url": "https://www.saij.gob.ar/busqueda?o=0&p=25&f=Total%7CTipo+de+Documento/Legislaci%C3%B3n%7CFecha%7COrganismo%7CPublicaci%C3%B3n%7CTema%7CEstado+de+Vigencia%7CAutor%7CJurisdicci%C3%B3n&s=fecha-rango%7CDESC&v=colapsada&r=numero-norma%3A27512",
+   "url": "https://www.saij.gob.ar/busqueda?o=0&p=25&f=Total%7CTipo+de+Documento%2FLegislaci%F3n%2FLey%7CFecha%7COrganismo%7CPublicaci%F3n%7CTema%7CEstado+de+Vigencia%7CAutor%7CJurisdicci%F3n&s=fecha-rango%7CDESC&v=colapsada&t=ley+346+ciudadania",
    "find": null
   },
   {
-   "url": "https://duckduckgo.com/html/?q=Ley+27512+apatridas+infoleg",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327589",
    "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/obtener-la-ciudadania-argentina-por-naturalizacion",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=ley+27512+apatridas+infoleg",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=ley+346+ciudadania+infoleg",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/texact.htm",
+   "find": null
+  },
+  {
+   "url": "https://leyes-ar.com/ley_general_de_reconocimiento_y_proteccion_de_las_personas_apatridas/27.htm",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+   "find": "Art. 2° | renuncia | Art. 8 | Art. 15"
   },
   {
    "url": "https://indicadores.ar/legislacion/nacional/ley-27512",
-   "find": "INFOLEG | naturaliza | ARTÍCULO 1"
+   "find": "naturaliz | infoleg | Artículo 2"
   },
   {
-   "url": "https://html.duckduckgo.com/html/?q=infoleg+ley+346+ciudadania+norma.htm",
-   "find": null
+   "url": "https://jurisprudenciaarg.com/leyes/27512-ley-general-de-reconocimiento-y-proteccion-de-las-personas-apatridas",
+   "find": "naturaliz | ARTÍCULO 27 | Artículo 27 | ARTICULO 27"
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/actualizacion",
-   "find": null
-  },
-  {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/norma-48854/texto",
-   "find": "Art. 2° | Art. 3° | Art. 6"
-  },
-  {
-   "url": "https://html.duckduckgo.com/html/?q=argentina.gob.ar+normativa+nacional+ley+27512+apatridas+texto",
-   "find": null
-  },
-  {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto",
-   "find": "naturaliza | residencia permanente | Artículo 1° | Artículo 2°"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327259/texto",
-   "find": "facilita | Naturalización | nacidos en el territorio"
-  },
-  {
-   "url": "https://html.duckduckgo.com/html/?q=CELS+regularizaci%C3%B3n+migrantes+Argentina+2022+tasas+RADEX+programa+especial+regularizaci%C3%B3n",
-   "find": null
-  },
-  {
-   "url": "https://www.cels.org.ar/especiales/examenonu/wp-content/uploads/sites/13/2022/11/Migrantes-EPU-2023.pdf",
-   "find": "regulariza | tasa | 940 | apatrid | irregular"
-  },
-  {
-   "url": "https://html.duckduckgo.com/html/?q=Argentina+ley+27512+apatridia+CONARE+reconocimiento+primera+persona+ap%C3%A1trida+reglamentaci%C3%B3n",
-   "find": null
-  },
-  {
-   "url": "https://help.unhcr.org/argentina/apatridia/",
-   "find": null
-  },
-  {
-   "url": "https://html.duckduckgo.com/html/?q=ACNUR+Argentina+personas+ap%C3%A1tridas+reconocidas+CONARE+2022+2023+naturalizaci%C3%B3n+ley+27.512+implementaci%C3%B3n",
-   "find": null
-  },
-  {
-   "url": "https://www.acnur.org/sites/default/files/2023-06/ARG ASR2022 Fact Sheet Stats.pdf",
-   "find": "apátrida | apatridia"
-  },
-  {
-   "url": "https://www.acnur.org/sites/default/files/2023-06/ARG%20ASR2022%20Fact%20Sheet%20Stats.pdf",
-   "find": "apátrida | apatridia"
-  },
-  {
-   "url": "https://html.duckduckgo.com/html/?q=%22ap%C3%A1trida%22+Argentina+CONARE+reconoci%C3%B3+condici%C3%B3n+de+ap%C3%A1trida+primera+vez+2021",
-   "find": null
-  },
-  {
-   "url": "https://www.mpd.gov.ar/index.php/noticias-h/reconocen-la-condicion-de-apatrida-de-una-mujer-cuyo-nacimiento-no-fue-registrado-en-su-pais-de-origen",
+   "url": "https://html.duckduckgo.com/html/?q=Comit%C3%A9+trabajadores+migratorios+observaciones+finales+Argentina+2019+regularizaci%C3%B3n+CMW%2FC%2FARG%2FCO%2F2",
    "find": null
   }
  ],
  "searches": [
-  "Ley 346 ciudadanía infoleg texto actualizado artículo 2 naturalización",
-  "Ley 27.512 apátridas \"naturalización\" artículo infoleg texto",
-  "Ley 346 de ciudadanía texto completo \"nativos\" \"naturalizados\" argentina.gob.ar normativa",
-  "Ley 27512 apátridas naturalización texto",
-  "\"Ley 27.512\" apátridas"
+  "Ley 346 ciudadanía infoleg texto naturalización",
+  "Ley 27.512 apátridas infoleg naturalización artículo",
+  "\"Ley 346\" ciudadanía naturalización renuncia nacionalidad de origen Argentina doble nacionalidad",
+  "Ley 27512 personas apátridas texto \"naturalización\" infoleg anexos",
+  "ley 346 ciudadania argentina texto actualizado",
+  "ley 27512 apatridas argentina",
+  "Argentina Law 346 citizenship naturalization dual nationality renounce",
+  "\"27.512\" apátridas naturalización \"dos años\" Argentina"
  ]
 }

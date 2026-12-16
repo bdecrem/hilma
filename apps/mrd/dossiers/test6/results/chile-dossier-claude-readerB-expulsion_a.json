@@ -1,0 +1,105 @@
+{
+ "name": "chile-dossier-claude-readerB-expulsion_a",
+ "key": "expulsion_a",
+ "country": "chile",
+ "job": "dossier",
+ "research": "claude",
+ "check": "readerB",
+ "qids": [
+  47,
+  49,
+  51,
+  53
+ ],
+ "meta": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "started": "2026-12-16T00:07:02.504Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 32 | Artículo 89 | Artículo 90 | Artículo 128 | Artículo 129 | Artículo 10",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 32.- | Artículo 33.- | Artículo 89.- | Artículo 90.- | Artículo 128.- | Artículo 129.- | Artículo 10.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "fechaVersion | Ultima Version | 5. Hayan sido condenados | No paguen las multas | Ley 21655 | Ley 21.655 | crimen o simple delito",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 88.- | Artículo 131.- | Artículo 132 bis | Artículo 126.- | Artículo 127.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "contraviniendo la prohibición de ingreso del número 3 | Registro de Pasajeros Infractores de la ley N° 18.287, administrado | refugio | no devolución",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "recurribles desde el exterior | 6. Se encuentren en el Registro",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1224696",
+    "find": "21.325 | 21325 | Registro de Pasajeros Infractores | Publicación | Promulgación",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 2.- | Artículo 3.- | Artículo 4.- | Artículo 5.- | Ley 21655 | 21.655",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 modificaciones 2025 2026 ley publicada Diario Oficial migración expulsión",
+   "\"Registro de Pasajeros Infractores\" extranjeros residencia rechazo evasión transporte público ley 21.083"
+  ],
+  "cost_usd": 0.5755218,
+  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "limit": false,
+  "turns": 11,
+  "usage": {
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 48525,
+   "cache_read_input_tokens": 344816,
+   "output_tokens": 4708,
+   "output_tokens_details": {
+    "thinking_tokens": 2994
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 48525,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 771,
+     "cache_read_input_tokens": 46215,
+     "cache_creation_input_tokens": 4033,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 4033
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "minutes": 133.31
+ },
+ "output": null
+}

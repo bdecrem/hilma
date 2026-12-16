@@ -2,58 +2,109 @@
  "name": "code-argentina-civil_liberties",
  "output": null,
  "meta": {
-  "turns": 11,
-  "calls": 10,
-  "searches": 3,
-  "reads": 7,
+  "turns": 27,
+  "calls": 25,
+  "searches": 6,
+  "reads": 19,
   "rejected": 0,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
+  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 40,
-  "out_tokens": 3865,
+  "seconds": 8305,
+  "out_tokens": 8331,
   "tokens": {
-   "input": 1216,
-   "output": 3865,
-   "cache_read": 122969,
-   "cache_write": 31231
+   "input": 1248,
+   "output": 8331,
+   "cache_read": 806844,
+   "cache_write": 52912
   },
-  "cost_usd": 0.3467
+  "cost_usd": 0.7509
  },
  "opened": [
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
-   "find": "Artículo 14 | Artículo 14 bis | Artículo 19 | Artículo 20 | Artículo 32 | Artículo 33 | Artículo 16"
+   "find": "Artículo 14 | Artículo 14 bis | Artículo 16 | Artículo 19 | Artículo 20 | Artículo 32 | Artículo 22"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
-   "find": "ARTICULO 5º | ARTICULO 6º | ARTICULO 13 | ARTICULO 14 | ARTICULO 3º"
-  },
-  {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
-   "find": "ARTICULO 3 | ARTICULO 5 | ARTICULO 6 | discriminación"
+   "find": "ARTICULO 4 | ARTICULO 5 | ARTICULO 6 | ARTICULO 13 | ARTICULO 16"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/texact.htm",
-   "find": "ARTICULO 1 | nacionalidad"
+   "find": null
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
-   "find": "Pacto Internacional de Derechos Civiles y Políticos | jerarquía constitucional"
+   "find": "Artículo 32 | Artículo 33 | Convención Americana sobre Derechos Humanos"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20993/texact.htm",
-   "find": "ARTICULO 1 | ARTICULO 4 | ARTICULO 18 | ciudadanos argentinos"
+   "find": "ARTICULO 4 | ARTICULO 7 | ARTICULO 18 | ciudadanos argentinos"
   },
   {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20993/texact.htm",
-   "find": "deberán ser desempeñad | Ley N° 27.802 | sustituido por"
+   "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/argentina/",
+   "find": null
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+   "find": "migrant | peaceful assembly | freedom of association | Freedom of Expression | refugees | xenophob"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "discrimination | xenophob | trade union | association | 70/2017 | stigmati"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "discrimination | xenophob | trade union | association | 70/2017 | stigmati"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "discrimination | xenophob | trade union | association | 70/2017 | stigmati"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=Resoluci%C3%B3n+943%2F2023+protocolo+extranjeros+Migraciones+manifestaciones",
+   "find": null
+  },
+  {
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/300917/20231215",
+   "find": "extranjeros | MIGRACIONES"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CCPR/C/ARG/CO/6&l=en&t=pdf",
+   "find": "migrant | xenophob | assembly | protest | religio"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=CELS+informe+2023+migrantes+discriminaci%C3%B3n+xenofobia+Argentina",
+   "find": null
+  },
+  {
+   "url": "https://argentina.iom.int/sites/g/files/tmzbdl901/files/documents/2023-12/discriminacion-xenofobia-y-racismo.-el-impacto-en-el-acceso-a-derechos-de-las-infancias-migrantes_2023_0.pdf",
+   "find": "ENMA | discriminación | % | INADI"
+  },
+  {
+   "url": "https://upr-info.org/sites/default/files/country-document/2022-12/CELS_FactsheetV_Presession42_Argentina.pdf",
+   "find": null
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "41.    The Committee recommends | political rights | right to vote | positive aspects | Act No. 25871"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=CELS+protocolo+Bullrich+extranjeros+residencia+provisoria+Migraciones+protesta+inconstitucional",
+   "find": null
+  },
+  {
+   "url": "https://www.cels.org.ar/web/2023/12/con-un-nuevo-protocolo-patricia-bullrich-quiere-impedir-la-protesta-social/",
+   "find": "extranjer | migra"
   }
  ],
  "searches": [
-  "Ley 23.551 asociaciones sindicales artículo 18 \"ciudadanos argentinos\" 75% cargos directivos extranjeros",
-  "Resolución 943/2023 protocolo antipiquetes extranjeros Dirección Nacional de Migraciones",
-  "Comité Trabajadores Migratorios observaciones finales Argentina 2019 CMW/C/ARG/CO/2 discriminación"
+  "Ley 23.551 asociaciones sindicales artículo 18 \"ciudadanos argentinos\" setenta y cinco por ciento cargos directivos",
+  "CMW concluding observations Argentina second periodic report 2019 discrimination migrants xenophobic",
+  "2023 Report on International Religious Freedom: Argentina",
+  "Argentina International Religious Freedom Report 2023 state.gov",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers",
+  "Resolución 943/2023 protocolo antipiquetes extranjeros Dirección Nacional de Migraciones"
  ]
 }
