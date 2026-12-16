@@ -12,36 +12,131 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-16T02:36:34.920Z",
-  "pages": [],
-  "searches": [],
-  "cost_usd": 0,
-  "error": "Claude Code returned an error result: Failed to authenticate: OAuth session expired and could not be refreshed",
-  "limit": false,
-  "turns": 1,
-  "usage": {
-   "output_tokens_details": {
-    "thinking_tokens": 0
+  "started": "2026-12-16T03:20:48.622Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 14 | Artículo 16 | veinticuatro meses | seguridad social",
+    "ok": true
    },
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=184979",
+    "find": "Artículo 1 | Artículo 2 | Artículo 12 | Artículo 24",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "mismos derechos en materia laboral | Artículo 16 | veinticuatro meses | Artículo 17",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979",
+    "find": "Establécese un seguro obligatorio | incorporación automática | No estarán sujetos | tendrán derecho a una prestación | Fondo de Cesantía Solidario",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979",
+    "find": "Artículo 24.- | Artículo 23.- | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.previsionsocial.gob.cl/sps/download/educacion-previsional/presentaciones_educativas/Migrantes_2023.pdf",
+    "find": "no distingue | cesantía | RUT | igualdad",
+    "ok": true
+   },
+   {
+    "url": "https://digitallibrary.un.org/record/4027590/files/CMW_C_CHL_FCO_2-EN.pdf",
+    "find": "social security | 24 months | unemployment",
+    "ok": true
+   },
+   {
+    "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
+    "find": "seguridad social | veinticuatro | 24 meses | cesantía",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "trabajadores extranjeros seguro de cesantía AFC migrantes acceso informe 2025",
+   "Comité de Trabajadores Migratorios observaciones finales Chile 2021 seguridad social veinticuatro meses"
+  ],
+  "cost_usd": 0.462952,
+  "error": null,
+  "limit": false,
+  "turns": 12,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 39190,
+   "cache_read_input_tokens": 161204,
+   "output_tokens": 4643,
+   "output_tokens_details": {
+    "thinking_tokens": 1582
+   },
    "server_tool_use": {
     "web_search_requests": 0,
     "web_fetch_requests": 0
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 39190,
     "ephemeral_5m_input_tokens": 0
    },
-   "inference_geo": "",
-   "iterations": [],
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 1770,
+     "cache_read_input_tokens": 37439,
+     "cache_creation_input_tokens": 1751,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1751
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 0.01
+  "minutes": 0.98
  },
- "output": null
+ "output": {
+  "reviews": [
+   {
+    "question_id": 109,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Equal access to all types of social security protections after some period of time",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated text of Ley 21.325 on LeyChile. Its wording matches the 2023 version the coder cited. Art. 14 gives foreigners \"the same rights in labour matters as Chileans\". Art. 16(1) gives equal access to social security benefits and state-funded benefits on the terms of the governing laws. Art. 16(2) limits fully state-funded, non-contributory direct cash transfers that set no stay requirement of their own to \"Residentes\" who have lived in Chile in that capacity for at least 24 months. Art. 16(3) lets that period be waived on humanitarian grounds or during a health alert, and art. 16(5) exempts children. Contributory schemes are therefore equal from the first contract, and non-contributory cash benefits become equal only after a qualifying period, which supports the 75 option. The PGU's 20-year residence rule also applies to nationals. On implementation, I read the Subsecretaría de Previsión Social's 2023 guide (\"the law does not distinguish between Chileans and migrants in social security matters\") and the CMW's 2021 concluding observations (CMW/C/CHL/CO/2). The Committee urged equal access under Convention art. 27 and flagged a portability gap: migrants from countries without a social security agreement can withdraw their pension funds only if they hold a technical or professional title. Search results also point to informality of about 29–34% among migrant workers. Overall that supports \"Usually\", with documented gaps. I did not verify the coder's SJM informality figure myself, and the practice sources do not separate permit holders from irregular migrants.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.previsionsocial.gob.cl/sps/download/educacion-previsional/presentaciones_educativas/Migrantes_2023.pdf",
+     "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf"
+    ]
+   },
+   {
+    "question_id": 111,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, immediate equal access to all types of unemployment benefits",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated text of Ley 19.728 on LeyChile. Art. 1 sets up a compulsory unemployment insurance \"in favour of dependent workers governed by the Labour Code\". Art. 2 makes enrolment automatic when an employment relationship begins and excludes only apprentices, under-18s and some pensioners. Art. 12 (individual account) requires a qualifying reason for the contract ending and 10 monthly contributions, or 5 for fixed-term contracts. Art. 24 (Solidarity Fund) requires 10 contributions in the last 24 months, a qualifying reason for dismissal, an insufficient individual balance and being unemployed. None of these conditions turns on nationality or residence. The Solidarity Fund is financed partly by employer contributions (art. 23), so it is not a fully state-funded non-contributory transfer, and the 24-month rule in Ley 21.325 art. 16(2) does not reach it. Read with Ley 21.325 arts. 14 and 16(1), migrant workers with permits have immediate equal access. For implementation, the 2023 Subsecretaría de Previsión Social guide confirms equal coverage, and the coder cites AFC figures of about 94,000–97,000 new foreign affiliates a year (I did not open that report). The main gap is informal employment, which search results put at about 29–34% of migrant workers. That supports \"Usually\". The practice sources do not separate permit holders from irregular migrants.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=184979",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.previsionsocial.gob.cl/sps/download/educacion-previsional/presentaciones_educativas/Migrantes_2023.pdf"
+    ]
+   }
+  ]
+ }
 }

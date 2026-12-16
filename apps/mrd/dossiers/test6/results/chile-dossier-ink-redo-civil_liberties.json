@@ -15,36 +15,213 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T02:20:34.622Z",
-  "pages": [],
-  "searches": [],
-  "cost_usd": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
-  "limit": false,
-  "turns": 1,
-  "usage": {
-   "output_tokens_details": {
-    "thinking_tokens": 0
+  "started": "2026-12-16T03:17:25.175Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "find": "libertad de conciencia | libertad de emitir opinión | reunirse pacíficamente | asociarse sin permiso previo | derecho de sindicarse",
+    "ok": true
    },
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 13 | Artículo 14 | Discriminación arbitraria | Artículo 3 | versión",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "libertad de conciencia | libertad de emitir opinión | reunirse pacíficamente | asociarse sin permiso previo | derecho de sindicarse",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 13 | Artículo 14 | Artículo 3 | Artículo 2.- | Artículo 127 | Artículo 128",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "Artículo 19.- | censura previa | sin armas | permiso previo | Artículo 20.- | Artículo 14.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 127 | Artículo 128 | orden público | seguridad interior | Artículo 16.- | Artículo 5.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 33 | Derógase | Deróganse | decreto ley Nº 1.094 | Artículo 175 | Artículo 176 | lícitamente",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=186049",
+    "find": "Artículo 1 | Artículo 9 | Artículo 10 | chilenos | nacionalidad | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "Art. 212 | Art. 214 | Art. 215 | Art. 236 | Artículo 212 | Artículo 214 | Artículo 236 | nacionalidad | Art. 2",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=145268",
+    "find": "Artículo 1 | Artículo 2 | Artículo 6 | toda persona | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "4. Realicen declaraciones | indicios | Artículo 34",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/document/2111842.html",
+    "find": "migrant | immigrant | foreign | government practices | visa",
+    "ok": true
+   },
+   {
+    "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
+    "find": "sindic | asociación | reunión | expresión | religi | manifestaci",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=145268",
+    "find": "Artículo 1 | Artículo 2 | Artículo 6 | toda persona | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/en/document/2128432.html",
+    "find": "migrant | freedom of expression | association | assembly | unions | foreign",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/05/08/gobierno-acelera-expulsion-de-extranjeros-detenidos-en-marchas-por-hechos-violentos.shtml",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.cnnchile.com/pais/sermig-inicia-revocacion-de-residencia-y-expulsion-de-seis-extranjeros-detenidos-en-marcha-por-el-18-o/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2026/10/20/1214636/detenidos-18o-expulsion-de-chile.html",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/?p=100301",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/consulta/obtxml?opt=7&idNorma=145268",
+    "find": "Artículo 1 | Artículo 2 | Artículo 6 | toda persona | extranjer",
+    "ok": true
+   },
+   {
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16836-06",
+    "find": "Ley Nº | Diario Oficial | promulga | Publicado | Estado | Tribunal Constitucional",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "orden público | publicad | promulg | Diario Oficial | manifestaci",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "alteraci | Artículo 132.- | seguridad exterior | fechaVersion",
+    "ok": true
+   },
+   {
+    "url": "https://www.latercera.com/politica/noticia/senado-despacha-proyecto-que-agiliza-las-expulsiones-administrativas-de-extranjeros-y-eleva-a-cinco-anos-la-prohibicion-de-reingreso-al-pais/",
+    "find": "orden público | Tribunal Constitucional | Corte Suprema | manifestaci",
+    "ok": true
+   },
+   {
+    "url": "https://latendencia.cl/expulsiones-administrativas-el-senado-vota-el-proyecto-y-kast-ordena-expulsar-a-extranjeros-del-18-o/",
+    "find": "orden público | Corte Suprema | Tribunal Constitucional | manifest | INDH",
+    "ok": true
+   },
+   {
+    "url": "https://www.dt.gob.cl/portal/1629/articles-128813_archivo_01.pdf",
+    "find": "sindic | extranjer | migrante",
+    "ok": true
+   },
+   {
+    "url": "https://www.ecoi.net/de/dokument/2107645.html",
+    "find": "Peaceful Assembly | Freedom of Association | migrant | foreign workers | Freedom of Expression | Religion",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1107684",
+    "find": "Artículo 18 | Artículo 20 | extranjero | avecindado",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023143",
+    "find": "Artículo 1 | Artículo 2 | Todas las personas",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "trabajadores migrantes sindicalización Chile tasa afiliación sindical extranjeros Dirección del Trabajo estudio",
+   "Chile migrantes manifestación expulsión extranjeros detenidos protestas Corte Suprema derecho de reunión extranjeros",
+   "Comité trabajadores migratorios observaciones finales Chile CMW/C/CHL/CO/2 2021 sindicatos libertad de asociación",
+   "2023 Report on International Religious Freedom Chile migrants religious",
+   "sindicatos y trabajadores migrantes en Chile estudio participación sindical extranjeros barreras dirigentes sindicales migrantes OIT",
+   "marcha migrantes Santiago regularización Coordinadora Nacional de Inmigrantes manifestación 2024 2025 carabineros",
+   "Chile extranjero expulsado por participar en manifestaciones opiniones políticas activista expulsión 2022 2023 2024 2025 Servicio Nacional de Migraciones",
+   "Freedom House Freedom in the World 2025 Chile freedom of assembly association religious expression migrants",
+   "Ley 21.816 modifica ley 21.325 migración junio 2026",
+   "expulsión extranjeros detenidos marcha Kast críticas INDH derecho a manifestarse migrantes amparo Corte 2026",
+   "boletín 16836 expulsiones administrativas ley publicada Diario Oficial noviembre diciembre 2026 \"orden público\" subsecretario del Interior expulsión",
+   "\"Ley de Migración\" expulsión \"orden público\" ley promulgada Kast expulsiones administrativas publicada Diario Oficial ley N° 21.8",
+   "Tribunal Constitucional control proyecto expulsión administrativa boletín 16836-06 sentencia promulgación ley publicada",
+   "Kast promulga ley expulsiones administrativas migración \"promulgó\" OR \"promulga\" noviembre 2026 Servicio Nacional de Migraciones",
+   "Dirección del Trabajo dictamen trabajadores extranjeros pueden afiliarse sindicato ser director sindical situación migratoria irregular",
+   "migrantes Chile participación en sindicatos porcentaje CASEN OR ENCLA OR \"Servicio Jesuita a Migrantes\" trabajadores migrantes sindicalizados menor que chilenos",
+   "Chile periodista extranjero OR activista extranjero expulsado OR \"revocación de visa\" por opiniones críticas gobierno 2026 libertad de expresión migrantes",
+   "iglesias migrantes Chile haitianos venezolanos libertad religiosa culto comunidades migrantes ONAR informe 2024 2025"
+  ],
+  "cost_usd": 3.1635123000000003,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 9pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 48,
+  "usage": {
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 138947,
+   "cache_read_input_tokens": 1035676,
+   "output_tokens": 13531,
+   "output_tokens_details": {
+    "thinking_tokens": 6682
+   },
    "server_tool_use": {
     "web_search_requests": 0,
     "web_fetch_requests": 0
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 138947,
     "ephemeral_5m_input_tokens": 0
    },
-   "inference_geo": "",
-   "iterations": [],
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 963,
+     "cache_read_input_tokens": 129556,
+     "cache_creation_input_tokens": 11003,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 11003
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 16.62
+  "minutes": 4.35
  },
  "output": null
 }

@@ -14,36 +14,158 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-16T02:36:34.175Z",
-  "pages": [],
-  "searches": [],
-  "cost_usd": 0,
-  "error": "Claude Code returned an error result: Failed to authenticate: OAuth session expired and could not be refreshed",
-  "limit": false,
-  "turns": 1,
-  "usage": {
-   "output_tokens_details": {
-    "thinking_tokens": 0
+  "started": "2026-12-16T03:20:45.991Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1176043",
+    "find": "Artículo 10 | Artículo 19 | Artículo 21 | Artículo 27 | Artículo 18",
+    "ok": true
    },
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+    "find": "habilitados para postular | no será por sí solo motivo | relación laboral vigente | no podrá computarse | oferta de trabajo",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 14.- | Artículo 78.- | Artículo 79.- | Artículo 90.- | fechaVersion=\"202",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "Art. 168. | Art. 420. | nacionalidad, ascendencia nacional",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf",
+    "find": "Residencia Definitiva | pendientes | retrasadas | otorgadas",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2025/03/06/empleador-no-cotizo-a-trabajadora-en-situacion-migratoria-irregular-que-luego-despidio-la-indemnizara-con-10-millones/amp",
+    "find": "Corte | irregular | indemniz",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "modifica ley 21.325 migración 2026 publicada Diario Oficial",
+   "Servicio Nacional de Migraciones residencias definitivas otorgadas 2024 2025 solicitudes pendientes rezago",
+   "trabajadores migrantes demandas laborales juzgado del trabajo situación irregular Corte Suprema derechos laborales extranjero sin permiso",
+   "prórroga residencia temporal trabajador \"60%\" Migraciones rechazo término contrato residencia temporal"
+  ],
+  "cost_usd": 0.5575293,
+  "error": null,
+  "limit": false,
+  "turns": 12,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 42469,
+   "cache_read_input_tokens": 175856,
+   "output_tokens": 6699,
+   "output_tokens_details": {
+    "thinking_tokens": 2955
+   },
    "server_tool_use": {
     "web_search_requests": 0,
     "web_fetch_requests": 0
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 42469,
     "ephemeral_5m_input_tokens": 0
    },
-   "inference_geo": "",
-   "iterations": [],
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3276,
+     "cache_read_input_tokens": 37399,
+     "cache_creation_input_tokens": 5070,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 5070
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 0.01
+  "minutes": 1.32
  },
- "output": null
+ "output": {
+  "reviews": [
+   {
+    "question_id": 101,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Loss of employment implies loss of immigration status unless a new job is found within a specified time period",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "I read the current text of Decreto 177/2022 on LeyChile. Art. 19 says 'the termination of the contract that served as the basis for granting the permit shall not by itself be a ground for its revocation'. Art. 27(3) gives seasonal workers the same rule. Art. 18 cancels the 90-day job-offer permit if no contract is filed. Art. 21(a) makes extension of the work permit conditional on 'a current employment relationship at the time of application' and paid work during at least 60% of the permit period. Ley 21.325 art. 90(2) allows revocation where the holder no longer meets the requirements to 'conservar' (keep) the permit. So a work-permit holder keeps status only if they find a new job before the permit expires. The MRD coded exactly that situation for Peru as the intermediate option ('unless a new job is found before the initial residence permit expires'). For consistency the intermediate option is correct, not 'does not affect'. Non-work permits and definitive residence (art. 78) do not depend on employment. On implementation, the coder's evidence (Labour Directorate resignation figures, the CGR audit on delays) does not show how SERMIG treats job loss or applies the 60% renewal test. I found no direct evidence either. I rate 'Usually' with low confidence, inferred from the absence of any reported revocation pattern.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1176043"
+    ]
+   },
+   {
+    "question_id": 113,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current consolidated Ley 21.325, last amended in June 2026 by Ley 21.816 on expulsion. Art. 78 allows definitive residence for holders of a temporary permit 'that expressly allows applying for it'. Art. 79 allows it after 'at least twenty-four months', extendable by regulation to 48 months. Decreto 177 art. 10 (final paragraph) makes all subcategories eligible except letters d (seasonal workers), f, g and k, so the general work permit (art. 17) and the job-opportunities permit (art. 28) lead to permanence. On practice, SERMIG's Cuenta Pública Participativa 2026 reports 61,051 definitive-residence applications and 116,888 resolutions in 2025. It also reports 185,250 temporary or definitive residence applications delayed and about 56,000 definitive applications pending at March 2026. The route works at scale but with chronic backlogs, which supports 'Sometimes; Usually'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://serviciomigraciones.cl/wp-content/uploads/2026/07/Cuenta-Publica-Participativa-2026.pdf"
+    ]
+   },
+   {
+    "question_id": 115,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "Ley 21.325 art. 78 limits definitive residence to holders of a temporary permit 'that expressly allows applying for it', so eligibility depends on permit type. Decreto 177 art. 10 excludes the seasonal workers' permit (letter d), a labour permit. Art. 27(3) adds that if a seasonal worker changes to the general work permit, the seasonal time 'may not be counted' towards the period needed for definitive residence. This matches the MRD's Colombia coding of 'No' where one temporary-work visa type is excluded. The answer is the lowest option, so implementation does not apply.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1176043",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549"
+    ]
+   },
+   {
+    "question_id": 117,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, same as citizens",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 21.325 art. 14 in the current version: 'Foreigners shall enjoy the same labour rights as Chileans'. It adds that 'every employer shall comply with its legal labour obligations, notwithstanding the irregular migration status of the foreign worker hired'. I also read the Labour Code: art. 2 bars discrimination on nationality, art. 168 gives a judicial action against unjustified dismissal within 60 working days, and art. 420(a) gives Labour Courts jurisdiction over disputes on employment contracts. None of these is limited by migration status, and I found no 2024-2026 amendment restricting them. On practice, a 2025 Santiago Court of Appeals ruling, as reported by El Desconcierto (the decision itself not read; practice evidence only), held that a dismissed irregular migrant worker had the same labour rights and awarded unpaid contributions and wages. Together with the coder's Labour Directorate complaint figures, the CMW 2021 concerns and the high informality reported by SJM, this supports 'Sometimes; Usually'.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+     "https://eldesconcierto.cl/2025/03/06/empleador-no-cotizo-a-trabajadora-en-situacion-migratoria-irregular-que-luego-despidio-la-indemnizara-con-10-millones/amp"
+    ]
+   }
+  ]
+ }
 }

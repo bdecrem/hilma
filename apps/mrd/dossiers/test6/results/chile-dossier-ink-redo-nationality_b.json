@@ -12,36 +12,331 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T02:20:24.538Z",
-  "pages": [],
-  "searches": [],
-  "cost_usd": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
-  "limit": false,
-  "turns": 1,
-  "usage": {
-   "output_tokens_details": {
-    "thinking_tokens": 0
+  "started": "2026-12-16T03:15:21.440Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 173 | Prevención de la apatridia | Artículo octavo | mecanismos de regularización | Artículo 69 | pasos habilitados con anterioridad",
+    "ok": true
    },
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Prevención de la apatridia | Artículo octavo | mecanismos de regularización | de otro modo fuese apátrida | pasos habilitados con anterioridad | Ley 21816",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+    "find": "Prevención de la apatridia | Artículo octavo | mecanismos de regularización | de otro modo fuese apátrida | pasos habilitados con anterioridad",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+    "find": "Artículo 58 | apátrida | Artículo 85 | 21816 | Artículo 107 | regularizar | irregular podrán",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&tipoVersion=0",
+    "find": "Artículo 10 | extranjeros transeúntes | carta de nacionalización",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&tipoVersion=0",
+    "find": ".2026 | fecha_version | vigencia",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/contraloria-respalda-actuar-migraciones-desestima-regularizacion-encubierta/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+    "find": "regularización | apatrid | empadronamiento | artículo 155 | octavo transitorio",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": "Diario Oficial | publicad | regulariz | vigencia",
+    "ok": true
+   },
+   {
+    "url": "https://www.infobae.com/america/america-latina/2026/03/30/el-gobierno-de-jose-antonio-kast-frena-la-regularizacion-de-182000-migrantes-en-chile/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/que-implica-la-nueva-circular-del-registro-civil-sobre-inscripcion-de-hijos-as-de-turistas-y-migrantes-en-situacion-irregular/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://ogmdh-chile.org/la-circular-n-016-y-la-rectificacion-parcial-del-ius-soli/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2026/07/13/migraciones-pide-al-registro-civil-revisar-nacionalidad-chilena-de-24-ninos-sus-padres-son-rusos-y-tenian-calidad-de-extranjeros-transeuntes/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-nacionalidad-a-joven-nacido-en-iquique",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/gobierno-de-chile-presenta-pnme/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1172573&tipoVersion=0",
+    "find": "mecanismos de regularización | condición migratoria irregular | razones humanitarias | apátrida | apatridia",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+    "find": "Artículo 41 | Artículo 70 | Artículo 119 | ingresado al país por paso no habilitado | Consejo para la determinación de la Apatridia",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/cartas-al-director/la-dilacion-injustificada-en-el-procedimiento-administrativo-de-regularizacion-migratoria-a-proposito-del-articulo-155-de-la-ley-n-21-325-y-la-vigencia-del-plazo-razonable-frente-a-la-inactivid/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.malaespinacheck.cl/pais/2026/12/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1172573&tipoVersion=0",
+    "find": "No se admitirán a trámite | Artículo 50.- | Artículo 49.-",
+    "ok": true
+   },
+   {
+    "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/3cf924f4-db9c-4c65-bc42-c6cb8a596d4a/content",
+    "find": "155 | 0,1% | mecanismo de regularización | empadronamiento | apatrid | transeúnte",
+    "ok": true
+   },
+   {
+    "url": "https://www.t13.cl/noticia/ex-ante/nacional/la-presion-jesuitas-otros-100-grupos-para-boric-cumpla-compromiso-regularizar-m-18-12-2025",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2025/11/INFORME-ANUAL-DDHH-UDP-2025-CAP-11.pdf",
+    "find": "regularización | 155 | apatrid | transeúnte",
+    "ok": true
+   },
+   {
+    "url": "https://www.t13.cl/noticia/nacional/hijo-extranjero-transeunte-instruccion-registro-civil-despierta-preocupacion-24-4-2026",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/07/30/corte-restituye-nacionalidad-a-nino-de-padres-rusos/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-reclamo-de-nacionalidad-y-avala-anotacion-de-hijo-de-transeunte",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/wp-content/uploads/Respuesta_Registro_CIvil_.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/09/09/suprema-reconoce-nacionalidad-chilena-a-nino-inscrito-como-hijo-de-extranjero-transeunte/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://refugiolatinoamericano.com/chile-circular-garantiza-nacionalidad-a-hijos-de-personas-migrantes-11052026/",
+    "find": null,
+    "ok": true
+   }
+  ],
+  "searches": [
+   "Ley 21.325 modificaciones 2025 2026 regularización migrantes irregulares empadronamiento Servicio Nacional de Migraciones",
+   "Registro Civil Circular 014 016 2026 hijo de extranjero transeúnte apatridia artículo 173 Ley 21.325",
+   "Ley 21.816 modifica Ley 21.325 migración publicada junio 2026",
+   "ley expulsiones administrativas boletín 16836 publicada Diario Oficial noviembre diciembre 2026 modifica ley 21.325",
+   "mecanismo de regularización artículo 155 N° 8 Ley 21.325 resolución exenta Subsecretaría del Interior regularización niños niñas adolescentes empadronados 2025",
+   "Kast gobierno regularización migrantes irregulares 2026 empadronados \"regularización\" Servicio Nacional de Migraciones anuncio",
+   "Registro Civil \"Circular N° 16\" OR \"Circular 016\" mayo 2026 hijos de extranjeros situación irregular inscritos chilenos transeúnte rectifica",
+   "Corte Suprema 2026 reclamación de nacionalidad hijo de extranjero transeúnte Registro Civil circular fallo artículo 173 ley 21.325",
+   "Servicio Jesuita a Migrantes informe 2025 regularización irregularidad migratoria Chile empadronamiento sin vías de regularización artículo 155 N°9 solicitudes resueltas",
+   "INDH informe anual 2024 2025 personas migrantes irregularidad regularización Chile recomendación mecanismos de regularización ley 21.325",
+   "Committee on Migrant Workers Chile concluding observations 2025 OR 2026 regularization irregular migrants CMW/C/CHL/CO/3",
+   "reglamento procedimiento determinación de la apatridia Chile toma de razón Contraloría 2026 publicado Diario Oficial decreto",
+   "Registro Civil Circular D.N. N° 16 4 mayo 2026 texto \"extranjero transeúnte\" \"situación migratoria irregular\" inscripción nacimiento pdf"
+  ],
+  "cost_usd": 3.7050374999999995,
+  "error": null,
+  "limit": false,
+  "turns": 44,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 147850,
+   "cache_read_input_tokens": 844359,
+   "output_tokens": 25370,
+   "output_tokens_details": {
+    "thinking_tokens": 11953
+   },
    "server_tool_use": {
     "web_search_requests": 0,
     "web_fetch_requests": 0
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 147850,
     "ephemeral_5m_input_tokens": 0
    },
-   "inference_geo": "",
-   "iterations": [],
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 10749,
+     "cache_read_input_tokens": 141666,
+     "cache_creation_input_tokens": 6184,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 6184
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 16.47
+  "minutes": 5.37
  },
- "output": null
+ "output": {
+  "answers": [
+   {
+    "question_id": 133,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+      "implementation": "Rarely"
+     }
+    ],
+    "reason": "CITATION. National law in Chile protects this right in the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), articles 69, 155 Nos. 8 and 9, 157 No. 13 and the Eighth Transitory Article, and in its Regulations (Decreto Supremo N° 296 de 2022), article 50. Article 155 No. 8 empowers the Undersecretary of the Interior to order \"the establishment of regularization mechanisms for foreigners who are in an irregular migratory condition, setting the corresponding requirements, which must be determined prudentially with the aim of facilitating and promoting migratory regularity\", and allows time spent in irregularity to be taken into account. Article 157 No. 13 charges the National Migration Service with executing these mechanisms \"by granting a temporary residence permit\". Article 155 No. 9 allows temporary residence \"in qualified cases or on humanitarian grounds, regardless of the beneficiary's migratory condition\". The Eighth Transitory Article let foreigners who had entered through authorized crossings before 18 March 2020 apply, within 180 days of publication (20 April 2021), for a temporary residence visa \"without being administratively sanctioned\", granted to all without a criminal record, with a work permit while pending. That window has closed; those who entered through unauthorized crossings were only allowed to leave without sanction. Outside these routes there is no individual entitlement: article 50 of the Regulations does not admit residence applications from foreigners \"in an irregular migratory condition at the time of the application\", \"without prejudice\" to article 155 Nos. 8 and 9. Regularization therefore depends on a mechanism the Undersecretary chooses to open or on an exceptional, non-delegable humanitarian decision. Only trafficking victims (art. 71) and children (art. 41) have status-independent access to temporary residence, and the children's permit does not extend to their irregular parents.\n\nSOURCE CHECK. The earlier answer cited the Eighth Transitory Article through a news account. I read it, and every other article cited, in the LeyChile consolidated text (version of 2 June 2026, last amended by Ley 21.816). The expulsion reform (boletín 16836) was dispatched by Congress in October 2026, but LeyChile shows no later version and Infomigra reports it was not yet in force. I relied on statute and regulation, not on court rulings.\n\nIMPLEMENTATION (Rarely). The evidence concerns irregular migrants generally, including workers. The INDH Annual Report 2025 found that 321,945 people were regularized in 2018–2021 but only 5,062 between January 2022 and June 2025. It states that the Undersecretariat has implemented no collective mechanism under the Act, and that of 15,683 qualified or humanitarian applications filed from 2021 to June 2025 only 14 were granted (about 0.1%). The SERMIG final management report confirms the 2021 extraordinary process was carried out and its backlog cleared. The 2023–24 biometric registration of about 182,000 irregular entrants led to no regularization: a limited mechanism for those with work or family ties was studied but never issued, and in March 2026 the new government said it would not carry it out (AFP via Infobae). In December 2026 the government instead tabled a voluntary-departure bill (Mala Espina). A July 2026 commentary quotes an Antofagasta Court of Appeals ruling on a 12-month unanswered Art. 155 request. The children's route under Art. 41 does operate, but it does not reach adult workers.",
+    "sources": [
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+      "words": "8. Disponer, en concordancia con los objetivos de la Política Nacional de Migración y Extranjería, el establecimiento de mecanismos de regularización de extranjeros que se encuentren en condición migratoria irregular, fijando los requisitos correspondientes, los cuales deberán ser determinados prudencialmente con el objeto de facilitar y promover la regularidad migratoria, pudiendo considerar el tiempo de permanencia en condición migratoria irregular que tuviere el interesado. 9. Disponer, en casos excepcionales, el otorgamiento de permisos de residencia temporal a extranjeros que se encuentren en el territorio nacional, en casos calificados o por motivos humanitarios, con independencia de la condición migratoria del beneficiario"
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+      "words": "Artículo octavo.- Los extranjeros que hubieren ingresado al país por pasos habilitados con anterioridad al 18 de marzo de 2020 y se encuentren en situación migratoria irregular podrán, dentro del plazo de ciento ochenta días contados a partir de la publicación de la presente ley, solicitar un visado de residencia temporal sin ser sancionados administrativamente. Se otorgará el visado solicitado a todos aquellos que no tengan antecedentes penales."
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+      "words": "13. Ejecutar los mecanismos de regularización de extranjeros que se encuentren en condición migratoria irregular, conforme lo disponga el Subsecretario del Interior en concordancia con los objetivos de la Política Nacional de Migración y Extranjería, mediante el otorgamiento de un permiso de residencia temporal. [...] El Subsecretario del Interior podrá establecer mecanismos de regularización de extranjeros conforme lo señala el artículo 155, Nº 8."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+      "words": "Versión: Última Versión - 02-JUN-2026 Última modificación: 02-JUN-2026 - Ley 21816"
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1172573&tipoVersion=0",
+      "words": "No se admitirán a trámite las solicitudes de residencia de extranjeros que hayan sido expulsados, que cuenten con una medida de abandono del país o de prohibición de ingreso vigentes; o bien se encuentren en condición migratoria irregular al momento de la solicitud. Esto último, sin perjuicio de la atribución conferida al Subsecretario del Interior en los numerales 8 y 9 del artículo 155 de la ley Nº 21.325."
+     },
+     {
+      "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/3cf924f4-db9c-4c65-bc42-c6cb8a596d4a/content",
+      "words": "Mientras que entre 2018 y 2021 se regularizó la condición legal de 321.945 personas, entre enero de 2022 y junio 2025 la cifra bajó a 5.062 personas [...] la Subsecretaría del Interior no ha implementado hasta la fecha ningún mecanismo colectivo o masivo como los que se aplicaron en 2018 y 2021, y solo ha resuelto regularizar casos calificados o por razones humanitarias. Del total de 15.683 solicitudes de este tipo ingresadas entre 2021 y junio de 2025, la Subsecretaría resolvió favorablemente 14, que equivale a cerca del 0,1% de las solicitudes presentadas."
+     },
+     {
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+      "words": "Esto incluyó la regularización extraordinaria de 2021, iniciada a partir del art. 8 transitorio de la ley 21.325, cuyas solicitudes fueron resueltas en 2022."
+     },
+     {
+      "url": "https://www.infobae.com/america/america-latina/2026/03/30/el-gobierno-de-jose-antonio-kast-frena-la-regularizacion-de-182000-migrantes-en-chile/",
+      "words": "“No vamos a producir una regularización masiva como se propuso en el gobierno de Boric”, aseguró el director del Servicio de Migraciones, Frank Sauerbaum."
+     },
+     {
+      "url": "https://www.t13.cl/noticia/ex-ante/nacional/la-presion-jesuitas-otros-100-grupos-para-boric-cumpla-compromiso-regularizar-m-18-12-2025",
+      "words": "En el empadronamiento biométrico de migrantes se catastró a cerca de 182 mil personas, aunque no se informó cuántas serían regularizadas. El proceso finalizó en enero de 2024."
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/cartas-al-director/la-dilacion-injustificada-en-el-procedimiento-administrativo-de-regularizacion-migratoria-a-proposito-del-articulo-155-de-la-ley-n-21-325-y-la-vigencia-del-plazo-razonable-frente-a-la-inactivid/",
+      "words": "ha transcurrido un tiempo de espera de doce meses desde que el solicitante ingresó su requerimiento el 13 de junio de 2025, tardanza que carece de razonabilidad"
+     },
+     {
+      "url": "https://www.malaespinacheck.cl/pais/2026/12/14/las-medidas-que-propone-el-gobierno-de-kast-para-incentivar-la-salida-voluntaria-de-migrantes-irregulares/",
+      "words": "El gobierno de José Antonio Kast ingresó un proyecto de ley que busca establecer un mecanismo excepcional de salida voluntaria de extranjeros en situación migratoria irregular en Chile"
+     },
+     {
+      "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+      "words": "que el Congreso haya despachado el proyecto no significa que sus nuevas disposiciones estén actualmente vigentes"
+     }
+    ],
+    "confidence": "high"
+   },
+   {
+    "question_id": 137,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "reason": "CITATION. National law in Chile protects this right in the Political Constitution (Constitución Política de la República), article 10 No. 1, and in the Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería), article 173, \"Prevention of statelessness\". Article 10 No. 1 makes Chilean \"those born in the territory of Chile\", except children of foreigners in Chile in the service of their government and children of \"transient foreigners\", who may opt for Chilean nationality. Article 173 narrows that exception: a transient foreigner is a person \"passing through the national territory, with no intention of settling in it\" who holds a transitory-stay subcategory. It then adds the safeguard: \"Any person born in the national territory who falls within any of the exceptions of numeral 1 of article 10 of the Constitution and who would otherwise be stateless shall be considered Chilean by birth.\" Unless proven otherwise, a foundling found in the territory is presumed born in Chile of Chilean parents. The guarantee is automatic and does not depend on the parents' migration status. It covers persons born in Chile, that is, children of migrants, including those of irregular migrants and tourists. It does not give citizenship to stateless migrants born abroad. For them the Act only defines statelessness (art. 1 No. 2) and creates a status-determination power (art. 155 No. 10); naturalization follows the ordinary rules (art. 84), and the \"qualified naturalization\" grounds of art. 85 do not include statelessness.\n\nWHY THE ANSWER CHANGES. The reader's objection is correct. The first coding missed article 173, which I read in the LeyChile consolidated text (version of 2 June 2026). The answer is binary, and I code \"Yes\" because the statute expressly guarantees nationality to children of migrants who would otherwise be stateless. The gap for stateless adults born abroad is real, and a coder who reads the question as requiring both groups would answer \"No\". I rely on the statute, not on case law or on direct application of the 1961 Convention. The reader is also right that Decreto 111/2018 promulgates the 1961 Convention and Decreto 112/2018 the 1954 Convention.\n\nIMPLEMENTATION (Sometimes; Usually). For children born in Chile, jus soli registration is honoured in the main, with recent gaps:\n- On 13 April 2026, Registro Civil Circular 014 ordered children of parents without a valid residence permit to be registered as \"child of transient foreigner\"; the Defensoría de la Niñez warned of a statelessness risk.\n- Circular 016 of 4 May 2026 restored registration as Chilean for children of irregular migrants, but kept a document-and-deadline test for tourists and did not automatically correct registrations made under Circular 014 (OGMDH-Chile; I did not obtain the circular itself).\n- The Registro Civil has rectified the nationality of 62 children at SERMIG's request (CIPER). The Valparaíso Court of Appeals annulled one such rectification, made without hearing the parents.\n- Supreme Court rulings in September and December 2026 went both ways on the facts. I know them only from Diario Constitucional reports and treat them as practice evidence.\n- In litigation SERMIG does address statelessness risk, arguing the child had access to Peruvian nationality.\n- I found no documented application of article 173's safeguard clause, and no case of a child actually left stateless.\nFor stateless adult migrants, SERMIG's final management report says the determination regulation was still awaiting toma de razón at the Contraloría and there were no active applications.",
+    "sources": [
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+      "words": "Artículo 173.- Prevención de la apatridia. Para efectos de esta ley, se entenderá por extranjero transeúnte a aquella persona que se encuentra de paso en el territorio nacional, sin intenciones de establecerse en él y que se encuentre en alguna de las subcategorías migratorias de permanencia transitoria fijadas conforme al artículo 53. Cualquier persona nacida en el territorio nacional que se encontrare en alguna de las excepciones del numeral 1 del artículo 10 de la Constitución Política que de otro modo fuese apátrida, será considerada como chilena por nacimiento. Salvo prueba en contrario, se presumirá que un niño o niña expósito que se halle en el territorio nacional ha nacido en el país, de padres que poseen la nacionalidad chilena."
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&tipoVersion=0",
+      "words": "Artículo 10.- Son chilenos: 1º.- Los nacidos en el territorio de Chile, con excepción de los hijos de extranjeros que se encuentren en Chile en servicio de su Gobierno, y de los hijos de extranjeros transeúntes, todos los que, sin embargo, podrán optar por la nacionalidad chilena"
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549&idVersion=2026-06-02&tipoVersion=0",
+      "words": "10. Determinar la condición de apátrida de los extranjeros que lo solicitaren, previo informe técnico del Consejo para la determinación de la Apatridia, el cual deberá recomendar la aprobación o rechazo de la solicitud. [...] Artículo 85.- Nacionalización calificada. También podrán solicitar la nacionalización aquellos residentes definitivos que acrediten dos años de residencia continuada en el territorio nacional, y que tengan alguno de los siguientes vínculos con la República de Chile"
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1172573&tipoVersion=0",
+      "words": "decreto supremo Nº 111, de 2018, del Ministerio de Relaciones Exteriores, que promulga la Convención para reducir los casos de Apatridia, y el decreto supremo Nº 112, de 2018, de la misma Cartera de Estado, que promulga la Convención sobre el Estatuto de los Apátridas"
+     },
+     {
+      "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/03/Informe-Final-Gestion-2022-2026-Servicio-Nacional-de-Migraciones.pdf",
+      "words": "Actualmente no existen solicitudes activas ni requerimientos específicos por parte de los usuarios. [...] el 15 de septiembre de 2025 se ingresó a CGR un reglamento que regula el procedimiento para la determinación de la apatridia. Este que se mantiene actualmente en etapa de toma de razón."
+     },
+     {
+      "url": "https://www.t13.cl/noticia/nacional/hijo-extranjero-transeunte-instruccion-registro-civil-despierta-preocupacion-24-4-2026",
+      "words": "la circular establece un mecanismo que genera riesgo de apatridia, condición que afecta de manera directa el ejercicio de derechos fundamentales"
+     },
+     {
+      "url": "https://ogmdh-chile.org/la-circular-n-016-y-la-rectificacion-parcial-del-ius-soli/",
+      "words": "los hijos e hijas de personas extranjeras en situación migratoria irregular no quedan comprendidos en la categoría de “hijo de extranjero transeúnte” y deben ser inscritos como chilenos. [...] La corrección prospectiva de la instrucción no resuelve automáticamente esas inscripciones retroactivamente."
+     },
+     {
+      "url": "https://www.ciperchile.cl/2026/07/13/migraciones-pide-al-registro-civil-revisar-nacionalidad-chilena-de-24-ninos-sus-padres-son-rusos-y-tenian-calidad-de-extranjeros-transeuntes/",
+      "words": "a partir de una circular emitida por Migraciones, el Registro Civil debió rectificar la nacionalidad de 62 menores"
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/2026/07/30/corte-restituye-nacionalidad-a-nino-de-padres-rusos/",
+      "words": "la medida fue adoptada sin informar previamente a los padres del niño ni permitirles formular descargos o presentar antecedentes sobre su intención de residir y permanecer en el país"
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/2026/09/09/suprema-reconoce-nacionalidad-chilena-a-nino-inscrito-como-hijo-de-extranjero-transeunte/",
+      "words": "La autoridad migratoria también afirmó que el niño no estaba en riesgo de apatridia, porque podía acceder a la nacionalidad peruana por ser hijo de madre peruana"
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/judicial/corte-suprema-rechaza-reclamo-de-nacionalidad-y-avala-anotacion-de-hijo-de-transeunte",
+      "words": "La Corte Suprema rechazó el reclamo de nacionalidad presentado a favor de un niño nacido en Chile en diciembre de 2023, cuya partida de nacimiento fue rectificada en 2026 con la anotación \"hijo de extranjero transeúnte\"."
+     }
+    ],
+    "confidence": "medium"
+   }
+  ]
+ }
 }

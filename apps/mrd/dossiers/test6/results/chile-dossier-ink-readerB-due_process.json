@@ -16,107 +16,126 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-16T00:01:01.594Z",
+  "started": "2026-12-16T03:11:41.114Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "Artículo 9 | Artículo 13 | Artículo 21 | Artículo 71 | No criminalización | Debido proceso",
+    "find": "Artículo 9.- | Artículo 13.- | Artículo 21.- | Artículo 71.- | Artículo 141",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Ley-21325&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1158549.2025-01-01.0.0%23",
-    "find": "Artículo 9.- | Artículo 13.- | Artículo 21.- | Artículo 71.-",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "no es constitutiva de delito | igual protección | asesoramiento y defensa jurídica | 411 quáter | igualdad en el ejercicio",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Ley-21325&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1158549.2026-12-15.0.0%23",
-    "find": "Artículo 9.- | Artículo 13.- | Artículo 21.- | Artículo 71.- | Última Versión | Ultima Modificación | delito | Artículo 119",
-    "ok": false
-   },
-   {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Ley-21325&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1158549.2026-12-01.0.0%23",
-    "find": "Última Versión | Ultima Modificación | Artículo 9.- | Artículo 21.- | Artículo 13.-",
+    "url": "https://www.bcn.cl/leychile/navegar/imprimir?idNorma=1158549",
+    "find": "no es constitutiva de delito | igual protección | asesoramiento y defensa jurídica | 411 quáter | igualdad en el ejercicio",
     "ok": true
    },
    {
-    "url": "https://araucanianoticias.cl/2026/senador-miguel-becker-emplaza-al-congreso-a-agilizar-ley-que-tipifica-el-ingreso-clandestino-como-delito/1202320390",
-    "find": "ingreso clandestino | tramitación | años",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "podrán interpon | Artículo 141.- | Artículo 132 bis | fecha_version | Última Versión | Ley 21.655 | LEY 21",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Ley-21325&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1158549.2026-12-01.0.0%23",
-    "find": "presidio | otorgar asesoramiento y defensa | Artículo 141.- | Artículo 13.- Igualdad | víctimas de trata, de violencia",
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15261-25",
+    "find": "Estado | Ley N | Oficio | Tercer trámite | Comisión Mixta | Publicada",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Ley-21325&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1158549.2026-12-01.0.0%23",
-    "find": "violencia de género | violencia intrafamiliar | tráfico de migrantes | visado",
+    "url": "https://www.senado.cl/comunicaciones/noticias/avanza-en-el-senado-proyecto-que-tipifica-como-delito-el-ingreso-irregular",
+    "find": null,
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=CPP&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=176595.2026-12-01.0.0%23",
-    "find": "Versión: | Artículo 108.- | Artículo 109.- | Artículo 111.- | Artículo 291.- | intérprete",
+    "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/12/Ingresos-por-paso-no-habilitado.pdf",
+    "find": null,
     "ok": true
    },
    {
-    "url": "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
-    "find": "defensa | asistencia | Corporación | artículo 21",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302",
+    "find": "La igual protección de la ley | derecho a defensa jurídica | asesoramiento y defensa jurídica gratuitos",
     "ok": true
    },
    {
-    "url": "https://www.diarioconstitucional.cl/2026/08/11/corte-de-valdivia-suspende-expulsion-de-extranjero-mientras-resuelve-recurso/",
-    "find": "Corporación | Asistencia Judicial | 141",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=176595",
+    "find": "Artículo 291 | Artículo 108.- | Artículo 109.- | Artículo 111.- | intérprete | Artículo 93.-",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Ley-21325&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1158549.2026-12-01.0.0%23",
-    "find": "Derógase | 1.094 | Artículo 32.- | Artículo 132 bis",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1158549",
+    "find": "intérprete | traductor | Artículo 131.- | Artículo 132.-",
     "ok": true
    },
    {
     "url": "https://www.ecoi.net/en/document/2130540.html",
-    "find": "visa | residency | residence | deport | interpret",
+    "find": "residency | residence permit | temporary | interpret | penalized | deport",
     "ok": true
    },
    {
-    "url": "https://biblio.dpp.cl/datafiles/17861.pdf",
-    "find": "intérprete | 5155 | traductor | gratuit",
+    "url": "https://www.diarioconstitucional.cl/2026/08/06/corte-anula-expulsion-por-omitir-defensa-de-ciudadana-extranjera/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/chile",
+    "find": "migra | expul | Venezuel | due process",
+    "ok": true
+   },
+   {
+    "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+    "find": "asistencia jurídica | defensa | intérprete | expulsi | debido proceso",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/147507",
+    "find": "intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/93663",
+    "find": "intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.dpp.cl/sala_prensa/noticias_detalle/11133/corte-suprema-revoca-sentencia-y-acoge-amparo-por-realizar-audiencia-a-ciudadano-haitiano-pese-a-no-contar-con-traductor",
+    "find": null,
     "ok": false
    },
    {
-    "url": "https://biblio.dpp.cl/datafiles/17861.pdf",
-    "find": "intérprete | 5155 | traductor",
+    "url": "http://www.dpp.cl/pag/184/404/derechos_del_imputado_extranjero",
+    "find": "intérprete | idioma | gratuit",
     "ok": false
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=CPR&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=242302.2026-12-01.0.0%23",
-    "find": "Artículo 5º | La igual protección de la ley | Toda persona tiene derecho a defensa jurídica | Versión",
+    "url": "https://www.dpp.cl/sala_prensa/noticias_detalle/11133/corte-suprema-revoca-sentencia-y-acoge-amparo-por-realizar-audiencia-a-ciudadano-haitiano-pese-a-no-contar-con-traductor",
+    "find": "intérprete | traductor | Rol",
     "ok": false
    }
   ],
   "searches": [
-   "ley 2026 tipifica delito ingreso clandestino Chile publicada Diario Oficial migración",
-   "delito ingreso clandestino promulga ley Kast",
-   "\"ingreso clandestino\" proyecto delito despachado Congreso Tribunal Constitucional julio agosto septiembre 2026",
-   "Defensoría Penal Pública intérpretes imputados extranjeros creole gratuito",
-   "Corte Suprema anula juicio falta de intérprete imputado extranjero debido proceso Chile",
-   "Corporación de Asistencia Judicial expulsión migrantes defensa reclamación artículo 141 Ley 21.325 representación",
-   "2025 Trafficking in Persons Report Chile temporary residency visas victims granted",
-   "Human Rights Watch World Report 2026 Chile migrants expulsions due process",
-   "migrantes víctimas de delitos denuncia Fiscalía situación irregular temor expulsión Chile informe 2025",
-   "\"intérprete\" imputados haitianos audiencia control de detención Chile falta de intérpretes tribunales"
+   "ingreso clandestino delito ley publicada 2026 Chile migración irregular tipifica",
+   "ingreso clandestino delito proyecto despachado ley promulgada Kast",
+   "\"15261-25\" ingreso clandestino",
+   "Defensoría Penal Pública intérpretes imputados extranjeros creole haitiano facilitadores interculturales",
+   "2025 Trafficking in Persons Report Chile temporary residency victims foreign",
+   "Corporación de Asistencia Judicial expulsión migrantes reclamación Corte de Apelaciones defensa jurídica artículo 141 Ley 21.325 informe",
+   "Comité de Trabajadores Migratorios observaciones finales Chile expulsión asistencia jurídica gratuita intérprete CMW/C/CHL/CO",
+   "Corte Suprema nulidad juicio imputado haitiano sin intérprete artículo 291 Código Procesal Penal",
+   "Defensoría Penal Pública defensa de imputados extranjeros intérpretes idioma audiencia control de detención migrantes"
   ],
-  "cost_usd": 1.0969668,
-  "error": "Claude Code returned an error result: Failed to authenticate. API Error: 401 OAuth access token has expired. Re-authenticate to continue.",
-  "limit": false,
-  "turns": 26,
+  "cost_usd": 1.1052753999999996,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 9pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 29,
   "usage": {
-   "input_tokens": 42,
-   "cache_creation_input_tokens": 76076,
-   "cache_read_input_tokens": 953818,
-   "output_tokens": 8856,
+   "input_tokens": 36,
+   "cache_creation_input_tokens": 83930,
+   "cache_read_input_tokens": 916500,
+   "output_tokens": 7077,
    "output_tokens_details": {
-    "thinking_tokens": 4522
+    "thinking_tokens": 2826
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -124,19 +143,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 76076,
+    "ephemeral_1h_input_tokens": 83930,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 792,
-     "cache_read_input_tokens": 75907,
-     "cache_creation_input_tokens": 169,
+     "output_tokens": 660,
+     "cache_read_input_tokens": 83210,
+     "cache_creation_input_tokens": 720,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 169
+      "ephemeral_1h_input_tokens": 720
      },
      "type": "message"
     }
@@ -144,7 +163,7 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 140.09
+  "minutes": 10.19
  },
  "output": null
 }

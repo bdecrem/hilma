@@ -12,128 +12,175 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T00:01:01.589Z",
+  "started": "2026-12-16T03:11:41.110Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
-    "find": "destruyendo o inutilizando | sustraiga o destruya documentos | Ocultando en perjuicio del Estado | por otro título que produzca obligación de entregarla",
+    "find": "Art. 470 | destruyendo o inutilizando | Art. 242 | documentos o papeles que le estuvieren confiados | Ocultando en perjuicio",
     "ok": true
    },
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "retener | retención | destruir | destrucción | documentos de identidad | pasaporte",
+    "find": "retener | retención | retenga | destru | documentos de identidad | cédula de identidad | pasaporte",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
-    "find": "destruyendo o inutilizando | sustraiga o destruya | Ocultando en perjuicio | obligación de entregarla o devolverla | retención de documentos | 411 quáter",
+    "find": "destruyendo o inutilizando | documentos o papeles que le estuvieren confiados | Ocultando en perjuicio | por otro título que produzca obligación | 411 quáter",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "retener | retención | retenga | destruir | destrucción | documentos de identidad | pasaporte | documento de viaje",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
-    "find": "ART. 242 | ART. 243 | ART. 470 | substraiga | ART. 484 | ART. 487 | ART. 411 quáter | documentos de identidad | pasaporte",
+    "find": "retener | retención | retenga | destru | documentos de identidad | pasaporte | Artículo 43 | Artículo 45",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "retir | incaut | tratados internacionales ratificados | Igualdad de derechos | Derechos laborales | Artículo 11 | custodia",
+    "find": "retir | incaut | tratados internacionales ratificados | Artículo 14 | Artículo 3 | documentación",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=238928",
-    "find": "Artículo 21 | confiscar | destruir | Artículo 84 | reserva",
+    "find": "Artículo 21 | confiscar | Promúlgase | reserva",
     "ok": true
    },
    {
-    "url": "https://minsegpublica.cl/wp-content/uploads/2025/06/Instrucciones-complementarias-Direccion-del-Trabajo-TP-TIM-y-Migrantes.pdf",
-    "find": "retención | documentos de identidad | pasaporte | indicadores",
-    "ok": false
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 137 | Artículo 138 | Artículo 43 | documentación que porten | Tarjeta",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "ART. 411 quáter | ART. 484 | ART. 487 | ART. 245 | ART. 432 | ART. 494 bis",
     "ok": true
    },
    {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
-    "find": "confiscar | destruir | Artículo 21 | reserva | entrará en vigor para Chile",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Medidas de control | Tomar la declaración | documentos de viaje",
-    "ok": true
-   },
-   {
-    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
-    "find": "pasaporte | documentos | retención | trabajos forzados",
-    "ok": true
-   },
-   {
-    "url": "https://www.ciperchile.cl/2022/06/14/mitos-sobre-trabajo-forzado-y-trata-laboral-en-chile/",
-    "find": "retención | documentos | pasaporte | condena | formalizadas",
+    "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=238928",
+    "find": "Artículo 21 | confiscar | Promúlgase | reserva | Artículo 84 | Artículo 83",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
-    "find": "tratados internacionales ratificados por Chile y que se encuentren vigentes | Las disposiciones de un tratado sólo podrán | El derecho de propiedad en sus diversas especies",
+    "find": "tratados internacionales ratificados por Chile | Artículo 54 | las disposiciones de un tratado",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
-    "find": "garantizados por esta Constitución | emanan de la naturaleza humana",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
-    "find": "derechos esenciales | tratados internacionales ratificados",
+    "find": "Artículo 5º | derechos esenciales que emanan | tratados internacionales ratificados",
     "ok": true
    },
    {
     "url": "https://www.ecoi.net/en/document/2130540.html",
-    "find": "confiscat | documents | passport | labor trafficking | convict | forced labor",
+    "find": "confiscat | documents | forced labor | recruit | Labor Directorate | convict",
+    "ok": true
+   },
+   {
+    "url": "https://minsegpublica.cl/wp-content/uploads/2026/01/Sistematizacion-Jurisprudencial-sobre-el-delito-de-Trata-de-Personas.pdf",
+    "find": "retención de documentos | retención de pasaporte | pasaportes | documentos de identidad | retuvo",
+    "ok": false
+   },
+   {
+    "url": "https://www.elmostrador.cl/noticias/pais/2023/06/27/el-campamento-de-esclavos-haitianos-que-empresario-chileno-formo-en-pleno-siglo-xxi/",
+    "find": "pasaporte | documentos | condena | Tribunal",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2021/10/06/quemar-al-otro-el-dia-en-que-iquique-ardio/",
+    "find": "documentos | pasaporte | cédula | Fiscalía | quemaron",
+    "ok": true
+   },
+   {
+    "url": "https://rehuirelolvido.indh.cl/caso/tratadepersonaspurranque/",
+    "find": "documentos | documentación | pasaporte | condena",
+    "ok": true
+   },
+   {
+    "url": "https://minsegpublica.cl/wp-content/uploads/2026/01/Sistematizacion-Jurisprudencial-sobre-el-delito-de-Trata-de-Personas.pdf",
+    "find": "retención de documentos | retención de pasaporte | pasaportes | documentos de identidad | retuvo",
+    "ok": false
+   },
+   {
+    "url": "https://radiopaulina.cl/2021/10/18/detenidos-por-quema-de-especies-de-migrantes-quedaron-con-arraigo-nacional-y-arresto-domiciliario-nocturno/",
+    "find": "formaliz | 477 | documentos | arraigo",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:2cd17784-33dc-4a0a-806c-1c59974510f3/corte%20suprema%2018597-2024.pdf",
+    "find": "Convención | tratados | Trabajadores Migratorios",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2025/05/22/migrante-perdio-carne-en-control-policial-y-registro-civil-nego-reimpresion-por-estar-vencida-corte-lo-considero-ilegal",
+    "find": "Carabineros | cédula | Corte | extravi",
     "ok": true
    },
    {
     "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
-    "find": "documentos de identidad | confisca | retención | destrucción | explotación laboral | aplicabilidad directa | tribunales",
+    "find": "confisc | documentos de identidad | pasaporte | explotación laboral | trabajo forzoso | destru | aplicación directa | tribunales nacionales",
     "ok": true
    },
    {
-    "url": "https://www.pjud.cl/prensa-y-comunicaciones/getRulingNew/17107",
-    "find": "trabajadores migratorios | Convención Internacional | artículo 5 | tratados",
-    "ok": false
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "pasaporte | documentos de identidad | documentos personales | cédula de identidad | retener documentos | garantías constitucionales de los trabajadores",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "retener | retención | retir | incaut | recibo | destru",
+    "ok": true
+   },
+   {
+    "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
+    "find": "invocad | aplicabilidad | jurisprudencia | retengan la cédula | quedarse sin documentos | trata de personas",
+    "ok": true
+   },
+   {
+    "url": "https://tcchile.cl/sentencias/busqueda-basica/?rol=309",
+    "find": "self executing | autoejecutables | fuente del derecho interno",
+    "ok": true
+   },
+   {
+    "url": "https://biblat.unam.mx/hevila/EstudiospublicosSantiago/2011/no121/3.pdf",
+    "find": "self executing | autoejecutables | fuente del derecho interno | considerando 48",
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2021/09/26/1033694/fiscalia-investigacion-quema-iquique.html",
+    "find": "documentos | incendio y daños | damnificados | pertenencias",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1984",
+    "find": "destruyendo o inutilizando | documentos o papeles que le estuvieren confiados | por otro título que produzca obligación | Ocultando en perjuicio | ART. 245 | ART. 484",
+    "ok": true
    }
   ],
   "searches": [
-   "retener cédula de identidad ilegal Chile ley \"retención\" cédula de identidad norma legal prohíbe particulares retener carnet",
-   "Chile informe periódico Comité Trabajadores Migratorios \"artículo 21\" confiscación destrucción documentos de identidad retención pasaporte empleador Chile",
-   "Decreto 84 2005 promulga Convención Internacional sobre la protección de los derechos de todos los trabajadores migratorios y de sus familiares bcn.cl leychile",
-   "Chile trabajadores migrantes retención de pasaporte documentos empleador trata laboral informe INDH OR Fiscalía OR \"Dirección del Trabajo\" 2023 2024 2025",
-   "\"retención de documentos\" OR \"retención de pasaporte\" OR \"le quitaron el pasaporte\" trabajadores migrantes Chile trata de personas trabajo forzoso sentencia condena 2022 2023 2024 2025",
-   "Corte Suprema Chile tratados internacionales autoejecutables aplicación directa artículo 5 inciso segundo Constitución Convención trabajadores migratorios amparo \"Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios\" Corte Suprema rol",
-   "Iquique marcha antimigrantes quema pertenencias documentos migrantes venezolanos 2021 Fiscalía investigación condena quema documentos",
-   "Trafficking in Persons Report 2025 Chile \"confiscat\" documents OR passports foreign workers forced labor Chile state.gov",
-   "State Department Trafficking in Persons Report Chile 2025 traffickers confiscate documents foreign workers labor trafficking Chile narrative",
-   "Corte Suprema amparo expulsión \"trabajadores migratorios y de sus familiares\" \"artículo 22\" \"promulgada\" OR \"decreto supremo N° 84\" sentencia considerando texto rol",
-   "Dirección del Trabajo dictamen empleador retener cédula de identidad OR pasaporte trabajador extranjero ilegal \"retención\" documentos trabajadores migrantes Chile temporeros"
+   "retención de cédula de identidad o pasaporte por empleador ilegal Chile ley prohíbe retener documentos de identidad trabajadores migrantes",
+   "Chile trata de personas trabajo forzoso \"retención de documentos\" migrantes empleador pasaporte sentencia 2023 2024 2025",
+   "Decreto 84 2005 Ministerio de Relaciones Exteriores promulga Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios leychile idNorma",
+   "Chile retener cédula de identidad ajena es ilegal norma \"cédula de identidad\" \"retener\" Registro Civil ley proyecto prohíbe retención",
+   "Corte Suprema amparo expulsión \"Convención Internacional sobre la Protección de los Derechos de todos los Trabajadores Migratorios\" aplicación directa sentencia rol texto",
+   "Chile trata laboral migrantes \"retención de pasaporte\" OR \"retenían sus pasaportes\" OR \"les retenían los documentos\" empleador condena fiscalía 2022 2023 2024 2025",
+   "US State Department Trafficking in Persons Report 2025 Chile confiscation documents forced labor migrants",
+   "Iquique septiembre 2021 marcha antiinmigrantes quema de pertenencias migrantes venezolanos documentos quemados fiscalía investigación resultado condena",
+   "quema pertenencias migrantes Iquique 2021 investigación fiscalía sin responsables formalizados archivada \"quema\" Iquique migrantes 2022 2023 causa",
+   "CMW/C/CHL/CO/2 observaciones finales Chile 2021 Comité trabajadores migratorios confiscación documentos de identidad retención pasaportes empleadores",
+   "Chile migrantes empleador \"retiene\" OR \"retención\" pasaporte cédula trabajadoras de casa particular migrantes denuncia Dirección del Trabajo informe INDH SJM 2023 2024",
+   "Carabineros PDI rompen OR destruyen documentos migrantes Chile frontera Colchane denuncia \"documentos\" destruidos pasaportes migrantes venezolanos 2022 2023 informe",
+   "Decreto 296 2022 reglamento Ley 21.325 migración leychile idNorma",
+   "Convenio 189 OIT trabajadoras domésticas Chile decreto promulgatorio \"conservar sus documentos de viaje y de identidad\" bcn leychile",
+   "Corte Suprema Chile sentencia \"artículo 21\" Convención trabajadores migratorios retención pasaporte OR \"documentos de identidad\" recurso de protección empleador retuvo pasaporte",
+   "Tribunal Constitucional Chile Rol 309 2000 Convenio 169 \"autoejecutables\" \"self executing\" tratado \"fuente del derecho interno\" sentencia texto",
+   "Iquique 25 septiembre 2021 quemaron carpas migrantes \"documentos\" pasaportes quemados venezolanos perdieron documentos en la quema",
+   "condenados quema de carpas migrantes Iquique juicio sentencia \"quema\" pertenencias migrantes 2021 procedimiento abreviado OR suspensión condicional imputados 2022"
   ],
-  "cost_usd": 1.8315971999999996,
-  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
-  "limit": false,
-  "turns": 31,
+  "cost_usd": 3.1058293,
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 9pm (America/Los_Angeles)",
+  "limit": true,
+  "turns": 46,
   "usage": {
-   "input_tokens": 20,
-   "cache_creation_input_tokens": 79409,
-   "cache_read_input_tokens": 337765,
-   "output_tokens": 10180,
+   "input_tokens": 34,
+   "cache_creation_input_tokens": 117996,
+   "cache_read_input_tokens": 1116542,
+   "output_tokens": 19412,
    "output_tokens_details": {
-    "thinking_tokens": 5564
+    "thinking_tokens": 12400
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -141,19 +188,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 79409,
+    "ephemeral_1h_input_tokens": 117996,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 787,
-     "cache_read_input_tokens": 73453,
-     "cache_creation_input_tokens": 5956,
+     "output_tokens": 3445,
+     "cache_read_input_tokens": 117271,
+     "cache_creation_input_tokens": 2337,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 5956
+      "ephemeral_1h_input_tokens": 2337
      },
      "type": "message"
     }
@@ -161,7 +208,7 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 139.38
+  "minutes": 10.26
  },
  "output": null
 }
