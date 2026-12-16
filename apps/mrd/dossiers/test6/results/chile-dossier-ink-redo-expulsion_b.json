@@ -11,51 +11,114 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T00:13:37.386Z",
+  "started": "2026-12-16T03:11:41.058Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
-    "find": "Artículo 26 | Artículo 27 | Artículo 28 | informar | frontera | manifiestamente",
+    "find": "Artículo 26 | Artículo 27 | Artículo 28 | información necesaria | autoridad contralora de frontera | Artículo 6",
     "ok": true
    },
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "Artículo 131 | refugio | asilo | Artículo 5 | reconducido | Artículo 10",
+    "find": "Artículo 131 | refugio | refugiado | asilo | ser informado",
     "ok": true
    },
    {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1022906",
-    "find": "Artículo 36 | Artículo 37 | informar | frontera | Artículo 35",
-    "ok": false
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156",
+    "find": "Artículo 36 | Artículo 37 | información necesaria | autoridad contralora | informar",
+    "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
-    "find": "Artículo 26 | Artículo 27 | Artículo 28 | informar | información | manifiestamente",
+    "find": "Artículo 26 | Artículo 27 | Artículo 28 | información necesaria | autoridad contralora | Artículo 6",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 131 | refugio | refugiado | Artículo 5°.- | ser informado | Artículo 132",
+    "find": "Artículo 131 | ser informado | Artículo 5 | Artículo 132 | refugio | ley Nº 20.430 | Artículo 10",
     "ok": true
    },
    {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1022906",
-    "find": "Artículo 36 | Artículo 37 | informar | información | frontera",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023156",
+    "find": "Artículo 36 | Artículo 37 | información necesaria | autoridad contralora | informar | Artículo 9",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Reconducción o devolución inmediata | será sometido y los recursos | Artículo 132 bis | Artículo 127 | Artículo 141",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156&idParte=",
+    "find": "Artículo 36 | Artículo 9 | información necesaria | autoridad contralora",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "reconducción | refugio | ley N° 20.430 | ser informado",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "derecho a ser oído | No será reembarcada | contraviniendo la prohibición de ingreso del número 3",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "De la Reconducción y el Reembarco | Artículo 152 | Artículo 153 | Artículo 154 | Artículo 35.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "recurribles desde | integridad | intérprete",
+    "ok": true
+   },
+   {
+    "url": "https://www.acnur.org/fileadmin/Documentos/BDL/2011/7411.pdf",
+    "find": "Artículo 36 | Artículo 9 | información necesaria | autoridad contralora",
     "ok": false
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "informar | informado | orientación | Artículo 30 | Artículo 3°",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Decreto-837_17-FEB-2011&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1023156.2022-04-20.0.0%23",
+    "find": "Artículo 36 | Artículo 9 | información necesaria | autoridad contralora | Artículo 37",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Forma de disponer la medida | Artículo 147 | Artículo 91",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/wp-content/uploads/2022/09/Corte-Suprema-Migrante-1.pdf",
+    "find": "refugio | informar | información | 20.430",
+    "ok": true
+   },
+   {
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/68898",
+    "find": "refugio | informar | información | Rol",
+    "ok": true
    }
   ],
-  "searches": [],
-  "cost_usd": 0.22002699999999997,
-  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "searches": [
+   "ley modifica ley 21.325 reconducción refugio 2026 publicada Diario Oficial \"20.430\" modificación",
+   "Corte Suprema amparo reconducción deber de informar derecho a solicitar refugio frontera \"ley 20.430\" autoridad contralora no informó"
+  ],
+  "cost_usd": 1.7603309999999999,
+  "error": null,
   "limit": false,
-  "turns": 7,
+  "turns": 23,
   "usage": {
-   "input_tokens": 4,
-   "cache_creation_input_tokens": 10554,
-   "cache_read_input_tokens": 8821,
-   "output_tokens": 1229,
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 75680,
+   "cache_read_input_tokens": 394761,
+   "output_tokens": 11152,
    "output_tokens_details": {
-    "thinking_tokens": 282
+    "thinking_tokens": 2961
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -63,19 +126,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 10554,
+    "ephemeral_1h_input_tokens": 75680,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 683,
-     "cache_read_input_tokens": 7209,
-     "cache_creation_input_tokens": 4957,
+     "output_tokens": 2484,
+     "cache_read_input_tokens": 72231,
+     "cache_creation_input_tokens": 3449,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 4957
+      "ephemeral_1h_input_tokens": 3449
      },
      "type": "message"
     }
@@ -83,7 +146,44 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 126.79
+  "minutes": 3.67
  },
- "output": null
+ "output": {
+  "answers": [
+   {
+    "question_id": 55,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "reason": "No protection of this right in Chile. Article 131 of the Migration and Aliens Law (Ley N° 21.325 de Migración y Extranjería), read in the consolidated LeyChile text, gives a foreigner at the border who is about to be reconducted or re-embarked the right \"to be heard by the border-control authority before the measure is executed, to be informed of the reconducción or reembarco procedure to which he will be subjected and of the remedies available against it\", to contact family and to have an interpreter. It adds that Law 20.430 \"shall always be taken into account\" for persons showing signs of trafficking, kidnapping or life-threatening crime. None of this requires telling the person that asylum may be available. Article 5 (\"informed migration procedure\") is a general duty to give information on rights, duties and admission, stay and exit procedures; it does not mention refuge. Article 26 of the Refugee Protection Law (Ley N° 20.430), as amended by Ley N° 21.655 (version of 20 February 2024), puts the initiative on the foreigner: on entering, foreigners \"must inform the border-control authority of their intention to seek refuge in Chile, in which case\" they are taken for biometric registration \"and shall be informed of the requirements and time limits\" of the procedure. Article 29 gives detailed information only after the admissibility resolution. The Refugee Regulation (Decreto 837/2010), Articles 36 and 38, likewise informs only someone who has already declared the intention or formalised the claim, and Article 6 applies non-refoulement \"from the moment the foreigner states\" that intention. The Migration Regulation (Decreto 296/2022), Articles 35 and 153, requires information on the ground for refusal of entry and on the reconducción procedure and remedies, not on asylum. Coverage of the gap: all migrants facing expulsion, reconducción, reembarco or refusal of entry.\n\nOn the earlier objection: Article 26 was read this time in the law's own text, not through the journal paraphrase. The current wording is narrower than the paraphrased pre-2024 version, which confirms \"No\". The Supreme Court amparo rol 3.265-2022 was seen only in the Poder Judicial press note and concerns a person who had already asked for refuge, so it carries no general rule and was not relied on. I found no later amendment in 2025-2026 touching these articles, though that search was brief. Implementation does not apply.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "El extranjero que se encuentre en la frontera en situación de ser reconducido o reembarcado tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida, a ser informado del procedimiento de reconducción o reembarco al que será sometido y los recursos procedentes contra el mismo, a comunicarse con sus familiares que se encuentren dentro del territorio nacional, y a ser asistido por un intérprete conforme al artículo 5. No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida. Para estos efectos se tendrá siempre en cuenta lo establecido en la ley Nº 20.430. [...] Artículo 5.- Procedimiento migratorio informado. Es deber del Estado proporcionar a los extranjeros información íntegra, oportuna y eficaz acerca de sus derechos y deberes, los requisitos y procedimientos para su admisión, estadía y egreso del país, y cualquier otra información relevante"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+      "words": "Artículo 26 [...] Al ingresar al territorio nacional, los extranjeros deberán informar a la autoridad contralora de frontera sobre su intención de solicitar refugio en Chile, en cuyo caso serán trasladados a la dependencia más cercana de la Policía de Investigaciones para llevar a cabo un registro biométrico [...] y se les informará sobre los requisitos y plazos que contempla el procedimiento conducente al reconocimiento de la condición de refugiado. [...] Artículo 29.- Una vez que el solicitante haya sido notificado de la resolución [...] se le proporcionará información detallada acerca de las etapas siguientes del procedimiento"
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?radioExportar=Normas&exportar_formato=pdf&nombrearchivo=Decreto-837_17-FEB-2011&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_con_notas_al_pie=False&hddResultadoExportar=1023156.2022-04-20.0.0%23",
+      "words": "Artículo 36.- De la manifestación de intención de solicitar refugio en frontera. Al momento de ingresar regularmente al país mediante un paso habilitado, los extranjeros podrán manifestar ante la autoridad contralora de frontera la intención de solicitar refugio. Dicha autoridad proporcionará al interesado la información necesaria respecto del procedimiento [...] El principio de no devolución se aplicará desde el momento en que el extranjero manifieste de forma oral o escrita ante la autoridad contralora de frontera o el Servicio Nacional de Migraciones [...] su intención de formalizar una solicitud de reconocimiento de la condición de refugiado. [...] Artículo 38.- Información del procedimiento. Una vez formalizada la solicitud ante el Servicio Nacional de Migraciones, se le informará al peticionario respecto del procedimiento"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+      "words": "Artículo 35.- En todos aquellos casos en que la autoridad contralora aplique alguna de las causales de prohibición de ingreso al país [...] deberá informarse al afectado por escrito, y de manera inmediata, respecto de la causal que se ha invocado para la prohibición de ingreso y de los hechos que sirven de sustento a la decisión. [...] tendrá derecho a ser oído por la autoridad contralora previo a la ejecución de la medida, a ser informado del procedimiento de reconducción o reembarco al que será sometido y los recursos procedentes contra el mismo desde el extranjero"
+     },
+     {
+      "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/68898",
+      "words": "requerido por la parte recurrente el inicio del procedimiento para que se le reconociera la calidad de refugiados [...] se ordena a la Policía Internacional de la Policía de Investigaciones de Chile, autorizar el ingreso al país de la amparada [...] para dar curso a su solicitud de refugio"
+     }
+    ],
+    "confidence": "high"
+   }
+  ]
+ }
 }

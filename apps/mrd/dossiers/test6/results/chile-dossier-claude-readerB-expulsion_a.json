@@ -14,64 +14,113 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-16T00:07:02.504Z",
+  "started": "2026-12-16T03:11:41.112Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "Artículo 32 | Artículo 89 | Artículo 90 | Artículo 128 | Artículo 129 | Artículo 10",
+    "find": "Revocación imperativa | Artículo 32 | Artículo 128 | Artículo 129 | Artículo 10 | Artículo 90",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 32.- | Artículo 33.- | Artículo 89.- | Artículo 90.- | Artículo 128.- | Artículo 129.- | Artículo 10.-",
+    "find": "Revocación imperativa | Revocación facultativa | Hayan sido condenados en Chile | Causales de expulsión de residentes | protección complementaria podrá ser expulsado",
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": null,
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "fechaVersion | Ultima Version | 5. Hayan sido condenados | No paguen las multas | Ley 21655 | Ley 21.655 | crimen o simple delito",
+    "find": "fechaVersion | Ley 21655 | Ley 21 | Artículo 10.- | Artículo 129.- | Artículo 131",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 88.- | Artículo 131.- | Artículo 132 bis | Artículo 126.- | Artículo 127.-",
+    "find": "Prohibiciones facultativas | No paguen las multas | Artículo 91.- | Artículo 34.-",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "contraviniendo la prohibición de ingreso del número 3 | Registro de Pasajeros Infractores de la ley N° 18.287, administrado | refugio | no devolución",
+    "find": "Artículo 88.- | Registro de Pasajeros Infractores",
     "ok": true
    },
    {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "recurribles desde el exterior | 6. Se encuentren en el Registro",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221366&idVersion=2026-06-02",
+    "find": "Artículo 88 | Registro de Pasajeros | Ley 21",
     "ok": true
    },
    {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1224696",
-    "find": "21.325 | 21325 | Registro de Pasajeros Infractores | Publicación | Promulgación",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221366&idVersion=2026-06-02",
+    "find": "Ley 21816 | Artículo 89.- Revocación | Artículo 90.- | Artículo 128.- | Pasajeros Infractores",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=29618",
+    "find": "Registro de Pasajeros Infractores | 22 bis",
+    "ok": true
+   },
+   {
+    "url": "https://iura.cl/18287/22-bis",
+    "find": null,
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
-    "find": "Artículo 2.- | Artículo 3.- | Artículo 4.- | Artículo 5.- | Ley 21655 | 21.655",
+    "find": "Artículo 2º | Artículo 3º | Artículo 4º | Artículo 5º | Artículo 2.- | Artículo 4.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "No podrá invocar los beneficios | Artículo 11.- | Artículo 3.- Política",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Concepto de refugiado | No devolución | rechazo en frontera | Excepcionalidad de la expulsión | tratos o penas crueles",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 5°.- La Expulsión | fechaVersion=\"2025 | fechaVersion=\"2026",
+    "ok": true
+   },
+   {
+    "url": "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+    "find": "refoulement | reconducción | access to asylum | admissibility | torture",
+    "ok": true
+   },
+   {
+    "url": "https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/chile_a38689eb",
+    "find": "asylum | Border Shield | expulsion | reconduction",
+    "ok": true
+   },
+   {
+    "url": "https://www.lemondediplomatique.cl/de-la-fiscalizacion-a-la-frontera-la-represion-migratoria-en-chile-por-eduardo.html",
+    "find": "no devolución | refugio | reconduc | corredor humanitario",
     "ok": true
    }
   ],
   "searches": [
-   "Ley 21.325 modificaciones 2025 2026 ley publicada Diario Oficial migración expulsión",
-   "\"Registro de Pasajeros Infractores\" extranjeros residencia rechazo evasión transporte público ley 21.083"
+   "Ley 21.325 modificación 2025 2026 expulsión residentes condenados nueva ley migración",
+   "ley publicada Diario Oficial 2026 modifica ley 21.325 expulsión administrativa boletín 16836-06",
+   "\"Ley 21.816\" migración",
+   "Registro de Pasajeros Infractores ley 18.287 extranjeros residencia rechazo evasión ley 21.816",
+   "Chile 2026 reconducciones frontera solicitantes de refugio no devolución ACNUR Amnistía Kast",
+   "Chile refoulement asylum seekers border 2025 report Human Rights Watch OR Amnesty OR \"Committee against Torture\""
   ],
-  "cost_usd": 0.5755218,
-  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "cost_usd": 1.0821294999999997,
+  "error": null,
   "limit": false,
-  "turns": 11,
+  "turns": 25,
   "usage": {
-   "input_tokens": 22,
-   "cache_creation_input_tokens": 48525,
-   "cache_read_input_tokens": 344816,
-   "output_tokens": 4708,
+   "input_tokens": 34,
+   "cache_creation_input_tokens": 77295,
+   "cache_read_input_tokens": 767455,
+   "output_tokens": 11896,
    "output_tokens_details": {
-    "thinking_tokens": 2994
+    "thinking_tokens": 5326
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -79,19 +128,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 48525,
+    "ephemeral_1h_input_tokens": 77295,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 771,
-     "cache_read_input_tokens": 46215,
-     "cache_creation_input_tokens": 4033,
+     "output_tokens": 3647,
+     "cache_read_input_tokens": 74533,
+     "cache_creation_input_tokens": 4485,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 4033
+      "ephemeral_1h_input_tokens": 4485
      },
      "type": "message"
     }
@@ -99,7 +148,87 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 133.31
+  "minutes": 4.06
  },
- "output": null
+ "output": {
+  "reviews": [
+   {
+    "question_id": 47,
+    "verdict": "wrong",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "The coder coded the September 2023 text of Ley 21.325. On LeyChile the current version is dated 2 June 2026 and was last amended by Ley 21.816. That law (art. 3) added a new art. 88 No. 6, which makes rejection mandatory ('Deben rechazarse') for residence applications from anyone 'en el Registro de Pasajeros Infractores de la ley N° 18.287'. Ley 18.287 art. 22 bis puts on that register people sentenced by a local police court (Juzgado de Policía Local) for public-transport fare evasion under the traffic law who have not paid the fine. It states that the register is used for 'restricciones al otorgamiento y renovación de pasaporte o permisos de residencia'. Under Ley 21.325 art. 91, every rejection or revocation must set a deadline for leaving the country. So a minor administrative infraction can now end a migrant's residence. Art. 88 No. 5 (repeated tax or social-security sanctions) and art. 90 No. 4 (discretionary revocation for unpaid fines for serious migration infractions) point the same way. In addition, art. 32 No. 6 combined with art. 89 makes revocation mandatory for any conviction for a crimen or simple delito whose sentence has not prescribed or been served, which includes low-level offences. The coder's reading of arts. 32, 89, 90, 128 and 129 is accurate for 2023 but misses the 2026 amendment. Because the answer is now the lowest option, implementation is 'Does Not Apply'; the coder's 'Sometimes; Usually' falls away.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idParte=10221366&idVersion=2026-06-02",
+     "https://iura.cl/18287/22-bis",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/"
+    ]
+   },
+   {
+    "question_id": 49,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 20.430 on LeyChile; art. 4 has been unchanged since 2010. It extends non-return protection to 'cualquier forma de devolución hacia las fronteras de un país donde ... existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes'. Art. 3 makes non-return, including no rejection at the border, a governing principle. Art. 28 bis (added by Ley 21.655 in 2024) requires non-return to be respected during the admissibility stage. Art. 1 limits the statutory ban to asylum seekers and refugees in the territory, so 'Yes' fits with that scope. On practice, UNHCR's UPR submission documents institutional barriers to the asylum procedure and reconducciones (summary border returns) without screening for protection needs. It also notes the Corte Suprema's corrective ruling, Rol 115.005-2022. The OECD International Migration Outlook 2026 records a 78% fall in first asylum applications in 2025 under the Border Shield Plan. Press reports on 2026 border operations say most people detected at the border are reconducted. I found no documented return of a recognised refugee to torture. The evidence covers asylum seekers at the border. 'Sometimes' stands, with some risk that it is drifting lower.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+     "https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/chile_a38689eb",
+     "https://www.lemondediplomatique.cl/de-la-fiscalizacion-a-la-frontera-la-represion-migratoria-en-chile-por-eduardo.html"
+    ]
+   },
+   {
+    "question_id": 51,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 20.430. Art. 2 No. 1 (version of 20 February 2024) defines a refugee by a well-founded fear of persecution 'por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas'. Art. 4 provides 'No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren'. Art. 5 allows expulsion only exceptionally, for national security or public order. I also read Ley 21.325 art. 10 in its current text. It bars expelling or returning complementary-protection holders where their life, integrity or liberty is at risk 'en razón de su raza o etnia, nacionalidad, religión o creencia, condición social, ideología u opinión política, orientación sexual o identidad de género'. It excludes anyone convicted of a crime or simple offence. The quotes in the coder's citation are accurate. For implementation, the same evidence applies: UNHCR's UPR submission on barriers to access and returns without screening, the corrective Supreme Court ruling, and the 2025-26 border measures with the collapse in asylum claims. That supports 'Sometimes' for asylum seekers.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+     "https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/chile_a38689eb"
+    ]
+   },
+   {
+    "question_id": 53,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "Ley 20.430 art. 4, in its current text, bars return of asylum seekers and refugees to a country 'donde su vida o libertad personal peligren' or 'donde estuviere en peligro la seguridad de la persona'. In judging the risk, authorities must consider 'una situación persistente de violación manifiesta, patente o masiva de los derechos humanos'. Art. 2 No. 2 adds the Cartagena-type ground: people whose life, safety or freedom is threatened by generalised violence or massive human-rights violations. Ley 21.325 art. 10 protects complementary-protection holders against return to a risk to life, physical integrity or liberty, with the exclusions I read in the text. So the statutory ban exists, limited to asylum seekers, refugees and complementary-protection holders. The coder's practice evidence and the more recent UNHCR and OECD material concern access to asylum at the border and reconducciones without protection screening. Courts correct some cases. That supports 'Sometimes'. Nothing I found covers other migrants facing a risk to life, so the rating rests on the asylum-seeker evidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+     "https://www.oecd.org/en/publications/international-migration-outlook-2026_a9eab36b-en/full-report/chile_a38689eb"
+    ]
+   }
+  ]
+ }
 }

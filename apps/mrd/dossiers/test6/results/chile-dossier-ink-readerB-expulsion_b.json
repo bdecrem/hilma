@@ -14,36 +14,246 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-16T02:20:55.208Z",
-  "pages": [],
-  "searches": [],
-  "cost_usd": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
-  "limit": false,
-  "turns": 1,
-  "usage": {
-   "output_tokens_details": {
-    "thinking_tokens": 0
+  "started": "2026-12-16T03:14:51.066Z",
+  "pages": [
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Artículo 131 | Artículo 132 | Artículo 130 | Artículo 141 | Artículo 10 | refugio",
+    "ok": true
    },
-   "input_tokens": 0,
-   "cache_creation_input_tokens": 0,
-   "cache_read_input_tokens": 0,
-   "output_tokens": 0,
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 131 | Artículo 132 | Artículo 130 | Artículo 141 | Artículo 10.- | Artículo 132 bis",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "contraviniendo la prohibición de ingreso del número 3 | sus descargos r | Fecha Versión | asilo | solicitud de refugio",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "fechaVersion | FechaVersion | Ultima Modificacion | derecho a ser oído",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "recurribles desde el exterior | Artículo 3.- | Artículo 5.- | Artículo 97",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 4 | Artículo 5 | Artículo 26 | Artículo 27 | Artículo 3 bis | informar",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435&idVersion=",
+    "find": "fechaVersion=\"2025 | fechaVersion=\"2026 | Artículo 2°",
+    "ok": true
+   },
+   {
+    "url": "https://www.camara.cl/cms/2026/10/19/nuevas-reglas-para-expulsiones-administrativas-a-pasos-de-ser-ley/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "Última modificación | Versión | Ley 21 | Fecha Publicación | modific",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1023156",
+    "find": "Artículo 36 | Artículo 36 bis | Artículo 37 | información necesaria",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1023156",
+    "find": "Artículo 36 | Artículo 35 | Artículo 6",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2022/01/11/43149/01/2069782.pdf",
+    "find": "Artículo 36 | manifestación | información",
+    "ok": true
+   },
+   {
+    "url": "https://diarioconstitucional.cl/wp-content/uploads/2024/12/CS-57592-2024.pdf",
+    "find": "129 | descargos | fundamentación | Resuelve | se revoca",
+    "ok": true
+   },
+   {
+    "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+    "find": "131 | expulsiones colectivas | refugio | descargos | defensa",
+    "ok": true
+   },
+   {
+    "url": "https://www.hrw.org/es/news/2021/07/28/chile-sentencias-protegen-los-derechos-de-venezolanos-deportados",
+    "find": "debido proceso | ser oído | Corte Suprema | individual",
+    "ok": true
+   },
+   {
+    "url": "https://revistas.ucsc.cl/index.php/revistaderecho/article/download/3836/2437/12593",
+    "find": "descargos | notificación | defensa técnica | fundamentación | conclusiones",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2025/05/23/informe-de-visita-del-comite-para-la-prevencion-de-la-tortura-cpt-titulado-privacion-de-libertad-de-personas-migrantes-en-proceso-de-expulsion-administrativa/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+    "find": "Resumen | defensa | fundamentación | fragmentaria",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+    "find": "129 | descargos | se revoca | deja sin efecto | fundamentación",
+    "ok": true
+   }
+  ],
+  "searches": [
+   "decreto 837 reglamento ley 20.430 artículo 36 \"informar\" frontera solicitud refugio autoridad contralora",
+   "ley modifica ley 21.325 2025 expulsión publicada Diario Oficial",
+   "ley perfecciona procedimiento expulsión administrativa promulgada publicada noviembre 2026 Ley 21.",
+   "\"Ley 21.8\" expulsión administrativa migración Diario Oficial publicada 2026",
+   "promulga ley expulsiones administrativas Kast diciembre 2026 Diario Oficial migración",
+   "decreto 296 2022 reglamento ley 21.325 reconducción \"refugio\" informar autoridad contralora artículo",
+   "Corte Suprema acoge amparo expulsión administrativa falta fundamentación artículo 129 ley 21.325 descargos 2024",
+   "Comité Trabajadores Migratorios observaciones finales Chile expulsiones colectivas debido proceso reconducción",
+   "INDH informe expulsiones administrativas notificación descargos migrantes Corte Suprema 2023 2024 debido proceso Chile",
+   "Corte Suprema reclamación artículo 141 expulsión \"no fue notificado\" descargos artículo 132 deja sin efecto expulsión 2025"
+  ],
+  "cost_usd": 1.2596239000000002,
+  "error": null,
+  "limit": false,
+  "turns": 32,
+  "usage": {
+   "input_tokens": 38,
+   "cache_creation_input_tokens": 89921,
+   "cache_read_input_tokens": 969923,
+   "output_tokens": 11249,
+   "output_tokens_details": {
+    "thinking_tokens": 3326
+   },
    "server_tool_use": {
     "web_search_requests": 0,
     "web_fetch_requests": 0
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 89921,
     "ephemeral_5m_input_tokens": 0
    },
-   "inference_geo": "",
-   "iterations": [],
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 3972,
+     "cache_read_input_tokens": 88417,
+     "cache_creation_input_tokens": 3159,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3159
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 15.15
+  "minutes": 4.57
  },
- "output": null
+ "output": {
+  "reviews": [
+   {
+    "question_id": 55,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current consolidated Ley 21.325 on LeyChile (latest version 02-JUN-2026, Ley 21.816). Art. 131 gives a person facing reconducción or reembarco the right 'a ser oído… a ser informado del procedimiento de reconducción o reembarco… y los recursos procedentes'. It says nothing about asylum, and its only exception from removal is for signs of trafficking or similar crimes. Art. 5 sets out only a general duty to inform foreigners about 'sus derechos y deberes, los requisitos y procedimientos para su admisión'. The coder quoted Art. 26 of Ley 20.430 second-hand in its 2010 wording. I read the version in force since 20-02-2024 (Ley 21.655). It puts the burden on the migrant: 'los extranjeros deberán informar a la autoridad contralora de frontera sobre su intención de solicitar refugio, en cuyo caso… se les informará sobre los requisitos y plazos'. Art. 36 of DS 837 (as replaced by DS 125, Diario Oficial 11-01-2022) is to the same effect: information is given only after the person says they want to seek refuge. Nothing requires officials to tell people that asylum may be available before expulsion or refusal of entry, so the answer is 'No'. The coder's citation should quote the current Art. 26 rather than the Valdivia paraphrase of the 2010 text. Amnesty's 2023 submission to the UN Committee on Migrant Workers (CMW) reports Venezuelans turned back at the border 'sin primero ofrecerles información sobre los procesos de reconocimiento'. That is consistent with this answer, but implementation does not apply.",
+    "read": [
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.diariooficial.interior.gob.cl/publicaciones/2022/01/11/43149/01/2069782.pdf",
+     "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf"
+    ]
+   },
+   {
+    "question_id": 57,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current Ley 20.430. Art. 4 (version of 2010, unchanged by Ley 21.655) bars expulsion or return of an asylum seeker or refugee 'al país donde su vida o libertad personal peligren' and 'hacia las fronteras de un país' where they risk torture. Art. 5 allows refugees to be expelled exceptionally and gives them thirty days to seek 'admisión legal en otro país', with no requirement that the third country will not send them onward. In Ley 21.325, Art. 97 (political asylees) and Art. 10(2) (complementary protection: no expulsion 'al país donde su derecho a la vida… corran riesgo') are also direct non-refoulement rules. No provision bars expulsion to a third country likely to refoule the person further. The coder did not mention Art. 10 of Ley 21.325, but it does not change the answer. The answer is 'No', consistent with the MRD's Colombia coding, so implementation does not apply.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549"
+    ]
+   },
+   {
+    "question_id": 59,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 21.325 (LeyChile, latest version 02-JUN-2026). Art. 126: expulsion only for 'alguna de las causales previstas en la ley', by 'resolución fundada'. Art. 127 lists the grounds. Art. 129: before expelling, the Service must weigh individual factors in its reasoning (family, children, length of residence, contributions). Art. 130: 'debiéndose analizar y decidir cada caso en forma individual'. Art. 132: 'resolución fundada del Director Nacional'. Art. 131 border reconducción is a limited exception, but it still requires written grounds. Ley 20.430 Art. 5 covers refugees. The answer is 'Yes'. Bill boletín 16.836, which amends the expulsion procedure, passed Congress in October 2026 but is not yet in the LeyChile consolidated text, so it is not counted. Practice: I read CS Rol 15360-2025, in which the Supreme Court found a Servicio Nacional de Migraciones (SERMIG) expulsion 'arbitraria' for not weighing Art. 129 No. 6 (a Chilean child). Press reports describe a run of similar annulments in 2024–2025, and the 2026 UCSC study (abstract) finds 'insuficiente fundamentación individualizada' corrected only 'fragmentaria'-ly. HRW (2021) documents the collective expulsion flights of 2021 under the previous law. This evidence covers mainly irregular migrants and residents whose permits were revoked. The rule is generally followed but with a recurring breach that courts correct, so 'Sometimes; Usually' stands; medium confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+     "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+     "https://www.hrw.org/es/news/2021/07/28/chile-sentencias-protegen-los-derechos-de-venezolanos-deportados",
+     "https://www.camara.cl/cms/2026/10/19/nuevas-reglas-para-expulsiones-administrativas-a-pasos-de-ser-ley/",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/"
+    ]
+   },
+   {
+    "question_id": 61,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Art. 132 of Ley 21.325. Contrary to the coder's note, the descargos clause is in the text: 'previamente a la dictación de la medida deberá ser notificado… Efectuada dicha notificación tendrá un plazo de diez días para presentar sus descargos respecto de la causal de expulsión invocada'. This applies where Art. 91(2)-(3) does not, i.e. where the person was not already ordered to leave. The citation should be corrected to say this. Art. 141 provides a reclamación before the Corte de Apelaciones within ten days; 'Su interposición suspenderá la ejecución de la orden de expulsión'; and legal aid through the Corporaciones de Asistencia Judicial. Ley 20.430 Art. 5 gives refugees 'pruebas exculpatorias' and administrative and judicial appeals. Border reconducción (Art. 131) is an exception: it can be appealed only from abroad, with no suspensive effect. Boletín 16.836, which would shorten some reclamation periods and reportedly end automatic suspension, is not in force per LeyChile (latest version 02-JUN-2026). Answer: 'Yes'. Practice: CS 15360-2025 (read) shows the judicial review working, while SERMIG decided without the person's input. Press reports describe Supreme and appeal-court rulings both annulling expulsions where descargos were ignored and upholding them where notice was proper. The UCSC 2026 study (abstract) finds 'ausencia de defensa técnica previa'. Amnesty (2023) reports that border returns happen without effective remedy. This evidence covers irregular migrants and residents facing expulsion. The rule is honoured with significant gaps, so 'Sometimes; Usually' stands; medium confidence.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+     "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+     "https://revistas.ucsc.cl/index.php/revistaderecho/article/view/3836",
+     "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+     "https://www.infomigra.org/reforma-ley-21325-expulsion-administrativa-migrantes/",
+     "https://www.camara.cl/cms/2026/10/19/nuevas-reglas-para-expulsiones-administrativas-a-pasos-de-ser-ley/"
+    ]
+   }
+  ]
+ }
 }

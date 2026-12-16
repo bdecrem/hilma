@@ -11,46 +11,46 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T00:01:01.622Z",
+  "started": "2026-12-16T03:11:41.041Z",
   "pages": [
    {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189483",
-    "find": "Artículo 7 | Artículo 10 | Artículo 11 | armas de fuego | último recurso | Artículo 2",
+    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+    "find": null,
     "ok": true
    },
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
-    "find": "Artículo 7 | Artículo 12 | potencialmente letal | arma letal | fuga | frontera | fronteriz",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+    "find": "Artículo 10 | Artículo 11 | último recurso | armas de fuego | Regla",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
+    "find": "Artículo 8 | Artículo 11 | Artículo 12 | Artículo 13 | armamento letal | Regla | fronter",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1189483",
+    "find": null,
     "ok": true
    },
    {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "Artículo 7 | Artículo 12 | potencialmente letal | armas letales | fuga | fronter | Artículo 11 | Artículo 1",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189483&idParte=10406867",
-    "find": "Artículo 10 | Artículo 11 | armas de fuego | último recurso | Regla",
+    "find": null,
     "ok": true
    },
    {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "Regla Nº 8 | Regla Nº 1 | Artículo 13 | Artículo 16 | Artículo 17 | Artículo 18 | Artículo 19 | decreto con fuerza de ley | Artículo transitorio",
+    "find": "Regla Nº 5 | Regla Nº 8 | Artículo 13 | Artículo 15 | Artículo 17 | Artículo 19 | Artículo transitorio | zonas fronterizas",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483&idVersion=2023-02-20&idLey=&tipoVersion=&cve=&agr=",
-    "find": "Artículo 10 | Artículo 11 | armas de fuego | último recurso | Regla",
-    "ok": true
-   },
-   {
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "poner en peligro la vida del personal | Artículo 3.- Principios | Artículo 4 | Artículo 5 | Prohibi",
-    "ok": true
-   },
-   {
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/05/44517/01/2850608.pdf",
-    "find": "decreto con fuerza de ley | quincuagésima tercera | prorróg | Prorróg | uso de la fuerza",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482/01/2275204.pdf",
+    "find": null,
     "ok": true
    },
    {
@@ -59,86 +59,126 @@
     "ok": true
    },
    {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189483&idParte=10406311",
+    "find": "Regla | último recurso | armas de fuego",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483&idVersion=2023-02-20&idLey=&tipoVersion=&cve=&agr=",
+    "find": "Regla | último recurso | armas de fuego",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=20-02-2023&edition=43482",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://vlex.cl/vid/regula-facultad-resguardo-areas-940407578",
+    "find": "Regla | último recurso | armas de fuego",
+    "ok": true
+   },
+   {
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483&idVersion=2023-02-20&idLey=&tipoVersion=&cve=&agr=",
+    "find": "Artículo 7º | Artículo 8º | Artículo 9º | Artículo 10º | vigente | derogado",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/05/44517/01/2850608.pdf",
+    "find": null,
+    "ok": true
+   },
+   {
     "url": "https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/",
-    "find": "disparos | Fiscalía | lesionad | heridos | reglas de uso de la fuerza",
+    "find": null,
     "ok": true
    },
    {
-    "url": "https://www.elmostrador.cl/aqui-arica/2026/08/25/escudo-fronterizo-de-kast-contrabandistas-atacan-a-balazos-a-patrulla-del-ejercito/",
-    "find": "disparos | reglas de uso de la fuerza | heridos | Fiscalía | migrantes",
+    "url": "https://digitallibrary.un.org/record/4047370/files/CCPR_C_CHL_CO_7-ES.pdf",
+    "find": "front | migrantes | Fuerzas Armadas | uso de la fuerza | infraestructura crítica",
     "ok": true
    },
    {
-    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189669&idVersion=&idLey=&tipoVersion=&cve=&agr=",
-    "find": "uso de la fuerza | modificaciones | 2026 | Artículo quinto | Artículo sexto",
+    "url": "https://www.meganoticias.cl/nacional/504095-militar-atacado-por-bolivianos-intentaban-entrar-a-chile-colchane-30-10-2025.html",
+    "find": null,
     "ok": true
    },
    {
-    "url": "https://www.elmostrador.cl/aqui-arica/2026/08/25/escudo-fronterizo-de-kast-contrabandistas-atacan-a-balazos-a-patrulla-del-ejercito/",
-    "find": "segundo incidente de gravedad | personal militar desplegado | primer incidente | Reglas de Uso | falleci",
+    "url": "https://www.theclinic.cl/2024/02/03/pdi-balazos-colchane-migrantes-ilegales/",
+    "find": null,
     "ok": true
    },
    {
-    "url": "https://radiopaulina.cl/wp-content/uploads/2023/09/672992758-Indh-en-Terreno-Frontera-Norte.pdf",
-    "find": "uso de la fuerza | Fuerzas Armadas | militar | armas | DFL",
+    "url": "https://www.cnnchile.com/pais/militares-chilenos-detenidos-incidente-migrante-colchane/",
+    "find": null,
     "ok": true
    },
    {
-    "url": "https://www.hrw.org/es/world-report/2026/country-chapters/chile",
-    "find": "migrantes | frontera | militar | uso de la fuerza",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=&idLey=&tipoVersion=&cve=&agr=",
+    "find": "zonas fronterizas | QUINCUAGÉSIMA TERCERA | reglas de uso de la fuerza",
+    "ok": true
+   },
+   {
+    "url": "https://www.policinglaw.info/assets/downloads/Human_Rights Committee_Concluding_Observations_on_Chile_(2024).pdf",
+    "find": "border | migrants | armed forces | use of force | critical infrastructure",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/03/09/a-la-caza-de-los-chuteros-los-quinceaneros-bolivianos-que-terminaron-volcando-tras-huir-del-ejercito.shtml",
+    "find": "dispar | Reglas de Uso | arma | Fiscalía | murió | falleci",
+    "ok": true
+   },
+   {
+    "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F37831%2F1%2FInforme_BCN_FF.AA._y_resguardo_de_areas_de_zonas_fronterizas.pdf",
+    "find": "uso de la fuerza | disparo | arma de fuego | incidente | RUF",
     "ok": true
    },
    {
     "url": "https://www.amnesty.org/es/location/americas/south-america/chile/report-chile/",
-    "find": "migrantes | frontera | militar | uso de la fuerza | refugiad",
+    "find": "front | migrantes | uso de la fuerza | Fuerzas Armadas",
     "ok": true
    },
    {
-    "url": "https://www.t13.cl/noticia/nacional/militares-disparan-contra-van-17-migrantes-intentaban-ingresar-forma-irregular-1-2-2024",
-    "find": "disparos | Fiscalía | Ministerio Público | heridos | lesionad",
+    "url": "https://www.amnesty.org/es/latest/news/2023/04/peru-chile-must-end-militarization-borders/",
+    "find": "fuerza | militar | armas",
     "ok": true
    },
    {
-    "url": "https://bibliotecadigital.indh.cl/items/a60af447-fa6b-4444-872c-572a23495ac6",
-    "find": "uso de la fuerza | Fuerzas Armadas | militar | resumen",
+    "url": "https://docs.un.org/es/CCPR/C/CHL/CO/7",
+    "find": "fronter | migrantes | Fuerzas Armadas | uso de la fuerza",
     "ok": true
    },
    {
-    "url": "https://www.cnnchile.com/pais/cierre-fronterizo-auditoria-total-y-destrabar-inversion-los-primeros-decretos-e-instrucciones-firmados-por-kast_20260311/",
-    "find": "Uso de la Fuerza | DFL | zona militar | Zona Militar",
-    "ok": true
-   },
-   {
-    "url": "https://www.timeline.cl/indh-manifesto-preocupacion-por-presencia-de-militares-en-las-fronteras-del-norte-del-chile/",
-    "find": "INDH | armas | orden público | protocolos",
+    "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1229756&idVersion=&idLey=&tipoVersion=&cve=&agr=",
+    "find": "decreto con fuerza de ley Nº 1, de 2023 | 21.849 | uso de la fuerza | Prorrógase | fecha_publicacion",
     "ok": true
    }
   ],
   "searches": [
-   "DFL 1 2023 Ministerio del Interior resguardo áreas zonas fronterizas Fuerzas Armadas reglas uso de la fuerza bcn.cl leychile",
-   "Ley 21.849 reglas de uso de la fuerza RUF Chile 2026 bcn.cl leychile",
-   "militares disparan migrantes frontera Colchane muerto herido disparo Ejército migrante 2025 2026",
-   "INDH informe frontera norte Colchane Fuerzas Armadas uso de la fuerza migrantes resguardo zonas fronterizas observación",
-   "prorroga vigencia decreto supremo N° 78 de 2023 resguardo áreas zonas fronterizas noviembre 2026 Diario Oficial",
-   "Escudo Fronterizo Kast militares frontera norte disparos migrante muerto herido Fiscalía investigación 2026",
-   "Kast modifica reglas de uso de la fuerza frontera decreto zonas fronterizas militares \"uso de la fuerza\" ingresos clandestinos marzo 2026",
-   "\"zona militar\" frontera Bolivia decreto Kast 2026 Diario Oficial recinto militar Colchane reglas uso de la fuerza DFL 1 2023 modificación proyecto de ley",
-   "Human Rights Watch World Report 2026 Chile migrantes frontera militares uso de la fuerza",
-   "INDH Informe Anual 2025 OR 2026 frontera norte militares migrantes uso de la fuerza disparos Escudo Fronterizo observación INDH",
-   "Chile frontera norte 2026 militares \"disparos\" migrantes zanja Colchane Chacalluta herido OR fallecido \"migrante\" Ejército investigación Fiscalía INDH querella",
-   "decreto \"zona militar\" frontera Bolivia Ministerio de Defensa 2026 Diario Oficial declaración zona militar Tarapacá Escudo Fronterizo publicado"
+   "DFL 1 2023 Ministerio del Interior resguardo áreas zonas fronterizas Fuerzas Armadas reglas uso de la fuerza bcn.cl",
+   "Ley 21.849 reglas de uso de la fuerza RUF Chile bcn.cl leychile",
+   "militares disparos migrantes frontera Colchane uso de la fuerza INDH 2024 2025 2026",
+   "\"DFL 1\" 2023 \"resguardo de las áreas de zonas fronterizas\" \"Artículo 11\" \"Regla Nº 8\" armas de fuego \"último recurso\" diariooficial",
+   "ley resguardo áreas zonas fronterizas Fuerzas Armadas publicada Diario Oficial 2026 reemplaza DFL 1 2023 boletín",
+   "migrante muerto disparo militares frontera Chile Colchane 2026 Escudo Fronterizo uso de arma de fuego",
+   "INDH informe frontera norte militarización Fuerzas Armadas migrantes uso de la fuerza Colchane misión de observación",
+   "Human Rights Committee concluding observations Chile 2024 militarization border armed forces migrants use of force CCPR/C/CHL/CO/7",
+   "Amnistía Internacional Chile informe 2025 2026 militarización frontera migrantes Fuerzas Armadas uso de la fuerza ley RUF",
+   "militares disparan frontera norte Chile migrantes 2026 zanja Colchane Arica \"disparos\" Ejército ingreso irregular herido",
+   "Comité trabajadores migratorios CMW observaciones finales Chile 2025 2026 fuerzas armadas frontera uso de la fuerza",
+   "\"prorroga vigencia del decreto supremo N° 78, de 2023\" noviembre 2026 Diario Oficial zonas fronterizas"
   ],
-  "cost_usd": 1.9996985,
-  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "cost_usd": 2.6121086,
+  "error": null,
   "limit": false,
-  "turns": 34,
+  "turns": 42,
   "usage": {
-   "input_tokens": 26,
-   "cache_creation_input_tokens": 85656,
-   "cache_read_input_tokens": 597415,
-   "output_tokens": 9133,
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 104521,
+   "cache_read_input_tokens": 774333,
+   "output_tokens": 16013,
    "output_tokens_details": {
-    "thinking_tokens": 4409
+    "thinking_tokens": 5788
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -146,15 +186,88 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 85656,
+    "ephemeral_1h_input_tokens": 104521,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
-   "iterations": [],
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 5276,
+     "cache_read_input_tokens": 102279,
+     "cache_creation_input_tokens": 3854,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3854
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 139.55
+  "minutes": 5.74
  },
- "output": null
+ "output": {
+  "answers": [
+   {
+    "question_id": 11,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "reason": "CITATION: National law in Chile protects this right in the Decree with Force of Law for the Guarding of Border-Zone Areas (Decreto con Fuerza de Ley N° 1 de 2023, Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas), Articles 2, 7, 10 and 11, and in the Law on Rules for the Use of Force (Ley N° 21.849, 2026), Articles 7 and 12. The DFL governs the armed forces and police deployed to guard the border zones (Art. 2). Art. 11, Rule 8, allows firearms only \"as a last resort, when the previous measures prove insufficient, and only in the case of a confrontation with persons who use or are about to use firearms or other lethal weapons, or who otherwise endanger the lives of other persons, and the person cannot be subdued or detained by less extreme measures\"; firearms must be avoided \"especially in the presence of minors\". Art. 7 requires forces who catch a person entering through an unauthorised crossing to hand that person to the migration-control police; it gives no power to repel by force. Art. 10 requires strict necessity, proportionality and gradual escalation, with firearms \"in the last instance\". Ley 21.849, Art. 12, Rule 8, confines the armed forces' lethal weapons to persons who use or are about to use lethal weapons or other life-endangering means, a person who refuses to give up a weapon, and attacks on critical infrastructure or military compounds. Scope and limits: no clause names border entry and bans lethal force in those words; the prohibition follows from the exhaustive (\"only\") list, which does not include preventing entry, and it covers every person whatever their migration status. The DFL is transitional: it applies only in the border-zone areas delimited by decree (Decreto Supremo 78/2023, last extended by Decreto 156 of 30 October 2026) and lasts until the statute foreseen in Art. 32 No. 21 of the Constitution is published. Rule 7 permits warning shots, and Art. 10(h) preserves self-defence and fulfilment of duty. For police under the general law, Ley 21.849, Art. 7 No. 5, is broader: potentially lethal force may also be used to detain a person resisting authority or \"to prevent their escape\".\n\nWHY THE ANSWER CHANGES: The first coding read only Ley 21.325 and flagged the firearm rules as unread. I read them. Both readers' objection is correct: DFL 1/2023 is a border-specific instrument with force of law whose Rule 8 limits firearms to life-threatening confrontations. This is at least as specific as the general firearm rule on which the MRD coded Peru \"Yes\". LeyChile shows the DFL as a single version, not repealed, and the decree published on 4 November 2026 still cites it as the basis of the deployment. The Yes rests on statute-level texts only, not on any court decision or treaty. The Yes is by inference from an exhaustive list, not from an express ban on lethal force at the border, and how DFL 1 and Ley 21.849 interact for police at the border is not settled in any text I read. Reader B's date for the Cariquima shooting is right: The Clinic places it on Wednesday 31 January 2024, reported on 1 February.\n\nIMPLEMENTATION (Usually): The evidence is press reports plus Amnesty and covers only irregular migrants at the northern border (Colchane, Tarapacá). I could not open any INDH or UN treaty-body finding on this point, and the Human Rights Committee's 2024 concluding observations could not be opened. I found no documented killing or shooting injury of a migrant by Chilean forces to stop entry.\n- 31 January 2024, Cariquima: soldiers fired two shots at a van carrying 17 undocumented migrants that evaded a control, hitting the bumper and a front wheel. No one was hurt and the Army reported it to the Ministerio Público. The regional delegate defended the shots as a response to risk to the soldiers; shooting at a fleeing vehicle sits uneasily with Rule 8.\n- 3 February 2024, Colchane border complex: a PDI officer fired his service weapon once at the ground \"as a deterrent\" against about 40 people breaking the perimeter fence. No one was hurt and the prosecutor was informed.\n- 30 October 2025, Colchane: a soldier hit by stones used a riot shotgun, described as non-lethal weaponry under the rules of use of force, and six people went back to Bolivia.\n- Three soldiers were arrested and discharged after a Bolivian man entering irregularly reported being assaulted and robbed (CNN Chile, undated in the text read).\n- Amnesty criticised the border militarisation in 2023 as raising risks to life and safety, without reporting shootings. Its Chile 2025 entry reports no lethal force at the border but criticises the then use-of-force bill as imprecise.\nFirearms have been discharged to stop or deter entry, without deaths and with referral to prosecutors. That fits \"Usually\", with low confidence on the practice side.",
+    "sources": [
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1189483&idVersion=2023-02-20&idLey=&tipoVersion=&cve=&agr=",
+      "words": "Regla Nº 8. Usar armas de fuego como último recurso, cuando las medidas anteriormente señaladas resultaren insuficientes, y sólo en el caso de enfrentamiento con personas que utilicen o se apresten a utilizar armas de fuego u otras armas letales, o pongan en peligro, de algún otro modo, la vida de otras personas, y no pueda reducirse o detenerse a la persona aplicando medidas menos extremas. Deberá evitarse el uso de armas de fuego, especialmente, en presencia de menores de edad. [...] Regla Nº 7. Efectuar disparos de advertencia con el arma de fuego, sin apuntar a personas. [...] Artículo 7º.- [...] Las Fuerzas que [...] sorprendieren a una persona ingresando o egresando del territorio nacional por un paso no habilitado procederán en los términos del inciso final del artículo precedente. [...] \"derogado\":false"
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+      "words": "Fuerzas: Fuerzas Armadas y de Orden y Seguridad Pública dispuestas para el resguardo de las Áreas de zonas fronterizas delimitadas en el decreto supremo que corresponda. [...] El uso de la fuerza estará siempre sujeto a los deberes, principios y reglas establecidos en los artículos 10° y 11° de este decreto con fuerza de ley. [...] Versión: Única - 20-FEB-2023"
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+      "words": "Regla Nº 8. Uso de armamento letal contra personas que utilicen o se dispongan a utilizar armas letales u otros medios capaces de poner en peligro la vida del personal policial o militar, de terceros, o de causar afectaciones de consideración a su integridad física. Asimismo, procederá el empleo de armamento letal respecto de quien, habiendo sido expresamente conminado por el personal policial o militar, se niegue a desprenderse de un arma. [...] 5. Utilización de fuerza potencialmente letal: [...] procede solo cuando resulten insuficientes las medidas establecidas en los grados previos y justificada en caso de cumplimiento del deber, legítima defensa, cumplimiento de una orden judicial, con el objeto de detener a una persona que oponga resistencia a la autoridad, para impedir su fuga o para la protección de infraestructura crítica cuando exista peligro grave de verse afectada."
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302&idVersion=&idLey=&tipoVersion=&cve=&agr=",
+      "words": "La atribución especial contenida en este numeral también se podrá utilizar para el resguardo de áreas de las zonas fronterizas del país, de acuerdo a las instrucciones contenidas en el decreto supremo que se dicte en conformidad con la ley. [...] QUINCUAGÉSIMA TERCERA. [...] Estos preceptos regirán mientras no se publique la ley a la que se refiere el párrafo final del numeral 21° del artículo 32."
+     },
+     {
+      "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1229756&idVersion=&idLey=&tipoVersion=&cve=&agr=",
+      "words": "en el decreto con fuerza de ley Nº 1, de 2023, del entonces Ministerio del Interior y Seguridad Pública, para el resguardo de las áreas de zonas fronterizas [...] Artículo segundo.- Prorrógase la vigencia de las medidas dispuestas a través del decreto supremo Nº 78, de 2023 [...] por un plazo adicional de 90 días [...] \"fecha_publicacion\":\"2026-11-04\""
+     },
+     {
+      "url": "https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/",
+      "words": "el personal militar del lugar realizó dos disparos contra el vehículo. Uno de ellos dio en el parachoque y otro en la rueda delantera. [...] los funcionarios militares dieron aviso a la situación al Ministerio Público, y no reportaron personas heridas."
+     },
+     {
+      "url": "https://www.theclinic.cl/2024/02/03/pdi-balazos-colchane-migrantes-ilegales/",
+      "words": "un grupo de aproximadamente 40 personas intentó ingresar de manera irregular al país [...] se utilizó “de manera disuasiva su arma de servicio, en una oportunidad en dirección al suelo logrando la detención de siete personas y evitando que el resto lograra ingresar al país, devolviéndose hacia Bolivia”. [...] no se registraron personas heridas en el procedimiento."
+     },
+     {
+      "url": "https://www.meganoticias.cl/nacional/504095-militar-atacado-por-bolivianos-intentaban-entrar-a-chile-colchane-30-10-2025.html",
+      "words": "el militar aplicó los protocolos de seguridad establecidos, empleando técnicas disuasivas según las Reglas de Uso de la Fuerza, y al verse amenazado, utilizó armamento no letal, una escopeta antidisturbios, haciendo que los migrantes regresaran a territorio boliviano"
+     },
+     {
+      "url": "https://www.cnnchile.com/pais/militares-chilenos-detenidos-incidente-migrante-colchane/",
+      "words": "Carabineros detuvo a tres militares chilenos, que habrían agredido a un migrante que se encontraba cruzando el límite entre Colchane y Bolivia por un paso fronterizo no habilitado. [...] además de disponerse el licenciamiento del servicio de los involucrados"
+     },
+     {
+      "url": "https://www.amnesty.org/es/latest/news/2023/04/peru-chile-must-end-militarization-borders/",
+      "words": "Al militarizar las fronteras y cerrar la puerta a miles de personas [...] los gobiernos de Boric y Boluarte están agravando inútilmente la situación, convirtiéndola en una crisis humanitaria que aumenta el riesgo para la vida y seguridad de estas personas"
+     },
+     {
+      "url": "https://www.amnesty.org/es/location/americas/south-america/chile/report-chile/",
+      "words": "El proyecto de ley sobre el uso de la fuerza continuó en trámite legislativo a pesar de ser cuestionado por su falta de precisión normativa, la carencia de un enfoque integral de derechos humanos y una protección insuficiente de los grupos en situación de vulnerabilidad."
+     }
+    ],
+    "confidence": "medium"
+   }
+  ]
+ }
 }

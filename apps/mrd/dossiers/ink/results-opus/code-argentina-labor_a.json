@@ -1,26 +1,323 @@
 {
  "name": "code-argentina-labor_a",
- "output": null,
+ "output": {
+  "q95": {
+   "question_id": 95,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), arts. 14 bis and 20; the Employment Contract Law (Ley de Contrato de Trabajo Nº 20.744, t.o. 1976), arts. 17 and 81; and the Migration Law (Ley de Migraciones Nº 25.871), arts. 6, 16 and 56. Article 14 bis requires the laws to guarantee every worker 'fair remuneration; a minimum, living and adjustable wage; equal pay for equal work'. Article 20 gives foreigners all the civil rights of citizens. The Employment Contract Law bans 'any kind of discrimination between workers on grounds of sex, race, nationality, religion, politics, trade-union activity or age' (art. 17), and art. 81 requires employers to give all workers equal treatment in identical situations. Law 25.871 art. 6 guarantees migrants and their families equal access to work and employment 'under the same conditions of protection, shelter and rights enjoyed by nationals'. For workers in an irregular situation, art. 16 says that sanctions against employers do not reduce migrant workers' rights against their employers. Art. 56 says employers remain bound by labour law towards a foreigner 'whatever their migration status', and acquired rights from work already done are kept. The protection therefore covers regular migrant workers fully. Irregular migrants are barred from working (arts. 53, 55), but they keep wage claims for work already performed. Argentina has also ratified the ICRMW (Ley 26.202, supra-legal rank) and ILO Convention No. 111. Article 25 of the ICRMW requires treatment no less favourable than nationals in remuneration.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 14 bis",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "...shall ensure to the worker: dignified and equitable working conditions... fair remuneration; minimum, living and adjustable wage; equal pay for equal work",
+     "quote_original": "retribución justa; salario mínimo vital móvil; igual remuneración por igual tarea"
+    },
+    {
+     "instrument": "Ley de Contrato de Trabajo Nº 20.744 (t.o. 1976) (Employment Contract Law)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+     "quote": "This law prohibits any kind of discrimination between workers on grounds of sex, race, nationality, religion, politics, trade union activity or age.",
+     "quote_original": "discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall ensure equal access for immigrants and their families under the same conditions of protection, shelter and rights enjoyed by nationals, in particular regarding ... work, employment and social security.",
+     "quote_original": "en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 56",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Application of this law shall not exempt the employer from obligations arising from labour legislation towards the foreigner, whatever his or her migration status",
+     "quote_original": "no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria"
+    }
+   ],
+   "international": "Argentina ratified the ICRMW (Ley 26.202, supra-legal and directly applicable; Law 25.871 art. 12 commits the State to comply with it) and ILO Conventions Nos. 100 and 111. The ICESCR (art. 7, fair wages and equal remuneration) has constitutional rank under Constitution art. 75(22).",
+   "implementation": "Sometimes; Usually",
+   "evidence": "In its 2019 concluding observations (CMW/C/ARG/CO/2, paras. 36–39), the UN Committee on Migrant Workers found that migrant workers, especially irregular ones, 'continue to be subjected to forced labour, abuse and exploitation'. It singled out Bolivian textile workers employed without written contracts and working long hours, and noted 'continuing widespread informal employment' among migrant domestic workers. It recommended standardised contracts specifying wages. Equal pay is applied through collective agreements to migrants in formal registered employment. Widespread informality in sectors with many migrants leaves large groups outside effective wage protection. I found no quantitative wage-gap study for 2019–2023, because web search was unavailable.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Law 25.871 is cited from the original text (norma.htm), which was in force on 31/12/2023 after DNU 138/2021 repealed DNU 70/2017. The Employment Contract Law (LCT) was read in InfoLEG's texact, which includes 2026 changes by Ley 27.802. Arts. 17 and 81 carry no amendment note, so they appear unchanged since before 2023. The LCT art. 81 list of grounds (sex, religion, race) omits nationality, but art. 17 covers it. No court decision relied on."
+  },
+  "q97": {
+   "question_id": 97,
+   "answer": "Migrant workers have completely free choice of employment",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), arts. 20, 23 and 51, and the Constitution of the Argentine Nation (Constitución de la Nación Argentina), arts. 14 and 20. Article 14 gives every inhabitant the right 'to work and to exercise any lawful industry', and art. 20 lets foreigners 'exercise their industry, trade and profession'. Under art. 51 of Law 25.871, permanent residents 'may carry out any remunerated or lucrative task or activity, on their own account or as employees, enjoying the protection of the laws'. Temporary residents may do the same 'only during the period of their authorised stay'. Residence permits are not tied to a named employer, and the law requires no new authorisation to change employer. This holds even for the 'migrant worker' temporary subcategory, which grants a three-year renewable stay 'with permission to work as an employee' (art. 23(a)). The large group of MERCOSUR and associated-state nationals receive temporary residence on nationality alone (art. 23(l)). Like other temporary and permanent residents, they may work for any employer or on their own account. Holders of 'precarious residence' issued while an application is pending may also work (art. 20). The limits concern status, not the employer. Transitory residents (e.g. tourists) may not work except seasonal workers or by DNM authorisation (art. 52). Irregular migrants may not work (art. 53). Non-MERCOSUR holders of the 'migrant worker' permit are confined to dependent employment rather than self-employment.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 51",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners admitted as permanent residents may carry out any remunerated or lucrative task or activity, on their own account or as employees... Temporary residents may do so only during the period of their authorised stay.",
+     "quote_original": "podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia, gozando de la protección de las leyes que rigen la materia"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 23(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Migrant worker: one who enters to engage in a lawful remunerated activity, authorised to stay up to three years, extendable, ... with permission to work as an employee",
+     "quote_original": "con permiso para trabajar bajo relación de dependencia"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 14",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "All inhabitants of the Nation enjoy the following rights...: to work and exercise any lawful industry",
+     "quote_original": "de trabajar y ejercer toda industria lícita"
+    }
+   ],
+   "international": "ICRMW (Ley 26.202, supra-legal, directly applicable) arts. 51–52 on free choice of remunerated activity for migrant workers; ICESCR art. 6 (constitutional rank).",
+   "implementation": "Usually",
+   "evidence": "I found no documented pattern of residents being tied to employers or refused a change of employer. In 2019 the CMW (CMW/C/ARG/CO/2, paras. 14, 32, 36) criticised other limits: the statutory definition of 'migrant worker' leaves out self-employed people unless they are MERCOSUR nationals, which affects African informal workers. It also noted punitive measures and few regularisation options for informal street vendors, and the lack of work rights that comes with irregular status. Most migrants are MERCOSUR nationals who regularise under art. 23(l), which carries open work rights. The evidence therefore suggests the open-labour-market rule is applied to regular migrants, while non-MERCOSUR and irregular migrants face status-based limits.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Admission as a non-MERCOSUR 'migrant worker' (art. 23(a)) in practice requires a job offer or contract, and renewal may require evidence of continued employment. I could not verify the DNM dispositions on this (the argentina.gob.ar service pages are offline and web search failed). Nothing in the Law or Decree 616/2010 (arts. 51–53 'sin reglamentar') ties the permit to a named employer. If reviewers find DNM practice that links renewal to the original sponsor, the 50-point option would fit that subcategory, though the 100-point option still fits most migrants (MERCOSUR and permanent residents)."
+  },
+  "q99": {
+   "question_id": 99,
+   "answer": "Yes, unrestricted right to work",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), arts. 10, 20, 22 and 51, and its Implementing Regulation (Decreto Nº 616/2010), arts. 22 and 23. Law 25.871 art. 10 guarantees family reunification of immigrants with their spouses, and art. 22 makes spouses of Argentine citizens permanent residents. Decree 616/2010 art. 22(b) grants permanent residence to the spouse of a permanent resident. The final paragraph of art. 23 provides that the National Migration Directorate 'shall grant temporary residence to whoever proves to be the spouse … of an immigrant with temporary residence'. DNM Disposición 4880/2015 gives registered cohabiting partners the same effect as marriage (noted in the InfoLEG text). The resulting residence carries its own work rights. Under art. 51, permanent residents may carry out 'any remunerated or lucrative task or activity, on their own account or as employees', and temporary residents may do so during their authorised stay. No separate work permit is needed, and there is no restriction by sector or occupation. While the residence application is pending, the 'precarious residence' also allows its holder to 'work and study' (art. 20). The rule covers spouses and partners of citizens, permanent residents and temporary residents. It does not reach spouses of transitory residents such as tourists, who may not work under art. 52.",
+   "sources": [
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 23 (final paragraph)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "the National Migration Directorate shall grant temporary residence to whoever proves to be the spouse, parent or unmarried minor child ... of an immigrant with temporary residence",
+     "quote_original": "otorgará residencia temporaria a quien acredite ser cónyuge, progenitor o hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidades diferentes, de inmigrante con residencia temporaria"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 22(b)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "The foreigner applying for permanent residence must prove: ... b) being the spouse, parent, unmarried child ... of a permanent resident",
+     "quote_original": "Ser cónyuge, progenitor, hijo soltero menor de DIECIOCHO (18) años no emancipado o mayor con capacidad diferente, de un residente permanente"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 51",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Permanent residents may carry out any remunerated or lucrative activity, on their own account or as employees; temporary residents may do so only during their authorised stay.",
+     "quote_original": "podrán desarrollar toda tarea o actividad remunerada o lucrativa, por cuenta propia o en relación de dependencia"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 20",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "'precarious residence' ... shall entitle its holders to stay, leave and re-enter the national territory, work and study during its validity",
+     "quote_original": "habilitará a sus titulares para permanecer, salir y reingresar al territorio nacional, trabajar y estudiar durante su período de vigencia"
+    }
+   ],
+   "international": "ICRMW (Ley 26.202, supra-legal) art. 53 on family members' access to employment; ICESCR art. 6 (constitutional rank).",
+   "implementation": "Usually",
+   "evidence": "I found no documented pattern of spouses with derivative residence being denied work. The general practice evidence (CMW/C/ARG/CO/2, 2019) concerns delays and barriers in regularisation and documentation, which can postpone the moment a family member gets a document showing work rights. The precarious residence, which allows work, is meant to bridge that gap. The evidence does not specifically address spouses or partners of principal migrants, so the rating is inferred.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "The spouse must apply for a residence permit in their own right (a derivative family category), but no separate work authorisation is needed: the residence itself carries unrestricted work rights. I read that as 'automatic' in the indicator's sense. Spouses of transitory residents are not covered (art. 52). Disposición DNM 4880/2015 (as amended by 6206/2017), extending this to registered cohabiting partners, was seen only as the InfoLEG note inside Decree 616/2010."
+  },
+  "q103": {
+   "question_id": 103,
+   "answer": "Yes, migrants have a right to the same employment conditions and protections",
+   "citation": "National law in Argentina protects this right in the Constitution of the Argentine Nation (Constitución de la Nación Argentina), arts. 14 bis and 20; the Employment Contract Law (Ley de Contrato de Trabajo Nº 20.744, t.o. 1976), arts. 17 and 81; and the Migration Law (Ley de Migraciones Nº 25.871), arts. 5, 6, 16, 51 and 56. Under art. 14 bis, the laws must ensure every worker 'dignified and equitable working conditions; limited working hours; paid rest and holidays… protection against arbitrary dismissal'. These protections are set out in a single Employment Contract Law with no nationality distinctions, and art. 17 of that law bans discrimination between workers on grounds of nationality. Law 25.871 art. 6 guarantees migrants equal access to 'work, employment and social security' under 'the same conditions of protection, shelter and rights enjoyed by nationals'. Art. 51 says permanent residents may work 'enjoying the protection of the laws that govern the matter', and temporary residents may do so during their authorised stay. The protection therefore reaches all migrants with a valid work authorisation: permanent, temporary (including MERCOSUR nationals under art. 23(l)) and precarious residents. Under art. 56, employers must still meet their labour-law obligations towards a foreigner 'whatever his or her migration status'. Art. 16 adds that measures against irregular hiring do not reduce workers' rights against their employers, so rights earned through work already performed are also protected for irregular workers.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 14 bis",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "Work in its various forms shall enjoy the protection of the laws, which shall ensure the worker: dignified and equitable working conditions; limited working hours; paid rest and holidays",
+     "quote_original": "condiciones dignas y equitativas de labor, jornada limitada; descanso y vacaciones pagados"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "equal access for immigrants and their families under the same conditions of protection, shelter and rights enjoyed by nationals, in particular regarding ... work, employment and social security",
+     "quote_original": "en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales, en particular lo referido a servicios sociales, bienes públicos, salud, educación, justicia, trabajo, empleo y seguridad social"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 51",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "...enjoying the protection of the laws that govern the matter",
+     "quote_original": "gozando de la protección de las leyes que rigen la materia"
+    },
+    {
+     "instrument": "Ley de Contrato de Trabajo Nº 20.744 (t.o. 1976) (Employment Contract Law)",
+     "article": "Art. 81",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+     "quote": "The employer must give all workers equal treatment in identical situations.",
+     "quote_original": "El empleador debe dispensar a todos los trabajadores igual trato en identidad de situaciones."
+    }
+   ],
+   "international": "ICRMW art. 25 (equal treatment in conditions of work) through Ley 26.202, supra-legal and directly applicable; ICESCR art. 7 (constitutional rank); ILO C111.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "In 2019 the CMW (CMW/C/ARG/CO/2, paras. 36–39) documented continuing forced labour, abuse and exploitation of migrant workers, especially irregular ones. It described Bolivian textile workers with no written contract, working long hours and living with their children in workshops, and 'widespread informal employment' among migrant domestic workers who lack awareness of their rights. It noted that the National Migration Directorate carries out inspections. Migrants in formal registered jobs are covered by the same labour regime and collective agreements, but informality in migrant-heavy sectors often makes the protections ineffective in practice.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The LCT was read in InfoLEG's texact, which includes 2026 changes by Ley 27.802. Arts. 17 and 81 bear no amendment notes. The specific protections (hours, holidays, dismissal) are general provisions of the LCT that apply regardless of nationality. Law 25.871 is cited from the original text in force on 31/12/2023."
+  },
+  "q135": {
+   "question_id": 135,
+   "answer": "Yes",
+   "citation": "National law in Argentina prohibits discrimination against migrants on grounds of race or ethnicity in the Migration Law (Ley de Migraciones Nº 25.871), art. 13; the Anti-Discrimination Law (Ley de Actos Discriminatorios Nº 23.592), arts. 1–3; the Employment Contract Law (Ley de Contrato de Trabajo Nº 20.744), arts. 17 and 81; and the Constitution of the Argentine Nation (Constitución de la Nación Argentina), arts. 16, 20 and 75(22). Under Law 25.871 art. 13, acts or omissions are discriminatory when based on 'ethnicity, religion, nationality, ideology… physical characteristics' and they arbitrarily restrict migrants' equal exercise of fundamental rights. Law 23.592 art. 1 obliges anyone who arbitrarily impairs the equal exercise of constitutional rights to stop the discriminatory act and pay moral and material damages, 'particularly' where the act is based on 'race, religion, nationality… or physical characteristics'. Art. 2 increases criminal penalties for offences committed out of hatred of a race or nationality, and art. 3 punishes racist propaganda and incitement. In employment, LCT art. 17 prohibits 'any kind of discrimination between workers on grounds of sex, race, nationality…', and art. 81 treats arbitrary discrimination based on race as unequal treatment. Article 16 of the Constitution declares all inhabitants equal before the law. Under art. 75(22), the International Convention on the Elimination of All Forms of Racial Discrimination has constitutional rank. These rules apply to all migrants, whatever their status.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law)",
+     "article": "Art. 13",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "discriminatory acts or omissions shall be those determined by reasons such as ethnicity, religion, nationality, ideology, political or union opinion, sex, gender, economic position or physical characteristics",
+     "quote_original": "se considerarán discriminatorios todos los actos u omisiones determinados por motivos tales como etnia, religión, nacionalidad, ideología, opinión política o gremial, sexo, género, posición económica o caracteres físicos"
+    },
+    {
+     "instrument": "Ley Nº 23.592 de Actos Discriminatorios (Anti-Discrimination Law)",
+     "article": "Art. 1",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/texact.htm",
+     "quote": "discriminatory acts or omissions determined by reasons such as race, religion, nationality, ideology, political or union opinion, sex, economic position, social condition or physical characteristics shall be particularly considered",
+     "quote_original": "se considerarán particularmente los actos u omisiones discriminatorios determinados por motivos tales como raza, religión, nacionalidad, ideología, opinión política o gremial, sexo, posición económica, condición social o caracteres físicos"
+    },
+    {
+     "instrument": "Ley de Contrato de Trabajo Nº 20.744 (t.o. 1976) (Employment Contract Law)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+     "quote": "prohibits any kind of discrimination between workers on grounds of sex, race, nationality...",
+     "quote_original": "discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation)",
+     "article": "Art. 16",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "All its inhabitants are equal before the law, and admissible to employment with no other condition than suitability.",
+     "quote_original": "Todos sus habitantes son iguales ante la ley, y admisibles en los empleos sin otra condición que la idoneidad."
+    }
+   ],
+   "international": "ICERD has constitutional rank (Constitution art. 75(22)) and is directly applicable. The ICRMW (Ley 26.202) art. 7 and ILO C111 (supra-legal) also apply.",
+   "implementation": "Sometimes",
+   "evidence": "In 2023 the CERD (CERD/C/ARG/CO/24-26, paras. 9, 18, 22, 36) welcomed the restoration of Law 25.871. It was nonetheless concerned about the following: continued racial profiling by police that particularly affects migrants, asylum seekers and refugees and sometimes leads to violence; continued police violence against migrant street vendors, especially Senegalese and Haitian 'manteros'; rising xenophobic hate speech, including by national and provincial officials; and provincial rules that limit migrants' access to basic rights. It also noted that there was no information on use of the racial-hatred aggravating circumstance. In 2019 the CMW (CMW/C/ARG/CO/2, paras. 28, 32) noted INADI's work but criticised persistent official and media messages linking migrants to crime and police harassment of African and Haitian vendors. The law is in force, and INADI handles complaints, but documented patterns of discriminatory policing and weak enforcement point to only partial implementation.",
+   "evidence_sources": [
+    {
+     "title": "CERD, Concluding observations on the combined 24th to 26th periodic reports of Argentina (CERD/C/ARG/CO/24-26)",
+     "url": "https://documents.un.org/doc/undoc/gen/g23/098/07/pdf/g2309807.pdf",
+     "year": 2023
+    },
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "high",
+   "notes": "The CERD (2023, para. 9) recommended that Argentina adopt a definition of racial discrimination covering all elements of ICERD art. 1(1), including indirect discrimination, and create separate criminal offences. The existing prohibitions nonetheless clearly cover race and ethnicity. Law 23.592 has a pending replacement bill, but no new law was in force at 31/12/2023. No court decision relied on."
+  }
+ },
  "meta": {
-  "turns": 1,
-  "calls": 0,
-  "searches": 0,
-  "reads": 0,
+  "turns": 21,
+  "calls": 19,
+  "searches": 5,
+  "reads": 14,
   "rejected": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
+  "error": null,
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 931,
-  "out_tokens": 0,
+  "seconds": 216,
+  "out_tokens": 16828,
   "tokens": {
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0
+   "input": 1237,
+   "output": 16828,
+   "cache_read": 674353,
+   "cache_write": 65949
   },
-  "cost_usd": 0
+  "cost_usd": 0.9987
  },
- "opened": [],
- "searches": []
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 5º | ARTICULO 6º | ARTICULO 13 | ARTICULO 16 | ARTICULO 22 | ARTICULO 23 | ARTICULO 51 | ARTICULO 52 | ARTICULO 53 | ARTICULO 56"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "igualdad de trato | en igualdad de condiciones | Nacionalidad: | pareja | Trabajador migrante estacional"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 23 | ARTICULO 51 | ARTICULO 52 | cónyuge | empleador | grupo familiar"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+   "find": "Art. 17 | Art. 81 | Art. 172 | Artículo 17 | Artículo 81 | Artículo 172"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "Artículo 14 bis | Artículo 16 | Artículo 20"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/20465/texact.htm",
+   "find": "ARTICULO 1 | nacionalidad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/tramitar-una-residencia-temporaria-como-trabajador-migrante",
+   "find": null
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "discrimination | labour | wage | employer | domestic | informal | exploitation"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/migraciones/residencias/trabajador-migrante",
+   "find": null
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "discrimination | labour | wage | employer | domestic workers | informal | exploitation"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "discrimination | labour | wage | employer | domestic workers | informal | exploitation"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "equality of treatment | remuneration | social security | arts. 36 | racial | African descent | Senegal"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CERD/C/ARG/CO/24-26&l=en&t=pdf",
+   "find": "migrant | Adopted by the Committee | INADI | racial profiling | complaints"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CERD/C/ARG/CO/24-26&l=en&t=pdf",
+   "find": "Situation of migrants | Racial profiling | hate speech | Legal framework against racial discrimination | comprehensive anti-discrimination"
+  }
+ ],
+ "searches": [
+  "residencia temporaria \"trabajador migrante\" Argentina RENURE contrato de trabajo cambio de empleador Dirección Nacional de Migraciones",
+  "Argentina residencia temporaria trabajador migrante requisitos contrato empleador RENURE migraciones",
+  "\"trabajador migrante\" residencia temporaria Argentina requisitos contrato de trabajo empleador inscripto",
+  "Argentina migrant worker temporary residence employer change",
+  "OIT Argentina trabajadores migrantes brecha salarial informalidad informe 2021"
+ ]
 }

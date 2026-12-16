@@ -12,11 +12,16 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T00:01:01.639Z",
+  "started": "2026-12-16T03:11:41.054Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1984",
-    "find": "Art. 242 | Art. 470 | destruyendo | destruyere | inutilizando | Art. 485 | Art. 487 | Art. 411 quáter | documentos de identidad",
+    "find": "Art. 242 | Art. 243 | destruyendo o inutilizando | sustrayendo, ocultando | documento de identidad | pasaporte | 411 quáter",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
+    "find": "retener | retención | retirar la documentación | documentos de identidad | destru | pasaporte",
     "ok": true
    },
    {
@@ -25,143 +30,184 @@
     "ok": true
    },
    {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "retener | retención | retirar la documentación | documento de identidad | pasaporte | Artículo 11 | destru",
+    "url": "https://www.leychile.cl/Consulta/m/norma_plana?org=&idNorma=1984",
+    "find": "ART. 242 | ART. 243 | destruyendo | sustraiga o destruya | 411 quáter | documentos de identidad | inutiliz",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/m/norma_plana?org=&idNorma=1158549",
+    "find": "retener | retención | retirar la documentación | documentos de identidad | destru | pasaporte | Artículo 11.",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
-    "find": "destruyendo | destruyere | inutilizando | sustraiga o destruya | documentos de identidad | destruya | oculte",
+    "find": "242 | 243 | destruyendo | sustraiga o destruya | documentos de identidad | inutiliz | 411 quáter",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "retener | retención | retirar | documento de identidad | pasaporte | tratados internacionales ratificados | destru",
+    "find": "retener | retención | retirar la documentación | documentos de identidad | destru | pasaporte | armonía",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
-    "find": "ART. 484 | ART. 487 | 411 quáter | ART. 488 | daño que no exceda | ART. 467",
+    "find": "expediente, documento | ART. 484 | ART. 487 | ART. 411 quáter | ART. 470 | ART. 432 | ART. 446 | ART. 495",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 11.- | Artículo 14.- | Artículo 137 | Artículo 9 | Artículo 134 | documentación",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
-    "find": "trabajos o servicios forzados | pasaporte | cédula de identidad | documento de identidad | ART. 432 | ART. 193",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=238928",
-    "find": "PROMULGA | Núm. 84 | Decreto 84 | cúmplase y llévese a efecto como ley | Diario Oficial | reserva",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
-    "find": "pasaporte | documentos de identidad | documentos personales | retener documentos | cédula de identidad",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
-    "find": "Promulga | Núm. 84 | se lleve a efecto | Publicación | Declaración | 88",
-    "ok": true
-   },
-   {
-    "url": "https://www.diarioconstitucional.cl/2023/01/20/retencion-de-pasaporte-a-ciudadano-extranjero-por-parte-de-la-pdi-no-se-justifica-si-la-condena-ya-se-encuentra-cumplida-resuelve-la-corte-de-concepcion/",
-    "find": "pasaporte | retención | Rol",
-    "ok": true
-   },
-   {
-    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
-    "find": "pasaporte | retiene | documentos | trata",
-    "ok": true
-   },
-   {
-    "url": "https://www.diariojudicial.com/news-68542-amparo-para-quedarse",
-    "find": "retención | documentación | Rol | Corte Suprema",
+    "find": "retir | tarjeta | Artículo 137 | documentación | Artículo 117 | cédula de identidad",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
-    "find": "Artículo 5 | tratados internacionales ratificados por Chile",
+    "find": "Artículo 5 | tratados internacionales ratificados por Chile | Las disposiciones de un tratado sólo podrán | trámites de una ley",
     "ok": true
    },
    {
-    "url": "https://www.diarioconstitucional.cl/2026/10/08/corte-suprema-revoca-amparo-y-valida-expulsion-de-extranjero-por-ingreso-clandestino/",
-    "find": "Convención | Trabajadores Migratorios | Rol | pdf | Vea sentencia",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=207436",
+    "find": "pasaporte | cédula de identidad | documentos de identidad | retener documentos | documentos personales | trabajo forzoso",
     "ok": true
    },
    {
-    "url": "https://www.diarioconstitucional.cl/wp-content/uploads/2024/01/863–2023.pdf",
-    "find": "retención | pasaporte | cédula | Convención | se acoge | se rechaza",
-    "ok": true
-   },
-   {
-    "url": "https://www.diarioconstitucional.cl/wp-content/uploads/2024/02/3132–2024.pdf",
-    "find": "retención | pasaporte | cédula | Convención | se acoge | se rechaza",
-    "ok": false
-   },
-   {
-    "url": "https://www.diarioconstitucional.cl/2025/06/05/corte-ordena-entrega-de-pasaporte-a-ciudadano-con-antecedentes-penales-cumplidos/",
-    "find": "pasaporte | retención | Rol | extranjero",
+    "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
+    "find": "pasaporte | trata | condena | Corte de Apelaciones",
     "ok": true
    },
    {
     "url": "https://www.ecoi.net/en/document/2130540.html",
-    "find": "document | passport | confiscat | withh | labor inspect | migrants",
+    "find": "passport | document | confiscat | labor inspect | forced labor | convict",
     "ok": true
    },
    {
-    "url": "https://www.ciperchile.cl/2026/10/11/a-100-anos-de-la-convencion-sobre-la-esclavitud-nuevas-regulaciones-viejas-omisiones/",
-    "find": "retención de documentos | documentos | circular | migrantes | Dirección del Trabajo",
+    "url": "https://www.diarioconstitucional.cl/2026/10/08/corte-suprema-revoca-amparo-y-valida-expulsion-de-extranjero-por-ingreso-clandestino/",
+    "find": "Trabajadores Migratorios | Rol | Vea sentencia | pdf",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=238928",
+    "find": "como ley | Promúlgase | Diario Oficial | reserva | Artículo 21",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "Artículo 54 | podrán ser derogadas, modificadas o suspendidas",
+    "ok": true
+   },
+   {
+    "url": "https://m.cooperativa.cl/noticias/site/artic/20190410/asocfile/20190410120127/sentencia_43_2019_amparo_.pdf",
+    "find": "Trabajadores Migratorios | Convención Internacional | tratados",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+    "find": "como ley | Promúlgase | PROMULGA | reserva | Diario Oficial",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2022/06/14/mitos-sobre-trabajo-forzado-y-trata-laboral-en-chile/",
+    "find": "pasaporte | documentos | formalizadas | condena | Dirección del Trabajo",
     "ok": true
    },
    {
     "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
-    "find": "documentos de identidad | confisc | retención | destrucción | explotación laboral | pasaporte",
+    "find": "documentos de identidad | confisc | destru | explotación laboral | inspecciones | trata",
     "ok": true
    },
    {
-    "url": "https://www.pjud.cl/prensa-y-comunicaciones/getRulingNew/60743",
-    "find": "pasaporte | documentos | Rol | Convención | trata de personas",
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+    "find": "retir | retener | retención | destru | recibo",
     "ok": true
    },
    {
-    "url": "https://www.pjud.cl/prensa-y-comunicaciones/docs/download/118058",
-    "find": "pasaporte | retención | documentos de identidad | Rol | trabajos forzados",
-    "ok": false
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "Artículo 137 | Artículo 14.- | Derechos laborales | Artículo 2.-",
+    "ok": true
    },
    {
-    "url": "https://www.iri.edu.ar/wp-content/uploads/2021/07/17-bo-76-alatina-ONU-Observaciongralmigratorio-chile.pdf",
-    "find": "quedarse sin documentos | documentos | trabajo forzoso | explotación",
+    "url": "https://eldesconcierto.cl/2025/05/22/migrante-perdio-carne-en-control-policial-y-registro-civil-nego-reimpresion-por-estar-vencida-corte-lo-considero-ilegal",
+    "find": "Carabineros | cédula | Corte | extravi",
+    "ok": true
+   },
+   {
+    "url": "https://eldesconcierto.cl/2021/10/18/detienen-a-tres-personas-involucradas-en-ataque-a-migrantes-en-iquique",
+    "find": "detenid | daños | quema | formaliz | delito",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/wp-content/uploads/2019/04/ca-4.pdf",
+    "find": "Trabajadores Migratorios | Convención Internacional | artículo 5 | tratados internacionales",
+    "ok": true
+   },
+   {
+    "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+    "find": "documentos | pasaporte | destru | pertenencias | retenci",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+    "find": "Convención | tratados | artículo 5 | Decreto",
+    "ok": true
+   },
+   {
+    "url": "https://derecho.uchile.cl/dam/jcr:2cd17784-33dc-4a0a-806c-1c59974510f3/corte%20suprema%2018597-2024.pdf",
+    "find": "Trabajadores Migratorios | Convención | tratados | artículo 5",
+    "ok": true
+   },
+   {
+    "url": "https://www.ciperchile.cl/2021/09/28/fiscalia-investiga-denuncia-de-trabajo-forzado-masivo-de-inmigrantes-en-cosecha-de-arandanos-y-mandarinas/",
+    "find": "pasaporte | documentos | cédula | Dirección del Trabajo | retuv",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2023/01/20/retencion-de-pasaporte-a-ciudadano-extranjero-por-parte-de-la-pdi-no-se-justifica-si-la-condena-ya-se-encuentra-cumplida-resuelve-la-corte-de-concepcion/",
+    "find": "pasaporte | retención | Corte | devol",
+    "ok": true
+   },
+   {
+    "url": "https://eldinamo.cl/pais/2021/10/18/juzgado-de-iquique-deja-con-arraigo-nacional-a-imputados-por-incendiar-carpas-de-migrantes",
+    "find": "incendio | artículo 477 | arraigo | formaliz | documentos",
+    "ok": true
+   },
+   {
+    "url": "https://eldiario.com/2021/09/26/testimonio-migrante-venezolana-chile/",
+    "find": "documentos | pasaporte | quem",
+    "ok": true
+   },
+   {
+    "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2021/04/Informe-CMW-Expulsión-colectiva-Chile-SJM-UAH-UDP.pdf",
+    "find": "documentos de identidad | retuv | reten | celulares | pasaporte",
     "ok": true
    }
   ],
   "searches": [
-   "prohibición retener cédula de identidad ley Chile \"retención\" cédula de identidad artículo ley 19.948 OR \"decreto ley 26\" nadie puede retener",
-   "Dirección del Trabajo dictamen empleador retención pasaporte trabajador extranjero documentos de identidad Chile",
-   "Corte Suprema amparo PDI retención cédula de identidad pasaporte extranjero \"retención\" documento ilegal ordena devolver migrante",
-   "trata de personas trabajo forzado Chile condena \"retención de pasaportes\" OR \"retenía sus pasaportes\" OR \"retuvo los pasaportes\" trabajadores migrantes sentencia 2023 2024 2025",
-   "Corte Suprema sentencia \"Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios\" amparo expulsión considerando texto íntegro pdf Rol",
-   "Chile trabajadores migrantes empleador retiene pasaporte cédula documentos retención de documentos trabajo forzoso informe INDH OR \"Mesa Intersectorial sobre Trata de Personas\" 2023 2024",
-   "2025 Trafficking in Persons Report Chile \"confiscat\" OR \"document\" forced labor migrants identity documents",
-   "Comité CMW observaciones finales Chile 2021 segundo informe periódico CMW/C/CHL/CO/2 confiscación documentos identidad artículo 21",
-   "Decreto 296 2022 Ministerio del Interior aprueba reglamento de la ley 21.325 de migración y extranjería bcn.cl leychile idNorma"
+   "prohibición retener cédula de identidad Chile ley artículo \"retener\" cédula de identidad norma legal Registro Civil",
+   "Corte Suprema amparo \"Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios\" expulsión sentencia rol texto considerando",
+   "trata de personas Chile trabajo forzoso retención de pasaportes trabajadores migrantes condena 2023 2024 2025",
+   "Chile Trafficking in Persons Report 2025 State Department \"confiscat\" OR \"withheld\" passports identity documents labor inspectors",
+   "Corte Suprema sentencia amparo expulsión \"Trabajadores Migratorios y de sus Familiares\" \"artículo 22\" \"expulsión colectiva\" considerando \"Rol N°\" texto íntegro",
+   "Corte Suprema \"Trabajadores Migratorios\" sentencia considerando \"derecho interno\" OR \"artículo 5\" amparo migrante rol 2022 2023 2024 \"Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios\" fallo pdf",
+   "CMW Chile observaciones finales 2021 CMW/C/CHL/CO/2 confiscación documentos identidad retención pasaportes empleadores trabajadores migratorios",
+   "Chile empleador retuvo pasaportes documentos trabajadores migrantes denuncia Dirección del Trabajo INDH explotación laboral 2022 2023 2024 2025",
+   "Iquique quema pertenencias migrantes septiembre 2021 Fiscalía investigación resultado formalizados condena documentos quemados",
+   "Decreto 296 2022 reglamento Ley 21.325 Migración y Extranjería bcn leychile idNorma",
+   "Corte Suprema Rol 15.360-2025 amparo expulsión interés superior del niño Convención sobre los Derechos del Niño decreto 830 sentencia",
+   "amparo Corte \"retención\" pasaporte PDI extranjero ilegal devolver documento Ley 21.325 2023 2024 2025 Policía de Investigaciones retuvo pasaporte migrante",
+   "Chile 2024 Trafficking in Persons Report \"identity documents\" OR \"passports\" traffickers confiscated forced labor Chile state.gov",
+   "Iquique ataque migrantes quema pertenencias 2021 condenados OR sentencia OR \"suspensión condicional\" OR formalizados juicio resultado imputados daños",
+   "Chile migrantes \"destruyeron\" OR \"rompieron\" OR \"quemaron\" documentos pasaportes cédula Carabineros OR militares frontera Colchane denuncia INDH"
   ],
-  "cost_usd": 2.0028575,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
+  "cost_usd": 3.3814326,
+  "error": null,
   "limit": false,
-  "turns": 35,
+  "turns": 50,
   "usage": {
-   "input_tokens": 22,
-   "cache_creation_input_tokens": 87463,
-   "cache_read_input_tokens": 512313,
-   "output_tokens": 10105,
+   "input_tokens": 34,
+   "cache_creation_input_tokens": 129125,
+   "cache_read_input_tokens": 1179096,
+   "output_tokens": 22480,
    "output_tokens_details": {
-    "thinking_tokens": 4782
+    "thinking_tokens": 10343
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -169,19 +215,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 87463,
+    "ephemeral_1h_input_tokens": 129125,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 1569,
-     "cache_read_input_tokens": 89075,
-     "cache_creation_input_tokens": 0,
+     "output_tokens": 7488,
+     "cache_read_input_tokens": 125604,
+     "cache_creation_input_tokens": 5133,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
+      "ephemeral_1h_input_tokens": 5133
      },
      "type": "message"
     }
@@ -189,7 +235,98 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 153.71
+  "minutes": 6.12
  },
- "output": null
+ "output": {
+  "answers": [
+   {
+    "question_id": 27,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "reason": "National law in Chile protects this right in the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families, promulgated by Supreme Decree No. 84 of 2005 of the Ministry of Foreign Affairs (Decreto 84, Promulga la Convención Internacional sobre la Protección de los Derechos de Todos los Trabajadores Migratorios y de sus Familiares), Article 21: 'No person other than a public official duly authorized by law may confiscate, destroy or attempt to destroy identity documents, authorizations of entry, stay, residence or establishment ... or work permits'; an authorized confiscation requires 'a detailed receipt'. I rely on the treaty as incorporated law. The decree orders it 'complied with and given effect as law' ('cúmplase y llévese a efecto como ley'). The Constitution (Constitución Política), Art. 5, obliges State organs to respect rights guaranteed by ratified treaties in force. The Supreme Court, in Rol 15.360-2025 (decision read), states that 'this Court, like every authority, is obliged to consider in its rulings' such treaties. Art. 21 covers all migrant workers and family members, regular or irregular. No statute repeats the rule or sanctions it specifically: private retention is punishable only through general Penal Code (Código Penal) offences, Art. 470 No. 1 (misappropriation), No. 5 (fraud by 'removing, concealing, destroying' a document) and Art. 411 quáter (trafficking). Official takings are narrow: Migration Law (Ley N° 21.325) Art. 102 (transit passengers, against a special card) and its regulation (Decreto 296), Art. 143 (travel documents, to execute an expulsion). The first coding's No examined only Art. 137; I agree with reader A that the treaty carries a Yes. Implementation: a judiciary press note (Punta Arenas, 2023) reports an upheld trafficking conviction of an employer who 'retiene sus pasaportes' of eight Haitian workers. CIPER (2022) reports domestic workers whose passports were held and at least ten complaints, none charged. The 2025 US TIP report says prosecutors fail to recognise forced labour. A Concepción court ordered police to return a retained passport (press report, 2023). The evidence covers trafficked, tourist-status and domestic workers, not regular labour migrants generally, so the rating is Sometimes with low confidence.",
+    "sources": [
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+      "words": "Artículo 21 Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad, autorizaciones de entrada, estancia, residencia o permanencia en el territorio de un país ni permisos de trabajo. En los casos en que la confiscación de esos documentos esté autorizada, no podrá efectuarse sin la previa entrega de un recibo detallado. [...] Artículo único.- Promúlgase la Convención [...]; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+      "words": "Es deber de los órganos del Estado respetar y promover tales derechos, garantizados por esta Constitución, así como por los tratados internacionales ratificados por Chile y que se encuentren vigentes."
+     },
+     {
+      "url": "https://derecho.uchile.cl/dam/jcr:fd12349c-43c0-4244-bcf7-5078d9ab8cff/CS-15360-2025.pdf",
+      "words": "Atendida la obligación del artículo 5° de la Constitución Política de la República, esta Corte, así como toda autoridad, está obligada a considerar en sus fallos los tratados internacionales sobre DDHH ratificados y que se encuentren vigentes para Chile."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 11.- [...] Las disposiciones de esta ley y sus reglamentos deberán ser interpretadas siempre en armonía con los valores, principios, derechos y libertades contenidos en la Constitución Política de la República y en los tratados internacionales sobre derechos humanos ratificados por Chile y que se encuentren vigentes. [...] Artículo 102.- [...] procediéndose a retirar la documentación que porten y a otorgar en su reemplazo una tarjeta especial que acredite su calidad de pasajero en tránsito. [...] Artículo 137.- [...] 1. Tomar la declaración pertinente. 2. Fijación de domicilio. 3. Presentación periódica en sus dependencias."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1172573",
+      "words": "La autoridad contralora podrá retener cualquier documento de viaje de un extranjero, para efectos de dar cumplimiento a una medida de expulsión dictada en su contra."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+      "words": "ART. 470. [...] 1.° A los que en perjuicio de otro se apropiaren o distrajeren dinero, efectos o cualquiera otra cosa mueble que hubieren recibido en depósito, comisión o administración, o por otro título que produzca obligación de entregarla o devolverla. [...] 5.° A los que cometieren defraudaciones sustrayendo, ocultando, destruyendo o inutilizando en todo o en parte algún proceso, expediente, documento u otro papel de cualquiera clase. [...] ART. 411 quáter.- El que mediante violencia, intimidación, coacción, engaño, abuso de poder, aprovechamiento de una situación de vulnerabilidad o de dependencia de la víctima [...] capte, traslade, acoja o reciba personas para que sean objeto de [...] trabajos o servicios forzados"
+     },
+     {
+      "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/94675",
+      "words": "Corte de Punta Arenas rechaza recurso de nulidad y confirma condena por trata de personas con fines de trabajos forzados [...] abusando de la situación de vulnerabilidad en que ellos se encontraban por ser extranjeros en calidad de turistas [...] quien retiene sus pasaportes"
+     },
+     {
+      "url": "https://www.ciperchile.cl/2022/06/14/mitos-sobre-trabajo-forzado-y-trata-laboral-en-chile/",
+      "words": "sus pasaportes fueron retenidos por sus empleadores [...] Al menos diez de ellas denunciaron su caso, pero ninguno fue formalizado. [...] entre 2011 y 2021, veinte causas de trata laboral fueron formalizadas, y solo el cincuenta por ciento logró la dictación de una condena."
+     },
+     {
+      "url": "https://www.ecoi.net/en/document/2130540.html",
+      "words": "Observers expressed concern that law enforcement and judicial sector officials lacked a complete understanding of trafficking; others indicated local prosecutors unfamiliar with human trafficking failed to recognize the crime, especially forced labor. [...] Authorities trained labor inspectors to identify trafficking indicators"
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/2023/01/20/retencion-de-pasaporte-a-ciudadano-extranjero-por-parte-de-la-pdi-no-se-justifica-si-la-condena-ya-se-encuentra-cumplida-resuelve-la-corte-de-concepcion/",
+      "words": "La Corte de Concepción acogió el recurso de amparo interpuesto en contra de la PDI por haber retenido el pasaporte de un ciudadano de nacionalidad polaca"
+     }
+    ],
+    "confidence": "low"
+   },
+   {
+    "question_id": 33,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "reason": "National law in Chile makes this illegal in the Penal Code (Código Penal), read on LeyChile. Art. 470 No. 5 punishes those who 'commit fraud by removing, concealing, destroying or rendering useless, in whole or in part, any case file, record, document or other paper of any kind'. Art. 242 punishes 'the cleric or public employee who removes or destroys documents or papers entrusted to him by reason of his office'. Arts. 484 and 487 punish anyone who causes damage 'to another's property', including damage not otherwise specified, with minor imprisonment or a fine. These are general offences. They protect any person's documents, so they reach migrants' passports, identity cards (cédulas) and residence or work permits whatever their status. Their limits are that Art. 470 No. 5 requires fraud and the damage offences grade the penalty by value. The specific rule is in the Migrant Workers Convention, promulgated by Supreme Decree No. 84 of 2005 (Decreto 84/2005, 'cúmplase y llévese a efecto como ley'). Its Art. 21 says no one but an authorized official may 'destroy or attempt to destroy' identity documents, residence authorizations or work permits, and 'in no case shall it be permitted to destroy the passport or equivalent document of a migrant worker'. The Migration Law (Ley N° 21.325) has no provision on destruction. The earlier coding cited Colombia's Criminal Code and unverified recollection; the Chilean articles have now been read and are quoted, and the Yes stands. Implementation: practice evidence is thin. After the September 2021 anti-migrant march in Iquique, irregular Venezuelan migrants' belongings were burned and they 'lost the documents' (press testimony). Prosecutors charged three people with arson of goods and the court imposed precautionary measures (press, October 2021); I found no outcome. I found no reports of a pattern of document destruction by officials or employers, and nothing on enforcement for regular migrants or refugees. The rating is Usually, inferred from one prosecuted incident and the absence of a documented pattern, with low confidence.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+      "words": "ART. 470. [...] 5.° A los que cometieren defraudaciones sustrayendo, ocultando, destruyendo o inutilizando en todo o en parte algún proceso, expediente, documento u otro papel de cualquiera clase. [...] ART. 242. El eclesiástico o empleado público que sustraiga o destruya documentos o papeles que le estuvieren confiados por razón de su cargo, será castigado [...] ART. 484. Incurren en el delito de daños y están sujetos a las penas de este párrafo, los que en la propiedad ajena causaren alguno que no se halle comprendido en el párrafo anterior. [...] ART. 487. Los daños no comprendidos en los artículos anteriores, serán penados con reclusión menor en su grado mínimo o multa de once a veinte unidades tributarias mensuales."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=238928",
+      "words": "Artículo 21 Ninguna persona que no sea un funcionario público debidamente autorizado por la ley podrá confiscar, destruir o intentar destruir documentos de identidad, autorizaciones de entrada, estancia, residencia o permanencia en el territorio de un país ni permisos de trabajo. [...] En ningún caso estará permitido destruir el pasaporte o documento equivalente de un trabajador migratorio o de un familiar suyo. [...] cúmplase y llévese a efecto como ley"
+     },
+     {
+      "url": "https://eldiario.com/2021/09/26/testimonio-migrante-venezolana-chile/",
+      "words": "Una serie de incendios a sus pertenencias provocó la pérdida de la mayoría de sus documentos y otros objetos de valor. [...] todo se lo llevaron, lo quemaron. Perdimos los documentos, que es lo más importante"
+     },
+     {
+      "url": "https://eldinamo.cl/pais/2021/10/18/juzgado-de-iquique-deja-con-arraigo-nacional-a-imputados-por-incendiar-carpas-de-migrantes",
+      "words": "El Juzgado de Garantía de Iquique dejó con arraigo nacional, arresto domiciliario nocturno, prohibición de asistir a marchas [...] imputados por el Ministerio Público como autores del delito consumado de incendio de especies, en este caso carpas y pertenencias de migrantes"
+     },
+     {
+      "url": "https://eldesconcierto.cl/2021/10/18/detienen-a-tres-personas-involucradas-en-ataque-a-migrantes-en-iquique",
+      "words": "La justicia informó este lunes la detención de tres personas presuntamente involucradas en los ataques perpetrados contra extranjeros venezolanos en una manifestación que a fines de septiembre en la ciudad de Iquique terminó con la quema de carpas y otras pertenencias de migrantes."
+     }
+    ],
+    "confidence": "low"
+   }
+  ]
+ }
 }

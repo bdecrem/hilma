@@ -1,46 +1,140 @@
 {
  "name": "code-argentina-political",
- "output": null,
+ "output": {
+  "q91": {
+   "question_id": 91,
+   "answer": "No right to vote in any election",
+   "citation": "No protection of this right in Argentina under national law. The National Electoral Code (Código Electoral Nacional, Ley Nº 19.945, t.o. Decreto 2135/1983, art. 1 as replaced by Ley Nº 26.774 of 2012) says that the electors are \"native Argentines and Argentines by option, from sixteen years of age, and naturalised Argentines, from eighteen years of age\". Foreign nationals, including permanent residents, are therefore excluded from national elections: presidential, vice-presidential and national legislative. The Constitution of the Argentine Nation (Constitución de la Nación Argentina, art. 37) guarantees political rights and universal suffrage, but the electorate is defined by the Electoral Code as citizens only. The Migration Law (Ley de Migraciones Nº 25.871, art. 11) creates no voting right. It only provides that the Republic \"will facilitate, in accordance with national and provincial legislation on the matter, the consultation or participation of foreigners in decisions relating to public life and the administration of the local communities where they reside\". That is a duty to facilitate which refers back to other legislation, not a right to vote. Local voting by foreigners exists only below the national level. Under arts. 5, 121–123 of the Constitution, provinces and the City of Buenos Aires set their own institutions and municipal regimes. Several of them let registered foreign residents vote in provincial and/or municipal elections, for example the Constitution of the City of Buenos Aires, art. 61, and Buenos Aires Province, Ley 11.700. These rights depend on each jurisdiction's law and usually require a national identity document (DNI), some years of residence and enrolment in a separate register of foreign voters. They do not arise from lawful presence under national law, and they do not cover all regular migrants across the country.",
+   "sources": [
+    {
+     "instrument": "Código Electoral Nacional, Ley Nº 19.945 (t.o. Decreto Nº 2135/1983) (National Electoral Code)",
+     "article": "Art. 1 (as replaced by Ley Nº 26.774, 2012)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm",
+     "quote": "Electors. The electors are native Argentines and Argentines by option, from sixteen (16) years of age, and naturalised Argentines, from eighteen (18) years of age",
+     "quote_original": "Son electores los\nargentinos nativos y por opción, desde los dieciséis (16) años de edad,\ny los argentinos naturalizados, desde los dieciocho (18) años de edad"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 11",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The Argentine Republic will facilitate, in accordance with national and provincial legislation on the matter, the consultation or participation of foreigners in decisions relating to public life and the administration of the local communities where they reside.",
+     "quote_original": "facilitará, de conformidad con la legislación nacional y provincial en\nla materia, la consulta o participación de los extranjeros en las\ndecisiones relativas a la vida pública y a la administración de las\ncomunidades locales donde residan"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 123",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "Each province enacts its own constitution ... ensuring municipal autonomy and regulating its scope and content in the institutional, political, administrative, economic and financial order.",
+     "quote_original": "Cada\nprovincia dicta su propia constitución, conforme a lo dispuesto por el\nArtículo 5° asegurando la autonomía municipal y reglando su alcance y\ncontenido en el orden institucional, político, administrativo,\neconómico y financiero."
+    }
+   ],
+   "international": "The ICCPR (art. 25) and the American Convention (art. 23) have constitutional rank under art. 75(22), but both reserve electoral rights to citizens. The ICRMW (approved by Ley 26.202, supra-legal) art. 42(3) only allows states to grant migrant workers political rights; it does not require them to.",
+   "implementation": "Does Not Apply",
+   "evidence": "National law gives no voting right to lawfully present migrants, so implementation does not apply. For context only: foreign residents do vote in provincial and municipal elections in jurisdictions whose own law allows it, after registering in separate foreign-voter rolls. One example is the City of Buenos Aires under art. 61 of its Constitution, as summarised in the Wikipedia overview of non-citizen suffrage. I could not verify how many foreigners register or turn out, because web search failed during this coding.",
+   "evidence_sources": [
+    {
+     "title": "Non-citizen suffrage – Argentina section (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Non-citizen_suffrage",
+     "year": null
+    }
+   ],
+   "confidence": "medium",
+   "notes": "Relied on statutes and the Constitution; no court decision. Coded 'No' because national law (Electoral Code art. 1) limits the electorate to citizens, and Law 25.871 art. 11 only promises to 'facilitate' participation according to national and provincial law. Local voting rights for foreign residents come from provincial and municipal law (e.g. CABA Constitution art. 61, Buenos Aires Province Ley 11.700, and many other provinces). They carry conditions (DNI, residence period, special register). This matches the MRD examples for Colombia and Chile, where conditional or local-only voting rights were coded 'No'. If the reviewer counts subnational law, 'Right to vote in local or regional elections' could be defended. I did not read the provincial texts myself (search tool failures). The CABA reference is second-hand."
+  },
+  "q93": {
+   "question_id": 93,
+   "answer": "No right to run for public office in any election",
+   "citation": "No protection of this right in Argentina under national law. The Constitution of the Argentine Nation (Constitución de la Nación Argentina, 1994) requires citizenship for every elected national office. Art. 48 requires a national deputy to have \"four years of citizenship in exercise\". Art. 55 requires a senator to \"have been a citizen of the Nation for six years\". Art. 89 requires the President and Vice-President to \"have been born in Argentine territory, or be the child of a native citizen\". Lawfully present foreign nationals therefore cannot stand for any national elected office; only naturalised citizens can, and only for Congress. No national statute gives foreigners a right to stand in provincial or municipal elections either. The Migration Law (Ley de Migraciones Nº 25.871, art. 11) only commits the State to \"facilitate, in accordance with national and provincial legislation on the matter, the consultation or participation of foreigners\" in local public life. Eligibility for provincial and municipal office is left to provincial constitutions and municipal organic laws (Const. arts. 5, 121–123). Some of these allow long-resident foreigners to serve as municipal councillors on conditions such as years of residence or paying local taxes, for instance the Buenos Aires Province municipal organic law. These provincial rules are conditional, differ from province to province, and do not come from lawful presence under national law.",
+   "sources": [
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 48",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "To be a deputy one must have reached the age of twenty-five years, have four years of citizenship in exercise",
+     "quote_original": "Para ser diputado se\nrequiere haber cumplido la edad de veinticinco años, tener cuatro años\nde ciudadanía en ejercicio"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 55",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "Requirements to be elected senator: to be thirty years of age, to have been a citizen of the Nation for six years",
+     "quote_original": "Son requisitos para ser\nelegido senador: tener la edad de treinta años, haber sido seis años\nciudadano de la Nación"
+    },
+    {
+     "instrument": "Constitución de la Nación Argentina (Constitution of the Argentine Nation, 1994)",
+     "article": "Art. 89",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+     "quote": "To be elected President or Vice-President of the Nation, one must have been born in Argentine territory, or be the child of a native citizen if born abroad",
+     "quote_original": "ser elegido Presidente o vicepresidente de la Nación, se requiere haber\nnacido en el territorio argentino, o ser hijo de ciudadano nativo,\nhabiendo nacido en país extranjero"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 11",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "will facilitate, in accordance with national and provincial legislation on the matter, the consultation or participation of foreigners in decisions relating to public life and the administration of the local communities where they reside",
+     "quote_original": "facilitará, de conformidad con la legislación nacional y provincial en\nla materia, la consulta o participación de los extranjeros en las\ndecisiones relativas a la vida pública y a la administración de las\ncomunidades locales donde residan"
+    }
+   ],
+   "international": "ICCPR art. 25 and American Convention art. 23 (both with constitutional rank under art. 75(22)) guarantee the right to stand for election to citizens only. ICRMW (Ley 26.202) art. 42(3) is permissive and grants no such right.",
+   "implementation": "Does Not Apply",
+   "evidence": "National law gives lawfully present migrants no right to stand for election, so implementation does not apply. I found no practice evidence on foreigners holding provincial or municipal elected office between 2019 and 2023; web search failed during this coding.",
+   "evidence_sources": [],
+   "confidence": "medium",
+   "notes": "Based on constitutional text (arts. 48, 55, 89) and Law 25.871 art. 11; no court decision relied on. Some provincial and municipal laws let long-resident foreigners stand for municipal councils, e.g. Buenos Aires Province's Ley Orgánica de las Municipalidades (Decreto-Ley 6769/58), which I believe allows foreign residents of several years who pay local taxes to serve as concejales. I did not read these texts because of tool failures. They are subnational and conditional, so I coded 'No', in line with the MRD examples."
+  }
+ },
  "meta": {
   "turns": 18,
-  "calls": 14,
+  "calls": 16,
   "searches": 6,
-  "reads": 8,
+  "reads": 10,
   "rejected": 0,
-  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "error": null,
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 8305,
-  "out_tokens": 4664,
+  "seconds": 211,
+  "out_tokens": 8287,
   "tokens": {
-   "input": 1228,
-   "output": 4664,
-   "cache_read": 363583,
-   "cache_write": 29499
+   "input": 1218,
+   "output": 8287,
+   "cache_read": 260968,
+   "cache_write": 30543
   },
-  "cost_usd": 0.3991
+  "cost_usd": 0.4589
  },
  "opened": [
-  {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
-   "find": "Artículo 37 | Artículo 48 | Artículo 55 | Artículo 89 | Artículo 20"
-  },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
    "find": "ARTICULO 11"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
-   "find": "Para ser elegido presidente | Artículo 89"
+   "find": "Artículo 48 | Artículo 55 | Artículo 89 | Artículo 123"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "haber nacido en el territorio | Artículo 37 | Artículo 123"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "nacido en el territorio | Artículo 89"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm",
-   "find": "Son electores | Artículo 1 | Artículo 33"
+   "find": "Artículo 1 | Electores | naturalizados"
   },
   {
-   "url": "https://buenosaires.gob.ar/votoextranjeros",
-   "find": "extranjeros | residencia permanente | padrón"
+   "url": "https://www.argentina.gob.ar/votar/voto-extranjeros",
+   "find": null
+  },
+  {
+   "url": "https://normas.gba.gob.ar/documentos/BjpgdcDV.html",
+   "find": null
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/migraciones/votacion-de-extranjeros",
+   "find": null
   },
   {
    "url": "https://es.wikipedia.org/wiki/Sufragio_de_extranjeros",
@@ -49,18 +143,14 @@
   {
    "url": "https://en.wikipedia.org/wiki/Non-citizen_suffrage",
    "find": "Argentina"
-  },
-  {
-   "url": "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/voto-de-extranjeros",
-   "find": "extranjeros | provincia | DNI"
   }
  ],
  "searches": [
-  "Código Electoral Nacional Ley 19.945 \"Artículo 1\" \"Son electores los argentinos nativos y por opción\" infoleg",
-  "voto de extranjeros residentes Argentina provincias elecciones municipales requisitos residencia permanente padrón extranjeros 2023",
-  "voto extranjeros Argentina provincias elecciones municipales",
-  "extranjeros votan Ciudad de Buenos Aires elecciones 2023 padrón",
-  "\"voto de extranjeros\" Argentina provincias",
-  "Chequeado extranjeros pueden votar elecciones 2023 Ciudad de Buenos Aires provincia"
+  "Código Electoral Nacional Ley 19.945 artículo 1 \"Son electores los argentinos nativos y por opción\"",
+  "voto de extranjeros residentes elecciones 2023 provincia de Buenos Aires CABA padrón de extranjeros participación",
+  "padrón de extranjeros elecciones 2023 Ciudad de Buenos Aires residentes permanentes votan",
+  "foreign residents vote local elections Argentina provinces",
+  "\"extranjeros\" \"pueden votar\" elecciones provinciales municipales Argentina residentes 2023",
+  "extranjeros votan elecciones porteñas 2023 padrón"
  ]
 }

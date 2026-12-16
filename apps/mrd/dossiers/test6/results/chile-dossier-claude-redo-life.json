@@ -11,36 +11,76 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-16T00:01:01.579Z",
+  "started": "2026-12-16T03:11:41.097Z",
   "pages": [
    {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
-    "find": "Artículo 10 | Artículo 11 | armas de fuego | cumplimiento del deber | Artículo 3",
+    "find": "Artículo 10 | Artículo 11 | armas de fuego | Artículo 3 | cumplimiento del deber | Artículo 1",
     "ok": true
    },
    {
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
     "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Regla Nº 5 | Regla Nº 8 | Artículo 13 | Artículo 15 | Artículo 16 | fronteriza | Derógase | transitori",
+    "ok": true
+   },
+   {
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+    "find": "Regla Nº 8 | conminado | Artículo 17",
     "ok": true
    },
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
-    "find": "Artículo 7 | potencialmente letal | fuga | Artículo 15 | zonas fronterizas | Artículo 11 | Artículo 12 | derog",
+    "find": "Artículo 7 | potencialmente letal | Versión | Última",
     "ok": true
    },
    {
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "Regla Nº 5 | Regla Nº 8 | Artículo 13 | Artículo 15 | Artículo 16 | Artículo 17 | Artículo 18 | Artículo 19 | Artículo transitorio | fronter",
+    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+    "find": "Versión | Regla Nº 8 | Tipo Versión | Modificaciones | derogad",
     "ok": true
    },
    {
-    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
-    "find": "Regla Nº 8 | conminado por el personal",
-    "ok": true
-   },
-   {
-    "url": "https://radio.uchile.cl/2026/10/16/ruf-se-publica-en-el-diario-oficial-mientras-el-tc-debe-resolver-impugnacion-de-la-oposicion/",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/05/44517/01/2850608.pdf",
     "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://academiajudicial.cl/wp-content/uploads/2026/10/Ficha_resumen_Ley_21849-1.pdf",
+    "find": "fronter | potencialmente letal | DFL | deroga | Código de Justicia Militar",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=18914",
+    "find": "cumplir la consigna recibida | Art. 410 | Art. 411 | Art. 412 | preso o detenido que huya",
+    "ok": true
+   },
+   {
+    "url": "https://www.infobae.com/peru/2026/05/19/peruano-muere-abatido-durante-operativo-de-carabineros-en-frontera-chile-peru-fiscalia-investiga-intervencion-en-paso-ilegal/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/",
+    "find": null,
+    "ok": true
+   },
+   {
+    "url": "https://www.elciudadano.com/actualidad/amnistia-internacional-alerta-que-las-nuevas-reglas-del-uso-de-la-fuerza-no-cumplen-estandares-de-derechos-humanos-y-advierte-margen-excesivo/10/10/",
+    "find": "letal | fuga | proporcionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=18914",
+    "find": "cumplir la consigna | preso o detenido que huya | defensa inmediata de un extraño | desobedezcan o traten de desobedecer",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+    "find": "zonas fronterizas | QUINCUAGÉSIMA TERCERA | infraestructura crítica",
     "ok": true
    },
    {
@@ -49,104 +89,50 @@
     "ok": true
    },
    {
-    "url": "https://www.t13.cl/noticia/nacional/militares-disparan-contra-van-17-migrantes-intentaban-ingresar-forma-irregular-1-2-2024",
-    "find": null,
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "uso de la fuerza | armas de fuego | fuerza letal | Artículo 166",
     "ok": true
    },
    {
-    "url": "https://www.theclinic.cl/2024/02/03/pdi-balazos-colchane-migrantes-ilegales/",
-    "find": null,
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/04/44590/01/2897726.pdf",
+    "find": "Decreto: | Artículo primero | Artículo segundo | uso de la fuerza | Atacama | noventa días | 90 días",
     "ok": true
    },
    {
-    "url": "https://radio.uchile.cl/2026/11/04/mas-fuerza-menos-control-reglas-de-uso-de-la-fuerza-reforma-al-indh-y-el-examen-de-chile-ante-naciones-unidas/",
-    "find": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+    "find": "uso de la fuerza | Reglas | armas | instrucciones",
     "ok": true
    },
    {
-    "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
-    "find": "Versión | Artículo 2 | Fuerzas: | Regla Nº 8 | Modificaciones | derog",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/04/44590/01/2897726.pdf",
+    "find": "Prorrógase | Prorróguese | Artículo único | Artículo primero: | Atacama",
     "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229756",
-    "find": null,
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "Artículo 166 | autoridad contralora | uso de la fuerza | armas",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=18914",
-    "find": "Art. 410 | Art. 411 | Art. 412 | Art. 208",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229756",
-    "find": "Artículo primero | Artículo segundo | Artículo tercero | uso de la fuerza | Prorrógase",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=18914",
-    "find": "huya | intimaciones | hiciere uso de sus armas",
-    "ok": true
-   },
-   {
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "Autoridad Policial de Control Migratorio | Corresponderá a la Policía de Investigaciones | Controlar el ingreso y egreso",
-    "ok": true
-   },
-   {
-    "url": "https://www.ciperchile.cl/2026/04/28/tras-48-dias-de-gobierno-el-plan-para-la-frontera-norte-cuenta-tres-avances-mas-militares-nuevas-zanjas-y-un-coordinador-general/",
-    "find": "uso de la fuerza | reglas | RUF | disparo | armas",
-    "ok": true
-   },
-   {
-    "url": "https://bibliotecadigital.indh.cl/server/api/core/bitstreams/3cf924f4-db9c-4c65-bc42-c6cb8a596d4a/content",
-    "find": "frontera | Fuerzas Armadas | uso de la fuerza | militarización",
-    "ok": true
-   },
-   {
-    "url": "https://www.latercera.com/nacional/noticia/kast-firma-decretos-para-la-emergencia-pide-construir-barreras-fisicas-y-trasladar-mas-militares-a-la-macrozona-norte/",
-    "find": "uso de la fuerza | DFL | ingreso clandestino",
-    "ok": true
-   },
-   {
-    "url": "https://www.pjud.cl/docs/download/645",
-    "find": "Art. 410 | Art. 411 | Art. 412 | preso o detenido que huya",
-    "ok": false
-   },
-   {
-    "url": "https://chile.justia.com/nacionales/codigos/codigo-de-justicia-militar/gdoc/",
-    "find": "preso o detenido que huya | Art. 410 | Art. 412",
-    "ok": false
    }
   ],
   "searches": [
-   "Ley 21.849 reglas de uso de la fuerza Carabineros PDI Fuerzas Armadas",
-   "ley reglas del uso de la fuerza (RUF) publicada Diario Oficial 2026 bcn.cl leychile",
-   "decreto 156 2026 áreas de zonas fronterizas Fuerzas Armadas resguardo prórroga noviembre 2026",
-   "militares disparan migrantes frontera Colchane disparos vehículo migrantes 2024 2025 2026",
-   "bcn.cl leychile DFL 1 2023 Ministerio del Interior \"resguardo de las áreas de zonas fronterizas\" decreto con fuerza de ley",
-   "Tribunal Constitucional requerimiento senadores Ley 21.849 RUF inadmisible admisibilidad resolución",
-   "migrante muerto disparo militares frontera norte Chile Colchane muere baleado Ejército Carabineros 2025 2026",
-   "Chile frontera norte uso de la fuerza militares migrantes INDH informe 2025 OR 2026 disparos control fronterizo heridos \"zanja\" Plan Escudo Fronterizo denuncias",
-   "Kast decreto \"reglas del uso de la fuerza\" frontera \"ingreso clandestino\" modificar RUF frontera norte militares marzo 2026",
-   "Código de Justicia Militar artículo 411 \"preso o detenido que huya\" Carabineros \"haga uso de sus armas\" texto artículo 410 411 412"
+   "Ley 21.849 reglas de uso de la fuerza Carabineros PDI Fuerzas Armadas bcn.cl",
+   "ley reglas del uso de la fuerza RUF publicada Diario Oficial 2026 artículo 7 fuerza potencialmente letal \"impedir su fuga\"",
+   "decreto 156 2026 resguardo áreas de zonas fronterizas Fuerzas Armadas prórroga Diario Oficial noviembre 2026",
+   "militares disparan furgón migrantes Colchane enero 2024 delegado presidencial disparos",
+   "DFL 1 2023 Ministerio del Interior \"resguardo de las áreas de zonas fronterizas\" bcn.cl leychile idNorma",
+   "\"zonas fronterizas\" decreto supremo prórroga Fuerzas Armadas Diario Oficial 2026 \"decreto N° 78, de 2023\" OR \"decreto supremo\" Ministerio del Interior resguardo áreas noviembre 2026",
+   "\"PRORROGA VIGENCIA DEL DECRETO SUPREMO N° 78, DE 2023\" noviembre 2026 decreto 156 Ministerio del Interior bcn.cl",
+   "Código de Justicia Militar artículo 208 \"hacer uso de armas cuando no exista otro medio racional de cumplir la consigna\" artículo 410 411 412 carabinero bcn.cl",
+   "migrante muere disparo militar frontera norte Chile Colchane OR Arica OR Ollagüe militares dispararon muerto extranjero ingreso paso no habilitado 2025 2026",
+   "INDH OR Amnistía OR ACNUDH crítica ley reglas uso de la fuerza \"fuerza potencialmente letal\" \"impedir su fuga\" estándares internacionales 2026",
+   "diariooficial.interior.gob.cl noviembre 2026 \"PRORROGA VIGENCIA DEL DECRETO SUPREMO N° 78, DE 2023\" \"Núm. 156\""
   ],
-  "cost_usd": 2.1628947,
-  "error": "Claude Code returned an error result: API Error: Connection dropped (ECONNRESET). A VPN, firewall, or security software can cause this. Check those or switch networks, then try again.",
+  "cost_usd": 2.6204649000000004,
+  "error": null,
   "limit": false,
-  "turns": 34,
+  "turns": 32,
   "usage": {
-   "input_tokens": 26,
-   "cache_creation_input_tokens": 95706,
-   "cache_read_input_tokens": 734445,
-   "output_tokens": 9663,
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 93754,
+   "cache_read_input_tokens": 579458,
+   "output_tokens": 21794,
    "output_tokens_details": {
-    "thinking_tokens": 4875
+    "thinking_tokens": 12593
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -154,15 +140,112 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 95706,
+    "ephemeral_1h_input_tokens": 93754,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
-   "iterations": [],
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 10341,
+     "cache_read_input_tokens": 93006,
+     "cache_creation_input_tokens": 2360,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 2360
+     },
+     "type": "message"
+    }
+   ],
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 138.46
+  "minutes": 4.75
  },
- "output": null
+ "output": {
+  "answers": [
+   {
+    "question_id": 11,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "reason": "CITATION: No protection of this right in Chile. No national law expressly prohibits officers or agents from using lethal force to prevent migrants from entering the territory, and the general use-of-force statute now in force permits potentially lethal force on grounds not tied to a threat to life. The Migration and Aliens Act (Ley N° 21.325 de Migración y Extranjería) entrusts entry control to the police (art. 166) and contains no rule on force or firearms. The Use of Force Act (Ley N° 21.849, published 16 October 2026, single version on LeyChile) governs Carabineros and the PDI 'in the performance of their functions'. Art. 7 no. 5 allows 'potentially lethal force' when lower grades are insufficient and it is 'justified in case of performance of duty, self-defence, compliance with a court order, in order to detain a person who resists authority, to prevent their escape' or to protect critical infrastructure. Art. 6 no. 3 classes 'evasion of police control' as active resistance. Art. 15 gives officers who follow these rules the 'performance of duty' exemption from criminal liability and keeps arts. 208 and 410-412 of the Code of Military Justice (Código de Justicia Militar), which excuse the use of arms where there is 'no other rational means of fulfilling the order received' and against a fleeing detainee. The closest provision is the Decree with Force of Law on Safeguarding Border Zone Areas (Decreto con Fuerza de Ley N° 1 de 2023, Interior), art. 11, Rule 8: firearms 'as a last resort ... only in the case of confrontation with persons who use or are about to use firearms or other lethal weapons, or otherwise endanger the lives of other persons'. It falls short because it binds only forces deployed in the delimited northern zones while a 90-day deployment decree is in force (currently Decreto 156 of 30 October 2026), it is provisional under the 53rd transitory constitutional provision, and art. 10(h) states that nothing in it limits 'the justification of the use of force by performance of duty'. No court decision stating a general rule was found.\n\nWHY THE ANSWER CHANGES FROM YES: I read every instrument above in the official text. The first answer quoted DFL 1/2023 accurately but did not read Ley 21.849, which is later, of statutory rank and covers the police everywhere, including the PDI as migration-control authority. Reader A's objection holds on the text. Art. 7 no. 5 has no threat-to-life condition, unlike the Peruvian rule the MRD coded 'Yes'. Art. 15 of Ley 21.849 combined with art. 10(h) of DFL 1 means Rule 8 cannot remove the justification the new statute gives police, even inside the border zones. Two points cut the other way and make this a judgment call. First, arts. 7 (opening words) and 9 of Ley 21.849 require the grade of force to correspond to the grade of resistance, so lethal force against mere evasion is arguably excluded. Second, for the Armed Forces both instruments tie lethal weapons essentially to a threat to life (DFL 1 Rule 8; Ley 21.849 art. 12, Rule 8, which adds refusal to drop a weapon and attacks on critical infrastructure or military premises). On the Argentina example (no explicit prohibition means 'No'), a zone-limited, provisional restriction with a duty-justification carve-out alongside a permissive general statute is not a prohibition in national law. Constitution art. 32 no. 21 (deployment does not suspend rights) is a general guarantee and does not supply the specific rule.\n\nIMPLEMENTATION: Does Not Apply, because the answer is the lowest option. Practice noted for the record, from press only: on 31 January 2024 soldiers at the Cariquima checkpoint (Colchane) fired two shots at a van carrying 17 undocumented migrants that evaded control, hitting the bumper and a wheel; no one was injured, and the regional presidential delegate said the forces have full backing to use their weapons (The Clinic). On 18 May 2026 a Carabinero shot dead a Peruvian driver during a border operation at Laguna Blanca after he allegedly tried to run over an officer; this was an anti-smuggling pursuit of vehicles leaving Chile, not entry prevention, and prosecutors are investigating (Infobae). No documented killing of a migrant to prevent entry was found.",
+    "sources": [
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+      "words": "5. Utilización de fuerza potencialmente letal: el uso de la fuerza potencialmente letal constituye una medida que procede solo cuando resulten insuficientes las medidas establecidas en los grados previos y justificada en caso de cumplimiento del deber, legítima defensa, cumplimiento de una orden judicial, con el objeto de detener a una persona que oponga resistencia a la autoridad, para impedir su fuga o para la protección de infraestructura crítica cuando exista peligro grave de verse afectada."
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+      "words": "Artículo 15.- El personal de las Fuerzas de Orden y Seguridad Pública o de las Fuerzas Armadas que cumpliere las reglas de uso de la fuerza establecidas en la presente ley estará amparado por la circunstancia eximente de responsabilidad penal de cumplimiento del deber contemplada en el número 10º del artículo 10 del Código Penal."
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+      "words": "3. Resistencia activa: ejercicio de resistencia física o evasión del control policial de una persona o grupo de personas con la finalidad de oponerse a las indicaciones del personal de las Fuerzas de Orden y Seguridad Pública."
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/16/44575/01/2887541.pdf",
+      "words": "Regla Nº 8. Uso de armamento letal contra personas que utilicen o se dispongan a utilizar armas letales u otros medios capaces de poner en peligro la vida del personal policial o militar, de terceros, o de causar afectaciones de consideración a su integridad física. Asimismo, procederá el empleo de armamento letal respecto de quien, habiendo sido expresamente conminado por el personal policial o militar, se niegue a desprenderse de un arma."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229167",
+      "words": "Promulgación: 09-OCT-2026 Publicación: 16-OCT-2026 Versión: Única - 16-OCT-2026 ... Artículo 1.- Objeto. La presente ley tiene por objeto establecer los principios y reglas para el uso de la fuerza por el personal de las Fuerzas de Orden y Seguridad Pública, en el cumplimiento de sus funciones"
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+      "words": "Regla Nº 8. Usar armas de fuego como último recurso, cuando las medidas anteriormente señaladas resultaren insuficientes, y sólo en el caso de enfrentamiento con personas que utilicen o se apresten a utilizar armas de fuego u otras armas letales, o pongan en peligro, de algún otro modo, la vida de otras personas, y no pueda reducirse o detenerse a la persona aplicando medidas menos extremas."
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+      "words": "h) Cumplimiento del deber y legítima defensa: Ninguna de las disposiciones del presente decreto con fuerza de ley limita el derecho a repeler ataques a la integridad física o la vida, ni la justificación del uso de la fuerza por el cumplimiento del deber. ... Las reglas anteriormente señaladas no obstan a la aplicación del Código Penal y del Código de Justicia Militar"
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/02/20/43482-B/01/2275076.pdf",
+      "words": "El ejercicio de estas atribuciones estará restringido a las Áreas de zonas fronterizas delimitadas por el decreto supremo correspondiente."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?i=1189483",
+      "words": "DFL 1 DECRETO CON FUERZA DE LEY PARA EL RESGUARDO DE LAS ÁREAS DE ZONAS FRONTERIZAS ... Promulgación: 09-FEB-2023 Publicación: 20-FEB-2023 Versión: Única - 20-FEB-2023"
+     },
+     {
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/04/44590/01/2897726.pdf",
+      "words": "Artículo segundo.- Prorrógase la vigencia de las medidas dispuestas a través del decreto supremo Nº 78, de 2023, del entonces Ministerio del Interior y Seguridad Pública, por un plazo adicional de 90 días, a contar del vencimiento del período previsto en el decreto supremo Nº 121, de 2026, del Ministerio del Interior."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1189669",
+      "words": "Artículo tercero: Instrúyase a las Fuerzas Armadas y de Orden y Seguridad Pública que, para el ejercicio de sus funciones en virtud de lo dispuesto en el presente decreto supremo, deberán dar estricta observancia a las disposiciones del decreto con fuerza de ley Nº 1, de 2023, del Ministerio del Interior y Seguridad Pública."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=18914",
+      "words": "Art. 208. Será causal eximente de responsabilidad para los militares, el hacer uso de armas cuando no exista otro medio racional de cumplir la consigna recibida. ... Art. 411. Estará también exento de responsabilidad penal, el Carabinero que haga uso de sus armas en contra del preso o detenido que huya y no obedezca a las intimaciones de detenerse."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=242302",
+      "words": "El ejercicio de esta atribución no implicará la suspensión, restricción o limitación de los derechos y garantías consagrados en esta Constitución ... sujeta a los procedimientos establecidos en la legalidad vigente y en las reglas del uso de la fuerza que se fijen al efecto para el cumplimiento del deber. ... Estos preceptos regirán mientras no se publique la ley a la que se refiere el párrafo final del numeral 21° del artículo 32."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 166.- Autoridad contralora. Corresponderá a la Policía en el ejercicio de su función de control migratorio: 1. Controlar el ingreso y egreso de extranjeros del territorio nacional"
+     },
+     {
+      "url": "https://www.theclinic.cl/2024/02/01/dos-disparos-en-colchane-los-detalles-del-incidente-entre-una-patrulla-militar-y-una-van-que-transportaba-17-migrantes-irregulares/",
+      "words": "el personal militar del lugar realizó dos disparos contra el vehículo. Uno de ellos dio en el parachoque y otro en la rueda delantera ... ambas instituciones cuentan con todo el respaldo para hacer uso de las armas, en caso que sea necesario, de acuerdo con el marco constitucional vigente"
+     },
+     {
+      "url": "https://www.infobae.com/peru/2026/05/19/peruano-muere-abatido-durante-operativo-de-carabineros-en-frontera-chile-peru-fiscalia-investiga-intervencion-en-paso-ilegal/",
+      "words": "ante esto, el uniformado usó su arma de fuego e hirió al conductor de la camioneta, que falleció en el lugar"
+     },
+     {
+      "url": "https://www.elciudadano.com/actualidad/amnistia-internacional-alerta-que-las-nuevas-reglas-del-uso-de-la-fuerza-no-cumplen-estandares-de-derechos-humanos-y-advierte-margen-excesivo/10/10/",
+      "words": "la ausencia del principio de proporcionalidad ... sumado a las disposiciones que amplían las circunstancias en que podría utilizarse fuerza potencialmente letal"
+     }
+    ],
+    "confidence": "medium"
+   }
+  ]
+ }
 }

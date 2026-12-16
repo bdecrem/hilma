@@ -1,77 +1,223 @@
 {
  "name": "code-argentina-nationality_b",
- "output": null,
+ "output": {
+  "q71": {
+   "question_id": 71,
+   "answer": "Yes, all migrants can obtain dual nationality by retaining their nationality of origin",
+   "citation": "National law in Argentina regulates naturalisation of migrants in the Citizenship Law (Ley de Ciudadanía Nº 346, 1869). On 31 December 2023 article 2(1) had its original wording. DNU 70/2017 had replaced it, and Decree 138/2021 restored it. Under that wording, citizens by naturalisation are \"foreigners over 18 years of age who have resided in the Republic for two continuous years and declare before the federal section judges their will to become citizens\". Article 2(2) also lets foreigners naturalise whatever their length of residence if they have rendered certain services, such as public employment, military service, founding an industry, settling in frontier territories, marrying an Argentine or teaching. Article 6 provides that foreigners who meet these conditions \"shall obtain the naturalisation certificate\" from the federal judge. Neither the law nor these provisions requires the applicant to renounce or lose their nationality of origin. A naturalised migrant can therefore keep their previous nationality, unless the law of the country of origin itself withdraws it. The law applies to all foreigners whatever their country of origin. Article 8 suspends political rights for people \"naturalised in a foreign country\". That rule concerns Argentines who acquire another nationality abroad, not migrants naturalising in Argentina. DNU 366/2025 (May 2025) later rewrote article 2 and moved naturalisation to the National Migration Directorate (Dirección Nacional de Migraciones, DNM). That change post-dates the cut-off and is not coded.",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346), texto original as restored by Decreto 138/2021",
+     "article": "Art. 2(1)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "Citizens by naturalisation are: 1° Foreigners over 18 years of age who have resided in the Republic for two continuous years and declare before the federal section judges their will to become citizens.",
+     "quote_original": "Los estranjeros mayores de 18 años, que residiesen en la República dos años continuos y manifestasen ante los jueces federales de sección su voluntad de serlo."
+    },
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346)",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "Foreigners who have met the conditions set out in the preceding articles shall obtain the naturalisation certificate, granted by the Federal Section Judge before whom they applied.",
+     "quote_original": "obtendrán la carta de naturalización que le será otorgada por el Juez Federal de Sección ante quien la hubiesen solicitado"
+    },
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346) – InfoLEG amendment history",
+     "article": "Antecedentes normativos (art. 2 inc. 1)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/texact.htm",
+     "quote": "Article 2 paragraph 1 restored by art. 2 of Decree No. 138/2021, Official Gazette 5/3/2021.",
+     "quote_original": "Artículo 2º inciso 1º restituido por art. 2º del Decreto Nº 138/2021"
+    }
+   ],
+   "international": "Argentina also has bilateral dual-nationality agreements, for example with Spain and Italy (not read here). The law itself does not need them to let naturalised migrants keep their nationality of origin.",
+   "implementation": "Effectively Always",
+   "evidence": "I found no documented case of Argentine authorities requiring migrants to renounce their nationality of origin as a condition of naturalisation in 2019–2023. Neither the CMW's 2019 concluding observations on Argentina (CMW/C/ARG/CO/2) nor the other sources consulted raise any such problem. The concerns documented about naturalisation involve procedure: it was handled by federal courts until 2025, with delays and documentary requirements. None of them involves loss of the prior nationality. The rating therefore rests on the absence of any documented breach, not on positive monitoring data.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=OU31QtmwUQR36D7ZtLOGKUOzaSEs7RQDHbjwj4QzaT1hQfeSatUsbN2Jf8WgMrLexG3zg42iIil12502pUwcGQ==",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "Protection answer: high confidence. I read the original text of Ley 346 and the InfoLEG note confirming that Decree 138/2021 restored art. 2(1). The implementation rating is low confidence because it rests on the absence of reported problems. I did not read the regulatory Decree 3213/1984. The InfoLEG texact page shows art. 2 as replaced by DNU 366/2025 (2025); that is outside the cut-off. I did not read Constitution art. 20 (naturalisation after two years) in this pass, so it is not cited."
+  },
+  "q133": {
+   "question_id": 133,
+   "answer": "Yes, there is an opportunity to regularize after certain conditions are met",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871, original text in force on 31 December 2023 after DNU 70/2017 was repealed by DNU 138/2021) and in its implementing regulation (Decreto Nº 616/2010). Article 17 of the Law makes regularisation a state duty: \"The State shall take the necessary steps to adopt and implement measures aimed at regularising the migratory situation of foreigners.\" Article 61 requires the DNM, on finding that a foreigner is staying irregularly, to \"summon him to regularise his situation\" within a set period before any expulsion order. In doing so the DNM must take account of the person's profession, family ties with Argentines, length of stay and personal circumstances. Article 61 of Decree 616/2010 gives the person up to 30 days to come forward and regularise, extendable by another 30 days. Article 17 of the Decree authorises the DNM to issue simplifying rules, run special programmes and exempt people from migration fees for poverty or humanitarian reasons. Article 20 of the Law allows a renewable \"precarious residence\" (residencia precaria) while an application is processed, which authorises its holder to work and study. Irregular migrant workers can thus regularise from inside the country under the ordinary residence categories, including the MERCOSUR nationality route, or under special DNM programmes, such as those for Haitians (DNM 1143/2017) and Venezuelans (DNM 594/2018, 520/2019). Article 16 adds that measures against irregular employment do not impair the rights of irregular workers towards their employers. The right covers all irregular migrants. Barriers to admission and other legal conditions still apply.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "The State shall take the necessary steps to adopt and implement measures aimed at regularising the migratory situation of foreigners.",
+     "quote_original": "El Estado proveerá lo conducente a la adopción e implementación de medidas tendientes a regularizar la situación migratoria de los extranjeros."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 61",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "the National Migration Directorate shall summon him to regularise his situation within the peremptory period it sets for that purpose, under warning of ordering his expulsion",
+     "quote_original": "la Dirección Nacional de Migraciones deberá conminarlo a regularizar su situación en el plazo perentorio que fije para tal efecto, bajo apercibimiento de decretar su expulsión"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 20",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Until the relevant procedure is completed, the enforcement authority may grant a 'precarious residence' authorisation… enabling its holders to stay, leave and re-enter the national territory, work and study",
+     "quote_original": "Hasta tanto se formalice el trámite correspondiente, la autoridad de aplicación podrá conceder una autorización de \"residencia precaria\""
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 61",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "the National Migration Directorate shall notify him so that, within a period not exceeding thirty (30) days, he comes forward to regularise his migratory situation, providing the necessary documents",
+     "quote_original": "se presente a regularizar su situación migratoria debiendo acompañar los documentos necesarios para ello"
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Implementing Regulation of the Migration Law)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "In order to regularise the migratory situation of foreigners, the National Migration Directorate may: … c) develop and implement programmes … e) set criteria for exemption from the migration fee in cases of poverty or on humanitarian grounds.",
+     "quote_original": "Con el fin de regularizar la situación migratoria de los extranjeros, la DIRECCION NACIONAL DE MIGRACIONES podrá"
+    }
+   ],
+   "international": "Argentina ratified the International Convention on the Protection of the Rights of All Migrant Workers and Members of Their Families (ICRMW) through Ley 26.202. The Convention ranks above statutes and is directly applicable, and Decree 616/2010 art. 23(a) adopts its definitions. Its art. 69 (measures so that irregular situations do not persist) is reflected in Law 25.871 art. 17.",
+   "implementation": "Usually",
+   "evidence": "The UN Committee on Migrant Workers' 2019 concluding observations (CMW/C/ARG/CO/2) welcomed the DNM's regularisation measures: the humanitarian regularisation of Haitian nationals (DNM 1143/2017) and the Special Assistance Programme for Venezuelan migrants (DNM 594/2018 and 520/2019). The Committee also flagged practical gaps. It noted technological barriers in the online residence platform (RaDEx) and recommended in-person support for those without access. It was gravely concerned that the fast-track expulsion procedure of DNU 70/2017 was applied (repealed in 2021). It asked Argentina to guarantee a regularisation option for people whose expulsion orders are reversed. Regularisation is therefore widely available in practice, especially for MERCOSUR nationals, but with documented administrative barriers.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2), paras 8(h), 10-11, 20-21",
+     "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=OU31QtmwUQR36D7ZtLOGKUOzaSEs7RQDHbjwj4QzaT1hQfeSatUsbN2Jf8WgMrLexG3zg42iIil12502pUwcGQ==",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "I read the original text of Ley 25.871 arts. 16, 17, 20 and 61, and Decree 616/2010 arts. 17 and 61. The MERCOSUR nationality criterion (art. 23(l)) and Leyes 25.902/25.903 are mentioned only as context; I did not read their text in this pass. The practice evidence is from 2019. I did not read later sources such as CELS reports or the 2022–2023 DNM programmes (e.g., the regularisation of Venezuelan children), and the online search tool was failing. Post-2023 changes by DNU 366/2025 are ignored."
+  },
+  "q137": {
+   "question_id": 137,
+   "answer": "Yes",
+   "citation": "National law in Argentina protects this right in the Citizenship Law (Ley de Ciudadanía Nº 346) and the General Law on Recognition and Protection of Stateless Persons (Ley General de Reconocimiento y Protección de las Personas Apátridas Nº 27.512, 2019). For children of migrants, article 1(1) of Law 346 makes Argentine \"all individuals born, or who may be born, in the territory of the Argentine Republic, whatever the nationality of their parents\". The only exception is children of foreign diplomats. Every child born in Argentina, including a child of irregular or stateless migrants, is therefore Argentine at birth and cannot be born stateless there. For stateless migrants, Law 27.512 states its purpose in article 3: protecting stateless persons and \"granting facilities for the naturalisation\" of those who are not refugees. Article 17 provides that \"every stateless person has the right to naturalise, in accordance with law 346 ... and the facilities granted in this law.\" Article 22 entitles recognised stateless persons to a two-year temporary residence and a national identity document (DNI). Article 25 makes statelessness determination, migration procedures and naturalisation free of charge. Article 27 requires the National Commission for Refugees (Comisión Nacional para los Refugiados, CONARE) to adopt \"all measures aimed at identifying, protecting, assisting and facilitating the naturalisation of stateless persons\". Article 8 applies any more favourable naturalisation rules directly. Children born in Argentina acquire nationality automatically. For adult stateless migrants the guarantee is a statutory right to facilitated naturalisation under Law 346, not automatic citizenship. The law excludes those covered by the Refugee Law 26.165 and those caught by the exclusion clauses of article 6.",
+   "sources": [
+    {
+     "instrument": "Ley de Ciudadanía Nº 346 (Citizenship Law No. 346)",
+     "article": "Art. 1(1)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
+     "quote": "The following are Argentines: 1° All individuals born, or who may be born, in the territory of the Argentine Republic, whatever the nationality of their parents, except the children of foreign Ministers and members of the Legation residing in the Republic.",
+     "quote_original": "Todos los individuos nacidos, ó que nazcan en el territorio de la República Argentina, sea cual fuere la nacionalidad de sus padres"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas Nº 27.512 (General Law on Recognition and Protection of Stateless Persons No. 27.512)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327259/norma.htm",
+     "quote": "Every stateless person has the right to naturalise, in accordance with law 346, its regulatory and complementary rules, and the facilities granted in this law.",
+     "quote_original": "Toda persona apátrida tiene derecho a naturalizarse, de conformidad con la ley 346, sus normas reglamentarias y complementarias, y las facilidades otorgadas en la presente ley."
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas Nº 27.512 (General Law on Recognition and Protection of Stateless Persons No. 27.512)",
+     "article": "Art. 25",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327259/norma.htm",
+     "quote": "Statelessness determination procedures, migration procedures and the naturalisation procedure shall be free of charge for the stateless person and the applicant.",
+     "quote_original": "Los procedimientos de determinación de la apatridia, los trámites migratorios y el trámite de naturalización serán gratuitos"
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas Nº 27.512 (General Law on Recognition and Protection of Stateless Persons No. 27.512)",
+     "article": "Art. 27",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327259/norma.htm",
+     "quote": "CONARE shall adopt all measures aimed at identifying, protecting, assisting and facilitating the naturalisation of stateless persons.",
+     "quote_original": "La CONARE adoptará todas las medidas tendientes a identificar, proteger, asistir y facilitar la naturalización de las personas apátridas."
+    },
+    {
+     "instrument": "Ley General de Reconocimiento y Protección de las Personas Apátridas Nº 27.512 (General Law on Recognition and Protection of Stateless Persons No. 27.512)",
+     "article": "Art. 22",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327259/norma.htm",
+     "quote": "Recognised stateless persons shall have the right to obtain from the National Migration Directorate a temporary residence … lasting two (2) years",
+     "quote_original": "Las personas apátridas reconocidas tendrán derecho a obtener de la Dirección Nacional de Migraciones una residencia temporaria"
+    }
+   ],
+   "international": "Argentina is party to the 1954 Convention relating to the Status of Stateless Persons (acceded 1972) and the 1961 Convention on the Reduction of Statelessness (acceded 2014). Law 27.512 art. 1 makes them the governing framework. The Convention on the Rights of the Child (art. 7) and the American Convention on Human Rights (art. 20, right to the nationality of the state of birth if no other) have constitutional rank under Const. art. 75(22).",
+   "implementation": "Usually",
+   "evidence": "In its 2019 concluding observations the UN Committee on Migrant Workers (CMW/C/ARG/CO/2, para. 8(b)) welcomed Law 27.512 and its procedure to determine statelessness, ensure protection and facilitate naturalisation. In 2023 CONARE issued Resolution 1016/2023 (B.O. 27/11/2023), which creates a National Plan for Resettlement and Complementary Pathways covering stateless persons under Law 27.512 art. 27. This shows the institutional machinery working. Unconditional ius soli means children of migrants born in Argentina are registered as Argentine. I found no documented pattern of denial, but I read no monitoring data (numbers recognised or naturalised, birth-registration gaps). The rating is therefore inferred from institutional practice, not from outcome data.",
+   "evidence_sources": [
+    {
+     "title": "CMW, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2), para. 8(b)",
+     "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=OU31QtmwUQR36D7ZtLOGKUOzaSEs7RQDHbjwj4QzaT1hQfeSatUsbN2Jf8WgMrLexG3zg42iIil12502pUwcGQ==",
+     "year": 2019
+    },
+    {
+     "title": "CONARE, Resolución 1016/2023 – Plan Nacional de Reasentamiento y Vías Complementarias (persons refugiadas, apátridas y necesitadas de protección internacional)",
+     "url": "https://www.argentina.gob.ar/normativa/nacional/resolución-1016-2023-393722/texto",
+     "year": 2023
+    }
+   ],
+   "confidence": "low",
+   "notes": "The protection answer rests on the texts I read: Ley 346 art. 1 (unconditional ius soli) and Ley 27.512 arts. 3, 8, 17, 22, 25 and 27. For adult stateless migrants, the law gives a right to facilitated naturalisation (two years' residence under Law 346 art. 2), not automatic citizenship. A strict reading of 'guarantee' could therefore be debated. I coded Yes in line with the Brazil example (simplified naturalisation). Practice evidence is thin and partly normative (CONARE resolution), hence low confidence. The web search tool was failing, so I could not retrieve UNHCR statistics on recognitions or naturalisations. I did not read Constitution art. 75(12) (ius soli) in this pass."
+  }
+ },
  "meta": {
-  "turns": 28,
-  "calls": 27,
-  "searches": 8,
-  "reads": 19,
+  "turns": 32,
+  "calls": 30,
+  "searches": 7,
+  "reads": 23,
   "rejected": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
+  "error": null,
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 8466,
-  "out_tokens": 6086,
+  "seconds": 370,
+  "out_tokens": 16666,
   "tokens": {
-   "input": 1225,
-   "output": 6086,
-   "cache_read": 373161,
-   "cache_write": 38615
+   "input": 1231,
+   "output": 16666,
+   "cache_read": 622244,
+   "cache_write": 75156
   },
-  "cost_usd": 0.5022
+  "cost_usd": 1.0588
  },
  "opened": [
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
-   "find": "ARTICULO 17 | ARTICULO 61 | ARTICULO 23 | ARTICULO 34"
-  },
-  {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
-   "find": "Nacionales de los Estados Parte del MERCOSUR | Razones humanitarias"
+   "find": "ARTICULO 17 | ARTICULO 23 | ARTICULO 61 | ARTICULO 20"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
-   "find": "ARTICULO 17.- | ARTICULO 61.-"
+   "find": "ARTICULO 17.- | ARTICULO 61.- | ARTICULO 23.-"
   },
   {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=346",
-   "find": null
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48444/texact.htm",
+   "find": "Artículo 1 | Art. 2 | renuncia | Art. 1"
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=27512",
    "find": null
   },
   {
-   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48444/texact.htm",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=346",
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/buscar?tipo_norma=1&numero=27512",
+   "url": "https://www.argentina.gob.ar/normativa/buscar?jurisdiccion=nacional&tipo_norma=leyes&numero=346",
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-346-48444",
+   "url": "https://www.argentina.gob.ar/normativa/buscar?jurisdiccion=nacional&tipo_norma=leyes&numero=27512",
    "find": null
   },
   {
-   "url": "https://www.saij.gob.ar/busqueda?o=0&p=25&f=Total%7CTipo+de+Documento%2FLegislaci%F3n%2FLey%7CFecha%7COrganismo%7CPublicaci%F3n%7CTema%7CEstado+de+Vigencia%7CAutor%7CJurisdicci%F3n&s=fecha-rango%7CDESC&v=colapsada&t=ley+346+ciudadania",
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512",
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27512-327589",
+   "url": "https://www.google.com/search?q=infoleg+ley+27512+apatridas+norma.htm",
    "find": null
   },
   {
-   "url": "https://www.argentina.gob.ar/servicio/obtener-la-ciudadania-argentina-por-naturalizacion",
+   "url": "https://html.duckduckgo.com/html/?q=infoleg+ley+27512+apatridas",
    "find": null
   },
   {
-   "url": "https://html.duckduckgo.com/html/?q=ley+27512+apatridas+infoleg",
-   "find": null
-  },
-  {
-   "url": "https://html.duckduckgo.com/html/?q=ley+346+ciudadania+infoleg",
+   "url": "https://html.duckduckgo.com/html/?q=infoleg+ley+346+ciudadania+texto+actualizado",
    "find": null
   },
   {
@@ -79,34 +225,57 @@
    "find": null
   },
   {
-   "url": "https://leyes-ar.com/ley_general_de_reconocimiento_y_proteccion_de_las_personas_apatridas/27.htm",
+   "url": "https://html.duckduckgo.com/html/?q=servicios.infoleg.gob.ar+27512+apatridas+norma.htm",
    "find": null
   },
   {
    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/45000-49999/48854/norma.htm",
-   "find": "Art. 2° | renuncia | Art. 8 | Art. 15"
+   "find": "Art. 2 | Art. 3 | Art. 6"
   },
   {
-   "url": "https://indicadores.ar/legislacion/nacional/ley-27512",
-   "find": "naturaliz | infoleg | Artículo 2"
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327259/norma.htm",
+   "find": "naturalización | nacionalidad | Artículo 2° | Artículo 27"
   },
   {
-   "url": "https://jurisprudenciaarg.com/leyes/27512-ley-general-de-reconocimiento-y-proteccion-de-las-personas-apatridas",
-   "find": "naturaliz | ARTÍCULO 27 | Artículo 27 | ARTICULO 27"
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/325000-329999/327259/norma.htm",
+   "find": "Artículo 20 | Artículo 21 | Artículo 22 | residencia permanente"
   },
   {
-   "url": "https://html.duckduckgo.com/html/?q=Comit%C3%A9+trabajadores+migratorios+observaciones+finales+Argentina+2019+regularizaci%C3%B3n+CMW%2FC%2FARG%2FCO%2F2",
+   "url": "https://html.duckduckgo.com/html/?q=Argentina+apatridia+CONARE+reconocimiento+personas+apatridas+naturalizacion+ACNUR+2022",
    "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=CMW/C/ARG/CO/2+concluding+observations+Argentina+regularization+migrants",
+   "find": null
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=CONARE+personas+reconocidas+apatridas+Argentina+2023+naturalización+ley+27512+primera",
+   "find": null
+  },
+  {
+   "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=OU31QtmwUQR36D7ZtLOGKUOzaSEs7RQDHbjwj4QzaT1hQfeSatUsbN2Jf8WgMrLexG3zg42iIil12502pUwcGQ==",
+   "find": "regulariza | apatrid | tasa | nacionalidad"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/resolución-1016-2023-393722/texto",
+   "find": "apátrida | reconoc | naturaliz"
+  },
+  {
+   "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=OU31QtmwUQR36D7ZtLOGKUOzaSEs7RQDHbjwj4QzaT1hQfeSatUsbN2Jf8WgMrLexG3zg42iIil12502pUwcGQ==",
+   "find": "RaDEx | radicación | situación irregular"
+  },
+  {
+   "url": "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=OU31QtmwUQR36D7ZtLOGKUOzaSEs7RQDHbjwj4QzaT1hQfeSatUsbN2Jf8WgMrLexG3zg42iIil12502pUwcGQ==",
+   "find": "Recopilación de datos | automatizado | electrónico"
   }
  ],
  "searches": [
-  "Ley 346 ciudadanía infoleg texto naturalización",
-  "Ley 27.512 apátridas infoleg naturalización artículo",
-  "\"Ley 346\" ciudadanía naturalización renuncia nacionalidad de origen Argentina doble nacionalidad",
-  "Ley 27512 personas apátridas texto \"naturalización\" infoleg anexos",
-  "ley 346 ciudadania argentina texto actualizado",
-  "ley 27512 apatridas argentina",
-  "Argentina Law 346 citizenship naturalization dual nationality renounce",
-  "\"27.512\" apátridas naturalización \"dos años\" Argentina"
+  "Ley 346 ciudadanía infoleg texto actualizado artículo 1 nacidos en el territorio",
+  "Ley 27.512 apátridas naturalización infoleg artículo",
+  "Ley 346 ciudadanía Argentina texto",
+  "\"27512\" apatridas \"naturalización\" ley general reconocimiento protección personas apátridas texto",
+  "ley 27512 apatridas infoleg",
+  "ley 346 ciudadania infoleg norma.htm",
+  "Argentina Law 27512 stateless persons naturalization article"
  ]
 }
