@@ -57,7 +57,7 @@ struct GameState {
     /// The band is a real recording (`Song.isRecording`): it plays at its own speed (no knob, no
     /// Flex) and nothing is played for you (no Muffle).
     var recording = false
-    /// The knob: the band at this fraction of the song's tempo (0.5...1), the band's tempo now,
+    /// The knob: the band at this fraction of the song's tempo (0.5...1.25), the band's tempo now,
     /// the one waiting for the downbeat, and the song's own (full speed).
     var speed = 1.0
     var tempo = 0
@@ -151,8 +151,8 @@ struct GameControls {
     var tempo: (Int) -> Void = { _ in }
     /// The Flex switch by the knob.
     var flex: () -> Void = {}
-    /// A goal song's switch: the song from the top in that mode.
-    var mode: (GoalRun.Mode) -> Void = { _ in }
+    /// The result card's Play at full speed: the song from the top at its tempo, Flex off.
+    var fullSpeed: () -> Void = {}
     /// Pause → Agent mode on this song, where the run sits.
     var agent: () -> Void = {}
     /// Call on and off: the next note called out, finger then key, the band held.
@@ -279,7 +279,7 @@ struct GameScreen: View {
     }
 }
 
-/// The lessons' tempo knob on a song: half the song's tempo to the song's own, the arc muted
+/// The lessons' tempo knob on a song: half the song's tempo to a quarter over it, the arc muted
 /// under full speed (the run is practice then). In the HUD on the Mac, by the rail or in the
 /// practice row on the phone.
 struct GameKnob: View {
@@ -292,7 +292,7 @@ struct GameKnob: View {
         if !state.recording {
             let top = max(1, state.songTempo)
             TempoKnob(bpm: state.tempo, pending: state.pendingTempo, counts: top, compact: compact,
-                      range: max(1, (top + 1) / 2)...top, nudge: controls.tempo, flex: state.goal?.mode == .real ? nil : state.flex, onFlex: controls.flex)
+                      range: max(1, (top + 1) / 2)...Int((Double(top) * 1.25).rounded()), nudge: controls.tempo, flex: state.flex, onFlex: controls.flex)
         }
     }
 }
@@ -313,20 +313,17 @@ struct GameHUD: View {
                     .foregroundStyle(Palette.text)
                     .lineLimit(1)
                     .minimumScaleFactor(0.7)
-                if compact, let goal = state.goal {
-                    // The phone's row under the rail is full: the switch takes the subtitle's
-                    // place (the goal fixed the part and the level).
-                    GoalSwitch(goal: goal, compact: true)
-                } else {
-                    Text(state.reading?.subtitle ?? "\(state.partTitle) · \(state.difficulty == .adaptive ? (compact ? state.levelTitle : "Adaptive · \(state.levelTitle)") : state.difficulty.title)\(compact ? "" : " · \(state.section)")\(state.practice ? "" : state.slowed ? " · \(state.speedPercent)% speed" : state.wasSlow && state.goal?.mode != .practice ? " · practice run" : "")")
-                        .dataLabel(compact ? 10 : 12)
-                        .foregroundStyle(Palette.muted)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.7)
-                }
+                // A goal song says what passes it (the goal fixed the part and the level);
+                // under full speed, that this run is practice.
+                let speedNote = state.practice ? "" : state.slowed ? " · \(state.speedPercent)% speed, practice" : state.wasSlow ? " · slowed, practice" : ""
+                Text(state.reading?.subtitle ?? (state.goal.map { "\($0.article.capitalized) \($0.grade) at full speed passes\(compact ? "" : " the song")" }
+                     ?? "\(state.partTitle) · \(state.difficulty == .adaptive ? (compact ? state.levelTitle : "Adaptive · \(state.levelTitle)") : state.difficulty.title)\(compact ? "" : " · \(state.section)")") + speedNote)
+                    .dataLabel(compact ? 10 : 12)
+                    .foregroundStyle(Palette.muted)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
             }
-            // On the phone the title's column is offered its room first: with the switch (a
-            // fixed width) under it, the row's even split cut the title short.
+            // On the phone the title's column is offered its room first.
             .layoutPriority(compact ? 1 : 0)
             Spacer(minLength: 8)
             if let c = state.call {
@@ -759,9 +756,6 @@ struct TransportRow: View {
             Scrubber(state: state)
                 .frame(height: 18)
             HStack(spacing: compact ? 4 : 10) {
-                // A goal song's two modes, under the title's end of the rail (the phone's is in
-                // the HUD, under the title).
-                if !compact, let goal = state.goal { GoalSwitch(goal: goal) }
                 // Only what needs saying (2026-12-09): the count-in, or the wrong key that keeps
                 // coming back. The bar and the section are on the rail and under the title.
                 Group {
@@ -974,7 +968,7 @@ struct GameResultPanel: View {
                         .dataLabel(12)
                         .foregroundStyle(Palette.muted)
                 }
-                if let goal = state.goal, goal.mode == .practice || !state.unrecorded {
+                if let goal = state.goal {
                     // A goal song: what this run says about the goal.
                     let line = goalLine(goal)
                     Text(line.text)
@@ -1122,104 +1116,54 @@ struct GameResultPanel: View {
     private func goalLine(_ goal: GoalRun) -> (text: String, lit: Bool) {
         let got = Int((result.accuracy * 100).rounded())
         switch goal.outcome(accuracy: result.accuracy, fullSpeed: !state.unrecorded) {
-        case .ready:
-            return ("You're ready: \(got)% at full speed · \(goal.article) \(goal.grade) is \(goal.percent)%", true)
-        case .practiced:
-            if state.flexed { return ("Practice · Flex slowed the band to \(state.lowTempo) · full speed is \(state.songTempo)", false) }
-            if state.unrecorded { return ("Practice · the band was down to \(state.lowTempo) · full speed is \(state.songTempo)", false) }
-            return ("Practice · full speed all the way · \(goal.article) \(goal.grade) is \(goal.percent)%", false)
         case .passed:
             return ("Passed: \(got)% at full speed", true)
+        case .slowed:
+            if state.flexed { return ("Flex slowed the band to \(state.lowTempo) · full speed is \(state.songTempo)", false) }
+            return ("The band was down to \(state.lowTempo) · full speed is \(state.songTempo)", false)
         case .close, .short:
             return ("\(goal.article.capitalized) \(goal.grade) is \(goal.percent)% · this was \(got)%", false)
         }
     }
 
-    /// The card's three buttons on a goal song: the mode the run points to first, the other
-    /// mode, the way back. Ready in Practice: go for the grade. Passed: on with the module.
+    /// The card's three buttons on a goal song, what the run points to first. Slowed: the song
+    /// again at full speed with Flex off. Passed: on with the module.
     private func goalButtons(_ goal: GoalRun) -> [(title: String, action: () -> Void)] {
-        let practice = { controls.mode(.practice) }, real = { controls.mode(.real) }
         let leave: (String, () -> Void) = (controls.leaveTitle, controls.leave)
         switch goal.outcome(accuracy: result.accuracy, fullSpeed: !state.unrecorded) {
-        case .ready: return [(goal.goTitle, real), ("Practice again", practice), leave]
-        case .practiced: return [("Practice again", practice), (goal.goTitle, real), leave]
-        case .passed: return [("Continue", controls.leave), ("Play again", real), ("Practice", practice)]
-        case .close: return [("Try again", real), ("Practice", practice), leave]
-        case .short: return [("Practice", practice), ("Try again", real), leave]
+        case .passed: return [("Continue", controls.leave), ("Play again", controls.restart), ("Practice", controls.practice)]
+        case .slowed: return [("Play at full speed", controls.fullSpeed), ("Play again", controls.restart), leave]
+        case .close: return [("Try again", controls.restart), ("Practice", controls.practice), leave]
+        case .short: return [("Practice", controls.practice), ("Try again", controls.restart), leave]
         }
     }
 }
 
-/// A song played for a goal (a module's song, a level's song on the map) has two modes (Bart,
-/// 2026-12-10: "(1) Practice it, in flex mode (2) and then when you're ready, it goes, 'now do
-/// the test'"). **Practice**: Flex is on unless turned off there, the run plays to its result
-/// and nothing counts, unless it was the grade at full speed all the way: then it passes like
-/// the run for the grade (2026-12-15, `Player.runGame`). **For the grade** ("For the A"): full speed, no
-/// Flex, the only run that goes on the board and can pass the goal. Two buttons and not two
-/// steps: practice has nothing to pass, and the way between the two goes both ways.
+/// A song played for a goal (a module's song, a level's song on the map). One way to play it
+/// (Bart, 2026-12-15, after two A runs on the Practice side of the old Practice / For the A
+/// switch went uncounted: "i don't understand how practice vs. Go For The A fit into the UI"):
+/// a run that stays at full speed or over all the way counts, and the grade passes. Practice is
+/// whatever is slower: Flex (by the knob, on until the goal is passed) or the knob turned down;
+/// the result card then offers Play at full speed. Bars on their own: Practice, held at a bar.
+/// The order of his 2026-12-10 brief ("Practice it, in flex mode ... then when you're ready ...
+/// do the test") is kept by Flex and the result card, not by a switch picked before the run.
 struct GoalRun: Equatable {
-    enum Mode: String { case practice, real }
     /// The grade the goal wants ("A"), and the accuracy that is.
     var grade: String
     var floor: Double
-    var mode: Mode
+    /// The goal was already passed when the song opened: Flex starts off.
+    var passed: Bool
 
     var percent: Int { Int((floor * 100).rounded()) }
     var article: String { "AS".contains(grade) ? "an" : "a" }
-    /// The mode that counts, named by what it takes.
-    var realTitle: String { "For the \(grade)" }
-    var goTitle: String { "Go for the \(grade)" }
 
-    /// What a finished run says. In Practice: `ready` when it was the grade at full speed all
-    /// the way, else `practiced`. For the grade: `passed`, `close` (within five points, or the
-    /// knob was under full speed: try again) or `short`.
-    enum Outcome { case ready, practiced, passed, close, short }
+    /// What a finished run says: `passed` (the grade at full speed all the way), `slowed`
+    /// (under full speed at some point: practice), `close` (within five points) or `short`.
+    enum Outcome { case passed, slowed, close, short }
     func outcome(accuracy: Double, fullSpeed: Bool) -> Outcome {
-        switch mode {
-        case .practice: return fullSpeed && accuracy >= floor ? .ready : .practiced
-        case .real:
-            if fullSpeed && accuracy >= floor { return .passed }
-            return accuracy >= floor - 0.05 ? .close : .short
-        }
-    }
-}
-
-/// A goal song's two modes as one switch. The lit side is the mode the run is in; the other
-/// side starts the song from the top in that mode.
-struct GoalSwitch: View {
-    let goal: GoalRun
-    var compact = false
-    @Environment(\.gameControls) private var controls
-
-    var body: some View {
-        HStack(spacing: 0) {
-            side("Practice", .practice, hint: "Flex slows the band when you miss notes.")
-            side(goal.realTitle, .real, hint: "From the top at full speed. \(goal.percent)% is \(goal.article) \(goal.grade), and that passes.")
-        }
-        .padding(2)
-        .background(RoundedRectangle(cornerRadius: 7).fill(Palette.panel))
-        .overlay(RoundedRectangle(cornerRadius: 7).strokeBorder(Palette.line, lineWidth: 1))
-        .accessibilityElement(children: .contain)
-    }
-
-    private func side(_ title: String, _ mode: GoalRun.Mode, hint: String) -> some View {
-        let on = goal.mode == mode
-        return Button { controls.mode(mode) } label: {
-            Text(title)
-                .dataLabel(compact ? 8.5 : 10, weight: .semibold)
-                .lineLimit(1)
-                .fixedSize()
-                .foregroundStyle(on ? Palette.ground : Palette.text)
-                .padding(.horizontal, compact ? 5 : 12)
-                .frame(height: compact ? 18 : 24)
-                .background(RoundedRectangle(cornerRadius: 5).fill(on ? Palette.signal : .clear))
-                .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-        .help(hint)
-        .accessibilityLabel(title)
-        .accessibilityHint(hint)
-        .accessibilityAddTraits(on ? .isSelected : [])
+        guard fullSpeed else { return .slowed }
+        if accuracy >= floor { return .passed }
+        return accuracy >= floor - 0.05 ? .close : .short
     }
 }
 

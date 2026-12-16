@@ -319,7 +319,7 @@ struct LiveGameScreen: View {
                 back: { player.practiceBack() },
                 tempo: player.nudgeGameTempo,
                 flex: player.toggleFlex,
-                mode: player.setGoalMode,
+                fullSpeed: player.playFullSpeed,
                 agent: { app.openAgent(fromGame: player) },
                 call: player.toggleCall,
                 muffle: { player.muffleFills.toggle() }

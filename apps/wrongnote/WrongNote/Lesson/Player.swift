@@ -80,6 +80,8 @@ final class Player {
     /// The lesson's band holds where the chorus rail was dragged (`seekLesson`): the next Play
     /// counts in from there.
     @ObservationIgnored private var heldBySeek = false
+    /// The band was stopped because the sound device dropped out; it counts back in when it returns.
+    @ObservationIgnored private var heldByOutput = false
     /// Tap mode (a phone with no keyboard): the notes each finger (by id) holds down.
     @ObservationIgnored private var taps: [Int: [Int]] = [:]
     /// Computer keyboard: the notes each key (by semitone) holds down.
@@ -131,7 +133,7 @@ final class Player {
     var gameFlexed = false
     var gameWasSlow = false
     /// The goal this song is played for (a module's song, a level's song on the map) and which
-    /// of its two modes is on (`GoalRun`); nil for a song from the Stage.
+    /// (`GoalRun`); nil for a song from the Stage.
     var goalRun: GoalRun? = nil
     /// The lowest tempo the band was at in this run (a practice run's result card says it).
     var gameLowTempo = 0
@@ -303,6 +305,25 @@ final class Player {
         applyInstrument()
         wire()
         resume()
+
+        // The sound device dropped out mid-step: the band stops there and then (a hole in the
+        // music cannot be played through), and once the device is back it counts in from the
+        // top of the step, as after a tempo change. A song is left to play on.
+        audio.onOutputLost = { [weak self] in
+            guard let self, self.playing, self.game == nil, !self.practice, !self.demo,
+                  self.engine.step.kind != .card, !self.engine.isAwaiting else { return }
+            self.lessonLog.info("sound device lost: the band stops")
+            self.heldByOutput = true
+            self.audio.send(.stop)
+        }
+        audio.onOutputBack = { [weak self] in
+            guard let self, self.heldByOutput else { return }
+            self.heldByOutput = false
+            guard !self.playing, self.game == nil else { return }
+            self.lessonLog.info("sound device back: counting in")
+            self.audio.send(.countIn(beats: 4))
+            self.audio.send(.play)
+        }
 
         midi.onNote = { [weak self] n in
             guard let self else { return }
@@ -699,6 +720,7 @@ final class Player {
             audio.send(.countIn(beats: 4))
         }
         heldBySeek = false
+        heldByOutput = false
         audio.send(playing ? .pause : .play)
     }
 
@@ -723,10 +745,11 @@ final class Player {
     /// The Flex switch. Turned off while it has the band slowed, the band goes back to full
     /// speed (the step's tempo, the song's), so what comes next counts.
     func toggleFlex() {
-        // The run for the grade has no Flex (its switch is not shown), nor has a record.
-        guard goalRun?.mode != .real, game?.song.isRecording != true else { return }
+        // A record has no Flex.
+        guard game?.song.isRecording != true else { return }
         flex.toggle()
-        UserDefaults.standard.set(flex, forKey: goalRun == nil ? "flexTempo" : "flexPractice")
+        // A goal song's choice is kept for the goal songs not passed yet; a passed one opens with it off.
+        if goalRun?.passed != true { UserDefaults.standard.set(flex, forKey: goalRun == nil ? "flexTempo" : "flexPractice") }
         gameFlex.reset()
         lessonLog.info("flex \(self.flex ? "on" : "off")")
         guard !flex, flexMoved else { return }
@@ -738,12 +761,12 @@ final class Player {
         }
     }
 
-    /// Flex as the place wants it: a goal song's Practice has a switch of its own, on unless
-    /// turned off there; the run for the grade has none; everywhere else the one remembered.
+    /// Flex as the place wants it: a goal song not passed yet opens with it on unless it was
+    /// turned off on one, a passed one with it off; everywhere else the one remembered.
     func loadFlex() {
-        switch goalRun?.mode {
-        case .practice: flex = UserDefaults.standard.object(forKey: "flexPractice") as? Bool ?? true
-        case .real: flex = false
+        switch goalRun?.passed {
+        case false: flex = UserDefaults.standard.object(forKey: "flexPractice") as? Bool ?? true
+        case true: flex = false
         case nil: flex = UserDefaults.standard.bool(forKey: "flexTempo")
         }
     }

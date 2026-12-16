@@ -2,7 +2,7 @@ import Foundation
 
 /// Flex, the switch by the tempo knob (Bart, 2026-12-10: "it slows down automatically below the
 /// 100% speed if i make a bunch of mistakes, and starts speeding up again if i do better"). Off
-/// unless turned on (on by default in a goal song's Practice, `Player.GoalRun`). The band gives
+/// unless turned on (on by default in a goal song not passed yet, `GoalRun`; it does nothing with the knob over full speed). The band gives
 /// a fifth of full speed on the sixth mistake in the last sixteen notes, never under 60% (or
 /// the knob's bottom), and comes back a tenth after sixteen right in a row, or four bars of
 /// nothing but right notes where the part is sparser than that, never over full speed. Those

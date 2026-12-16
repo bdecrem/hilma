@@ -93,13 +93,20 @@ walk matches the part, chords or single notes), titled as that part ("Find the 7
 the walk up"). Leaving it goes back to the map. Look at it with `-Route map -Venue 3 -Goal
 tutwiler-boogie -GoalFind 1`.
 
-## A lesson's song: Practice and For the A
+## A lesson's song: one way to play it (2026-12-15)
 
-A song played for a goal opens in Practice (Flex on, nothing recorded) with a switch to For the A
-(full speed, the run that passes). Since 2026-12-15 a Practice run that was the grade at full speed
-all the way passes too (`Player.runGame` turns it into the run for the grade): Bart played two A
-runs in Practice, was told "Go for the A" both times and took it for a glitch. Try it with
-`-Route map -Venue 1 -Goal tutwiler-sevens -Autoplay perfect` (`WAIT=158`).
+There is no Practice / For the A switch any more (Bart played two A runs on its Practice side,
+got "Go for the A" twice and took it for a glitch; asked to think like a UX designer, the Opus
+answer was: drop the switch, keep practice-then-test on the result card; he said "do it"). Under
+the title: "An A at full speed passes the song". A run that stays at the song's tempo or over all
+the way counts and goes on the board, Flex on or off; the knob goes to 125% (Bart: "if i play in
+Flex, or at a higher tempo then required, and pass the % required, i still pass, right?"). Flex
+(the pill by the knob) opens on for a goal song not passed yet, unless the player turned it off
+on one (`flexPractice`), and off for a passed one; it does nothing over full speed. A run the band
+was slowed in (Flex or the knob) is practice: the result card says how far down it went and its
+first button is Play at full speed (`Player.playFullSpeed`: Flex off, the knob back to 100%).
+Bars on their own: Practice, held at a bar with the scrubber. Look with `-Route map -Venue 1
+-Goal tutwiler-sevens -Autoplay perfect|sloppy` (`WAIT=158`, longer when Flex slows it).
 
 ## Cut from Takt, and what is only hidden
 

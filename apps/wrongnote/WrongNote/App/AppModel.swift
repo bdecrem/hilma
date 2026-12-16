@@ -878,15 +878,10 @@ final class AppModel {
     }
 
     /// A song opened for a goal (a module's song, a level's on the map) has two modes
-    /// (`GoalRun`): it opens in Practice until the goal is done, and for the grade after.
+    /// (`GoalRun`): Flex on until the goal is done, off after.
     func goalSession(grade: String?, done: Bool) -> GoalRun? {
         guard let grade, let floor = GameEngine.Result.floor(of: grade) else { return nil }
-        var mode: GoalRun.Mode = done ? .real : .practice
-        #if DEBUG
-        // `-GoalMode real|practice` opens it on that side.
-        if let m = UserDefaults.standard.string(forKey: "GoalMode").flatMap(GoalRun.Mode.init(rawValue:)) { mode = m }
-        #endif
-        return GoalRun(grade: grade, floor: floor, mode: mode)
+        return GoalRun(grade: grade, floor: floor, passed: done)
     }
 
     func jamDone(_ content: Lesson, _ j: Lesson.JamSpec) -> Bool {
