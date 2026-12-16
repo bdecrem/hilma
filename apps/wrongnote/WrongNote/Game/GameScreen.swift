@@ -1153,7 +1153,8 @@ struct GameResultPanel: View {
 /// A song played for a goal (a module's song, a level's song on the map) has two modes (Bart,
 /// 2026-12-10: "(1) Practice it, in flex mode (2) and then when you're ready, it goes, 'now do
 /// the test'"). **Practice**: Flex is on unless turned off there, the run plays to its result
-/// and nothing counts, whatever the speed. **For the grade** ("For the A"): full speed, no
+/// and nothing counts, unless it was the grade at full speed all the way: then it passes like
+/// the run for the grade (2026-12-15, `Player.runGame`). **For the grade** ("For the A"): full speed, no
 /// Flex, the only run that goes on the board and can pass the goal. Two buttons and not two
 /// steps: practice has nothing to pass, and the way between the two goes both ways.
 struct GoalRun: Equatable {
@@ -1192,7 +1193,7 @@ struct GoalSwitch: View {
 
     var body: some View {
         HStack(spacing: 0) {
-            side("Practice", .practice, hint: "Flex slows the band when you miss notes. Nothing counts.")
+            side("Practice", .practice, hint: "Flex slows the band when you miss notes.")
             side(goal.realTitle, .real, hint: "From the top at full speed. \(goal.percent)% is \(goal.article) \(goal.grade), and that passes.")
         }
         .padding(2)

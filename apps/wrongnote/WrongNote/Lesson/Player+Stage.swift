@@ -322,9 +322,15 @@ extension Player {
             let r = game.result()
             gameResult = r
             audio.send(.stop)
+            // A Practice run that was the grade at full speed all the way is the grade (Bart,
+            // 2026-12-15, after two A runs in Practice that only said "Go for the A": "does not
+            // mark me complete. i think that's a glitch"): it counts as the run for the grade.
+            if let goal = goalRun, goal.mode == .practice, gameSpeed >= 0.999, !gameWasSlow, r.accuracy >= goal.floor {
+                goalRun?.mode = .real
+            }
             if gameSpeed < 0.999 || gameWasSlow || goalRun?.mode == .practice {
                 // Under full speed at any point (the knob, Flex, or the speed it started at),
-                // or a goal song's Practice at any speed: the result shows, nothing is recorded.
+                // or a goal song's Practice short of the grade: the result shows, nothing is recorded.
                 lessonLog.info("stage: \(r.grade, privacy: .public) \(r.score) at \(Int((self.gameSpeed * 100).rounded()))% speed\(self.gameFlexed ? ", flex" : "", privacy: .public)\(self.goalRun?.mode == .practice ? ", practice" : "", privacy: .public) · low \(self.gameLowTempo) · \(r.perfect)/\(r.good)/\(r.early)/\(r.late)/\(r.missed) · not recorded")
                 return
             }
