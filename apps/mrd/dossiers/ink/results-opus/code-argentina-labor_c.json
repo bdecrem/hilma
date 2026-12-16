@@ -2,25 +2,86 @@
  "name": "code-argentina-labor_c",
  "output": null,
  "meta": {
-  "turns": 1,
-  "calls": 0,
-  "searches": 0,
-  "reads": 0,
+  "turns": 21,
+  "calls": 20,
+  "searches": 7,
+  "reads": 13,
   "rejected": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 9pm (America/Los_Angeles)",
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 941,
-  "out_tokens": 0,
+  "seconds": 202,
+  "out_tokens": 5022,
   "tokens": {
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0
+   "input": 1220,
+   "output": 5022,
+   "cache_read": 362416,
+   "cache_write": 36415
   },
-  "cost_usd": 0
+  "cost_usd": 0.4641
  },
- "opened": [],
- "searches": []
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 5º | ARTICULO 6º | ARTICULO 16 | ARTICULO 51 | ARTICULO 53"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/412/texact.htm",
+   "find": "ARTICULO 111 | ARTICULO 112 | ARTICULO 113 | ARTICULO 114"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "seguridad social | acceso igualitario | ARTICULO 5"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=27260",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=24714",
+   "find": null
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/39880/texact.htm",
+   "find": "extranjero | residencia legal | ARTICULO 14 bis"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/260000-264999/262540/texact.htm",
+   "find": "Pensión Universal | extranjero | residencia"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/35000-39999/39880/texact.htm",
+   "find": "deberá acreditarse el cumplimiento de los controles | Decreto Nº 840/2020"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27260-263691/texto",
+   "find": "ARTÍCULO 13 | extranjero | residencia legal"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW%2FC%2FARG%2FCO%2F2&Lang=en",
+   "find": "social security | Universal Child Allowance | pension | residence requirement | informal"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "social security | Universal Child Allowance | pension | years of | informal"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "social security | Universal Child Allowance | pension | years | informal"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "non-contributory | Child Allowance | social benefits | social protection | allowance"
+  }
+ ],
+ "searches": [
+  "Ley 27.260 artículo 13 Pensión Universal Adulto Mayor extranjeros residencia legal mínima veinte años",
+  "Ley 27.260 Pensión Universal para el Adulto Mayor requisitos extranjeros residencia legal 20 años infoleg",
+  "Ley 24.714 artículo 14 ter asignación universal por hijo extranjeros residencia legal no inferior a tres años",
+  "Comité trabajadores migratorios observaciones finales Argentina 2019 CMW/C/ARG/CO/2 seguridad social asignación universal por hijo residencia",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers social security",
+  "OIT migrantes Argentina informalidad laboral aportes seguridad social seguro de desempleo trabajadores migrantes informe",
+  "Encuesta Nacional Migrante Argentina ENMA 2020 informe acceso AUH seguridad social"
+ ]
 }

@@ -1,26 +1,278 @@
 {
  "name": "code-argentina-labor_b",
- "output": null,
+ "output": {
+  "q101": {
+   "question_id": 101,
+   "answer": "Loss of employment does not affect immigration status",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), arts. 23, 51 and 62, the original text in force on 31 December 2023 after DNU 138/2021 repealed DNU 70/2017. Its implementing regulation (Decreto Nº 616/2010) supports it in art. 23(a). Residence is granted for a fixed term. The 'migrant worker' sub-category (art. 23(a)) allows a stay of 'a maximum of three (3) years, renewable'. Temporary residents may work 'during the period of their authorised stay' (art. 51). The exhaustive grounds for cancelling a residence in art. 62 do not include loss of employment. They are fraud, serious criminal convictions, prolonged absence, the reasons for the grant having been 'distorted' ('desnaturalizado'), and security grounds. The law sets no duty to report job loss and no time limit for finding new work. Decree 616/2010 art. 23(a) makes the migrant-worker sub-category subject to the definitions of the UN Migrant Workers Convention (ICRMW), approved by Ley 26.202. The ICRMW (arts. 49 and 51) bars withdrawing a residence authorisation merely because employment ends before the permit expires. Most labour migrants are MERCOSUR or associated-state nationals. They hold residence under the nationality criterion (art. 23(l)), which does not depend on employment at all. The same is true of permanent residents (art. 51) and of family, humanitarian and refugee residents. One limit applies to non-MERCOSUR holders of a work-based temporary residence. When renewing, or applying for permanent residence, they must again meet the conditions of a criterion. In theory, the DNM could also treat the end of the job as 'distortion' of the reasons for the grant under art. 62(d). Even then, cancellation goes through a procedure with suspensive effect and judicial review, and family-based waivers apply.",
+   "sources": [
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 62(d)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Likewise, the permanent, temporary or transitory residence granted shall be cancelled where the reasons that motivated its grant have been distorted",
+     "quote_original": "Asimismo será cancelada la residencia permanente, temporaria o transitoria concedida cuando se hayan desnaturalizado las razones que motivaron su concesión"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 23(a) and (l)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Migrant worker: ... with authorisation to remain in the country for a maximum of three (3) years, renewable",
+     "quote_original": "con autorización para permanecer en el país por un máximo de tres (3) años, prorrogables"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 51",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners admitted as 'temporary residents' may carry them out only during the period of their authorised stay.",
+     "quote_original": "como \"residentes temporarios\" podrán desarrollarlas sólo durante el período de su permanencia autorizada."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010, Regulation of the Migration Law)",
+     "article": "Art. 23(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Migrant worker: for this sub-category the definitions and conditions of the International Convention on the Protection of the Rights of All Migrant Workers ... shall be taken into account",
+     "quote_original": "Trabajador migrante: A los fines de esta subcategoría se tendrán en cuenta las definiciones y condiciones establecidas por la CONVENCION INTERNACIONAL SOBRE LA PROTECCION DE TODOS LOS TRABAJADORES MIGRATORIOS Y DE SUS FAMILIARES"
+    }
+   ],
+   "international": "Argentina ratified the ICRMW in 2007 (Ley 26.202). The treaty ranks above statutes and is directly applicable, and Decree 616/2010 art. 23(a) incorporates it expressly. ICRMW arts. 49 and 51 protect a migrant worker's residence authorisation when employment ends before the permit expires.",
+   "implementation": "Usually",
+   "evidence": "I found no documented practice from 2019–2023 of the DNM cancelling residence permits because a worker lost a job. The CMW's 2019 concluding observations (CMW/C/ARG/CO/2) discuss residence applications via RaDEx, informal work and expulsions. They raise no concern about status being tied to employment, but they do note technical barriers to RaDEx. The concluding observations also say the 'migrant worker' definition excludes self-employed non-MERCOSUR nationals, which limits regular status for some workers in the first place. Most labour migrants hold MERCOSUR nationality-based residence, which does not depend on a job. The rating is inferred mainly from the absence of reported breaches and is therefore low confidence.",
+   "evidence_sources": [
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "low",
+   "notes": "The MRD options fit imperfectly. No Argentine rule ends status when a job ends, and there is no job-search period, so the 50-point option does not describe the law. But for non-MERCOSUR holders of the art. 23(a) work-based temporary residence, art. 62(d) ('desnaturalización' of the reasons for the grant) could in theory be invoked, and renewal requires meeting a criterion again. A reviewer might prefer the middle option for that subgroup. I read the texto original of Law 25.871 (norma.htm), not texact.htm, which includes DNU 366/2025 changes. I found no court decision on this point. Web search was failing during research, so I could not find DNM renewal requirements or statistics."
+  },
+  "q113": {
+   "question_id": 113,
+   "answer": "Yes, there is an opportunity to switch to permanent status after certain conditions are",
+   "citation": "National law in Argentina protects this right in the Migration Law (Ley de Migraciones Nº 25.871), art. 22, and in Decree Nº 616/2010, arts. 20(a) and 22(c). Under art. 22 of the Law, a 'permanent resident' is any foreigner who, 'with the purpose of settling definitively in the country', obtains admission in that capacity from the National Migration Directorate (DNM). Decree 616/2010 art. 22(c) lets a foreigner apply for permanent residence on the ground of 'rootedness' ('arraigo'): having held temporary residence for 'two (2) continuous years or more' if a national of a MERCOSUR or associated state, and 'three (3) continuous years or more, in other cases'. The applicant must also meet 'the other conditions that the DNM determines according to the type of temporary residence concerned'. Article 20(a) of the Decree lets foreigners apply to change the category or sub-category in which they were first admitted, when they meet the legal conditions. Temporary migrant workers (Law art. 23(a)) and MERCOSUR nationals who work under the nationality criterion (art. 23(l)) can therefore move to permanent residence from within the country. Permanent residence brings the right to do any paid work, employed or self-employed (art. 51). The route is not open to seasonal workers admitted as 'transitory residents' (art. 24(e)), because only time in temporary residence counts. Applications must be filed within 60 days before the temporary residence expires (Decree art. 12(e)). Permanent residents may later naturalise after two years' residence (Constitution art. 20).",
+   "sources": [
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010, Regulation of the Migration Law)",
+     "article": "Art. 22(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Having rootedness by having held temporary residence for two (2) continuous years or more, if a national of MERCOSUR or Associated States; and three (3) continuous years or more, in other cases.",
+     "quote_original": "Tener arraigo por haber gozado de residencia temporaria por DOS (2) años continuos o más, si fuere nacional de los países del MERCADO COMUN DEL SUR (MERCOSUR) o Estados Asociados; y TRES (3) años continuos o más, en los demás casos."
+    },
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010)",
+     "article": "Art. 20(a)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Foreigners may apply to the enforcement authority for a change of the category or sub-category in which they were originally admitted, when they meet the conditions",
+     "quote_original": "Los extranjeros podrán solicitar a la autoridad de aplicación el cambio de la categoría o subcategoría en que fueron originariamente admitidos, cuando reúnan para ello las condiciones exigidas"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 22",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Any foreigner who, with the purpose of settling definitively in the country, obtains admission in that capacity from the DNM shall be considered a 'permanent resident'",
+     "quote_original": "con el propósito de establecerse definitivamente en el país, obtenga de la Dirección Nacional de Migraciones una admisión en tal carácter"
+    }
+   ],
+   "international": "MERCOSUR Residence Agreement (Leyes 25.902/25.903): temporary residence for two years can be transformed into permanent residence, which Decree 616/2010 art. 22(c) reflects. ICRMW (Ley 26.202) is directly applicable.",
+   "implementation": "Usually",
+   "evidence": "The CMW's 2019 concluding observations (CMW/C/ARG/CO/2, para. 20) record that the State reported numbers of temporary and permanent residence applications handled through the online RaDEx platform. They also raise concern about technical barriers to using RaDEx and the lack of disaggregated data. I could not obtain DNM statistics on temporary-to-permanent conversions for 2019–2023: web search was failing and the DNM statistics pages were unavailable. The rating therefore rests on the CMW's indirect account of a working residence system with access barriers.",
+   "evidence_sources": [
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The provision was read in the official text of Decree 616/2010 on InfoLEG. Practice evidence is thin and indirect, so the implementation rating is closer to low confidence. The option text is copied verbatim from the enum, which is truncated ('...after certain conditions are')."
+  },
+  "q115": {
+   "question_id": 115,
+   "answer": "No",
+   "citation": "No protection of this right in Argentina. The route to permanent residence for temporary migrant workers is open but depends on the type of permit. Decree Nº 616/2010 (Regulation of the Migration Law Nº 25.871), art. 22(c), grants permanent residence for 'arraigo' only to those who have held temporary residence ('residencia temporaria') for two continuous years (MERCOSUR and associated-state nationals) or three continuous years (others). The same provision adds that the applicant must also meet 'the other conditions that the DNM determines according to the type of temporary residence concerned'. The requirements therefore expressly vary by sub-category. Migrant workers admitted as seasonal workers ('trabajadores migrantes estacionales') fall in the 'transitory resident' category of Law 25.871 art. 24(e). Time spent in that status does not count towards permanent residence, so these workers have no route unless they first obtain temporary residence under another criterion. The waiting period also differs by nationality: two years for MERCOSUR and associated-state nationals (nationality criterion, art. 23(l)), three years for holders of the art. 23(a) 'migrant worker' residence. A change of category is possible under Decree art. 20(a), but only 'when they meet the conditions' of the law and DNM rules. So the move from temporary to permanent status is conditional on the type of visa or permit the worker holds.",
+   "sources": [
+    {
+     "instrument": "Decreto Nº 616/2010, Reglamentación de la Ley de Migraciones Nº 25.871 (Decree 616/2010, Regulation of the Migration Law)",
+     "article": "Art. 22(c)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+     "quote": "Likewise, the applicant must comply with the other conditions that the National Migration Directorate determines according to the type of temporary residence concerned.",
+     "quote_original": "Asimismo, deberá dar cumplimiento a las demás condiciones que determine la DIRECCION NACIONAL DE MIGRACIONES según el tipo de residencia temporaria de que se trate."
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 24(e)",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Foreigners entering as 'transitory residents' may be admitted in some of the following sub-categories: ... e) Seasonal migrant workers",
+     "quote_original": "e) Trabajadores migrantes estacionales;"
+    }
+   ],
+   "international": null,
+   "implementation": "Does Not Apply",
+   "evidence": "Not applicable because the protection answer is the lowest option. For context, the CMW's 2019 concluding observations (CMW/C/ARG/CO/2, para. 14) note that the legal definition of 'migrant worker' excludes self-employed workers unless they are MERCOSUR nationals, which further narrows the routes for some temporary workers.",
+   "evidence_sources": [
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    }
+   ],
+   "confidence": "medium",
+   "notes": "This is a borderline call. Every temporary-residence sub-category in Law art. 23 can in principle count towards arraigo, so a reviewer following the Brazil coding might answer Yes. I chose No for three reasons: the Decree expressly lets the DNM set conditions by type of temporary residence; seasonal workers (transitory residents) are excluded; and the qualifying periods differ by nationality (2 years for MERCOSUR nationals, 3 for others). I could not verify DNM dispositions setting type-specific conditions (for example for students) because web search failed."
+  },
+  "q117": {
+   "question_id": 117,
+   "answer": "Yes, same as citizens",
+   "citation": "National law in Argentina protects this right in the Employment Contract Law (Ley de Contrato de Trabajo Nº 20.744, t.o. 1976), arts. 17, 40 and 42, and the Migration Law (Ley de Migraciones Nº 25.871), arts. 6, 16 and 56, together with Constitution arts. 14 bis and 20. The provisions cited were not changed by Ley 27.802 (2026). LCT art. 17 'prohibits any type of discrimination between workers on grounds of ... nationality'. Migrant workers therefore have the same contractual and statutory rights as nationals: wages, severance, compensation for unjustified dismissal. They can enforce them through the same administrative conciliation and labour courts. Law 25.871 art. 6 obliges the State to ensure immigrants equal access 'in the same conditions of protection, shelter and rights' as nationals, in particular to 'justice, work, employment and social security'. The protection extends to irregular migrants. Art. 16 provides that measures against employing irregular migrants 'shall not impair the rights of immigrant workers vis-à-vis their employers in relation to their employment'. Art. 56 states that the law does not exempt the employer from labour-law obligations towards the foreigner 'whatever his migratory status'. It adds that rights acquired through work already performed are not affected. Under LCT arts. 40 and 42, an employment contract barred by a legal prohibition (such as employing an irregular migrant, Law 25.871 arts. 53 and 55) is a contract of 'prohibited object'. The prohibition 'is always addressed to the employer'. Nullity does not affect the worker's right to the wages and severance that follow. Free legal aid in migration matters (art. 86) does not extend to labour claims. In labour claims, migrants use the same free procedural benefits as nationals.",
+   "sources": [
+    {
+     "instrument": "Ley de Contrato de Trabajo Nº 20.744 (t.o. 1976) (Employment Contract Law No. 20.744)",
+     "article": "Art. 17",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+     "quote": "This law prohibits any type of discrimination between workers on grounds of sex, race, nationality, religion, politics, union activity or age.",
+     "quote_original": "Por esta ley se prohibe cualquier tipo de discriminación entre los trabajadores por motivo de sexo, raza, nacionalidad, religiosos, políticos, gremiales o de edad."
+    },
+    {
+     "instrument": "Ley de Contrato de Trabajo Nº 20.744 (t.o. 1976) (Employment Contract Law No. 20.744)",
+     "article": "Arts. 40 and 42",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+     "quote": "The contract with a prohibited object shall not affect the worker's right to receive the remuneration or compensation arising from its termination for that cause",
+     "quote_original": "El contrato de objeto prohibido no afectará el derecho del trabajador a percibir las remuneraciones o indemnizaciones que se deriven de su extinción por tal causa"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 56",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "Application of this law shall not exempt the employer from compliance with the obligations under labour legislation towards the foreigner, whatever his migratory status",
+     "quote_original": "La aplicación de la presente ley no eximirá al empleador o dador de trabajo del cumplimiento de las obligaciones emergentes de la legislación laboral respecto del extranjero, cualquiera sea su condición migratoria"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 16",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "shall not impair the rights of immigrant workers vis-à-vis their employers in relation to their employment",
+     "quote_original": "no menoscabará los derechos de los trabajadores inmigrantes frente a sus empleadores en relación con su empleo"
+    },
+    {
+     "instrument": "Ley de Migraciones Nº 25.871 (Migration Law No. 25.871), texto original",
+     "article": "Art. 6",
+     "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+     "quote": "the State shall ensure equal access to immigrants and their families in the same conditions of protection, shelter and rights as nationals, in particular regarding ... justice, work, employment and social security",
+     "quote_original": "asegurará el acceso igualitario a los inmigrantes y sus familias en las mismas condiciones de protección, amparo y derechos de los que gozan los nacionales"
+    }
+   ],
+   "international": "ICRMW (Ley 26.202; supra-legal, directly applicable) arts. 25 and 54 require equal treatment and remedies for migrant workers. ILO C111 (ratified 1968) and the ICESCR (constitutional rank, art. 75(22)) reinforce equal treatment in employment.",
+   "implementation": "Sometimes; Usually",
+   "evidence": "The legal right is equal, but effective redress is weakened by widespread informality, which hits migrants hardest. The CMW's 2019 concluding observations (paras. 36–38) found that migrant workers, 'in particular those in an irregular situation', continue to face forced labour, abuse and exploitation. They single out Bolivian textile workers employed with no written contract and widespread informal employment among migrant domestic workers. The CMW also flagged police harassment of migrant street vendors and the suspension of public-defender assistance in migration proceedings. The US State Department's 2023 Country Report records 36–45 percent informality, a labour inspectorate well below ILO-recommended staffing, and penalties for wage violations only 'sometimes' applied; it gives no migrant-specific data. Formally employed regular migrants generally use the same conciliation and labour-court channels as nationals. Informal and irregular workers obtain redress much less consistently.",
+   "evidence_sources": [
+    {
+     "title": "Committee on Migrant Workers, Concluding observations on the second periodic report of Argentina (CMW/C/ARG/CO/2)",
+     "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+     "year": 2019
+    },
+    {
+     "title": "U.S. Department of State, 2023 Country Reports on Human Rights Practices: Argentina",
+     "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+     "year": 2023
+    }
+   ],
+   "confidence": "medium",
+   "notes": "The LCT text was read on InfoLEG texact.htm. That text includes Ley 27.802 (2026) changes, but arts. 17, 40 and 42 carry no amendment note, so they are unchanged from the version in force in 2023. I relied on statutes, not court decisions. Practice evidence is general (CMW 2019, State Department 2023), not a systematic study of migrants' labour-court outcomes."
+  }
+ },
  "meta": {
-  "turns": 1,
-  "calls": 0,
-  "searches": 0,
-  "reads": 0,
+  "turns": 27,
+  "calls": 25,
+  "searches": 10,
+  "reads": 15,
   "rejected": 0,
-  "error": "Claude Code returned an error result: API Error: No response from API (waited 3m, then 10m on the retry). If a proxy or gateway on your network holds responses until they complete, raise API_TIMEOUT_MS or CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS to wait longer.",
+  "error": null,
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 1049,
-  "out_tokens": 0,
+  "seconds": 254,
+  "out_tokens": 17892,
   "tokens": {
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0
+   "input": 1238,
+   "output": 17892,
+   "cache_read": 790923,
+   "cache_write": 53069
   },
-  "cost_usd": 0
+  "cost_usd": 0.9324
  },
- "opened": [],
- "searches": []
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 16 | ARTICULO 22 | ARTICULO 23 | ARTICULO 62 | ARTICULO 56 | ARTICULO 51 | ARTICULO 6"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "deberá transcurrir un plazo de dos (2) años | ARTICULO 63 | l) Nacionalidad | ARTICULO 28"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 22 | ARTICULO 23 | ARTICULO 62 | ARTICULO 51 | contrato de trabajo"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "mediara autorización expresa de | ARTICULO 35"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "TRES (3) años continuo | cambio de categoría | cambiar de categoría"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "Tener arraigo por haber gozado"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm",
+   "find": "Art. 17 | Art. 40 | Art. 42 | Art. 81"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "labour | employment | informal | residence | permanent"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "labour | employment | informal | permanent residence | work"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "labour | employment | informal | exploitation | work permit"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "continue to be subjected | justice | complaint | remedies | equality of treatment"
+  },
+  {
+   "url": "https://documents.un.org/doc/undoc/gen/g20/026/60/pdf/g2002660.pdf",
+   "find": "those in an irregular situation, continue | Migrant domestic workers | permanent residence"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/interior/migraciones/estadisticas",
+   "find": "radicaciones | permanentes | temporarias"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/servicio/obtener-la-residencia-permanente-en-argentina",
+   "find": "temporaria | requisitos | arraigo"
+  },
+  {
+   "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/argentina/",
+   "find": "migrant | informal | foreign workers"
+  }
+ ],
+ "searches": [
+  "Comité de Trabajadores Migratorios observaciones finales Argentina 2019 CMW/C/ARG/CO/2",
+  "Migraciones residencia temporaria \"trabajador migrante\" requisitos contrato de trabajo prórroga residencia permanente arraigo",
+  "CMW concluding observations Argentina 2019 migrant workers labour exploitation",
+  "Argentina Migraciones trabajador migrante residencia temporaria requisitos",
+  "radicación temporaria trabajador migrante Argentina requisitos DNM",
+  "migrantes Argentina informalidad laboral OIT informe 2022",
+  "radicaciones permanentes otorgadas 2022 Dirección Nacional de Migraciones estadísticas",
+  "\"residencia permanente\" \"residencia temporaria\" migraciones argentina.gob.ar trámite extranjeros residencia temporaria vencida cambio a permanente",
+  "demoras trámites radicación RaDEx migrantes Argentina 2022 informe",
+  "Argentina temporary residence to permanent residence migrants DNM residencias permanentes resueltas 2023"
+ ]
 }

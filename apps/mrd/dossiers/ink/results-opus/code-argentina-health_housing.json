@@ -2,25 +2,94 @@
  "name": "code-argentina-health_housing",
  "output": null,
  "meta": {
-  "turns": 1,
-  "calls": 0,
-  "searches": 0,
-  "reads": 0,
+  "turns": 23,
+  "calls": 22,
+  "searches": 7,
+  "reads": 15,
   "rejected": 0,
-  "error": "Claude Code returned an error result: Failed to authenticate: OAuth session expired and could not be refreshed",
+  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 9pm (America/Los_Angeles)",
   "model": "claude-opus-5-5",
   "effort": "high",
   "mode": "scratch",
-  "seconds": 1,
-  "out_tokens": 0,
+  "seconds": 183,
+  "out_tokens": 5201,
   "tokens": {
-   "input": 0,
-   "output": 0,
-   "cache_read": 0,
-   "cache_write": 0
+   "input": 1228,
+   "output": 5201,
+   "cache_read": 455769,
+   "cache_write": 37240
   },
-  "cost_usd": 0
+  "cost_usd": 0.4929
  },
- "opened": [],
- "searches": []
+ "opened": [
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "ARTICULO 5º | ARTICULO 6º | ARTICULO 8º | ARTICULO 12"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/165000-169999/167004/norma.htm",
+   "find": "ARTICULO 6º | ARTICULO 8º"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/norma.htm",
+   "find": "acceso igualitario | No podrá negársele | derecho a la migración es esencial"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+   "find": "vivienda digna | Artículo 20"
+  },
+  {
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/buscarNormas.do?tipoNorma=1&numero=26202",
+   "find": null
+  },
+  {
+   "url": "https://www.ohchr.org/es/instruments-mechanisms/instruments/international-convention-protection-rights-all-migrant-workers",
+   "find": "Artículo 43 | vivienda"
+  },
+  {
+   "url": "https://docs.un.org/en/CMW/C/ARG/CO/2",
+   "find": "health | housing | Jujuy | social"
+  },
+  {
+   "url": "https://tbinternet.ohchr.org/_layouts/15/treatybodyexternal/Download.aspx?symbolno=CMW/C/ARG/CO/2&Lang=En",
+   "find": "health | housing | Jujuy | residence requirement"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "health | housing | Jujuy | social assistance"
+  },
+  {
+   "url": "https://documents.un.org/api/symbol/access?s=CMW/C/ARG/CO/2&l=en&t=pdf",
+   "find": "medical | years of residence | non-contributory | Universal Child | dwelling | discriminat"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/habitat/casapropia/construir",
+   "find": "residencia permanente | extranjer | DNI | requisitos"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/habitat/procrear",
+   "find": "residencia permanente | extranjer | DNI | requisitos"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=Procrear+requisitos+extranjeros+residencia+permanente",
+   "find": null
+  },
+  {
+   "url": "https://www.pagina12.com.ar/541590-casa-propia-que-es-y-cuales-son-los-requisitos-para-acceder-/",
+   "find": "residencia permanente | DNI"
+  },
+  {
+   "url": "https://html.duckduckgo.com/html/?q=migrantes+atención+salud+hospitales+cobro+extranjeros+Argentina+2023+ley+25.871+artículo+8",
+   "find": null
+  }
+ ],
+ "searches": [
+  "Ley 26.202 Convención trabajadores migratorios infoleg texto artículo 43 vivienda \"planes sociales de vivienda\"",
+  "Ley 26.202 Convención Internacional Protección Derechos Todos los Trabajadores Migratorios infoleg",
+  "migrantes acceso vivienda social Argentina requisito DNI residencia permanente Procrear CELS informe",
+  "Ley 26202 trabajadores migratorios Argentina",
+  "CMW/C/ARG/CO/2 concluding observations Argentina migrant workers health",
+  "migrantes vivienda Argentina acceso programas habitacionales DNI discriminación",
+  "Procrear requisitos extranjeros residencia permanente"
+ ]
 }

@@ -34,26 +34,27 @@ prices (research + checks).
 
 
 
-<!-- progress -->
-## Progress at 7:19PM
 
-Plan usage: 92% used · 3h 19m of 5h · resets Dec 15 at 9pm (America/Los_Angeles)
+<!-- progress -->
+## Progress at 7:24PM
+
+Plan usage: 100% used · 3h 24m of 5h · resets Dec 15 at 9pm (America/Los_Angeles)
 
 ```
-chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 8 · redo 5
-chile     dossier   claude research 18/18 · quotes 18 · readerA 18 · readerB 10 · redo 2
+chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 8 · redo 6
+chile     dossier   claude research 18/18 · quotes 18 · readerA 18 · readerB 16 · redo 2
 chile     update    ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 chile     update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 chile     backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 chile     backcheck claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina dossier   ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
-argentina dossier   claude research 14/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
+argentina dossier   claude research 15/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina update    ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina backcheck claude research 17/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 ```
-Checks run so far: 547 sessions, $80.68 at API prices.
+Checks run so far: 547 sessions, $95.1 at API prices.
 <!-- /progress -->
 
 ## The six versions
