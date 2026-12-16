@@ -37,7 +37,7 @@ if (cmd === 'chapters') {
 } else if (cmd === 'list') {
   for (const j of store.jobs.list(opt('chapter') ? { chapter: opt('chapter') } : {})) show(jobs.view(j))
 } else if (cmd === 'approve' || cmd === 'refuse') {
-  show(jobs.decide(rest[0], cmd === 'approve', 'bart (command line)'))
+  show(jobs.decide(rest[0], cmd === 'approve', 'bart (command line)', { startNow: false }))
   console.log('the server starts it within ten seconds')
 } else if (cmd === 'cancel') {
   // only a waiting or queued one can be cancelled from here; a running one belongs to the server (cancel it in the app)

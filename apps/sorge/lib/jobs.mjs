@@ -12,7 +12,7 @@
 //   - no single collecting run spends more than $200 (more only when he approved more): it stops there;
 //   - what the collector found and did not bring in is collected next by itself, until the source as a whole passes
 //     500 (or the number he approved); then the rest waits for him.
-// A collector that goes silent for 20 minutes is stopped and started again, at most twice (Dec 14: two hung for a day).
+// A collector that goes silent for 20 minutes is stopped and started again, at most twice.
 import { query } from '@anthropic-ai/claude-agent-sdk'
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
@@ -91,7 +91,8 @@ async function askBart(j, opts) {
 // for check/approval: the text a waiting request sends, built and stopped before it leaves (dry: 'local' or 'remote')
 export const previewText = (id, dry) => askBart(store.jobs.get(id), { dry })
 
-export function decide(id, yes, by) {
+// startNow false: from the command line, where the collecting would die with the command; the server picks it up
+export function decide(id, yes, by, { startNow = true } = {}) {
   const j = store.jobs.get(id)
   if (!j) throw new Error('no such collection')
   const t = new Date().toISOString()
@@ -100,7 +101,7 @@ export function decide(id, yes, by) {
     : store.jobs.move(id, ['waiting'], { state: 'cancelled', approval: 'no', decided_by: by, decided_at: t, finished: t })
   if (!ok) throw new Error(`that request is no longer waiting (it is ${j.state})`)
   log(id, yes ? 'approved' : 'refused', 'by', by)
-  if (yes) kick()
+  if (yes && startNow) kick()
   return view(store.jobs.get(id))
 }
 
@@ -319,6 +320,10 @@ export function resume() {
     addPhase(j.id, path.join(JOBS, j.id), true).catch(e => fail(j.id, String(e.message || e))).finally(() => { running.delete(j.id); kick() })
   }
   kick()
-  // requests queued from the command line (jobs-cli.mjs) are picked up here
-  setInterval(kick, 10000).unref()
+  // requests queued from the command line (jobs-cli.mjs) are picked up here, and a collecting nobody runs any more is
+  // started again: only this server runs them
+  setInterval(() => {
+    for (const j of store.jobs.list({ states: ['collecting'] })) if (!running.has(j.id)) { log(j.id, 'was running nowhere, starts again'); store.jobs.update(j.id, { state: 'queued' }) }
+    kick()
+  }, 10000).unref()
 }

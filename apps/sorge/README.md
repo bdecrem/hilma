@@ -101,8 +101,9 @@ Decided by Bart (by voice, Dec 11; the terminal conversation before it):
   $200 (`maxBudgetUsd`) unless he approved more. What the collector found beyond its run is collected next by itself,
   until the source passes 500 in all (or what he approved); then it waits for him. A run that added nothing is not
   followed by another. Signed in as Bart, the Library shows "Collect" / "Don't collect" beside a waiting request.
-- **A collector that hangs**: silent for 20 minutes, it is stopped and started again in the same folder, at most twice
-  (two approved on 2026-12-14 hung for a day until a restart).
+- **A collector that hangs**: silent for 20 minutes, it is stopped and started again in the same folder, at most twice.
+  Only the server runs collections; one marked as collecting that the server is not running is started again within ten
+  seconds (two approved from the command line on 2026-12-14 ran inside that command, died with it and stood still for a day).
 - **The iMessage route.** Out: `lib/notify.mjs` posts to `https://ola.cx/api/hannelore/imsg` with
   `SORGE_BRIDGE_SECRET` (on Vercel `HANNELORE_BRIDGE_SECRET`, the same value); that route sends through the same
   bridge as Venture's texts, to Bart's phone, every text starting "Hannelore:" (the webhook drops those echoes). In:
