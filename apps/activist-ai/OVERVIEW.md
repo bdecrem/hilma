@@ -165,7 +165,7 @@ never holds user data. The install list, and the check that says which of it is 
   builder over 10 GB, builders' and app drives' leftovers on a written allowlist); `node ops/ola.mjs clean [--dry]` runs it by hand. README, "Deploying staging".
 - **Backups:** `ops/backup.mjs` (OLA-86): nightly at 3:30 every project, the platform database and
   the gateway's records, encrypted with age, onto the backup drive plugged in (the SanDisk; a second
-  drive swapped weekly from Bart's home); 14 days plus 8 weekly copies kept; a restore test on
+  drive swapped weekly from Bart's home); 3 nightly, 2 weekly and 1 monthly copy kept; a restore test on
   Sundays that decrypts, checks every checksum and loads one project into a new workspace.
   README, "Encrypted backups".
 - **The alarm:** `ops/watch.mjs` every 2 minutes (`cx.ola.watch`) texts Bart when the disk, memory,

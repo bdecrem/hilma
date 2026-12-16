@@ -91,7 +91,7 @@ run_checks() {
   # 5. the nightly backups on the Studio's drive: each folder has a copy from the last two days
   #    (2026-12-15: two of them had waited two weeks for a click on the Studio's screen, unnoticed)
   local FRESH b
-  FRESH=$(ssh -o ConnectTimeout=10 -o BatchMode=yes ola@100.100.60.59 'cd /Volumes/OlaBackup1 && for b in ola-backups casbs-agents-backups project-backups/gami project-backups/hannelore project-backups/fda-study project-backups/mrd; do [ -n "$(find $b -name "*.tar.age" -mtime -2 2>/dev/null | head -1)" ] && echo "$b"; done' 2>/dev/null)
+  FRESH=$(ssh -o ConnectTimeout=10 -o BatchMode=yes ola@100.100.60.59 'for b in ola-backups casbs-agents-backups project-backups/gami project-backups/hannelore project-backups/fda-study project-backups/mrd; do [ -n "$(find /Volumes/*/$b -name "*.tar.age" -mtime -2 2>/dev/null | head -1)" ] && echo "$b"; done' 2>/dev/null)
   for b in ola-backups casbs-agents-backups project-backups/gami project-backups/hannelore project-backups/fda-study project-backups/mrd; do
     if echo "$FRESH" | grep -qx "$b"; then note pass "backup $b" "copied in the last two days"
     else note fail "backup $b" "no copy in the last two days"; fi

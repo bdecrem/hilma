@@ -18,14 +18,14 @@
 #   age -d -i ~/.ola/backup/key <file> | tar -xf - -C <empty folder>
 # then move each _databases/<path>.db.backup to <path>.db.
 # Left out: caches, Python environments, a browser profile with sign-ins, old local copies.
-# Kept: the last 7 days, and Sunday's copies for 5 weeks.
+# Goes onto every backup drive plugged into the Studio (a drive that `backup.mjs init-drive` has marked).
+# Kept on each: 3 nightly copies, 2 weekly, 1 monthly (apps/activist-ai/ops/keep.mjs).
 set -euo pipefail
 export PATH=/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 MINI=(ssh -o BatchMode=yes -o ConnectTimeout=20 -o ServerAliveInterval=30 -o HostKeyAlias=171.66.240.175 admin@100.95.51.98)
 STUDIO=(ssh -o BatchMode=yes -o ConnectTimeout=20 -o ServerAliveInterval=30 ola@100.100.60.59)
-DRIVE=/Volumes/OlaBackup1
-DEST="$DRIVE/project-backups"
+KEEP="$ROOT/apps/activist-ai/ops/keep.mjs"
 MIRROR="$HOME/.backups/mrd-mirror"
 STAMP="$(date -u +%Y-%m-%dT%H%M%SZ)"
 ALL="gami hannelore fda-study mrd settings-studio settings-mini settings-imac"
@@ -69,12 +69,14 @@ pack_settings_imac() {
 }
 
 store() { # name, the command that packs it
-  local name="$1" out="$DEST/$1/$1-$STAMP.tar.age"; shift
-  "${STUDIO[@]}" "mount | grep -q ' on $DRIVE ' && mkdir -p '$DEST/$name'" || { echo "the backup drive is not plugged into the Studio"; return 1; }
+  local name="$1" first="${DRIVES%% *}" dirs="" d; shift
+  local out="$first/project-backups/$name/$name-$STAMP.tar.age"
+  for d in $DRIVES; do dirs="$dirs $d/project-backups/$name"; done
+  "${STUDIO[@]}" "mkdir -p $dirs" || return 1
   "$@" | "${STUDIO[@]}" "/opt/homebrew/bin/age -r \"\$(cat ~/.ola/backup/key.pub)\" -o '$out.part'" || return 1
-  "${STUDIO[@]}" "bash -s -- '$name' '$out'" <<'REMOTE' || return 1
+  "${STUDIO[@]}" "bash -s -- '$name' '$out' $dirs" <<'REMOTE' || return 1
 set -euo pipefail
-name="$1" out="$2"
+name="$1" out="$2"; shift 2
 list="$(mktemp)"; trap 'rm -f "$list"' EXIT
 /opt/homebrew/bin/age -d -i ~/.ola/backup/key "$out.part" | tar -tf - > "$list"
 case "$name" in
@@ -94,15 +96,20 @@ else
 fi
 [ "$have" -ge "$want" ] && [ "$have" -gt 0 ] || { echo "$name: the copy holds $have of $want databases, tables or settings files: not kept"; exit 1; }
 mv "$out.part" "$out"
-# the last 7 days, and Sundays for 5 weeks
-find "$(dirname "$out")" -name "$name-*.part" -mtime +1 -delete
-find "$(dirname "$out")" -name "$name-*.tar.age" -mtime +35 -delete
-find "$(dirname "$out")" -name "$name-*.tar.age" -mtime +7 | while IFS= read -r f; do
-  [ "$(stat -f %Sm -t %u "$f")" = 7 ] || rm -f "$f"
+for dir in "$@"; do # the other drives take the same file, compared byte for byte
+  [ "$dir" != "$(dirname "$out")" ] || continue
+  cp "$out" "$dir/$(basename "$out").part"
+  cmp "$out" "$dir/$(basename "$out").part"
+  mv "$dir/$(basename "$out").part" "$dir/$(basename "$out")"
 done
 echo "$name: $(du -h "$out" | cut -f1 | tr -d ' '), $(wc -l < "$list" | tr -d ' ') files, $have databases, tables or settings files, read back"
 REMOTE
+  # only now the old copies go
+  "${STUDIO[@]}" "t=\$(mktemp -d) && cat > \$t/keep.mjs && /opt/homebrew/bin/node \$t/keep.mjs '$name' $dirs; r=\$?; rm -rf \$t; exit \$r" < "$KEEP"
 }
+
+DRIVES="$("${STUDIO[@]}" 'for m in /Volumes/*/ola-backups/drive.json; do [ -f "$m" ] && dirname "$(dirname "$m")"; done; true' | grep -E '^/Volumes/[A-Za-z0-9_-]+$' | tr '\n' ' ' | sed 's/ $//')" || true
+[ -n "$DRIVES" ] || { echo "$STAMP FAILED: no backup drive is plugged into the Studio, or the Studio does not answer"; exit 1; }
 
 [ $# -gt 0 ] || set -- $ALL
 failed=""
@@ -120,7 +127,7 @@ for p in "$@"; do
 done
 # the drive explains itself: the instructions and the script that opens the copies (no secrets in either)
 for f in docs/recovery.md scripts/backup/open-copies.sh; do
-  "${STUDIO[@]}" "cat > '$DRIVE/$(basename "$f")'" < "$ROOT/$f" || failed="$failed $(basename "$f")"
+  for d in $DRIVES; do "${STUDIO[@]}" "cat > '$d/$(basename "$f")'" < "$ROOT/$f" || failed="$failed $(basename "$f")"; done
 done
 echo "$STAMP $([ -z "$failed" ] && echo "all copied: $*" || echo "FAILED:$failed")"
 [ -z "$failed" ]

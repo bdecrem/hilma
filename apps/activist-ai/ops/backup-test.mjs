@@ -8,6 +8,7 @@ import { tmpdir } from 'node:os'
 import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { after, test } from 'node:test'
+import { toPrune } from './keep.mjs'
 
 const T = mkdtempSync(path.join(tmpdir(), 'ola-backup-test-'))
 const D1 = path.join(T, 'sandisk')
@@ -130,19 +131,19 @@ test('a project whose snapshot failed fails the run, after the others are writte
   assert.ok(existsSync(path.join(D1, 'ola-backups', 'ola-2026-11-22T113000Z.tar.age')))
 })
 
-test('kept: every copy of 14 days, the newest of each week for 8 weeks, never the newest', () => {
-  const now = Date.parse('2026-11-20T12:00:00Z')
-  const archives = []
-  for (let d = 0; d < 80; d++) {
-    const at = now - d * 86_400_000
-    archives.unshift({ name: B.archiveName(new Date(at)), at })
+test('kept: 3 nights, 2 weeks, 1 month, at most six, and never the newest deleted', () => {
+  let kept = []
+  for (let d = 0; d < 120; d++) {
+    const at = Date.parse('2026-12-15T10:15:00Z') + d * 86_400_000
+    kept.push({ name: new Date(at).toISOString().slice(0, 10), at })
+    const gone = new Set(toPrune(kept).map((c) => c.name))
+    kept = kept.filter((c) => !gone.has(c.name))
+    assert.ok(kept.length <= 6, `${kept.length} kept`)
+    const names = kept.map((c) => c.name)
+    if (d === 1) assert.deepEqual(names, ['2026-12-15', '2026-12-16'])
+    if (d === 47) assert.deepEqual(names, ['2026-12-31', '2027-01-17', '2027-01-24', '2027-01-29', '2027-01-30', '2027-01-31'])
   }
-  const pruned = new Set(B.toPrune(archives, now).map((a) => a.name))
-  const kept = archives.filter((a) => !pruned.has(a.name))
-  assert.ok(kept.filter((a) => now - a.at <= 14 * 86_400_000).length === 15)
-  assert.ok(kept.every((a) => now - a.at <= 8 * 7 * 86_400_000), 'nothing older than 8 weeks')
-  assert.ok(kept.length >= 15 + 5 && kept.length <= 15 + 7, `${kept.length} kept`)
-  assert.deepEqual(B.toPrune([{ name: 'x', at: now - 400 * 86_400_000 }], now), [], 'a lone old copy stays')
+  assert.deepEqual(toPrune([{ name: 'x', at: 0 }]), [], 'a lone old copy stays')
 })
 
 test('the weekly restore test reads the newest and the oldest copy and restores one project', async () => {

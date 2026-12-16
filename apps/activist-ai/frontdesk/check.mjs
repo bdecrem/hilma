@@ -1357,7 +1357,7 @@ await check('alice uploads, lists, downloads (same bytes) and deletes through th
   const row = A.page.locator('tr', { hasText: made.name })
   await row.getByRole('button', { name: /Delete/ }).click()
   const lede = await A.page.locator('dialog.confirm .sheet-lede').innerText()
-  assert(lede.includes('14 days'), `the confirmation says: ${lede}`)
+  assert(lede.includes('6 weeks'), `the confirmation says: ${lede}`)
   await A.page.locator('dialog.confirm').getByRole('button', { name: /^Delete/ }).click()
   await until(async () => !(await api('/api/files', { cookie: a.cookie, ws: FA })).json.files.some((f) => f.path === made.name), 15_000, 'the delete')
   return `confirmation: "${lede.slice(0, 70)}…"`

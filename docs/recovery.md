@@ -23,6 +23,7 @@ backup drive". Type the key from the paper yourself (step 2); do not paste it in
 | `project-backups/settings-studio`, `settings-mini`, `settings-imac` | the passwords and keys the sites run on |
 
 Copies are made every night: your projects at 2:15, Ola at 3:30, CASBS at 4:10.
+Kept on each drive: the last 3 nights, one from each of the 2 weeks before, and the last one of the month before.
 
 **Not on the drive:** the code (GitHub has it), the AI models (downloaded again, 73 GB or more), and the Claude
 sign-in (you sign in again).

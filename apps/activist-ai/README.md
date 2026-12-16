@@ -584,7 +584,7 @@ from `ola-get` (which opens each part of the path with `O_NOFOLLOW`, so a link t
 say to `/proc/1/environ`, is refused), deletes from `ola-rm`, the list from `ola-files`. Each is
 in the audit log. The delete confirmation's text is a setting (`OLA_FD_DELETE_NOTICE`); the
 default says the product decision: the file leaves the workspace at once and stays in encrypted
-backups for up to 14 days.
+backups for up to 6 weeks.
 
 **Serving.** One origin: the built page and the API. Every response: HSTS, `nosniff`,
 `Referrer-Policy: no-referrer`, `X-Frame-Options: DENY`, COOP and CORP same-origin, a
@@ -3676,8 +3676,8 @@ streams the folder through `tar | age -r <public key>` into one file. The plaint
 backup drive attached (a mounted volume with `ola-backups/drive.json`, or a folder listed in
 `OLA_BACKUP_DESTS` in `~/.ola/backup.env`), is read back and its sha256 compared, and gets a
 sidecar `.json` (time, sha256, size, counts; no project names). Named
-`ola-<UTC date>T<hhmmss>Z.tar.age`. **Kept per drive:** every copy of the last 14 days and the newest of
-each week for 8 weeks; the newest is never removed. Not copied: model weights (downloaded again),
+`ola-<UTC date>T<hhmmss>Z.tar.age`. **Kept per drive:** the last 3 nightly copies, the last of each of
+the 2 weeks before, and the last of the month before (`ops/keep.mjs`); the newest is never removed. Not copied: model weights (downloaded again),
 the env files with service keys (the ops vault has them), releases. A run with no drive, a project
 whose snapshot failed, or a drive that did not take the copy fails the run; the status goes to
 `~/Library/Logs/ola/backup.json`, which the alarm reads (a failure or a run older than 36 hours is a

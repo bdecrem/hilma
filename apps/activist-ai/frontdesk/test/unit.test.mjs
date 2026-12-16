@@ -80,7 +80,7 @@ test('config refuses a non-loopback bind and a plain-http public origin', () => 
   assert.throws(() => config({ OLA_FD_ORIGIN: 'http://app.ola.cx' }))
   assert.throws(() => config({ OLA_FD_ORIGIN: 'https://app.ola.cx/path' }))
   assert.equal(config({ OLA_FD_ORIGIN: 'https://app.ola.cx' }).origin, 'https://app.ola.cx')
-  assert.ok(config({}).deleteNotice.includes('14 days'))
+  assert.ok(config({}).deleteNotice.includes('6 weeks'))
 })
 
 test('the session cookie: __Host-, Secure, SameSite=Strict on https; a cookie Safari keeps only on http://localhost', async () => {

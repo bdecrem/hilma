@@ -225,9 +225,9 @@ export function archBody({ wordmark }) {
     <p>${live()}<b>In transit.</b> Connections to app.ola.cx use TLS, terminated on the Ola machine. The relay that carries traffic in from the internet forwards it without decrypting it.</p>
     <p>${live('Today')}<b>At rest.</b> The staging machine holds only test data. Its disk is not encrypted.</p>
     <p>${plan('Planned, December')}Full-disk encryption on the production machine before any real data, with projects run under a dedicated system account. Staging never holds real data.</p>
-    <p>${live()}<b>Backups.</b> Every night, every project, the platform database and the gateway’s usage records are copied, encrypted with age, and stored on the staging machine. Copies are kept for 14 days, and one a week for 8 weeks. Once a week a restore test decrypts copies, checks every file against its checksum, and loads one project into a new VM.</p>
+    <p>${live()}<b>Backups.</b> Every night, every project, the platform database and the gateway’s usage records are copied, encrypted with age, and stored on the staging machine. Three nightly copies are kept, two weekly ones and one monthly. Once a week a restore test decrypts copies, checks every file against its checksum, and loads one project into a new VM.</p>
     <p>${plan()}On the production machine: a backup drive that stays attached, and a second drive kept off site and swapped weekly, so one copy is always outside the building. There is no off-site copy yet.</p>
-    <p>${live()}<b>Deletion.</b> Deleting a file removes it from the project immediately. Deleting a project removes its disk and its database. A deleted file can remain in the encrypted backups for up to 8 weeks.</p>
+    <p>${live()}<b>Deletion.</b> Deleting a file removes it from the project immediately. Deleting a project removes its disk and its database. A deleted file can remain in the encrypted backups for up to 6 weeks.</p>
 
     <h2><span class="n">11</span>Changes and checks</h2>
     <p>${live()}Every change to Ola’s code is checked automatically, and the result is recorded with the change.</p>

@@ -149,10 +149,10 @@ export function config(env = process.env) {
     // Passwords (auth.mjs, passwords.mjs): the shortest allowed.
     passwordMin: minLength(env),
     // Shown in the delete confirmation. The product decision: a deleted file leaves the workspace
-    // at once and stays in encrypted backups for up to 14 days.
+    // at once and stays in encrypted backups for up to 6 weeks (ops/keep.mjs).
     deleteNotice:
       env.OLA_FD_DELETE_NOTICE ??
-      'It leaves Ola’s computer at once, and Ola can no longer read it. A copy stays in the machine’s encrypted backups for up to 14 days, then it is gone from those too. Your own copy, if you have one, is not touched.',
+      'It leaves Ola’s computer at once, and Ola can no longer read it. A copy stays in the machine’s encrypted backups for up to 6 weeks, then it is gone from those too. Your own copy, if you have one, is not touched.',
   }
 }
 

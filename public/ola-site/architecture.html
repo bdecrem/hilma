@@ -258,9 +258,9 @@ a:hover{color:var(--link);text-decoration-color:var(--link)}
     <p><span class="tag live">Live</span><b>In transit.</b> Connections to app.ola.cx use TLS, terminated on the Ola machine. The relay that carries traffic in from the internet forwards it without decrypting it.</p>
     <p><span class="tag live">Today</span><b>At rest.</b> The staging machine holds only test data. Its disk is not encrypted.</p>
     <p><span class="tag plan">Planned, December</span>Full-disk encryption on the production machine before any real data, with projects run under a dedicated system account. Staging never holds real data.</p>
-    <p><span class="tag live">Live</span><b>Backups.</b> Every night, every project, the platform database and the gateway’s usage records are copied, encrypted with age, and stored on the staging machine. Copies are kept for 14 days, and one a week for 8 weeks. Once a week a restore test decrypts copies, checks every file against its checksum, and loads one project into a new VM.</p>
+    <p><span class="tag live">Live</span><b>Backups.</b> Every night, every project, the platform database and the gateway’s usage records are copied, encrypted with age, and stored on the staging machine. Three nightly copies are kept, two weekly ones and one monthly. Once a week a restore test decrypts copies, checks every file against its checksum, and loads one project into a new VM.</p>
     <p><span class="tag plan">Planned</span>On the production machine: a backup drive that stays attached, and a second drive kept off site and swapped weekly, so one copy is always outside the building. There is no off-site copy yet.</p>
-    <p><span class="tag live">Live</span><b>Deletion.</b> Deleting a file removes it from the project immediately. Deleting a project removes its disk and its database. A deleted file can remain in the encrypted backups for up to 8 weeks.</p>
+    <p><span class="tag live">Live</span><b>Deletion.</b> Deleting a file removes it from the project immediately. Deleting a project removes its disk and its database. A deleted file can remain in the encrypted backups for up to 6 weeks.</p>
 
     <h2><span class="n">11</span>Changes and checks</h2>
     <p><span class="tag live">Live</span>Every change to Ola’s code is checked automatically, and the result is recorded with the change.</p>

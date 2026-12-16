@@ -42,7 +42,7 @@
 // desk's folder (its key, the sites), and the gateway's usage records. Not copied: model weights
 // (downloaded again), the env files with the service keys (they are in the ops vault), releases.
 //
-// Kept on each drive: every copy of the last 14 days, and the newest copy of each week for 8 weeks.
+// Kept on each drive: 3 nightly copies, 2 weekly, 1 monthly (keep.mjs).
 //
 // Files: ~/.ola/backup/{key,key.pub,drives.json}; ~/.ola/backup.env (optional: OLA_BACKUP_DESTS, a
 // colon-separated list of folders that are backup drives too, each one initialized like a drive;
@@ -55,6 +55,7 @@ import { homedir, hostname } from 'node:os'
 import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { toPrune } from './keep.mjs'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
 const H = homedir()
@@ -75,8 +76,6 @@ const BIN = process.env.OLA_AGE_BIN_DIR || '/opt/homebrew/bin'
 const AGE = path.join(BIN, 'age')
 const KEYGEN = path.join(BIN, 'age-keygen')
 const TAR = '/usr/bin/tar'
-export const KEEP_DAYS = 14
-export const KEEP_WEEKS = 8
 export const SWAP_DAYS = 8 // a drive not written for longer than this: the weekly swap is due
 const DIR = 'ola-backups'
 const NAME_RE = /^[a-z0-9][a-z0-9-]{0,30}$/
@@ -229,24 +228,6 @@ export function archivesOn(drive) {
     .map((f) => ({ name: f, file: path.join(drive.dir, f), at: archiveTime(f), meta: readJson(path.join(drive.dir, f.replace(/\.tar\.age$/, '.json'))) }))
     .sort((a, b) => a.at - b.at)
 }
-/** Which copies to keep: everything from the last KEEP_DAYS days, and the newest of each ISO week for KEEP_WEEKS weeks. */
-export function toPrune(archives, now = Date.now()) {
-  const keep = new Set()
-  const byWeek = new Map()
-  for (const a of archives) {
-    const age = (now - a.at) / 86_400_000
-    if (age <= KEEP_DAYS) keep.add(a.name)
-    if (age <= KEEP_WEEKS * 7) {
-      const wk = Math.floor((a.at / 86_400_000 + 3) / 7) // weeks since a Monday, UTC
-      const cur = byWeek.get(wk)
-      if (!cur || a.at > cur.at) byWeek.set(wk, a)
-    }
-  }
-  for (const a of byWeek.values()) keep.add(a.name)
-  if (archives.length) keep.add(archives.at(-1).name) // never prune the newest
-  return archives.filter((a) => !keep.has(a.name))
-}
-
 // ---------------------------------------------------------------- making one copy
 async function defaultSnapshotAll(dir, say) {
   const ws = await import(pathToFileURL(path.join(HERE, '../workspace/ws.mjs')).href)
@@ -348,7 +329,7 @@ export async function backup({ now = new Date(), say = console.log, snapshotAll 
       if ((await sha256File(`${dest}.part`)) !== sha) refuse(`the copy on "${d.name}" does not read back the same`)
       renameSync(`${dest}.part`, dest)
       writeJson(dest.replace(/\.tar\.age$/, '.json'), meta)
-      const pruned = toPrune(archivesOn(d), now.getTime())
+      const pruned = toPrune(archivesOn(d))
       for (const a of pruned) {
         rmSync(a.file, { force: true })
         rmSync(a.file.replace(/\.tar\.age$/, '.json'), { force: true })
