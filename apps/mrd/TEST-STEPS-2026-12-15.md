@@ -23,14 +23,15 @@ prices (research + checks).
 
 
 
-<!-- progress -->
-## Progress at 4:05PM
 
-Plan usage: 9% used · 5m of 5h · resets Dec 15 at 9pm (America/Los_Angeles)
+<!-- progress -->
+## Progress at 4:38PM
+
+Plan usage: 9% used · 38m of 5h · resets Dec 15 at 9pm (America/Los_Angeles)
 
 ```
-chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 3 · redo 1
-chile     dossier   claude research 18/18 · quotes 18 · readerA 18 · readerB 3 · redo 1
+chile     dossier   ink    research 18/18 · quotes 18 · readerA 18 · readerB 4 · redo 2
+chile     dossier   claude research 18/18 · quotes 18 · readerA 18 · readerB 5 · redo 1
 chile     update    ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 chile     update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 chile     backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
@@ -42,7 +43,7 @@ argentina update    claude research 18/18 · quotes 0 · readerA 0 · readerB 0 
 argentina backcheck ink    research 18/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 argentina backcheck claude research 17/18 · quotes 0 · readerA 0 · readerB 0 · redo 0
 ```
-Checks run so far: 90 sessions, $62.04 at API prices.
+Checks run so far: 90 sessions, $65.78 at API prices.
 <!-- /progress -->
 
 ## The six versions
@@ -67,10 +68,10 @@ Checks run so far: 90 sessions, $62.04 at API prices.
 ### Dossier
 - [x] 1 Cheap, with Inkling · 18 of 18 groups · same as Cornell: 50 of 64 · to people: 15 · $15 (checks $10)
 - [x] 2 Cheap, Claude only · 18 of 18 groups · same as Cornell: 50 of 64 · to people: 4 · $22 (checks $4)
-- [~] 3 Medium, with Inkling · 12 of 18 groups · same as Cornell: 36 of 40 · to people: 0 · $19 (checks $14)
+- [~] 3 Medium, with Inkling · 13 of 18 groups · same as Cornell: 38 of 44 · to people: 1 · $24 (checks $19)
 - [~] 4 Medium, Claude only · 16 of 18 groups · same as Cornell: 46 of 57 · to people: 1 · $38 (checks $20)
-- [~] 5 Expensive, with Inkling · 2 of 18 groups · same as Cornell: 6 of 6 · to people: 0 · to a lawyer: 0 · $10 (checks $5)
-- [~] 6 Expensive, Claude only · 2 of 18 groups · same as Cornell: 6 of 6 · to people: 0 · to a lawyer: 0 · $22 (checks $4)
+- [~] 5 Expensive, with Inkling · 3 of 18 groups · same as Cornell: 9 of 9 · to people: 0 · to a lawyer: 0 · $12 (checks $7)
+- [~] 6 Expensive, Claude only · 3 of 18 groups · same as Cornell: 9 of 9 · to people: 0 · to a lawyer: 0 · $24 (checks $6)
 
 ### Update
 - [ ] 1 Cheap, with Inkling

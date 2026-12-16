@@ -14,33 +14,103 @@
  "meta": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "started": "2026-12-15T21:30:47.289Z",
+  "started": "2026-12-16T00:01:01.591Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
-    "find": "Artículo 43 | Artículo 44 | Artículo 45 | Artículo 73 | retener | documentos de identidad",
+    "find": "retener | retención | pasaporte | Artículo 43 | Artículo 45 | Artículo 73",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 43.- | Artículo 44.- | Artículo 45.- | Artículo 73.- | fechaVersion | Artículo 14.-",
+    "find": "retener | retenga | pasaporte | cédula de identidad | Artículo 73 | Artículo 44",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "documentos de identidad | documento de identidad | Ley 21.655 | Ley 21.",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-12-15",
+    "find": "Artículo 43.- | Artículo 73.- | Artículo 14.- | fechaVersion",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-12-15",
+    "find": "retener | retenci | Artículo 45.- | Artículo 49.- | Artículo 78.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984&idVersion=2026-12-15",
+    "find": "Art. 470. | 5.° A los que cometieren defraudaciones | Art. 242 | 8.° Ocultando | Art. 411 quáter",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+    "find": "5.° A los que cometieren defraudaciones | Art. 242. | 8.° Ocultando | Art. 470.",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928",
+    "find": "Art. 3 | Art. 25 | Art. 28 | Art. 29 | Art. 31",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+    "find": "nacimientos que ocurran | sesenta días | omitido la inscripción | obligadas a requerir | nacionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2024-01-01",
+    "find": "sesenta días | omitido la inscripción | Art. 29 | nacionalidad",
+    "ok": true
+   },
+   {
+    "url": "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+    "find": "Birth Registration | registration | passport | documents",
+    "ok": true
+   },
+   {
+    "url": "https://www.diarioconstitucional.cl/2026/09/09/suprema-reconoce-nacionalidad-chilena-a-nino-inscrito-como-hijo-de-extranjero-transeunte/",
+    "find": "transeúnte | inscri",
+    "ok": true
+   },
+   {
+    "url": "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+    "find": "Birth Registration | birth registration | passports",
+    "ok": true
+   },
+   {
+    "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+    "find": "días | 3.578 | sumario",
+    "ok": true
+   },
+   {
+    "url": "https://serviciomigraciones.cl/cuenta-publica-2026-director-nacional-presento-los-principales-desafios/",
+    "find": "185 | retrasad | rezago | solicitudes",
     "ok": true
    }
   ],
   "searches": [
-   "Chile ley prohíbe empleador retener pasaporte cédula de identidad trabajador extranjero"
+   "Chile prohibición retener pasaporte documentos de identidad trabajadores extranjeros empleador ley",
+   "Dirección del Trabajo dictamen empleador retener cédula de identidad pasaporte trabajador",
+   "ley modifica ley 21.325 migración 2025 2026 publicada Diario Oficial",
+   "ley prohíbe retención de la cédula de identidad Chile edificios recintos privados retener documento identidad",
+   "Registro Civil circular 2026 hijo de extranjero transeúnte inscripción nacimiento",
+   "Servicio Nacional de Migraciones demora tramitación residencias 2025 solicitudes pendientes cédula extranjeros"
   ],
-  "cost_usd": 0.174758,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
-  "limit": true,
-  "turns": 4,
+  "cost_usd": 0.8456497000000001,
+  "error": null,
+  "limit": false,
+  "turns": 24,
   "usage": {
-   "input_tokens": 4,
-   "cache_creation_input_tokens": 17215,
-   "cache_read_input_tokens": 16513,
-   "output_tokens": 1081,
+   "input_tokens": 36,
+   "cache_creation_input_tokens": 58964,
+   "cache_read_input_tokens": 598581,
+   "output_tokens": 9090,
    "output_tokens_details": {
-    "thinking_tokens": 630
+    "thinking_tokens": 3210
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -48,19 +118,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 17215,
+    "ephemeral_1h_input_tokens": 58964,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
-     "input_tokens": 2,
-     "output_tokens": 259,
-     "cache_read_input_tokens": 14858,
-     "cache_creation_input_tokens": 4012,
+     "input_tokens": 4,
+     "output_tokens": 3441,
+     "cache_read_input_tokens": 58914,
+     "cache_creation_input_tokens": 50,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 4012
+      "ephemeral_1h_input_tokens": 50
      },
      "type": "message"
     }
@@ -68,7 +138,84 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 0.29
+  "minutes": 10.85
  },
- "output": null
+ "output": {
+  "reviews": [
+   {
+    "question_id": 27,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "No",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "implementation_verdict": "not_applicable",
+    "reason": "I read the current consolidated Ley 21.325 on LeyChile (idVersion 2026-12-15). Arts. 14, 43, 45 and 49 still carry their 2021-04-20 text, and the words 'retener' and 'retención' do not appear anywhere in the statute. Art. 14 gives equal labour rights only; Arts. 43 and 45 deal with the migrant's duty to obtain a cédula and with proof of residence. I also read Código Penal Art. 470. No. 1 is a general misappropriation offence and No. 5 punishes fraudulent removal or concealment of documents. Neither gives migrants a right against having their documents confiscated, which matches the MRD's Australia example, where general theft laws are coded 'No'. Searches turned up no Dirección del Trabajo opinion and no statute (including the Labour Code) that bars employers or other private persons from keeping identity documents. The ICRMW has not been incorporated by statute on this point. The coder's citation names the 2023 version of Ley 21.325, but the provisions are unchanged in the 2026 text, so the 'No' stands.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-12-15",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984"
+    ]
+   },
+   {
+    "question_id": 29,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually; Effectively Always"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read Ley 4.808 on LeyChile (version of 2024-01-01). Art. 3 No. 1 registers 'los nacimientos que ocurran en el territorio de cada comuna'. Art. 25 requires officers to report anyone who 'hubieren omitido la inscripción de un nacimiento'. Art. 28 sets a 60-day deadline, Art. 29 lists the persons obliged to request registration (father, relatives, doctor or midwife, head of the establishment, mother), and Art. 31 No. 4 records the parents' nationality. None of this depends on the parents' migration status. On practice, the 2022 US State Department report states 'no reports that birth registration was denied on a discriminatory basis.' A Supreme Court ruling of September 2026 (Rol 4764-2026, read through Diario Constitucional's report, not the decision itself) concerns a child born in Arica in 2023 to a mother on a tourist card. The child was registered, and the dispute was only about the 'hijo de extranjero transeúnte' note, which concerns nationality, not registration. The coder set aside 2026 material as falling after its cut-off, but this review codes the law as of 2026-12-15, and that material supports the rating. The evidence covers children of irregular and transitory migrants.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=24928&idVersion=2024-01-01",
+     "https://www.bcn.cl/leychile/navegar?idNorma=24928",
+     "https://www.state.gov/reports/2022-country-reports-on-human-rights-practices/chile/",
+     "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/",
+     "https://www.diarioconstitucional.cl/2026/09/09/suprema-reconoce-nacionalidad-chilena-a-nino-inscrito-como-hijo-de-extranjero-transeunte/"
+    ]
+   },
+   {
+    "question_id": 31,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes; Usually"
+     }
+    ],
+    "implementation_verdict": "confirmed",
+    "reason": "I read the current Ley 21.325 (2026-12-15 version on LeyChile); none of the relevant articles has been amended since 2021. Art. 43 requires temporary and definitive residents to apply for a cédula, which 'deberá expedirse de conformidad con los nombres y apellidos y plazo de vigencia que registre el permiso'. Art. 45 makes the valid cédula sufficient proof of regular residence. Art. 73 says 'El Servicio otorgará cuando lo soliciten, y de forma inmediata, permisos para desarrollar actividades remuneradas'. Art. 49 says a document proving entry 'deberá ser otorgado por el Servicio si así se le requiriere'. Art. 78 lets definitive residents carry on any lawful activity. Coverage is limited to regular migrants and applicants. On practice, Bío Bío's report on Contraloría audit 718/2022 (May 2023) found delays of 180 to 990 days. SERMIG's own Cuenta Pública 2026 cites 185,250 delayed temporary and definitive residence applications, and its 2025 report says most of the pre-2022 backlog was cleared. Documents are issued in the end, but systematic delays remain, which fits 'Sometimes; Usually' for regular migrants and applicants. I did not open Decreto 296 Art. 45 myself; the statutory articles are enough to support the answer.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549&idVersion=2026-12-15",
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+     "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2023/05/18/contraloria-instruye-sumario-en-migraciones-por-demora-en-tramitacion-de-residencias-para-extranjeros.shtml",
+     "https://serviciomigraciones.cl/cuenta-publica-2026-director-nacional-presento-los-principales-desafios/"
+    ]
+   },
+   {
+    "question_id": 33,
+    "verdict": "confirmed",
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Usually"
+     }
+    ],
+    "implementation_verdict": "not_supported",
+    "reason": "I read the current consolidated Código Penal. Art. 470 No. 5 punishes 'A los que cometieren defraudaciones sustrayendo, ocultando, destruyendo o inutilizando en todo o en parte algún proceso, expediente, documento u otro papel de cualquiera clase'. Art. 242 punishes any public employee 'que sustraiga o destruya documentos o papeles que le estuvieren confiados por razón de su cargo'. Art. 193 No. 8 covers officials who conceal official documents. These are general document-destruction offences that require harm to another person, the same kind of rule as in the MRD's Argentina (Art. 294) and Peru (Art. 430) examples, so 'Yes' is right. On implementation, the coder offers no evidence about practice, only the absence of reports and an assumed default, and my own searches found no data on prosecutions or on document destruction involving migrants of any status. 'Usually' is a reasonable default for a general penal law in force, but no source establishes it, so confidence is low.",
+    "read": [
+     "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1984",
+     "https://www.state.gov/reports/2023-country-reports-on-human-rights-practices/chile/"
+    ]
+   }
+  ]
+ }
 }

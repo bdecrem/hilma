@@ -14,7 +14,7 @@
  "meta": {
   "model": "claude-fable-5-2",
   "effort": "high",
-  "started": "2026-12-15T21:29:58.993Z",
+  "started": "2026-12-16T00:01:01.642Z",
   "pages": [
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549",
@@ -23,70 +23,151 @@
    },
    {
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
-    "find": "Artículo 2 | Artículo 3 | Artículo 4 | Artículo 5 | no devolución",
+    "find": "Artículo 2 | Artículo 3 | Artículo 4 | Artículo 5 | no devolución | tortura",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 32.- | Artículo 33.- | Pasajeros Infractores | crimen o simple delito",
+    "find": "Artículo 32.- | Artículo 33.- | Artículo 88.- | Artículo 89.- | Artículo 90.- | Pasajeros Infractores",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
-    "find": "Artículo 2 | Artículo 6 | Artículo 28 | raza",
+    "find": "Artículo 2 | Artículo 6 | Artículo 26 | Artículo 28 | raza",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 88.- | Artículo 89.- | Artículo 90.- | 18.287 | Artículo 91.-",
+    "find": "Artículo 10.- | Artículo 97.- | 4. No paguen las multas | Artículo 91.- | Artículo 127.- | Artículo 128.- | Artículo 129.- | Artículo 131.-",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "Artículo 127.- | Artículo 128.- | Artículo 129.- | Artículo 131.- | Artículo 97.-",
+    "find": "3. Hayan ingresado o intenten ingresar | 5. Hayan sido condenados en Chile o en el extranjero | Artículo 117.- | infracciones menos graves",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "2. Padezcan enfermedades | contraviniendo la prohibición de ingreso del número 3 | Artículo 117.- | Artículo 118.- | Artículo 119.-",
-    "ok": true
-   },
-   {
-    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1224696",
-    "find": "21.325 | Migración y Extranjería | Pasajeros Infractores | Publicación | fechaPublicacion",
+    "find": "No podrá invocar los beneficios | contraviniendo la prohibición de ingreso del número 3 | no devolución | ley Nº 20.430 | ley N° 20.430 | fechaVersion | Ley 18.287 | LEY 21",
     "ok": true
    },
    {
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
-    "find": "recurribles desde el exterior | víctimas de trata | Artículo 132.- | Artículo 13.- | Artículo 8",
+    "find": "Las medidas de reconducción o reembarco serán | solicitantes de refugio | condición de refugiado | integridad física corran | principio de no devolución",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&tipoVersion=0",
+    "find": "Última Versión | Última modificación | Versiones | Intermedio | De 2",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "a ser asistido por un intérprete | víctimas de trata de personas, secuestro | Artículo 132.- | Artículo 134.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2026-06-02",
+    "find": "Registro de Pasajeros | Ley 21816 | Versión:",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+    "find": "2. Registren antecedentes penales | Artículo 79.- | Artículo 118.- | Artículo 119.- | Artículo 137.-",
+    "ok": true
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1224696",
+    "find": "21.325 | Registro de Pasajeros Infractores | residencia | Migración",
+    "ok": true
+   },
+   {
+    "url": "https://digitallibrary.un.org/record/4047370/files/CCPR_C_CHL_CO_7-ES.pdf",
+    "find": "no devolución | reconducción | solicitantes de asilo | expulsi | refugiad",
+    "ok": true
+   },
+   {
+    "url": "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+    "find": "non-refoulement | reconducción | redirection | expulsion | admissibility | recognition",
+    "ok": true
+   },
+   {
+    "url": "https://www.amnesty.org/en/countries/americas/chile/report-chile/",
+    "find": "refugee | migrants | asylum | expulsion | border",
     "ok": true
    },
    {
     "url": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
-    "find": null,
+    "find": "Tribunal Constitucional | expulsión | 16.836 | artículo",
     "ok": true
    },
    {
-    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16836-06",
-    "find": "Tribunal Constitucional | Oficio | promulg | Ley N",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1224696",
+    "find": "Artículo 3.- | Artículo 4.- | ley N° 21.325 | artículo 88",
+    "ok": true
+   },
+   {
+    "url": "https://media-front.elmostrador.cl/2024/04/CCPR_C_CHL_CO_7_57816_S-1.pdf",
+    "find": "no devolución | reconducción | solicitantes de asilo | expulsiones | refugiados",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+    "find": "no devolución | reconducción | reconducciones | tasa de reconocimiento | necesidades de protección | expulsiones",
+    "ok": true
+   },
+   {
+    "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+    "find": "no devolución | solicitar refugio | derecho a ser oído | conclusi | protección internacional",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+    "find": "4.2. Reconducciones y reembarcos | 3.1. Solicitantes de refugio y refugiados | fueron reconocid | acceso al procedimiento | reconducciones materializadas",
+    "ok": true
+   },
+   {
+    "url": "https://www.emol.com/noticias/Nacional/2026/09/24/1212308/peticiones-de-refugio-chile.html",
+    "find": "refugio | 1,9% | admisibilidad | rechaz",
+    "ok": true
+   },
+   {
+    "url": "https://sjmchile.org/wp-content/uploads/2025/06/Propuesta-sobre-refugio-en-Chile.pdf",
+    "find": "no devolución | admisibilidad | 2,5 | frontera | reconducci",
+    "ok": true
+   },
+   {
+    "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+    "find": "Artículo 28 bis | Artículo 28 ter | manifiestamente infundada | Artículo 16.-",
+    "ok": true
+   },
+   {
+    "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+    "find": "no devolución | reconducci | expulsiones colectivas | solicitar refugio | autodenuncia",
     "ok": true
    }
   ],
   "searches": [
-   "ley modifica ley 21.325 artículo 88 \"Registro de Pasajeros Infractores\" rechazo residencia extranjeros evasión publicada Diario Oficial",
-   "boletín 16.836 expulsiones ley de migración Tribunal Constitucional promulgación diciembre 2026"
+   "Ley 21.816 Registro de Pasajeros Infractores modifica Ley 21.325 artículo 88 rechazo solicitudes de residencia evasión",
+   "Comité de Derechos Humanos observaciones finales Chile 2024 CCPR/C/CHL/CO/7 no devolución reconducción solicitantes de asilo",
+   "Chile non-refoulement asylum seekers border \"reconducción\" refugee recognition rate 2025 UNHCR OR Amnesty OR INDH report",
+   "proyecto de ley expulsión administrativa boletín 16.836 Tribunal Constitucional publicada Diario Oficial diciembre 2026",
+   "Chile solicitudes de refugio 2025 etapa inicial admisibilidad Ley 21.655 rechazadas \"manifiestamente infundadas\" cifras reconocimiento refugiados informe",
+   "Chile 2026 reconducciones frontera norte solicitantes de refugio devolución INDH ACNUR preocupación gobierno Kast expulsiones venezolanos",
+   "INDH informe anual 2024 OR 2025 personas migrantes refugio \"no devolución\" reconducción frontera Colchane acceso al procedimiento de refugio",
+   "Comité contra la Tortura observaciones finales Chile CAT/C/CHL/CO/7 no devolución expulsiones migrantes"
   ],
-  "cost_usd": 1.0541971,
-  "error": "Claude Code returned an error result: You've hit your 5-hour limit · resets 3:50pm (America/Los_Angeles)",
-  "limit": true,
-  "turns": 14,
+  "cost_usd": 3.2011404999999993,
+  "error": null,
+  "limit": false,
+  "turns": 36,
   "usage": {
-   "input_tokens": 10,
-   "cache_creation_input_tokens": 50371,
-   "cache_read_input_tokens": 116694,
-   "output_tokens": 5017,
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 122677,
+   "cache_read_input_tokens": 868326,
+   "output_tokens": 24198,
    "output_tokens_details": {
-    "thinking_tokens": 2928
+    "thinking_tokens": 10375
    },
    "server_tool_use": {
     "web_search_requests": 0,
@@ -94,19 +175,19 @@
    },
    "service_tier": "standard",
    "cache_creation": {
-    "ephemeral_1h_input_tokens": 50371,
+    "ephemeral_1h_input_tokens": 122677,
     "ephemeral_5m_input_tokens": 0
    },
    "inference_geo": "global",
    "iterations": [
     {
      "input_tokens": 2,
-     "output_tokens": 760,
-     "cache_read_input_tokens": 40557,
-     "cache_creation_input_tokens": 9814,
+     "output_tokens": 13200,
+     "cache_read_input_tokens": 118595,
+     "cache_creation_input_tokens": 4082,
      "cache_creation": {
       "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 9814
+      "ephemeral_1h_input_tokens": 4082
      },
      "type": "message"
     }
@@ -114,7 +195,198 @@
    "speed": "standard",
    "fallback_credit": null
   },
-  "minutes": 1.07
+  "minutes": 12.6
  },
- "output": null
+ "output": {
+  "answers": [
+   {
+    "question_id": 47,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "any conviction (even minor administrative offenses) can lead to loss of residence status",
+      "implementation": "Does Not Apply"
+     }
+    ],
+    "reason": "No protection of this right in Chile. Under the Migration and Aliens Law (Ley 21.325 de Migración y Extranjería; consolidated LeyChile text, last amended 2 June 2026 by Ley 21.816), Art. 89 No. 1 makes revocation mandatory for those who 'fall within any of the prohibitions in Article 32, except its No. 2'. Art. 32 No. 5 lists serious crimes, but Art. 32 No. 6 reaches anyone 'convicted in Chile of a felony or simple offence (crimen o simple delito) whose sentence is not time-barred or has not been effectively served', so any criminal conviction counts, whatever its gravity. Art. 90 No. 1 (with Art. 33 Nos. 1-2) allows revocation for foreign convictions and even police records. Non-criminal sanctions also cost status. Art. 90 No. 4 allows revocation of those who 'do not pay the fines for serious infractions imposed by the Service'. Art. 88 requires rejecting residence applications (which a temporary resident must file to obtain definitive residence, Art. 78) from persons 'repeatedly sanctioned for not meeting their tax or social-security obligations' (No. 5) or who 'are in the Register of Offending Passengers of Law 18.287' (No. 6, added by Ley 21.816 Art. 3: unpaid public-transport fare-evasion fines). Under Art. 91 every rejection or revocation must set a deadline to leave the country, and non-compliance is a ground for expelling residents (Art. 128 No. 3). Art. 129 requires weighing gravity, family ties and length of residence only before expulsion, not before revocation or rejection.\n\nNotes. I read all of these provisions in the current text. Reader A's objection holds: the first answer used the April 2021 text and overlooked Arts. 88 and 90 No. 4, and Art. 88 No. 6 is in force. This matches the MRD's Peru coding, where administrative infringements costing status gave 'any conviction'. Caveat, and the reason for medium confidence: revocation of a permit mid-term is tied to crimes (not petty 'faltas') and to unpaid serious migration fines, while the fare-evasion and tax grounds bite at the application stage, so 'only major convictions' is arguable. The expulsion reform (boletín 16.836) was sent to the Constitutional Court (report of 4 December 2026) and is not in the LeyChile text, so it is not coded. Implementation is Does Not Apply because the answer is the lowest option; the press account of a Supreme Court ruling is no longer relied on.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 89.- Revocación imperativa. Se revocarán las residencias o permanencias de quienes: 1. Queden comprendidos en alguna de las prohibiciones previstas en el artículo 32, con excepción de su numeral 2."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "6. Hayan sido condenados en Chile por crimen o simple delito, cuya pena no esté prescrita, o no haya sido efectivamente cumplida"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 90.- Revocación facultativa. Podrán revocarse los permisos de residencia o permanencia de quienes: ... 4. No paguen las multas por infracciones graves impuestas por el Servicio en el plazo que éste determine."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 88.- Causales de rechazo. Deben rechazarse por resolución fundada las solicitudes de residencias de quienes: ... 5. Hayan sido sancionados reiteradamente por no haber cumplido sus obligaciones tributarias o previsionales. 6. Se encuentren en el Registro de Pasajeros Infractores de la ley N° 18.287, administrado por el Ministerio de Transportes y Telecomunicaciones."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Toda resolución que rechace o revoque un permiso deberá fijar al extranjero un plazo para que abandone el país, que no podrá ser menor a cinco días"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 128.- Causales de expulsión de residentes. ... 3. No haber dado cumplimiento a la orden de abandono del país señalada en el artículo 91, dentro del plazo fijado por resolución del Servicio."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1224696",
+      "words": "Artículo 3.- Agrégase en el artículo 88 de la Ley N° 21.325, de Migración y Extranjería, el siguiente número 6: \"6. Se encuentren en el Registro de Pasajeros Infractores de la ley N° 18.287, administrado por el Ministerio de Transportes y Telecomunicaciones.\""
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1158549&idVersion=2026-06-02",
+      "words": "Versión: Última Versión - 02-JUN-2026 Última modificación: 02-JUN-2026 - Ley 21816"
+     },
+     {
+      "url": "https://www.diarioconstitucional.cl/tribunal-constitucional/tribunal-constitucional-revisara-proyecto-de-ley-que-agiliza-la-expulsion-de-extranjeros",
+      "words": "El proyecto de ley que perfecciona el procedimiento de expulsión administrativa de extranjeros regulado en la Ley N°21.325 ... fue remitido al Tribunal Constitucional para que se pronuncie, en control preventivo obligatorio"
+     }
+    ],
+    "confidence": "medium"
+   },
+   {
+    "question_id": 49,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "reason": "National law in Chile protects this right in the Refugee Protection Law (Ley 20.430, Establece disposiciones sobre protección de refugiados; LeyChile text as amended by Ley 21.655 of 2024), Arts. 3, 4 and 28 bis. Art. 4 bars 'expulsion or any measure that has the effect of return, including refusal of entry at the border' of an asylum seeker or refugee. It adds that the protection covers 'any form of return to the borders of a country where ... there are substantial grounds for believing the person could be subjected to torture or to cruel, inhuman or degrading treatment or punishment'. Art. 3 lists non-refoulement, 'including the prohibition of rejection at the border', and Art. 28 bis applies it during the 2024 admissibility stage. Scope: people who have applied for or hold refugee status; Art. 26 lets anyone in the territory apply, in regular or irregular status. No statute I read states a torture-based ban for migrants who have not applied. Ley 21.325 Art. 10 protects only holders of complementary protection, on persecution-type grounds, and excludes anyone convicted of a crime. Art. 131 on immediate border return (reconducción) says only that Ley 20.430 'shall always be taken into account'. Art. 5 of Ley 20.430 allows expulsion of refugees exceptionally for national security or public order. I rely on the statute, not on treaties or case law.\n\nImplementation (Sometimes), now from texts I read. The UN Human Rights Committee (2024, para. 37) reports a 'general deterioration' of refugee-status procedures, restrictive practices on access to territory, obstacles to the asylum procedure and a low recognition rate, which 'increase the risk of ... violating the principle of non-refoulement'. UNHCR's UPR submission (text apparently written in late 2023) finds 'no mechanisms for the identification of international protection needs' in border returns. The Jesuit Migrant Service 2023 report (now read in full) counts 3,150 border returns in 2022 and says there is 'no evidence of the degree of compliance' with the Art. 131 safeguard. The migration service's own figures (Emol, September 2026) give 548 recognitions out of 28,726 applications since 2022 (1.9%). Amnesty (2023) documents pre-admissibility screening and the self-report requirement. This evidence covers asylum seekers and irregular entrants at the northern border. None is torture-specific and none documents refoulement of recognised refugees, so the rating is inferred from access and screening failures.",
+    "sources": [
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+      "words": "Artículo 4°.- No Devolución. No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren. La protección ... comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona o existieren razones fundadas para creer que podría ser sometida a tortura, a tratos o penas crueles, inhumanos o degradantes."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+      "words": "Durante esta etapa inicial se dará cumplimiento al principio de no devolución, de conformidad con lo dispuesto en el artículo 4º."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida. Para estos efectos se tendrá siempre en cuenta lo establecido en la ley Nº 20.430."
+     },
+     {
+      "url": "https://media-front.elmostrador.cl/2024/04/CCPR_C_CHL_CO_7_57816_S-1.pdf",
+      "words": "un deterioro general de los procedimientos para la determinación del estatuto de refugiado y para la identificación de las necesidades de protección internacional, incluyendo prácticas administrativas restrictivas en cuanto al acceso al territorio; denegación u obstáculos para el acceso al procedimiento de asilo ... incrementa el riesgo de detenciones arbitrarias y de violar el principio de no-devolución"
+     },
+     {
+      "url": "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+      "words": "there are no mechanisms for the identification of international protection needs or referral mechanisms at border for compliance with international protection principles"
+     },
+     {
+      "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+      "words": "aquellos que muestren signos de ser víctimas de trata, secuestro o delitos que amenacen su integridad, no serán expulsados. No obstante, no hay evidencia del grado de cumplimiento de esta disposición."
+     },
+     {
+      "url": "https://www.emol.com/noticias/Nacional/2026/09/24/1212308/peticiones-de-refugio-chile.html",
+      "words": "A la fecha a 548 personas ... se les ha reconocido la condición de refugiados, lo que representa el 1,9% del total de peticiones solicitadas."
+     },
+     {
+      "url": "https://amnesty.org/ar/wp-content/uploads/sites/4/2023/10/AMR2273542023SPANISH.pdf",
+      "words": "Generan serias preocupaciones las prácticas ilegales y arbitrarias de las autoridades que realizan un examen de pre admisibilidad de las solicitudes de asilo, y de exigir que las personas solicitantes de asilo ... realicen una declaración voluntaria de ingreso clandestino"
+     }
+    ],
+    "confidence": "medium"
+   },
+   {
+    "question_id": 51,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "reason": "National law in Chile protects this right in the Refugee Protection Law (Ley 20.430, Establece disposiciones sobre protección de refugiados), Arts. 2, 3 and 4, and in the Migration and Aliens Law (Ley 21.325 de Migración y Extranjería), Arts. 10 and 97. Art. 2 No. 1 of Ley 20.430 defines as refugees those with 'well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinions'. Art. 4 bars 'expulsion or any measure that has the effect of return, including refusal of entry at the border, of an applicant for refugee status or a refugee to the country where their life or personal freedom is in danger'. Art. 3 adds 'the prohibition of rejection at the border'. Ley 21.325 Art. 97 says a political asylee 'may not be expelled to the country where their freedom is in danger because of race, religion, nationality, membership of particular social groups or political opinions'. Art. 10 bars expelling a holder of complementary protection to a country where life, physical integrity or personal freedom are at risk 'by reason of race or ethnicity, nationality, religion or belief, social condition, ideology or political opinion, sexual orientation or gender identity'. Scope and limits: asylum seekers (anyone in the territory may apply, Art. 26), recognised refugees, political asylees and complementary-protection holders, not migrants who have not sought protection. Art. 10 excludes anyone convicted of a crime; Art. 5 of Ley 20.430 allows expulsion exceptionally for national security or public order; since Ley 21.655 only those arriving 'directly' qualify (Art. 2, final paragraph).\n\nOn the source checks: the persecution grounds are now quoted from Art. 2 No. 1 as read. The longer list (ethnicity, sexual orientation, gender identity) that the first answer placed in Art. 2 is in Ley 21.325 Art. 10.\n\nImplementation (Sometimes), from texts I read. The UN Human Rights Committee (2024, paras. 37-38) reports obstacles to accessing territory and the asylum procedure, a low recognition rate and a risk of violating non-refoulement. UNHCR's UPR submission reports a 3% recognition rate reflecting 'a restrictive interpretation' of Art. 2 and no screening for protection needs in border returns. The Jesuit Migrant Service reports 2.5% of 23,232 applications granted in 2018-2024 and persisting access barriers. Migration-service figures (Emol, September 2026) give 1.9% recognised since 2022. This covers asylum seekers and irregular entrants at the northern border; nothing shows refoulement of recognised refugees.",
+    "sources": [
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+      "words": "1. Quienes, por fundados temores de ser perseguidos por motivos de raza, religión, nacionalidad, pertenencia a determinado grupo social u opiniones políticas, se encuentren fuera del país de su nacionalidad y no puedan o no quieran acogerse a la protección de aquél debido a dichos temores."
+     },
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+      "words": "No procederá la expulsión o cualquier medida que tenga por efecto la devolución, incluyendo la prohibición de ingreso en frontera, de un solicitante de la condición de refugiado o refugiado al país donde su vida o libertad personal peligren."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Artículo 97.- Un asilado político no podrá ser expulsado hacia el país donde su libertad peligre por causa de su raza, religión, nacionalidad, pertenencia a determinados grupos sociales u opiniones políticas."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Ningún extranjero titular de protección complementaria podrá ser expulsado o devuelto al país donde su derecho a la vida, integridad física o la libertad personal corran riesgo de ser vulneradas en razón de su raza o etnia, nacionalidad, religión o creencia, condición social, ideología u opinión política, orientación sexual o identidad de género."
+     },
+     {
+      "url": "https://media-front.elmostrador.cl/2024/04/CCPR_C_CHL_CO_7_57816_S-1.pdf",
+      "words": "denegación u obstáculos para el acceso al procedimiento de asilo, retrasos injustificados en la tramitación de las solicitudes; y la baja tasa de reconocimiento de refugiados; lo cual junto con otras medidas restringe el derecho a solicitar y obtener asilo e incrementa el riesgo de detenciones arbitrarias y de violar el principio de no-devolución"
+     },
+     {
+      "url": "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+      "words": "The rate of refugee recognition is just 3%, reflecting a restrictive interpretation and application of the refugee definition enshrined in Art. 2 of the Refugee Law."
+     },
+     {
+      "url": "https://sjmchile.org/wp-content/uploads/2025/06/Propuesta-sobre-refugio-en-Chile.pdf",
+      "words": "En esos años se registraron 23.232 solicitudes de asilo, pero solo un 2,5 % de ellas fueron acogidas. Esta baja tasa de reconocimiento se relaciona con cambios legislativos y prácticas administrativas orientadas a limitar el acceso al procedimiento de refugio."
+     },
+     {
+      "url": "https://www.emol.com/noticias/Nacional/2026/09/24/1212308/peticiones-de-refugio-chile.html",
+      "words": "De las casi 30 mil peticiones que se registraron entre 2022 y agosto del 2026, solo el 1,9% de quienes solicitan refugio en Chile han sido aceptados en el país, según información del Servicio Nacional de Migraciones"
+     }
+    ],
+    "confidence": "medium"
+   },
+   {
+    "question_id": 53,
+    "answers": [
+     {
+      "date": "current",
+      "answer": "Yes",
+      "implementation": "Sometimes"
+     }
+    ],
+    "reason": "National law in Chile protects this right in the Refugee Protection Law (Ley 20.430, Establece disposiciones sobre protección de refugiados), Arts. 2 and 4, and in the Migration and Aliens Law (Ley 21.325 de Migración y Extranjería), Arts. 10 and 131. Art. 4 of Ley 20.430 bars expulsion or any return, including refusal of entry at the border, of an asylum seeker or refugee 'to the country where their life or personal freedom is in danger'. It extends this to return to a country 'where the person's security is in danger' and requires account to be taken of 'a persistent situation of gross, flagrant or mass violations of human rights'. Art. 2 No. 2 gives refugee status to those whose 'life, security or freedom have been threatened by generalised violence, foreign aggression, internal conflicts, mass violation of human rights' or other serious disturbances of public order. Ley 21.325 Art. 10 bars expelling or returning a holder of complementary protection 'to the country where their right to life, physical integrity or personal freedom are at risk' (on listed grounds). Art. 131 bars immediate re-embarkation of persons showing signs of being victims of trafficking, kidnapping 'or any other crime that puts their life at risk'. Scope and limits: asylum seekers, refugees and complementary-protection holders. There is no free-standing statutory ban for migrants who have not sought protection. Art. 10 excludes anyone convicted of a crime, and complementary protection is discretionary ('may be granted'). I rely on the statutes, not on the general human-rights clause of Ley 21.325 Art. 3, treaties or case law.\n\nImplementation (Sometimes), from texts I read. The UN Human Rights Committee (2024, paras. 37-38) reports deteriorated procedures for identifying protection needs and a risk of violating non-refoulement, and asks Chile to guarantee the principle in expulsion procedures. UNHCR's UPR submission finds no mechanism to identify protection needs in immediate border returns. The Jesuit Migrant Service 2023 report (now read in full, conclusions included) finds 'the absence of application of complementary protection', leaving people with clear protection needs irregular and unprotected, and 3,150 border returns in 2022 with no evidence that the Art. 131 safeguard is observed. A 2025 SciELO study calls border return weakly subject to legal control and dependent on police officers' judgment. This covers asylum seekers and irregular entrants, mostly at the northern border. I found no documented individual returns to death or serious harm and nothing on recognised refugees being returned, so the rating reflects screening and access failures.",
+    "sources": [
+     {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1012435",
+      "words": "al país donde su vida o libertad personal peligren. La protección ... comprenderá, asimismo, cualquier forma de devolución hacia las fronteras de un país donde estuviere en peligro la seguridad de la persona ... se tendrán en cuenta todas las consideraciones pertinentes, inclusive, cuando proceda, la existencia en el territorio de una situación persistente de violación manifiesta, patente o masiva de los derechos humanos."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1012435",
+      "words": "2. Los que hayan huido de su país de nacionalidad o residencia habitual y cuya vida, seguridad o libertad han sido amenazadas por la violencia generalizada, la agresión extranjera, los conflictos internos, la violación masiva de los derechos humanos u otras circunstancias que hayan perturbado gravemente el orden público en dicho país."
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "Ningún extranjero titular de protección complementaria podrá ser expulsado o devuelto al país donde su derecho a la vida, integridad física o la libertad personal corran riesgo de ser vulneradas ... No podrá invocar los beneficios de la presente disposición el extranjero que haya sido condenado por crimen o simple delito en Chile o el extranjero"
+     },
+     {
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1158549",
+      "words": "No se reembarcará a las personas que presenten indicios de ser víctimas de trata de personas, secuestro o cualquiera otro delito que ponga en riesgo su vida. Para estos efectos se tendrá siempre en cuenta lo establecido en la ley Nº 20.430."
+     },
+     {
+      "url": "https://media-front.elmostrador.cl/2024/04/CCPR_C_CHL_CO_7_57816_S-1.pdf",
+      "words": "b) Asegurar la garantía del cumplimiento de las normas del debido proceso y del principio de no devolución en los procedimientos de expulsión"
+     },
+     {
+      "url": "https://upr-info.org/sites/default/files/country-document/2025-12/UNHCR_UPR46_CHL_E_Main.pdf",
+      "words": "there are no mechanisms for the identification of international protection needs or referral mechanisms at border for compliance with international protection principles"
+     },
+     {
+      "url": "https://sjmchile.org/wp-content/uploads/2024/03/informe-monitoreo-de-movilidad-humana.pdf",
+      "words": "el uso restringido del concepto de refugiado, además de la ausencia de la aplicación de la protección complementaria, lleva a que queden en irregularidad y desprotección personas con claras necesidades de protección internacional"
+     },
+     {
+      "url": "https://www.scielo.cl/scielo.php?pid=S0719-91122025000100001&script=sci_arttext&tlng=es",
+      "words": "la reconducción es una figura cuyo ejercicio es débil a controles jurídicos in actum y posteriores, así como también volubles al criterio de los funcionarios policiales"
+     }
+    ],
+    "confidence": "medium"
+   }
+  ]
+ }
 }
