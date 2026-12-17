@@ -22,6 +22,15 @@ const ICONS = [
     { name: 'Newspaper', now: true, d: '<path d="M2.3 3.2h9v8.300a1.400 1.400 0 0 0 1.400 1.400H3.700a1.400 1.400 0 0 1-1.400-1.400zM11.300 6h2.500v5.500a1.200 1.200 0 0 1-2.500 0M4.700 6.300h4.200M4.700 9h2.600"/>' },
     { name: 'Megaphone', d: '<path d="M2.400 6.700v2.600h2.200l5.800 3.200V3.500L4.600 6.700zM4.600 6.700v2.600M5.300 9.700l.9 3.300h1.700l-.8-2.400M12.600 6.400a2.500 2.500 0 0 1 0 3.200"/>' },
   ] },
+  { helper: 'Reviewer', does: 'Reviews a paper, starting with whether the works it cites say what it says they do.', options: [
+    { name: 'Page and lens', now: true, d: '<path d="M3.200 1.800h6.300l3.300 3.300v4.400M9.500 1.800v3.300h3.300M3.200 1.800v12.400h4.800M5.200 6.300h4.300M5.200 8.700h2.600"/><circle cx="11.200" cy="11.700" r="2.300"/><path d="m12.900 13.400 1.600 1.600"/>' },
+    { name: 'Pencil', d: '<path d="M2.600 13.400l.8-3.300 7.400-7.400a1.200 1.200 0 0 1 1.700 0l.8.8a1.200 1.200 0 0 1 0 1.700l-7.400 7.400zM9.600 3.900l2.500 2.500M3.400 10.100l2.500 2.500"/>' },
+  ] },
+  { helper: 'Builder', does: 'Writes and runs its own code, in a sealed computer of the project’s own. A proposal: the name is Bart’s to decide.', options: [
+    { name: 'Bricks', d: '<path d="M2.200 3.400h11.600v9.200H2.200zM2.200 6.500h11.600M2.200 9.500h11.600M8 3.400v3.100M5.100 6.500v3M10.900 6.500v3M8 9.500v3.100"/>' },
+    { name: 'Hammer', d: '<path d="M3.400 2.800h6.400c1.600 0 2.800.9 3.200 2.600h-2.500v.4H3.400zM6.200 5.800v7.600h2.200V5.800"/>' },
+    { name: 'Brackets', d: '<path d="M5.300 4.600 2.100 8l3.200 3.400M10.700 4.600 13.900 8l-3.200 3.400M9.300 3.200 6.700 12.800"/>' },
+  ] },
   { helper: 'Fideaux', does: 'Fetches the papers.', options: [
     { name: 'The dog', d: '<path d="M5 4.300C3.600 3.500 2 4.300 1.900 6.200c-.1 1.700.6 3.200 1.700 3.500.6.100 1-.2 1.100-.8M11 4.300c1.400-.8 3 0 3.100 1.900.1 1.700-.6 3.200-1.700 3.500-.6.100-1-.2-1.100-.8M5 4.300c.8-.8 1.800-1.200 3-1.200s2.200.4 3 1.200c.5 1.300.6 2.700.3 4.400-.4 2.400-1.600 4.200-3.300 4.200s-2.900-1.800-3.300-4.200c-.3-1.700-.2-3.100.3-4.400zM6.300 7.200h.01M9.700 7.200h.01M7.200 9.800h1.600L8 10.700zM8 10.700v.9"/>' },
     { name: 'A bone', d: '<g transform="rotate(-32 8 8)"><path d="M5.300 6.900h5.400a1.600 1.600 0 1 1 2.600 1.100 1.600 1.600 0 1 1-2.600 1.100H5.300a1.600 1.600 0 1 1-2.600-1.100 1.600 1.600 0 1 1 2.600-1.100z"/></g>' },
@@ -32,17 +41,45 @@ const ICONS = [
   ] },
 ]
 
+// ---- the parts a project is put together from (docs/CODER.md in the site's repo, Dec 17): `beside` is the word the small one sits next to
+const PARTS = [
+  { helper: 'Coding documents', does: 'Reads many documents with the same questions and gives each a code, with the quote it rests on.', beside: 'Coding documents', options: [
+    { name: 'Tag', d: '<path d="M2.400 2.400h5.300l6 6-5.300 5.300-6-6zM5.300 5.300h.01"/>' },
+    { name: 'Page with a mark on each line', d: '<path d="M3.400 1.800h6.100l3.100 3.100v9.300H3.400zM9.500 1.800v3.100h3.100M5.400 7.400h.01M7.200 7.400h3.400M5.400 9.600h.01M7.200 9.600h3.400M5.400 11.800h.01M7.200 11.800h2.200"/>' },
+  ] },
+  { helper: 'Validation', does: 'Holds the machine’s codes against the codes people gave the same documents, and shows what happened at every point.', beside: 'Validation', options: [
+    { name: 'Two circles: found by people, by the machine, by both', d: '<circle cx="5.900" cy="8" r="4.100"/><circle cx="10.100" cy="8" r="4.100"/>' },
+    { name: 'Row by row: agree, agree, differ', d: '<path d="M2.400 3.900l1.200 1.200 2-2.300M8 4h5.600M2.400 7.900l1.200 1.200 2-2.300M8 8h5.600M2.700 11l2.400 2.400M5.100 11l-2.400 2.400M8 12.200h5.600"/>' },
+    { name: 'Equal or not', d: '<path d="M3.400 6h9.200M3.400 10h9.200M10.300 3.200 5.700 12.800"/>' },
+  ] },
+  { helper: 'Fetching from a list of sites', does: 'A third job for Fideaux: it brings in every address on an approved list and says what happened to each.', beside: 'Fetch from sites', options: [
+    { name: 'A ball', d: '<circle cx="8" cy="8" r="5.600"/><path d="M3.700 4.400c2.200 1.800 2.200 5.400 0 7.200M12.300 4.400c-2.200 1.800-2.200 5.400 0 7.200"/>' },
+    { name: 'A list, brought in', d: '<path d="M2.200 3.400h5.600M2.200 6.400h5.600M2.200 9.400h3.400M11.400 2.600v7M8.900 7.200l2.500 2.500 2.500-2.500M2.200 13.200h11.600"/>' },
+  ] },
+  { helper: 'The sealed computer', does: 'Where a Builder project’s code runs: no network, and nothing in reach but its own folder.', beside: 'Computer', options: [
+    { name: 'Padlock with a prompt', d: '<path d="M3.400 7.200h9.200v6.400H3.400zM5.400 7.200V5.300a2.600 2.600 0 0 1 5.200 0v1.900M5.900 9.300l1.500 1.100-1.500 1.100M8.500 11.600h1.700"/>' },
+    { name: 'A screen with a prompt', d: '<path d="M2.200 3h11.600v10H2.200zM4.600 6.200 6.800 8l-2.200 1.800M8.200 10h3"/>' },
+  ] },
+  { helper: 'Files', does: 'The page that shows the computer’s folder, newest first, with what made each file.', beside: 'Files', options: [
+    { name: 'Folder', d: '<path d="M2.200 3.800h4.100l1.300 1.700h6.200v7.300H2.200z"/>' },
+  ] },
+  { helper: 'Runs', does: 'The page that shows every command the agent ran, and lets anyone run it again.', beside: 'Runs', options: [
+    { name: 'Play, and the record of it', d: '<path d="M2.600 3.600v8.800L7 8zM9.200 5h4.600M9.200 8h4.600M9.200 11h4.600"/>' },
+    { name: 'Run again', d: '<path d="M12.900 5.100A5.600 5.600 0 1 0 13.600 8M13.200 2.300v2.900h-2.900M6.700 5.900v4.200L10 8z"/>' },
+  ] },
+]
+
 // ---- names for the parts more than one helper uses
 const NAMES = [
   { group: 'Getting the sources', rows: [
-    ['Fideaux', 'Fetches the paper for each study on a list, checks that it is the right paper, and reports on every row.', 'Built. Luke’s name.'],
+    ['Fideaux', 'Fetches the paper for each study on a list, checks that it is the right paper, and reports on every row.', 'Built. Luke’s name. Fetching from a list of sites would be its third job.'],
     ['Nets', 'What Fideaux casts to widen a search, one at a time: <b>Backtrack</b> (everything a paper cites), <b>Wake</b> (everything that has cited it since), <b>Kin</b> (the same authors’ other papers), <b>Dragnet</b> (a keyword search in Google Scholar). Each comes back with a list of likely matches for a person to approve.', 'Not built. Luke’s “search expansion nets”.'],
     ['Porter', 'Keeps a project’s publisher keys, shows only their last four characters, and never hands one to a model.', 'Built.'],
   ] },
   { group: 'Reading them', rows: [
     ['Folio', 'Turns any file into numbered pages of text, so every quote has a page.', 'Built.'],
     ['Squint', 'Reads scanned pages that have no text in them.', 'Not built. A scan comes in unreadable today.'],
-    ['Bookworm', 'Reads every source from first page to last with the same questions, and fills in one row per source.', 'Built, as reading jobs.'],
+    ['Bookworm', 'Reads every source from first page to last with the same questions, and fills in one row per source.', 'Built, as reading jobs. “Coding documents” in the Builder proposal is this part.'],
     ['Pointer', 'Finds every sentence in a paper that cites a given work, with its page.', 'Not built. The Paper Spider needs it.'],
   ] },
   { group: 'Checking', rows: [
@@ -70,11 +107,11 @@ const scheme = (id, l) => `
     <figure><a class="desk" href="shots/${id}-landing.webp"><img src="shots/${id}-landing.webp" width="1440" height="900" loading="lazy" alt="${esc(l.name)}: the front page"></a><figcaption>Front page</figcaption></figure>
   </div>`
 const svg = (d, size) => `<svg viewBox="0 0 16 16" width="${size}" height="${size}" aria-hidden="true">${d}</svg>`
-const icons = ICONS.map(h => `
+const icons = list => list.map(h => `
   <div class="helper">
     <div class="who"><h3>${esc(h.helper)}</h3><p class="line">${esc(h.does)}</p></div>
     <div class="options">${h.options.map(o => `
-      <figure class="ico">${svg(o.d, 72)}<span class="side">${svg(o.d, 17)}<span>Dock labour</span></span><figcaption>${esc(o.name)}${o.now ? ', in use now' : ''}</figcaption></figure>`).join('')}
+      <figure class="ico">${svg(o.d, 72)}<span class="side">${svg(o.d, 17)}<span>${esc(h.beside || 'Dock labour')}</span></span><figcaption>${esc(o.name)}${o.now ? ', in use now' : ''}</figcaption></figure>`).join('')}
     </div>
   </div>`).join('')
 const names = NAMES.map(g => `
@@ -91,7 +128,7 @@ const page = `<!doctype html>
 <meta name="robots" content="noindex">
 <title>The Workshop: colours, icons, names</title>
 <meta property="og:title" content="The Workshop: colours, icons, names">
-<meta property="og:description" content="Four colour schemes, icons for the helpers, and names for the parts they share.">
+<meta property="og:description" content="Four colour schemes, icons for the helpers and the parts, and names for the parts they share.">
 <meta property="og:url" content="https://ola.cx/design/casbs-agents/workshop">
 <meta property="og:image" content="https://ola.cx/design/casbs-agents/workshop/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -102,7 +139,7 @@ const page = `<!doctype html>
 <body>
 <header>
   <h1>The Workshop</h1>
-  <p>Four colour schemes to choose from, icons for the helpers, and names for the parts they share. None of it is on the site yet.</p>
+  <p>Four colour schemes to choose from, icons for the helpers and for the parts of a project, and names for the parts the helpers share. None of it is on the site yet.</p>
 </header>
 
 <section>
@@ -114,8 +151,14 @@ const page = `<!doctype html>
 
 <section>
   <h2>Icons for the helpers</h2>
-  <p class="line wide-line">Drawn like the three in the sidebar now: one thin line, no fill. Each is shown large, and at the size it has beside a project’s name.</p>
-  ${icons}
+  <p class="line wide-line">Drawn like the four in the sidebar now: one thin line, no fill. Each is shown large, and at the size it has beside a project’s name.</p>
+  ${icons(ICONS)}
+</section>
+
+<section>
+  <h2>Icons for the parts</h2>
+  <p class="line wide-line">The Builder proposal is written as separate parts, and three of them also work in a Researcher project. An icon each, so a part looks the same wherever it shows. The small one sits beside the part’s own name.</p>
+  ${icons(PARTS)}
 </section>
 
 <section>

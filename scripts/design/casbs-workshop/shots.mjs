@@ -20,10 +20,12 @@ for (const w of [1440, 390]) {
   await p.screenshot({ path: `${dir}/page-${w}.png`, fullPage: true })
   const sections = await p.$$('section')
   await sections[1].screenshot({ path: `${dir}/icons-${w}.png` })
-  await sections[2].screenshot({ path: `${dir}/names-${w}.png` })
+  await sections[2].screenshot({ path: `${dir}/parts-${w}.png` })
+  await sections[3].screenshot({ path: `${dir}/names-${w}.png` })
   await p.close()
 }
 const close = await b.newPage({ viewport: { width: 1100, height: 900 }, deviceScaleFactor: 3 })
 await close.goto(url, { waitUntil: 'networkidle' })
 await (await close.$$('section'))[1].screenshot({ path: `${dir}/icons-close.png` })
+await (await close.$$('section'))[2].screenshot({ path: `${dir}/parts-close.png` })
 await b.close()

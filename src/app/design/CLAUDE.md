@@ -24,5 +24,9 @@ the page of the three first directions (`public/design/casbs-agents/`); made by 
   `workshop/shots/` and composes `og.png`. Run it against the branch whose wording should show.
 - `build.mjs` writes `index.html`: the schemes, the icons (a 16 grid, one line of 1.1, no fill, as `TYPE_ICONS` in the
   site's `lib/views.mjs`; a new one is a path string there) and the table of names with what exists in the code today.
-- Look: `node scripts/design/casbs-workshop/shots.mjs <dir> [base]` (whole page at 1440 and 390, icons and names apart).
+- Since 2026-12-17 the icons are two lists in `build.mjs`: `ICONS` for the helpers (Reviewer and Builder added) and
+  `PARTS` for the components of the Builder proposal (`docs/CODER.md` in the site's repo: coding documents, validation,
+  fetching from a list of sites, the sealed computer, the Files and Runs pages). A part's `beside` is the word its
+  small icon is shown next to. Luke asked for these after the components were named; a new component gets a row there.
+- Look: `node scripts/design/casbs-workshop/shots.mjs <dir> [base]` (whole page at 1440 and 390, icons, parts and names apart).
   The dev server serves it at `/design/casbs-agents/workshop/index.html`; Vercel also without `index.html`.

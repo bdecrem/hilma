@@ -20,7 +20,7 @@ a.desk, a.phone { display: block; }
 .helper + .helper { margin-top: 0; }
 .helper h3 { margin-top: 0; }
 .options { display: flex; flex-wrap: wrap; gap: 48px; }
-.ico { width: 168px; }
+.ico { width: 184px; }
 .ico svg { fill: none; stroke: currentColor; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; display: block; }
 .ico > svg { color: #111; }
 .side { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 7px 12px; border-radius: 6px; background: #2a2b2e; color: #efeeec; font-size: 15px; }
