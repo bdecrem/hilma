@@ -154,6 +154,13 @@ head = ['Year', 'Approval Order', 'Drug Name', 'Active Ingredient', 'Approval Da
 clip = lambda v: v[:32000] if isinstance(v, str) else v
 sheet(ws, head, [[2026, r['no'], r['name'], r['ingredient'], r['approved']] + [clip(s[c]) for c in CSV_COLS + EXTRA] for r in rows for s in r['studies']],
       {'Study Title': 50, 'Study URL': 38, 'Drug Name': 16, 'Active Ingredient': 22, 'Conditions': 30, 'Interventions': 30, 'Sponsor': 26, 'Year': 7, 'Approval Order': 9})
+# each study's own page on clinicaltrials.gov, clickable from its number and its URL
+link_cols = [head.index('NCT Number'), head.index('Study URL')]
+for row in ws.iter_rows(min_row=2):
+    url = row[link_cols[1]].value
+    for i in link_cols:
+        row[i].hyperlink = url
+        row[i].font = Font(color='0B4F8A', underline='single')
 
 ws = wb.create_sheet('How it was made')
 ws.column_dimensions['A'].width = 120
