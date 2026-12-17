@@ -120,7 +120,7 @@ enum DebugHooks {
         }
     }
 
-    /// `-OffscreenShot <name.png> -Route stage|covers [-ShotSize 1148x1113]`: that screen drawn
+    /// `-OffscreenShot <name.png> -Route stage|covers|map [-ShotSize 1148x1113]`: that screen drawn
     /// offscreen at the window's size with the room's wear over it, at 2x, into the app's own
     /// temporary folder (the sandbox writes nowhere else; `scripts/shot.sh` with OFFSCREEN=1
     /// fetches it), then the app quits. ImageRenderer needs no window, so it works with the
@@ -133,6 +133,7 @@ enum DebugHooks {
             let screen = Group {
                 switch app.route {
                 case .covers: CoverSheet(app: app)
+                case .map: MapScreen(app: app)
                 default: StageScreen(app: app)
                 }
             }

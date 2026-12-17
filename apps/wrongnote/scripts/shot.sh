@@ -8,7 +8,7 @@ name=$1; shift
 app="build/dd/Build/Products/Debug-maccatalyst/Wrong Note.app"
 mkdir -p build/shots
 before=$(pgrep -x "Wrong Note" | sort | tr '\n' ' ' || true)
-# OFFSCREEN=1: the app draws the screen itself (`-OffscreenShot`, -Route stage or covers only)
+# OFFSCREEN=1: the app draws the screen itself (`-OffscreenShot`, -Route stage, covers or map)
 # and quits; a window capture fails while the screen is locked, this does not. FULL=1 keeps the
 # picture at 2x (the cover sheet); otherwise it is cut down to 1400 px on its long side.
 if [ -n "${OFFSCREEN:-}" ]; then
