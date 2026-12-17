@@ -16,9 +16,11 @@ import Foundation
 ///   `grade` or better (an A is 90% accuracy: `GameEngine.Result.grade(accuracy:)`).
 /// - `improv`: a take on an improv step (`Lesson.Kind.free`) the improv teacher reviewed, with
 ///   `choruses` whole choruses, `minNotes` notes and `inScale` of them on the step's notes.
+/// - `lesson`: every part of a lesson of the path (`module`) finished; its songs don't count
+///   (Bart, 2026-12-16: "level 1 on the map is complete when i finish lessons 1 and 2").
 /// A level clears when every one of its items is done; a level with no items yet can't.
 struct LearningPlan: Decodable {
-    enum Kind: String, Decodable { case step, jam, song, improv }
+    enum Kind: String, Decodable { case step, jam, song, improv, lesson }
 
     struct Item: Decodable, Identifiable {
         let id: String
@@ -96,6 +98,7 @@ struct LearningPlan: Decodable {
                 case .improv:
                     precondition(i.module != nil && i.step != nil && (i.choruses ?? 0) > 0 && (i.minNotes ?? 0) > 0 && (0...1).contains(i.inScale ?? -1),
                                  "\(at): an improv item needs a module, a step, choruses, minNotes and inScale")
+                case .lesson: precondition(i.module != nil, "\(at): a lesson item needs a module")
                 case .song:
                     // A lesson's own song (its chords alone, its boogie) is in the bundle and not on the set list.
                     precondition(i.song.map { Bundle.main.url(forResource: $0, withExtension: "json") != nil } == true, "\(at): \(i.song ?? "no song") is not a bundled song")
@@ -167,18 +170,29 @@ struct GoalProgress {
     /// A step's tempo ladder: up by this after a 100% pass.
     static let rung = 4
 
-    init(plan: LearningPlan, records: [String: GoalRecord], clearedOverride: Int? = nil) {
+    /// `lesson` items: parts finished and parts in all, by lesson code.
+    let lessons: [String: (done: Int, count: Int)]
+
+    init(plan: LearningPlan, records: [String: GoalRecord], lessons: [String: (done: Int, count: Int)] = [:], clearedOverride: Int? = nil) {
         self.plan = plan
         self.records = records
+        self.lessons = lessons
         self.clearedOverride = clearedOverride
     }
     private let clearedOverride: Int?
+
+    private func parts(_ item: LearningPlan.Item) -> (done: Int, count: Int) {
+        item.module.flatMap { lessons[$0] } ?? (0, 0)
+    }
 
     func record(_ level: LearningPlan.Level, _ item: LearningPlan.Item) -> GoalRecord {
         records[plan.key(level, item)] ?? GoalRecord()
     }
 
-    func done(_ level: LearningPlan.Level, _ item: LearningPlan.Item) -> Bool { record(level, item).done != nil }
+    func done(_ level: LearningPlan.Level, _ item: LearningPlan.Item) -> Bool {
+        if item.kind == .lesson { let p = parts(item); return p.count > 0 && p.done >= p.count }
+        return record(level, item).done != nil
+    }
 
     /// A level is cleared when every item is done (and it has some).
     func cleared(_ level: LearningPlan.Level) -> Bool {
@@ -221,6 +235,10 @@ struct GoalProgress {
             if r.done != nil { return "Done · \(r.best)% on \(level)" }
             if r.best > 0 { return "Best \(r.best)% on \(level) · an \(item.grade ?? "") is \(floor)%" }
             return "Not yet · an \(item.grade ?? "") on \(level) is \(floor)%"
+        case .lesson:
+            let p = parts(item)
+            if done(level, item) { return "Done · all \(p.count) parts" }
+            return "\(min(p.done, p.count)) of \(p.count) parts"
         }
     }
 
@@ -231,6 +249,7 @@ struct GoalProgress {
         case .jam: return done(level, item) ? "Jam again" : "Jam"
         case .song: return done(level, item) ? "Play again" : "Play the song"
         case .improv: return done(level, item) ? "Improvise again" : "Improvise"
+        case .lesson: return done(level, item) ? "Open the lesson" : "Play part \(min(parts(item).done, max(parts(item).count - 1, 0)) + 1)"
         }
     }
 }

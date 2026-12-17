@@ -32,7 +32,8 @@ Bundle `com.bartdecrem.WrongNote`, version 0.1 (1). The samples are Takt's, by r
 
 `scripts/path.py` writes it: `Content/path.json` (the eleven lessons of months 1 to 3 from
 curriculum.md), `lesson-W*.json`, and `plan-wrongnote.json` (the map: stop 1, Dockery Farms, is
-cleared by the songs of lessons 1 and 2 together, Bart 2026-12-13; from there a stop is the next
+lessons 1 and 2 together, Bart 2026-12-13, cleared when every part of both is done, their songs
+not needed, Bart 2026-12-16: goal kind `lesson` in `LearningPlan`; from there a stop is the next
 lesson's songs). Lessons 1, 9-10, 11 and the warm-up are Takt's, word for word, except their first two parts (Find it, 2026-12-13). **Lessons 2, 3 and 4 are
 Wrong Note's own since 2026-12-13** (Bart: "never 4 left-hand fingers" for the 7 chords, with his
 teacher's plan): their notes and fingers are in `path.py`, their words in `scripts/path-text.json`

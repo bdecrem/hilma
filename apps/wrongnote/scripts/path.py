@@ -271,9 +271,9 @@ for p in PATH:
 json.dump({'title': 'The blues core', 'months': 'Months 1 to 3', 'warmup': 'W0', 'lessons': PATH},
           open(os.path.join(OUT, 'path.json'), 'w'), ensure_ascii=False, indent=1)
 
-# The map: 26 stops on the road, each cleared by its songs, each with an A. Stop 1 (Dockery Farms)
-# is lessons 1 and 2 together (Bart, 2026-12-13: "you complete Dockery Farms when you complete
-# 12-bar and Make it bluesy"); from there a stop is the next lesson.
+# The map: 26 stops on the road. Stop 1 (Dockery Farms) is lessons 1 and 2 together (Bart,
+# 2026-12-13: "you complete Dockery Farms when you complete 12-bar and Make it bluesy"), cleared
+# by finishing both; from there a stop is the next lesson, cleared by its songs, each with an A.
 def song_items(code, picks):
     items = []
     for i in picks:
@@ -282,8 +282,13 @@ def song_items(code, picks):
                       'song': g['name'], 'part': g['part'], 'difficulty': g['difficulty'], 'grade': g['grade']})
     return items
 
+# Stop 1 clears on the two lessons themselves, every part done; their songs don't count (Bart,
+# 2026-12-16: "level 1 on the map is complete when i finish lessons 1 and 2").
+def lesson_item(n, title):
+    return {'id': 'lesson-' + n, 'kind': 'lesson', 'title': title, 'detail': f'Every part of lesson {n}.', 'module': built[n]['code']}
+
 LEVELS = [
-    ('12-bar in C, then make it bluesy', PATH[0]['line'] + ' ' + PATH[1]['line'], song_items('1', [0]) + song_items('2', [0])),
+    ('12-bar in C, then make it bluesy', PATH[0]['line'] + ' ' + PATH[1]['line'], [lesson_item('1', '12-bar in C'), lesson_item('2', 'Make it bluesy')]),
     ('Right hand melody', PATH[2]['line'], song_items('3', [0])),
     ('Boogie left hand', PATH[3]['line'], song_items('4', [0])),
     ('Licks', PATH[4]['line'], []),

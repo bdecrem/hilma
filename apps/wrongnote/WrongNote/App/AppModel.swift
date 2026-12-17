@@ -62,7 +62,15 @@ final class AppModel {
         // `-MapCleared n` shows the map as if n levels were cleared (screenshots).
         if UserDefaults.standard.object(forKey: "MapCleared") != nil { override = UserDefaults.standard.integer(forKey: "MapCleared") }
         #endif
-        return GoalProgress(plan: plan, records: progress.snapshot.goals, clearedOverride: override)
+        var lessons: [String: (done: Int, count: Int)] = [:]
+        for level in plan.levels {
+            for item in level.items where item.kind == .lesson {
+                guard let code = item.module else { continue }
+                let content = module(code)
+                lessons[code] = (lessonsDone(content), content.lessons.count)
+            }
+        }
+        return GoalProgress(plan: plan, records: progress.snapshot.goals, lessons: lessons, clearedOverride: override)
     }
 
     /// A goal from the level's screen: its step from the intro, the knob on the ladder's next
@@ -72,6 +80,18 @@ final class AppModel {
     func start(goal item: LearningPlan.Item, level: LearningPlan.Level, practice: Bool = false) {
         guard let player else { return }
         openVenue = nil
+        if item.kind == .lesson {
+            // A lesson goal: its next part, or its page once every part is done.
+            guard let code = item.module else { return }
+            let content = module(code), done = lessonsDone(content)
+            if done < content.lessons.count {
+                start(module: code, lesson: done + 1)
+                fromLevel = level.n
+            } else {
+                openModule(code)
+            }
+            return
+        }
         if item.kind == .song {
             guard let name = item.song, let part = item.part.flatMap(Song.PartKey.init(rawValue:)),
                   let difficulty = item.difficulty.flatMap(GameEngine.Difficulty.init(rawValue:)) else { return }
@@ -161,7 +181,7 @@ final class AppModel {
             case .jam:
                 guard v.free != nil, v.counted else { continue }
                 progress.goalJam(key, needed: item.choruses ?? 1)
-            case .song, .improv:
+            case .song, .improv, .lesson:
                 continue
             }
         }

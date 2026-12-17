@@ -11,24 +11,18 @@
    "text": "Plain triads C, F, G. Left hand plays roots. C7, F7, G7 with both hands: one key in the left, three in the right.",
    "items": [
     {
-     "id": "tutwiler-triads",
-     "kind": "song",
-     "title": "Tutwiler",
-     "detail": "Played to the end with an A (90% or better).",
-     "song": "song-tutwiler-triads",
-     "part": "chords",
-     "difficulty": "medium",
-     "grade": "A"
+     "id": "lesson-1",
+     "kind": "lesson",
+     "title": "12-bar in C",
+     "detail": "Every part of lesson 1.",
+     "module": "W1"
     },
     {
-     "id": "tutwiler-sevens",
-     "kind": "song",
-     "title": "Tutwiler, both hands",
-     "detail": "Played to the end with an A (90% or better).",
-     "song": "song-tutwiler-sevens",
-     "part": "chords",
-     "difficulty": "medium",
-     "grade": "A"
+     "id": "lesson-2",
+     "kind": "lesson",
+     "title": "Make it bluesy",
+     "detail": "Every part of lesson 2.",
+     "module": "W2"
     }
    ]
   },
