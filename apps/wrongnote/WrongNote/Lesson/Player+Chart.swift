@@ -35,13 +35,21 @@ extension Player {
                     : landed.allSatisfy { $0 == .missed } ? .missed : nil
             }
         } else {
-            let row = (bar - start) / PlayChart.barsPerRow
-            let rowTick = (start + row * PlayChart.barsPerRow) * tpBar
-            chart.roll = notes.filter { $0.note.t >= rowTick && $0.note.t < rowTick + PlayChart.barsPerRow * tpBar }.map {
-                PlayChart.Note(id: $0.index, key: $0.note.n, start: Double($0.note.t - rowTick) / Double(tpb),
+            // The strip scrolls (`PlayChart`): the bar before the line to the bars after it,
+            // into the next section when the line nears this one's end.
+            let bpb = Double(tpBar) / Double(tpb)
+            let from = max(0, bar - PlayChart.rollLead), to = min(song.bars, bar + PlayChart.rollBarsShown + 1)
+            let origin = start * tpBar
+            chart.roll = game.notes(from: Double(from * tpBar), to: Double(to * tpBar) - 0.5).map {
+                PlayChart.Note(id: $0.index, key: $0.note.n, start: Double($0.note.t - origin) / Double(tpb),
                                length: Double($0.note.len) / Double(tpb), finger: game.finger($0.index), missed: $0.status == .missed)
             }
-            chart.rollKeys = Self.lanes(notes.map(\.note.n))
+            chart.rollBars = (from..<to).map { PlayChart.RollBar(start: Double($0 - start) * bpb, chord: song.chord(atBar: $0)) }
+            chart.rollNow = Double(bar - start) * bpb + (counting ? 0 : chart.beat)
+            // The lanes of the whole part, so they hold still from section to section.
+            let all = game.notes(from: 0, to: Double(song.bars * tpBar)).map(\.note.n)
+            chart.rollKeys = Self.lanes(all)
+            chart.rollPlayed = Set(all)
         }
         chart.bars = bars
         return chart
@@ -93,17 +101,29 @@ extension Player {
         let line = both ? expected.filter { $0.right == true } : expected
         let melodic = both ? Set(line.map(\.tick)).count == line.count && !line.isEmpty : lesson.rightHand || step.cycle != nil
         if melodic && !expected.isEmpty {
+            // The strip scrolls (`PlayChart`): the bar before the line to the bars after it, the
+            // chorus round again past its last bar (the band loops it).
             let expected = line
-            let row = bar / PlayChart.barsPerRow
-            let rowTick = row * PlayChart.barsPerRow * tpBar
+            let n = max(1, form.count), chorusTicks = n * tpBar
             let ticks = Array(Set(expected.map(\.tick))).sorted()
-            chart.roll = expected.enumerated().filter { $0.element.tick >= rowTick && $0.element.tick < rowTick + PlayChart.barsPerRow * tpBar }.map { i, n in
-                // A step's note has no length of its own: it lasts until the next one, a beat at most.
-                let next = ticks.first { $0 > n.tick } ?? n.tick + tpb
-                let length = min(Double(tpb), Double(next - n.tick)) / Double(tpb)
-                return PlayChart.Note(id: i, key: n.display, start: Double(n.tick - rowTick) / Double(tpb), length: max(0.25, length), finger: n.finger)
+            let at = chart.current ?? bar
+            let from = at - PlayChart.rollLead, to = at + PlayChart.rollBarsShown + 1
+            var notes: [PlayChart.Note] = []
+            for b in from..<to {
+                let f = ((b % n) + n) % n, shift = (b - f) * tpBar
+                for (i, e) in expected.enumerated() where e.bar == f {
+                    // A step's note has no length of its own: it lasts until the next one, a beat at most.
+                    let next = ticks.first { $0 > e.tick } ?? (ticks.first.map { $0 + chorusTicks } ?? e.tick + tpb)
+                    let length = min(Double(tpb), Double(next - e.tick)) / Double(tpb)
+                    notes.append(PlayChart.Note(id: (b - from) * 10_000 + i, key: e.display, start: Double(e.tick + shift) / Double(tpb),
+                                                length: max(0.25, length), finger: e.finger))
+                }
             }
+            chart.roll = notes
+            chart.rollBars = (from..<to).map { b in PlayChart.RollBar(start: Double(b * 4), chord: form[((b % n) + n) % n].chord) }
+            chart.rollNow = Double(at * 4) + (chart.current == nil ? 0 : chart.beat)
             chart.rollKeys = Self.lanes(expected.map(\.display))
+            chart.rollPlayed = Set(expected.map(\.display))
         }
         return chart
     }

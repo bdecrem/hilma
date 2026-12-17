@@ -604,10 +604,10 @@ final class Player {
     }
 
     /// Steps wait on their intro and on Lesson complete, except under DEBUG autoplay, which
-    /// plays the lesson through by itself.
+    /// plays the lesson through by itself (`-Gated 1` keeps autoplay gated, as the app is).
     static var gated: Bool {
         #if DEBUG
-        if UserDefaults.standard.string(forKey: "Autoplay") != nil { return false }
+        if UserDefaults.standard.string(forKey: "Autoplay") != nil, !UserDefaults.standard.bool(forKey: "Gated") { return false }
         #endif
         return true
     }

@@ -8,9 +8,12 @@ import SwiftUI
 ///    is drawn and lights with the click. A dot is a chord you hit and let go; a bar joined
 ///    into one long pill is a chord you play once and hold.
 /// 2. **The melody**, the way a MIDI clip looks: a note is a bar, higher notes sit higher,
-///    longer notes are longer, time runs left to right under one moving line.
-/// 3. **Both at once**: the melody's strip sits right under the chord rows, lined up bar for
-///    bar with the row being played, and the one line runs through both.
+///    longer notes are longer. The strip scrolls: its line stands one bar in from the left,
+///    the bar just played behind it and three bars ahead, each bar's chord over it, across the
+///    end of the chart into what comes next (Bart, 2026-12-16: it showed four bars and then
+///    nothing of bar 5, "this makes the app basically unuseable"; it had moved a row at a time).
+/// 3. **Both at once**: the melody's strip sits right under the chord rows; the chart's line
+///    walks the row being played, the strip's stands still and the notes come to it.
 ///
 /// No notes fall. `PlayChart` is the picture's data; `ChartView` draws it.
 struct PlayChart: Equatable {
@@ -39,7 +42,8 @@ struct PlayChart: Equatable {
         let id: Int
         /// MIDI note (C4 = 60).
         let key: Int
-        /// In beats, from the first bar of the row being played.
+        /// In beats, from the chart's first bar (before it: the bar before; past its end: the
+        /// next section, or the chorus round again).
         let start: Double
         let length: Double
         var finger: Int? = nil
@@ -55,8 +59,15 @@ struct PlayChart: Equatable {
     var beatsPerBar = 4
     /// "Verse · bars 13 to 24 of 49" on a song; empty on a lesson.
     var caption = ""
-    /// The melody of the row being played; nil when the hands play chords only.
+    /// The melody around the line: the bar before it and the bars after; nil when the hands
+    /// play chords only.
     var roll: [Note]? = nil
+    /// Where the strip's line is, in beats from the chart's first bar.
+    var rollNow = 0.0
+    /// Every key the strip's part plays: named in the gutter.
+    var rollPlayed: Set<Int> = []
+    /// The bars the strip shows, each bar's first beat (from the chart's first bar) and chord.
+    var rollBars: [RollBar] = []
     /// The strip's lowest and highest key.
     var rollKeys: ClosedRange<Int> = 60...72
     /// A lesson step whose keys are not a run's: the lowest and the highest key it asks for, so
@@ -69,7 +80,15 @@ struct PlayChart: Equatable {
     /// of a step with figure `hands`, a song's chord part when its shapes fit the hands.
     var hands: HandWalk? = nil
 
+    struct RollBar: Equatable {
+        let start: Double
+        let chord: String
+    }
+
     static let barsPerRow = 4
+    /// The strip: bars on screen, and bars behind its line.
+    static let rollBarsShown = 4
+    static let rollLead = 1
 
     var rows: Int { max(1, (bars.count + Self.barsPerRow - 1) / Self.barsPerRow) }
     var row: Int { (current ?? 0) / Self.barsPerRow }
@@ -135,6 +154,10 @@ struct ChartView: View {
     private func layers(_ chart: PlayChart) -> some View {
         var still = chart
         still.beat = (chart.beat * 4).rounded(.down) / 4
+        // The strip moves every frame: it is drawn with the line, not with the still chart.
+        still.rollNow = 0
+        still.roll = chart.roll.map { _ in [] }
+        still.rollBars = []
         return ZStack {
             ChartCanvas(chart: still, compact: compact, lineOnly: false).equatable()
             ChartCanvas(chart: chart, compact: compact, lineOnly: true)
@@ -179,7 +202,10 @@ private struct ChartCanvas: View, Equatable {
         let rollY = top + rowH * rows + gap
 
         if lineOnly {
-            // The one line: through the row being played, across the gap, through the strip.
+            // The strip under the chords, moving, and its line; then the chart's line.
+            if let notes = chart.roll {
+                roll(&ctx, notes, x: gutter, y: rollY, width: width, height: rollH, beatW: beatW)
+            }
             guard chart.current != nil else { return }
             // Chords alone: the line starts a bar on its first dot and reaches the next bar line
             // as the bar ends, so on every click it stands on that beat's dot (2026-12-12: the
@@ -197,9 +223,6 @@ private struct ChartCanvas: View, Equatable {
             }
             let rowY = top + CGFloat(chart.row) * rowH
             line(&ctx, x: cx, from: rowY + 4, to: rowY + rowH - 6, width: 2, dash: [])
-            guard hasRoll else { return }
-            line(&ctx, x: cx, from: rowY + rowH - 6, to: rollY, width: 1.5, dash: [3, 5], opacity: 0.55)
-            line(&ctx, x: cx, from: rollY, to: rollY + rollH, width: 2, dash: [])
             return
         }
 
@@ -220,8 +243,8 @@ private struct ChartCanvas: View, Equatable {
             rule(&row, from: CGPoint(x: size.width - 0.75, y: y + 6), to: CGPoint(x: size.width - 0.75, y: y + rowH - 10), width: 1.5)
         }
 
-        guard let notes = chart.roll else { return }
-        roll(&ctx, notes, x: gutter, y: rollY, width: width, height: rollH, beatW: beatW)
+        guard chart.roll != nil else { return }
+        lanes(&ctx, x: gutter, y: rollY, width: width, height: rollH)
     }
 
     /// Chords alone: how far into its bar the first beat's dot is centered (under the chord's
@@ -280,47 +303,69 @@ private struct ChartCanvas: View, Equatable {
         }
     }
 
-    /// The melody's strip: a lane a key, a line a beat, a note a bar.
-    private func roll(_ ctx: inout GraphicsContext, _ notes: [PlayChart.Note], x: CGFloat, y: CGFloat, width: CGFloat, height: CGFloat, beatW: CGFloat) {
+    /// The strip's lanes, a lane a key, and the names of the keys it plays and of every C, in
+    /// the gutter: they stand still (the still layer).
+    private func lanes(_ ctx: inout GraphicsContext, x: CGFloat, y: CGFloat, width: CGFloat, height: CGFloat) {
         let lo = chart.rollKeys.lowerBound, hi = chart.rollKeys.upperBound
         let laneH = height / CGFloat(hi - lo + 1)
-        // Named at the left: the keys this row plays, and every C to count from.
-        let played = Set(notes.map(\.key))
         for key in lo...hi {
             let ly = y + CGFloat(hi - key) * laneH
             ctx.fill(Path(CGRect(x: x, y: ly, width: width, height: laneH)), with: .color(KeyboardStrip.isBlack(key) ? Palette.lane : Palette.panel))
-            if laneH >= 9, played.contains(key) || key % 12 == 0 {
+            if laneH >= 9, chart.rollPlayed.contains(key) || key % 12 == 0 {
                 let s = min(compact ? 11 : 13, laneH * 1.05)
-                ctx.draw(Text(PlayChart.name(key)).font(.chartLabel(s)).foregroundColor(played.contains(key) ? Palette.text : Palette.muted),
+                ctx.draw(Text(PlayChart.name(key)).font(.chartLabel(s)).foregroundColor(chart.rollPlayed.contains(key) ? Palette.text : Palette.muted),
                          at: CGPoint(x: x - 8, y: ly + laneH / 2), anchor: .trailing)
             }
         }
-        let total = PlayChart.barsPerRow * chart.beatsPerBar
-        for b in 0...total {
-            let onBar = b % chart.beatsPerBar == 0
-            let gx = x + CGFloat(b) * beatW
+    }
+
+    /// The strip's moving part: a line a beat, each bar's chord at its top, a note a bar, and the
+    /// line that stands one bar in. The window runs from a bar before the line to three after.
+    private func roll(_ ctx: inout GraphicsContext, _ notes: [PlayChart.Note], x: CGFloat, y: CGFloat, width: CGFloat, height: CGFloat, beatW: CGFloat) {
+        let lo = chart.rollKeys.lowerBound, hi = chart.rollKeys.upperBound
+        let laneH = height / CGFloat(hi - lo + 1)
+        let bpb = Double(chart.beatsPerBar)
+        let lead = Double(PlayChart.rollLead) * bpb
+        let pos = chart.rollNow
+        let from = pos - lead
+        let shown = Double(PlayChart.rollBarsShown) * bpb
+        let px: (Double) -> CGFloat = { x + CGFloat($0 - from) * beatW }
+        var c = ctx
+        c.clip(to: Path(CGRect(x: x, y: y, width: width, height: height)))
+        for b in Int(from.rounded(.down))...Int((from + shown).rounded(.up)) {
+            let onBar = (b % chart.beatsPerBar + chart.beatsPerBar) % chart.beatsPerBar == 0
+            let gx = px(Double(b))
             var p = Path()
             p.move(to: CGPoint(x: gx, y: y))
             p.addLine(to: CGPoint(x: gx, y: y + height))
-            ctx.stroke(p, with: .color(onBar ? Palette.muted.opacity(0.45) : Palette.line), lineWidth: onBar ? 1.5 : 1)
+            c.stroke(p, with: .color(onBar ? Palette.muted.opacity(0.45) : Palette.line), lineWidth: onBar ? 1.5 : 1)
         }
-        let pos = chart.current == nil ? -1 : chart.rowBeat
-        for n in notes where chart.rollKeys.contains(n.key) {
+        // The bar's chord in its top lane (a key of air above the highest note: `lanes`).
+        let label = min(compact ? 11 : 13, max(9, laneH * 0.95))
+        for bar in chart.rollBars where bar.start + bpb > from && bar.start < from + shown {
+            let ahead = bar.start + bpb > pos
+            c.draw(Text(bar.chord).font(.chartLabel(label, weight: .semibold)).foregroundColor(ahead ? Palette.text : Palette.muted),
+                   at: CGPoint(x: px(bar.start) + 6, y: y + min(laneH, 18) / 2 + 2), anchor: .leading)
+        }
+        for n in notes where chart.rollKeys.contains(n.key) && n.start + n.length > from && n.start < from + shown {
             let playing = n.start <= pos && pos < n.start + n.length
             let done = n.start + n.length <= pos
-            let rect = CGRect(x: x + CGFloat(n.start) * beatW + 1.5, y: y + CGFloat(hi - n.key) * laneH + 1.5,
+            let rect = CGRect(x: px(n.start) + 1.5, y: y + CGFloat(hi - n.key) * laneH + 1.5,
                               width: max(4, CGFloat(n.length) * beatW - 3), height: max(3, laneH - 3))
             let shape = Path(roundedRect: rect, cornerRadius: min(3, rect.height / 2))
             // Ahead: ivory. Sounding: blue. Behind you: gone grey, or red when it went by unplayed.
             let fill: Color = playing ? Palette.cue : done ? (n.missed ? Palette.bad.opacity(0.75) : Palette.muted.opacity(0.55)) : Palette.ivory
-            ctx.fill(shape, with: .color(fill))
-            if playing { ctx.stroke(shape, with: .color(Palette.onCue.opacity(0.7)), lineWidth: 1.2) }
+            c.fill(shape, with: .color(fill))
+            if playing { c.stroke(shape, with: .color(Palette.onCue.opacity(0.7)), lineWidth: 1.2) }
             if let f = n.finger, f > 0, rect.width >= 13, rect.height >= 11 {
                 let s = min(12, rect.height * 0.95)
-                ctx.draw(Text("\(f)").font(.fingerNumber(s)).foregroundColor(playing ? Palette.onCue : Palette.blackKey),
-                         at: CGPoint(x: rect.minX + 4, y: rect.midY), anchor: .leading)
+                c.draw(Text("\(f)").font(.fingerNumber(s)).foregroundColor(playing ? Palette.onCue : Palette.blackKey),
+                       at: CGPoint(x: rect.minX + 4, y: rect.midY), anchor: .leading)
             }
         }
+        // The line: one bar in, where the notes are played.
+        guard chart.current != nil else { return }
+        line(&c, x: x + CGFloat(lead) * beatW, from: y, to: y + height, width: 2, dash: [])
     }
 
     private func rule(_ ctx: inout GraphicsContext, from a: CGPoint, to b: CGPoint, width: CGFloat) {

@@ -80,13 +80,22 @@ struct HandsFigure: View {
         .onChange(of: held) { _, held in
             guard now == nil, !finished else { return }
             let ok = HandWalk.played(stops[at], held: held)
+            // On: none of the shape's keys still down, or every key down is the next shape's
+            // (played legato, or a chord that shares a note with the next). A wrong key pressed
+            // beside a held shape is neither (it moved the walk on, and on the last shape ended
+            // the part: Bart, 2026-12-16).
+            let shape = Set(stops[at].keys.map { $0.note % 12 })
+            let next = at + 1 < stops.count ? Set(stops[at + 1].keys.map { $0.note % 12 }) : []
+            let lifted = !held.contains { shape.contains($0 % 12) } || (!next.isEmpty && held.allSatisfy { next.contains($0 % 12) })
             if ok, !hit {
                 hit = true
-            } else if hit, !ok {
+            } else if hit, lifted {
                 // The hands lifted: on to the next shape, or past the last one, which ends the part.
                 hit = false
                 if at + 1 < stops.count {
                     index = at + 1
+                    // Already down on it (legato): it counts.
+                    if HandWalk.played(stops[at + 1], held: held) { hit = true }
                 } else {
                     finished = true
                     DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { done() }

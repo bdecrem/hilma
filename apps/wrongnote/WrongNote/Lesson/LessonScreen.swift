@@ -293,7 +293,14 @@ struct CardPanel: View {
                 ScrollView { content }
                     .scrollBounceBehavior(.basedOnSize)
             }
-            PrimaryButton(title: "Continue", action: controls.continueCard)
+            if figure == "find" {
+                // Find it ends itself after its last shape. Its way out is quiet (Bart,
+                // 2026-12-16: COMPLETE came up before the exercise was done; a yellow Continue
+                // under "Play the lit key" reads as the way in, and it ended the part).
+                QuietButton(title: "Skip", action: controls.continueCard)
+            } else {
+                PrimaryButton(title: "Continue", action: controls.continueCard)
+            }
         }
         .padding(compact ? 14 : 24)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)

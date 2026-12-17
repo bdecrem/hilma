@@ -94,6 +94,29 @@ walk matches the part, chords or single notes), titled as that part ("Find the 7
 the walk up"). Leaving it goes back to the map. Look at it with `-Route map -Venue 3 -Goal
 tutwiler-boogie -GoalFind 1`.
 
+## The strip scrolls, and a step ends with its chorus (2026-12-16)
+
+Bart, in Right hand melody: the strip under the chord rows showed the four bars of the row being
+played and nothing of bar 5 ("this makes the app basically unuseable ... THINK LIKE A UX
+designer"), in songs and in the scale steps alike. Now (`PlayChart`, `Player+Chart.swift`) the
+strip scrolls: its line stands one bar in from the left, the bar just played behind it and three
+bars ahead, each bar's chord in the strip's top lane, across a song's section ends and round a
+lesson's chorus. The chord rows above do not move; their own line still walks the row. The lanes
+and their names are the still layer; the notes, the grid and the line are drawn every frame.
+
+A play step judged run by run (a `cycle`: Five notes, The blue note, Both hands) used to pass
+on its second clean run and show Lesson complete in the middle of the chorus, the band and the
+notes still going. It now plays the chorus to its end first (`LessonEngine.handOverAt`), or hands
+over at once if the band is stopped. Find it cards: the way out is a quiet Skip, not a yellow
+Continue (that read as the way in and ended the part), and a wrong key pressed beside a held
+shape no longer counts as letting go of it (it moved the walk on, and on the last shape ended
+the part).
+
+Checks: `-Autoplay perfect -Gated 1 -TestBegin 1` plays a step the way the app runs it (autoplay
+alone is ungated: steps hand over by themselves), with `-SnapshotAt "name:tick,…" -SnapshotDir
+<the app container's tmp>` for pictures (12 ticks a beat); the offscreen picture draws a scroll
+view blank and cannot show a Find walk's place (it lives in the view).
+
 ## A lesson's song: one way to play it (2026-12-15)
 
 There is no Practice / For the A switch any more (Bart played two A runs on its Practice side,

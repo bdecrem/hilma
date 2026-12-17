@@ -267,8 +267,9 @@ enum DebugHooks {
     /// the intro's Start three seconds in, so the keys land in a scored step).
     static func keysIfRequested(_ player: Player) {
         let d = UserDefaults.standard
-        guard let list = d.string(forKey: "TestKeys") else { return }
+        // Also on its own: with `-Autoplay` and `-Gated 1`, autoplay plays a gated step.
         if d.bool(forKey: "TestBegin") { DispatchQueue.main.asyncAfter(deadline: .now() + 3) { player.beginStep() } }
+        guard let list = d.string(forKey: "TestKeys") else { return }
         let at = d.double(forKey: "TestKeysAt") > 0 ? d.double(forKey: "TestKeysAt") : 8
         for (i, n) in list.split(separator: ",").compactMap({ Int($0) }).enumerated() {
             DispatchQueue.main.asyncAfter(deadline: .now() + at + 0.5 * Double(i)) { player.press(n) }

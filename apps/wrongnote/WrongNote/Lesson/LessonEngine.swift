@@ -313,6 +313,11 @@ final class LessonEngine {
     /// over by themselves on the next chorus.
     let gated: Bool
     private var awaiting = false
+    /// A step passed on a run that ends inside the chorus: the tick of the chorus's end, where
+    /// it hands over (Bart, 2026-12-16: "the app is making me do an exercise, but then I get the
+    /// COMPLETE screen before the exercise was completed": two clean three-bar runs passed
+    /// Five notes at bar 6 of the twelve on screen, the band and the strip still going).
+    private var handOverAt: Double?
     /// A lesson just passed: the step the next one starts on (past a closing card), and the card.
     private var completed: (lesson: Int, start: Int)?
     private var completedCard: String?
@@ -489,6 +494,7 @@ final class LessonEngine {
         clean = 0
         attempts = 0
         passed = false
+        handOverAt = nil
         holding = false
         octave = nil
         offOctave = []
@@ -574,6 +580,8 @@ final class LessonEngine {
     /// The transport position being heard now (absolute tick), every display frame. `pending`:
     /// a tempo change waiting for the downbeat.
     func heard(tick: Double, tempo: Double, rolling: Bool, epoch: Int, pending: Int? = nil) {
+        // The band stopped while a passed step played its chorus out: nothing left to finish.
+        let stopped = handOverAt != nil && self.epoch != nil && epoch != self.epoch
         if epoch != self.epoch {
             // First call, or the transport was stopped: it starts again from the top.
             let first = self.epoch == nil
@@ -617,6 +625,11 @@ final class LessonEngine {
             judge(c)
             // A hand-over to a step with another unit length moved the cursor itself.
             if nextChorus == c { nextChorus += 1 }
+        }
+        // A passed step's chorus played out (or the band stopped, the epoch above): over now.
+        if let at = handOverAt, tick >= at || stopped {
+            handOverAt = nil
+            handOver(from: stepIndex)
         }
         update()
     }
@@ -871,8 +884,15 @@ final class LessonEngine {
 
         if passed && gated {
             // The band plays on; the next lesson waits for its button (the module's last lesson
-            // shows Module complete, with nothing next).
-            handOver(from: stepIndex)
+            // shows Module complete, with nothing next). A run that ends inside the chorus: the
+            // chorus is played to its end first, the passed line up.
+            let end = Double((c + 1) * loopTicks)
+            let chorusEnd = (end / Double(chorusTicks)).rounded(.up) * Double(chorusTicks)
+            if chorusEnd > end + 0.5 {
+                handOverAt = chorusEnd
+            } else {
+                handOver(from: stepIndex)
+            }
         } else if passed && stepIndex + 1 < lesson.lessonStepCount {
             // Hand over now: the chorus that just began is the next step's.
             banner = (line, bar(at: heardTick) + 2)
