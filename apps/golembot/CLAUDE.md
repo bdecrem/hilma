@@ -201,7 +201,14 @@ of two humans chatting. Two dist patches change that:
   after the tagged line, or the person is going back and forth with the bot with
   messages tagged to it mixed in. There, doubt means PASS; everywhere else doubt after
   a recent bot reply still means RESPOND. The same rule is in the persona ("PROBABLY
-  NOT FOR YOU"). `patches/test/triage-harness.mjs` reads the rules
+  NOT FOR YOU"). **The agent cannot see its own tag** (same day: the gateway strips
+  the bot's mention from the text, so "@Strays do you want to think about colour
+  schemes" arrived as an untagged line after Luke's lines for Claudia, and Strays
+  answered [PASS] to two messages tagged for it). The only sign of an untagged message
+  is the `[System: ... NOT directly addressed ...]` / `directed at <names>, not you`
+  line that `buildGroupPrompt` adds; no such line means it was tagged for the bot. The
+  persona says so under "HOW TO TELL A TAG"; in the log a tagged message is a
+  `received from` line with no `triage` line before it. `patches/test/triage-harness.mjs` reads the rules
   from `bots/strays/golem.yaml`, so re-run it after editing them (from the iMac or a
   terminal on the mini: inside a Strays job the shell does not hold the gate's sign-in
   and every case fails with "Failed to authenticate"; there, put the gate's prompt for
