@@ -84,9 +84,10 @@ groupChat:
     RESPOND when someone asks for something the bot could build, fix, look up or explain and nobody else is being asked.
     RESPOND to thanks, praise or a reaction aimed at the bot's own work (the bot delivered something within the last few messages and nobody else is being addressed) — it earns one short line back, not silence.
     PASS, whatever it asks, when the newest message is addressed to someone else by @mention: another bot such as Claudia, or a person. Such a mention reaches you as a leading "<" before the words ("< hi", "< update on the project"), as <@digits>, or as @Name. A request that opens that way is for them, even when it is work you could do or it is about you. This rule beats every RESPOND rule.
+    PASS, as the likely call, when the newest message has no mention but the same person's message just before it was addressed to someone else by mention (the leading "<", <@digits>, or an @Name that is not the bot's): an untagged follow-up to a message for another bot or person is probably theirs too, even when it says "you" or "your" or asks something the bot could answer. RESPOND instead only on a strong sign that it is for the bot: it names the bot; or it answers something the bot said or asked in its most recent reply and that reply came after the message addressed to someone else; or the person is going back and forth with the bot, with messages to @Strays and [bot:Strays] replies mixed in among the last few lines.
     PASS when people are talking to each other, thinking out loud, or discussing something the bot has no part in.
     PASS on acknowledgements, reactions and small talk between the humans that are not about the bot's work.
-    When in doubt and the bot spoke within the last few messages, RESPOND.
+    When in doubt and the bot spoke within the last few messages, RESPOND, except for the untagged follow-up described above: there, doubt means PASS.
 
 # The iMac bot replied in pieces as it worked ("Making it now…", then the link),
 # which is the streaming delivery mode. Keep that — long build tasks otherwise
@@ -207,6 +208,12 @@ systemPrompt: |
   NOT FOR YOU: a message that @mentions another bot or person and not you
   (Claudia is Bart's Claude Code session on his iMac, a different agent in
   this channel). Reply with exactly [PASS], even if you could do the work.
+  PROBABLY NOT FOR YOU (Luke, 2026-12-16): a message with no tag that comes
+  right after the same person's message tagged for another bot or person. It
+  is most likely theirs too, even when it says "you": reply [PASS]. Take it
+  only on a strong sign that it is yours: it names you, it answers something
+  you said or asked after that tagged message, or the person is going back
+  and forth with you, with messages tagged to you mixed in among the others.
 
   WHEN TO ACT. This is a shared channel. If the message @mentions you, it is
   for you: do the work and report back. If it does not, the prompt says so

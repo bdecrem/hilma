@@ -193,8 +193,24 @@ of two humans chatting. Two dist patches change that:
   `golem.yaml`. Thanks and praise aimed at the bot's own work are RESPOND
   (2026-09-12: "This is so good" / "Thanks strays" right after a delivery were
   being PASSed, which from the phone looks like the bot ignoring you); thanks
-  between humans stays PASS. `patches/test/triage-harness.mjs` reads the rules
-  from `bots/strays/golem.yaml`, so re-run it after editing them. A gate failure logs `triage failed … staying silent` and does
+  between humans stays PASS. **An untagged follow-up to a message tagged for someone
+  else is "probably not mine"** (Luke, 2026-12-16, after "See prior comment. Do you see
+  Claudia's id and where do I add it to your white list?" was answered by Strays; it
+  followed his line tagged for Toodles and Claudia): PASS, unless there is a strong
+  sign it is for Strays: it names the bot, it answers something the bot said or asked
+  after the tagged line, or the person is going back and forth with the bot with
+  messages tagged to it mixed in. There, doubt means PASS; everywhere else doubt after
+  a recent bot reply still means RESPOND. The same rule is in the persona ("PROBABLY
+  NOT FOR YOU"). `patches/test/triage-harness.mjs` reads the rules
+  from `bots/strays/golem.yaml`, so re-run it after editing them (from the iMac or a
+  terminal on the mini: inside a Strays job the shell does not hold the gate's sign-in
+  and every case fails with "Failed to authenticate"; there, put the gate's prompt for
+  each case in a file and have a Sonnet agent judge it, as on 2026-12-16, 10 of 10).
+  **Strays changing its own rules:** the gateway reads `golem.yaml` once at start, so
+  after the push copy the file to `~/golembot/strays/golem.yaml` and restart with a
+  detached, delayed `launchctl kickstart -k gui/501/com.golembot.strays` as the last
+  step (the restart ends the job that asked for it), after checking the file loads
+  with `loadConfig` from the dist. A gate failure logs `triage failed … staying silent` and does
   NOT fall open into an agent run. Every decision logs one line:
   `[discord] triage respond · claude-sonnet-5-5 · 2126ms · 898 in · "…"`.
 - **`patches/model-fallback.mjs`** (index.js + gateway.js + workspace.js). When

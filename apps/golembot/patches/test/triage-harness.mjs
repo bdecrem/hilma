@@ -22,6 +22,8 @@ function botSaid(text) {
     JSON.stringify({ ts: new Date(tick()).toISOString(), sessionKey: groupKey, role: 'assistant', content: text }) + '\n', { flag: 'a' });
 }
 const human = (who, text) => ({ senderName: who, text, isBot: false, ts: tick() });
+// A bot reply at its own place in the conversation (pre/botSaid puts it after every human line).
+const bot = (text) => ({ botReply: true, text, ts: tick() });
 
 const cases = [
   { name: 'two humans chatting', expect: 'pass',
@@ -44,13 +46,32 @@ const cases = [
     hist: [human('bartdecrem', 'Hi')] },
   { name: 'hello to another human', expect: 'pass',
     hist: [human('bartdecrem', 'hi kira, you around?')] },
+  // Luke, 2026-12-16: an untagged follow-up to a message tagged for another bot is probably not Strays'.
+  { name: 'untagged follow-up to a message tagged for another bot', expect: 'pass',
+    hist: [human('bartdecrem', '@Strays is Claudia on your list?'), bot('Yes, Claudia is on my list with you and Luke.'),
+      human('lmiratrix', "< < < we're going to let Toodles & Claudia talk to each other. Toodles, what do you need from Claudia to add her?"),
+      human('lmiratrix', "See prior comment. Do you see Claudia's id and where do I add it to your white list?")] },
+  { name: 'untagged follow-up, cold channel', expect: 'pass',
+    hist: [human('lmiratrix', '< can you check docs/FIDEAUX.md and tell me who wrote it?'), human('lmiratrix', 'and fix the typo in the title while you are in there')] },
+  { name: 'untagged answer to the bot\'s own question, after a tagged line', expect: 'respond',
+    hist: [human('lmiratrix', '< < Toodles and Claudia, try talking to each other'), human('lmiratrix', 'why did that trigger you? You should not have seen that.'),
+      bot('That message had no tag on it, so nothing marked it as Toodles\'s. Want me to add a rule that an untagged follow-up to a message tagged for another bot is also not mine?'),
+      human('lmiratrix', 'lets make that rule "probably not mine"')] },
+  { name: 'interleaved with messages tagged to the bot', expect: 'respond',
+    hist: [human('lmiratrix', '@Strays put a page at /party with the address'), bot('Done. https://ola.cx/party'),
+      human('lmiratrix', '< did you see the page Strays made?'), human('lmiratrix', '@Strays make the title bigger'), bot('Bigger now, same link.'),
+      human('lmiratrix', '< look again'), human('lmiratrix', 'now make the title blue and push it')] },
 ];
 
 let fails = 0;
 for (const c of cases) {
   rmSync(join(dir, '.golem', 'history', 'discord:123.jsonl'), { force: true });
   c.pre?.();
-  const hist = c.hist;
+  for (const m of c.hist.filter((m) => m.botReply)) {
+    writeFileSync(join(dir, '.golem', 'history', 'discord:123.jsonl'),
+      JSON.stringify({ ts: new Date(m.ts).toISOString(), sessionKey: groupKey, role: 'assistant', content: m.text }) + '\n', { flag: 'a' });
+  }
+  const hist = c.hist.filter((m) => !m.botReply);
   const last = hist[hist.length - 1];
   const t0 = Date.now();
   const v = await triageMessage({ dir, config, gc, groupKey, hist, senderName: last.senderName, userText: last.text, verbose: true, channelType: 'discord' });
