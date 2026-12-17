@@ -107,7 +107,10 @@ page and its spreadsheet are files in `~/fda-study/reports/2026/` on the mini, s
 - The 2026 drugs have no rows in the sheet's columns: no committee vote, withdrawal or "trials in approval".
 - Run order, from `ingest/year2026/`: `search.py`, `download.py`, `~/fda-study-2026/venv/bin/python report.py`
   (openpyxl), copy the dossier to the mini, then there `FDA_2026_WORK=~/fda-study/2026 python3 ingest/year2026/load.py`
-  and copy `dossier/report/index.html` and the `.xlsx` into `~/fda-study/reports/2026/`. `work.py` holds the paths and
+  and copy `dossier/report/index.html` and the `.xlsx` into `~/fda-study/reports/2026/`. Then, there, `FDA_2026_WORK=~/fda-study/2026
+  ~/fda-study/venv/bin/python ingest/year2026/classic_sheet.py` writes the second download, "FDA novel drugs 2026, Robert's
+  layout.xlsx": the 2016-2024 sheet's 75 columns, a tab with one row per study and a tab with one row per drug (that
+  drug's first study in the clinicaltrials.gov download on its row). `work.py` holds the paths and
   writes the progress page's `status.json` (a throwaway page served from the iMac while the run was watched).
 
 6. `boxed.py`: `boxed_at_approval` and `boxed_warning_about`, read from each drug's approved label in the library.
