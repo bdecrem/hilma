@@ -1,10 +1,7 @@
-// A note to Bart every time a new number joins (and the email sender that
-// send.ts reuses for the demo number): an iMessage to his phone,
-// plus the same note by email (SendGrid, same sender the rest of hilma uses)
-// for when that account has sends again. Never throws: a failed note must
-// not block a sign-up.
-
-import { sendIMessage } from '@/lib/f2/bluebubbles'
+// A note to Bart every time a new number joins, by email (SendGrid, same
+// sender the rest of hilma uses). It was also an iMessage until 2026-12-17,
+// when Bart asked for Onething's texts to him to stop. Never throws: a failed
+// note must not block a sign-up.
 
 const TO = 'bdecrem@gmail.com'
 export const BART = '+16508989508'
@@ -12,19 +9,7 @@ export const BART = '+16508989508'
 export type SignupSource = 'web' | 'imessage' | 'manual'
 
 export async function notifySignup(phone: string, source: SignupSource, userId: string): Promise<void> {
-  await Promise.all([textBart(phone, source), emailSignup(phone, source, userId)])
-}
-
-async function textBart(phone: string, source: SignupSource): Promise<void> {
-  if (phone === BART) return
-  const how = { web: 'signed in on the site', imessage: 'texted "onething"', manual: 'was added by hand' }[source]
-  try {
-    // Not "Onething: …" — that is the force prefix, and this note lands in the
-    // same chat as Bart's own answers (core.ts OWN_TEXT knows this wording).
-    await sendIMessage({ addresses: [BART], text: `New Onething sign-up: ${phone} (${how}).` })
-  } catch (e) {
-    console.error('[onething] sign-up text failed:', e)
-  }
+  await emailSignup(phone, source, userId)
 }
 
 async function emailSignup(phone: string, source: SignupSource, userId: string): Promise<void> {

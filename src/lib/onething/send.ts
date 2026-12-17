@@ -17,6 +17,15 @@ export function isDemoPhone(phone: string): boolean {
   return DEMO_PHONES.has(phone)
 }
 
+/// Numbers that get no daily texts (10am question, 10pm reminder) and no
+/// sign-up notes. Bart asked for his to stop, 2026-12-17. Texts they ask for
+/// still go out: a sign-in code, the reply to a sentence they send.
+export const QUIET_PHONES = new Set([BART])
+
+export function isQuietPhone(phone: string): boolean {
+  return QUIET_PHONES.has(phone)
+}
+
 export async function sendText(args: SendArgs): Promise<void> {
   const to = 'addresses' in args ? args.addresses[0] : undefined
   if (to && isDemoPhone(to)) {

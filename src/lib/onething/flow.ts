@@ -4,7 +4,7 @@
 
 import { f2Supabase } from '@/lib/f2/supabase'
 import { downloadAttachment, isImageAttachment, type BBAttachment } from '@/lib/f2/bluebubbles'
-import { isDemoPhone, sendText } from './send'
+import { isDemoPhone, isQuietPhone, sendText } from './send'
 import {
   GRACE_HOUR, addDays, buddyCopy, confirmText, dueFor, ensureUser, findEntry, findUserByPhone, listEntries,
   localDay, localHour, looksLikeOurs, normalizeHandle, photoText, promptText, recordEntry, reminderText, scoreboard,
@@ -26,6 +26,8 @@ export async function tick(now = new Date()): Promise<{ prompted: string[]; remi
     // The demo account gets no daily texts: they land on Bart's own phone, every
     // day. Its sign-in code and welcome still go out, so the account still works.
     if (isDemoPhone(user.phone)) continue
+    // Numbers that asked for no daily texts (Bart, 2026-12-17).
+    if (isQuietPhone(user.phone)) continue
     // One number that cannot be reached (a test account, a dead line) must not
     // stop the loop: everyone after it still gets their text this hour, and the
     // failed one is retried next hour because its day markers stay unset.
