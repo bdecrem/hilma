@@ -171,6 +171,7 @@ final class AudioEngine {
             return
         }
         updateLatency()
+        homeOutput = currentOutput
         log.info("engine started at \(self.sampleRate) Hz, buffer \(self.bufferFrames) frames")
     }
 
@@ -179,11 +180,48 @@ final class AudioEngine {
         Int((AVAudioSession.sharedInstance().ioBufferDuration * sampleRate).rounded())
     }
 
+    /// The sound device went away under the band, and came back. A USB interface that drops off
+    /// its port takes a few seconds and several of these notices to return (2026-12-12: Bart's
+    /// Volt 476P dropped off USB every 78 s, with any app playing), so "back" is said once the
+    /// engine runs on the device it had before (the Mac plays through its own speakers while the
+    /// interface is gone, which is not "back"), or after eight seconds on whatever there is.
+    var onOutputLost: (() -> Void)?
+    var onOutputBack: (() -> Void)?
+    private var lostAt: Date?
+    private var homeOutput: String?
+    private var settle: DispatchWorkItem?
+
+    private var currentOutput: String? { AVAudioSession.sharedInstance().currentRoute.outputs.first?.uid }
+
     private func restart() {
         log.info("engine configuration changed; restarting")
-        guard !engine.isRunning else { return }
-        try? engine.start()
-        updateLatency()
+        if lostAt == nil {
+            lostAt = Date()
+            onOutputLost?()
+        }
+        if !engine.isRunning { try? engine.start() }
+        settleAfter(1)
+    }
+
+    private func settleAfter(_ seconds: Double) {
+        settle?.cancel()
+        let work = DispatchWorkItem { [weak self] in
+            guard let self, let lostAt = self.lostAt else { return }
+            if !self.engine.isRunning { try? self.engine.start() }
+            let waited = Date().timeIntervalSince(lostAt)
+            let home = self.homeOutput == nil || self.currentOutput == self.homeOutput
+            guard self.engine.isRunning, home || waited > 8 else {
+                if waited < 30 { self.settleAfter(0.5) }
+                return
+            }
+            self.updateLatency()
+            self.homeOutput = self.currentOutput
+            self.lostAt = nil
+            self.log.info("output back after \(Int(waited * 1000)) ms")
+            self.onOutputBack?()
+        }
+        settle = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + seconds, execute: work)
     }
 
     private func updateLatency() {

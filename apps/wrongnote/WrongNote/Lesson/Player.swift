@@ -80,6 +80,8 @@ final class Player {
     /// The lesson's band holds where the chorus rail was dragged (`seekLesson`): the next Play
     /// counts in from there.
     @ObservationIgnored private var heldBySeek = false
+    /// The band was stopped because the sound device dropped out; it counts back in when it returns.
+    @ObservationIgnored private var heldByOutput = false
     /// Tap mode (a phone with no keyboard): the notes each finger (by id) holds down.
     @ObservationIgnored private var taps: [Int: [Int]] = [:]
     /// Computer keyboard: the notes each key (by semitone) holds down.
@@ -303,6 +305,25 @@ final class Player {
         applyInstrument()
         wire()
         resume()
+
+        // The sound device dropped out mid-step: the band stops there and then (a hole in the
+        // music cannot be played through), and once the device is back it counts in from the
+        // top of the step, as after a tempo change. A song is left to play on.
+        audio.onOutputLost = { [weak self] in
+            guard let self, self.playing, self.game == nil, !self.practice, !self.demo,
+                  self.engine.step.kind != .card, !self.engine.isAwaiting else { return }
+            self.lessonLog.info("sound device lost: the band stops")
+            self.heldByOutput = true
+            self.stopKeepingPending()
+        }
+        audio.onOutputBack = { [weak self] in
+            guard let self, self.heldByOutput else { return }
+            self.heldByOutput = false
+            guard !self.playing, self.game == nil, !self.practice, !self.demo,
+                  self.engine.step.kind != .card, !self.engine.isAwaiting else { return }
+            self.lessonLog.info("sound device back: counting in")
+            self.fromTheTop()
+        }
 
         midi.onNote = { [weak self] n in
             guard let self else { return }
@@ -667,6 +688,7 @@ final class Player {
         if demo { endDemo(stop: false) }
         demoEnded = false
         heldBySeek = false
+        heldByOutput = false
         fromTheTop()
     }
 
@@ -699,11 +721,13 @@ final class Player {
             audio.send(.countIn(beats: 4))
         }
         heldBySeek = false
+        heldByOutput = false
         audio.send(playing ? .pause : .play)
     }
 
     func stop() {
         heldBySeek = false
+        heldByOutput = false
         audio.send(.stop)
     }
 
