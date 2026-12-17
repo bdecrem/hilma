@@ -30,3 +30,7 @@ the page of the three first directions (`public/design/casbs-agents/`); made by 
   small icon is shown next to. Luke asked for these after the components were named; a new component gets a row there.
 - Look: `node scripts/design/casbs-workshop/shots.mjs <dir> [base]` (whole page at 1440 and 390, icons, parts and names apart).
   The dev server serves it at `/design/casbs-agents/workshop/index.html`; Vercel also without `index.html`.
+
+**Blueprint is built** (Dec 17, 2026): a fourth look on the site (`[data-theme="blueprint"]` in the Workshop's
+`public/site.css`, icons in `LOOK_ICONS` in its `lib/views.mjs`) and in both apps (`apps/workshop/Shared/Blueprint.swift`).
+Bart, the same day: four themes, each covering its colours and its own icons, the icons only in that theme.
