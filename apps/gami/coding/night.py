@@ -85,10 +85,9 @@ while True:
     except Exception: pass
     l=lim(); S['state']='SAVING'; S['note']=stop[:120]; save()
     if stop.startswith('week at') or l.get('week',0)>=a.week_cap or (l.get('status')=='rejected' and 'seven' in str(l.get('type'))): S['state']='STOPPED'; S['note']=f"weekly reserve reached ({l.get('week',0):.0%})"; break
-    if stop.startswith('reserve kept'): S['state']='STOPPED'; S['note']=stop; break
     if stop=='time is up': continue
-    if l.get('five',0)>=.97 or 'five_hour' in stop or (l.get('status')=='rejected' and l.get('five_reset',0)>time.time()):
-        w=min(l.get('five_reset',time.time()+600)+90,UNTIL); S['state']='WAITING'; S['note']=f"five-hour window full, starts again {hm(w)}"; status(); odd=0
+    if stop.startswith('reserve kept') or l.get('five',0)>=.97 or 'five_hour' in stop or (l.get('status')=='rejected' and l.get('five_reset',0)>time.time()):
+        w=min(l.get('five_reset',time.time()+600)+90,UNTIL); S['state']='WAITING'; S['note']=f"five-hour window used up to its limit, starts again {hm(w)}"; status(); odd=0
         while time.time()<w: time.sleep(30)
         continue
     odd=0 if done()>n0 else odd+1

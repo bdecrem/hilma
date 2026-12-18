@@ -8,8 +8,9 @@ and another Claude account. Nothing is running anywhere: the run was stopped by 
 further down are from Dec 17, 4:15 pm, and are out of date.
 
 - **Done: 889 of 1,609** (829 included, 60 excluded, 5113 decisions, no open check problems), all with the
-  same model, effort and `system.md` as the first 290. **Bart stopped the run by hand on Dec 18 at 10:16 am; nothing is
-  running anywhere.** 720 studies are left.
+  same model, effort and `system.md` as the first 290. Bart stopped the run by hand on Dec 18 at 10:16 am, then renewed the Air's plan and
+  **started it again on the MacBook Air the same day; it runs there until every study is coded** (`PROGRESS.md` has the
+  count). Do not start a second run on another machine: two runs would code the same studies twice. 720 studies are left.
 - **Everything is on the MacBook Air only: `~/gami-coding-2026-12-17/`** (`out/` = the results, `logs/run.jsonl` = one
   line per study). The Air cannot reach the mini by ssh, so the mini and the iMac still hold only the first 290.
   To move it: `tar czf ~/Desktop/gami/results.tar.gz -C ~/gami-coding-2026-12-17 out logs`, then
