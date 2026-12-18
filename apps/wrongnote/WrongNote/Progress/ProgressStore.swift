@@ -239,7 +239,29 @@ final class ProgressStore {
         practiced(.stage, id: r.song)
         award("stage·\(r.id)", kind: "stage", points: Improv.XP.stage)
         master(run)
+        if run.fullCombo, run.difficulty != GameEngine.Difficulty.adaptive.rawValue {
+            award(Self.fullComboID(song: run.song, part: run.part, difficulty: run.difficulty), kind: "fullcombo", points: Improv.XP.fullCombo)
+        }
         return r
+    }
+
+    /// What an XP entry paid, nil when it has not been paid.
+    func paid(_ id: String) -> Int? { snapshot.xp.first { $0.id == id }?.points }
+
+    // MARK: Full combo
+
+    /// A full combo (`GameEngine.Result.fullCombo`) is kept as the XP it paid, so it merges
+    /// between devices with the XP (Bart, 2026-12-17: "Fc should get me a gold star on that level").
+    static func fullComboID(song: String, part: String, difficulty: String) -> String {
+        "fullcombo·\(song)·\(part)·\(difficulty)"
+    }
+
+    /// A full combo on this level of the song's part, or on a harder rung of it.
+    func fullCombo(song: String, part: String, difficulty: String) -> Bool {
+        let ladder: [GameEngine.Difficulty] = [.beginner, .easy, .easyPlus, .medium, .hard]
+        let rungs = GameEngine.Difficulty(rawValue: difficulty).flatMap { d in ladder.firstIndex(of: d).map { Array(ladder[$0...]) } }
+            ?? GameEngine.Difficulty(rawValue: difficulty).map { [$0] } ?? []
+        return rungs.contains { paid(Self.fullComboID(song: song, part: part, difficulty: $0.rawValue)) != nil }
     }
 
     // MARK: Mastery
@@ -286,7 +308,7 @@ final class ProgressStore {
     private func master(song: String, part: String, difficulty: String, grade: String, on date: Date) -> Int? {
         guard Self.masters(grade, difficulty: difficulty), let d = GameEngine.Difficulty(rawValue: difficulty) else { return nil }
         let points = Improv.XP.mastery(d)
-        return award(Self.masteryID(song: song, part: part, difficulty: difficulty), kind: "mastery", points: points, on: date) ? points : nil
+        return award(Self.masteryID(song: song, part: part, difficulty: difficulty), kind: "mastery", points: points, on: date)
     }
 
     /// The A runs already on the board from before mastery existed master their levels (once,
@@ -434,13 +456,39 @@ final class ProgressStore {
         s.xp.reduce(0) { $0 + $1.points } + s.goals.values.filter { $0.done != nil }.count * Improv.XP.goal
     }
 
-    /// Pays `points` once for `id`; false when it already has.
+    /// Pays `points` once for `id`, times the day's boost (`boost`); returns what it paid, nil
+    /// when it already has. What an entry paid is kept, so a later gap never takes XP back.
     @discardableResult
-    func award(_ id: String, kind: String, points: Int, on date: Date = Date()) -> Bool {
-        guard !snapshot.xp.contains(where: { $0.id == id }) else { return false }
-        snapshot.xp.append(XPEntry(id: id, day: Self.day(date), kind: kind, points: points))
+    func award(_ id: String, kind: String, points: Int, on date: Date = Date()) -> Int? {
+        guard !snapshot.xp.contains(where: { $0.id == id }) else { return nil }
+        let paid = Int((Double(points) * boost(on: date).multiplier).rounded())
+        snapshot.xp.append(XPEntry(id: id, day: Self.day(date), kind: kind, points: paid))
         save()
-        return true
+        return paid
+    }
+
+    // MARK: Boost
+
+    /// The streak as a multiplier on XP (Bart, 2026-12-17: "streak can be a multiplier on XP"):
+    /// ×1 plus 0.1 for every other day played in the last `boostWindow` days, today counted, so
+    /// ×2 for eleven days running. A missed day costs 0.1, not the whole run: a gap is a step
+    /// back, never a reset to nothing.
+    static let boostWindow = 11
+
+    struct Boost: Equatable {
+        /// Days played in the window, today included.
+        let played: Int
+        var multiplier: Double { 1 + Double(max(0, played - 1)) / 10 }
+        /// "×1.7"
+        var label: String { String(format: "×%.1f", multiplier) }
+    }
+
+    func boost(on date: Date = Date()) -> Boost { Self.boost(days: snapshot.days, on: date) }
+
+    static func boost(days: [String], on date: Date = Date(), calendar: Calendar = .current) -> Boost {
+        let set = Set(days)
+        let window = (0..<boostWindow).map { day(calendar.date(byAdding: .day, value: -$0, to: date)!, calendar: calendar) }
+        return Boost(played: window.filter(set.contains).count)
     }
 
     // MARK: Goals

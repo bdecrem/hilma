@@ -105,6 +105,10 @@ final class GameEngine {
             let judgment: Judgment
         }
 
+        /// The combo never broke: every note played (a finger dropped from a chord that was
+        /// played still counts, as it keeps the combo) and no wrong key.
+        var fullCombo: Bool { notes > 0 && wrong == 0 && maxCombo == notes - missed }
+
         /// The letter from the accuracy; an S ("every note where it belongs") wants the timing
         /// as clean, else it is an A.
         static func grade(accuracy: Double, timing: Double = 1) -> String {

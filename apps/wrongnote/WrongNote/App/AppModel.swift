@@ -319,7 +319,7 @@ final class AppModel {
         #endif
         state.phase = .reviewed(review, id: id)
         if !ProgressStore.readOnly {
-            if progress.award("improv·\(id ?? UUID().uuidString)", kind: "improv", points: Improv.XP.improv) { state.xp += Improv.XP.improv }
+            if let paid = progress.award("improv·\(id ?? UUID().uuidString)", kind: "improv", points: Improv.XP.improv) { state.xp += paid }
             for ((level, item), g) in zip(goals, state.goals) where g.met && progress.goal(plan.key(level, item)).done == nil {
                 progress.goalImprov(plan.key(level, item))
                 state.xp += Improv.XP.goal

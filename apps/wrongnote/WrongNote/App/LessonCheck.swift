@@ -1268,10 +1268,17 @@ enum LessonCheck {
         let first = xpStore.award("improv·r1", kind: "improv", points: Improv.XP.improv)
         let again = xpStore.award("improv·r1", kind: "improv", points: Improv.XP.improv)
         xpStore.goalImprov(k(3))
-        check("xp: an award pays once; a done goal is worth its 100 on top", first && !again && xpStore.xp == Improv.XP.improv + Improv.XP.goal)
+        check("xp: an award pays once; a done goal is worth its 100 on top", first == Improv.XP.improv && again == nil && xpStore.xp == Improv.XP.improv + Improv.XP.goal)
         xpStore.practiced(.lesson, id: "S1m·3")
         xpStore.practiced(.lesson, id: "S1m·3")
         check("xp: a lesson finished pays once a day", xpStore.xp == Improv.XP.improv + Improv.XP.goal + Improv.XP.lesson)
+        let cal0 = Calendar(identifier: .gregorian)
+        let day0 = cal0.date(from: DateComponents(year: 2026, month: 3, day: 11))!
+        let run11 = (0..<11).map { ProgressStore.day(cal0.date(byAdding: .day, value: -$0, to: day0)!, calendar: cal0) }
+        check("boost: one day is ×1, eleven running is ×2, a gap costs 0.1",
+              ProgressStore.boost(days: [run11[0]], on: day0, calendar: cal0).multiplier == 1
+              && ProgressStore.boost(days: run11, on: day0, calendar: cal0).multiplier == 2
+              && abs(ProgressStore.boost(days: run11.filter { $0 != run11[3] }, on: day0, calendar: cal0).multiplier - 1.9) < 1e-9)
         var xa = ProgressStore.Snapshot(), xb = ProgressStore.Snapshot()
         xa.xp = [.init(id: "improv·r1", day: "2026-11-04", kind: "improv", points: 30), .init(id: "stage·s1", day: "2026-11-04", kind: "stage", points: 10)]
         xb.xp = [.init(id: "improv·r1", day: "2026-11-04", kind: "improv", points: 30), .init(id: "version·r1", day: "2026-11-05", kind: "version", points: 50)]

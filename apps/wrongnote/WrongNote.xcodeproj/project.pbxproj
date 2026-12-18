@@ -392,6 +392,7 @@
 		492F87E4838A7CAAC8C6F20F /* rho-65-3.caf in Resources */ = {isa = PBXBuildFile; fileRef = 5C5C1AA4A0DC1AC1525F11F0 /* rho-65-3.caf */; };
 		493D26E0E777848A720DD639 /* sax-50-s.caf in Resources */ = {isa = PBXBuildFile; fileRef = A74369B55B0771399D718802 /* sax-50-s.caf */; };
 		494389324C97CB4A644BC8F9 /* gz-bass-15-33-44.caf in Resources */ = {isa = PBXBuildFile; fileRef = E92643A124D448D1A7EE0BEA /* gz-bass-15-33-44.caf */; };
+		496D3831CCBC4F880F07A382 /* Ranks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B46F753C228DADD2817B56D /* Ranks.swift */; };
 		497C4F0C664EE2178C9EF1BF /* saxl-82.caf in Resources */ = {isa = PBXBuildFile; fileRef = 8121E1261013E93A48D21C99 /* saxl-82.caf */; };
 		498EE596D955BA514ECCB394 /* pno-85-1.caf in Resources */ = {isa = PBXBuildFile; fileRef = 7E2525CF78AE6776F8CD1DF5 /* pno-85-1.caf */; };
 		49DCA15010C8F6A7570D21BE /* Caprasimo-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C854261ACA01BFD7E6C8A361 /* Caprasimo-Regular.ttf */; };
@@ -1557,6 +1558,7 @@
 		2AE64F517BA3761330686D87 /* pno-91-1.caf */ = {isa = PBXFileReference; path = "pno-91-1.caf"; sourceTree = "<group>"; };
 		2AED2E7C38E7DD66AE79B5A8 /* gtr-37-4-1.caf */ = {isa = PBXFileReference; path = "gtr-37-4-1.caf"; sourceTree = "<group>"; };
 		2B206191F1AC5DB4045C9687 /* launch-deep-b3.caf */ = {isa = PBXFileReference; path = "launch-deep-b3.caf"; sourceTree = "<group>"; };
+		2B46F753C228DADD2817B56D /* Ranks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ranks.swift; sourceTree = "<group>"; };
 		2B4C10A4FD3B99065CD63854 /* syn-bleep-63-1.caf */ = {isa = PBXFileReference; path = "syn-bleep-63-1.caf"; sourceTree = "<group>"; };
 		2B9E657168CAC1CBB9A81D4D /* rl-shk-2.caf */ = {isa = PBXFileReference; path = "rl-shk-2.caf"; sourceTree = "<group>"; };
 		2BF0A4A49F95CC82651F2E9C /* gz-bass-20-35-44.caf */ = {isa = PBXFileReference; path = "gz-bass-20-35-44.caf"; sourceTree = "<group>"; };
@@ -2733,6 +2735,7 @@
 				D9F67145D9DDD536466E5AA1 /* MapScreen.swift */,
 				FB68C8E8A79A3AC3E8837E2B /* ModuleScreen.swift */,
 				DCDAD4442DE74C67A4A33CFE /* QuizScreen.swift */,
+				2B46F753C228DADD2817B56D /* Ranks.swift */,
 				08B2E887843C8FCB62EE4ECA /* ReadingModuleScreen.swift */,
 				373D28C80E7E5D8CFEF094A1 /* ResultScreen.swift */,
 				0F8881DD567C4FF86432EEBA /* SettingsScreen.swift */,
@@ -5536,6 +5539,7 @@
 				CE8CA3DF9171A99700574682 /* Quiz.swift in Sources */,
 				C93C753E967B39FA08EE5711 /* QuizScreen.swift in Sources */,
 				BA803A0D7EAC7C960C7CC7D7 /* Rack.swift in Sources */,
+				496D3831CCBC4F880F07A382 /* Ranks.swift in Sources */,
 				95E3DEC1F2E8B5A201B0165E /* Reading.swift in Sources */,
 				B1050A86E3B7FB96A94C5B25 /* ReadingModuleScreen.swift in Sources */,
 				0CEB34DA26FADB55F94406D4 /* ReadingStage.swift in Sources */,

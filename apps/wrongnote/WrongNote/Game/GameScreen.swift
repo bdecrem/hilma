@@ -112,6 +112,8 @@ struct GameState {
     /// The XP this run paid for mastering its level, the first time (the result card's brass
     /// line); and whether the level being played is mastered.
     var mastery: Int? = nil
+    /// The run was a full combo: the XP it paid the first time, 0 when the level had one already.
+    var fullCombo: Int? = nil
     var mastered = false
     var board: [ProgressStore.ScoreRecord] = []
     var sections: [Song.Section] = []
@@ -906,6 +908,7 @@ struct GameResultPanel: View {
                     VStack(alignment: .leading, spacing: 14) {
                         headline
                         masteryBadge
+                        fullComboBadge
                         verdict
                         chips
                         StaffLines(spacing: 3)
@@ -988,7 +991,10 @@ struct GameResultPanel: View {
                         .dataLabel(11, weight: .semibold)
                         .foregroundStyle(rank == 0 ? Palette.signal : Palette.muted)
                 }
-                if !compact { masteryBadge }
+                if !compact {
+                    masteryBadge
+                    fullComboBadge
+                }
             }
         }
     }
@@ -996,6 +1002,25 @@ struct GameResultPanel: View {
     /// Mastered for the first time: the level and its XP in brass (the level's chip on the card
     /// turns brass too). Under the accuracy on the Mac; on the phone a row of its own under the
     /// headline (beside the grade it is wider than the card).
+    /// A full combo: a gold star, and the XP the first time. The level's stop on the map gets
+    /// the same star when this is its song.
+    @ViewBuilder private var fullComboBadge: some View {
+        if let xp = state.fullCombo {
+            HStack(spacing: 6) {
+                Image(systemName: "star.fill")
+                    .font(.system(size: compact ? 12 : 14, weight: .semibold))
+                Text(xp > 0 ? "Full combo · +\(xp) XP" : "Full combo")
+                    .dataLabel(compact ? 11 : 12, weight: .semibold)
+                    .lineLimit(1)
+            }
+            .foregroundStyle(Palette.ground)
+            .padding(.horizontal, 10)
+            .frame(height: compact ? 26 : 28)
+            .background(Capsule().fill(Palette.mastery))
+            .accessibilityElement(children: .combine)
+        }
+    }
+
     @ViewBuilder private var masteryBadge: some View {
         if let xp = state.mastery {
             HStack(spacing: 6) {

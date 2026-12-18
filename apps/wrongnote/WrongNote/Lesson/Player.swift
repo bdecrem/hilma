@@ -51,6 +51,8 @@ final class Player {
     var lastRun: ProgressStore.ScoreRecord?
     /// The XP the last run paid for mastering its level, the first time it did (nil otherwise).
     var lastMastery: Int?
+    /// The run was a full combo: the XP it paid the first time, 0 after.
+    var lastFullCombo: Int?
     /// The Stage's staff view (Player+Staff): the part's clef, worked out once per song and part.
     var staffClef: (key: String, clef: Reading.Clef)?
     /// Presses go to the game only on the game screen.

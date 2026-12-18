@@ -28,6 +28,7 @@ extension Player {
         gameResult = nil
         lastRun = nil
         lastMastery = nil
+        lastFullCombo = nil
         practice = false
         if !keepSpeed { gameSpeed = 1 }
         gameFlex.reset()
@@ -335,9 +336,12 @@ extension Player {
                 // Mastered for the first time (`ProgressStore.master`, inside the record): the
                 // result card says so, with the XP.
                 let was = progress.masteredExactly(song: r.song, part: r.part, difficulty: r.difficulty)
+                let firstFullCombo = progress.paid(ProgressStore.fullComboID(song: r.song, part: r.part, difficulty: r.difficulty)) == nil
                 lastRun = progress.record(run: r)
                 let now = progress.masteredExactly(song: r.song, part: r.part, difficulty: r.difficulty)
-                lastMastery = !was && now ? GameEngine.Difficulty(rawValue: r.difficulty).map(Improv.XP.mastery) : nil
+                lastMastery = !was && now ? progress.paid(ProgressStore.masteryID(song: r.song, part: r.part, difficulty: r.difficulty)) : nil
+                let fc = ProgressStore.fullComboID(song: r.song, part: r.part, difficulty: r.difficulty)
+                lastFullCombo = r.fullCombo ? (firstFullCombo ? progress.paid(fc) ?? 0 : 0) : nil
             }
             // The plan's song goals score themselves off the same run.
             onGameRun?(r)
@@ -398,7 +402,7 @@ extension Player {
             // A Reading lesson lights only the keys you press: the staff is the thing to read
             // (Bart, 2026-11-07: lit keys are a cheat that defeats the lesson).
             pressedNotes: pressed, wrongNotes: wrongNotes, stray: stray(at: tick, bars: game.ticksPerBar), fingers: reading != nil ? [:] : cue.fingers, nowFingers: cue.nowFingers, nextFinger: cue.nextFingers.min(),
-            rightHand: game.rightHand(at: tick, msPerTick: msPerTick) ?? (game.part == .melody), played: reading == nil ? played : nil, result: gameResult, lastRun: lastRun, mastery: lastMastery,
+            rightHand: game.rightHand(at: tick, msPerTick: msPerTick) ?? (game.part == .melody), played: reading == nil ? played : nil, result: gameResult, lastRun: lastRun, mastery: lastMastery, fullCombo: lastFullCombo,
             mastered: progress.mastered(song: song.name, part: game.part.rawValue, difficulty: game.difficulty.rawValue),
             board: progress.scores(song: song.name), sections: song.meta.sections, reading: reading,
             staff: nil, chart: songChart(game, tick: tick, bar: min(bar, song.bars - 1)))

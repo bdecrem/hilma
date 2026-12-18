@@ -121,9 +121,13 @@ struct Tonight: View {
                     .foregroundStyle(Palette.muted)
             }
             WeekLEDs(days: Set(app.progress.snapshot.days))
+            let boost = app.progress.boost()
+            if boost.played > 1 {
+                Text("\(boost.label) XP today").dataLabel(10, weight: .semibold).foregroundStyle(Palette.signal)
+            }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(streak) day streak")
+        .accessibilityLabel("\(streak) day streak, \(app.progress.boost().label) XP today")
     }
 }
 
@@ -381,16 +385,3 @@ struct TabBar: View {
     }
 }
 
-/// XP, small, beside the account's gear: what the player has earned (`ProgressStore.xp`).
-struct XPLabel: View {
-    let xp: Int
-
-    var body: some View {
-        Text("\(xp.formatted()) XP")
-            .dataLabel(11, weight: .semibold)
-            .foregroundStyle(Palette.muted)
-            .monospacedDigit()
-            .fixedSize()
-            .accessibilityLabel("\(xp) XP")
-    }
-}

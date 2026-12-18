@@ -13,6 +13,7 @@ struct MapScreen: View {
     let app: AppModel
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var ranks = UserDefaults.standard.bool(forKey: "Ranks")
 
     var body: some View {
         let compact = sizeClass == .compact
@@ -24,7 +25,7 @@ struct MapScreen: View {
 
         ZStack {
             VStack(spacing: 0) {
-                MapHeader(app: app, world: world, here: here ?? stops.last!, cleared: cleared, xp: app.progress.xp, compact: compact) {
+                MapHeader(app: app, world: world, here: here ?? stops.last!, cleared: cleared, xp: app.progress.xp, compact: compact, ranks: { ranks = true }) {
                     app.route = .settings
                 }
                 .padding(.horizontal, compact ? 16 : 40)
@@ -65,6 +66,9 @@ struct MapScreen: View {
                     LevelGoalsScreen(app: app, stop: stop, level: planLevel, goals: goals, compact: compact)
                 }
             }
+            if ranks {
+                RankTray(app: app, compact: compact) { ranks = false }
+            }
         }
     }
 }
@@ -96,6 +100,7 @@ private struct MapHeader: View {
     let cleared: Int
     let xp: Int
     let compact: Bool
+    let ranks: () -> Void
     let settings: () -> Void
 
     var body: some View {
@@ -113,7 +118,7 @@ private struct MapHeader: View {
                 HStack(alignment: .center, spacing: 12) {
                     place
                     count
-                    XPLabel(xp: xp)
+                    RankBadge(xp: xp, action: ranks)
                 }
             }
         } else {
@@ -121,7 +126,7 @@ private struct MapHeader: View {
                 title
                 place
                 count
-                XPLabel(xp: xp)
+                RankBadge(xp: xp, action: ranks)
                 buttons
             }
         }
@@ -244,26 +249,51 @@ private struct Road: View {
                     .frame(width: size, height: size)
                     .offset(x: x - size / 2, y: y - size / 2)
                     .accessibilityLabel(stopLabel(s, state))
-                if state == .done {
-                    Rings(lit: 1)
-                        .offset(x: x - 20, y: y + 30)
-                        .accessibilityHidden(true)
+                // The gold star: the level's song played as a full combo (`AppModel.starSong`).
+                // An empty one under a stop that has a song says there is one to get.
+                if state == .done || state == .here, let starred = app.starred(level: s.level) {
+                    StopStar(lit: starred)
+                        .offset(x: x - 11, y: y + size / 2 + 6)
+                        .accessibilityLabel(starred ? "Full combo" : "No full combo yet")
                 }
             }
 
             if cleared < stops.count {
                 let s = stops[cleared]
+                let title = s.venue.isPlaceholder ? "Level \(s.level)" : s.venue.name
                 // 264 wide holds "King Biscuit Time"; 8 pt from either edge.
                 let w = min(264, width - 16)
-                let x = min(max(RoadLayout.x(s, width: width), w / 2 + 8), width - w / 2 - 8)
-                Button { app.openVenue = s.level } label: { HerePill(title: s.venue.isPlaceholder ? "Level \(s.level)" : s.venue.name) }
+                let sx = RoadLayout.x(s, width: width), sy = RoadLayout.y(s)
+                let x = min(max(sx, w / 2 + 8), width - w / 2 - 8)
+                // Over the stop, unless that lands on the card before it (a wide window puts the
+                // stops further out, under the cards: Bart, 2026-12-17, "King Biscuit Time" over
+                // Dockery Farms). Then beside the stop, on the side toward the middle.
+                let above = CGRect(x: x - w / 2, y: sy - 92, width: w, height: 49)
+                let blocked = s.level > 1 && above.intersects(cardRect(stops[cleared - 1], width: width, cardWidth: cardWidth))
+                let side = blocked ? (sx > width / 2 ? Edge.trailing : Edge.leading) : nil
+                Button { app.openVenue = s.level } label: { HerePill(title: title, tip: side) }
                     .buttonStyle(.plain)
-                    .frame(width: w)
-                    .offset(x: x - w / 2, y: RoadLayout.y(s) - 92)
+                    .fixedSize()
+                    .frame(width: side == nil ? w : nil, alignment: side == .trailing ? .trailing : side == .leading ? .leading : .center)
+                    .alignmentGuide(.leading) { d in
+                        switch side {
+                        case .trailing: d.width - (sx - 33 - 6)
+                        case .leading: -(sx + 33 + 6)
+                        default: -(x - w / 2)
+                        }
+                    }
+                    .alignmentGuide(.top) { d in side == nil ? -(sy - 92) : -(sy - d.height / 2) }
                     .accessibilityHidden(true)  // the stop says it
             }
         }
         .frame(width: width, height: height, alignment: .topLeading)
+    }
+
+    /// Where a stop's photo card sits on the road (as `VenueCard` is placed above).
+    private func cardRect(_ s: MapWorld.Stop, width: CGFloat, cardWidth: CGFloat) -> CGRect {
+        let left = s.level % 2 == 1
+        let photoHeight = (104 * cardWidth / 186).rounded()
+        return CGRect(x: left ? width - 14 - cardWidth : 14, y: RoadLayout.y(s) - 74, width: cardWidth, height: photoHeight + 50)
     }
 
     private func stopLabel(_ s: MapWorld.Stop, _ state: MapWorld.StopState) -> String {
@@ -364,44 +394,45 @@ private struct StopMark: View {
     }
 }
 
-/// Three small rings under a done stop, the Candy Crush stars. Only the first means anything
-/// yet (cleared); what earns the other two is Bart's call.
-private struct Rings: View {
-    let lit: Int
+/// The gold star under a stop: its song played as a full combo. Unearned, the star's outline.
+private struct StopStar: View {
+    let lit: Bool
 
     var body: some View {
-        HStack(spacing: 4) {
-            ForEach(0..<3, id: \.self) { r in
-                ZStack {
-                    if r < lit {
-                        Circle().fill(Palette.ground)
-                        Circle().fill(Palette.cue).padding(2)
-                    } else {
-                        Circle().fill(Palette.ground)
-                        Circle().strokeBorder(Palette.line, lineWidth: 1.5)
-                    }
-                }
-                .frame(width: 11, height: 11)
-            }
-        }
+        Image(systemName: lit ? "star.fill" : "star")
+            .font(.system(size: 16, weight: .bold))
+            .foregroundStyle(lit ? Palette.mastery : Palette.line)
+            .frame(width: 22, height: 22)
+            .background(Circle().fill(Palette.ground))
     }
 }
 
 /// The venue up next, by name. Opens the level's goals.
 private struct HerePill: View {
     let title: String
+    /// nil: over the stop, the tip down. `.trailing`: left of the stop, the tip pointing right
+    /// at it; `.leading` the other way.
+    var tip: Edge? = nil
 
     var body: some View {
-        VStack(spacing: 0) {
-            Text(title)
-                .dataLabel(11, weight: .semibold)
-                .lineLimit(1)
-                .minimumScaleFactor(0.8)
-                .foregroundStyle(Palette.ground)
-                .padding(.horizontal, 16)
-                .frame(height: 40)
-                .background(Capsule().fill(Palette.signal))
-            Triangle().fill(Palette.signal).frame(width: 16, height: 9)
+        let label = Text(title)
+            .dataLabel(11, weight: .semibold)
+            .lineLimit(1)
+            .minimumScaleFactor(0.8)
+            .foregroundStyle(Palette.ground)
+            .padding(.horizontal, 16)
+            .frame(height: 40)
+            .background(Capsule().fill(Palette.signal))
+        switch tip {
+        case .trailing:
+            HStack(spacing: 0) { label; Triangle().fill(Palette.signal).frame(width: 16, height: 9).rotationEffect(.degrees(-90)).frame(width: 9, height: 16) }
+        case .leading:
+            HStack(spacing: 0) { Triangle().fill(Palette.signal).frame(width: 16, height: 9).rotationEffect(.degrees(90)).frame(width: 9, height: 16); label }
+        default:
+            VStack(spacing: 0) {
+                label
+                Triangle().fill(Palette.signal).frame(width: 16, height: 9)
+            }
         }
     }
 }

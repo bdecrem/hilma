@@ -165,6 +165,9 @@ enum Improv {
         static let lesson = 20
         static let stage = 10
         static let goal = 100
+        /// A full combo on a song's level: every note in, the combo never broken (once per song,
+        /// part and level).
+        static let fullCombo = 100
 
         /// Mastering a level of a Stage song (an A or better at full speed, `ProgressStore.mastery`),
         /// once per song, part and level: more the higher the rung (Bart, 2026-11-09: "give the
