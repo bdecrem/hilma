@@ -32,7 +32,7 @@
 //   8 models    the model check (ops/models.mjs, OLA-214): each model Ola depends on gets a real-size
 //               request with tools, through the gateway as the caller `probe`, when it is due (every
 //               15 minutes for the everyday model, less often for dearer ones); two failures in a row
-//               put a line on the board and in this record. Never texted, not even in the daily note.
+//               put a line on the board and in this record. Never texted.
 //
 // The board: every PUSH_EVERY_MIN minutes (10; 0 turns it off) a run also posts a compact status to
 // <base>/api/venture/status for app.kochitolabs.com (Bart, 2026-11-17: "make sure it is updated at
@@ -42,8 +42,10 @@
 // after 30 minutes. A failed push is retried at the next run and noted in `show`.
 //
 // Noise: an alarm is texted once when it starts, again at most every 2 hours while it lasts, and a
-// short "back to normal" once when it clears. Warnings are not texted one by one: they go into one
-// daily note (at 9 am Pacific, only on a day there were any). Between 11 pm and 7 am Pacific nothing
+// short "back to normal" once when it clears. Warnings are never texted, not one by one and not as a
+// daily note (the note was removed on Dec 18, 2026: Bart did not want a text every morning): the
+// board shows a warning while it holds and `show` lists the day's, which start over at 9 am Pacific.
+// Between 11 pm and 7 am Pacific nothing
 // is sent unless it is about items 1, 3, 4 or 5; the rest waits for 7 am. One text per run at most.
 //
 // How it texts: an HTTPS POST to <base>/api/venture/imsg with the Venture key, both read at each run
@@ -353,7 +355,7 @@ const probes = {
 /**
  * Turns the probes' readings into conditions: { id, item, level: 'ok' | 'warn' | 'alarm',
  * two (needs two runs in a row), say (the alarm sentence), clear (the back-to-normal sentence),
- * note (the digest's words for a warning), detail (the log) }.
+ * note (the board's words for a warning), detail (the log) }.
  */
 function judge(S, r, now, prev) {
   const c = []
@@ -442,7 +444,7 @@ function judge(S, r, now, prev) {
 const fmt = (S, t, opts) => new Intl.DateTimeFormat('en-US', { timeZone: S.TZ, ...opts }).format(new Date(t))
 const localHour = (S, t) => Number(fmt(S, t, { hour: 'numeric', hourCycle: 'h23' })) % 24
 const localDay = (S, t) => new Intl.DateTimeFormat('en-CA', { timeZone: S.TZ }).format(new Date(t))
-/** The day the daily note belongs to: it turns over at DIGEST_HOUR (9 am), not at midnight. */
+/** The day a warning is listed under: it turns over at DIGEST_HOUR (9 am), not at midnight. */
 const digestDay = (S, t) => localDay(S, t - S.DIGEST_HOUR * 3_600_000)
 const clock = (S, t) => fmt(S, t, { hour: 'numeric', minute: '2-digit' }).replace(' AM', ' am').replace(' PM', ' pm')
 const cap = (s) => s[0].toUpperCase() + s.slice(1)
@@ -501,19 +503,18 @@ export function decide(S, state, conds, now, { muted = false } = {}) {
   const clearIds = []
   for (const [id, cl] of Object.entries(state.clears)) if (may(cl.item)) (cleared.push(cl.clear), clearIds.push(id))
   let text = null
-  let digest = false
   if (fresh.length || repeat.length) {
     text = `Ola alarm${S.MACHINE === 'mini' ? '' : ` (the ${S.MACHINE})`}: ${[...fresh, ...repeat].map(cap).join(' ')}${cleared.length ? ` Back to normal: ${cleared.join(' ')}` : ''}`
   } else if (cleared.length) {
     text = `Ola${S.MACHINE === 'mini' ? '' : ` (the ${S.MACHINE})`}: back to normal. ${cleared.join(' ')}`
   } else if (!state.lastDigest) {
-    state.lastDigest = digestDay(S, now) // the first run: the first note comes at the next DIGEST_HOUR
-  } else if (!muted && !isQuiet && state.lastDigest !== digestDay(S, now)) {
-    const notes = Object.values(state.warnings)
-    if (notes.length) {
-      text = `Ola${S.MACHINE === 'mini' ? '' : ` (the ${S.MACHINE})`}: a daily note, nothing urgent. Since yesterday ${notes.map((w) => `${w.note}${w.low !== undefined ? ` (lowest ${w.low} ${w.unit})` : ''}${w.count > 1 ? ` (${w.count} times)` : ''}`).join('; ')}.`
-      digest = true
-    } else state.lastDigest = digestDay(S, now)
+    state.lastDigest = digestDay(S, now) // the first run: the list starts over at the next DIGEST_HOUR
+  } else if (state.lastDigest !== digestDay(S, now)) {
+    // No daily note is texted (Bart, Dec 18: "daily nags from the Ola.cx app - i don't want to get those
+    // any more"; the same backup warning had gone out every morning for two weeks). A warning is on
+    // the board while it holds, and `show` lists the day's; the list starts over at DIGEST_HOUR.
+    state.warnings = {}
+    state.lastDigest = digestDay(S, now)
   }
   return {
     text,
@@ -525,10 +526,6 @@ export function decide(S, state, conds, now, { muted = false } = {}) {
         a.lastSentAt = now
       }
       if (text?.includes('back to normal') || text?.includes('Back to normal')) for (const id of clearIds) delete state.clears[id]
-      if (digest) {
-        state.warnings = {}
-        state.lastDigest = digestDay(S, now)
-      }
       state.lastSent = { at: new Date(now).toISOString(), text }
     },
   }

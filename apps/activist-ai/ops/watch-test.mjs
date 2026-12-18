@@ -243,7 +243,7 @@ test('disk: alarm at once, quiet for 2 hours, repeated, then back to normal once
   assert.deepEqual((await watch(at('16:06'))).sent, [])
 })
 
-test('disk under 20 GB is a warning for the daily note, not a text', async () => {
+test('disk under 20 GB is a warning, not a text', async () => {
   fakes({ freeGB: 15 })
   for (const t of ['14:00', '14:02', '14:04']) assert.deepEqual((await watch(at(t))).sent, [])
   fakes({ freeGB: 12 })
@@ -296,15 +296,15 @@ test('swap nearly full counts as memory trouble', async () => {
   assert.deepEqual((await watch(at('14:02'))).sent, ['Ola alarm: The mini is running out of memory and will be slow.'])
 })
 
-test('a problem that starts and ends at night is not texted; it is in the morning note', async () => {
+test('a problem that starts and ends at night is never texted, not in the morning either (no daily note, Bart, Dec 18)', async () => {
   fakes({ level: 4 })
   await watch(at('02:00'))
   await watch(at('02:02'))
   fakes()
   assert.deepEqual((await watch(at('02:04'))).sent, [])
-  const r = await watch(at('09:00'))
-  assert.equal(r.sent.length, 1)
-  assert.match(r.sent[0], /^Ola: a daily note, nothing urgent\. Since yesterday the mini is running out of memory and will be slow for a short while \(not texted\)\.$/)
+  assert.match(state().warnings['memory-brief'].note, /running out of memory and will be slow for a short while/)
+  assert.deepEqual((await watch(at('09:00'))).sent, [])
+  assert.deepEqual(state().warnings, {}, "the day's list did not start over at 9 am")
 })
 
 test('the public address: the password prompt and a certificate with more than 14 days', async () => {
@@ -345,7 +345,7 @@ test("Frances's service: two failures in a row", async () => {
   assert.deepEqual((await watch(at('23:34'))).sent, ["Ola: back to normal. Frances's service answers again."])
 })
 
-test('every VM stopping at once: evidence saved (no secrets in it), a warning, the morning note', async () => {
+test('every VM stopping at once: evidence saved (no secrets in it), a warning, no text the next morning', async () => {
   mkdirSync(path.join(OLA, 'ws/stage-a'), { recursive: true })
   fakes({ vms: 'buildkit\nola-stage-a\nola-x-chk-a\n' })
   await watch(at('14:00'))
@@ -363,10 +363,8 @@ test('every VM stopping at once: evidence saved (no secrets in it), a warning, t
   assert.doesNotMatch(ev, /4e45112f802a4a6da67cb0beb5f823dd|GB-K0Ma5rZE4kr/)
   assert.match(ev, /stopped stage-a after 30 min idle token=\[removed\]/)
   assert.doesNotMatch(ev, /signed in kim/)
-  const m = await watch(at('09:00', 18))
-  assert.equal(m.sent.length, 1)
-  assert.match(m.sent[0], /every running project stopped at once \(2 of them, at 2:02 pm\)/)
-  assert.deepEqual((await watch(at('09:02', 18))).sent, [], 'the note goes once a day')
+  assert.match(state().warnings['vm-drop'].note, /every running project stopped at once \(2 of them, at 2:02 pm\)/)
+  assert.deepEqual((await watch(at('09:00', 18))).sent, [], 'a daily note went out')
 })
 
 test('the container system not answering: every VM counts as stopped, recorded once', async () => {
@@ -534,7 +532,7 @@ test('no secret in any output, state or log; no engineer words in any text', asy
   }
 })
 
-test('the disk is never texted in production (Bart, Nov 17), still shown in the daily note', async () => {
+test('the disk is never texted in production (Bart, Nov 17)', async () => {
   const r = await watch('2026-11-20T15:00:00Z', [], { OLA_WATCH_DISK_TEXTS: '0', OLA_WATCH_DISK_ALARM_GB: '100000', OLA_WATCH_DISK_WARN_GB: '200000' })
   assert.equal(r.sent.length, 0, `a disk text went out: ${JSON.stringify(r.sent)}`)
 })

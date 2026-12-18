@@ -1875,7 +1875,7 @@ not to run at all), `KEY_FROM`, `ALMANAC_URL`, `PUBLIC_HOST`. Tests: `node --tes
 `cd ~/ola-staging/current/apps/activist-ai`).
 
 1. **"the mini's disk is almost full (N GB left)"**: under 8 GB free on `/System/Volumes/Data`
-   (under 20 is a warning in the daily note). VMs and builds fail when it fills.
+   (under 20 is a warning on the board). VMs and builds fail when it fills.
    - `df -h /System/Volumes/Data; cat ~/.ola/watch-state.json | grep -A8 '"sizes"'` (the hourly
      sizes: the container store and each `~/ola-*` clone).
    - `node ops/ola.mjs clean --dry`, then `node ops/ola.mjs clean` (OLA-135: old images, releases,
@@ -1916,7 +1916,7 @@ not to run at all), `KEY_FROM`, `ALMANAC_URL`, `PUBLIC_HOST`. Tests: `node --tes
    - Its runbook: `apps/almanac/README.md` in the repo (the restart is
      `launchctl kickstart -k gui/$(id -u)/sh.almanac.server`, for its owner to decide).
 
-**Warnings (the daily note, never a text of their own):**
+**Warnings (on the board while they hold, never texted; the daily note that carried them was removed on Dec 18, 2026, when Bart asked for no more daily texts):**
 
 - **"every running project stopped at once"**: 2 or more sealed VMs ran at the last run and none
   now, with no deploy in progress (a check suite stopping only its own VMs does not count), and not
@@ -1979,7 +1979,7 @@ waited for after any text has gone out).
   tool call that does not check out, or no answer within 90 s. **Two in a row** put one line on the
   board and in the watch's record (`ALARM model-...` in `ops/ola.mjs status`): "Ola's model
   <id> (<names>) has refused real-size requests since <when>, N checks in a row: "<the provider's
-  words>"". **Never texted**, not even in the daily note (Bart: texts are only for what he must act
+  words>"". **Never texted** (Bart: texts are only for what he must act
   on now). The next pass that works clears it. The check's own allowance used up, or the check not
   able to list the models, is a warning on the board about the check, never blamed on a model.
 - `node ops/models.mjs` tries every model now and prints each result; `node ops/models.mjs show` the
