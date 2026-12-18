@@ -1,0 +1,216 @@
+/* Calm Filter for X: a proposal page.
+   The page is quiet grey; the mockups are X's own light look (its colors,
+   its 15/20 type, 16px gutters, 40px avatars), so the extension's additions
+   are judged in their real setting. Spacing runs on a 4px grid.
+
+   Page:  intro, then four sections. Desktop: copy column 1fr (max 360) +
+   gap 64 + mock 600 (X's timeline width). 360 + 64 + 600 = 1024 content,
+   + 2 x 48 side padding = 1120 max width. Section rhythm 128 desktop, 80 phone. */
+
+.cf {
+  --ink: #0f1419;
+  --sub: #536471;
+  --line: #eff3f4;
+  --soft: #f7f9f9;
+  --blue: #1d9bf0;
+  --no: #c4320a;      /* Contradicted */
+  --wait: #a15c00;    /* Unconfirmed */
+  --ctx: #2e5d7d;     /* Missing context */
+  --page: #eceff1;
+  min-height: 100dvh;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--cf-text), system-ui, sans-serif;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: calc(96px + env(safe-area-inset-top)) calc(48px + env(safe-area-inset-right)) calc(64px + env(safe-area-inset-bottom)) calc(48px + env(safe-area-inset-left));
+  box-sizing: border-box;
+}
+html:has(.cf), body:has(.cf) { background: #eceff1; }
+
+.cf-intro { max-width: 640px; margin-bottom: 112px; }
+.cf-intro h1 {
+  font-family: var(--cf-display), system-ui, sans-serif;
+  font-weight: 700; font-size: 56px; line-height: 60px; letter-spacing: -0.02em; margin: 0 0 20px;
+}
+.cf-intro p { font-size: 20px; line-height: 30px; color: #34404a; margin: 0; }
+
+.cf-screen {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) 600px;
+  justify-content: space-between;
+  gap: 64px;
+  align-items: start;
+  margin-bottom: 128px;
+}
+.cf-copy { position: sticky; top: 48px; padding-top: 8px; }
+.cf-copy h2 {
+  font-family: var(--cf-display), system-ui, sans-serif;
+  font-weight: 650; font-size: 30px; line-height: 36px; letter-spacing: -0.015em; margin: 0 0 12px;
+}
+.cf-copy p { font-size: 17px; line-height: 26px; color: #3a4651; margin: 0; }
+
+.cf-foot { font-size: 14px; line-height: 20px; color: var(--sub); padding-top: 32px; border-top: 1px solid #d5dadf; }
+
+/* The key under screen 2: four rows, label then line. */
+.key { margin: 32px 0 0; display: grid; gap: 16px; }
+.key div { display: grid; gap: 2px; }
+.key dt { display: flex; align-items: center; gap: 6px; font-weight: 600; font-size: 15px; line-height: 20px; }
+.key dd { margin: 0 0 0 22px; font-size: 15px; line-height: 22px; color: #3a4651; }
+.key .key-none { color: var(--ink); padding-left: 22px; }
+
+/* ---------- X, light ---------- */
+.x {
+  background: #fff;
+  border: 1px solid #dfe4e8;
+  border-radius: 16px;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  font-size: 15px; line-height: 20px;
+}
+.x-tabs { display: grid; grid-template-columns: 1fr 1fr; height: 53px; border-bottom: 1px solid var(--line); }
+.x-tabs span { display: flex; align-items: center; justify-content: center; color: var(--sub); font-weight: 500; position: relative; }
+.x-tabs .on { color: var(--ink); font-weight: 700; }
+.x-tabs .on::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 56px; margin-left: -28px; height: 4px; border-radius: 2px; background: var(--blue); }
+
+/* A post: 12 top/bottom, 16 sides; avatar 40 + gap 8. */
+.x-post { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.x-post:last-child { border-bottom: 0; }
+.x-av { width: 40px; height: 40px; border-radius: 50%; color: #fff; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; letter-spacing: .02em; }
+.x-head { display: flex; gap: 4px; align-items: center; white-space: nowrap; min-width: 0; }
+.x-head b { font-weight: 700; overflow: hidden; text-overflow: ellipsis; }
+.x-head span { color: var(--sub); overflow: hidden; text-overflow: ellipsis; }
+.x-head .x-more { margin-left: auto; display: flex; flex-shrink: 0; }
+.x-text { margin-top: 2px; overflow-wrap: anywhere; }
+.x-actions { display: flex; align-items: center; justify-content: space-between; max-width: 432px; margin-top: 12px; color: var(--sub); font-size: 13px; line-height: 16px; }
+.x-actions span { display: inline-flex; align-items: center; gap: 4px; }
+.x-actions-end { gap: 12px !important; }
+
+/* ---------- The extension inside X ---------- */
+
+/* A flag: one line in the post, between text and actions. 12 above, same as X
+   puts between text and actions; 14/20 so it reads as the post's footnote. */
+.cf-flag { display: flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 14px; line-height: 20px; cursor: pointer; }
+.cf-flag > svg:first-child { flex-shrink: 0; }
+.cf-flag > svg:last-child { margin-left: auto; color: var(--sub); flex-shrink: 0; }
+.cf-flag b { font-weight: 700; }
+.cf-flag-rest { color: var(--sub); }
+.cf-no { color: var(--no); }
+.cf-wait { color: var(--wait); }
+.cf-ctx { color: var(--ctx); }
+
+.cf-checking { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 14px; line-height: 20px; color: var(--sub); }
+.cf-spin { width: 12px; height: 12px; margin: 0 2px; border-radius: 50%; border: 1.75px solid #cfd9de; border-top-color: var(--sub); animation: cf-spin .9s linear infinite; }
+@keyframes cf-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cf-spin { animation: none; } }
+
+/* The folded post: X's own "This post is unavailable" shape (soft grey, radius 12),
+   inside the post's 12/16 padding; 44 tall = 12 + 20 + 12. */
+.x-muted-row { padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.cf-muted { display: flex; align-items: center; gap: 8px; background: var(--soft); border-radius: 12px; padding: 12px 16px; color: var(--sub); font-size: 14px; line-height: 20px; }
+.cf-muted > svg { flex-shrink: 0; }
+.cf-muted-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cf-muted b { font-weight: 600; color: #3a4651; }
+.cf-link { color: var(--ink); font-weight: 700; cursor: pointer; white-space: nowrap; }
+
+/* The check, opened: continues the post, on the soft grey X uses for embedded things. */
+.cf-check { margin-top: 12px; background: var(--soft); border-radius: 16px; padding: 16px; }
+.cf-claim { margin: 0 0 4px; font-size: 14px; line-height: 20px; color: var(--sub); }
+.cf-verdict { margin: 0; }
+.cf-sources { list-style: none; padding: 0; margin: 16px 0 0; }
+.cf-sources li { display: grid; gap: 0; padding: 12px 0; border-top: 1px solid #e3e8eb; font-size: 14px; line-height: 20px; }
+.cf-sources b { font-weight: 700; }
+.cf-src-h { color: var(--ink); }
+.cf-src-t { color: var(--sub); font-size: 13px; line-height: 18px; }
+.cf-check-foot { display: flex; justify-content: space-between; gap: 12px; padding-top: 12px; border-top: 1px solid #e3e8eb; font-size: 13px; line-height: 18px; color: var(--sub); }
+.cf-check-foot .cf-link { font-size: 13px; }
+
+/* Screen 3 */
+.cf-opened-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--sub); font-size: 14px; line-height: 20px; }
+.cf-opened-bar > span:first-child { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.cf-opened-bar b { color: #3a4651; font-weight: 600; margin-left: -4px; }
+.cf-choices { border-top: 1px solid var(--line); margin-top: -1px; }
+/* Each choice: 16 padding, icon 20 column + 12 gap aligns text at 48 from the edge,
+   near X's own 56 text inset; two lines 20 + 18. */
+.cf-choice { display: grid; grid-template-columns: 20px 1fr; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.cf-choice svg { width: 20px; height: 20px; margin-top: 0; }
+.cf-choice div { display: grid; }
+.cf-choice b { font-weight: 700; }
+.cf-choice span { color: var(--sub); font-size: 13px; line-height: 18px; }
+.cf-appear-wrap { padding: 16px; }
+.cf-appear-wrap p { margin: 0 0 12px; font-weight: 700; }
+
+/* Three choices, each a 3-row sketch of a timeline: 1fr each, gap 12. */
+.cf-appear { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.cf-appear-opt { display: grid; gap: 8px; justify-items: center; font-size: 13px; line-height: 16px; color: var(--sub); cursor: pointer; }
+.cf-appear-opt.on { color: var(--ink); font-weight: 700; }
+.cf-thumb { width: 100%; height: 72px; box-sizing: border-box; border: 1px solid #dfe4e8; border-radius: 10px; padding: 8px; display: flex; flex-direction: column; gap: 6px; background: #fff; }
+.cf-appear-opt.on .cf-thumb { border: 2px solid var(--ink); padding: 7px; }
+/* sketch rows: post = 14, line = 8; 3 rows: 14+6+8+6+14 = 48 <= 72-16 */
+.cf-thumb i { display: block; border-radius: 3px; }
+.t-post { height: 14px; background: linear-gradient(#cfd9de, #cfd9de) 0 0 / 70% 4px no-repeat, linear-gradient(#e1e8ec, #e1e8ec) 0 8px / 100% 4px no-repeat; }
+.t-faint { opacity: .35; }
+.t-line { height: 8px; background: var(--soft); border: 1px solid #e1e8ec; box-sizing: border-box; }
+
+/* ---------- Screen 4: browser + popup ---------- */
+.br { background: #fff; border: 1px solid #dfe4e8; border-radius: 16px; overflow: hidden; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: var(--ink); }
+.br-bar { display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 12px 0 16px; background: #f3f5f6; border-bottom: 1px solid #e3e8eb; }
+.br-dots { display: flex; gap: 6px; }
+.br-dots i { width: 10px; height: 10px; border-radius: 50%; background: #d3d9dd; }
+.br-url { flex: 1; height: 30px; display: flex; align-items: center; padding: 0 12px; border-radius: 15px; background: #fff; font-size: 13px; color: var(--sub); }
+.br-ext { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; background: #e2e7ea; color: var(--ink); }
+/* page area behind the popup: faint timeline rows so the popup sits on X */
+/* The page behind the popup is X itself, faded back so the popup is in front.
+   Popup: 8 below the toolbar, 12 from the right edge, as Chrome places it. */
+.br-page { position: relative; min-height: 600px; }
+.br-behind { font-size: 15px; line-height: 20px; opacity: .45; }
+.br-behind .x-post:last-child { border-bottom: 0; }
+.br-page .pop { position: absolute; top: 8px; right: 12px; }
+.pop { width: 320px; max-width: 100%; background: #fff; border-radius: 12px; box-shadow: 0 0 0 1px rgba(15, 20, 25, .08), 0 8px 24px rgba(15, 20, 25, .14); font-size: 14px; line-height: 20px; }
+.pop-head { padding: 16px; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+.pop-head b { font-size: 16px; line-height: 20px; }
+.pop-head span { color: var(--sub); }
+.pop-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.pop-row div { display: grid; }
+.pop-row b { font-weight: 600; }
+.pop-row span:not(.sw) { color: var(--sub); font-size: 13px; line-height: 18px; }
+.sw { width: 36px; height: 20px; border-radius: 10px; background: #cfd9de; position: relative; flex-shrink: 0; }
+.sw::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; }
+.sw.on { background: var(--ink); }
+.sw.on::after { left: 18px; }
+.pop-block { padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+.pop-block:last-child { border-bottom: 0; padding-bottom: 16px; }
+.pop-block > b { font-weight: 600; }
+.pop-seg { display: grid; grid-template-columns: repeat(3, 1fr); background: #eff3f4; border-radius: 8px; padding: 2px; }
+.pop-seg span { text-align: center; padding: 4px 0; border-radius: 6px; color: var(--sub); font-size: 13px; line-height: 20px; }
+.pop-seg .on { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(15, 20, 25, .12); }
+.pop-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 8px 0 12px; border-radius: 14px; background: #eff3f4; font-size: 13px; }
+.chip svg { color: var(--sub); }
+.chip-add { background: none; border: 1px dashed #cfd9de; padding: 0 12px 0 8px; color: var(--sub); }
+.pop-people { list-style: none; margin: 0; padding: 0; }
+.pop-people li { display: flex; align-items: center; justify-content: space-between; height: 32px; }
+.pop-people li svg { color: var(--sub); }
+.pop-people .pop-add { justify-content: flex-start; gap: 4px; color: var(--sub); }
+
+/* ---------- Narrow ---------- */
+@media (max-width: 1040px) {
+  .cf-screen { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .cf-copy { position: static; max-width: 600px; }
+  .cf-mock { max-width: 600px; }
+}
+@media (max-width: 640px) {
+  /* 390 wide: 16 sides leaves a 358 mock. */
+  .cf { padding: calc(48px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left)); }
+  .cf-intro { margin-bottom: 64px; }
+  .cf-intro h1 { font-size: 40px; line-height: 44px; margin-bottom: 16px; }
+  .cf-intro p { font-size: 18px; line-height: 27px; }
+  .cf-screen { margin-bottom: 80px; gap: 24px; }
+  .cf-copy h2 { font-size: 26px; line-height: 32px; }
+  .x-actions-end svg:last-child { display: none; }
+  .br-page { min-height: 0; padding: 8px; }
+  .br-behind { display: none; }
+  .br-page .pop { position: static; width: 100%; }
+  .cf-muted-text { white-space: normal; }
+}
