@@ -5,6 +5,7 @@
 // Settings, in ~/.calm-filter.env on the mini:
 //   CALM_SESSION_SECRET  signs the sign-in cookie
 //   CALM_INVITE_CODE     the team's code, needed to sign up
+//   CALM_INVITED_EMAILS  comma-separated; these emails sign up without the invite code
 //   CALM_ADMIN_EMAILS    comma-separated; an account with one of these emails is an admin from sign-up
 import fs from 'node:fs'
 import path from 'node:path'
@@ -27,6 +28,7 @@ const env = () => ({
   secret: process.env.CALM_SESSION_SECRET || '',
   invite: process.env.CALM_INVITE_CODE || '',
   admins: (process.env.CALM_ADMIN_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
+  invited: (process.env.CALM_INVITED_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
 })
 
 // ---------- small helpers ----------
@@ -217,7 +219,7 @@ ${notice(msg)}
 <label>Name<input name="name" value="${h(name)}" autocomplete="name" maxlength="80" required></label>
 <label>Email<input type="email" name="email" value="${h(email)}" autocomplete="email" required></label>
 <label>Password<span class="hint">At least 10 characters</span><input type="password" name="password" autocomplete="new-password" minlength="10" required></label>
-<label>Invite code<span class="hint">From the team</span><input name="invite" autocomplete="off" required></label>
+<label>Invite code<span class="hint">Leave empty if the team added your email</span><input name="invite" autocomplete="off"></label>
 <button class="btn">Sign up</button>
 </form>
 <p class="quiet">Have an account? <a href="${BASE}/signin">Sign in</a></p>` })
@@ -249,7 +251,8 @@ async function signup(req, res) {
   if (pw.length < 10) return again('The password needs at least 10 characters.')
   const code = env().invite
   const a = Buffer.from(invite), b = Buffer.from(code)
-  if (!code || a.length !== b.length || !crypto.timingSafeEqual(a, b)) return again('That invite code is not right.')
+  const added = env().invited.includes(email) || env().admins.includes(email)
+  if (!added && (!code || a.length !== b.length || !crypto.timingSafeEqual(a, b))) return again(invite ? 'That invite code is not right.' : 'That email has not been added yet. Use the invite code, or ask the team.')
   if (store.userByEmail(email)) return again('There is already an account with that email. Sign in instead.')
   const id = store.addUser({ name, email, pw: hashPw(pw), role: env().admins.includes(email) ? 'admin' : 'user' })
   return redirect(res, `${BASE}/stories`, { 'Set-Cookie': sessionCookie(id) })
