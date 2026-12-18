@@ -1,154 +1,124 @@
-//////////////// Handle infinite scrolling ///////////////////////////////////
-MutationObserver = window.MutationObserver || window.WebKitMutationObserver;
-
-// The page changes constantly while scrolling: look at it at most once every 60 ms.
-var runTimer = null;
-var observer = new MutationObserver(function() {
-    if (runTimer) return;
-    runTimer = setTimeout(function() { runTimer = null; runCALM(); }, 60);
-});
-
-// Site-specific parts (post selector, what to read from a post, post id, and the button the
-// chart goes under) come from CalmFilterSite, defined by the sites/*.js script
-// loaded before this one.
+// Calm Filter 2 on the page: folds away posts written to make the reader angry (or about a topic
+// that upsets them), and puts one quiet line under a news claim that does not hold up.
+// The look is the approved design, src/app/design/calm-filter/ (calm.css): every size and
+// spacing below is taken from there, in the site's own type and colors, light or dark.
+//
+// Site-specific parts (how to find a post, what to read from it, where the claim line goes)
+// come from CalmFilterSite, defined by the sites/*.js script loaded before this one.
 var Site = CalmFilterSite;
 
-// This site's saved distributions. Each site (X, Bluesky) has its own, kept apart from the others.
 var KEYS = {
-  counters: 'counters:' + Site.key,
-  active: 'activeCounter:' + Site.key,
-  writer: 'countersWriter:' + Site.key,
-  verdicts: 'verdicts2:' + Site.key,
-  verdictsTopics: 'verdictsTopics:' + Site.key
+  verdicts: 'verdicts3:' + Site.key,          // 3: verdicts now carry the post's claim
+  verdictsTopics: 'verdictsTopics3:' + Site.key,
+  checks: 'checks:' + Site.key,
+  today: 'today:' + Site.key,
+  status: 'status:' + Site.key
 };
 
-// inflammatory: what happens to a post written to make you angry: 'hide', 'dim' or 'show'.
-// showColors: every scored post gets a border in its category's color, and an inflammatory
-// one a red "inflammatory" tag in its corner.
-// topics: subjects that upset the reader; a post about one is flagged whatever its tone.
-// trusted: handles (no @, lower case) whose OWN posts are never hidden or dimmed. Replies and
-// quote posts about them are written by someone else and get no special treatment.
-var settings = { inflammatory: 'hide', showColors: true, showChart: true, topics: [], trusted: [] };
+// checkClaims: ask the check server about posts that make a news claim.
+// muteInflammatory: fold away posts written to make you angry.
+// appear: how a muted post looks: 'line' (one quiet line), 'dim' or 'gone'.
+// topics: subjects that upset the reader; a post about one is muted whatever its tone.
+// trusted: handles (no @, lower case) whose OWN posts are never muted. Replies and quote posts
+// about them are written by someone else and get no special treatment.
+// showWork: the colored borders and the reason on every scored post (off by default; Bart used
+// them to see the model's logic).
+var settings = { checkClaims: true, muteInflammatory: true, appear: 'line', topics: [], trusted: [], showWork: false };
 
-// Up to MAX_COUNTERS named counters. Every running counter counts every post the user sees,
-// wherever they browse; pausing a counter stops it adding more. The "active" counter is only
-// the one whose chart is showing.
-// They are saved to chrome.storage.local (with the ids of the posts already counted,
-// so a reload does not count them again) until the user deletes them.
-var MAX_COUNTERS = 3;
-// The first distribution is the one that follows the user through every feed they visit;
-// the others are for looking at particular feeds. Each keeps its slot even when renamed.
-var DEFAULT_NAMES = ['My Browsing Affect Distribution', 'Affect Distribution 2', 'Affect Distribution 3'];
-var counters = [];   // may be empty: the user can delete every distribution
-var activeId = null;
-var countersLoaded = false;
-var writerId = Math.random().toString(36).slice(2);   // tells this tab's own saves from another tab's
+var ready = false;
+var runTimer = null;
+var observer = new MutationObserver(function () {
+  if (runTimer) return;
+  runTimer = setTimeout(function () { runTimer = null; runCALM(); }, 60);
+});
 
-chrome.storage.local.get(['inflammatory', 'showColors', 'showChart', 'topics', 'trusted', KEYS.counters, KEYS.active, KEYS.verdicts, KEYS.verdictsTopics], function(res) {
-  Object.keys(settings).forEach(function(key) {
+chrome.storage.local.get(Object.keys(settings).concat([KEYS.verdicts, KEYS.verdictsTopics, KEYS.checks, KEYS.today]), function (res) {
+  Object.keys(settings).forEach(function (key) {
     if (res[key] !== undefined) settings[key] = res[key];
   });
-  loadCounters(res[KEYS.counters], res[KEYS.active]);
   // verdicts made for another topic list do not say which posts are about the current topics
   if (res[KEYS.verdictsTopics] === topicsKey()) loadVerdicts(res[KEYS.verdicts]);
+  loadChecks(res[KEYS.checks]);
+  loadToday(res[KEYS.today]);
   addStyles();
-  observer.observe(document, {
-    subtree: true,
-    childList: true
-  });
+  ready = true;
+  observer.observe(document, { subtree: true, childList: true });
+  runCALM();
 });
-chrome.storage.onChanged.addListener(function(changes, area) {
+
+chrome.storage.onChanged.addListener(function (changes, area) {
   if (area !== 'local') return;
-  if (changes[KEYS.counters] && !(changes[KEYS.writer] && changes[KEYS.writer].newValue === writerId)) {
-    // another tab of this site changed the counters: adopt them
-    loadCounters(changes[KEYS.counters].newValue, changes[KEYS.active] ? changes[KEYS.active].newValue : activeId);
-  }
-  for (var key in changes) if (key in settings) settings[key] = changes[key].newValue;
+  var touched = false;
+  for (var key in changes) if (key in settings) { settings[key] = changes[key].newValue; touched = true; }
   if (changes.topics) {
-    // score everything on screen again against the new list
+    // read everything on screen again against the new list
     verdicts = {}; waiting = {}; declined = {}; queue = [];
     scheduleSave();
-    runCALM();
   }
-  refreshAllTweets();
-  var box = document.getElementById('box_chart_id');
-  if (settings.showChart) {
-    if (box) box.style.display = '';
-    renderChart();
-  } else if (box) {
-    box.style.display = 'none';
-  }
+  if (touched) runCALM();
 });
-window.addEventListener('resize', function() {
-  var box = document.getElementById('box_chart_id');
-  if (box) mountChart(box);
-});
-//////////////////////////////////////////////////////////////////////////////
 
-//////////////// Verdicts ////////////////////////////////////////////////////
-// A verdict is what the scorer said about one post: its affect category and whether it is
-// inflammatory. Posts are sent in batches; until the answer comes a post is left as it is.
-// Verdicts are saved (the newest MAX_VERDICTS) so a post is only ever scored once.
-var verdicts = {};      // post id -> { affect: 'HAN', inflammatory: true }
+//////////////// Verdicts: what the scorer said about each post ////////////////
+var verdicts = {};      // post id -> { affect, inflammatory, reason, about: [], claim }
 var waiting = {};       // post id -> true while queued or sent
 var declined = {};      // post id -> true when the scorer would not judge it: left alone
-var queue = [];         // posts not sent yet
+var queue = [];
 var flushTimer = null;
-var scorerError = '';   // set while the scorer cannot be reached
+var scorerError = '';
 var retryAt = 0;
 var BATCH = 20;
 var MAX_VERDICTS = 4000;
 
-function topicsKey() {
-  return (settings.topics || []).join('\n');
-}
+function topicsKey() { return (settings.topics || []).join('\n'); }
 
 function loadVerdicts(raw) {
   if (!raw || typeof raw !== 'object') return;
-  Object.keys(raw).forEach(function(id) {
+  Object.keys(raw).forEach(function (id) {
     var v = raw[id];
     if (!v || typeof v.a !== 'string') return;
-    verdicts[id] = { affect: v.a, inflammatory: v.f === 1, reason: v.r || '', about: Array.isArray(v.t) ? v.t : [] };
+    verdicts[id] = { affect: v.a, inflammatory: v.f === 1, reason: v.r || '',
+                     about: Array.isArray(v.t) ? v.t : [], claim: typeof v.c === 'string' ? v.c : null };
   });
 }
 function packVerdicts() {
   var ids = Object.keys(verdicts);
   if (ids.length > MAX_VERDICTS) {
-    ids.slice(0, ids.length - MAX_VERDICTS).forEach(function(id) { delete verdicts[id]; });
+    ids.slice(0, ids.length - MAX_VERDICTS).forEach(function (id) { delete verdicts[id]; });
     ids = ids.slice(ids.length - MAX_VERDICTS);
   }
   var out = {};
-  ids.forEach(function(id) {
+  ids.forEach(function (id) {
     var v = verdicts[id];
-    out[id] = { a: v.affect, f: v.inflammatory ? 1 : 0, r: v.reason, t: v.about };
+    out[id] = { a: v.affect, f: v.inflammatory ? 1 : 0, r: v.reason, t: v.about, c: v.claim };
   });
   return out;
 }
 
 function scheduleFlush() {
   if (flushTimer || !queue.length) return;
-  flushTimer = setTimeout(function() { flushTimer = null; flush(); }, 150);
+  flushTimer = setTimeout(function () { flushTimer = null; flush(); }, 150);
 }
 
 function flush() {
   if (!queue.length || Date.now() < retryAt) return;
   var batch = queue.splice(0, BATCH);
-  var done = function(res) {
+  var done = function (res) {
     if (!res || !res.ok) {
-      // put nothing back in the queue: the posts are found again on the next look at the page
-      batch.forEach(function(p) { delete waiting[p.id]; });
+      // nothing goes back in the queue: the posts are found again on the next look at the page
+      batch.forEach(function (p) { delete waiting[p.id]; });
       scorerError = (res && res.error) || 'no answer';
       retryAt = Date.now() + 30000;
       setTimeout(runCALM, 30500);
-      renderChart();
+      saveStatus();
       return;
     }
-    scorerError = '';
-    res.verdicts.forEach(function(v) {
-      verdicts[v.id] = { affect: v.affect, inflammatory: v.inflammatory === true,
-                         reason: v.reason || '', about: Array.isArray(v.about) ? v.about : [] };
+    if (scorerError) { scorerError = ''; saveStatus(); }
+    res.verdicts.forEach(function (v) {
+      verdicts[v.id] = { affect: v.affect, inflammatory: v.inflammatory === true, reason: v.reason || '',
+                         about: Array.isArray(v.about) ? v.about : [],
+                         claim: typeof v.claim === 'string' && v.claim.trim() ? v.claim.trim() : null };
     });
-    batch.forEach(function(p) {
+    batch.forEach(function (p) {
       delete waiting[p.id];
       if (!verdicts[p.id]) declined[p.id] = true;
     });
@@ -156,7 +126,7 @@ function flush() {
     runCALM();
   };
   try {
-    chrome.runtime.sendMessage({ type: 'score', posts: batch, topics: settings.topics || [] }, function(res) {
+    chrome.runtime.sendMessage({ type: 'score', posts: batch, topics: settings.topics || [] }, function (res) {
       done(chrome.runtime.lastError ? { ok: false, error: chrome.runtime.lastError.message } : res);
     });
   } catch (e) {
@@ -165,201 +135,342 @@ function flush() {
   if (queue.length) scheduleFlush();
 }
 
-//////////////// Counters ////////////////////////////////////////////////////
-function makeCounter() {
-  var taken = counters.map(function(c) { return c.slot; });
-  var slot = 1;
-  while (taken.indexOf(slot) !== -1) slot++;
-  var counts = {};
-  CALM_CATEGORIES.forEach(function(cat) { counts[cat.key] = 0; });
-  return {
-    id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-    name: DEFAULT_NAMES[slot - 1] || 'Affect Distribution ' + slot,
-    slot: slot,
-    startedOn: location.origin + location.pathname,   // page where it was started, no query string
-    n: 0,
-    running: true,
-    counts: counts,
-    flagged: 0,   // how many of the n posts were inflammatory
-    ids: {}
-  };
-}
+//////////////// Checks: what the check server said about a post's claim ////////////////
+// Saved per post, so a post is checked once. An unconfirmed claim is asked again when the post
+// is seen more than 10 minutes after its check: breaking news gets confirmed.
+var checks = {};        // post id -> { id, verdict, claim, summary, short, sources, at (ms), seen (ms) }
+var checking = {};      // post id -> 'asking' or 'polling' while a check is in flight
+var failed = {};        // post id -> time it failed: not asked again for 5 minutes
+var visible = {};       // post id -> true while the post is on screen or about to be
+var checkerError = '';
+var MAX_CHECKS = 2000;
+var MAX_IN_FLIGHT = 4;
+var POLL_MS = 3000;
+var GIVE_UP_MS = 90000;
+var STALE_MS = 10 * 60 * 1000;
+var LABELS = { contradicted: 'Contradicted', unconfirmed: 'Unconfirmed', missing_context: 'Missing context' };
 
-// Stored data can be missing or malformed: keep only well-formed counters.
-function cleanCounter(c) {
-  if (!c || typeof c.id !== 'string' || typeof c.name !== 'string' || !c.counts) return null;
-  var clean = makeCounter();
-  clean.id = c.id;
-  clean.name = c.name.slice(0, 40) || clean.name;
-  clean.slot = c.slot >= 1 && c.slot <= MAX_COUNTERS ? c.slot : 0;
-  if (!clean.slot && c.name === 'Affect Distribution 1') {
-    clean.slot = 1;
-    clean.name = DEFAULT_NAMES[0];
-  }
-  clean.startedOn = typeof c.startedOn === 'string' ? c.startedOn : '';
-  clean.n = Number(c.n) || 0;
-  clean.running = c.running !== false;
-  CALM_CATEGORIES.forEach(function(cat) { clean.counts[cat.key] = Number(c.counts[cat.key]) || 0; });
-  clean.flagged = Number(c.flagged) || 0;
-  clean.ids = c.ids && typeof c.ids === 'object' ? c.ids : {};
-  return clean;
-}
-
-// raw is what was saved: nothing saved yet (first run) starts with one counter, while a
-// saved empty list stays empty.
-function loadCounters(raw, active) {
-  counters = [];
-  if (Array.isArray(raw)) {
-    raw.slice(0, MAX_COUNTERS).forEach(function(c) {
-      var clean = cleanCounter(c);
-      if (clean) counters.push(clean);
-    });
-  } else {
-    counters.push(makeCounter());
-  }
-  var current = counters.filter(function(c) { return c.id === active; })[0] || counters[counters.length - 1];
-  activeId = current ? current.id : null;
-  countersLoaded = true;
-}
-
-function activeCounter() {
-  return counters.filter(function(c) { return c.id === activeId; })[0];
-}
-
-// Counts the post into every running counter that has not seen it yet.
-// Returns true when at least one counter changed.
-function countPost(itemId, verdict) {
-  var changed = false;
-  counters.forEach(function(c) {
-    if (!c.running || c.ids[itemId]) return;
-    c.ids[itemId] = 1;
-    c.n += 1;
-    if (verdict.affect in c.counts) c.counts[verdict.affect] += 1;
-    if (verdict.inflammatory || verdict.about.length) c.flagged += 1;
-    changed = true;
+function loadChecks(raw) {
+  if (!raw || typeof raw !== 'object') return;
+  Object.keys(raw).forEach(function (id) {
+    var c = raw[id];
+    if (c && typeof c.verdict === 'string') checks[id] = c;
   });
-  return changed;
+}
+function packChecks() {
+  var ids = Object.keys(checks);
+  if (ids.length > MAX_CHECKS) {
+    ids.sort(function (a, b) { return (checks[a].seen || 0) - (checks[b].seen || 0); });
+    ids.slice(0, ids.length - MAX_CHECKS).forEach(function (id) { delete checks[id]; });
+  }
+  return checks;
+}
+
+function inFlight() { return Object.keys(checking).length; }
+
+function needsCheck(id) {
+  var c = checks[id];
+  if (!c) return true;
+  return c.verdict === 'unconfirmed' && Date.now() - (c.at || 0) > STALE_MS;
+}
+
+function send(msg, cb) {
+  try {
+    chrome.runtime.sendMessage(msg, function (res) {
+      cb(chrome.runtime.lastError ? { ok: false, error: chrome.runtime.lastError.message } : res);
+    });
+  } catch (e) {
+    cb({ ok: false, error: 'the extension was reloaded: refresh this page' });
+  }
+}
+
+function keepCheck(postId, rec) {
+  var t = Date.parse(rec.checked_at || '');
+  checks[postId] = {
+    id: rec.id, verdict: rec.verdict, claim: rec.claim || (verdicts[postId] || {}).claim || '',
+    summary: rec.summary || '', short: rec.short || '',
+    sources: Array.isArray(rec.sources) ? rec.sources.slice(0, 6).map(function (s) {
+      return { outlet: String(s.outlet || ''), title: String(s.title || ''), url: String(s.url || ''), published: String(s.published || '') };
+    }) : [],
+    at: isNaN(t) ? Date.now() : t, seen: Date.now()
+  };
+  if (LABELS[rec.verdict]) countToday('f', postId);
+  scheduleSave();
+}
+
+function startCheck(postId, item) {
+  var v = verdicts[postId];
+  if (!v || !v.claim) return;
+  checking[postId] = 'asking';   // the spinner shows only once the server has taken the claim
+  var began = Date.now();
+  var end = function (rec, error) {
+    delete checking[postId];
+    if (rec && rec.status === 'done') {
+      keepCheck(postId, rec);
+    } else {
+      failed[postId] = Date.now();
+    }
+    if (error !== undefined && error !== checkerError) { checkerError = error; saveStatus(); }
+    runCALM();
+  };
+  var poll = function (id) {
+    if (Date.now() - began > GIVE_UP_MS) return end(null);
+    setTimeout(function () {
+      send({ type: 'checkGet', id: id }, function (res) {
+        if (!res || !res.ok) return end(null, (res && res.error) || 'no answer');
+        if (res.rec.status === 'checking') return poll(id);
+        end(res.rec, '');
+      });
+    }, POLL_MS);
+  };
+  send({ type: 'check', claim: v.claim, post: Site.describe(item) }, function (res) {
+    if (!res || !res.ok) return end(null, (res && res.error) || 'no answer');
+    if (res.rec && res.rec.status === 'checking' && res.rec.id) {
+      if (checkerError) { checkerError = ''; saveStatus(); }
+      checking[postId] = 'polling';
+      runCALM();   // shows "Checking this claim…"
+      return poll(res.rec.id);
+    }
+    end(res.rec, '');
+  });
+}
+
+// Only posts on screen, or within a screen of it, are sent for a check: a fast scroll past
+// a hundred posts does not queue a hundred checks.
+var seenItems = new WeakSet();
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) {
+    var id = Site.getId(e.target);
+    if (!id) return;
+    if (e.isIntersecting) visible[id] = e.target; else delete visible[id];
+  });
+  runCALM();
+}, { rootMargin: '400px 0px' });
+
+function checkVisible() {
+  if (!settings.checkClaims) return;
+  Object.keys(visible).forEach(function (id) {
+    if (inFlight() >= MAX_IN_FLIGHT) return;
+    var item = visible[id];
+    if (!item.isConnected || checking[id]) return;
+    if (!verdicts[id] || !verdicts[id].claim || !needsCheck(id)) return;
+    if (failed[id] && Date.now() - failed[id] < 5 * 60 * 1000) return;
+    startCheck(id, item);
+  });
+}
+
+//////////////// Today's count, and whether things work, for the popup ////////////////
+var today = { d: '', m: {}, f: {} };
+function dayKey() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+function loadToday(raw) {
+  today = raw && raw.d === dayKey() ? { d: raw.d, m: raw.m || {}, f: raw.f || {} } : { d: dayKey(), m: {}, f: {} };
+}
+function countToday(kind, id) {
+  if (today.d !== dayKey()) today = { d: dayKey(), m: {}, f: {} };
+  if (today[kind][id]) return;
+  today[kind][id] = 1;
+  scheduleSave();
+}
+function saveStatus() {
+  try {
+    var data = {};
+    data[KEYS.status] = { scorer: scorerError, checker: checkerError, at: Date.now() };
+    chrome.storage.local.set(data, function () { void chrome.runtime.lastError; });
+  } catch (e) {}
 }
 
 var saveTimer = null;
 function scheduleSave() {
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(saveCounters, 2000);
+  saveTimer = setTimeout(save, 1500);
 }
-function saveCounters() {
+function save() {
   try {
     if (!chrome.runtime.id) return;   // the extension was reloaded: this page's script is orphaned
     var data = {};
-    data[KEYS.counters] = counters;
-    data[KEYS.active] = activeId;
-    data[KEYS.writer] = writerId;
     data[KEYS.verdicts] = packVerdicts();
     data[KEYS.verdictsTopics] = topicsKey();
-    chrome.storage.local.set(data, function() { void chrome.runtime.lastError; });
+    data[KEYS.checks] = packChecks();
+    data[KEYS.today] = today;
+    chrome.storage.local.set(data, function () { void chrome.runtime.lastError; });
   } catch (e) {}
 }
-window.addEventListener('pagehide', saveCounters);
+window.addEventListener('pagehide', save);
 
-function addCounter() {
-  if (counters.length >= MAX_COUNTERS) return;
-  var c = makeCounter();
-  counters.push(c);
-  switchTo(c.id);
+//////////////// The look ////////////////
+// One icon set (the design's Icons.tsx): 24 grid, 1.75 stroke, round joins, no fill.
+var ICONS = {
+  eyeOff: '<path d="M3 3l18 18"/><path d="M10.6 6.1A9.6 9.6 0 0 1 12 6c5 0 8.5 4.5 9.5 6a15 15 0 0 1-2.9 3.4M6.3 7.6C4.4 8.9 3.1 10.7 2.5 12c1 1.5 4.5 6 9.5 6a9 9 0 0 0 4-.9"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+  eye: '<path d="M2.5 12c1-1.5 4.5-6 9.5-6s8.5 4.5 9.5 6c-1 1.5-4.5 6-9.5 6s-8.5-4.5-9.5-6z"/><circle cx="12" cy="12" r="3"/>',
+  userCheck: '<circle cx="9.5" cy="8" r="3.5"/><path d="M3 20a6.5 6.5 0 0 1 13 0"/><path d="m16 11 2 2 4-4"/>',
+  mute: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/>',
+  cross: '<circle cx="12" cy="12" r="8.5"/><path d="m9 9 6 6M15 9l-6 6"/>',
+  clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><path d="M12 8h.01"/>',
+  chevron: '<path d="m9 6 6 6-6 6"/>',
+  chevronUp: '<path d="m6 15 6-6 6 6"/>'
+};
+function icon(name, size) {
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+         'stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + '</svg>';
 }
-
-function switchTo(id) {
-  activeId = id;
-  scheduleSave();
-  renderChart();
-  runCALM();   // a counter that was just added picks up what is on screen
-}
-
-// Pause or resume the counter that is showing. A resumed counter picks up what is on screen.
-function toggleRunning() {
-  var c = activeCounter();
-  if (!c) return;
-  c.running = !c.running;
-  scheduleSave();
-  renderChart();
-  if (c.running) runCALM();
-}
-
-// Deletes the counter that is showing. Deleting the last one leaves only the Add button.
-function deleteCounter() {
-  counters = counters.filter(function(c) { return c.id !== activeId; });
-  if (counters.length) {
-    switchTo(counters[counters.length - 1].id);
-  } else {
-    activeId = null;
-    scheduleSave();
-    renderChart();
-  }
-}
-
-// Double-click the name to rename it. Enter or clicking away saves, Escape cancels,
-// an empty name keeps the old one.
-function renameCounter(nameSpan) {
-  var id = activeId;
-  var input = document.createElement('input');
-  input.type = 'text';
-  input.maxLength = 40;
-  input.value = nameSpan.textContent;
-  input.style.cssText = 'display:block;width:100%;font:inherit;color:inherit;background:transparent;' +
-                        'border:1px solid currentColor;border-radius:3px;box-sizing:border-box;';
-  var cancelled = false;
-  // keep X's and Bluesky's keyboard shortcuts from reacting to typing
-  ['keydown', 'keyup', 'keypress'].forEach(function(type) {
-    input.addEventListener(type, function(e) {
-      e.stopPropagation();
-      if (type !== 'keydown') return;
-      if (e.key === 'Escape') { cancelled = true; input.blur(); }
-      if (e.key === 'Enter') input.blur();
-    });
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
   });
-  input.addEventListener('blur', function() {
-    if (!input.isConnected) return;
-    var value = input.value.trim();
-    var target = counters.filter(function(c) { return c.id === id; })[0];
-    if (!cancelled && value && target) {
-      target.name = value;
-      scheduleSave();
-    }
-    input.remove();
-    nameSpan.style.display = '';
-    ui.n.style.display = '';
-    renderChart();
-  });
-  nameSpan.style.display = 'none';
-  ui.n.style.display = 'none';
-  nameSpan.parentNode.insertBefore(input, nameSpan);
-  input.focus();
-  input.select();
 }
-//////////////////////////////////////////////////////////////////////////////
 
-//////////////// Function to do the task /////////////////////////////////////
-// Inflammatory posts are hidden or dimmed with a style, not removed, so changing the
-// setting brings them back. A dimmed post shows fully while the pointer is on it.
+// Measurements from calm.css. Colors come from the site itself (its text and background),
+// so the lines sit right in X's light, dim and dark themes and in Bluesky's.
 function addStyles() {
+  var css = [
+    '.calm-ui{font-family:var(--calm-font);color:var(--calm-ink);font-size:15px;line-height:20px;text-align:left;box-sizing:border-box;-webkit-font-smoothing:antialiased}',
+    '.calm-ui *{box-sizing:border-box}',
+    '.calm-ui p,.calm-ui ul,.calm-ui li{margin:0;padding:0;list-style:none}',
+    '.calm-ui b{font-weight:700}',
+    '.calm-ui svg{flex-shrink:0;display:block}',
+    '.calm-link{color:var(--calm-ink);font-weight:700;cursor:pointer;white-space:nowrap;background:none;border:0;padding:0;font:inherit;font-weight:700}',
+    '.calm-link:hover{text-decoration:underline}',
+    '.calm-ui :focus-visible{outline:2px solid var(--calm-blue);outline-offset:2px;border-radius:4px}',
+
+    // the folded post: X's own "This post is unavailable" shape, 44 tall = 12 + 20 + 12
+    '.calm-row{padding:var(--calm-row-pad)}',
+    '.calm-muted{display:flex;align-items:center;gap:8px;background:var(--calm-soft);border-radius:12px;padding:12px 16px;color:var(--calm-sub);font-size:14px;line-height:20px}',
+    '.calm-muted-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '.calm-muted-text b{font-weight:600;color:var(--calm-sub-strong)}',
+
+    // a muted post, opened
+    '.calm-opened-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--calm-line);color:var(--calm-sub);font-size:14px;line-height:20px}',
+    '.calm-opened-bar>span:first-child{display:inline-flex;align-items:center;gap:8px;min-width:0}',
+    '.calm-opened-bar>span:first-child>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '.calm-opened-bar b{color:var(--calm-sub-strong);font-weight:600}',
+    '.calm-choices{border-top:1px solid var(--calm-line)}',
+    '.calm-choice{display:grid;grid-template-columns:20px 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid var(--calm-line);cursor:pointer}',
+    '.calm-choice:hover{background:var(--calm-hover)}',
+    '.calm-choice svg{width:20px;height:20px}',
+    '.calm-choice>div{display:grid}',
+    '.calm-choice b{font-weight:700}',
+    '.calm-choice span{color:var(--calm-sub);font-size:13px;line-height:18px}',
+    '.calm-topic-input{margin-top:8px;width:100%;height:32px;padding:0 12px;border-radius:8px;border:1px solid var(--calm-thumb-line);background:var(--calm-bg);color:var(--calm-ink);font:inherit;font-size:14px}',
+    '.calm-appear-wrap{padding:16px;border-bottom:1px solid var(--calm-line)}',
+    '.calm-appear-wrap>p{margin:0 0 12px;font-weight:700}',
+    '.calm-appear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}',
+    '.calm-appear-opt{display:grid;gap:8px;justify-items:center;font-size:13px;line-height:16px;color:var(--calm-sub);cursor:pointer}',
+    '.calm-appear-opt.on{color:var(--calm-ink);font-weight:700}',
+    // three-row sketch of a timeline: 14 + 6 + 8 + 6 + 14 = 48 <= 72 - 16
+    '.calm-thumb{width:100%;height:72px;border:1px solid var(--calm-thumb-line);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px;background:var(--calm-bg)}',
+    '.calm-appear-opt.on .calm-thumb{border:2px solid var(--calm-ink);padding:7px}',
+    '.calm-thumb i{display:block;border-radius:3px}',
+    '.calm-t-post{height:14px;background:linear-gradient(var(--calm-sketch-a),var(--calm-sketch-a)) 0 0/70% 4px no-repeat,linear-gradient(var(--calm-sketch-b),var(--calm-sketch-b)) 0 8px/100% 4px no-repeat}',
+    '.calm-t-faint{opacity:.35}',
+    '.calm-t-line{height:8px;background:var(--calm-soft);border:1px solid var(--calm-sketch-b)}',
+
+    // a claim: one line in the post, between its content and the actions, 12 above
+    '.calm-claim{margin-top:12px}',
+    '.calm-flag{display:flex;align-items:center;gap:6px;font-size:14px;line-height:20px;cursor:pointer;min-width:0}',
+    '.calm-flag>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '.calm-flag>svg:last-child{margin-left:auto;color:var(--calm-sub)}',
+    '.calm-flag-rest{color:var(--calm-sub);font-weight:400}',
+    '.calm-no{color:var(--calm-no)}.calm-wait{color:var(--calm-wait)}.calm-ctx{color:var(--calm-ctx)}',
+    '.calm-checking{display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;color:var(--calm-sub)}',
+    '.calm-spin{width:12px;height:12px;margin:0 2px;border-radius:50%;border:1.75px solid var(--calm-thumb-line);border-top-color:var(--calm-sub);animation:calm-spin .9s linear infinite;flex-shrink:0}',
+    '@keyframes calm-spin{to{transform:rotate(360deg)}}',
+    '@media (prefers-reduced-motion:reduce){.calm-spin{animation:none}}',
+    '.calm-check{margin-top:12px;background:var(--calm-soft);border-radius:16px;padding:16px;cursor:default}',
+    '.calm-check .calm-claim-text{margin:0 0 4px;font-size:14px;line-height:20px;color:var(--calm-sub)}',
+    '.calm-sources{margin:16px 0 0 !important}',
+    '.calm-sources li{display:grid;padding:12px 0;border-top:1px solid var(--calm-panel-line);font-size:14px;line-height:20px}',
+    '.calm-sources a{color:var(--calm-ink);text-decoration:none}',
+    '.calm-sources a:hover{text-decoration:underline}',
+    '.calm-src-t{color:var(--calm-sub);font-size:13px;line-height:18px}',
+    '.calm-check-foot{display:flex;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid var(--calm-panel-line);font-size:13px;line-height:18px;color:var(--calm-sub)}',
+    '.calm-check-foot .calm-link{font-size:13px}',
+    '.calm-tell{display:grid;gap:8px;padding-top:12px}',
+    '.calm-tell textarea{width:100%;min-height:64px;resize:vertical;padding:8px 12px;border-radius:8px;border:1px solid var(--calm-thumb-line);background:var(--calm-bg);color:var(--calm-ink);font:inherit;font-size:14px;line-height:20px}',
+    '.calm-tell textarea:focus,.calm-topic-input:focus{outline:none;border-color:var(--calm-ink)}',
+    '.calm-tell div{display:flex;justify-content:flex-end;gap:16px;font-size:13px;line-height:18px}',
+
+    // what happens to the post itself
+    "[data-calm-mute='line'],[data-calm-mute='gone']{display:none !important}",
+    "[data-calm-mute='dim']{opacity:.35;transition:opacity .15s}",
+    "[data-calm-mute='dim']:hover{opacity:1}",
+
+    // the model's work, when the reader asks to see it: a border in the post's affect color
+    // and the reason in its top right corner
+    "[data-calm-affect='HAN']{outline:3px solid #e0245e !important;outline-offset:-3px}",
+    "[data-calm-affect='LAN']{outline:3px solid #3b6fd8 !important;outline-offset:-3px}",
+    "[data-calm-affect='NEU']{outline:3px solid #9aa4ab !important;outline-offset:-3px}",
+    "[data-calm-affect='LAP']{outline:3px solid #2f9e5b !important;outline-offset:-3px}",
+    "[data-calm-affect='HAP']{outline:3px solid #e0b100 !important;outline-offset:-3px}",
+    '[data-calm-why]{position:relative}',
+    '[data-calm-why]::after{content:attr(data-calm-why);position:absolute;top:0;right:0;z-index:2;max-width:70%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;background:rgba(0,0,0,.72);color:#fff;font:12px/18px system-ui,sans-serif;padding:0 7px;pointer-events:none}',
+    "[data-calm-flagged]::after{background:#c4320a;font-weight:700}"
+  ].join('\n');
   var style = document.createElement('style');
-  style.textContent =
-    "[data-calm='hide']{display:none !important}" +
-    "[data-calm='dim']{opacity:.28;transition:opacity .15s}" +
-    "[data-calm='dim']:hover{opacity:1}" +
-    // the same colors as the bar in the box
-    "[data-calm-affect='HAN']{border:thick solid red !important}" +
-    "[data-calm-affect='LAN']{border:thick solid blue !important}" +
-    "[data-calm-affect='NEU']{border:thick solid gray !important}" +
-    "[data-calm-affect='LAP']{border:thick solid green !important}" +
-    "[data-calm-affect='HAP']{border:thick solid yellow !important}" +
-    // why: one line in the post's top right corner saying what decided it
-    "[data-calm-why]{position:relative}" +
-    "[data-calm-why]::after{content:attr(data-calm-why);position:absolute;top:0;right:0;z-index:2;" +
-      "max-width:70%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;" +
-      "background:rgba(0,0,0,.72);color:#fff;font:12px/18px arial,sans-serif;padding:0 7px;pointer-events:none}" +
-    "[data-calm-flag]::after{background:#d00;font-weight:bold}";
+  style.textContent = css;
   (document.head || document.documentElement).appendChild(style);
 }
+
+// The site's own colors: background, text, and secondary text (the time under a name).
+var themeKey = '';
+function parseColor(s) {
+  var m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/.exec(s || '');
+  return m ? { r: +m[1], g: +m[2], b: +m[3], a: m[4] === undefined ? 1 : +m[4] } : null;
+}
+function pageBackground(el) {
+  for (var e = el; e; e = e.parentElement) {
+    var c = parseColor(getComputedStyle(e).backgroundColor);
+    if (c && c.a > 0.5) return c;
+  }
+  var b = parseColor(getComputedStyle(document.body || document.documentElement).backgroundColor);
+  return b && b.a > 0.5 ? b : { r: 255, g: 255, b: 255, a: 1 };
+}
+function rgb(c) { return 'rgb(' + Math.round(c.r) + ',' + Math.round(c.g) + ',' + Math.round(c.b) + ')'; }
+function mix(a, b, t) { return { r: a.r * t + b.r * (1 - t), g: a.g * t + b.g * (1 - t), b: a.b * t + b.b * (1 - t) }; }
+
+function updateTheme(item) {
+  var textEl = Site.textEl(item) || item;
+  var ts = getComputedStyle(textEl);
+  var bg = pageBackground(item);
+  var ink = parseColor(ts.color) || { r: 15, g: 20, b: 25 };
+  var subEl = Site.subEl(item);
+  var sub = subEl && parseColor(getComputedStyle(subEl).color);
+  var key = rgb(bg) + rgb(ink) + (sub ? rgb(sub) : '') + ts.fontFamily;
+  if (key === themeKey) return;
+  themeKey = key;
+  var dark = (0.2126 * bg.r + 0.7152 * bg.g + 0.0722 * bg.b) / 255 < 0.5;
+  if (!sub || (sub.r === ink.r && sub.g === ink.g && sub.b === ink.b)) sub = mix(ink, bg, dark ? 0.5 : 0.62);
+  // light: X's own greys from the design (#eff3f4 rules, #f7f9f9 fills, #dfe4e8 sketch borders);
+  // dark: the same steps as blends of the text into the background, which is how X's
+  // dim and lights-out themes are built (#2f3336 rules, #16181c fills on black)
+  var v = {
+    '--calm-font': ts.fontFamily,
+    '--calm-bg': rgb(bg),
+    '--calm-ink': rgb(ink),
+    '--calm-sub': rgb(sub),
+    '--calm-sub-strong': rgb(mix(ink, sub, dark ? 0.55 : 0.45)),
+    '--calm-line': rgb(mix(ink, bg, dark ? 0.2 : 0.07)),
+    '--calm-panel-line': rgb(mix(ink, bg, dark ? 0.2 : 0.11)),
+    '--calm-soft': rgb(mix(ink, bg, dark ? 0.09 : 0.032)),
+    '--calm-hover': rgb(mix(ink, bg, dark ? 0.05 : 0.03)),
+    '--calm-thumb-line': rgb(mix(ink, bg, dark ? 0.3 : 0.13)),
+    '--calm-sketch-a': rgb(mix(ink, bg, dark ? 0.35 : 0.2)),
+    '--calm-sketch-b': rgb(mix(ink, bg, dark ? 0.22 : 0.12)),
+    '--calm-blue': '#1d9bf0',
+    '--calm-no': dark ? '#f4876a' : '#c4320a',
+    '--calm-wait': dark ? '#e3a245' : '#a15c00',
+    '--calm-ctx': dark ? '#79acd2' : '#2e5d7d',
+    '--calm-row-pad': Site.rowPad
+  };
+  var root = document.documentElement.style;
+  Object.keys(v).forEach(function (k) { root.setProperty(k, v[k]); });
+}
+
+//////////////// What happens to each post ////////////////
+var opened = {};       // post id -> true: a muted post the reader opened with Show
+var openClaim = {};    // post id -> true: the check panel is open
+var askTopic = {};     // post id -> true: the "mute a topic" box is showing
+var telling = {};      // post id -> 'open' | 'sent'
 
 function setMark(item, name, value) {
   if ((item.dataset[name] || '') === value) return;
@@ -368,291 +479,330 @@ function setMark(item, name, value) {
 
 var TONE = { HAN: 'angry', LAN: 'sad', NEU: 'neutral', LAP: 'calm', HAP: 'excited' };
 
-// What the extension does with a post, and the line that says why.
-function decide(item, verdict) {
+// Whether a post is muted, and why in a few words.
+function decide(item, v) {
   var handle = Site.handle(item);
-  var trusted = handle && (settings.trusted || []).indexOf(handle) !== -1;
-  var flagged = verdict.inflammatory || verdict.about.length > 0;
+  var trusted = !!handle && (settings.trusted || []).indexOf(handle) !== -1;
+  var byTopic = v.about.length > 0;
+  var byTone = v.inflammatory && settings.muteInflammatory;
+  var why = byTopic ? v.about.join(', ') : (v.reason || 'written to make you angry');
   var parts = [];
   if (trusted) parts.push('Trusted @' + handle);
-  if (verdict.about.length) parts.push(verdict.about.join(', '));
-  if (verdict.inflammatory) parts.push('Inflammatory');
-  if (!flagged) parts.push(TONE[verdict.affect] || '');
-  var why = parts.join(' · ') + (verdict.reason ? ': ' + verdict.reason : '');
-  return { flagged: flagged, hidden: flagged && !trusted, why: why };
+  if (v.about.length) parts.push(v.about.join(', '));
+  if (v.inflammatory) parts.push('Inflammatory');
+  if (!v.about.length && !v.inflammatory) parts.push(TONE[v.affect] || '');
+  return {
+    handle: handle, muted: (byTopic || byTone) && !trusted, byTopic: byTopic, why: why,
+    work: parts.join(' · ') + (v.reason ? ': ' + v.reason : ''), flagged: byTopic || v.inflammatory
+  };
 }
 
-function applyVerdict(item, verdict) {
-  var d = decide(item, verdict);
-  setMark(item, 'calm', d.hidden && settings.inflammatory !== 'show' ? settings.inflammatory : '');
-  setMark(item, 'calmAffect', settings.showColors ? verdict.affect : '');
-  setMark(item, 'calmFlag', settings.showColors && d.flagged ? '1' : '');
-  setMark(item, 'calmWhy', settings.showColors ? d.why : '');
+// The extension's own elements around a post are found by the post id they are for.
+function companion(item, where, id) {
+  var el = where === 'before' ? item.previousElementSibling : item.nextElementSibling;
+  if (el && el.dataset.calmFor === id && el.dataset.calmWhere === where) return el;
+  return null;
 }
-
-function refreshAllTweets() {
-  var items = document.querySelectorAll(Site.postSelector);
-  for (var i = 0; i < items.length; i++) {
-    var itemId = Site.getId(items[i]);
-    if (itemId && verdicts[itemId]) applyVerdict(items[i], verdicts[itemId]);
+function place(item, where, id, html) {
+  var el = companion(item, where, id);
+  if (!html) { if (el) el.remove(); return null; }
+  if (!el) {
+    el = document.createElement('div');
+    el.className = 'calm-ui';
+    el.dataset.calmFor = id;
+    el.dataset.calmWhere = where;
+    item.parentElement.insertBefore(el, where === 'before' ? item : item.nextSibling);
   }
+  if (el.dataset.key !== html) { el.dataset.key = html; el.innerHTML = html; }
+  return el;
+}
+// Elements left behind when the site moved or re-rendered a post.
+function sweep() {
+  document.querySelectorAll('.calm-ui[data-calm-where]').forEach(function (el) {
+    var item = el.dataset.calmWhere === 'before' ? el.nextElementSibling : el.previousElementSibling;
+    if (!item || !item.matches(Site.postSelector) || Site.getId(item) !== el.dataset.calmFor) el.remove();
+  });
 }
 
-function runCALM() {
-    var items = document.querySelectorAll(Site.postSelector);
-    var changed = false;
-    var mayQueue = Date.now() >= retryAt;
-
-    for (var i = 0; i < items.length; i++) {   // for each item box
-        var item = items[i];
-        var itemId = Site.getId(item);
-        if (!itemId) continue;
-
-        var verdict = verdicts[itemId];
-        if (verdict) {
-          // mark it every time (React can re-render the node)
-          applyVerdict(item, verdict);
-          if (countPost(itemId, verdict)) changed = true;
-          continue;
-        }
-        if (waiting[itemId] || declined[itemId] || !mayQueue) continue;
-
-        var post = Site.extract(item);
-        if (!post.text && !post.quoted && !post.images && !post.link) continue;   // nothing to read
-        post.id = itemId;
-        waiting[itemId] = true;
-        queue.push(post);
-    }
-
-    scheduleFlush();
-    if (changed) scheduleSave();
-    // draw once posts are on the page (the chart is anchored to the nav), then on every change
-    if (changed || (items.length && !document.getElementById('box_chart_id'))) renderChart();
+function mutedLine(d) {
+  return '<div class="calm-row"><div class="calm-muted">' + icon('eyeOff', 16) +
+    '<span class="calm-muted-text">Muted <b>@' + esc(d.handle) + '</b> · ' + esc(d.why) + '</span>' +
+    '<button type="button" class="calm-link" data-calm-act="show">Show</button></div></div>';
 }
-//////////////////////////////////////////////////////////////////////////////
 
-var NAV_MIN_WIDTH = 160;   // narrower left columns (icon-only menus) cannot hold the bar
+function openedBar(d) {
+  return '<div class="calm-opened-bar"><span>' + icon('eyeOff', 16) + '<span>Muted for <b>' + esc(d.why) + '</b></span></span>' +
+    '<button type="button" class="calm-link" data-calm-act="hide">Hide again</button></div>';
+}
 
-// Under the Post / New post button when the left navigation is wide enough,
-// otherwise in the bottom-right corner. Safe to call again after a resize.
-function mountChart(box) {
-  if (!document.body) return false;
-  var s = box.style;
-  ['position', 'right', 'bottom', 'padding', 'zIndex', 'background', 'borderRadius',
-   'width', 'maxWidth', 'marginTop'].forEach(function(p) { s[p] = ''; });
-  var anchor = Site.chartAnchor();
-  var column = anchor && anchor.parentElement;
-  if (column && column.getBoundingClientRect().width >= NAV_MIN_WIDTH &&
-      getComputedStyle(anchor).position !== 'fixed') {
-    s.width = '100%';
-    s.maxWidth = '225px';
-    s.marginTop = '12px';
-    column.appendChild(box);
+function choices(id, v, d) {
+  var out = '<div class="calm-choices">';
+  if (d.byTopic) {
+    out += '<div class="calm-choice" role="button" tabindex="0" data-calm-act="unmute-topic">' + icon('eye', 20) +
+      '<div><b>Show posts about ' + esc(v.about.join(', ')) + '</b><span>Takes it off Topics that upset me</span></div></div>';
   } else {
-    s.position = 'fixed';
-    s.right = '16px';
-    s.bottom = '16px';
-    s.padding = '4px 8px 8px';
-    s.zIndex = '9999';
-    s.background = 'rgba(128, 128, 128, 0.2)';
-    s.borderRadius = '8px';
-    document.body.appendChild(box);
+    out += '<div class="calm-choice" role="button" tabindex="0" data-calm-act="unmute-tone">' + icon('eye', 20) +
+      '<div><b>Show posts like this</b><span>Stop muting inflammatory posts</span></div></div>';
   }
-  return true;
-}
-
-// Same look on every site: the page's own text color (follows light or dark
-// theme), and the canvas kept inside its column.
-function styleChart(box) {
-  var sample = document.querySelector(Site.textSelector);
-  box.style.color = sample ? getComputedStyle(sample).color : '';
-  var canvas = box.querySelector('canvas');
-  if (canvas) {
-    canvas.style.maxWidth = '100%';
-    canvas.style.height = 'auto';
+  if (d.handle) {
+    out += '<div class="calm-choice" role="button" tabindex="0" data-calm-act="trust">' + icon('userCheck', 20) +
+      '<div><b>Always show @' + esc(d.handle) + '</b><span>Adds them to People I trust</span></div></div>';
   }
-}
-
-function makeButton(text, title, onClick) {
-  var button = document.createElement('button');
-  button.type = 'button';
-  button.textContent = text;
-  button.title = title;
-  button.style.cssText = 'background:transparent;color:inherit;border:1px solid currentColor;' +
-                         'border-radius:4px;cursor:pointer;font:12px arial,sans-serif;padding:1px 6px;';
-  button.addEventListener('click', onClick);
-  return button;
-}
-
-// Small 12px icons drawn as SVG so they look the same on every platform (font glyphs do not).
-var ICON_SHAPES = {
-  pause: '<rect x="2.5" y="1" width="2.6" height="10" rx=".6"/><rect x="6.9" y="1" width="2.6" height="10" rx=".6"/>',
-  play: '<path d="M3 1.2v9.6L10.8 6z"/>',
-  close: '<path d="M2.2 2.2l7.6 7.6M9.8 2.2l-7.6 7.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/>'
-};
-function setIcon(button, icon) {
-  if (button.dataset.icon === icon) return;
-  button.dataset.icon = icon;
-  button.textContent = '';
-  var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('viewBox', '0 0 12 12');
-  svg.setAttribute('width', '12');
-  svg.setAttribute('height', '12');
-  svg.setAttribute('fill', 'currentColor');
-  svg.innerHTML = ICON_SHAPES[icon];
-  button.appendChild(svg);
-}
-
-// The pause and delete buttons share one look: the same round box, muted until hovered.
-function makeIconButton(icon, title, onClick) {
-  var button = makeButton('', title, onClick);
-  setIcon(button, icon);
-  button.style.cssText += 'border:none;border-radius:50%;width:22px;height:22px;padding:0;flex-shrink:0;' +
-                          'display:inline-flex;align-items:center;justify-content:center;' +
-                          'font-size:12px;line-height:1;opacity:.6;';
-  button.addEventListener('mouseenter', function() {
-    button.style.opacity = '1';
-    button.style.background = 'rgba(128, 128, 128, 0.25)';
+  if (!d.byTopic) {
+    out += '<div class="calm-choice" role="button" tabindex="0" data-calm-act="ask-topic">' + icon('mute', 20) +
+      '<div><b>Mute posts about a topic</b><span>Adds it to Topics that upset me</span>' +
+      (askTopic[id] ? '<input class="calm-topic-input" type="text" maxlength="60" placeholder="Topic" data-calm-input="topic">' : '') +
+      '</div></div>';
+  }
+  out += '</div>';
+  var opts = [['line', 'One line'], ['dim', 'Dimmed'], ['gone', 'Gone']];
+  out += '<div class="calm-appear-wrap"><p>Muted posts appear as</p><div class="calm-appear" role="radiogroup" aria-label="Muted posts appear as">';
+  opts.forEach(function (o) {
+    var on = settings.appear === o[0];
+    out += '<div class="calm-appear-opt' + (on ? ' on' : '') + '" role="radio" tabindex="0" aria-checked="' + on + '" data-calm-act="appear" data-calm-value="' + o[0] + '">' +
+      '<div class="calm-thumb"><i class="calm-t-post"></i>' +
+      (o[0] === 'line' ? '<i class="calm-t-line"></i>' : '') +
+      (o[0] === 'dim' ? '<i class="calm-t-post calm-t-faint"></i>' : '') +
+      '<i class="calm-t-post"></i>' +
+      (o[0] === 'gone' ? '<i class="calm-t-post"></i>' : '') +
+      '</div><span>' + o[1] + '</span></div>';
   });
-  button.addEventListener('mouseleave', function() {
-    button.style.opacity = '.6';
-    button.style.background = 'transparent';
-  });
-  return button;
+  return out + '</div></div>';
 }
 
-// text-style glyphs (the \uFE0E stops them turning into color emoji)
-var PAUSE = '\u23F8\uFE0E';   // only used to mark paused ones in the switcher text
-
-// The chart box: name (n=...) and delete on top, then the counter dropdown and +, then the bar.
-// Built once, then updated by renderChart().
-var ui = {};
-function ensureBox() {
-  var box = document.getElementById('box_chart_id');
-  if (box) return box;
-
-  box = document.createElement('div');
-  box.id = 'box_chart_id';
-  box.style.fontFamily = 'arial, sans-serif';
-  box.style.textAlign = 'left';
-
-  // the counter switcher sits above the name, as small muted text with a chevron that
-  // brightens on hover; it is hidden while there is only one counter
-  ui.switcher = document.createElement('div');
-  ui.switcher.style.margin = '0 0 4px';
-  var pick = document.createElement('span');
-  pick.style.cssText = 'position:relative;display:inline-block;max-width:100%;opacity:.6;';
-  pick.addEventListener('mouseenter', function() { pick.style.opacity = '1'; });
-  pick.addEventListener('mouseleave', function() { pick.style.opacity = '.6'; });
-  ui.select = document.createElement('select');
-  ui.select.title = 'Switch distribution';
-  ui.select.style.cssText = 'display:block;max-width:100%;margin:0;padding:0 12px 0 0;' +
-                            'font:11px arial,sans-serif;color:inherit;background:transparent;border:none;' +
-                            'appearance:none;-webkit-appearance:none;cursor:pointer;text-overflow:ellipsis;';
-  ui.select.addEventListener('change', function() { switchTo(ui.select.value); });
-  var chevron = document.createElement('span');
-  chevron.textContent = '▾';
-  chevron.style.cssText = 'position:absolute;right:0;top:50%;transform:translateY(-50%);' +
-                          'font-size:10px;pointer-events:none;';
-  pick.appendChild(ui.select);
-  pick.appendChild(chevron);
-  ui.switcher.appendChild(pick);
-  box.appendChild(ui.switcher);
-
-  var head = document.createElement('div');
-  head.style.cssText = 'display:flex;align-items:center;gap:6px;margin:0 0 6px;';
-  ui.head = head;
-  var title = document.createElement('h3');
-  title.id = 'box_chart_title';
-  title.style.cssText = 'margin:0;font-size:14px;line-height:1.25;flex:1;min-width:0;overflow-wrap:anywhere;';
-  ui.title = title;
-  ui.name = document.createElement('span');
-  ui.name.title = 'Double-click to rename';
-  ui.name.addEventListener('dblclick', function() { renameCounter(ui.name); });
-  ui.n = document.createElement('span');
-  ui.n.style.cssText = 'white-space:nowrap;margin-left:4px;';   // long names wrap with the count after them
-  title.appendChild(ui.name);
-  title.appendChild(ui.n);
-  ui.pause = makeIconButton('pause', 'Pause counting', toggleRunning);
-  ui.remove = makeIconButton('close', 'Delete this distribution', deleteCounter);
-  head.appendChild(title);
-  head.appendChild(ui.pause);
-  head.appendChild(ui.remove);
-  box.appendChild(head);
-
-  var chartCanvas = document.createElement("canvas");
-  chartCanvas.height = 62;   // the bar and its labels end near 58px; a taller canvas left a gap above the +
-  chartCanvas.style.width = "225px";
-  chartCanvas.style.display = 'block';
-  chartCanvas.setAttribute("id", "pieChartId");
-  ui.canvas = chartCanvas;
-  box.appendChild(chartCanvas);
-
-  // under the bar: how many of the posts were inflammatory, or why nothing is being scored
-  ui.note = document.createElement('div');
-  ui.note.style.cssText = 'font-size:12px;line-height:1.3;margin-top:4px;';
-  box.appendChild(ui.note);
-
-  // a small text button at the bottom right: muted until hovered
-  ui.add = makeButton('Add', 'Start a new affect distribution', addCounter);
-  ui.add.style.cssText += 'display:block;padding:2px 9px;border-radius:10px;font-size:11px;' +
-                          'line-height:1.3;opacity:.55;';
-  ui.add.addEventListener('mouseenter', function() { ui.add.style.opacity = '1'; });
-  ui.add.addEventListener('mouseleave', function() { ui.add.style.opacity = '.55'; });
-  box.appendChild(ui.add);
-
-  if (!mountChart(box)) return null;   // page not ready yet: try again on the next update
-  return box;
+function ago(ms) {
+  var m = Math.max(0, Math.round((Date.now() - ms) / 60000));
+  if (m < 1) return 'just now';
+  if (m < 60) return m + (m === 1 ? ' minute' : ' minutes') + ' ago';
+  var h = Math.round(m / 60);
+  if (h < 24) return h + (h === 1 ? ' hour' : ' hours') + ' ago';
+  var d = Math.round(h / 24);
+  return d + (d === 1 ? ' day' : ' days') + ' ago';
+}
+function shortAgo(iso) {
+  var t = Date.parse(iso || '');
+  if (isNaN(t)) return '';
+  var m = Math.max(0, Math.round((Date.now() - t) / 60000));
+  if (m < 60) return (m || 1) + 'm';
+  if (m < 60 * 24) return Math.round(m / 60) + 'h';
+  return new Date(t).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+}
+// The few words after the label: the server's short phrase, or the summary's first clause.
+function fewWords(c) {
+  if (c.short) return c.short;
+  var s = (c.summary || '').split(/(?<=[.;:])\s/)[0].replace(/[.;:]$/, '');
+  return s.charAt(0).toLowerCase() + s.slice(1);
 }
 
-function renderChart() {
-  if (!settings.showChart || !countersLoaded) return;
-  var box = ensureBox();
-  if (!box) return;
-  var counter = activeCounter();
-  styleChart(box);   // the page's text color, also for the Add button
-
-  // with no distribution only the Add button shows; otherwise the full chart
-  ui.head.style.display = counter ? 'flex' : 'none';
-  ui.canvas.style.display = counter ? 'block' : 'none';
-  ui.note.style.display = counter || scorerError ? 'block' : 'none';
-  ui.note.textContent = scorerError ? 'Posts are not being scored: ' + scorerError
-                      : counter ? counter.flagged + ' of ' + counter.n + ' flagged' : '';
-  ui.switcher.style.display = counters.length > 1 ? 'block' : 'none';
-  ui.add.style.display = counters.length < MAX_COUNTERS ? 'block' : 'none';
-  ui.add.textContent = counter ? 'Add' : 'Add affect distribution';
-  ui.add.style.margin = counter ? '3px 0 0 auto' : '0';
-  if (!counter) return;
-
-  ui.name.textContent = counter.name;
-  ui.n.textContent = '(n=' + counter.n + (counter.running ? '' : ', paused') + ')';
-  setIcon(ui.pause, counter.running ? 'pause' : 'play');
-  ui.pause.title = counter.running ? 'Pause counting' : 'Resume counting';
-  ui.name.style.opacity = counter.running ? '' : '.55';
-
-  // rebuild the dropdown only when it changed, so a list the user has open is not closed
-  var key = counters.map(function(c) { return c.id + '|' + c.name; }).join('\n');
-  if (ui.select.dataset.key !== key) {
-    ui.select.dataset.key = key;
-    ui.select.textContent = '';
-    counters.forEach(function(c) {
-      var option = document.createElement('option');
-      option.value = c.id;
-      option.style.color = '#000';
-      option.style.background = '#fff';
-      ui.select.appendChild(option);
+function claimHtml(id) {
+  if (checking[id] === 'polling' && !checks[id]) {
+    return '<div class="calm-checking"><span class="calm-spin" aria-hidden="true"></span><span>Checking this claim…</span></div>';
+  }
+  var c = checks[id];
+  if (!c || !LABELS[c.verdict]) return '';   // supported, or nothing to show
+  var kind = c.verdict === 'contradicted' ? 'no' : c.verdict === 'unconfirmed' ? 'wait' : 'ctx';
+  var ic = kind === 'no' ? 'cross' : kind === 'wait' ? 'clock' : 'info';
+  var open = !!openClaim[id];
+  var out = '<div class="calm-flag calm-' + kind + '" role="button" tabindex="0" aria-expanded="' + open + '" data-calm-act="claim">' +
+    icon(ic, 16) + '<span><b>' + LABELS[c.verdict] + '</b> · <span class="calm-flag-rest">' + esc(fewWords(c)) + '</span></span>' +
+    icon(open ? 'chevronUp' : 'chevron', 16) + '</div>';
+  if (!open) return out;
+  out += '<div class="calm-check"><p class="calm-claim-text">The claim: ' + esc(c.claim) + '</p><p>' + esc(c.summary) + '</p>';
+  if (c.sources.length) {
+    out += '<ul class="calm-sources">';
+    c.sources.forEach(function (s) {
+      var safe = /^https?:\/\//.test(s.url) ? s.url : '';
+      var when = shortAgo(s.published);
+      out += '<li><b>' + esc(s.outlet) + '</b>' +
+        (safe ? '<a href="' + esc(safe) + '" target="_blank" rel="noopener noreferrer">' + esc(s.title) + '</a>' : '<span>' + esc(s.title) + '</span>') +
+        (when ? '<span class="calm-src-t">' + esc(when) + '</span>' : '') + '</li>';
     });
+    out += '</ul>';
   }
-  // names come with their current n, refreshed on every render without rebuilding the list
-  for (var i = 0; i < counters.length; i++) {
-    ui.select.options[i].textContent = (counters[i].running ? '' : PAUSE + ' ') +
-                                       counters[i].name + ' (n=' + counters[i].n + ')';
+  out += '<div class="calm-check-foot"><span data-calm-ago="' + c.at + '">Checked ' + ago(c.at) + '</span>';
+  if (telling[id] === 'sent') out += '<span>Thanks, sent</span>';
+  else if (telling[id] !== 'open') out += '<button type="button" class="calm-link" data-calm-act="tell">Wrong? Tell us</button>';
+  out += '</div>';
+  if (telling[id] === 'open') {
+    out += '<div class="calm-tell"><textarea maxlength="1000" placeholder="What is wrong?" data-calm-input="tell"></textarea>' +
+      '<div><button type="button" class="calm-link" data-calm-act="tell-cancel" style="font-weight:400;color:var(--calm-sub)">Cancel</button>' +
+      '<button type="button" class="calm-link" data-calm-act="tell-send">Send</button></div></div>';
   }
-  ui.select.value = counter.id;
-
-  var canvas = document.getElementById("pieChartId");
-  var context = canvas.getContext('2d');
-  context.clearRect(0, 0, canvas.width, canvas.height);
-  drawAffectBars(context, 0, 0, canvas.width, counter.counts, getComputedStyle(ui.title).color);
+  return out + '</div>';
 }
-//////////////////////////////////////////////////////////////////////////////
+
+// The claim block goes inside the post, just above its row of actions.
+function claimBlock(item, id) {
+  var html = settings.checkClaims ? claimHtml(id) : '';
+  var el = item.querySelector('.calm-claim[data-calm-for]');
+  if (el && el.dataset.calmFor !== id) { el.remove(); el = null; }
+  if (!html) { if (el) el.remove(); return; }
+  if (!el) {
+    var actions = Site.actionsEl(item);
+    var text = Site.textEl(item) || Site.subEl(item);   // a post with no text: its time link
+    if (!actions) return;
+    // the child of the actions' and text's nearest shared container that holds the actions
+    var row = actions;
+    while (row.parentElement && row.parentElement !== item && !(text && row.parentElement.contains(text))) row = row.parentElement;
+    if (!row.parentElement) return;
+    el = document.createElement('div');
+    el.className = 'calm-ui calm-claim';
+    el.dataset.calmFor = id;
+    row.parentElement.insertBefore(el, row);
+  }
+  // the minutes in "Checked N minutes ago" change without rebuilding (a typed note survives)
+  var key = html.replace(/Checked [^<]*/, '');
+  if (el.dataset.key !== key) { el.dataset.key = key; el.innerHTML = html; }
+  else {
+    var span = el.querySelector('[data-calm-ago]');
+    if (span) span.textContent = 'Checked ' + ago(+span.dataset.calmAgo);
+  }
+}
+
+function applyVerdict(item, id, v) {
+  var d = decide(item, v);
+  var mode = d.muted ? (settings.appear === 'line' && opened[id] ? 'open' : settings.appear) : '';
+  setMark(item, 'calmMute', mode === 'open' ? '' : mode);
+  place(item, 'before', id, mode === 'line' ? mutedLine(d) : mode === 'open' ? openedBar(d) : '');
+  place(item, 'after', id, mode === 'open' ? choices(id, v, d) : '');
+  if (d.muted) countToday('m', id);
+  setMark(item, 'calmAffect', settings.showWork ? v.affect : '');
+  setMark(item, 'calmWhy', settings.showWork ? d.work : '');
+  setMark(item, 'calmFlagged', settings.showWork && d.flagged ? '1' : '');
+  if (v.claim && settings.checkClaims && !seenItems.has(item)) { seenItems.add(item); io.observe(item); }
+  claimBlock(item, id);
+}
+
+function clearPost(item) {
+  ['calmMute', 'calmAffect', 'calmWhy', 'calmFlagged'].forEach(function (k) { setMark(item, k, ''); });
+}
+
+var lastTheme = 0;
+function runCALM() {
+  if (!ready) return;
+  var items = document.querySelectorAll(Site.postSelector);
+  var mayQueue = Date.now() >= retryAt;
+  if (items.length && Date.now() - lastTheme > 2000) { lastTheme = Date.now(); updateTheme(items[0]); }
+  for (var i = 0; i < items.length; i++) {
+    var item = items[i];
+    var id = Site.getId(item);
+    if (!id) continue;
+    var v = verdicts[id];
+    if (v) {
+      // every time: the site can re-render the post
+      applyVerdict(item, id, v);
+      continue;
+    }
+    clearPost(item);
+    if (waiting[id] || declined[id] || !mayQueue) continue;
+    var post = Site.extract(item);
+    if (!post.text && !post.quoted && !post.images && !post.link) continue;   // nothing to read
+    post.id = id;
+    waiting[id] = true;
+    queue.push(post);
+  }
+  sweep();
+  scheduleFlush();
+  checkVisible();
+}
+
+//////////////// The reader's clicks ////////////////
+// The extension's elements sit inside the site's posts. Their clicks and keys are kept from the
+// site (which would open the post or take a key as a shortcut) and handled here.
+function postFor(el) {
+  var holder = el.closest('[data-calm-for]');
+  if (!holder) return null;
+  var id = holder.dataset.calmFor;
+  var item = holder.classList.contains('calm-claim') ? holder.closest(Site.postSelector)
+    : holder.dataset.calmWhere === 'before' ? holder.nextElementSibling : holder.previousElementSibling;
+  return { id: id, item: item };
+}
+function addTo(list, value) {
+  var cur = (settings[list] || []).slice();
+  if (cur.indexOf(value) === -1) cur.push(value);
+  var data = {}; data[list] = cur;
+  chrome.storage.local.set(data);
+}
+
+function act(target, e) {
+  var el = target.closest('[data-calm-act]');
+  if (!el) return;
+  var p = postFor(el);
+  if (!p) return;
+  var id = p.id, v = verdicts[id];
+  switch (el.dataset.calmAct) {
+    case 'show': opened[id] = true; break;
+    case 'hide': delete opened[id]; delete askTopic[id]; break;
+    case 'unmute-tone': chrome.storage.local.set({ muteInflammatory: false }); delete opened[id]; break;
+    case 'unmute-topic':
+      if (v) chrome.storage.local.set({ topics: (settings.topics || []).filter(function (t) { return v.about.indexOf(t) === -1; }) });
+      delete opened[id];
+      break;
+    case 'trust': if (p.item) addTo('trusted', Site.handle(p.item)); delete opened[id]; break;
+    case 'ask-topic':
+      if (e.target.closest('input')) return;
+      askTopic[id] = !askTopic[id];
+      runCALM();
+      var input = document.querySelector('[data-calm-for="' + CSS.escape(id) + '"] [data-calm-input="topic"]');
+      if (input) input.focus();
+      return;
+    case 'appear': chrome.storage.local.set({ appear: el.dataset.calmValue }); break;
+    case 'claim': if (openClaim[id]) delete openClaim[id]; else openClaim[id] = true; break;
+    case 'tell': telling[id] = 'open'; runCALM(); focusIn(id, 'tell'); return;
+    case 'tell-cancel': delete telling[id]; break;
+    case 'tell-send':
+      var box = el.closest('.calm-claim').querySelector('[data-calm-input="tell"]');
+      var note = box ? box.value.trim() : '';
+      if (!note || !checks[id]) return;
+      send({ type: 'feedback', id: checks[id].id, note: note }, function () {});
+      telling[id] = 'sent';
+      break;
+    default: return;
+  }
+  runCALM();
+}
+function focusIn(id, name) {
+  var input = document.querySelector('[data-calm-for="' + CSS.escape(id) + '"] [data-calm-input="' + name + '"]');
+  if (input) input.focus();
+}
+
+['click', 'mousedown', 'mouseup', 'pointerdown', 'pointerup', 'touchstart', 'touchend', 'auxclick', 'dblclick'].forEach(function (type) {
+  document.addEventListener(type, function (e) {
+    var t = e.target;
+    if (!(t instanceof Element) || !t.closest('.calm-ui')) return;
+    e.stopPropagation();
+    if (type === 'click') {
+      var link = t.closest('a[href]');
+      if (!link) e.preventDefault();
+      act(t, e);
+    }
+  }, true);
+});
+['keydown', 'keyup', 'keypress', 'input', 'beforeinput', 'paste'].forEach(function (type) {
+  document.addEventListener(type, function (e) {
+    var t = e.target;
+    if (!(t instanceof Element) || !t.closest('.calm-ui')) return;
+    e.stopPropagation();
+    if (type !== 'keydown') return;
+    var field = t.dataset && t.dataset.calmInput;
+    if (field === 'topic' && e.key === 'Enter') {
+      var value = t.value.trim();
+      if (value) {
+        var p = postFor(t);
+        addTo('topics', value);
+        if (p) { delete askTopic[p.id]; delete opened[p.id]; }
+      }
+      e.preventDefault();
+    } else if (field === 'topic' && e.key === 'Escape') {
+      var q = postFor(t);
+      if (q) delete askTopic[q.id];
+      runCALM();
+    } else if (!field && (e.key === 'Enter' || e.key === ' ') && t.closest('[data-calm-act]')) {
+      e.preventDefault();
+      act(t, e);
+    }
+  }, true);
+});
+
+// "Checked N minutes ago" keeps up while the panel is open
+setInterval(function () { if (Object.keys(openClaim).length) runCALM(); }, 30000);

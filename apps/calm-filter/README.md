@@ -3,7 +3,8 @@
 Bart's fork (2026-12-14) of [Calm Filter](https://github.com/charlottezhu1/calm_filter) by Charlotte Zhu,
 a browser extension for X and Bluesky. The original scores each post with a word list (SentiStrength).
 This one has a model read each post instead: Haiku 5.5 says what the post's tone is and whether it is
-written to make you angry, and the extension hides those posts and shows the mix of what you have seen.
+written to make you angry, and the extension folds those posts away; it also marks news claims that
+reliable sources contradict or have not reported.
 For Bart's own use. The original, untouched, is in `~/Documents/coding2025/calm_filter`.
 
 ## What changed from the original
@@ -13,112 +14,80 @@ For Bart's own use. The original, untouched, is in `~/Documents/coding2025/calm_
 - **Two answers per post**: one affect category (HAN, LAN, NEU, LAP, HAP: exactly one, where the word
   list could give two) and `inflammatory`, true or false. They are independent: a disaster reported
   plainly is negative and not inflammatory; a polite sneer is calm in tone and inflammatory.
-- **What is hidden is the flagged posts**: inflammatory ones, and any post about a topic on the
-  reader's own list. The popup's choice is Hide (the default), Dim (faded, full on hover) or Show.
-- **Two lists of Bart's own in the popup** (2026-12-14): *Topics that upset me* (e.g. Trump: a post
-  about one is flagged whatever its tone; the model also catches nicknames and indirect references)
-  and *People I trust* (handles whose own posts are never hidden or dimmed, colors and reason still
-  shown). Bart: "don't special-treat COMMENTS or quote tweets about matty: those are often
-  inflammatory", so trust goes by the author of the post itself, never by who is quoted or replied to.
-  Changing the topics scores what is on screen again.
-- **Every scored post says why**, in one line in its top right corner (Bart: "it's important that i
-  see the logic"): "Inflammatory: mocks a quoted post", "Trump: plain report of a tariff order",
-  "Trusted @mattyglesias · Inflammatory: ...", "calm: thanks a colleague". Red background when flagged.
+- **What the reader sees** (since 2026-12-18, version 3.0, built from the design Bart approved at
+  ola.cx/design/calm-filter, `src/app/design/calm-filter/`): a muted post folds into one quiet line,
+  "Muted @handle · <reason>" and Show, in X's "This post is unavailable" shape. Show opens it in place
+  with why it was muted and three choices: show posts like this (turns off Mute inflammatory posts, or
+  takes the topic off the list), always show this author (adds them to People I trust), mute a topic
+  (a box to type one; adds it to Topics that upset me). How muted posts appear is the reader's: one
+  line (default), dimmed, or gone. A post is muted when it is inflammatory (and that switch is on) or
+  about one of the reader's topics, unless its own author is trusted. Bart: "don't special-treat
+  COMMENTS or quote tweets about matty: those are often inflammatory", so trust goes by the author of
+  the post itself, never by who is quoted or replied to. Changing the topics reads what is on screen again.
+- **News claims**: the scorer also gives each post's checkable claim (`claim`, a sentence or null).
+  For a post with one, once it is on screen (or within 400px of it), the extension asks the check
+  server and shows a line above the post's actions: "Checking this claim…" while it waits, nothing
+  at all when the claim is supported, or Contradicted / Unconfirmed / Missing context with a few
+  words. Clicking the label opens the claim, the summary, the sources (linked), "Checked N minutes
+  ago" and "Wrong? Tell us" (a note to the check server). The words "fake" and "false" never appear.
+- **The toolbar popup**: Check news claims, Mute inflammatory posts, today's count ("12 muted,
+  2 flagged today", X and Bluesky together), Muted posts appear as, Topics that upset me, People I
+  trust, and at the bottom **Show how posts were read** (off by default): every scored post gets a
+  colored outline in its tone's color and the model's reason in its top right corner. Bart used
+  those to see the model's logic ("it's important that i see the logic"); they are no longer on by
+  default. The distribution box and its export are gone.
 - **The model reads more than the post's text**: the post it quotes, the author, the descriptions of
   the pictures and the link card (`extract` in `extension/sites/*.js`).
-- **Colored borders show its work** (popup: Color post borders, on by default): every scored post
-  gets a border in its category's color, the colors of the bar, and an inflammatory one a red
-  "inflammatory" tag in its top right corner. A post with no border has not been scored yet.
-  Bart, 2026-12-14, after a first version without them: "i want to see its work in action. the
-  color boxes do that." Keep them.
-- The distribution box is as before, with one line under the bar: "9 of 120 inflammatory". The
-  export has the same number.
+- The look takes the site's own font and colors (read from a post: text, background, the color of
+  its time), so it sits right in X's light, dim and dark themes and in Bluesky's.
 - **Post text leaves the browser**: it goes to our server, and from there to Anthropic.
 - Chrome only (the background worker is Chrome's kind). Firefox support was dropped.
 
 ## How it works
 
 1. `extension/content.js` finds the posts on the page. A post with no saved verdict is queued; a post
-   with one is marked and counted. Until the answer comes a post is left as it is.
+   with one gets its line, its mute and its claim line. Until the answer comes a post is left as it is.
 2. Every 150 ms the queue is sent, at most 20 posts a request, through `extension/background.js`
    (a page script cannot call another site itself) to `POST https://ola.cx/api/calm/score` with the
    key in the `x-calm-key` header.
 3. `src/app/api/calm/score/route.ts` checks the key (`CALM_FILTER_KEY`) and calls `scorePosts` in
-   `src/lib/calm/score.ts`: one Haiku 5.5 call per batch, low effort, the answer forced into a JSON
-   shape. The prompt that defines "inflammatory" is the `SYSTEM` constant there: change the
-   definition there and nowhere else.
-4. If the model declines a batch (one ugly post can do it), the batch is halved and tried again; a
-   post it declines on its own gets no verdict and is left alone, uncounted.
-5. Verdicts are saved in the browser (the newest 4,000 per site), so a post is scored once.
-6. If the scorer cannot be reached, the box says so ("Posts are not being scored: ...") and the
-   extension tries again after 30 seconds. Nothing is hidden meanwhile.
-
-Eight sample posts take about 2 seconds (measured 2026-12-14).
+   `src/lib/calm/score.ts`: one Haiku 5.5 call per batch. The prompt that defines "inflammatory"
+   and "claim" is the `SYSTEM` constant there: change the definitions there and nowhere else.
+4. If the model declines a batch, the batch is halved and tried again; a post it declines on its own
+   gets no verdict and is left alone.
+5. Verdicts are saved in the browser (`verdicts3:<site>`, the newest 4,000), so a post is read once.
+6. Claims go to the check server, `CALM_CHECK` in `extension/config.js` (https://calm-mini.tunn3l.sh),
+   same key: `POST /check {claim, post}`, then `GET /check/:id` every 3 seconds until done, giving up
+   quietly after 90 seconds; at most four at a time. Finished checks are saved per post (`checks:<site>`);
+   an unconfirmed one more than 10 minutes old is asked again when the post is seen again.
+7. If the scorer or the check server cannot be reached, nothing is hidden and no claim line is
+   shown; the popup says in one line what is not working. The scorer is tried again after 30 seconds.
+8. X's markup (read from x.com/home on 2026-12-18): a post is a plain `article`, its parts marked by
+   id suffixes (`-author`, `-time`, `-text`, `-attachments`), a quoted post a
+   `[data-slot="embedded-tweet-frame"]`. `sites/x.js` reads those, with the older `data-testid`
+   names as a second try. When X changes its markup again, that file is the one to fix.
 
 ## Install
 
 1. `node scripts/calm-filter/setup.mjs` writes `extension/key.local.js` (not in the repo) from
-   `CALM_FILTER_KEY` in `.env.local`. On a machine whose `.env.local` lacks the key, copy the line
-   from this iMac first: a new key would not match the one on Vercel.
+   `CALM_FILTER_KEY` in `.env.local`, pointing at the real servers. On a machine whose `.env.local`
+   lacks the key, copy the line from this iMac first: a new key would not match the one on Vercel.
 2. `chrome://extensions`, Developer mode on, **Load unpacked**, pick `apps/calm-filter/extension`.
    Turn the original Calm Filter off there, or both will run.
 3. After changing the extension's files: reload it on that page and refresh the X or Bluesky tab.
 
 ## Checks
 
-- `npx tsx --env-file=.env.local scripts/calm-filter/try-score.ts`: one real call with eight made-up
-  posts; prints the verdicts and the time.
-- `node scripts/calm-filter/try-extension.mjs <dir> [url] [hide|dim|show]`: loads the real extension
-  in a headless browser on Bluesky's public feed, scrolls, and prints the counters, the box's text
-  and the marked posts, with a screenshot. To run it against a local server:
-  `node scripts/calm-filter/setup.mjs http://localhost:3288` first, and plain `setup.mjs` after to
-  point the extension back at ola.cx.
+- `npx tsx --env-file=.env.local scripts/calm-filter/try-score.ts`: one real call with sample posts.
+- `node scripts/calm-filter/try-extension.mjs <dir> --stub [--dark]`: loads the real extension in a
+  headless browser on Bluesky's public feed against `stub.mjs` (fixed answers: one muted post, one
+  contradicted claim, one unconfirmed, one checking for 5 seconds then missing context), opens the
+  muted post and the panel, sends a note, and photographs each: `1-folded.png`, `2-opened.png`,
+  `2b-choices.png`, `3a-checking.png`, `3-claims.png`, `4-panel.png`, `5-popup.png`. It points the
+  extension at the stub for the run only and puts `key.local.js` back after.
+- `node scripts/calm-filter/try-extension.mjs <dir> [url]`: the same browser against the real
+  servers; prints what it muted and checked, with a screenshot.
+- To run against a local dev server: `node scripts/calm-filter/setup.mjs http://localhost:3288
+  [check url]`, and plain `setup.mjs` after to point the extension back at the real servers.
 
-X needs a sign-in, so the X side (`sites/x.js`, the quoted-post rule) is only checked by using it.
-
-## Check server
-
-The news-claim checks. The scorer (`src/lib/calm/score.ts`) also writes each post's `claim`: one standalone sentence
-stating the checkable factual claim it makes (an event, a number, a quote, "X did Y"), or `null` for opinion, jokes,
-personal posts, ads and insinuation; a comment on a quoted post gets the quoted post's claim. The extension sends
-that claim to the check server, which answers a known claim at once from a shared store and checks a new one on the
-web, storing the answer for everyone after.
-
-- **Where**: the Mac mini, `apps/calm-filter/server/` run from `~/hilma-deploy`, launchd `sh.calm.server` (port 3950)
-  and tunnel `sh.tunn3l.calm`: https://calm-mini.tunn3l.sh . Data in `~/calm-filter/claims.db` (SQLite: `claims`,
-  `calls`, `feedback`). Secrets in `~/.calm-filter.env` (chmod 600): `CALM_FILTER_KEY` (the same as here and on
-  Vercel) and `CLAUDE_CODE_OAUTH_TOKEN` (Bart's Claude login, the same as Sorge's). No API key: every model call goes
-  through the Agent SDK on that login.
-- **Same claim**: an exact repeat (case and punctuation aside) is found directly; otherwise up to five stored claims
-  sharing words with it (SQLite full-text search) go to Haiku 5.5, which says whether one states the same fact. No
-  candidates, no model call. About 1 to 3 seconds when it runs.
-- **The check**: one Agent SDK call, Sonnet 5.5 at low effort, with only WebSearch and WebFetch (no file, shell or
-  other tools), at most 8 turns, an answer in a fixed JSON shape. A source URL that never appeared in what the tools
-  returned is dropped. At most 4 checks run at once; the rest wait. Model, effort and turns can be changed with
-  `CALM_CHECK_MODEL`, `CALM_CHECK_EFFORT`, `CALM_CHECK_TURNS` in the env file.
-- **Deploy**: push, then `ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/calm-filter/server/update.sh'`
-  (`install.sh` once, to create the two launchd jobs). Logs in `~/Library/Logs/calm-filter/` on the mini.
-- **Try the check alone**, on the mini: `cd ~/hilma-deploy/apps/calm-filter/server && set -a && . ~/.calm-filter.env
-  && set +a && node --no-warnings try-check.mjs ["claim" ...]` (three sample claims when none is given).
-
-Measured 2026-12-18, Sonnet 5.5 at low effort, on the mini: a true news item (Notre-Dame reopened in December 2024)
-9.6 s, supported; a false viral claim (NASA confirmed the Moon landing was filmed in Nevada) 19.3 s, contradicted;
-an invented "breaking" dam burst in a town that does not exist 12.1 s, unconfirmed.
-
-### The contract
-
-Every request but `/health` needs the header `x-calm-key`. CORS is open.
-
-- `GET /health` → `{ok:true}`.
-- `POST /check` with `{claim, post:{url, author, text, quoted, time}}` → `{id, status:"checking"}`, or the finished
-  record at once when the store already has this claim.
-- `GET /check/:id` → `{id, status:"checking"|"done"|"failed", claim, verdict, summary, sources:[{outlet, title, url,
-  published}], checked_at}`. `verdict`: `contradicted` (reliable sources say otherwise), `unconfirmed` (no reliable
-  outlet reports it), `missing_context` (true but misleading), `supported`. `summary`: one sentence on what the
-  sources say. 2 to 4 sources (none for an unconfirmed claim nothing was found about).
-- An `unconfirmed` record older than 10 minutes is checked again when asked for: the old record comes back at once,
-  the new check runs behind it.
-- `POST /feedback` with `{id, note}` → `{ok:true}` ("Wrong? Tell us").
-- `GET /stats` → claims by verdict, calls answered from the store vs new checks, median and p90 seconds per new
-  check, the time spent matching, the feedback count.
-- Every `/check` call is a row in `calls` (time, claim, hit or new, seconds, verdict, the post's URL and author).
+X needs a sign-in, so the X side (`sites/x.js`) is only checked by using it.

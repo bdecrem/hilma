@@ -2,62 +2,90 @@
 <html>
 <head>
   <meta charset="UTF-8">
+  <!-- The popup from the design (src/app/design/calm-filter/calm.css, .pop): 320 wide,
+       16px sides, 14/20 type, rows 12px tall padding, X's greys; a dark version for a dark Chrome. -->
   <style>
-    body { font: 14px system-ui, sans-serif; margin: 0; padding: 12px 16px; width: 230px; }
-    h3 { margin: 0 0 6px; font-size: 15px; }
-    label { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid #eee; cursor: pointer; }
-    .switch { position: relative; width: 40px; height: 22px; flex-shrink: 0; }
-    .switch input { opacity: 0; width: 0; height: 0; }
-    .slider { position: absolute; inset: 0; background: #ccc; border-radius: 22px; transition: background .2s; }
-    .slider::before { content: ""; position: absolute; width: 18px; height: 18px; left: 2px; top: 2px; background: #fff; border-radius: 50%; transition: transform .2s; }
-    input:checked + .slider { background: #1da1f2; }
-    input:checked + .slider::before { transform: translateX(18px); }
-    .row { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid #eee; }
-    .choice { display: flex; border: 1px solid #ccc; border-radius: 6px; overflow: hidden; }
-    .choice label { display: block; padding: 0; border: none; }
-    .choice input { position: absolute; opacity: 0; }
-    .choice span { display: block; padding: 4px 9px; font-size: 13px; }
-    .choice label + label span { border-left: 1px solid #ccc; }
-    .choice input:checked + span { background: #1da1f2; color: #fff; }
-    .choice input:focus-visible + span { outline: 2px solid #000; outline-offset: -2px; }
-    .list { padding: 9px 0; border-bottom: 1px solid #eee; }
-    .list textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 5px; font: 13px system-ui, sans-serif; resize: vertical; }
-    h3.export { margin-top: 14px; }
-    #counterList label { justify-content: flex-start; gap: 8px; padding: 5px 0; border: none; }
-    #counterList .n { color: #777; margin-left: auto; white-space: nowrap; }
-    .buttons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .buttons button { flex: 1 1 auto; padding: 5px 4px; cursor: pointer; white-space: nowrap; }
-    #copyJson { flex-basis: 100%; }
-    .buttons button:disabled { cursor: default; }
-    #status { margin-top: 6px; color: #777; font-size: 12px; min-height: 14px; }
+    :root {
+      --ink: #0f1419; --sub: #536471; --line: #eff3f4; --fill: #eff3f4; --chip-line: #cfd9de;
+      --knob: #fff; --seg-on: #fff; --bg: #fff; --warn: #a15c00;
+      color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e7e9ea; --sub: #71767b; --line: #2f3336; --fill: #202327; --chip-line: #3e4144;
+              --knob: #0f1419; --seg-on: #3e4144; --bg: #15181c; --warn: #e3a245; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; width: 320px; background: var(--bg); color: var(--ink);
+           font: 14px/20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+    input[type=text] { font: inherit; color: var(--ink); background: var(--bg); }
+    :focus-visible { outline: 2px solid #1d9bf0; outline-offset: 2px; border-radius: 4px; }
+    .head { padding: 16px; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+    .head b { font-size: 16px; line-height: 20px; }
+    .head span { color: var(--sub); }
+    .head .warn { color: var(--warn); }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 16px;
+           border-bottom: 1px solid var(--line); cursor: pointer; }
+    .row div { display: grid; }
+    .row b { font-weight: 600; }
+    .row span { color: var(--sub); font-size: 13px; line-height: 18px; }
+    .sw { width: 36px; height: 20px; border-radius: 10px; background: var(--chip-line); position: relative; flex-shrink: 0; }
+    .sw::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--knob); }
+    .sw[aria-checked=true] { background: var(--ink); }
+    .sw[aria-checked=true]::after { left: 18px; }
+    @media (prefers-color-scheme: dark) { .sw::after { background: #fff; } .sw[aria-checked=true]::after { background: var(--bg); } }
+    .block { padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+    .block > b { font-weight: 600; }
+    .seg { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--fill); border-radius: 8px; padding: 2px; }
+    .seg button { text-align: center; padding: 4px 0; border-radius: 6px; color: var(--sub); font-size: 13px; line-height: 20px; }
+    .seg button[aria-checked=true] { background: var(--seg-on); color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(15, 20, 25, .12); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 8px 0 12px; border-radius: 14px; background: var(--fill); font-size: 13px; }
+    .chip button { display: flex; color: var(--sub); }
+    .chip-add { background: none; border: 1px dashed var(--chip-line); padding: 0 12px 0 8px; color: var(--sub); }
+    .chip-input { height: 28px; width: 140px; padding: 0 12px; border-radius: 14px; border: 1px solid var(--chip-line); font-size: 13px; }
+    .people { list-style: none; margin: 0; padding: 0; }
+    .people li { display: flex; align-items: center; justify-content: space-between; height: 32px; }
+    .people li button { display: flex; color: var(--sub); }
+    .people .add { justify-content: flex-start; gap: 4px; color: var(--sub); height: 32px; display: flex; align-items: center; }
+    .people input { height: 28px; width: 100%; padding: 0 12px; border-radius: 8px; border: 1px solid var(--chip-line); font-size: 13px; }
+    .last { border-bottom: 0; }
   </style>
 </head>
 <body>
-  <h3>Calm Filter 2</h3>
-  <div class="row">Flagged posts
-    <span class="choice">
-      <label><input type="radio" name="inflammatory" value="hide"><span>Hide</span></label>
-      <label><input type="radio" name="inflammatory" value="dim"><span>Dim</span></label>
-      <label><input type="radio" name="inflammatory" value="show"><span>Show</span></label>
-    </span>
+  <div class="head">
+    <b>Calm Filter</b>
+    <span id="today"></span>
+    <span id="broken" class="warn" hidden></span>
   </div>
-  <label>Color post borders <span class="switch"><input type="checkbox" id="showColors"><span class="slider"></span></span></label>
-  <label>Affect distribution <span class="switch"><input type="checkbox" id="showChart"><span class="slider"></span></span></label>
-  <div class="list">Topics that upset me, one per line
-    <textarea id="topics" rows="3" placeholder="Trump"></textarea>
+  <div class="row" data-switch="checkClaims">
+    <div><b>Check news claims</b><span>Marks claims that don&rsquo;t hold up</span></div>
+    <span class="sw" role="switch" tabindex="0" aria-checked="true"></span>
   </div>
-  <div class="list">People I trust, one handle per line
-    <textarea id="trusted" rows="3" placeholder="mattyglesias"></textarea>
+  <div class="row" data-switch="muteInflammatory">
+    <div><b>Mute inflammatory posts</b><span>Written to make you angry</span></div>
+    <span class="sw" role="switch" tabindex="0" aria-checked="true"></span>
   </div>
-  <h3 class="export">Export distributions</h3>
-  <div id="counterList"></div>
-  <div class="buttons">
-    <button id="downloadPng">PNG</button>
-    <button id="downloadJson">JSON</button>
-    <button id="copyJson">Copy JSON</button>
+  <div class="block">
+    <b>Muted posts appear as</b>
+    <div class="seg" role="radiogroup" aria-label="Muted posts appear as">
+      <button type="button" role="radio" data-appear="line">One line</button>
+      <button type="button" role="radio" data-appear="dim">Dimmed</button>
+      <button type="button" role="radio" data-appear="gone">Gone</button>
+    </div>
   </div>
-  <div id="status"></div>
-  <script src="chart.js"></script>
+  <div class="block">
+    <b>Topics that upset me</b>
+    <div class="chips" id="topics"></div>
+  </div>
+  <div class="block">
+    <b>People I trust</b>
+    <ul class="people" id="trusted"></ul>
+  </div>
+  <div class="row last" data-switch="showWork">
+    <div><b>Show how posts were read</b><span>A colored border and the reason on each post</span></div>
+    <span class="sw" role="switch" tabindex="0" aria-checked="false"></span>
+  </div>
   <script src="settings.js"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
 {
     "manifest_version": 3,
     "name": "Calm Filter 2",
-    "description": "Reads each post in your feed, hides the ones written to make you angry, and shows the mix of what you have seen.",
-    "version": "2.2",
+    "description": "Folds away posts written to make you angry, and marks news claims that reliable sources contradict or have not reported.",
+    "version": "3.0",
     "icons": {
         "16": "icon/image16.png",
         "32": "icon/image32.png",
@@ -10,20 +10,20 @@
         "64": "icon/image64.png",
         "128": "icon/image128.png"
     },
-
-    "permissions": ["storage"],
+    "permissions": [
+        "storage"
+    ],
     "host_permissions": [
         "*://*.twitter.com/*",
         "*://*.x.com/*",
         "*://*.bsky.app/*",
         "https://ola.cx/*",
+        "https://calm-mini.tunn3l.sh/*",
         "http://localhost/*"
     ],
-
     "background": {
         "service_worker": "background.js"
     },
-
     "content_scripts": [
         {
             "matches": [
@@ -31,7 +31,6 @@
                 "*://*.x.com/*"
             ],
             "js": [
-                "chart.js",
                 "sites/x.js",
                 "content.js"
             ],
@@ -42,7 +41,6 @@
                 "*://*.bsky.app/*"
             ],
             "js": [
-                "chart.js",
                 "sites/bluesky.js",
                 "content.js"
             ],
