@@ -4,7 +4,8 @@
 // conversation using one of our voice systems").
 //   node scripts/venture/morning.mjs          send today's text, once a day (the guard is in venture_state)
 //   node scripts/venture/morning.mjs --dry    print it without sending
-// Runs at 10:00 on the Mac mini (launchd sh.venture.morning, apps/venture/launchd/).
+// Turned off 2026-12-17 (Bart: "find that and stop it"): the launchd job sh.venture.morning was
+// unloaded on the Mac mini (plist in ~/Library/LaunchAgents/disabled/) and its plist removed from the repo.
 // The agenda comes from the issue tracker since 2026-11-17 (venture_issues, schema 011;
 // scripts/venture/issues.mjs): the plate is what is in progress, then what is next, P0 and P1
 // first, and "Waiting on you" is the issues waiting on Bart. The journal is read only to fail
