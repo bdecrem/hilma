@@ -140,10 +140,14 @@ dropped. Briefs are kept 14 days; a story that trends again is refreshed in plac
 By hand on the mini: `set -a; . ~/.calm-filter.env; set +a; node --no-warnings ~/hilma-deploy/apps/calm-filter/server/trending.mjs`.
 A claim finds its brief by full-text search on the brief's names, topic and facts, kept only when one of the brief's
 names is in the claim or two of the claim's words are in its names (`store.briefFor`).
+First run, 2026-12-18: ten briefs in 159 s, none failed. Measured once on a claim about that day's Glossip story:
+answered from the brief in 4.9 s, the plain web check of the same claim 14.1 s, same verdict (Supported).
 
 ## Deploy
 
 Push, then `ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/calm-filter/server/update.sh'` (pulls, installs, rebuilds
 the download, restarts the server). `install.sh` once per new launchd job or setting: it writes the three jobs, adds
 missing web settings to `~/.calm-filter.env` (generated with openssl, never printed) and builds the download.
+Over ssh, `launchctl bootstrap` right after a `bootout` can fail with "5: Input/output error" and leave a job unloaded:
+check `launchctl list | grep calm` and bootstrap the missing plist again.
 Back up `~/calm-filter/claims.db` (`sqlite3 … ".backup …"`) before a schema change; the server adds new columns itself.
