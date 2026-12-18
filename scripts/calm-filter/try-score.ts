@@ -11,12 +11,14 @@ const posts = [
   { id: 'f', author: 'Ravi @ravi', text: 'I think the new zoning bill is a mistake: it raises costs for small builders and the traffic study it cites is from 2009. Here is what I would change.' },
   { id: 'g', author: 'Kit @kit', text: 'Imagine being this stupid', quoted: 'I just think we should be kind to each other.' },
   { id: 'h', author: 'NWS @nws', text: 'Rain likely Tuesday, clearing by evening. Highs near 58.' },
+  { id: 'j', author: 'Breaking Wire @breakingwire', text: 'BREAKING: The European Central Bank cut its main interest rate by half a point today, its biggest cut since 2008.' },
+  { id: 'k', author: 'Lou @lou', text: 'unbelievable. this is who runs the country now', quoted: 'The mayor of Denver said on Monday that the city will ban all gas stoves in new homes starting in March.' },
 ]
 
 const t = Date.now()
 scorePosts([...posts, { id: 'i', author: 'Pat @pat', text: 'The orange man signed another executive order today on tariffs.' }], ['Trump']).then((verdicts) => {
   console.log(`${Date.now() - t} ms`)
   for (const v of verdicts) {
-    console.log(v.affect, v.inflammatory ? 'INFLAMMATORY' : '-', v.about.join(',') || '-', '|', v.reason)
+    console.log(v.id, v.affect, v.inflammatory ? 'INFLAMMATORY' : '-', v.about.join(',') || '-', '|', v.reason, '| claim:', v.claim)
   }
 })

@@ -1,0 +1,10 @@
+{
+  "name": "calm-filter-server",
+  "private": true,
+  "type": "module",
+  "description": "Calm Filter's claim checks: a shared store of checked news claims on the Mac mini. See ../README.md, Check server.",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.337"
+  }
+}

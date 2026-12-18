@@ -75,3 +75,50 @@ Eight sample posts take about 2 seconds (measured 2026-12-14).
   point the extension back at ola.cx.
 
 X needs a sign-in, so the X side (`sites/x.js`, the quoted-post rule) is only checked by using it.
+
+## Check server
+
+The news-claim checks. The scorer (`src/lib/calm/score.ts`) also writes each post's `claim`: one standalone sentence
+stating the checkable factual claim it makes (an event, a number, a quote, "X did Y"), or `null` for opinion, jokes,
+personal posts, ads and insinuation; a comment on a quoted post gets the quoted post's claim. The extension sends
+that claim to the check server, which answers a known claim at once from a shared store and checks a new one on the
+web, storing the answer for everyone after.
+
+- **Where**: the Mac mini, `apps/calm-filter/server/` run from `~/hilma-deploy`, launchd `sh.calm.server` (port 3950)
+  and tunnel `sh.tunn3l.calm`: https://calm-mini.tunn3l.sh . Data in `~/calm-filter/claims.db` (SQLite: `claims`,
+  `calls`, `feedback`). Secrets in `~/.calm-filter.env` (chmod 600): `CALM_FILTER_KEY` (the same as here and on
+  Vercel) and `CLAUDE_CODE_OAUTH_TOKEN` (Bart's Claude login, the same as Sorge's). No API key: every model call goes
+  through the Agent SDK on that login.
+- **Same claim**: an exact repeat (case and punctuation aside) is found directly; otherwise up to five stored claims
+  sharing words with it (SQLite full-text search) go to Haiku 5.5, which says whether one states the same fact. No
+  candidates, no model call. About 1 to 3 seconds when it runs.
+- **The check**: one Agent SDK call, Sonnet 5.5 at low effort, with only WebSearch and WebFetch (no file, shell or
+  other tools), at most 8 turns, an answer in a fixed JSON shape. A source URL that never appeared in what the tools
+  returned is dropped. At most 4 checks run at once; the rest wait. Model, effort and turns can be changed with
+  `CALM_CHECK_MODEL`, `CALM_CHECK_EFFORT`, `CALM_CHECK_TURNS` in the env file.
+- **Deploy**: push, then `ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/calm-filter/server/update.sh'`
+  (`install.sh` once, to create the two launchd jobs). Logs in `~/Library/Logs/calm-filter/` on the mini.
+- **Try the check alone**, on the mini: `cd ~/hilma-deploy/apps/calm-filter/server && set -a && . ~/.calm-filter.env
+  && set +a && node --no-warnings try-check.mjs ["claim" ...]` (three sample claims when none is given).
+
+Measured 2026-12-18, Sonnet 5.5 at low effort, on the mini: a true news item (Notre-Dame reopened in December 2024)
+9.6 s, supported; a false viral claim (NASA confirmed the Moon landing was filmed in Nevada) 19.3 s, contradicted;
+an invented "breaking" dam burst in a town that does not exist 12.1 s, unconfirmed.
+
+### The contract
+
+Every request but `/health` needs the header `x-calm-key`. CORS is open.
+
+- `GET /health` → `{ok:true}`.
+- `POST /check` with `{claim, post:{url, author, text, quoted, time}}` → `{id, status:"checking"}`, or the finished
+  record at once when the store already has this claim.
+- `GET /check/:id` → `{id, status:"checking"|"done"|"failed", claim, verdict, summary, sources:[{outlet, title, url,
+  published}], checked_at}`. `verdict`: `contradicted` (reliable sources say otherwise), `unconfirmed` (no reliable
+  outlet reports it), `missing_context` (true but misleading), `supported`. `summary`: one sentence on what the
+  sources say. 2 to 4 sources (none for an unconfirmed claim nothing was found about).
+- An `unconfirmed` record older than 10 minutes is checked again when asked for: the old record comes back at once,
+  the new check runs behind it.
+- `POST /feedback` with `{id, note}` → `{ok:true}` ("Wrong? Tell us").
+- `GET /stats` → claims by verdict, calls answered from the store vs new checks, median and p90 seconds per new
+  check, the time spent matching, the feedback count.
+- Every `/check` call is a row in `calls` (time, claim, hit or new, seconds, verdict, the post's URL and author).

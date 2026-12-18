@@ -19,7 +19,15 @@ export type CalmPost = {
   link?: string
 }
 
-export type CalmVerdict = { id: string; affect: Affect; inflammatory: boolean; reason: string; about: string[] }
+export type CalmVerdict = {
+  id: string
+  affect: Affect
+  inflammatory: boolean
+  reason: string
+  about: string[]
+  /** the checkable factual claim the post makes, as one standalone sentence; null when it makes none */
+  claim: string | null
+}
 
 let _client: Anthropic | null = null
 function anthropic(): Anthropic {
@@ -49,6 +57,8 @@ reason: at most 8 plain words saying what in the post decided your answer, e.g. 
 
 about: the reader also lists topics that upset them, given after the posts. List each topic the post is about, also when it is named indirectly (a nickname, a title, an obvious reference) or is the subject of the quoted post, link or images. An empty list when none apply, or when no topics are given.
 
+claim: the checkable factual claim about the world the post makes, if it makes one: news-like, such as an event, a number, a quote attributed to someone, "X did Y". Write it as one plain sentence that stands alone: names, places and dates made explicit (use the post's own words for them; never add a fact the post does not give). One claim only, the main one. When the post on top only comments on a quoted post that makes the claim, the claim is the quoted post's. null for opinion, jokes, ads, questions, proposals and plans, forecasts, vague insinuation with nothing checkable in it, and personal posts (the author's own life, family or day), since none of those is something a news outlet or fact-checker could confirm.
+
 Return one verdict per post, with the post's n.`
 
 function format(topics: string[]) {
@@ -68,8 +78,9 @@ function format(topics: string[]) {
               reason: { type: 'string' },
               // with no topics the list is free text, and the filter below empties it
               about: { type: 'array', items: topics.length ? { type: 'string', enum: topics } : { type: 'string' } },
+              claim: { type: ['string', 'null'] },
             },
-            required: ['n', 'affect', 'inflammatory', 'reason', 'about'],
+            required: ['n', 'affect', 'inflammatory', 'reason', 'about', 'claim'],
             additionalProperties: false,
           },
         },
@@ -102,7 +113,7 @@ async function scoreBatch(posts: CalmPost[], topics: string[]): Promise<CalmVerd
       content: JSON.stringify({ posts: listed, topics_that_upset_the_reader: topics }),
     }],
   })
-  let parsed: { verdicts?: Array<{ n: number; affect: string; inflammatory: boolean; reason?: string; about?: string[] }> }
+  let parsed: { verdicts?: Array<{ n: number; affect: string; inflammatory: boolean; reason?: string; about?: string[]; claim?: string | null }> }
   try {
     parsed = JSON.parse(completedText(res))
   } catch (err) {
@@ -121,6 +132,7 @@ async function scoreBatch(posts: CalmPost[], topics: string[]): Promise<CalmVerd
       inflammatory: v.inflammatory === true,
       reason: String(v.reason ?? '').slice(0, 80),
       about: (v.about ?? []).filter((t) => topics.includes(t)),
+      claim: typeof v.claim === 'string' && v.claim.trim() ? v.claim.trim().slice(0, 400) : null,
     })
   }
   return out
