@@ -3,6 +3,13 @@
 Written 2026-12-17, 4:15 pm, by the session on the iMac M4, for the agent that takes this over on another computer
 and another Claude account. Nothing is running anywhere: the run was stopped by hand and will not restart by itself.
 
+## Update, 2026-12-17 5:25 pm: the run continues overnight on the MacBook Air
+Bart moved the plan: the MacBook Air (its own Max plan, which ends Dec 18 at 10 am) codes as many studies as that plan
+allows, started 5:22 pm with `night.py` (in this folder: it restarts `run.py` after each five-hour reset, stops at 9:45 am,
+keeps a reserve for the morning, writes `~/Desktop/gami/STATUS.txt` on the Air every 10 minutes and pushes `PROGRESS.md`
+here). The newest results are **on the Air in `~/gami-coding-2026-12-17/out`**, not on the mini, until someone copies
+them back. Bart finishes the rest himself on Dec 18 with another model; the numbers below are as of 4:15 pm.
+
 ## The job
 Fran Moore (UC Davis) and her postdoc Kevin want every GAMI study screened and its adaptation decisions coded into
 their workbook "Data Collection_V3_ClaudeFinal": tab Data Sheet (37 columns, one row per decision), tab Study

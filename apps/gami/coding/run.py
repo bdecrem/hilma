@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Codes GAMI studies into Fran Moore's V3 sheet, one claude call a study. Resumable: out/<id>.json exists = done.
-run.py --ids a,b | --all   [-j 6] [--cap 0.75] [--after <epoch>]   (cap = stop at this share of the plan's week)"""
+run.py --ids a,b | --all   [-j 6] [--cap 0.75] [--after <epoch>]   (cap = stop at this share of the plan's week)
+--until <epoch> stops at that time; --reserve-after <epoch> --cap5 0.70 stops at that share of a five-hour window
+when the window ends after that time (so a person can still work then). night.py uses these."""
 import hashlib,json,re,sys,os,subprocess,unicodedata,time,argparse,threading,gzip
 from concurrent.futures import ThreadPoolExecutor
-B=os.path.dirname(os.path.abspath(__file__)); L=threading.Lock(); state={'week':0.0,'stop':None,'fails':0}
+B=os.path.dirname(os.path.abspath(__file__)); L=threading.Lock(); state={'week':0.0,'five':0.0,'five_reset':0,'week_reset':0,'stop':None,'fails':0}
 VT={'time_horizon':['>50 years','15-50 years','5-15 years','1-5 years','1 year','<1 year','NA']}
 S5=['Very Low','Low','Moderate','High','Very High']
 CAT={'region':'N. America and Caribbean|South and Central America|Europe|Middle East and North Africa|Sub-Saharan Africa|East and Central Asia|South Asia|Southeast Asia|Australasia and Oceania|Global',
@@ -64,6 +66,10 @@ def call(text,effort,resume=None):
         if m.get('type')=='rate_limit_event':
             x=m['rate_limit_info']; w=(x.get('unifiedWindows') or {}).get('seven_day',{}).get('utilization')
             if w is not None: state['week']=w
+            u=x.get('unifiedWindows') or {}; f=u.get('five_hour',{})
+            if f.get('utilization') is not None: state['five']=f['utilization']; state['five_reset']=f.get('resetsAt',0)
+            state['week_reset']=u.get('seven_day',{}).get('resetsAt',state['week_reset'])
+            with L: json.dump({'t':time.time(),'week':state['week'],'week_reset':state['week_reset'],'five':state['five'],'five_reset':state['five_reset'],'status':x.get('status'),'type':x.get('rateLimitType')},open(f'{B}/logs/limits.json','w'))
             if x.get('status')=='rejected': state['stop']=f"plan limit hit ({x.get('rateLimitType')}), resets {time.strftime('%F %H:%M',time.localtime(x.get('resetsAt',0)))}"
         if m.get('type')=='result': res=m
     if not res or res.get('is_error'): raise RuntimeError((res or {}).get('result') or r.stderr[-400:] or 'no result')
@@ -73,6 +79,8 @@ def parse(s):
 def one(i,meta,a):
     if os.path.exists(f'{B}/out/{i}.json') or state['stop']: return
     if state['week']>=a.cap: state['stop']=f"week at {state['week']:.0%}, cap {a.cap:.0%}"; return
+    if a.reserve_after and state['five_reset']>a.reserve_after and state['five']>=a.cap5: state['stop']=f"reserve kept: five-hour window at {state['five']:.0%}, cap {a.cap5:.0%}"; return
+    if a.until and time.time()>a.until: state['stop']='time is up'; return
     m=meta[i]; cost=0; tok=0; t0=time.time()
     q=f"GAMI record: {m['authors']} ({m['year']}). {m['title']}. {m['journal']}. DOI {m['doi']}\n\n<study>\n{open(f'{B}/papers/{i}.txt').read()}\n</study>\n\nScreen and code this study. Answer with the JSON object only."
     try:
@@ -102,7 +110,7 @@ def one(i,meta,a):
         elif state['fails']>=8: state['stop']='8 failures in a row: '+str(x)[:200]
         else: time.sleep(20)
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--ids'); p.add_argument('--all',action='store_true'); p.add_argument('-j',type=int,default=6); p.add_argument('--cap',type=float,default=.75); p.add_argument('--effort',default='high'); p.add_argument('--after',type=int,default=0); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('--ids'); p.add_argument('--all',action='store_true'); p.add_argument('-j',type=int,default=6); p.add_argument('--cap',type=float,default=.75); p.add_argument('--effort',default='high'); p.add_argument('--after',type=int,default=0); p.add_argument('--cap5',type=float,default=.70); p.add_argument('--reserve-after',type=int,default=0); p.add_argument('--until',type=int,default=0); a=p.parse_args()
     meta={m['id']:m for m in json.load(gzip.open(f'{B}/all.json.gz'))}
     ids=a.ids.split(',') if a.ids else sorted((x[:-4] for x in os.listdir(f'{B}/papers')),key=lambda x:hashlib.md5(x.encode()).hexdigest())
     while time.time()<a.after: time.sleep(30)
