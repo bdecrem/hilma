@@ -91,7 +91,7 @@ async function check(req, res) {
 
   // the same claim already in the store: an exact repeat, else the words in common and Haiku's judgment
   let found = store.exact(claim)
-  let matchMs = 0
+  let matchMs = null // only when Haiku was asked
   if (!found) {
     const rows = store.candidates(claim)
     if (rows.length) {
