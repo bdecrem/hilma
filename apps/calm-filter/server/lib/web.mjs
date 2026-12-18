@@ -5,6 +5,7 @@
 // Settings, in ~/.calm-filter.env on the mini:
 //   CALM_SESSION_SECRET  signs the sign-in cookie
 //   CALM_INVITE_CODE     the team's code, needed to sign up
+//   CALM_EDITOR_EMAILS   comma-separated; these emails become editors when they sign up
 //   CALM_INVITED_EMAILS  comma-separated; these emails sign up without the invite code
 //   CALM_ADMIN_EMAILS    comma-separated; an account with one of these emails is an admin from sign-up
 import fs from 'node:fs'
@@ -28,6 +29,7 @@ const env = () => ({
   secret: process.env.CALM_SESSION_SECRET || '',
   invite: process.env.CALM_INVITE_CODE || '',
   admins: (process.env.CALM_ADMIN_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
+  editors: (process.env.CALM_EDITOR_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
   invited: (process.env.CALM_INVITED_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
 })
 
@@ -254,7 +256,7 @@ async function signup(req, res) {
   const added = env().invited.includes(email) || env().admins.includes(email)
   if (!added && (!code || a.length !== b.length || !crypto.timingSafeEqual(a, b))) return again(invite ? 'That invite code is not right.' : 'That email has not been added yet. Use the invite code, or ask the team.')
   if (store.userByEmail(email)) return again('There is already an account with that email. Sign in instead.')
-  const id = store.addUser({ name, email, pw: hashPw(pw), role: env().admins.includes(email) ? 'admin' : 'user' })
+  const id = store.addUser({ name, email, pw: hashPw(pw), role: env().admins.includes(email) ? 'admin' : env().editors.includes(email) ? 'editor' : 'user' })
   return redirect(res, `${BASE}/stories`, { 'Set-Cookie': sessionCookie(id) })
 }
 
