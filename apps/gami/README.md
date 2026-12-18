@@ -53,6 +53,11 @@ sheet, 114 decisions, every quote checked against the page text. On the mini in 
 `build.py` (the spreadsheet). Found on the way: the extracted text of 6713859 has no minus signs (read its tables from
 the PDF), and our PDF of 6713776 lacks Tables 5-19.
 
+Full run for Fran, started 2026-12-17 with her new workbook (V3: screening first, loss function in three parts, evidence
+and confidence columns): 290 of 1,609 studies coded that day, then handed to another machine. State, where the files
+are and what is next: **`coding/NEXT-STEPS.md`**; the scripts are `coding/run.py` and `coding/build.py`. The work
+folder is on the mini, `~/GAMI/coding-full-2026-12-17/`, and never in this repository.
+
 Reach it from the iMac with `ssh admin@171.66.240.175` (key auth). The mini has `python3` but no `uv`.
 
 ## How the PDFs were fetched
