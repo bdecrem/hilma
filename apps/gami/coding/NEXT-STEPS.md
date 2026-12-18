@@ -7,10 +7,9 @@ and another Claude account. Nothing is running anywhere: the run was stopped by 
 **The live numbers are in `PROGRESS.md` beside this file and in `~/Desktop/gami/STATUS.txt` on the Air.** The tables
 further down are from Dec 17, 4:15 pm, and are out of date.
 
-- **Done: 834 of 1,609 at 9:46 am** (776 included, 58 excluded, 4,797 decisions, no open check problems), all with the
-  same model, effort and `system.md` as the first 290. The run was started again at 10:05 am to use the Air's plan
-  until it is discontinued (expected about 10:35 am); every finished study is saved the moment it finishes, so the count
-  to trust is the number of files in `out/`.
+- **Done: 889 of 1,609** (829 included, 60 excluded, 5113 decisions, no open check problems), all with the
+  same model, effort and `system.md` as the first 290. **Bart stopped the run by hand on Dec 18 at 10:16 am; nothing is
+  running anywhere.** 720 studies are left.
 - **Everything is on the MacBook Air only: `~/gami-coding-2026-12-17/`** (`out/` = the results, `logs/run.jsonl` = one
   line per study). The Air cannot reach the mini by ssh, so the mini and the iMac still hold only the first 290.
   To move it: `tar czf ~/Desktop/gami/results.tar.gz -C ~/gami-coding-2026-12-17 out logs`, then
@@ -24,13 +23,13 @@ further down are from Dec 17, 4:15 pm, and are out of date.
   another model must say so (`run.py` writes `"model"` into each result) and the methods memo must name both models and
   how many studies each coded. A comparison of the other model against Opus on a few already-coded studies was
   discussed (10 studies: included or excluded, number of decisions, key categories) and not run.
-- **A workbook of the 834 is on the Air's Desktop**: `~/Desktop/gami/GAMI decisions - 834 of 1609 studies.xlsx`.
+- **A workbook of the 889 is on the Air's Desktop**: `~/Desktop/gami/GAMI decisions - 889 of 1609 studies.xlsx`.
   `build.py` now lists every study not coded yet on the Study Confidence tab as "Not yet coded". Rebuild any time:
   `cd ~/gami-coding-2026-12-17 && .venv/bin/python build.py "<name>.xlsx"`.
 - **Still to do after the last study** (steps 4 to 9 below, unchanged): look for failures, harmonise the categories
   the model added, read a handful of rows against their papers, deliver the workbook and the updated `METHODS.md` to
-  Bart, copy the results back to the mini. Worth telling Bart when delivering: of the 776 included studies, the model
-  gave 616 Low confidence, 152 Moderate, 5 High and 3 Very Low.
+  Bart, copy the results back to the mini. Worth telling Bart when delivering: of the first 776 included studies, the
+  model gave 616 Low confidence, 152 Moderate, 5 High and 3 Very Low.
 - To continue with Claude on any signed-in machine that has the folder: `python3 run.py --all -j 6 --cap <share of the week>`.
 
 ## The job
