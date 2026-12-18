@@ -20,7 +20,7 @@ def put(w,row,vals):
 for m in meta:
     i=m['id']; p=f'{B}/out/{i}.json'
     if not os.path.exists(f'{B}/papers/{i}.txt'): put(sc,s,[num(i),'Excluded','NA','Not screened: no readable full text of this study was available.']); s+=1; nt+=1; continue
-    if not os.path.exists(p): left+=1; continue
+    if not os.path.exists(p): put(sc,s,[num(i),'Not yet coded','NA','Not coded yet: this study is still waiting its turn.']); s+=1; left+=1; continue
     d=json.load(open(p)); prob+=bool(d['problems'])
     put(sc,s,[num(i),'Included' if d['included'] else 'Excluded',d['study_confidence'] if d['included'] else 'NA',d['study_notes']]); s+=1
     if not d['included']: exc+=1; continue
