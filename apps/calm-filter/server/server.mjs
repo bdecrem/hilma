@@ -1,10 +1,13 @@
 // Calm Filter's check server, on the Mac mini (port 3950, https://calm-mini.tunn3l.sh). The extension sends the
-// checkable claim a post makes; a claim already in the store is answered at once, a new one is checked on the web
-// and stored for everyone after. Contract and deploy: ../README.md, "Check server".
+// checkable claim a post makes; a claim already in the store is answered at once, a claim about one of the day's
+// trending stories is answered from its brief when the brief settles it, and a new one is checked on the web and
+// stored for everyone after. The same server has the web pages under /calm-filter/ (lib/web.mjs), reached at
+// https://ola.cx/calm-filter. Contract and deploy: ../README.md, "Check server".
 import http from 'node:http'
 import { timingSafeEqual } from 'node:crypto'
 import * as store from './lib/store.mjs'
-import { sameClaim, checkClaim, CHECK_MODEL, CHECK_EFFORT } from './lib/model.mjs'
+import { sameClaim, checkClaim, fromBrief, CHECK_MODEL, CHECK_EFFORT } from './lib/model.mjs'
+import { makeWeb } from './lib/web.mjs'
 
 const PORT = Number(process.env.CALM_PORT || 3950)
 const KEY = process.env.CALM_FILTER_KEY
@@ -37,7 +40,8 @@ async function runCheck(id) {
   if (!row) return
   const t = Date.now()
   try {
-    const out = await checkClaim(row.claim, JSON.parse(row.post || '{}'))
+    const brief = row.brief_id ? store.brief(row.brief_id) : null
+    const out = await checkClaim(row.claim, JSON.parse(row.post || '{}'), brief)
     const seconds = (Date.now() - t) / 1000
     store.finish(id, { ...out, seconds })
     console.log(`[check] ${out.verdict} in ${seconds.toFixed(1)} s (${out.sources.length} sources${out.dropped ? `, ${out.dropped} unseen dropped` : ''}): ${row.claim}`)
@@ -48,9 +52,9 @@ async function runCheck(id) {
   }
 }
 
-/** An unconfirmed answer older than ten minutes is checked again behind the old one. */
+/** An unconfirmed answer older than ten minutes is checked again behind the old one (not when an editor has rated it). */
 function refreshIfStale(row) {
-  if (row.status === 'done' && row.verdict === 'unconfirmed' && Date.now() - row.checked_at > STALE_UNCONFIRMED_MS) enqueue(row.id)
+  if (!row.human_verdict && row.status === 'done' && row.verdict === 'unconfirmed' && Date.now() - row.checked_at > STALE_UNCONFIRMED_MS) enqueue(row.id)
 }
 
 // ---- http ----
@@ -106,17 +110,42 @@ async function check(req, res) {
     refreshIfStale(found)
     return send(res, 200, store.record(found))
   }
-  const id = store.addClaim(claim, post)
-  store.logCall({ claim, claimId: id, kind: 'new', matchMs, post })
-  enqueue(id)
-  return send(res, 200, { id, status: 'checking' })
+  return send(res, 200, await newClaim(claim, post, { t, matchMs }))
 }
+
+/**
+ * A claim not in the store. When a brief on today's trending stories is about it, Haiku answers from the brief if the
+ * brief settles it; otherwise the web check runs, with the brief as its starting point.
+ */
+async function newClaim(claim, post, { t = Date.now(), matchMs = null, addedBy = null } = {}) {
+  const brief = store.briefFor(claim)
+  if (brief) {
+    try {
+      const out = await fromBrief(claim, brief)
+      if (out) {
+        const seconds = (Date.now() - t) / 1000
+        const id = store.addClaim(claim, post, { addedBy, briefId: brief.id })
+        store.finish(id, { ...out, seconds })
+        store.logCall({ claim, claimId: id, kind: 'knowledge', seconds, verdict: out.verdict, matchMs, post, briefId: brief.id })
+        console.log(`[knowledge] ${out.verdict} in ${seconds.toFixed(1)} s from "${brief.topic}": ${claim}`)
+        return store.record(store.getRow(id))
+      }
+    } catch (e) { console.error(`[knowledge] failed: ${e.message || e}`) }
+  }
+  const id = store.addClaim(claim, post, { addedBy, briefId: brief?.id ?? null })
+  store.logCall({ claim, claimId: id, kind: 'new', matchMs, post, briefId: brief?.id ?? null })
+  enqueue(id)
+  return { id, status: 'checking' }
+}
+
+const web = makeWeb({ newClaim })
 
 const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x')
     if (req.method === 'OPTIONS') { res.writeHead(204, CORS); return res.end() }
     if (req.method === 'GET' && url.pathname === '/health') return send(res, 200, { ok: true })
+    if (url.pathname === '/calm-filter' || url.pathname.startsWith('/calm-filter/')) return await web(req, res, url)
     if (!keyOk(req.headers['x-calm-key'])) return send(res, 401, { error: 'wrong key' })
 
     if (req.method === 'POST' && url.pathname === '/check') return await check(req, res)

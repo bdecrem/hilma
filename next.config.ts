@@ -356,6 +356,10 @@ const nextConfig: NextConfig = {
         // ola.cx/fda-study is forwarded there, cookies included.
         { source: '/fda-study', destination: 'https://fda-study.tunn3l.sh/fda-study/' },
         { source: '/fda-study/:path*', destination: 'https://fda-study.tunn3l.sh/fda-study/:path*' },
+        // Calm Filter's pages (apps/calm-filter/server: the team's landing page, stories, reviews, Known Knowledge)
+        // run in its check server on the Mac mini behind calm-mini.tunn3l.sh, like Hannelore; cookies included.
+        { source: '/calm-filter', destination: 'https://calm-mini.tunn3l.sh/calm-filter/' },
+        { source: '/calm-filter/:path*', destination: 'https://calm-mini.tunn3l.sh/calm-filter/:path*' },
         {
           source: '/api/polly/:path*',
           destination: 'https://polly-iota.vercel.app/api/polly/:path*',

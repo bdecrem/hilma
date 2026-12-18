@@ -91,3 +91,59 @@ For Bart's own use. The original, untouched, is in `~/Documents/coding2025/calm_
   [check url]`, and plain `setup.mjs` after to point the extension back at the real servers.
 
 X needs a sign-in, so the X side (`sites/x.js`) is only checked by using it.
+
+## Check server
+
+`server/` on the Mac mini (`admin@171.66.240.175`, or `100.95.51.98` on Tailscale): launchd `sh.calm.server` on :3950
+behind `https://calm-mini.tunn3l.sh` (tunnel `sh.tunn3l.calm`), data in `~/calm-filter/claims.db`, model calls through
+the Agent SDK on Bart's Claude login (`CLAUDE_CODE_OAUTH_TOKEN`), never an API key. Secrets in `~/.calm-filter.env`.
+
+The extension's contract (header `x-calm-key` = `CALM_FILTER_KEY`, except `/health`):
+- `POST /check {claim, post}` → a stored record `{id, status, claim, verdict, summary, sources, checked_at}` or
+  `{id, status: 'checking'}`; `GET /check/:id` until `status` is `done`; `POST /feedback {id, note}`; `GET /stats`.
+- A claim is answered, in order: an exact repeat; a stored claim Haiku says is the same (`sameClaim`); a brief on one of
+  the day's trending stories that settles it (`fromBrief`, Haiku, a few seconds); else the web check (`checkClaim`,
+  Sonnet 5.5 with WebSearch and WebFetch, about 15 s), with the brief as its starting point when there is one.
+- When an editor has set a story's rating, `verdict` and `summary` are the editor's (the AI's re-checks no longer change
+  them, and an unconfirmed story an editor rated is not re-checked). Browsers that already saved a check keep it until
+  they ask again (an unconfirmed one after 10 minutes).
+- `/stats` counts `calls.from_knowledge` (answered from a brief), `new_checks_with_brief`, and `knowledge_seconds`.
+
+## Web pages: https://ola.cx/calm-filter
+
+Served by the same server under `/calm-filter/` (`server/lib/web.mjs`, `server/public/style.css`, fonts from
+`src/fonts/`), forwarded from ola.cx by two rewrites in `next.config.ts`, like Hannelore. Plain HTML; the only script
+reloads a story while it is being checked. The look follows the approved design (`src/app/design/calm-filter/calm.css`).
+
+- **Landing page** (no sign-in): what it does, how it works, the first test's numbers, how to install. Its share image
+  is `server/public/og.png`, rendered from the page's own CSS.
+- **Accounts**: sign up with name, email, password (10+ characters) and the invite code `CALM_INVITE_CODE`; scrypt hashes;
+  a signed cookie (`CALM_SESSION_SECRET`, HttpOnly, Secure, SameSite=Lax, path `/calm-filter`). Five wrong passwords
+  lock the account for 15 minutes. An email in `CALM_ADMIN_EMAILS` is an admin from sign-up.
+- **Roles**: a user adds stories (a claim and an optional post link; the AI checks it as usual) and reviews (a proposed
+  rating, a note, an optional link). An editor can also change a story's rating with a one-line reason (kept in
+  `rating_changes`, shown as the story's history) and correct a brief. An admin can also change roles on People.
+- **Stories** are the `claims` table. The AI's check is the first review (`reviews.by_kind = 'ai'`, updated by a
+  re-check); "Wrong? Tell us" notes are reviews by "A reader" with no rating.
+- **Download**: `/calm-filter/download`, signed-in only: a zip of `extension/` at its manifest version with a
+  `key.local.js` holding the mini's `CALM_FILTER_KEY`, built by `server/release.mjs` (run by `update.sh` and
+  `install.sh`) into `~/calm-filter/release/`. It holds the key: never in the repo.
+
+## Known Knowledge: the daily trending job
+
+`server/trending.mjs`, launchd `sh.calm.trending` at 6:10 AM Pacific (log `~/Library/Logs/calm-filter/trending.log`).
+Sonnet 5.5 with WebSearch and WebFetch only reads public trend pages (trends24.in, getdaytrends.com for the US), skips
+trends that are not news, and names ten stories, saying which current brief each one refreshes; then one agent per story
+(three at a time) writes a brief into `knowledge`: names people use, 5 to 10 dated facts with source links, what is
+unknown, and the false or misleading versions with what reliable sources say. Sources the tools never showed are
+dropped. Briefs are kept 14 days; a story that trends again is refreshed in place. Each run is logged in `trend_runs`.
+By hand on the mini: `set -a; . ~/.calm-filter.env; set +a; node --no-warnings ~/hilma-deploy/apps/calm-filter/server/trending.mjs`.
+A claim finds its brief by full-text search on the brief's names, topic and facts, kept only when one of the brief's
+names is in the claim or two of the claim's words are in its names (`store.briefFor`).
+
+## Deploy
+
+Push, then `ssh admin@171.66.240.175 'bash ~/hilma-deploy/apps/calm-filter/server/update.sh'` (pulls, installs, rebuilds
+the download, restarts the server). `install.sh` once per new launchd job or setting: it writes the three jobs, adds
+missing web settings to `~/.calm-filter.env` (generated with openssl, never printed) and builds the download.
+Back up `~/calm-filter/claims.db` (`sqlite3 … ".backup …"`) before a schema change; the server adds new columns itself.
