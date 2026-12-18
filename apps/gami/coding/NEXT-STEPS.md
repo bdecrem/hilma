@@ -3,12 +3,35 @@
 Written 2026-12-17, 4:15 pm, by the session on the iMac M4, for the agent that takes this over on another computer
 and another Claude account. Nothing is running anywhere: the run was stopped by hand and will not restart by itself.
 
-## Update, 2026-12-17 5:25 pm: the run continues overnight on the MacBook Air
-Bart moved the plan: the MacBook Air (its own Max plan, which ends Dec 18 at 10 am) codes as many studies as that plan
-allows, started 5:22 pm with `night.py` (in this folder: it restarts `run.py` after each five-hour reset, stops at 9:45 am,
-keeps a reserve for the morning, writes `~/Desktop/gami/STATUS.txt` on the Air every 10 minutes and pushes `PROGRESS.md`
-here). The newest results are **on the Air in `~/gami-coding-2026-12-17/out`**, not on the mini, until someone copies
-them back. Bart finishes the rest himself on Dec 18 with another model; the numbers below are as of 4:15 pm.
+## Where it stands now (written 2026-12-18, 10:05 am, on the MacBook Air): read this first
+**The live numbers are in `PROGRESS.md` beside this file and in `~/Desktop/gami/STATUS.txt` on the Air.** The tables
+further down are from Dec 17, 4:15 pm, and are out of date.
+
+- **Done: 834 of 1,609 at 9:46 am** (776 included, 58 excluded, 4,797 decisions, no open check problems), all with the
+  same model, effort and `system.md` as the first 290. The run was started again at 10:05 am to use the Air's plan
+  until it is discontinued (expected about 10:35 am); every finished study is saved the moment it finishes, so the count
+  to trust is the number of files in `out/`.
+- **Everything is on the MacBook Air only: `~/gami-coding-2026-12-17/`** (`out/` = the results, `logs/run.jsonl` = one
+  line per study). The Air cannot reach the mini by ssh, so the mini and the iMac still hold only the first 290.
+  To move it: `tar czf ~/Desktop/gami/results.tar.gz -C ~/gami-coding-2026-12-17 out logs`, then
+  `tailscale file cp ~/Desktop/gami/results.tar.gz <computer>:`.
+- **How it ran on the Air**: `night.py` (this folder) restarts `run.py` after each five-hour reset and writes the status
+  file. Dec 17, 5:22 pm to Dec 18, 9:46 am: 544 studies in three full windows and part of a fourth (the Air slept from
+  about 8 to 9:35 am). When the plan ends, the calls fail, nothing is written for those studies, and `night.py` stops
+  itself after a few tries.
+- **Bart's plan for the rest**: he finishes the remaining studies with another model, Astra 6.3, on a different plan.
+  Not done yet, and not decided how it is called from a script: `run.py` only knows `claude -p`. A study coded by
+  another model must say so (`run.py` writes `"model"` into each result) and the methods memo must name both models and
+  how many studies each coded. A comparison of the other model against Opus on a few already-coded studies was
+  discussed (10 studies: included or excluded, number of decisions, key categories) and not run.
+- **A workbook of the 834 is on the Air's Desktop**: `~/Desktop/gami/GAMI decisions - 834 of 1609 studies.xlsx`.
+  `build.py` now lists every study not coded yet on the Study Confidence tab as "Not yet coded". Rebuild any time:
+  `cd ~/gami-coding-2026-12-17 && .venv/bin/python build.py "<name>.xlsx"`.
+- **Still to do after the last study** (steps 4 to 9 below, unchanged): look for failures, harmonise the categories
+  the model added, read a handful of rows against their papers, deliver the workbook and the updated `METHODS.md` to
+  Bart, copy the results back to the mini. Worth telling Bart when delivering: of the 776 included studies, the model
+  gave 616 Low confidence, 152 Moderate, 5 High and 3 Very Low.
+- To continue with Claude on any signed-in machine that has the folder: `python3 run.py --all -j 6 --cap <share of the week>`.
 
 ## The job
 Fran Moore (UC Davis) and her postdoc Kevin want every GAMI study screened and its adaptation decisions coded into

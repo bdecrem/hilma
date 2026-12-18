@@ -9,7 +9,7 @@ import json,os,sys,time,subprocess,threading,argparse
 B=os.path.dirname(os.path.abspath(__file__)); ex=os.path.expanduser
 p=argparse.ArgumentParser(); p.add_argument('--until',required=True); p.add_argument('--reserve-after',required=True); p.add_argument('-j',type=int,default=6)
 p.add_argument('--week-cap',type=float,default=.93); p.add_argument('--cap5',type=float,default=.70); p.add_argument('--mini',default='admin@100.95.51.98:GAMI/coding-full-2026-12-17/')
-p.add_argument('--repo',default='~/Documents/hilma'); p.add_argument('--status',default='~/Desktop/gami/STATUS.txt'); a=p.parse_args()
+p.add_argument('--repo',default='~/Documents/hilma'); p.add_argument('--status',default='~/Desktop/gami/STATUS.txt'); p.add_argument('--every',type=int,default=600); a=p.parse_args()
 ep=lambda s:int(time.mktime(time.strptime(s,'%Y-%m-%d %H:%M'))); UNTIL=ep(a.until); RES=ep(a.reserve_after); hm=lambda t:time.strftime('%a %H:%M',time.localtime(t)) if t else '?'
 S={'state':'starting','note':'','sync':'not yet','push':'not yet','start':None}
 def done(): return len([f for f in os.listdir(f'{B}/out') if f.endswith('.json')])
@@ -36,7 +36,7 @@ def status():
 def _status():
     d=done(); l=lim(); h,err=recent()
     if S['start'] is None: S['start']=d
-    t=f"""GAMI coding for Fran, on this MacBook Air   (written {time.strftime('%a %b %d %H:%M')}, rewritten every 10 minutes)
+    t=f"""GAMI coding for Fran, on this MacBook Air   (written {time.strftime('%a %b %d %H:%M')}, rewritten every {a.every//60} minutes)
 
 Now:            {S['state']}{('  ' + S['note']) if S['note'] else ''}
 Studies done:   {d} of {TOTAL}   ({d-S['start']} since this started, {TOTAL-d} left)
@@ -58,7 +58,7 @@ def tick():
     while True:
         try: status()
         except Exception as x: print('status failed',x,flush=True)
-        time.sleep(600)
+        time.sleep(a.every)
 def sh(c,**k): return subprocess.run(c,capture_output=True,text=True,timeout=900,**k)
 def save():
     try:
