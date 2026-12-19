@@ -619,7 +619,7 @@ struct Chips: View {
                 .buttonStyle(.plain)
                 .accessibilityLabel(won ? "\(o.title), mastered" : o.title)
                 .accessibilityAddTraits(on ? [.isSelected] : [])
-                .help(won ? "\(o.title): mastered, an A or better at full speed" : "")
+                .help(won ? "\(o.title): mastered, an A or better" : "")
                 .id(o.key)
             }
         }

@@ -84,7 +84,7 @@ struct TempoKnob: View {
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(pending.map { "\(bpm) bpm, \($0) from the next bar" } ?? "\(bpm) bpm")
-        .accessibilityValue(counts.map { $0 < range.upperBound ? "counts at \($0)" : "full speed at \($0)" } ?? "")
+        .accessibilityValue(counts.map { $0 < range.upperBound ? "counts at \($0)" : "counts now, at \($0)" } ?? "")
         .accessibilityAdjustableAction { direction in
             turn(direction == .increment ? 5 : -5)
         }

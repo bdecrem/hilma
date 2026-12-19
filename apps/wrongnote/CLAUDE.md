@@ -122,7 +122,7 @@ view blank and cannot show a Find walk's place (it lives in the view).
 There is no Practice / For the A switch any more (Bart played two A runs on its Practice side,
 got "Go for the A" twice and took it for a glitch; asked to think like a UX designer, the Opus
 answer was: drop the switch, keep practice-then-test on the result card; he said "do it"). Under
-the title: "An A at full speed passes the song". A run that stays at the song's tempo or over all
+the title: "An A at 84bpm passes the song" (the song's tempo; Bart, 2026-12-18: on screen the tempo is named in bpm, never "full speed"). A run that stays at the song's tempo or over all
 the way counts and goes on the board, Flex on or off; the knob goes to 125% (Bart: "if i play in
 Flex, or at a higher tempo then required, and pass the % required, i still pass, right?"). Flex
 (the pill by the knob) opens on for a goal song not passed yet, unless the player turned it off

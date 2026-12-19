@@ -318,7 +318,7 @@ struct GameHUD: View {
                 // A goal song says what passes it (the goal fixed the part and the level);
                 // under full speed, that this run is practice.
                 let speedNote = state.practice ? "" : state.slowed ? " · \(state.speedPercent)% speed, practice" : state.wasSlow ? " · slowed, practice" : ""
-                Text(state.reading?.subtitle ?? (state.goal.map { "\($0.article.capitalized) \($0.grade) at full speed passes\(compact ? "" : " the song")" }
+                Text(state.reading?.subtitle ?? (state.goal.map { "\($0.article.capitalized) \($0.grade) at \(state.songTempo)bpm passes\(compact ? "" : " the song")" }
                      ?? "\(state.partTitle) · \(state.difficulty == .adaptive ? (compact ? state.levelTitle : "Adaptive · \(state.levelTitle)") : state.difficulty.title)\(compact ? "" : " · \(state.section)")") + speedNote)
                     .dataLabel(compact ? 10 : 12)
                     .foregroundStyle(Palette.muted)
@@ -1142,10 +1142,10 @@ struct GameResultPanel: View {
         let got = Int((result.accuracy * 100).rounded())
         switch goal.outcome(accuracy: result.accuracy, fullSpeed: !state.unrecorded) {
         case .passed:
-            return ("Passed: \(got)% at full speed", true)
+            return ("Passed: \(got)% at \(state.songTempo)bpm", true)
         case .slowed:
-            if state.flexed { return ("Flex slowed the band to \(state.lowTempo) · full speed is \(state.songTempo)", false) }
-            return ("The band was down to \(state.lowTempo) · full speed is \(state.songTempo)", false)
+            if state.flexed { return ("Flex slowed the band to \(state.lowTempo)bpm · it counts at \(state.songTempo)bpm", false) }
+            return ("The band was down to \(state.lowTempo)bpm · it counts at \(state.songTempo)bpm", false)
         case .close, .short:
             return ("\(goal.article.capitalized) \(goal.grade) is \(goal.percent)% · this was \(got)%", false)
         }
@@ -1157,7 +1157,7 @@ struct GameResultPanel: View {
         let leave: (String, () -> Void) = (controls.leaveTitle, controls.leave)
         switch goal.outcome(accuracy: result.accuracy, fullSpeed: !state.unrecorded) {
         case .passed: return [("Continue", controls.leave), ("Play again", controls.restart), ("Practice", controls.practice)]
-        case .slowed: return [("Play at full speed", controls.fullSpeed), ("Play again", controls.restart), leave]
+        case .slowed: return [("Play at \(state.songTempo)bpm", controls.fullSpeed), ("Play again", controls.restart), leave]
         case .close: return [("Try again", controls.restart), ("Practice", controls.practice), leave]
         case .short: return [("Practice", controls.practice), ("Try again", controls.restart), leave]
         }
