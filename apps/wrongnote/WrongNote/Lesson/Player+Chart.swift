@@ -45,7 +45,10 @@ extension Player {
                                length: Double($0.note.len) / Double(tpb), finger: game.finger($0.index), missed: $0.status == .missed)
             }
             chart.rollBars = (from..<to).map { PlayChart.RollBar(start: Double($0 - start) * bpb, chord: song.chord(atBar: $0)) }
-            chart.rollNow = Double(bar - start) * bpb + (counting ? 0 : chart.beat)
+            // Through the count-in the strip is already moving (Bart, 2026-12-18: "at least TWO
+            // quarter note of the scroll bar moving before i have to hit a note"): the first bar
+            // comes in from a bar away and its first note meets the line on the downbeat.
+            chart.rollNow = Double(bar - start) * bpb + (counting ? max(-bpb, min(0, tick / Double(tpb))) : chart.beat)
             // The lanes of the whole part, so they hold still from section to section.
             let all = game.notes(from: 0, to: Double(song.bars * tpBar)).map(\.note.n)
             chart.rollKeys = Self.lanes(all)
@@ -109,7 +112,8 @@ extension Player {
             let at = chart.current ?? bar
             let from = at - PlayChart.rollLead, to = at + PlayChart.rollBarsShown + 1
             var notes: [PlayChart.Note] = []
-            for b in from..<to {
+            // Counting in, nothing is behind the line: the strip runs up to bar 1 (below).
+            for b in from..<to where b >= 0 || countIn == nil {
                 let f = ((b % n) + n) % n, shift = (b - f) * tpBar
                 for (i, e) in expected.enumerated() where e.bar == f {
                     // A step's note has no length of its own: it lasts until the next one, a beat at most.
@@ -121,7 +125,9 @@ extension Player {
             }
             chart.roll = notes
             chart.rollBars = (from..<to).map { b in PlayChart.RollBar(start: Double(b * 4), chord: form[((b % n) + n) % n].chord) }
-            chart.rollNow = Double(at * 4) + (chart.current == nil ? 0 : chart.beat)
+            // Through the count-in the strip is already moving, as in a song (`songChart`).
+            let counted = countIn != nil ? max(-4, min(0, heardTick / Double(tpb))) : 0
+            chart.rollNow = Double(at * 4) + (chart.current == nil ? counted : chart.beat)
             chart.rollKeys = Self.lanes(expected.map(\.display))
             chart.rollPlayed = Set(expected.map(\.display))
         }

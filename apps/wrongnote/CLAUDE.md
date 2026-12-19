@@ -101,7 +101,10 @@ played and nothing of bar 5 ("this makes the app basically unuseable ... THINK L
 designer"), in songs and in the scale steps alike. Now (`PlayChart`, `Player+Chart.swift`) the
 strip scrolls: its line stands one bar in from the left, the bar just played behind it and three
 bars ahead, each bar's chord in the strip's top lane, across a song's section ends and round a
-lesson's chorus. The chord rows above do not move; their own line still walks the row. The lanes
+lesson's chorus. Through the count-in it is already moving (2026-12-18, Bart: "at least TWO
+quarter note of the scroll bar moving before i have to hit a note"): the first bar comes in from a
+bar away, so the first note meets the line on the downbeat after four beats of travel; not looked
+at on screen yet (he was playing). The chord rows above do not move; their own line still walks the row. The lanes
 and their names are the still layer; the notes, the grid and the line are drawn every frame.
 
 A play step judged run by run (a `cycle`: Five notes, The blue note, Both hands) used to pass
