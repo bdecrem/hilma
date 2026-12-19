@@ -1103,7 +1103,9 @@ final class Player {
             canDemo: canDemo,
             improv: engine.step.kind == .free && lesson.intro == nil && !demo
                 ? LessonState.Improv(notes: takeNotes, canSend: takeNotes >= Self.takeMinimum) : nil,
-            highway: engine.step.id.hasPrefix(Improv.versionPrefix) && lesson.intro == nil && lesson.complete == nil,
+            // The teacher's idea is drawn as every melody is: the chart and its strip, not Takt's
+            // falling notes (Bart, 2026-12-18).
+            highway: false,
             stageJam: content.isStageJam,
             chart: lessonChart()
         )

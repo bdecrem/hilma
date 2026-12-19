@@ -120,6 +120,12 @@ alone is ungated: steps hand over by themselves), with `-SnapshotAt "name:tick,â
 <the app container's tmp>` for pictures (12 ticks a beat); the offscreen picture draws a scroll
 view blank and cannot show a Find walk's place (it lives in the view).
 
+The teacher's idea after an improv ("your version", `Improv.versionStep`) is drawn the same way
+since 2026-12-18: the chart and the strip (Bart: it was "in the OLD layout from Takt, guitar hero
+style ... it should show the melody in the new way we use throughout"). `LessonState.highway` is
+always false now; the falling-notes view (`VersionHighway`) is still compiled in, unused. Not
+looked at on screen yet (he was playing).
+
 ## A lesson's song: one way to play it (2026-12-15)
 
 There is no Practice / For the A switch any more (Bart played two A runs on its Practice side,
